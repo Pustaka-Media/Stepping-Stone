@@ -12,7 +12,7 @@
 <p><strong>Catatan:</strong> Bab ini mengunci keenam asumsi model M/M/1 serta menjelaskan posisinya setelah taksonomi Kendall pada Buku 29 tanpa memasuki derivasi multi-pelayan M/M/c.</p>
   <details>
   <summary><h3>A. Enam asumsi kanonik M/M/1/infinity/infinity/FIFO</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Enam asumsi kanonik M/M/1/infinity/infinity/FIFO sebagai komponen kunci Bab 1 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Merumuskan keenam asumsi struktural model M/M/1 agar setiap penerapannya memiliki landasan validitas yang eksplisit. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan keenam asumsi struktural model M/M/1 agar setiap penerapannya memiliki landasan validitas yang eksplisit. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kedatangan Poisson homogen dengan laju tetap. Waktu layanan eksponensial dan saling bebas. Satu pelayan tunggal dengan kapasitas ruang tunggu tak terbatas. Populasi sumber tak terbatas dan disiplin FIFO.</p>
@@ -25,7 +25,7 @@
   </details>
   <details>
   <summary><h3>B. Syarat kestabilan ergodik dan makna fisis utilisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Syarat kestabilan ergodik dan makna fisis utilisasi sebagai komponen kunci Bab 1 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Membuktikan peran syarat $\rho \lt 1$ untuk menjamin keberadaan distribusi stasioner pada model $M/M/1$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan peran syarat $\rho \lt 1$ untuk menjamin keberadaan distribusi stasioner pada model $M/M/1$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi intensitas lalu lintas $\rho$. Kaitan ergodisitas dengan peluang sistem kosong $P_0 > 0$. Perilaku sistem saat $\rho = 1$ (nol-rekuren) dan $\rho > 1$ (transien). Interpretasi $\rho$ sebagai fraksi waktu server sibuk.</p>
@@ -38,7 +38,7 @@
   </details>
   <details>
   <summary><h3>C. Sifat tanpa memori pada kedatangan dan layanan M/M/1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Sifat tanpa memori pada kedatangan dan layanan M/M/1 sebagai komponen kunci Bab 1 [S1].</p>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana sifat tanpa memori distribusi eksponensial memungkinkan jumlah pelanggan $N(t)$ menjadi rantai Markov waktu kontinu. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana sifat tanpa memori distribusi eksponensial memungkinkan jumlah pelanggan $N(t)$ menjadi rantai Markov waktu kontinu. [S1]</p>
   <h4>Poin bahasan</h4><p>Persamaan tanpa memori untuk antar-kedatangan $T_a$. Persamaan tanpa memori untuk waktu layanan sisa $T_s$. Implikasi pada kejadian berikutnya (kompetisi dua jam eksponensial). Konsep peluang kedatangan sebelum keberangkatan.</p>
@@ -51,7 +51,7 @@
   </details>
   <details>
   <summary><h3>D. Posisi M/M/1 sebagai tolok ukur terburuk yang analitik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Posisi M/M/1 sebagai tolok ukur terburuk yang analitik sebagai komponen kunci Bab 1 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Memahami mengapa $M/M/1$ dipakai sebagai batas atas konservatif untuk sistem satu pelayan dengan variabilitas moderat ($C_s \le 1$). [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami mengapa $M/M/1$ dipakai sebagai batas atas konservatif untuk sistem satu pelayan dengan variabilitas moderat ($C_s \le 1$). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Perbandingan koefisien variasi $C_s = 1$ (eksponensial) vs. $C_s = 0$ (deterministik). Konsep batas cepat perencanaan kapasitas. Kapan $M/M/1$ justru meremehkan antrean ($C_s > 1$). Posisi terhadap $M/G/1$ dan $M/M/c$.</p>
@@ -64,7 +64,7 @@
   </details>
   <details>
   <summary><h3>E. Peta alur penurunan dari proses kelahiran-kematian ke SLA</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Peta alur penurunan dari proses kelahiran-kematian ke SLA sebagai komponen kunci Bab 1 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyajikan peta jalan Buku 30 dari model stokastik, distribusi $P_n$, metrik rata-rata, distribusi waktu tunggu, hingga analisis sensitivitas. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan peta jalan Buku 30 dari model stokastik, distribusi $P_n$, metrik rata-rata, distribusi waktu tunggu, hingga analisis sensitivitas. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Tahap 1: Persamaan keseimbangan kelahiran-kematian. Tahap 2: Distribusi stasioner $P_n$ dan metrik $L, L_q, W, W_q$. Tahap 3: Distribusi eksponensial $W$ dan $W_q$ untuk SLA. Tahap 4: Periode sibuk, sensitivitas, dan studi kasus.</p>
@@ -82,7 +82,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan diagram laju transisi, persamaan Kolmogorov maju, dan persamaan keseimbangan lokal serta global khusus untuk M/M/1.</p>
   <details>
   <summary><h3>A. Diagram transisi keadaan dan laju kelahiran-kematian konstan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Diagram transisi keadaan dan laju kelahiran-kematian konstan sebagai komponen kunci Bab 2 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menggambar diagram transisi keadaan $n \in \{0, 1, 2, \dots\}$ dengan laju kelahiran $\lambda_n = \lambda$ dan kematian $\mu_n = \mu$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggambar diagram transisi keadaan $n \in \{0, 1, 2, \dots\}$ dengan laju kelahiran $\lambda_n = \lambda$ dan kematian $\mu_n = \mu$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Ruang keadaan diskret tak terhingga $n \ge 0$. Transisi maju $n \to n+1$ berlaju $\lambda$. Transisi mundur $n \to n-1$ berlaju $\mu$ untuk $n \ge 1$. Kondisi batas di $n = 0$ (tidak ada transisi keluar kiri).</p>
@@ -95,7 +95,7 @@
   </details>
   <details>
   <summary><h3>B. Persamaan diferensial Kolmogorov maju untuk P_n(t)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Persamaan diferensial Kolmogorov maju untuk P_n(t) sebagai komponen kunci Bab 2 [S1].</p>
+  <p><strong>Catatan:</strong> Menurunkan persamaan diferensial-selisih (Kolmogorov maju) bagi peluang keadaan $P_n(t)$ pada waktu $t$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan persamaan diferensial-selisih (Kolmogorov maju) bagi peluang keadaan $P_n(t)$ pada waktu $t$. [S1]</p>
   <h4>Poin bahasan</h4><p>Ekspansi dalam selang waktu kecil $\Delta t$. Kasus batas $n = 0$. Kasus umum $n \ge 1$. Syarat batas derivatif nol pada keadaan tunak.</p>
@@ -108,7 +108,7 @@
   </details>
   <details>
   <summary><h3>C. Persamaan keseimbangan global (fluks masuk = fluks keluar)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Persamaan keseimbangan global (fluks masuk = fluks keluar) sebagai komponen kunci Bab 2 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menurunkan sistem persamaan aljabar linier tak hingga dengan menetapkan $P_n'(t) = 0$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan sistem persamaan aljabar linier tak hingga dengan menetapkan $P_n'(t) = 0$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Batas di $n = 0$: $\lambda P_0 = \mu P_1$. Batas di $n \ge 1$: $(\lambda + \mu)P_n = \lambda P_{n-1} + \mu P_{n+1}$. Penyelesaian rekursif dari $n = 0$ ke $n = 1, 2, 3$. Peran kondisi normalisasi $\sum P_n = 1$.</p>
@@ -121,7 +121,7 @@
   </details>
   <details>
   <summary><h3>D. Persamaan keseimbangan detail dan metode potongan (cut)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Persamaan keseimbangan detail dan metode potongan (cut) sebagai komponen kunci Bab 2 [S1].</p>
+  <p><strong>Catatan:</strong> Membuktikan prinsip keseimbangan detail pada rantai kelahiran-kematian melalui garis potong antara $\{0, \dots, n\}$ dan $\{n+1, \dots\}$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan prinsip keseimbangan detail pada rantai kelahiran-kematian melalui garis potong antara $\{0, \dots, n\}$ dan $\{n+1, \dots\}$. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi potongan pemisah ruang keadaan. Kesamaan fluks melintasi potongan dalam jangka panjang. Persamaan $\lambda P_n = \mu P_{n+1}$. Bukti cepat relasi rekursif $P_n = \rho^n P_0$.</p>
@@ -134,7 +134,7 @@
   </details>
   <details>
   <summary><h3>E. Validasi konvergensi deret geometri untuk normalisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Validasi konvergensi deret geometri untuk normalisasi sebagai komponen kunci Bab 2 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Memastikan syarat konvergensi deret $\sum_{n=0}^{\infty} \rho^n = 1/(1 - \rho)$ sebagai dasar perhitungan $P_0$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan syarat konvergensi deret $\sum_{n=0}^{\infty} \rho^n = 1/(1 - \rho)$ sebagai dasar perhitungan $P_0$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Syarat deret geometri tak hingga $|\rho| \lt 1$. Faktor normalisasi $C = \sum \rho^n$. Penurunan $P_0 = 1 - \rho$. Makna divergen saat $\rho \ge 1$.</p>
@@ -152,7 +152,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkaji distribusi geometrik jumlah pelanggan dalam sistem dan dalam antrean, beserta probabilitas ekor untuk perencanaan ruang tunggu.</p>
   <details>
   <summary><h3>A. Rumus distribusi geometrik P_n = (1 - rho) rho^n</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Rumus distribusi geometrik P_n = (1 - rho) rho^n sebagai komponen kunci Bab 3 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menggunakan distribusi probabilitas stasioner $P_n$ untuk menghitung peluang menemukan tepat $n$ pelanggan di sistem. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan distribusi probabilitas stasioner $P_n$ untuk menghitung peluang menemukan tepat $n$ pelanggan di sistem. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Konvensi distribusi geometrik mulai dari $n = 0$. Nilai modus selalu berada di $n = 0$. Penurunan eksponensial $P_n$ terhadap $n$. Hubungan $P_n$ dengan rasio beban $\rho$.</p>
@@ -165,7 +165,7 @@
   </details>
   <details>
   <summary><h3>B. Peluang kumulatif P(N >= k) dan P(N <= k)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Peluang kumulatif P(N >= k) dan P(N <= k) sebagai komponen kunci Bab 3 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menurunkan rumus tertutup peluang ekor untuk mengevaluasi risiko kepenuhan ruang tunggu fisik. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus tertutup peluang ekor untuk mengevaluasi risiko kepenuhan ruang tunggu fisik. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Jumlah ekor atas $\sum_{n=k}^{\infty} (1 - \rho)\rho^n$. Rumus komplemen $P(N \le k) = 1 - \rho^{k+1}$. Peluang pelanggan harus menunggu $P(N \ge 1) = \rho$. Peluang ada antrean menunggu $P(N \ge 2) = \rho^2$.</p>
@@ -178,7 +178,7 @@
   </details>
   <details>
   <summary><h3>C. Distribusi jumlah pelanggan dalam antrean N_q</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Distribusi jumlah pelanggan dalam antrean N_q sebagai komponen kunci Bab 3 [S1].</p>
+  <p><strong>Catatan:</strong> Memisahkan peluang keadaan antrean kosong ($N_q = 0$) dari peluang $N_q = j \ge 1$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan peluang keadaan antrean kosong ($N_q = 0$) dari peluang $N_q = j \ge 1$. [S1]</p>
   <h4>Poin bahasan</h4><p>Kondisi $N_q = 0$ terjadi saat $N = 0$ atau $N = 1$. Kondisi $N_q = j$ ($j \ge 1$) terjadi saat $N = j + 1$. Rumus peluang massa $P(N_q = j)$. Ekor antrean $P(N_q \ge j) = \rho^{j+1}$.</p>
@@ -191,7 +191,7 @@
   </details>
   <details>
   <summary><h3>D. Kuartil, persentil, dan nilai maksimum praktis N</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Kuartil, persentil, dan nilai maksimum praktis N sebagai komponen kunci Bab 3 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menghitung ukuran posisi jumlah pelanggan $N$ sebagai pelengkap nilai rata-rata $L$ yang miring kanan. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung ukuran posisi jumlah pelanggan $N$ sebagai pelengkap nilai rata-rata $L$ yang miring kanan. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Kemiringan kanan distribusi geometrik. Rumus persentil ke-$p$ dari $1 - \rho^{k+1} \ge p$. Median $N$ untuk berbagai $\rho$. Ambang desain ruang tunggu pada persentil ke-95 dan ke-99.</p>
@@ -204,7 +204,7 @@
   </details>
   <details>
   <summary><h3>E. Visualisasi perubahan bentuk P_n terhadap rho</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Visualisasi perubahan bentuk P_n terhadap rho sebagai komponen kunci Bab 3 [S1].</p>
+  <p><strong>Catatan:</strong> Membandingkan profil distribusi $P_n$ pada beban rendah ($\rho = 0,3$), sedang ($\rho = 0,6$), dan tinggi ($\rho = 0,9$). [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan profil distribusi $P_n$ pada beban rendah ($\rho = 0,3$), sedang ($\rho = 0,6$), dan tinggi ($\rho = 0,9$). [S1]</p>
   <h4>Poin bahasan</h4><p>Tinggi puncak selalu di $n = 0$. Peluruhan cepat vs. ekor panjang. Implikasi visual terhadap kestabilan operasional. Cara membaca grafik probabilitas kumulatif.</p>
@@ -222,7 +222,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan nilai ekspektasi jumlah pelanggan di sistem, di antrean, dan di fasilitas layanan beserta verifikasi aljabar.</p>
   <details>
   <summary><h3>A. Penurunan L = rho / (1 - rho) melalui deret tak hingga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penurunan L = rho / (1 - rho) melalui deret tak hingga sebagai komponen kunci Bab 4 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menurunkan rumus rata-rata jumlah pelanggan dalam sistem $L = E[N]$ secara eksak dari distribusi $P_n$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus rata-rata jumlah pelanggan dalam sistem $L = E[N]$ secara eksak dari distribusi $P_n$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi $L = \sum_{n=0}^{\infty} n P_n$. Turunan deret geometri $\sum n \rho^n = \rho / (1 - \rho)^2$. Substitusi $P_0 = 1 - \rho$. Interpretasi bentuk ekivalen $L = \lambda / (\mu - \lambda)$.</p>
@@ -235,7 +235,7 @@
   </details>
   <details>
   <summary><h3>B. Penurunan L_q = rho^2 / (1 - rho) dan L_s = rho</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penurunan L_q = rho^2 / (1 - rho) dan L_s = rho sebagai komponen kunci Bab 4 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Memisahkan rata-rata pelanggan yang sedang menunggu ($L_q$) dari rata-rata yang sedang dilayani ($L_s$). [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan rata-rata pelanggan yang sedang menunggu ($L_q$) dari rata-rata yang sedang dilayani ($L_s$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Relasi dekomposisi $L = L_q + L_s$. Nilai $L_s = 1 - P_0 = \rho$ untuk satu pelayan. Pengurangan $L_q = L - \rho$. Bentuk alternatif $L_q = \lambda^2 / [\mu(\mu - \lambda)]$.</p>
@@ -248,7 +248,7 @@
   </details>
   <details>
   <summary><h3>C. Rasio L_q / L dan dominasi antrean saat rho tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Rasio L_q / L dan dominasi antrean saat rho tinggi sebagai komponen kunci Bab 4 [S1].</p>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa proporsi pelanggan yang menunggu di dalam sistem tepat sama dengan $\rho$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa proporsi pelanggan yang menunggu di dalam sistem tepat sama dengan $\rho$. [S1]</p>
   <h4>Poin bahasan</h4><p>Pembuktian $L_q / L = \rho$. Implikasi saat $\rho$ rendah vs. tinggi. Arti fisik ketika 90% pelanggan berada di antrean. Perbandingan terhadap nilai $L_s / L = 1 - \rho$.</p>
@@ -261,7 +261,7 @@
   </details>
   <details>
   <summary><h3>D. Perhitungan L_q bersyarat saat ada antrean (E[N_q | N_q >= 1])</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Perhitungan L_q bersyarat saat ada antrean (E[N_q | N_q >= 1]) sebagai komponen kunci Bab 4 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung panjang antrean rata-rata <em>khusus pada saat antrean benar-benar terbentuk</em> ($N_q \ge 1$). [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung panjang antrean rata-rata <em>khusus pada saat antrean benar-benar terbentuk</em> ($N_q \ge 1$). [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi ekspektasi bersyarat. Peluang terbentuknya antrean $P(N_q \ge 1) = \rho^2$. Hasil mengejutkan $E[N_q \mid N_q \ge 1] = 1/(1 - \rho)$. Perbandingan dengan $E[N \mid N \ge 1]$.</p>
@@ -274,7 +274,7 @@
   </details>
   <details>
   <summary><h3>E. Contoh terpadu tabel metrik M/M/1 untuk rentang rho 0,10-0,95</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Contoh terpadu tabel metrik M/M/1 untuk rentang rho 0,10-0,95 sebagai komponen kunci Bab 4 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyusun tabel referensi lengkap $P_0, L_s, L_q, L$, dan $E[N_q \mid N_q \ge 1]$ untuk memantau pola pertumbuhan. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel referensi lengkap $P_0, L_s, L_q, L$, dan $E[N_q \mid N_q \ge 1]$ untuk memantau pola pertumbuhan. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perhitungan terstruktur untuk 10 nilai $\rho$. Pola pertumbuhan eksponensial-hiperbolik. Verifikasi silang $L = L_q + L_s$. Titik infleksi operasional di sekitar $\rho = 0,80$.</p>
@@ -292,7 +292,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas ukuran sebaran $N$ dan $N_q$ agar pembaca tidak terjebak hanya pada nilai rata-rata saat merancang ruang antre.</p>
   <details>
   <summary><h3>A. Penurunan Var(N) = rho / (1 - rho)^2</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penurunan Var(N) = rho / (1 - rho)^2 sebagai komponen kunci Bab 5 [S1].</p>
+  <p><strong>Catatan:</strong> Menurunkan variansi dan simpangan baku jumlah pelanggan dalam sistem $N$ dari momen kedua distribusi geometrik. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan variansi dan simpangan baku jumlah pelanggan dalam sistem $N$ dari momen kedua distribusi geometrik. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi momen faktorial $E[N(N-1)]$. Identitas $Var(N) = E[N(N-1)] + E[N] - (E[N])^2$. Bentuk kompak $Var(N) = \rho / (1 - \rho)^2$. Simpangan baku $\sigma_N = \sqrt{\rho} / (1 - \rho)$.</p>
@@ -305,7 +305,7 @@
   </details>
   <details>
   <summary><h3>B. Koefisien variasi jumlah pelanggan CV(N) = 1 / sqrt(rho)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Koefisien variasi jumlah pelanggan CV(N) = 1 / sqrt(rho) sebagai komponen kunci Bab 5 [S1].</p>
+  <p><strong>Catatan:</strong> Mengevaluasi ketidakpastian relatif panjang sistem melalui rasio $\sigma_N / L$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi ketidakpastian relatif panjang sistem melalui rasio $\sigma_N / L$. [S1]</p>
   <h4>Poin bahasan</h4><p>Rumus $CV(N) = \sigma_N / L$. Mengapa $CV(N)$ selalu lebih besar dari 1. Batas $CV(N) \to 1$ saat $\rho \to 1$. Beda antara ketidakpastian relatif dan absolut.</p>
@@ -318,7 +318,7 @@
   </details>
   <details>
   <summary><h3>C. Variansi dan simpangan baku panjang antrean N_q</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Variansi dan simpangan baku panjang antrean N_q sebagai komponen kunci Bab 5 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung $Var(N_q)$ secara eksak dengan mempertimbangkan massa probabilitas di $N_q = 0$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $Var(N_q)$ secara eksak dengan mempertimbangkan massa probabilitas di $N_q = 0$. [S1]</p>
   <h4>Poin bahasan</h4><p>Ekspektasi $E[N_q^2]$. Substitusi $E[N_q] = L_q$. Rumus tertutup $Var(N_q)$. Perbandingan $\sigma_{N_q}$ terhadap $\sigma_N$.</p>
@@ -331,7 +331,7 @@
   </details>
   <details>
   <summary><h3>D. Implikasi variansi tinggi pada ukuran sampel pengamatan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Implikasi variansi tinggi pada ukuran sampel pengamatan sebagai komponen kunci Bab 5 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa menaksir $L$ dari pengamatan singkat menghasilkan galat baku besar karena variansi dan autokorelasi $N(t)$. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa menaksir $L$ dari pengamatan singkat menghasilkan galat baku besar karena variansi dan autokorelasi $N(t)$. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Hubungan variansi $N$ dengan panjang periode pengamatan. Efek autokorelasi positif pada rantai $M/M/1$. Konsekuensi menaksir $L$ hanya dari 1 jam operasi. Kebutuhan observasi beberapa periode sibuk independen.</p>
@@ -344,7 +344,7 @@
   </details>
   <details>
   <summary><h3>E. Perbandingan aturan 2-sigma vs. persentil eksak geometrik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Perbandingan aturan 2-sigma vs. persentil eksak geometrik sebagai komponen kunci Bab 5 [S1].</p>
+  <p><strong>Catatan:</strong> Mengevaluasi keakuratan pendekatan normal $L + 1,645\sigma_N$ dibandingkan persentil eksak ke-95 geometrik. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi keakuratan pendekatan normal $L + 1,645\sigma_N$ dibandingkan persentil eksak ke-95 geometrik. [S1]</p>
   <h4>Poin bahasan</h4><p>Keterbatasan pendekatan simetris normal. Evaluasi nilai pada $\rho = 0,50$ dan $\rho = 0,80$. Arah bias (meremehkan ekor panjang). Rekomendasi pemakaian rumus persentil eksak.</p>
@@ -362,7 +362,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan rata-rata waktu di sistem dan waktu di antrean melalui Hukum Little dan konversi satuan yang disiplin.</p>
   <details>
   <summary><h3>A. Penurunan W = 1 / (mu - lambda) dan W_q = rho / (mu - lambda)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penurunan W = 1 / (mu - lambda) dan W_q = rho / (mu - lambda) sebagai komponen kunci Bab 6 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menerapkan Hukum Little pada hasil $L$ dan $L_q$ untuk memperoleh waktu rata-rata $W$ dan $W_q$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan Hukum Little pada hasil $L$ dan $L_q$ untuk memperoleh waktu rata-rata $W$ dan $W_q$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Hukum Little: $L = \lambda W$ dan $L_q = \lambda W_q$. Dekomposisi waktu total $W = W_q + 1/\mu$. Bentuk $W = 1/(\mu - \lambda)$. Bentuk $W_q = \lambda / [\mu(\mu - \lambda)]$.</p>
@@ -375,7 +375,7 @@
   </details>
   <details>
   <summary><h3>B. Disiplin konversi satuan waktu (jam, menit, detik)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Disiplin konversi satuan waktu (jam, menit, detik) sebagai komponen kunci Bab 6 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menghilangkan galat skala satuan saat mencampur laju per jam dengan waktu layanan per menit atau detik. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghilangkan galat skala satuan saat mencampur laju per jam dengan waktu layanan per menit atau detik. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Aturan konsistensi dimensi $L$ (tak berdimensi/pelanggan). Konversi $\mu = 60 / E[S_{\text{menit}}]$. Konversi $W_{\text{menit}} = 60 W_{\text{jam}}$. Tabel pemeriksaan satuan.</p>
@@ -388,7 +388,7 @@
   </details>
   <details>
   <summary><h3>C. Interpretasi PASTA dan waktu tunggu rata-rata pelanggan tiba</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Interpretasi PASTA dan waktu tunggu rata-rata pelanggan tiba sebagai komponen kunci Bab 6 [S1].</p>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa rata-rata waktu yang dialami pelanggan yang baru tiba tepat sama dengan rata-rata keadaan sistem pada waktu acak. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa rata-rata waktu yang dialami pelanggan yang baru tiba tepat sama dengan rata-rata keadaan sistem pada waktu acak. [S1]</p>
   <h4>Poin bahasan</h4><p>Prinsip PASTA (Poisson Arrivals See Time Averages). Rata-rata jumlah pelanggan dilihat saat tiba = $L$. Penurunan intuitif $W = (L + 1)/\mu$. Verifikasi aljabar $(L + 1)/\mu = 1/(\mu - \lambda)$.</p>
@@ -401,7 +401,7 @@
   </details>
   <details>
   <summary><h3>D. Perbandingan waktu tunggu bersyarat E[W_q | W_q > 0]</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Perbandingan waktu tunggu bersyarat E[W_q | W_q > 0] sebagai komponen kunci Bab 6 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung rata-rata waktu tunggu khusus bagi pelanggan yang tidak langsung dilayani. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rata-rata waktu tunggu khusus bagi pelanggan yang tidak langsung dilayani. [S1]</p>
   <h4>Poin bahasan</h4><p>Peluang menunggu $P(W_q > 0) = \rho$. Hasil simetris $E[W_q \mid W_q > 0] = W = 1/(\mu - \lambda)$. Makna intuitif akibat sifat tanpa memori. Penggunaan dalam evaluasi keluhan pelanggan.</p>
@@ -414,7 +414,7 @@
   </details>
   <details>
   <summary><h3>E. Peluang pelanggan menunggu nol dan kontras terhadap M/D/1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Peluang pelanggan menunggu nol dan kontras terhadap M/D/1 sebagai komponen kunci Bab 6 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Membandingkan efisiensi waktu tunggu $M/M/1$ terhadap sistem deterministik $M/D/1$ pada nilai $\rho$ yang sama. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan efisiensi waktu tunggu $M/M/1$ terhadap sistem deterministik $M/D/1$ pada nilai $\rho$ yang sama. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Rasio $W_q(M/D/1) = 0,5 \cdot W_q(M/M/1)$. Pengaruh pengurangan variabilitas layanan tanpa menambah server. Nilai $W(M/D/1) = W_q(M/D/1) + 1/\mu$. Aplikasi pada otomatisasi layanan.</p>
@@ -432,7 +432,7 @@
 <p><strong>Catatan:</strong> Bab ini menurunkan fungsi distribusi kumulatif eksponensial dari $W$ dan distribusi campuran dari $W_q$ untuk menjawab target SLA.</p>
   <details>
   <summary><h3>A. Distribusi eksponensial waktu dalam sistem W</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Distribusi eksponensial waktu dalam sistem W sebagai komponen kunci Bab 7 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Membuktikan bahwa waktu total dalam sistem $W$ berdistribusi eksponensial dengan laju $\mu - \lambda$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa waktu total dalam sistem $W$ berdistribusi eksponensial dengan laju $\mu - \lambda$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Konvolusi jumlah geometrik peubah eksponensial. Rumus fungsi densitas $f_W(t)$. Rumus ekor $P(W > t) = e^{-(\mu - \lambda)t}$. Kesamaan rata-rata dan simpangan baku $\sigma_W = W$.</p>
@@ -445,7 +445,7 @@
   </details>
   <details>
   <summary><h3>B. Distribusi campuran waktu dalam antrean W_q</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Distribusi campuran waktu dalam antrean W_q sebagai komponen kunci Bab 7 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menurunkan distribusi $W_q$ yang memiliki titik massa di $t = 0$ sebesar $1 - \rho$ dan ekor eksponensial untuk $t > 0$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan distribusi $W_q$ yang memiliki titik massa di $t = 0$ sebesar $1 - \rho$ dan ekor eksponensial untuk $t > 0$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Peluang tidak menunggu $P(W_q = 0) = 1 - \rho$. Ekor $P(W_q > t) = \rho e^{-(\mu - \lambda)t}$ untuk $t \ge 0$. Bentuk CDF $F_{W_q}(t) = 1 - \rho e^{-(\mu - \lambda)t}$. Verifikasi diskontinuitas loncat di $t = 0$.</p>
@@ -458,7 +458,7 @@
   </details>
   <details>
   <summary><h3>C. Persentil SLA t_p untuk W dan W_q</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Persentil SLA t_p untuk W dan W_q sebagai komponen kunci Bab 7 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyelesaikan batas waktu $t_p$ agar minimal fraksi $p$ pelanggan terlayani dalam batas tersebut. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan batas waktu $t_p$ agar minimal fraksi $p$ pelanggan terlayani dalam batas tersebut. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Persentil waktu sistem $t_p(W)$. Persentil waktu antre $t_p(W_q)$. Kasus khusus $t_p(W_q) = 0$ bila $p \le 1 - \rho$. Perbandingan $t_{90}$ dan $t_{95}$ terhadap rata-rata.</p>
@@ -471,7 +471,7 @@
   </details>
   <details>
   <summary><h3>D. Simpangan baku W_q dan perbandingan ketidakpastian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Simpangan baku W_q dan perbandingan ketidakpastian sebagai komponen kunci Bab 7 [S1].</p>
+  <p><strong>Catatan:</strong> Menurunkan variansi dan simpangan baku waktu antre $W_q$ untuk memperlihatkan besarnya dispersi pengalaman antre. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan variansi dan simpangan baku waktu antre $W_q$ untuk memperlihatkan besarnya dispersi pengalaman antre. [S1]</p>
   <h4>Poin bahasan</h4><p>Momen kedua $E[W_q^2] = 2\rho / (\mu - \lambda)^2$. Variansi $Var(W_q) = \rho(2 - \rho) / (\mu - \lambda)^2$. Rasio $\sigma_{W_q} / W_q = \sqrt{(2 - \rho)/\rho}$. Konsekuensi bagi kepuasan pengguna.</p>
@@ -484,7 +484,7 @@
   </details>
   <details>
   <summary><h3>E. Efek perubahan disiplin terhadap distribusi W (FIFO vs. LIFO vs. SIRO)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Efek perubahan disiplin terhadap distribusi W (FIFO vs. LIFO vs. SIRO) sebagai komponen kunci Bab 7 [S1].</p>
+  <p><strong>Catatan:</strong> Menjelaskan secara kualitatif dan kuantitatif bahwa rata-rata $W$ tidak berubah, tetapi variansi dan ekor $W$ berubah tajam antar-disiplin. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara kualitatif dan kuantitatif bahwa rata-rata $W$ tidak berubah, tetapi variansi dan ekor $W$ berubah tajam antar-disiplin. [S1]</p>
   <h4>Poin bahasan</h4><p>Invariansi rata-rata $W$ pada disiplin work-conserving. Urutan variansi: $Var(W_{\text{FIFO}}) \lt Var(W_{\text{SIRO}}) \lt Var(W_{\text{LIFO}})$. Implikasi keadilan layanan. Penggunaan kembali teori dasar Buku 29 Bab 4.</p>
@@ -502,7 +502,7 @@
 <p><strong>Catatan:</strong> Bab ini membalik rumus kinerja M/M/1 untuk menentukan laju layanan minimum $\mu^*$ atau batas kedatangan maksimum $\lambda^*$ agar target SLA terpenuhi.</p>
   <details>
   <summary><h3>A. Menentukan kapasitas minimum mu* dari target W dan W_q</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Menentukan kapasitas minimum mu* dari target W dan W_q sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyelesaikan persamaan kuadrat/linier untuk memperoleh laju layanan minimum $\mu^*$ dari target rata-rata $W_{\max}$ atau $W_{q,\max}$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan persamaan kuadrat/linier untuk memperoleh laju layanan minimum $\mu^*$ dari target rata-rata $W_{\max}$ atau $W_{q,\max}$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Inversi rumus $W$: $\mu^* = \lambda + 1/W_{\max}$. Persamaan kuadrat dari $W_q = \lambda/[\mu(\mu-\lambda)]$. Solusi akar positif $\mu^*$. Batas aman $\mu^* > \lambda$.</p>
@@ -515,7 +515,7 @@
   </details>
   <details>
   <summary><h3>B. Menentukan kapasitas minimum mu* dari target persentil SLA</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Menentukan kapasitas minimum mu* dari target persentil SLA sebagai komponen kunci Bab 8 [S1].</p>
+  <p><strong>Catatan:</strong> Menerapkan inversi rumus ekor $P(W > t) \le \alpha$ dan $P(W_q > t) \le \alpha$ untuk menetapkan $\mu^*$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan inversi rumus ekor $P(W > t) \le \alpha$ dan $P(W_q > t) \le \alpha$ untuk menetapkan $\mu^*$. [S1]</p>
   <h4>Poin bahasan</h4><p>Dari $P(W > t) \le \alpha$: $\mu^* = \lambda - \ln(\alpha)/t$. Dari $P(W_q > t) \le \alpha$: solusi numerik $\rho e^{-(\mu-\lambda)t} = \alpha$. Metode bagi-dua (bisection) cepat. Perbandingan $\mu^*$ rata-rata vs. SLA persentil.</p>
@@ -528,7 +528,7 @@
   </details>
   <details>
   <summary><h3>C. Menentukan laju kedatangan maksimum lambda* (batas beban)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Menentukan laju kedatangan maksimum lambda* (batas beban) sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menghitung kapasitas penerimaan pelanggan maksimum $\lambda^*$ pada server tetap $\mu$ agar SLA tidak terlampaui. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kapasitas penerimaan pelanggan maksimum $\lambda^*$ pada server tetap $\mu$ agar SLA tidak terlampaui. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Inversi terhadap $\lambda$ dari $W_{\max}$: $\lambda^* = \mu - 1/W_{\max}$. Dari $W_{q,\max}$: $\lambda^* = \mu^2 W_{q,\max} / (1 + \mu W_{q,\max})$. Dari $P(W > t) \le \alpha$. Aplikasi pada pembatasan janji temu (admission control).</p>
@@ -541,7 +541,7 @@
   </details>
   <details>
   <summary><h3>D. Aturan utilisasi aman (headroom) untuk M/M/1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Aturan utilisasi aman (headroom) untuk M/M/1 sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Merumuskan pedoman praktis cadangan kapasitas $(1 - \rho)$ untuk menahan fluktuasi acak dan ketidakpastian taksiran $\lambda$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan pedoman praktis cadangan kapasitas $(1 - \rho)$ untuk menahan fluktuasi acak dan ketidakpastian taksiran $\lambda$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Mengapa $\rho = 0,80$ sering dipakai sebagai batas kuning. Mengapa $\rho \le 0,70$ dibutuhkan pada layanan sensitif waktu. Dampak selisih 10% galat taksiran $\lambda$ terhadap $W$. Hubungan headroom dengan $1/(\mu - \lambda)$.</p>
@@ -554,7 +554,7 @@
   </details>
   <details>
   <summary><h3>E. Prosedur memilih antara percepat server vs. tambah server</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Prosedur memilih antara percepat server vs. tambah server sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Merumuskan ambang keputusan kapan mempercepat satu server $M/M/1$ masih layak dan kapan harus pindah ke $M/M/2$ (Buku 31). [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan ambang keputusan kapan mempercepat satu server $M/M/1$ masih layak dan kapan harus pindah ke $M/M/2$ (Buku 31). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Batas fisik percepatan satu pekerja/mesin. Keuntungan kecepatan vs. paralelisme. Kelemahan titik kegagalan tunggal (single point of failure). Tanda kapan evaluasi dilanjutkan ke Buku 31.</p>
@@ -572,7 +572,7 @@
 <p><strong>Catatan:</strong> Bab ini mengintegrasikan ukuran kinerja $L$ dan $L_q$ dengan biaya tunggu pelanggan serta biaya kecepatan layanan untuk memperoleh $\mu^*$ optimal.</p>
   <details>
   <summary><h3>A. Fungsi biaya total TC(mu) = c_s mu + c_w L</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Fungsi biaya total TC(mu) = c_s mu + c_w L sebagai komponen kunci Bab 9 [S2].</p>
+  <p><strong>Catatan:</strong> Merumuskan fungsi biaya total per satuan waktu sebagai jumlah biaya kapasitas layanan dan biaya tunggu pelanggan. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan fungsi biaya total per satuan waktu sebagai jumlah biaya kapasitas layanan dan biaya tunggu pelanggan. [S2]</p>
   <h4>Poin bahasan</h4><p>Biaya kapasitas linier $c_s \mu$. Biaya tunggu per pelanggan per satuan waktu $c_w$. Konversi satuan biaya (misalnya Rp/jam). Syarat domain $\mu > \lambda$.</p>
@@ -585,7 +585,7 @@
   </details>
   <details>
   <summary><h3>B. Turunan pertama dan laju layanan optimal mu*</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Turunan pertama dan laju layanan optimal mu* sebagai komponen kunci Bab 9 [S2].</p>
+  <p><strong>Catatan:</strong> Menurunkan rumus tertutup laju layanan optimal $\mu^*$ menggunakan kalkulus diferensial dan memeriksa konveksitas. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus tertutup laju layanan optimal $\mu^*$ menggunakan kalkulus diferensial dan memeriksa konveksitas. [S2]</p>
   <h4>Poin bahasan</h4><p>Turunan pertama $TC'(\mu) = 0$. Turunan kedua $TC''(\mu) > 0$ (jaminan minimum global). Rumus tertutup $\mu^* = \lambda + \sqrt{\lambda c_w / c_s}$. Makna suku cadangan kapasitas $\sqrt{\lambda c_w / c_s}$.</p>
@@ -598,7 +598,7 @@
   </details>
   <details>
   <summary><h3>C. Variasi biaya tunggu antrean saja (c_w L_q)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Variasi biaya tunggu antrean saja (c_w L_q) sebagai komponen kunci Bab 9 [S2].</p>
+  <p><strong>Catatan:</strong> Membandingkan hasil optimasi bila biaya tunggu hanya dibebankan saat pelanggan mengantre ($L_q$), bukan saat sedang dilayani ($L$). [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan hasil optimasi bila biaya tunggu hanya dibebankan saat pelanggan mengantre ($L_q$), bukan saat sedang dilayani ($L$). [S2]</p>
   <h4>Poin bahasan</h4><p>Alasan ekonomi memisahkan waktu antre dari waktu layanan. Fungsi $TC_q(\mu) = c_s \mu + c_w L_q$. Selisih $TC(\mu) - TC_q(\mu) = c_w \rho$. Evaluasi numerik terhadap $\mu^*$.</p>
@@ -611,7 +611,7 @@
   </details>
   <details>
   <summary><h3>D. Perbandingan paket kapasitas diskret dan biaya tetap</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Perbandingan paket kapasitas diskret dan biaya tetap sebagai komponen kunci Bab 9 [S2].</p>
+  <p><strong>Catatan:</strong> Memilih alternatif terbaik dari beberapa paket mesin/kecepatan diskret yang memiliki biaya tetap per jam. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih alternatif terbaik dari beberapa paket mesin/kecepatan diskret yang memiliki biaya tetap per jam. [S2]</p>
   <h4>Poin bahasan</h4><p>Daftar alternatif $(\mu_i, C_i)$. Evaluasi $TC_i = C_i + c_w L(\lambda, \mu_i)$. Pengabaian paket yang melanggar $\mu_i \le \lambda$. Tabel keputusan ekonomi.</p>
@@ -624,7 +624,7 @@
   </details>
   <details>
   <summary><h3>E. Sensitivitas mu* terhadap estimasi biaya tunggu c_w</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Sensitivitas mu* terhadap estimasi biaya tunggu c_w sebagai komponen kunci Bab 9 [S2].</p>
+  <p><strong>Catatan:</strong> Menilai ketahanan keputusan $\mu^*$ ketika biaya tunggu $c_w$ sulit diukur secara eksak. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai ketahanan keputusan $\mu^*$ ketika biaya tunggu $c_w$ sulit diukur secara eksak. [S2]</p>
   <h4>Poin bahasan</h4><p>Elastisitas cadangan kapasitas $\Delta$ terhadap $c_w$ adalah $0,5$. Sifat datar kurva $TC(\mu)$ di sekitar optimum. Analisis titik impas $c_w$ antar-dua paket. Rekomendasi pelaporan rentang $c_w$.</p>
@@ -642,7 +642,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkuantifikasi efek hiperbolik (hockey-stick curve) saat utilisasi mendekati 1 beserta implikasinya terhadap manajemen antrean.</p>
   <details>
   <summary><h3>A. Turunan pertama L dan W terhadap lambda dan rho</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Turunan pertama L dan W terhadap lambda dan rho sebagai komponen kunci Bab 10 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menurunkan laju perubahan seketika dari $L$ dan $W$ terhadap perubahan kecil $\lambda$ atau $\rho$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan laju perubahan seketika dari $L$ dan $W$ terhadap perubahan kecil $\lambda$ atau $\rho$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Turunan $dL/d\rho = 1/(1 - \rho)^2$. Turunan $\partial W / \partial \lambda = 1/(\mu - \lambda)^2$. Rasio kenaikan di $\rho = 0,90$ vs. $\rho = 0,50$. Interpretasi geometris kemiringan kurva.</p>
@@ -655,7 +655,7 @@
   </details>
   <details>
   <summary><h3>B. Elastisitas beban L terhadap rho</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Elastisitas beban L terhadap rho sebagai komponen kunci Bab 10 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung persentase kenaikan jumlah antrean untuk setiap 1% kenaikan kedatangan. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung persentase kenaikan jumlah antrean untuk setiap 1% kenaikan kedatangan. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi elastisitas $E_{L,\rho} = (\rho / L)(dL/d\rho)$. Rumus ringkas $E_{L,\rho} = 1 / (1 - \rho)$. Nilai elastisitas pada $\rho = 0,50; 0,80; 0,90; 0,95$. Makna operasional elastisitas 20.</p>
@@ -668,7 +668,7 @@
   </details>
   <details>
   <summary><h3>C. Efek penurunan kapasitas (degradasi mu)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Efek penurunan kapasitas (degradasi mu) sebagai komponen kunci Bab 10 [S1].</p>
+  <p><strong>Catatan:</strong> Menganalisis dampak penurunan kecil kecepatan layanan $\mu$ (misalnya gangguan teknis atau kelelahan staf) terhadap antrean. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis dampak penurunan kecil kecepatan layanan $\mu$ (misalnya gangguan teknis atau kelelahan staf) terhadap antrean. [S1]</p>
   <h4>Poin bahasan</h4><p>Turunan $\partial W / \partial \mu = -1/(\mu - \lambda)^2$. Simetri dampak $+\Delta\lambda$ dan $-\Delta\mu$. Skenario degradasi 5% saat beban normal. Langkah mitigasi cepat pemulihan $\mu$.</p>
@@ -681,7 +681,7 @@
   </details>
   <details>
   <summary><h3>D. Batas validitas aproksimasi keadaan tunak saat rho -> 1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Batas validitas aproksimasi keadaan tunak saat rho -> 1 sebagai komponen kunci Bab 10 [S1].</p>
+  <p><strong>Catatan:</strong> Memperkirakan waktu relaksasi sistem agar pembaca memahami bahwa kondisi tunak hampir tidak pernah tercapai selama satu shift saat $\rho \ge 0,95$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkirakan waktu relaksasi sistem agar pembaca memahami bahwa kondisi tunak hampir tidak pernah tercapai selama satu shift saat $\rho \ge 0,95$. [S1]</p>
   <h4>Poin bahasan</h4><p>Konsep waktu relaksasi $\tau_r$. Proporsionalitas $\tau_r \propto 1 / (\sqrt{\mu} - \sqrt{\lambda})^2$. Perbandingan $\tau_r$ pada $\rho = 0,50$ vs. $\rho = 0,95$. Alasan beralih ke analisis transien atau simulasi.</p>
@@ -694,7 +694,7 @@
   </details>
   <details>
   <summary><h3>E. Rangkuman grafik kurva tongkat hoki (hockey-stick curve)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Rangkuman grafik kurva tongkat hoki (hockey-stick curve) sebagai komponen kunci Bab 10 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyusun panduan membaca grafik $L, W_q$, dan $t_{95}$ terhadap $\rho$ untuk presentasi manajerial. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun panduan membaca grafik $L, W_q$, dan $t_{95}$ terhadap $\rho$ untuk presentasi manajerial. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Tiga zona operasi: hijau ($\rho \lt 0,70$), kuning ($0,70 \le \rho \le 0,85$), merah ($\rho > 0,85$). Penanda titik operasi saat ini. Visualisasi ruang cadangan. Menghindari skala sumbu y yang memotong puncak.</p>
@@ -712,7 +712,7 @@
 <p><strong>Catatan:</strong> Bab ini mengulas lama waktu pelayan bekerja terus-menerus tanpa henti (periode sibuk) dan periode istirahatnya (periode menganggur) pada M/M/1.</p>
   <details>
   <summary><h3>A. Distribusi eksponensial periode menganggur I</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Distribusi eksponensial periode menganggur I sebagai komponen kunci Bab 11 [S1].</p>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa lama periode menganggur $I$ mengikuti distribusi eksponensial berparameter $\lambda$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa lama periode menganggur $I$ mengikuti distribusi eksponensial berparameter $\lambda$. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi periode menganggur $I$ sejak sistem menjadi kosong. Sifat tanpa memori kedatangan Poisson. Nilai ekspektasi $E[I] = 1/\lambda$. Simpangan baku $\sigma_I = 1/\lambda$.</p>
@@ -725,7 +725,7 @@
   </details>
   <details>
   <summary><h3>B. Ekspektasi periode sibuk E[B] dan panjang siklus E[C]</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Ekspektasi periode sibuk E[B] dan panjang siklus E[C] sebagai komponen kunci Bab 11 [S1].</p>
+  <p><strong>Catatan:</strong> Menurunkan ekspektasi periode sibuk $E[B]$ menggunakan argumen proporsi waktu sibuk $E[B]/(E[B]+E[I]) = \rho$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan ekspektasi periode sibuk $E[B]$ menggunakan argumen proporsi waktu sibuk $E[B]/(E[B]+E[I]) = \rho$. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi periode sibuk $B$ (dari $n: 0 \to 1$ sampai kembali ke $n = 0$). Persamaan pembaruan $E[B]/(E[B] + E[I]) = \rho$. Hasil $E[B] = 1/(\mu - \lambda)$. Panjang satu siklus penuh $E[C] = E[I] + E[B]$.</p>
@@ -738,10 +738,10 @@
   </details>
   <details>
   <summary><h3>C. Variansi dan ekor panjang periode sibuk B</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Variansi dan ekor panjang periode sibuk B sebagai komponen kunci Bab 11 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung $Var(B)$ untuk menunjukkan bahwa satu periode sibuk dapat membentang sangat lama saat $\rho$ tinggi. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $Var(B)$ untuk menunjukkan bahwa satu periode sibuk dapat membentang sangat lama saat $\rho$ tinggi. [S1]</p>
-  <h4>Poin bahasan</h4><p>Momen kedua $E[B^2] = 2 / [\mu^3 (1 - \rho)^3]$. Rumus variansi $Var(B)$. Simpangan baku $\sigma_B$ terhadap $E[B]$. Rasio $CV(B) = \sqrt{(1 + \rho)/(1 - \rho)}$.</p>
+  <h4>Poin bahasan</h4><p>Momen kedua $E[B^2] = 2 / [\mu^2 (1 - \rho)^3]$. Rumus variansi $Var(B)$. Simpangan baku $\sigma_B$ terhadap $E[B]$. Rasio $CV(B) = \sqrt{(1 + \rho)/(1 - \rho)}$.</p>
   <h4>Definisi &amp; notasi</h4><p>$Var(B) = \frac{1 + \rho}{\mu^2 (1 - \rho)^3}$, sehingga $CV(B) = \sqrt{\frac{1 + \rho}{1 - \rho}}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Perhatikan penyebut $(1 - \rho)^3$: variansi periode sibuk meledak jauh lebih cepat daripada $L$ maupun $W$!</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada $\lambda = 12$/jam, $\mu = 16$/jam ($\rho = 0,75$), $E[B] = 15$ menit, sedangkan $Var(B) = 1,75 / (256 \times 0,015625) = 1,75/4 = 0,4375\,\text{jam}^2$, sehingga $\sigma_B = 0,6614$ jam = 39,7 menit ($CV(B) = 2,65$). Latihan: Hitung $CV(B)$ saat $\rho = 0,90$.</p>
@@ -751,7 +751,7 @@
   </details>
   <details>
   <summary><h3>D. Jumlah pelanggan terlayani dalam satu periode sibuk E[M]</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Jumlah pelanggan terlayani dalam satu periode sibuk E[M] sebagai komponen kunci Bab 11 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung rata-rata berapa banyak pelanggan $M$ yang terlayani dalam satu periode sibuk tunggal. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rata-rata berapa banyak pelanggan $M$ yang terlayani dalam satu periode sibuk tunggal. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi $M$ (jumlah layanan beruntun hingga server kembali kosong). Bukti cepat $E[M] = E[B] \cdot \mu = 1/(1 - \rho)$. Variansi jumlah pelanggan $Var(M)$. Perbandingan $\rho = 0,50$ vs. $\rho = 0,90$.</p>
@@ -764,7 +764,7 @@
   </details>
   <details>
   <summary><h3>E. Frekuensi sistem kembali kosong per jam</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Frekuensi sistem kembali kosong per jam sebagai komponen kunci Bab 11 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung berapa kali dalam sejam sistem mulai dari kosong dan kembali menjadi kosong. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung berapa kali dalam sejam sistem mulai dari kosong dan kembali menjadi kosong. [S1]</p>
   <h4>Poin bahasan</h4><p>Definisi laju siklus $\nu_C = 1 / E[C]$. Rumus ringkas $\nu_C = \lambda(1 - \rho)$. Nilai maksimum $\nu_C$ tepat di $\rho = 0,50$. Interpretasi beban rendah vs. beban tinggi.</p>
@@ -777,7 +777,7 @@
   </details>
   <details>
   <summary><h3>F. Penerapan periode sibuk pada penjadwalan jeda operator</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penerapan periode sibuk pada penjadwalan jeda operator sebagai komponen kunci Bab 11 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menggunakan metrik $E[I]$, $E[B]$, dan $\sigma_B$ untuk mengevaluasi kelayakan jeda kerja alamiah bagi staf loket tunggal. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan metrik $E[I]$, $E[B]$, dan $\sigma_B$ untuk mengevaluasi kelayakan jeda kerja alamiah bagi staf loket tunggal. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perbandingan jeda alamiah $E[I]$ terhadap standar ergonomi. Risiko kelelahan akibat ekor $B$ panjang. Kebutuhan mekanisme pergantian shift sementara (relief). Keterkaitan dengan keputusan menambah server (Buku 31).</p>
@@ -795,7 +795,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan teorema Burke untuk proses keluaran M/M/1 dan aplikasinya pada sistem dua stasiun seri (tandem).</p>
   <details>
   <summary><h3>A. Teorema Burke: keluaran M/M/1 tetap Poisson berlaju lambda</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Teorema Burke: keluaran M/M/1 tetap Poisson berlaju lambda sebagai komponen kunci Bab 12 [S1].</p>
+  <p><strong>Catatan:</strong> Membuktikan secara intuitif mengapa selang antar-keberangkatan dari sistem $M/M/1$ tunak tetap berdistribusi eksponensial berlaju $\lambda$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan secara intuitif mengapa selang antar-keberangkatan dari sistem $M/M/1$ tunak tetap berdistribusi eksponensial berlaju $\lambda$. [S1]</p>
   <h4>Poin bahasan</h4><p>Pernyataan teorema Burke (1956). Kondisi batas: kedatangan Poisson, layanan eksponensial, tunak ($\rho \lt 1$). Mengapa laju keluaran adalah $\lambda$ (bukan $\mu$). Independensi proses keluaran masa lalu terhadap keadaan sistem saat ini.</p>
@@ -808,7 +808,7 @@
   </details>
   <details>
   <summary><h3>B. Dua stasiun M/M/1 seri (tandem) tanpa batas penyangga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Dua stasiun M/M/1 seri (tandem) tanpa batas penyangga sebagai komponen kunci Bab 12 [S1].</p>
+  <p><strong>Catatan:</strong> Menganalisis dua stasiun kerja $M/M/1$ berurutan menggunakan teorema Burke dan teorema Jackson sederhana. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis dua stasiun kerja $M/M/1$ berurutan menggunakan teorema Burke dan teorema Jackson sederhana. [S1]</p>
   <h4>Poin bahasan</h4><p>Independensi keadaan stasioner $(N_1, N_2)$. Peluang gabungan $P(n_1, n_2) = (1-\rho_1)\rho_1^{n_1} (1-\rho_2)\rho_2^{n_2}$. Jumlah pelanggan total $L_{\text{tot}} = L_1 + L_2$. Waktu total sistem $W_{\text{tot}} = W_1 + W_2$.</p>
@@ -821,7 +821,7 @@
   </details>
   <details>
   <summary><h3>C. Identifikasi bottleneck pada rangkaian M/M/1 seri</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Identifikasi bottleneck pada rangkaian M/M/1 seri sebagai komponen kunci Bab 12 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menentukan stasiun paling lambat (bottleneck) dan membandingkan dampak peningkatan kapasitas di bottleneck vs. non-bottleneck. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan stasiun paling lambat (bottleneck) dan membandingkan dampak peningkatan kapasitas di bottleneck vs. non-bottleneck. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi bottleneck: stasiun dengan $\mu_i$ terkecil ($\rho_i$ terbesar). Kontribusi dominan bottleneck terhadap $W_{\text{tot}}$. Dampak menambah $+\Delta\mu$ di bottleneck vs. stasiun cepat. Strategi penyeimbangan lini.</p>
@@ -834,7 +834,7 @@
   </details>
   <details>
   <summary><h3>D. Efek penggabungan vs. pemisahan tugas (seri vs. satu tahap)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Efek penggabungan vs. pemisahan tugas (seri vs. satu tahap) sebagai komponen kunci Bab 12 [S1].</p>
+  <p><strong>Catatan:</strong> Membandingkan satu stasiun terpadu $M/M/1$ dengan dua stasiun spesialis seri pada total waktu kerja rata-rata yang sama. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan satu stasiun terpadu $M/M/1$ dengan dua stasiun spesialis seri pada total waktu kerja rata-rata yang sama. [S1]</p>
   <h4>Poin bahasan</h4><p>Total waktu kerja $E[S_{\text{tot}}] = E[S_1] + E[S_2]$. Satu stasiun terpadu memiliki $\mu_{\text{gab}} = 1 / E[S_{\text{tot}}]$. Penghematan waktu tunggu dari penggabungan. Perbandingan dengan keuntungan spesialisasi kecepatan.</p>
@@ -847,7 +847,7 @@
   </details>
   <details>
   <summary><h3>E. Pemisahan aliran (probabilistic splitting) dan penggabungan Poisson</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Pemisahan aliran (probabilistic splitting) dan penggabungan Poisson sebagai komponen kunci Bab 12 [S1].</p>
+  <p><strong>Catatan:</strong> Menerapkan sifat penipisan (thinning) dan penjumlahan (superposition) proses Poisson pada jaringan $M/M/1$ bercabang. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan sifat penipisan (thinning) dan penjumlahan (superposition) proses Poisson pada jaringan $M/M/1$ bercabang. [S1]</p>
   <h4>Poin bahasan</h4><p>Penipisan aliran dengan peluang $p_i$. Laju cabang $\lambda_i = p_i \lambda$. Penjumlahan aliran independen $\lambda = \sum \lambda_i$. Kasus dua loket paralel terpisah vs. bercabang.</p>
@@ -865,7 +865,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas strategi penggabungan server paralel secara terbatas sebagai jembatan konseptual ke Buku 31 tanpa menurunkan rumus Erlang-C.</p>
   <details>
   <summary><h3>A. Konfigurasi c loket terpisah (c x M/M/1) vs. satu server cepat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Konfigurasi c loket terpisah (c x M/M/1) vs. satu server cepat sebagai komponen kunci Bab 13 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Membandingkan satu server berlaju $c\mu$ terhadap $c$ server terpisah masing-masing berlaju $\mu$ dan menerima $\lambda/c$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan satu server berlaju $c\mu$ terhadap $c$ server terpisah masing-masing berlaju $\mu$ dan menerima $\lambda/c$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Konfigurasi A: satu $M/M/1$ dengan $(\lambda, c\mu)$. Konfigurasi B: $c$ buah $M/M/1$ terpisah dengan $(\lambda/c, \mu)$. Rasio waktu tunggu $W_B / W_A = c$. Rasio jumlah pelanggan $L_B / L_A = c$.</p>
@@ -878,7 +878,7 @@
   </details>
   <details>
   <summary><h3>B. Dampak ketidakseimbangan beban antar-loket terpisah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Dampak ketidakseimbangan beban antar-loket terpisah sebagai komponen kunci Bab 13 [S1].</p>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana pembagian aliran yang tidak merata ($p_1 \ne p_2$) memperburuk waktu tunggu rata-rata secara tajam. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana pembagian aliran yang tidak merata ($p_1 \ne p_2$) memperburuk waktu tunggu rata-rata secara tajam. [S1]</p>
   <h4>Poin bahasan</h4><p>Perbandingan pembagian 50/50 vs. 60/40 vs. 70/30. Sifat konveks $W(\lambda)$. Ketidaksetaraan Jensen pada waktu tunggu. Implikasi manajemen arus pelanggan.</p>
@@ -891,7 +891,7 @@
   </details>
   <details>
   <summary><h3>C. Dampak keandalan: satu server cepat vs. dua server paralel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Dampak keandalan: satu server cepat vs. dua server paralel sebagai komponen kunci Bab 13 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menimbang keunggulan kecepatan satu server $c\mu$ terhadap risiko lumpuh total saat terjadi gangguan. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang keunggulan kecepatan satu server $c\mu$ terhadap risiko lumpuh total saat terjadi gangguan. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Konsep titik kegagalan tunggal (SPOF). Ketersediaan sistem saat salah satu unit rusak. Penerapan redundansi aktif. Kriteria risiko di fasilitas layanan kritis.</p>
@@ -904,7 +904,7 @@
   </details>
   <details>
   <summary><h3>D. Batas analisis Buku 30 dan transisi ke M/M/c (Buku 31)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Batas analisis Buku 30 dan transisi ke M/M/c (Buku 31) sebagai komponen kunci Bab 13 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyajikan panduan jelas kapan model $M/M/1$ dan $c \times M/M/1$ sudah memadai serta kapan wajib membuka Buku 31. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan panduan jelas kapan model $M/M/1$ dan $c \times M/M/1$ sudah memadai serta kapan wajib membuka Buku 31. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Indikator kebutuhan multi-pelayan bersama ($M/M/c$). Konsep pooling antrean satu baris ular. Mengapa $c \times M/M/1$ dapat menjadi batas atas kasar bagi $M/M/c$. Peta lanjutan ke Erlang-C.</p>
@@ -917,7 +917,7 @@
   </details>
   <details>
   <summary><h3>E. Studi mini: satu kasir ekspres vs. reguler (konsep pemisahan)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Studi mini: satu kasir ekspres vs. reguler (konsep pemisahan) sebagai komponen kunci Bab 13 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Mengevaluasi akibat memisahkan pelanggan bertransaksi cepat ke satu loket $M/M/1$ khusus. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi akibat memisahkan pelanggan bertransaksi cepat ke satu loket $M/M/1$ khusus. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Pengaruh variabilitas waktu layanan campuran. Pengurangan $C_s$ di masing-masing jalur. Risiko ketidakseimbangan saat aliran cepat/lambat bergeser. Evaluasi awal berbasis $M/M/1$.</p>
@@ -935,7 +935,7 @@
 <p><strong>Catatan:</strong> Bab ini memanfaatkan distribusi geometrik $P_n$ untuk menentukan ukuran ruang tunggu fisik, buffer memori, dan risiko penolakan pada sistem nyata.</p>
   <details>
   <summary><h3>A. Menentukan kapasitas kursi tunggu K_q untuk batas risiko overflow</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Menentukan kapasitas kursi tunggu K_q untuk batas risiko overflow sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menghitung jumlah kursi tunggu $K_q$ agar peluang ruang tunggu penuh $P(N > K_q + 1)$ tidak melampaui ambang $\alpha$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jumlah kursi tunggu $K_q$ agar peluang ruang tunggu penuh $P(N > K_q + 1)$ tidak melampaui ambang $\alpha$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Relasi $K = K_q + 1$ untuk satu pelayan. Rumus $P(N > K) = \rho^{K+1}$. Penyelesaian logaritmik untuk $K_q$. Evaluasi risiko $\alpha = 5\%$ dan $\alpha = 1\%$.</p>
@@ -948,7 +948,7 @@
   </details>
   <details>
   <summary><h3>B. Ukuran buffer paket data di router tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Ukuran buffer paket data di router tunggal sebagai komponen kunci Bab 14 [S1].</p>
+  <p><strong>Catatan:</strong> Menerapkan konsep overflow $M/M/1$ pada perancangan awal kapasitas antrean memori (buffer) perangkat jaringan. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan konsep overflow $M/M/1$ pada perancangan awal kapasitas antrean memori (buffer) perangkat jaringan. [S1]</p>
   <h4>Poin bahasan</h4><p>Konversi ukuran paket dan bandwidth ke laju paket/detik $\mu$. Target peluang packet loss $\alpha = 10^{-3}$ atau $10^{-6}$. Pertumbuhan logaritmik buffer terhadap $\alpha$. Kepekaan buffer terhadap $\rho$.</p>
@@ -961,7 +961,7 @@
   </details>
   <details>
   <summary><h3>C. Perbandingan biaya ruang tunggu vs. kapasitas layanan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Perbandingan biaya ruang tunggu vs. kapasitas layanan sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Mengevaluasi pilihan antara memperbesar ruang tunggu $K_q$ dan mempercepat server $\mu$ untuk menurunkan keluhan. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pilihan antara memperbesar ruang tunggu $K_q$ dan mempercepat server $\mu$ untuk menurunkan keluhan. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Menambah kursi tidak menurunkan waktu tunggu $W_q$. Dampak mempercepat $\mu$ terhadap $K_q$ yang dibutuhkan. Keterbatasan lahan fisik. Analisis perbandingan numerik.</p>
@@ -974,7 +974,7 @@
   </details>
   <details>
   <summary><h3>D. Beda overflow M/M/1 vs. blocking M/M/1/K</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Beda overflow M/M/1 vs. blocking M/M/1/K sebagai komponen kunci Bab 14 [S1].</p>
+  <p><strong>Catatan:</strong> Memahami secara konseptual perbedaan antara peluang ekor $P(N > K)$ pada $M/M/1$ dan peluang blokir eksak $P_K$ pada $M/M/1/K$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami secara konseptual perbedaan antara peluang ekor $P(N > K)$ pada $M/M/1$ dan peluang blokir eksak $P_K$ pada $M/M/1/K$. [S1]</p>
   <h4>Poin bahasan</h4><p>Pada $M/M/1$, pelanggan ke-$(K+1)$ tetap masuk dan dilayani. Pada $M/M/1/K$, pelanggan ke-$(K+1)$ ditolak sehingga beban efektif turun. Pertidaksamaan $P_K(M/M/1/K) \le P(N \ge K)(M/M/1)$. Penggunaan $P(N > K)$ sebagai batas atas konservatif.</p>
@@ -987,7 +987,7 @@
   </details>
   <details>
   <summary><h3>E. Rasio panjang fisik ruang tunggu dan keamanan jalur evakuasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Rasio panjang fisik ruang tunggu dan keamanan jalur evakuasi sebagai komponen kunci Bab 14 [S2].</p>
+  <p><strong>Catatan:</strong> Mengonversi jumlah kursi/orang $K_q$ menjadi luas lantai atau panjang antrean meter dengan mempertimbangkan standar aksesibilitas. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi jumlah kursi/orang $K_q$ menjadi luas lantai atau panjang antrean meter dengan mempertimbangkan standar aksesibilitas. [S2]</p>
   <h4>Poin bahasan</h4><p>Luas per orang duduk vs. berdiri. Ruang sirkulasi dan jalur akses. Kasus kendaraan (meter per mobil/truk). Pemeriksaan batas fisik lokasi.</p>
@@ -1000,7 +1000,7 @@
   </details>
   <details>
   <summary><h3>F. Audit cepat risiko overflow pada dokumen operasional</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Audit cepat risiko overflow pada dokumen operasional sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyusun checklist empat langkah untuk memverifikasi kelayakan ukuran ruang tunggu dari laporan antrean. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun checklist empat langkah untuk memverifikasi kelayakan ukuran ruang tunggu dari laporan antrean. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Verifikasi satuan dan parameter $\rho$. Verifikasi target risiko $\alpha$ tertulis eksplisit. Periksa perbedaan $K$ total vs. $K_q$ kursi. Periksa apakah sistem menolak atau meluap ke koridor.</p>
@@ -1018,7 +1018,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan prosedur menaksir $\lambda$, $\mu$, dan $\rho$ dari data lapangan serta memverifikasi apakah asumsi M/M/1 benar-benar terpenuhi.</p>
   <details>
   <summary><h3>A. Penaksir maksimum likelihood (MLE) untuk lambda dan mu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penaksir maksimum likelihood (MLE) untuk lambda dan mu sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menghitung taksiran terbaik $\hat{\lambda}$ dan $\hat{\mu}$ beserta selang kepercayaannya dari data selang antar-kedatangan dan waktu layanan. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung taksiran terbaik $\hat{\lambda}$ dan $\hat{\mu}$ beserta selang kepercayaannya dari data selang antar-kedatangan dan waktu layanan. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>MLE $\hat{\lambda} = 1 / \bar{T}_a$ (total kedatangan / waktu pengamatan). MLE $\hat{\mu} = 1 / \bar{S}$ (total layanan / waktu sibuk server). Pentingnya memisahkan waktu sibuk dari total waktu pengamatan untuk $\hat{\mu}$. Selang kepercayaan 95% berbasis distribusi chi-kuadrat.</p>
@@ -1031,7 +1031,7 @@
   </details>
   <details>
   <summary><h3>B. Ketidakpastian estimasi rho-topi dan propagasinya ke L dan W</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Ketidakpastian estimasi rho-topi dan propagasinya ke L dan W sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana selang kepercayaan kecil pada $\hat{\rho}$ dapat menghasilkan rentang sangat lebar pada $L$ dan $W$. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana selang kepercayaan kecil pada $\hat{\rho}$ dapat menghasilkan rentang sangat lebar pada $L$ dan $W$. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Selang kepercayaan untuk $\rho$ menggunakan distribusi F. Propagasi $\rho_{\text{bawah}}$ dan $\rho_{\text{atas}}$ ke $L$ dan $W$. Asimetri rentang kepercayaan $L$ (ekor atas jauh lebih panjang). Kebutuhan sampel besar saat $\rho > 0,80$.</p>
@@ -1044,7 +1044,7 @@
   </details>
   <details>
   <summary><h3>C. Pemeriksaan cepat eksponensial melalui koefisien variasi C_s</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Pemeriksaan cepat eksponensial melalui koefisien variasi C_s sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Memakai koefisien variasi sampel $C_a$ dan $C_s$ sebagai saringan cepat kelayakan asumsi Poisson dan eksponensial. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memakai koefisien variasi sampel $C_a$ dan $C_s$ sebagai saringan cepat kelayakan asumsi Poisson dan eksponensial. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Nilai teoritis eksponensial $C_v = 1,00$. Rentang toleransi praktis $0,85 \le C_v \le 1,15$. Makna $C_s \ll 1$ (lebih teratur, dekat $M/D/1$). Makna $C_s \gg 1$ (sangat bervariasi, campur aduk/hyperexponential).</p>
@@ -1057,7 +1057,7 @@
   </details>
   <details>
   <summary><h3>D. Validasi silang empiris: membandingkan L_obs dan W_obs dengan teori</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Validasi silang empiris: membandingkan L_obs dan W_obs dengan teori sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menilai kesesuaian model $M/M/1$ dengan membandingkan $L_{\text{obs}}, W_{\text{obs}}$, dan $P_{0,\text{obs}}$ terhadap prediksi teoritis. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai kesesuaian model $M/M/1$ dengan membandingkan $L_{\text{obs}}, W_{\text{obs}}$, dan $P_{0,\text{obs}}$ terhadap prediksi teoritis. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Checklist 4 pembanding: $P_0, L, W_q, W$. Ambang deviasi wajar pada pengamatan panjang. Pola gejala pelanggaran (misalnya $W_{\text{obs}} \ll W_{\text{teori}}$). Diagnosis penyebab deviasi.</p>
@@ -1070,7 +1070,7 @@
   </details>
   <details>
   <summary><h3>E. Protokol pelaporan galat dan keputusan fallback</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Protokol pelaporan galat dan keputusan fallback sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menentukan tindakan saat asumsi $M/M/1$ gagal lulus uji validitas data. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan tindakan saat asumsi $M/M/1$ gagal lulus uji validitas data. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Opsi 1: Gunakan koreksi Pollaczek-Khinchine ($M/G/1$) untuk rata-rata $W_q$. Opsi 2: Pindah ke $M/M/c$ (Buku 31) bila ada bantuan paralel. Opsi 3: Pindah ke $M/M/1/K$ (Buku 32) bila ruang penuh menolak pelanggan. Opsi 4: Bangun simulasi peristiwa diskret (Buku 33).</p>
@@ -1088,7 +1088,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas secara terukur bagaimana M/M/1 berperilaku saat mulai dari kosong atau ketika beban sementara melebihi kapasitas ($\rho > 1$).</p>
   <details>
   <summary><h3>A. Pendekatan fluida untuk jam sibuk dengan rho > 1 sementara</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Pendekatan fluida untuk jam sibuk dengan rho > 1 sementara sebagai komponen kunci Bab 16 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Memperkirakan pertumbuhan panjang antrean selama periode puncak berdurasi $T$ ketika $\lambda_{\text{puncak}} > \mu$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkirakan pertumbuhan panjang antrean selama periode puncak berdurasi $T$ ketika $\lambda_{\text{puncak}} > \mu$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Asumsi akumulasi linier bersih $(\lambda - \mu)$. Pertumbuhan antrean $Q(t) \approx (\lambda - \mu)t$. Puncak antrean di akhir periode sibuk $Q_{\max}$. Waktu pembersihan antrean setelah laju turun kembali ke $\lambda_{\text{normal}} \lt \mu$.</p>
@@ -1101,7 +1101,7 @@
   </details>
   <details>
   <summary><h3>B. Fase pemanasan (warm-up) dari sistem kosong N(0) = 0</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Fase pemanasan (warm-up) dari sistem kosong N(0) = 0 sebagai komponen kunci Bab 16 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Memahami bagaimana rata-rata $E[N(t)]$ dan $P_0(t)$ bergerak dari kondisi awal kosong menuju nilai stasioner. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bagaimana rata-rata $E[N(t)]$ dan $P_0(t)$ bergerak dari kondisi awal kosong menuju nilai stasioner. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Nilai awal $E[N(0)] = 0$ dan $P_0(0) = 1$. Konvergensi monoton menuju $L$ dan $1 - \rho$. Peran waktu relaksasi $\tau_r$ dari Bab 10D. Implikasi pada jam buka pagi toko/klinik.</p>
@@ -1114,7 +1114,7 @@
   </details>
   <details>
   <summary><h3>C. Pendekatan stasioner per potongan waktu (piecewise stationary)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Pendekatan stasioner per potongan waktu (piecewise stationary) sebagai komponen kunci Bab 16 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Membagi hari kerja menjadi blok-blok jam dengan laju $\lambda_j$ konstan dan menganalisis syarat kelayakan penerapan $M/M/1$ di tiap blok. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membagi hari kerja menjadi blok-blok jam dengan laju $\lambda_j$ konstan dan menganalisis syarat kelayakan penerapan $M/M/1$ di tiap blok. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Segmentasi jam sepi, sedang, puncak. Syarat $\tau_{r,j} \ll T_{\text{blok}}$. Tanda kegagalan bila satu blok meluap ke blok berikutnya. Pemetaan visual profil harian.</p>
@@ -1127,7 +1127,7 @@
   </details>
   <details>
   <summary><h3>D. Konsekuensi jika menggunakan satu rata-rata harian lambda</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Konsekuensi jika menggunakan satu rata-rata harian lambda sebagai komponen kunci Bab 16 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Mengkuantifikasi galat besar akibat menggabungkan jam sepi dan jam sibuk menjadi satu angka rata-rata harian. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengkuantifikasi galat besar akibat menggabungkan jam sepi dan jam sibuk menjadi satu angka rata-rata harian. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Paradoks rata-rata harian yang tampak aman ($\bar{\rho} = 0,65$). Perbandingan rata-rata tertimbang $W_{\text{blok}}$ terhadap $W(\bar{\lambda})$. Bukti dari sifat konveks $W(\lambda)$. Langkah perbaikan pelaporan KPI.</p>
@@ -1140,7 +1140,7 @@
   </details>
   <details>
   <summary><h3>E. Perhitungan waktu penyelesaian backlog dari antrean awal n_0</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Perhitungan waktu penyelesaian backlog dari antrean awal n_0 sebagai komponen kunci Bab 16 [S1].</p>
+  <p><strong>Catatan:</strong> Menaksir waktu rata-rata untuk mengosongkan antrean awal $n_0$ pelanggan ketika server berjalan normal dengan $\lambda \lt \mu$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menaksir waktu rata-rata untuk mengosongkan antrean awal $n_0$ pelanggan ketika server berjalan normal dengan $\lambda \lt \mu$. [S1]</p>
   <h4>Poin bahasan</h4><p>Relasi linier terhadap jumlah awal $n_0$. Bukti melalui penjumlahan $n_0$ periode sibuk independen. Rumus $E[T_{\text{kosong}} \mid N(0) = n_0] = n_0 / (\mu - \lambda)$. Perbandingan dengan waktu fluida.</p>
@@ -1153,7 +1153,7 @@
   </details>
   <details>
   <summary><h3>F. Tanda kapan wajib beralih ke simulasi peristiwa diskret</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Tanda kapan wajib beralih ke simulasi peristiwa diskret sebagai komponen kunci Bab 16 [S3].</p>
+  <p><strong>Catatan:</strong> Menyusun kriteria objektif untuk menghentikan analisis analitik $M/M/1$ dan menyerahkan masalah ke simulasi (Buku 33). [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun kriteria objektif untuk menghentikan analisis analitik $M/M/1$ dan menyerahkan masalah ke simulasi (Buku 33). [S3]</p>
   <h4>Poin bahasan</h4><p>Lima pemicu simulasi: $\lambda(t)$ berubah drastis, $C_s$ tinggi/non-eksponensial, perilaku balking/reneging dominan, jaringan bercabang rumit, dan target transien penuh. Biaya vs. ketelitian simulasi. Penggunaan $M/M/1$ sebagai pemvalidasi awal model simulasi. Dokumentasi transisi.</p>
@@ -1171,7 +1171,7 @@
 <p><strong>Catatan:</strong> Bab ini memandu satu studi kasus lengkap di bidang komputasi (single-threaded worker/server) dari parameterisasi hingga keputusan upgrade kapasitas.</p>
   <details>
   <summary><h3>A. Profil beban dan konversi satuan permintaan/detik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Profil beban dan konversi satuan permintaan/detik sebagai komponen kunci Bab 17 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Menerjemahkan metrik teknis trafik API menjadi parameter $\lambda$ dan $\mu$ yang konsisten. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan metrik teknis trafik API menjadi parameter $\lambda$ dan $\mu$ yang konsisten. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Laju permintaan masuk (RPS). Ukuran waktu eksekusi rata-rata (ms). Pengecekan koefisien variasi $C_s$ dari log. Pengecekan $\rho$ beban normal dan beban puncak.</p>
@@ -1184,7 +1184,7 @@
   </details>
   <details>
   <summary><h3>B. Evaluasi metrik tunak: L, W, dan persentil P95/P99 latensi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Evaluasi metrik tunak: L, W, dan persentil P95/P99 latensi sebagai komponen kunci Bab 17 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung rata-rata latensi dan ekor latensi ($t_{95}, t_{99}$) untuk dibandingkan dengan SLA. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rata-rata latensi dan ekor latensi ($t_{95}, t_{99}$) untuk dibandingkan dengan SLA. [S1]</p>
   <h4>Poin bahasan</h4><p>Perhitungan $L$ dan $L_q$. Latensi rata-rata $W$ dalam ms. Latensi ekor $t_{95}(W)$ dan $t_{99}(W)$. Analisis selisih antara rata-rata dan P99.</p>
@@ -1197,7 +1197,7 @@
   </details>
   <details>
   <summary><h3>C. Penentuan kapasitas mu* agar P99 latensi <= 200 ms</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Penentuan kapasitas mu* agar P99 latensi <= 200 ms sebagai komponen kunci Bab 17 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menggunakan inversi rumus SLA untuk menentukan kapasitas pemrosesan minimum $\mu^*$ atau batas rate-limit $\lambda^*$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan inversi rumus SLA untuk menentukan kapasitas pemrosesan minimum $\mu^*$ atau batas rate-limit $\lambda^*$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Inversi $t_{99}(W) \le 0,200$ detik. Perhitungan $\mu^*$ minimum. Alternatif rate-limiting $\lambda^*$ bila hardware tetap. Perhitungan headroom yang dihasilkan.</p>
@@ -1210,7 +1210,7 @@
   </details>
   <details>
   <summary><h3>D. Evaluasi risiko timeout dan panjang buffer antrean</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Evaluasi risiko timeout dan panjang buffer antrean sebagai komponen kunci Bab 17 [S1].</p>
+  <p><strong>Catatan:</strong> Menghitung kapasitas buffer permintaan agar peluang penolakan karena antrean penuh berada di bawah $0,1\%$. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung kapasitas buffer permintaan agar peluang penolakan karena antrean penuh berada di bawah $0,1\%$. [S1]</p>
   <h4>Poin bahasan</h4><p>Rumus overflow $K = \lceil \ln(0,001)/\ln(\rho) \rceil - 1$. Perbandingan $\rho = 0,80$ vs. $\rho = 0,625$. Estimasi konsumsi memori per permintaan. Pencegahan kegagalan memori habis.</p>
@@ -1223,7 +1223,7 @@
   </details>
   <details>
   <summary><h3>E. Ringkasan keputusan teknis dan batas model</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Ringkasan keputusan teknis dan batas model sebagai komponen kunci Bab 17 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Merangkum rekomendasi kapasitas API beserta batasan yang harus diaudit ulang saat traffic berubah. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum rekomendasi kapasitas API beserta batasan yang harus diaudit ulang saat traffic berubah. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Perbandingan kondisi awal vs. setelah optimasi. Rekomendasi pemantauan $C_s$ dan $\rho$ harian. Syarat beralih ke load balancer multi-node ($M/M/c$). Daftar asumsi kunci.</p>
@@ -1241,7 +1241,7 @@
 <p><strong>Catatan:</strong> Bab ini memandu satu studi kasus lengkap sektor jasa (loket verifikasi berkas tunggal) dengan fokus pada biaya, periode sibuk, dan keluhan pelanggan.</p>
   <details>
   <summary><h3>A. Pemetaan data empiris shift pagi dan siang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Pemetaan data empiris shift pagi dan siang sebagai komponen kunci Bab 18 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Memisahkan data kedatangan dan waktu layanan menjadi blok homogen serta memeriksa kelayakan $M/M/1$. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan data kedatangan dan waktu layanan menjadi blok homogen serta memeriksa kelayakan $M/M/1$. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Data $\lambda$ dan $T_{\text{sibuk}}$ per blok shift. Perhitungan $\hat{\lambda}, \hat{\mu}, \hat{\rho}$. Cek $\hat{C}_s$ dari sampel waktu layanan. Identifikasi blok aman vs. rawan.</p>
@@ -1254,7 +1254,7 @@
   </details>
   <details>
   <summary><h3>B. Evaluasi antrean, waktu tunggu, dan ruang tunggu kursi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Evaluasi antrean, waktu tunggu, dan ruang tunggu kursi sebagai komponen kunci Bab 18 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menghitung panjang antrean, waktu tunggu $W_q$, persentil $t_{90}$, dan kebutuhan kursi pada blok pagi dan siang. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung panjang antrean, waktu tunggu $W_q$, persentil $t_{90}$, dan kebutuhan kursi pada blok pagi dan siang. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perhitungan $L_q, W_q, t_{90}(W_q)$. Kebutuhan kursi tunggu pada risiko overflow 5%. Perbandingan dengan kursi tersedia (misalnya 8 kursi). Diagnosis keluhan pelanggan.</p>
@@ -1267,7 +1267,7 @@
   </details>
   <details>
   <summary><h3>C. Analisis periode sibuk dan kebutuhan jeda staf</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Analisis periode sibuk dan kebutuhan jeda staf sebagai komponen kunci Bab 18 [S1].</p>
+  <p><strong>Catatan:</strong> Mengevaluasi lama gelombang kerja tak terputus ($E[B]$ dan $\sigma_B$) untuk operator tunggal pada blok pagi dan siang. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi lama gelombang kerja tak terputus ($E[B]$ dan $\sigma_B$) untuk operator tunggal pada blok pagi dan siang. [S1]</p>
   <h4>Poin bahasan</h4><p>Perhitungan $E[I], E[B], \sigma_B$. Perbandingan beban psikologis operator. Rekomendasi sistem pergantian sementara (relief). Keterkaitan dengan keakuratan verifikasi berkas.</p>
@@ -1280,7 +1280,7 @@
   </details>
   <details>
   <summary><h3>D. Optimasi biaya: percepatan proses vs. buka loket ke-2</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Optimasi biaya: percepatan proses vs. buka loket ke-2 sebagai komponen kunci Bab 18 [S2].</p>
+  <p><strong>Catatan:</strong> Membandingkan biaya mengotomasi/mempercepat loket tunggal ($\mu = 20$/jam) terhadap biaya membuka satu loket tambahan. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan biaya mengotomasi/mempercepat loket tunggal ($\mu = 20$/jam) terhadap biaya membuka satu loket tambahan. [S2]</p>
   <h4>Poin bahasan</h4><p>Paket A: status quo ($\mu = 16$). Paket B: otomasi pemindai/formulir ($\mu = 20$, biaya ekstra Rp60.000/jam). Biaya tunggu warga $c_w = \text{Rp}25.000$/jam. Titik impas biaya tunggu $c_w^*$.</p>
@@ -1293,7 +1293,7 @@
   </details>
   <details>
   <summary><h3>E. Dokumen ringkasan audit dan daftar periksa perbaikan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Dokumen ringkasan audit dan daftar periksa perbaikan sebagai komponen kunci Bab 18 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyusun struktur memo rekomendasi satu halaman berisi diagnosis, angka kunci, opsi solusi, dan jadwal pemantauan pasca-implementasi. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun struktur memo rekomendasi satu halaman berisi diagnosis, angka kunci, opsi solusi, dan jadwal pemantauan pasca-implementasi. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Executive summary 3 angka utama. Tabel perbandingan sebelum/sesudah. Rencana pengukuran ulang 30 hari. Ambang pemicu evaluasi ke Buku 31.</p>
@@ -1311,7 +1311,7 @@
 <p><strong>Catatan:</strong> Bab penutup merangkum seluruh rumus kunci M/M/1 dalam satu tabel referensi terverifikasi, panduan audit kesalahan umum, dan daftar periksa kesiapan produksi.</p>
   <details>
   <summary><h3>A. Tabel master rumus kinerja dan syarat domain M/M/1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Tabel master rumus kinerja dan syarat domain M/M/1 sebagai komponen kunci Bab 19 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Mengumpulkan seluruh rumus utama Buku 30 dalam satu tabel referensi cepat yang bebas dari ambiguitas notasi. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengumpulkan seluruh rumus utama Buku 30 dalam satu tabel referensi cepat yang bebas dari ambiguitas notasi. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Syarat $\rho = \lambda/\mu \lt 1$. Metrik jumlah: $P_0, P_n, L, L_q, Var(N)$. Metrik waktu: $W, W_q, F_W(t), F_{W_q}(t), t_p$. Metrik siklus: $E[I], E[B], Var(B), E[M]$.</p>
@@ -1324,7 +1324,7 @@
   </details>
   <details>
   <summary><h3>B. Daftar kesalahan perhitungan paling sering pada M/M/1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Daftar kesalahan perhitungan paling sering pada M/M/1 sebagai komponen kunci Bab 19 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menyusun checklist sepuluh kesalahan umum yang paling sering muncul pada tugas dan proyek pemodelan $M/M/1$. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun checklist sepuluh kesalahan umum yang paling sering muncul pada tugas dan proyek pemodelan $M/M/1$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Salah satuan $\lambda$ vs. $\mu$. Memakai rumus tunak saat $\rho \ge 1$. Tertukar $L$ vs. $L_q$ dan $W$ vs. $W_q$. Lupa faktor $\rho$ pada $P(W_q > t)$ dan salah menaksir $\hat{\mu}$ pakai $T_{\text{obs}}$.</p>
@@ -1337,7 +1337,7 @@
   </details>
   <details>
   <summary><h3>C. Pengantar singkat implementasi kalkulator M/M/1 di spreadsheet</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Pengantar singkat implementasi kalkulator M/M/1 di spreadsheet sebagai komponen kunci Bab 19 [S2] [S3].</p>
+  <p><strong>Catatan:</strong> Memetakan arsitektur lembar kerja sederhana untuk menghitung otomatis semua metrik, grafik kurva, dan uji sensitivitas $M/M/1$. [S2] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan arsitektur lembar kerja sederhana untuk menghitung otomatis semua metrik, grafik kurva, dan uji sensitivitas $M/M/1$. [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Sel input: $\lambda, \mu, t_{\text{SLA}}, p, \alpha, c_s, c_w$. Validasi otomatis peringatan jika $\lambda \ge \mu$. Blok keluaran metrik utama dan persentil. Blok tabel sensitivitas $\rho = 0,1..0,95$.</p>
@@ -1350,7 +1350,7 @@
   </details>
   <details>
   <summary><h3>D. Peta prasyarat dari Buku 30 menuju Buku 31 (M/M/c)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Peta prasyarat dari Buku 30 menuju Buku 31 (M/M/c) sebagai komponen kunci Bab 19 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Menjelaskan konsep dari Buku 30 yang langsung dipakai ulang dan bagian mana yang berubah saat masuk ke model multi-pelayan $M/M/c$ (Buku 31). [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsep dari Buku 30 yang langsung dipakai ulang dan bagian mana yang berubah saat masuk ke model multi-pelayan $M/M/c$ (Buku 31). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Yang tetap: $\lambda, \mu$, proses kelahiran-kematian, Hukum Little, PASTA. Yang berubah: laju kematian $\mu_n = \min(n, c)\mu$, syarat stabilitas $\rho = \lambda/(c\mu) \lt 1$. Munculnya $P_0$ deret terpotong dan rumus Erlang-C. Pentingnya analisis pooling.</p>
@@ -1363,7 +1363,7 @@
   </details>
   <details>
   <summary><h3>E. Peta batas terhadap Buku 32 (kapasitas terbatas) dan Buku 33-34 (simulasi)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Peta batas terhadap Buku 32 (kapasitas terbatas) dan Buku 33-34 (simulasi) sebagai komponen kunci Bab 19 [S1] [S2] [S3].</p>
+  <p><strong>Catatan:</strong> Menegaskan batas cakupan akhir agar pembaca tahu persis buku mana yang harus dibuka untuk kasus di luar asumsi $M/M/1$. [S1] [S2] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan batas cakupan akhir agar pembaca tahu persis buku mana yang harus dibuka untuk kasus di luar asumsi $M/M/1$. [S1] [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Buku 32: $M/M/1/K$, $M/M/c/K$, dan populasi terbatas. Buku 33: simulasi peristiwa diskret untuk sistem kompleks. Buku 34: simulasi Monte Carlo. Buku 35-36: inventori dan pemeliharaan.</p>
@@ -1376,7 +1376,7 @@
   </details>
   <details>
   <summary><h3>F. Daftar periksa penutup kesiapan produksi Blueprint Buku 30</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada Daftar periksa penutup kesiapan produksi Blueprint Buku 30 sebagai komponen kunci Bab 19 [S1] [S2] [S3].</p>
+  <p><strong>Catatan:</strong> Memverifikasi kelengkapan struktur 19 bab, 99 subbab, keakuratan seluruh perhitungan contoh, keterlacakan referensi <code>[S1]</code>-<code>[S3]</code>, dan kesiapan menuju penulisan naskah. [S1] [S2] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi kelengkapan struktur 19 bab, 99 subbab, keakuratan seluruh perhitungan contoh, keterlacakan referensi <code>[S1]</code>-<code>[S3]</code>, dan kesiapan menuju penulisan naskah. [S1] [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Verifikasi struktur 19 bab dan 5-6 subbab per bab. Verifikasi 8 label Brief berurutan lengkap. Verifikasi konsistensi notasi ($\lambda, \mu, \rho, L, L_q, W, W_q$). Verifikasi keterlacakan referensi <code>[S1]</code>-<code>[S3]</code>.</p>
