@@ -1961,7 +1961,7 @@
   <p>Alur ketat: Diagnosis -> Revisi pada data latih -> Kunci parameter -> Uji ulang pada data uji -> Catat di tabel Bab 9.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah parameter M2 dikunci (a = 6, b = 1,5, c = 0,009), baru seluruh 4 rute uji dievaluasi ulang untuk memperoleh skor objektif. Latihan: Dengan empat rute latih, estimasikan parameter M2 lalu kunci nilainya sebelum menghitung skor pada empat rute uji.</p>
+  <p>Setelah parameter M2 dikunci (a = 6, b = 1,5, c = 0,009), baru seluruh 4 rute uji dievaluasi ulang untuk memperoleh skor objektif. Latihan: Dengan lima titik latih (5-25 km), estimasikan parameter M2 lalu kunci nilainya sebelum menghitung skor pada empat rute uji.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan tidak mencakup pemilihan pembagian data atau perbandingan strategi validasi silang.</p>
@@ -2728,7 +2728,7 @@
   <details>
   <summary><h3>C. Menemukan kelemahan M1 di rute panjang</h3></summary>
 
-  <p><strong>Catatan:</strong> Residu rute 35 km sebesar minus 8,00 menit dan MAPE 5,0% menandai bias M1.</p>
+  <p><strong>Catatan:</strong> Residu rute 35 km sebesar minus 8,00 menit (11,43%) dan MAPE uji 6,70% melampaui ambang 5,0%.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2750,7 +2750,7 @@
   <p>M1 data uji: Bias = -3,68 mnt, MAE = 3,68 mnt, RMSE = 4,61 mnt, MAPE = 6,70%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelanggaran ambang MAPE 5,0% dan galat -8,00 mnt pada rute 35 km cukup kuat untuk menolak pemakaian M1 pada rute panjang tanpa perbaikan. Latihan: Pada rute 35 km, M1 menghasilkan MAPE 5,0% dan residu minus 8,00 menit; tentukan apakah model layak dipakai.</p>
+  <p>Pelanggaran ambang MAPE 5,0% dan galat -8,00 mnt pada rute 35 km cukup kuat untuk menolak pemakaian M1 pada rute panjang tanpa perbaikan. Latihan: Pada data uji, M1 mencatat MAPE 6,70% dan galat relatif titik 35 km sebesar 11,43% (minus 8,00 menit); bandingkan terhadap ambang 5,0%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis ini menilai bukti galat rute panjang, bukan penyebab kemacetan atau rancangan koreksi M2.</p>
