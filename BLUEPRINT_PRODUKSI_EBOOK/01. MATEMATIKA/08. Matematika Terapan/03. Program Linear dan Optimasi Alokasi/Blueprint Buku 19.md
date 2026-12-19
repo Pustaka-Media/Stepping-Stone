@@ -453,7 +453,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ulangi sampai mencapai sudut kanan bawah (m, n): tentukan min(sisa baris, sisa kolom) &rarr; catat di sel &rarr; kurangi margin baris dan kolom &rarr; bergerak ke kanan atau bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Metode ini sama sekali tidak melihat angka biaya c<sub>ij</sub>. Oleh karena itu, pengerjaannya sangat cepat tetapi jarang menghasilkan biaya yang langsung murah.</p>
+  <p>Contoh mini pada tabel 2&times;2 dengan pasokan a = (30, 20) dan permintaan b = (25, 25): mulai dari (1,1), isi x<sub>11</sub> = min(30,25) = 25 (kolom 1 habis, sisa baris 1 = 5); geser kanan ke (1,2), isi x<sub>12</sub> = min(5,25) = 5 (baris 1 habis, sisa kolom 2 = 20); turun ke (2,2), isi x<sub>22</sub> = 20. Metode ini sama sekali tidak melihat angka biaya c<sub>ij</sub>. Latihan singkat: tentukan alokasi NW untuk a = (35, 15) dan b = (20, 30).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggabungkan heuristik biaya terkecil pada bab ini; biaya terkecil dipelajari di Bab 5.</p>
   <h4>Keterkaitan</h4>
@@ -1213,7 +1213,7 @@
     <li>Cek final: u=[0,2,&minus;1], v=[12,7,11,11,&minus;2]. Semua &Delta;<sub>ij</sub> &ge; 0 (&Delta;<sub>23</sub> = 0 menandakan ada alternatif optimal).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penghematan total perbaikan Model B1 = 1.095 &minus; 1.035 &minus; 10 = 70 ribu (6,4% lebih hemat dari hasil VAM).</p>
+  <p>Penghematan total perbaikan Model B1 = 1.095 &minus; 1.025 = 70 ribu (gabungan penghematan 60 ribu di Iterasi 0 dan 10 ribu di Iterasi 1, atau 6,4% lebih hemat dari hasil VAM).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan setiap iterasi memenuhi rumus Z<sub>baru</sub> = Z<sub>lama</sub> + &theta; &middot; &Delta;<sub>masuk</sub> sebagai rem pengaman hitung manual.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2202,7 +2202,7 @@
   <p>Setelah mempelajari subbab ini, pembaca mampu memverifikasi apakah pilihan gudang terbaik berubah ketika biaya simpan lokal ditambahkan (Taha, 2007, Bab 5).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jika biaya simpan di P2 tiba-tiba jauh lebih mahal dari P1 (misal selisih &gt; 3,5 ribu/ton), lokasi sisa stok bisa bergeser.</li>
+    <li>Jika biaya simpan di P2 tiba-tiba jauh lebih mahal dari P1 (misal selisih &gt; 2 ribu/ton), lokasi sisa stok bisa bergeser.</li>
     <li>Uji sederhana: masukkan h<sub>i</sub> pada kolom dummy G5 dan jalankan ulang uji MODI.</li>
     <li>Periksa pula apakah kapasitas gudang lokal sanggup menampung 20 ton sisa.</li>
     <li>Catat total biaya gabungan (biaya angkut + biaya simpan).</li>
