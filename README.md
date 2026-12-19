@@ -167,15 +167,15 @@ flowchart TD
 ```mermaid
 flowchart LR
     OP(["👤 OPERATOR<br/>Juragan<br/>perintah, keputusan, otorisasi"])
-    EK["🤖 EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>membuat 1 issue per berkas<br/>menghasilkan produk"]
-    AU["🔍 AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>menulis Laporan Audit di issue<br/>tidak boleh mengubah produk"]
-    IS[("🐛 GitHub Issue<br/>1 berkas = 1 issue<br/>Instruksi Audit & Laporan Audit")]
+    EK["🤖 EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>membuat 1 komentar per bab<br/>menghasilkan produk"]
+    AU["🔍 AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>membalas Laporan Audit & perbaikan<br/>tidak boleh mengubah produk"]
+    GD[("💬 Komentar Google Drive<br/>1 bab = 1 komentar<br/>Instruksi Audit & balasan perbaikan")]
 
     OP -->|"mengarahkan"| EK
-    EK -->|"Instruksi Audit"| IS
-    IS -->|"bahan audit"| AU
-    AU -->|"Laporan Audit"| IS
-    IS -->|"temuan & instruksi perbaikan"| EK
+    EK -->|"Instruksi Audit (1 bab = 1 komentar)"| GD
+    GD -->|"bahan audit"| AU
+    AU -->|"balasan Laporan Audit & perbaikan"| GD
+    GD -->|"temuan & instruksi perbaikan"| EK
     AU -.->|"ringkasan chat"| OP
     EK -.->|"ringkasan chat"| OP
     classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
@@ -188,7 +188,7 @@ flowchart LR
     class OP emas
     class EK hijau
     class AU merah
-    class IS teal
+    class GD teal
 ```
 
 <p><strong>Tiga lensa audit</strong> — semuanya <strong>wajib</strong> dijalankan pada setiap audit. Rincian lengkapnya ada di <code>BLUEPRINT_PRODUKSI_EBOOK/README.md</code>.</p>
