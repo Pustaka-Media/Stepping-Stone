@@ -277,7 +277,7 @@
   <p><strong>Catatan:</strong> Membandingkan karakteristik praktis tiga keluarga distribusi umur pakai yang paling sering muncul pada model penggantian industri. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan karakteristik praktis tiga keluarga distribusi umur pakai yang paling sering muncul pada model penggantian industri. [S1]</p>
-  <h4>Poin bahasan</h4><p>Memetakan sifat parameter bentuk $\beta$ Weibull ($eta \lt 1$, $eta = 1$, $eta \gt 1$) ke mekanisme kegagalan fisik. Menjelaskan distribusi Normal (untuk keausan sangat teratur dengan koefisien variasi kecil) dan syarat pemotongan di $t \ge 0$. Menjelaskan distribusi Gamma/Erlang sebagai jumlah beberapa tahap kerusakan independen.</p>
+  <h4>Poin bahasan</h4><p>Memetakan sifat parameter bentuk $\beta$ Weibull ($\beta \lt 1$, $\beta = 1$, $\beta \gt 1$) ke mekanisme kegagalan fisik. Menjelaskan distribusi Normal (untuk keausan sangat teratur dengan koefisien variasi kecil) dan syarat pemotongan di $t \ge 0$. Menjelaskan distribusi Gamma/Erlang sebagai jumlah beberapa tahap kerusakan independen.</p>
   <h4>Definisi &amp; notasi</h4><p>Weibull($\beta, \eta$): $MTTF = \eta\,\Gamma(1 + 1/\beta)$. Erlang($k, \lambda$): $MTTF = k/\lambda$, variansi $k/\lambda^2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kriteria pemilihan cepat: (1) keausan mekanis umum -&gt; Weibull $\beta \gt 1$; (2) degradasi bertahap melalui $k$ sub-kejadian -&gt; Erlang/Gamma; (3) dimensi aus presisi tinggi ($\mu \gt 3\sigma$) -&gt; Normal terpangkas.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Weibull dengan $\eta = 1.000$ jam dan $\beta = 2$, $MTTF = 1.000\,\Gamma(1,5) = 1.000(0,8862) = 886,2$ jam (lebih kecil dari umur karakteristik $\eta$). Latihan: bandingkan koefisien variasi $CV = \sigma/\mu$ untuk Weibull $\beta=1, 2, 4$ dan jelaskan pengaruhnya terhadap efisiensi penggantian preventif.</p>
@@ -431,7 +431,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memasukkan durasi penggantian preventif $\tau_p$ dan korektif $\tau_f$ yang tidak nol ke dalam fungsi biaya maupun ketersediaan (availability) sistem. [S1]</p>
   <h4>Poin bahasan</h4><p>Memperbarui panjang siklus diharapkan menjadi $E[X_1] = \int_0^T R(t)\,dt + \tau_p R(T) + \tau_f F(T)$. Menurunkan rumus ketersediaan stasioner $A(T) = \frac{\int_0^T R(t)\,dt}{\int_0^T R(t)\,dt + \tau_p R(T) + \tau_f F(T)}$. Membandingkan $T^*$ yang meminimalkan biaya terhadap $T_A^*$ yang memaksimalkan ketersediaan mesin.</p>
-  <h4>Definisi &amp; notasi</h4><p>Durasi preventif $\tau_p$, durasi korektif $\tau_f$ ($	au_f \gt \tau_p$), ketersediaan jangka panjang $A(T)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Durasi preventif $\tau_p$, durasi korektif $\tau_f$ ($\tau_f \gt \tau_p$), ketersediaan jangka panjang $A(T)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah optimasi ketersediaan: (1) definisikan rasio durasi $\tau_f / \tau_p$; (2) perhatikan bahwa memaksimalkan $A(T)$ secara aljabar ekuivalen dengan meminimalkan $C(T)$ memakai bobot $\tau_p$ dan $\tau_f$ menggantikan $c_p$ dan $c_f$; (3) terapkan rumus Subbab 6B.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika $\tau_p = 2$ jam, $\tau_f = 10$ jam (rasio 5:1) dan umur pakai $U(0, 100)$ jam, maka $T_A^* = 50$ jam dengan $A(50) = \frac{37,5}{37,5 + 2(0,5) + 10(0,5)} = \frac{37,5}{43,5} = 86,21\%$, lebih tinggi dari ketersediaan reaktif $\frac{50}{60} = 83,33\%$. Latihan: hitung ketersediaan maksimum bila $\tau_f$ ditekan menjadi 6 jam.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk unit tunggal; pemodelan antrean beberapa mesin rusak menunggu satu teknisi berada di cabang Antrean (Buku 29-32).</p>
@@ -560,7 +560,7 @@
   <h4>Poin bahasan</h4><p>Memecah $c_f = c_{\text{ganti}} + d \cdot \tau_f$ dan $c_p = c_{\text{ganti}} + d \cdot \tau_p$ (dengan $\tau_p$ bisa nol bila dilakukan saat libur produksi). Menghitung titik impas tarif penalti henti $d^*$ tempat preventif mulai lebih murah dari RTF. Membandingkan pabrik operasi 24/7 terhadap operasi satu shift.</p>
   <h4>Definisi &amp; notasi</h4><p>Tarif kehilangan kontribusi produksi $d$ (rupiah/jam), biaya ganti langsung $c_{\text{ganti}}$, durasi perbaikan darurat $\tau_f$, durasi preventif saat jam produksi $\tau_p$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan titik impas: (1) nyatakan $c_f - c_p = d(\tau_f - \tau_p)$; (2) substitusi ke model Bab 6; (3) cari nilai $d$ terkecil yang menghasilkan penghematan positif setelah memperhitungkan biaya inspeksi/administrasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Biaya material bantalan hanya $1$ juta rupiah ($c_{\text{ganti}}$). Jika diganti saat libur ($	au_p=0$), $c_p = 1$ juta. Jika rusak saat jam kerja dan menghentikan lini selama 4 jam dengan $d = 5$ juta/jam, maka $c_f = 1 + 20 = 21$ juta ($c_f/c_p = 21$!). Latihan: hitung ulang rasio $c_f/c_p$ jika operasi berjalan satu shift sehingga setengah gangguan terjadi tanpa henti produksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Biaya material bantalan hanya $1$ juta rupiah ($c_{\text{ganti}}$). Jika diganti saat libur ($\tau_p=0$), $c_p = 1$ juta. Jika rusak saat jam kerja dan menghentikan lini selama 4 jam dengan $d = 5$ juta/jam, maka $c_f = 1 + 20 = 21$ juta ($c_f/c_p = 21$!). Latihan: hitung ulang rasio $c_f/c_p$ jika operasi berjalan satu shift sehingga setengah gangguan terjadi tanpa henti produksi.</p>
   <h4>Batas Cakupan</h4><p>Menganggap tarif penalti $d$ konstan terhadap durasi; penalti bertahap karena keterlambatan pengiriman dibahas pada kajian kasus.</p>
   <h4>Keterkaitan</h4><p>Memperkaya parameter biaya $c_f, c_p$ yang dipakai di Bab 6, 7, dan Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Hanya memasukkan harga beli suku cadang sebagai $c_f$ sehingga menganggap $c_f = c_p$ dan salah memilih run-to-failure pada lini bottleneck.</p>
@@ -628,7 +628,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengeksplorasi rumus tertutup Weibull $T^* = \eta \left(\frac{c_p}{(\beta-1)c_m}\right)^{1/\beta}$ untuk melihat peran parameter bentuk $\beta$ dan rasio $c_p/c_m$. [S1]</p>
   <h4>Poin bahasan</h4><p>Menunjukkan bahwa saat $\beta \to 1^+$, $T^* \to \infty$ (kembali ke tidak perlu penggantian preventif). Membuktikan biaya minimum rata-rata pada $T^*$ persis sama dengan $C_{\text{min}}(T^*) = c_m r(T^*)$. Memeriksa kelipatan penghematan dibanding kebijakan tanpa penggantian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Nilai optimum $T^* = \eta \left(\frac{c_p}{(\beta-1)c_m}\right)^{1/\beta}$, biaya minimum $C_{\text{min}}(T^*) = \frac{\beta c_p}{(eta-1) T^*}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai optimum $T^* = \eta \left(\frac{c_p}{(\beta-1)c_m}\right)^{1/\beta}$, biaya minimum $C_{\text{min}}(T^*) = \frac{\beta c_p}{(\beta-1) T^*}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengecekan cepat: (1) substitusi $T^*$ ke dalam $C_{\text{min}}(T)$; (2) verifikasi bahwa proporsi biaya penggantian penuh dalam total biaya adalah $1 - 1/\beta$ dan proporsi biaya perbaikan minimal adalah $1/\beta$.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada $\beta = 3$, $\eta = 1.000$ jam, $c_p = 16$ juta, $c_m = 2$ juta: $T^* = 1.000 (16/(2 \cdot 2))^{1/3} = 1.000(4)^{1/3} \approx 1.587,4$ jam. Biaya minimum $C_{\text{min}}(T^*) = \frac{3(16)}{2(1.587,4)} \approx 15.119$ rupiah/jam. Latihan: verifikasi angka tersebut dengan menghitung langsung $(c_p + c_m H(T^*))/T^*$.</p>
   <h4>Batas Cakupan</h4><p>Hanya eksak untuk fungsi intensitas hukum pangkat (Weibull NHPP).</p>
@@ -814,7 +814,7 @@
   <h4>Poin bahasan</h4><p>Mendefinisikan kolom: $n$, $S_n$, $P-S_n$, $M_n$, $\sum M_k$, $TC(n)$, dan $A(n)$. Memasukkan kolom tambahan biaya marjinal $MC_n$ sebagai verifikasi silang aturan Bab 2B. Menetapkan aturan pembulatan dan satuan konsisten (ribuan atau jutaan rupiah).</p>
   <h4>Definisi &amp; notasi</h4><p>Indeks tahun $n$, nilai sisa $S_n$, biaya kumulatif $TC(n) = P - S_n + \sum_{k=1}^n M_k$, rata-rata $A(n) = TC(n)/n$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pengisian tabel: (1) tulis header dengan satuan jelas; (2) isi baris $n=1$ dengan $P-S_1$ dan $M_1$; (3) pada setiap baris $n$, pastikan $\sum M_k$ selalu menjumlahkan baris sebelumnya ditambah $M_n$; (4) tandai baris dengan nilai $A(n)$ terkecil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Template tabel dapat langsung diverifikasi di lembar kerja: rumus sel <code>E2 = D2</code>, <code>E3 = E2 + D3</code>, `F3 = ($P - B3) + E3`, `G3 = F3 / A3`. Latihan: buat tabel 7 kolom lengkap untuk mesin bor dengan $P=60$ juta dan horizon 6 tahun.</p>
+  <h4>Contoh &amp; latihan</h4><p>Template tabel dapat langsung diverifikasi di lembar kerja: rumus sel <code>E2 = D2</code>, <code>E3 = E2 + D3</code>, <code>F3 = ($P - B3) + E3</code>, <code>G3 = F3 / A3</code>. Latihan: buat tabel 7 kolom lengkap untuk mesin bor dengan $P=60$ juta dan horizon 6 tahun.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada desain lembar kerja tanpa diskonto; versi berdiskonto dibahas di Subbab 12B.</p>
   <h4>Keterkaitan</h4><p>Mengoperasionalkan rumus Bab 2A-2B menjadi prosedur kerja tahan salah.</p>
   <h4>Kesalahan umum</h4><p>Salah mengunci referensi sel harga awal $P$ saat menyalin rumus ke baris bawah sehingga nilai $P-S_n$ berubah menjadi kosong atau nol.</p>
@@ -856,7 +856,7 @@
   <h4>Contoh &amp; latihan</h4><p>Dengan mencetak satu tabel grid untuk Weibull($\beta=2,5, \eta=1.000$ jam), manajer dapat langsung melihat bahwa usia optimal berada di sekitar $T=610$ jam dan rentang $530-710$ jam masih berada dalam toleransi 2% dari biaya minimum. Latihan: siapkan kolom grid untuk $U(0,100)$ jam dengan $\Delta T = 10$ jam.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan grid satu dimensi; optimasi dua parameter $(N,T)$ memakai matriks 2D.</p>
   <h4>Keterkaitan</h4><p>Menyatukan keluaran numerik Bab 6, 7, dan 9 dalam satu tampilan siap ambil keputusan.</p>
-  <h4>Kesalahan umum</h4><p>Memakai langkah grid $\Delta T$ terlalu kasar sehingga melewatkan titik minimum tajam pada komponen ber-$eta$ tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Memakai langkah grid $\Delta T$ terlalu kasar sehingga melewatkan titik minimum tajam pada komponen ber-$\beta$ tinggi.</p>
   </details>
   <details>
   <summary><h3>E. Matriks Analisis Sensitivitas Dua Arah</h3></summary>
@@ -1257,7 +1257,7 @@
   <p><strong>Catatan:</strong> Memodelkan overhaul besar yang menurunkan umur efektif mesin sebesar faktor peremajaan $\theta \in (0, 1)$, namun tidak sepenuhnya seperti baru. [S1]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan overhaul besar yang menurunkan umur efektif mesin sebesar faktor peremajaan $\theta \in (0, 1)$, namun tidak sepenuhnya seperti baru. [S1]</p>
-  <h4>Poin bahasan</h4><p>Membandingkan perbaikan sempurna ($	heta = 1$, age=0), perbaikan minimal ($	heta = 0$, age tetap), dan perbaikan tak sempurna ($0 \lt \theta \lt 1$). Menulis perkembangan umur virtual setelah overhaul ke-$j$: $v_j = (1-\theta) T + (1-\theta) v_{j-1}$. Menunjukkan bagaimana umur efektif makin cepat menua setelah beberapa kali overhaul sehingga penggantian unit baru akhirnya tak terhindarkan.</p>
+  <h4>Poin bahasan</h4><p>Membandingkan perbaikan sempurna ($\theta = 1$, age=0), perbaikan minimal ($\theta = 0$, age tetap), dan perbaikan tak sempurna ($0 \lt \theta \lt 1$). Menulis perkembangan umur virtual setelah overhaul ke-$j$: $v_j = (1-\theta) T + (1-\theta) v_{j-1}$. Menunjukkan bagaimana umur efektif makin cepat menua setelah beberapa kali overhaul sehingga penggantian unit baru akhirnya tak terhindarkan.</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor peremajaan $\theta \in [0, 1]$, umur virtual $v_j$, biaya overhaul $c_{\text{ov}} \lt c_p$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pelacakan umur virtual: (1) tetapkan $v_0 = 0$; (2) setelah setiap siklus $T$ yang diikuti overhaul, hitung $v_j = (1-\theta)(v_{j-1} + T)$; (3) hitung ekspektasi kerusakan siklus ke-$j$ dari $H(v_{j-1}+T) - H(v_{j-1})$.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika $\theta = 0,8$ (overhaul memulihkan 80% keausan) dan siklus $T = 1.000$ jam: setelah overhaul ke-1, umur virtual menjadi $v_1 = 0,2(1.000) = 200$ jam; setelah overhaul ke-2, $v_2 = 0,2(1.200) = 240$ jam. Kerusakan di siklus ke-2 dan ke-3 sedikit lebih tinggi daripada siklus ke-1. Latihan: hitung $v_1, v_2, v_3$ bila $\theta = 0,6$.</p>
