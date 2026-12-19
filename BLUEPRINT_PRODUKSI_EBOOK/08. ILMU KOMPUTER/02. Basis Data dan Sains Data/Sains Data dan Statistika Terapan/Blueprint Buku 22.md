@@ -14,7 +14,7 @@
   <details>
   <summary><h3>A. Mengapa eksplorasi data mendahului pemodelan</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 1A membahas mengapa eksplorasi data mendahului pemodelan dengan cakupan inti siklus eda tukey.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1A pada Bab 1 (Peta Kerja Eksplorasi Data di Python) adalah Mengapa eksplorasi data mendahului pemodelan.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 1A, pembaca mampu membedakan tujuan EDA untuk menemukan pola, anomali, dan cacat skema dari tahap uji hipotesis atau pelatihan model.</p>
@@ -46,7 +46,7 @@
   <details>
   <summary><h3>B. Ekosistem pustaka: NumPy, pandas, Matplotlib, dan seaborn</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 1B membahas ekosistem pustaka: numpy, pandas, matplotlib, dan seaborn dengan cakupan inti ndarray homogen di numpy.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1B pada Bab 1 (Peta Kerja Eksplorasi Data di Python) adalah Ekosistem pustaka: NumPy, pandas, Matplotlib, dan seaborn.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 1B, pembaca mampu memetakan tanggung jawab teknis masing-masing pustaka dan bagaimana objek datanya saling terhubung.</p>
@@ -61,7 +61,7 @@
   <p>Pola konversi antar lapisan: baca CSV ke DataFrame pandas, ekstrak matriks numerik dengan df.to_numpy() untuk aljabar cepat, lalu kirim Series atau DataFrame rapi ke seaborn/Matplotlib.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah matriks fitur berukuran 5.000 baris x 8 kolom bertipe float64 memakan memori sekitar 5.000 x 8 x 8 = 320.000 byte (312,5 KB) di NumPy. Latihan: Hitung estimasi memori blok NumPy float32 untuk 100.000 baris dan 12 kolom fitur.</p>
+  <p>Contoh: Sebuah matriks fitur berukuran 5.000 baris x 8 kolom bertipe float64 memakan memori sekitar 5.000 x 8 x 8 = 320.000 byte (312,5 KiB berbasis 1.024 byte) di NumPy. Latihan: Hitung estimasi memori blok NumPy float32 untuk 100.000 baris dan 12 kolom fitur.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada empat pustaka inti EDA; tidak membandingkan Spark, Polars, atau Dask secara mendalam.</p>
@@ -78,7 +78,7 @@
   <details>
   <summary><h3>C. Lingkungan kerja notebook, skrip, dan keterulangan hasil</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 1C membahas lingkungan kerja notebook, skrip, dan keterulangan hasil dengan cakupan inti manajemen environment conda/venv.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1C pada Bab 1 (Peta Kerja Eksplorasi Data di Python) adalah Lingkungan kerja notebook, skrip, dan keterulangan hasil.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 1C, pembaca mampu menata lingkungan virtual, penguncian versi pustaka, dan pemisahan sel eksplorasi dari skrip produksi.</p>
@@ -110,7 +110,7 @@
   <details>
   <summary><h3>D. Anatomi pertanyaan analitik yang tajam</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 1D membahas anatomi pertanyaan analitik yang tajam dengan cakupan inti operasionalisasi metrik.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1D pada Bab 1 (Peta Kerja Eksplorasi Data di Python) adalah Anatomi pertanyaan analitik yang tajam.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 1D, pembaca mampu mengubah keluhan bisnis yang kabur menjadi pertanyaan terukur yang dapat dijawab dengan tabel dan grafik.</p>
@@ -142,7 +142,7 @@
   <details>
   <summary><h3>E. Prinsip data rapi (tidy data) untuk analisis cepat</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 1E membahas prinsip data rapi (tidy data) untuk analisis cepat dengan cakupan inti format panjang (long) vs lebar (wide).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1E pada Bab 1 (Peta Kerja Eksplorasi Data di Python) adalah Prinsip data rapi (tidy data) untuk analisis cepat.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 1E, pembaca mampu menilai apakah bentuk tabel memenuhi aturan satu variabel per kolom, satu observasi per baris, dan satu nilai per sel.</p>
@@ -181,7 +181,7 @@
   <details>
   <summary><h3>A. Struktur ndarray: dimensi, shape, size, dan strides</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 2A membahas struktur ndarray: dimensi, shape, size, dan strides dengan cakupan inti perbedaan ndim.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2A pada Bab 2 (Fondasi Array NumPy dan Tipe Data Numerik) adalah Struktur ndarray: dimensi, shape, size, dan strides.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 2A, pembaca mampu membaca metadata fisik sebuah array multidimensi untuk memahami bagaimana indeks dipetakan ke blok memori.</p>
@@ -213,7 +213,7 @@
   <details>
   <summary><h3>B. Pembuatan array terstruktur dan pemilihan dtype</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 2B membahas pembuatan array terstruktur dan pemilihan dtype dengan cakupan inti np.array.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2B pada Bab 2 (Fondasi Array NumPy dan Tipe Data Numerik) adalah Pembuatan array terstruktur dan pemilihan dtype.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 2B, pembaca mampu memilih fungsi konstruksi yang tepat serta tipe numerik yang efisien tanpa kehilangan presisi.</p>
@@ -245,7 +245,7 @@
   <details>
   <summary><h3>C. Overflow bilangan bulat, presisi titik mengambang, dan nilai khusus</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 2C membahas overflow bilangan bulat, presisi titik mengambang, dan nilai khusus dengan cakupan inti wrap-around overflow integer.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2C pada Bab 2 (Fondasi Array NumPy dan Tipe Data Numerik) adalah Overflow bilangan bulat, presisi titik mengambang, dan nilai khusus.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 2C, pembaca mampu mendeteksi kesalahan diam-diam akibat overflow integer, galat pembulatan float, serta kemunculan NaN dan inf.</p>
@@ -277,7 +277,7 @@
   <details>
   <summary><h3>D. Konversi tipe (casting) dan dampak penyalinan memori</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 2D membahas konversi tipe (casting) dan dampak penyalinan memori dengan cakupan inti astype().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2D pada Bab 2 (Fondasi Array NumPy dan Tipe Data Numerik) adalah Konversi tipe (casting) dan dampak penyalinan memori.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 2D, pembaca mampu melakukan konversi tipe data secara aman sambil memahami kapan astype() membuat salinan baru.</p>
@@ -309,7 +309,7 @@
   <details>
   <summary><h3>E. Pembangkit bilangan acak modern (Generator API)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 2E membahas pembangkit bilangan acak modern (generator api) dengan cakupan inti generator vs fungsi warisan np.random.seed.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2E pada Bab 2 (Fondasi Array NumPy dan Tipe Data Numerik) adalah Pembangkit bilangan acak modern (Generator API).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 2E, pembaca mampu membangkitkan data sintetis, sampel acak, dan simulasi sederhana menggunakan np.random.default_rng().</p>
@@ -348,7 +348,7 @@
   <details>
   <summary><h3>A. Pengindeksan dasar dan slicing pada array 1D dan 2D</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 3A membahas pengindeksan dasar dan slicing pada array 1d dan 2d dengan cakupan inti indeks berbasis nol.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3A pada Bab 3 (Pengindeksan, Slicing, dan Pemfilteran Array) adalah Pengindeksan dasar dan slicing pada array 1D dan 2D.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 3A, pembaca mampu mengambil elemen tunggal, baris, kolom, dan blok submatriks dengan sintaks start:stop:step.</p>
@@ -380,7 +380,7 @@
   <details>
   <summary><h3>B. Perbedaan view vs copy dan risiko mutasi tersembunyi</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 3B membahas perbedaan view vs copy dan risiko mutasi tersembunyi dengan cakupan inti slicing dasar menghasilkan view.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3B pada Bab 3 (Pengindeksan, Slicing, dan Pemfilteran Array) adalah Perbedaan view vs copy dan risiko mutasi tersembunyi.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 3B, pembaca mampu mengidentifikasi apakah suatu operasi pengindeksan berbagi memori dengan array asal atau membuat salinan independen.</p>
@@ -412,7 +412,7 @@
   <details>
   <summary><h3>C. Boolean masking dan kombinasi kondisi majemuk</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 3C membahas boolean masking dan kombinasi kondisi majemuk dengan cakupan inti mask boolean berdimensi sama.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3C pada Bab 3 (Pengindeksan, Slicing, dan Pemfilteran Array) adalah Boolean masking dan kombinasi kondisi majemuk.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 3C, pembaca mampu menyaring array dengan ekspresi logika bervektor menggunakan operator bitwise &amp; | ~.</p>
@@ -444,7 +444,7 @@
   <details>
   <summary><h3>D. Fancy indexing dengan daftar indeks integer</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 3D membahas fancy indexing dengan daftar indeks integer dengan cakupan inti indeks daftar 1d.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3D pada Bab 3 (Pengindeksan, Slicing, dan Pemfilteran Array) adalah Fancy indexing dengan daftar indeks integer.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 3D, pembaca mampu mengambil dan mengurutkan ulang elemen tidak berurutan menggunakan array posisi integer.</p>
@@ -476,7 +476,7 @@
   <details>
   <summary><h3>E. Fungsi pemilihan kondisional: np.where dan np.select</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 3E membahas fungsi pemilihan kondisional: np.where dan np.select dengan cakupan inti np.where(kondisi.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3E pada Bab 3 (Pengindeksan, Slicing, dan Pemfilteran Array) adalah Fungsi pemilihan kondisional: np.where dan np.select.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 3E, pembaca mampu membuat kolom atau array label baru berdasarkan satu atau banyak syarat tanpa perulangan if-else.</p>
@@ -515,7 +515,7 @@
   <details>
   <summary><h3>A. Universal functions (ufuncs) dan eliminasi loop Python</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 4A membahas universal functions (ufuncs) dan eliminasi loop python dengan cakupan inti ufunc unary (np.log.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4A pada Bab 4 (Vektorisasi, Broadcasting, dan Operasi Sumbu) adalah Universal functions (ufuncs) dan eliminasi loop Python.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 4A, pembaca mampu mengganti perulangan for berbasis Python dengan fungsi terkompilasi elemen-demi-elemen.</p>
@@ -547,7 +547,7 @@
   <details>
   <summary><h3>B. Tiga aturan broadcasting dan kompatibilitas shape</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 4B membahas tiga aturan broadcasting dan kompatibilitas shape dengan cakupan inti penyelarasan dimensi dari kanan ke kiri.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4B pada Bab 4 (Vektorisasi, Broadcasting, dan Operasi Sumbu) adalah Tiga aturan broadcasting dan kompatibilitas shape.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 4B, pembaca mampu memprediksi apakah dua array berdimensi berbeda dapat dioperasikan bersama tanpa menyalin data.</p>
@@ -579,7 +579,7 @@
   <details>
   <summary><h3>C. Agregasi berbasis sumbu (axis=0 vs axis=1)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 4C membahas agregasi berbasis sumbu (axis=0 vs axis=1) dengan cakupan inti prinsip 'sumbu yang disebutkan adalah sumbu yang diciutkan'.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4C pada Bab 4 (Vektorisasi, Broadcasting, dan Operasi Sumbu) adalah Agregasi berbasis sumbu (axis=0 vs axis=1).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 4C, pembaca mampu menghindari kebingungan arah penyusutan array saat memanggil sum, mean, std, min, dan max.</p>
@@ -611,7 +611,7 @@
   <details>
   <summary><h3>D. Mengubah bentuk array: reshape, ravel, flatten, dan stack</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 4D membahas mengubah bentuk array: reshape, ravel, flatten, dan stack dengan cakupan inti reshape dengan dimensi -1 otomatis.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4D pada Bab 4 (Vektorisasi, Broadcasting, dan Operasi Sumbu) adalah Mengubah bentuk array: reshape, ravel, flatten, dan stack.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 4D, pembaca mampu menata ulang tata letak dimensi serta menggabungkan beberapa array secara vertikal atau horizontal.</p>
@@ -643,7 +643,7 @@
   <details>
   <summary><h3>E. Penanganan NaN dalam agregasi dan fungsi nan-safe</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 4E membahas penanganan nan dalam agregasi dan fungsi nan-safe dengan cakupan inti perbedaan np.mean vs np.nanmean.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4E pada Bab 4 (Vektorisasi, Broadcasting, dan Operasi Sumbu) adalah Penanganan NaN dalam agregasi dan fungsi nan-safe.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 4E, pembaca mampu menghitung ringkasan numerik dengan benar ketika sebagian elemen array bernilai hilang.</p>
@@ -682,7 +682,7 @@
   <details>
   <summary><h3>A. Series: vektor berlabel dan penyelarasan indeks otomatis</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 5A membahas series: vektor berlabel dan penyelarasan indeks otomatis dengan cakupan inti atribut .values/.to_numpy().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5A pada Bab 5 (Struktur Inti pandas: Series, DataFrame, dan Index) adalah Series: vektor berlabel dan penyelarasan indeks otomatis.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 5A, pembaca mampu memahami Series sebagai gabungan nilai NumPy dan Index eksplisit beserta implikasi penyelarasan label.</p>
@@ -714,7 +714,7 @@
   <details>
   <summary><h3>B. DataFrame: konstruksi tabel dan inspeksi awal</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 5B membahas dataframe: konstruksi tabel dan inspeksi awal dengan cakupan inti df.head().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5B pada Bab 5 (Struktur Inti pandas: Series, DataFrame, dan Index) adalah DataFrame: konstruksi tabel dan inspeksi awal.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 5B, pembaca mampu membangun DataFrame dari kamus, daftar, atau array serta melakukan pemeriksaan struktur awal secara disiplin.</p>
@@ -746,7 +746,7 @@
   <details>
   <summary><h3>C. Objek Index, sifat immutable, dan duplikasi label</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 5C membahas objek index, sifat immutable, dan duplikasi label dengan cakupan inti set_index().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5C pada Bab 5 (Struktur Inti pandas: Series, DataFrame, dan Index) adalah Objek Index, sifat immutable, dan duplikasi label.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 5C, pembaca mampu mengatur indeks baris dan kolom dengan aman serta memahami dampak label duplikat.</p>
@@ -778,7 +778,7 @@
   <details>
   <summary><h3>D. Memilih kolom, mengganti nama, dan menyusun ulang skema</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 5D membahas memilih kolom, mengganti nama, dan menyusun ulang skema dengan cakupan inti df['kol'] vs df[['k1'.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5D pada Bab 5 (Struktur Inti pandas: Series, DataFrame, dan Index) adalah Memilih kolom, mengganti nama, dan menyusun ulang skema.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 5D, pembaca mampu merapikan nama kolom agar konsisten, bebas spasi aneh, dan mudah diakses dalam kode.</p>
@@ -810,7 +810,7 @@
   <details>
   <summary><h3>E. Ringkasan cepat: value_counts, nunique, dan describe</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 5E membahas ringkasan cepat: value_counts, nunique, dan describe dengan cakupan inti value_counts(normalize=true.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5E pada Bab 5 (Struktur Inti pandas: Series, DataFrame, dan Index) adalah Ringkasan cepat: value_counts, nunique, dan describe.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 5E, pembaca mampu menggali profil awal kolom kategorikal dan numerik dengan satu baris ekspresi pandas.</p>
@@ -849,7 +849,7 @@
   <details>
   <summary><h3>A. Membaca CSV berantakan secara akurat</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 6A membahas membaca csv berantakan secara akurat dengan cakupan inti sep.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6A pada Bab 6 (Membaca, Menyimpan, dan Optimasi Berkas Data) adalah Membaca CSV berantakan secara akurat.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 6A, pembaca mampu mengatasi masalah umum berkas teks seperti pemisah titik koma, encoding non-UTF-8, dan format desimal lokal.</p>
@@ -881,7 +881,7 @@
   <details>
   <summary><h3>B. Excel multi-sheet dan JSON bersarang</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 6B membahas excel multi-sheet dan json bersarang dengan cakupan inti read_excel(sheet_name=...).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6B pada Bab 6 (Membaca, Menyimpan, dan Optimasi Berkas Data) adalah Excel multi-sheet dan JSON bersarang.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 6B, pembaca mampu mengimpor buku kerja spreadsheet multi-lembar serta meratakan struktur JSON bertingkat menjadi tabel.</p>
@@ -913,7 +913,7 @@
   <details>
   <summary><h3>C. Format kolumnar Parquet dibanding CSV untuk kinerja EDA</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 6C membahas format kolumnar parquet dibanding csv untuk kinerja eda dengan cakupan inti perbandingan csv (teks polos.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6C pada Bab 6 (Membaca, Menyimpan, dan Optimasi Berkas Data) adalah Format kolumnar Parquet dibanding CSV untuk kinerja EDA.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 6C, pembaca mampu memilih format penyimpanan perantara yang menjaga tipe data sekaligus mempercepat waktu muat.</p>
@@ -945,7 +945,7 @@
   <details>
   <summary><h3>D. Membaca berkas besar dengan chunksize dan usecols</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 6D membahas membaca berkas besar dengan chunksize dan usecols dengan cakupan inti parameter chunksize untuk iterasi bertahap.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6D pada Bab 6 (Membaca, Menyimpan, dan Optimasi Berkas Data) adalah Membaca berkas besar dengan chunksize dan usecols.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 6D, pembaca mampu menghindari kehabisan memori RAM saat mengeksplorasi berkas yang melampaui kapasitas mesin lokal.</p>
@@ -977,7 +977,7 @@
   <details>
   <summary><h3>E. Penghematan memori lewat downcasting dan tipe category</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 6E membahas penghematan memori lewat downcasting dan tipe category dengan cakupan inti df.memory_usage(deep=true).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6E pada Bab 6 (Membaca, Menyimpan, dan Optimasi Berkas Data) adalah Penghematan memori lewat downcasting dan tipe category.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 6E, pembaca mampu mengukur dan memangkas pemakaian memori DataFrame tanpa mengubah makna analisis.</p>
@@ -1016,7 +1016,7 @@
   <details>
   <summary><h3>A. Seleksi eksplisit dengan .loc dan .iloc</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 7A membahas seleksi eksplisit dengan .loc dan .iloc dengan cakupan inti aturan batas akhir inklusif pada .loc['a':'c'] vs eksklusif pada .iloc[0:3].</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7A pada Bab 7 (Seleksi, Pemfilteran, dan Transformasi Baris-Kolom) adalah Seleksi eksplisit dengan .loc dan .iloc.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 7A, pembaca mampu membedakan akses berbasis label inklusif (.loc) dari akses berbasis posisi integer eksklusif (.iloc).</p>
@@ -1048,7 +1048,7 @@
   <details>
   <summary><h3>B. Pemfilteran majemuk: isin, between, dan query</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 7B membahas pemfilteran majemuk: isin, between, dan query dengan cakupan inti operasi &amp; | ~.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7B pada Bab 7 (Seleksi, Pemfilteran, dan Transformasi Baris-Kolom) adalah Pemfilteran majemuk: isin, between, dan query.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 7B, pembaca mampu menulis syarat seleksi baris yang ringkas, mudah dibaca, dan tahan galat untuk banyak kondisi sekaligus.</p>
@@ -1080,7 +1080,7 @@
   <details>
   <summary><h3>C. Menghindari SettingWithCopyWarning dan chained assignment</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 7C membahas menghindari settingwithcopywarning dan chained assignment dengan cakupan inti chained indexing vs satu langkah .loc[mask.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7C pada Bab 7 (Seleksi, Pemfilteran, dan Transformasi Baris-Kolom) adalah Menghindari SettingWithCopyWarning dan chained assignment.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 7C, pembaca mampu memahami mengapa pengubahan berantai df[mask]['kol'] = x gagal atau memicu peringatan di pandas.</p>
@@ -1112,7 +1112,7 @@
   <details>
   <summary><h3>D. Pengurutan data dan pemeringkatan: sort_values dan rank</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 7D membahas pengurutan data dan pemeringkatan: sort_values dan rank dengan cakupan inti sort_values(by.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7D pada Bab 7 (Seleksi, Pemfilteran, dan Transformasi Baris-Kolom) adalah Pengurutan data dan pemeringkatan: sort_values dan rank.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 7D, pembaca mampu mengurutkan tabel berdasarkan banyak kolom serta memberi peringkat yang benar saat terjadi nilai kembar (ties).</p>
@@ -1144,7 +1144,7 @@
   <details>
   <summary><h3>E. Pembuatan kolom baru yang rapi dengan assign dan pipe</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 7E membahas pembuatan kolom baru yang rapi dengan assign dan pipe dengan cakupan inti df.assign(kolom_baru=lambda d: ...).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7E pada Bab 7 (Seleksi, Pemfilteran, dan Transformasi Baris-Kolom) adalah Pembuatan kolom baru yang rapi dengan assign dan pipe.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 7E, pembaca mampu menyusun alur transformasi tabel berantai (method chaining) yang mudah dibaca dari atas ke bawah.</p>
@@ -1183,7 +1183,7 @@
   <details>
   <summary><h3>A. Ukuran pemusatan: mean, median, dan trimmed mean</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 8A membahas ukuran pemusatan: mean, median, dan trimmed mean dengan cakupan inti sensitivitas mean terhadap outlier.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8A pada Bab 8 (Statistika Deskriptif dan Pengukuran Sebaran) adalah Ukuran pemusatan: mean, median, dan trimmed mean.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 8A, pembaca mampu memilih ukuran pusat yang mewakili data berdasarkan bentuk distribusi dan keberadaan nilai ekstrem.</p>
@@ -1215,7 +1215,7 @@
   <details>
   <summary><h3>B. Ukuran penyebaran: range, IQR, variansi, dan simpangan baku</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 8B membahas ukuran penyebaran: range, iqr, variansi, dan simpangan baku dengan cakupan inti rentang (max-min).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8B pada Bab 8 (Statistika Deskriptif dan Pengukuran Sebaran) adalah Ukuran penyebaran: range, IQR, variansi, dan simpangan baku.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 8B, pembaca mampu mengukur seberapa jauh data menyebar di sekitar titik pusat menggunakan metrik klasik maupun tahan outlier.</p>
@@ -1247,7 +1247,7 @@
   <details>
   <summary><h3>C. Kemencengan (skewness), kurtosis, dan bentuk distribusi</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 8C membahas kemencengan (skewness), kurtosis, dan bentuk distribusi dengan cakupan inti df.skew().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8C pada Bab 8 (Statistika Deskriptif dan Pengukuran Sebaran) adalah Kemencengan (skewness), kurtosis, dan bentuk distribusi.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 8C, pembaca mampu mendeteksi ketidaksimetrian dan ketebalan ekor distribusi secara numerik sebelum memilih transformasi.</p>
@@ -1279,7 +1279,7 @@
   <details>
   <summary><h3>D. Korelasi Pearson, Spearman, dan jebakan hubungan nonlinier</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 8D membahas korelasi pearson, spearman, dan jebakan hubungan nonlinier dengan cakupan inti df.corr(method='pearson').</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8D pada Bab 8 (Statistika Deskriptif dan Pengukuran Sebaran) adalah Korelasi Pearson, Spearman, dan jebakan hubungan nonlinier.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 8D, pembaca mampu mengukur arah dan kekuatan asosiasi dua variabel numerik sekaligus mewaspadai hubungan melengkung dan kausalitas palsu.</p>
@@ -1311,7 +1311,7 @@
   <details>
   <summary><h3>E. Kuantil, persentil, dan tabel silang frekuensi (crosstab)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 8E membahas kuantil, persentil, dan tabel silang frekuensi (crosstab) dengan cakupan inti df.quantile([0.05.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8E pada Bab 8 (Statistika Deskriptif dan Pengukuran Sebaran) adalah Kuantil, persentil, dan tabel silang frekuensi (crosstab).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 8E, pembaca mampu meringkas posisi relatif observasi dan hubungan awal antar dua variabel kategorikal.</p>
@@ -1350,7 +1350,7 @@
   <details>
   <summary><h3>A. Mendiagnosis pola dan mekanisme nilai hilang</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 9A membahas mendiagnosis pola dan mekanisme nilai hilang dengan cakupan inti df.isna().mean().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9A pada Bab 9 (Pembersihan Data: Nilai Hilang, Duplikat, dan Anomali) adalah Mendiagnosis pola dan mekanisme nilai hilang.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 9A, pembaca mampu mengukur proporsi data kosong per kolom dan per baris sebelum memilih strategi penanganan.</p>
@@ -1382,7 +1382,7 @@
   <details>
   <summary><h3>B. Strategi penghapusan vs imputasi nilai kosong</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 9B membahas strategi penghapusan vs imputasi nilai kosong dengan cakupan inti df.dropna(subset=...).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9B pada Bab 9 (Pembersihan Data: Nilai Hilang, Duplikat, dan Anomali) adalah Strategi penghapusan vs imputasi nilai kosong.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 9B, pembaca mampu memilih antara menghapus baris/kolom, mengisi konstanta, mean/median, atau nilai berbasis grup.</p>
@@ -1414,7 +1414,7 @@
   <details>
   <summary><h3>C. Mendeteksi dan menghapus baris duplikat</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 9C membahas mendeteksi dan menghapus baris duplikat dengan cakupan inti df.duplicated(subset=.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9C pada Bab 9 (Pembersihan Data: Nilai Hilang, Duplikat, dan Anomali) adalah Mendeteksi dan menghapus baris duplikat.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 9C, pembaca mampu membedakan duplikat persis (exact) dari duplikat parsial berdasarkan kunci bisnis.</p>
@@ -1446,7 +1446,7 @@
   <details>
   <summary><h3>D. Deteksi outlier: metode IQR, z-score, dan validasi domain</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 9D membahas deteksi outlier: metode iqr, z-score, dan validasi domain dengan cakupan inti pagar tukey [q1 - 1.5*iqr.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9D pada Bab 9 (Pembersihan Data: Nilai Hilang, Duplikat, dan Anomali) adalah Deteksi outlier: metode IQR, z-score, dan validasi domain.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 9D, pembaca mampu menemukan nilai ekstrem secara statistik lalu memverifikasi apakah ia kesalahan input atau fenomena nyata.</p>
@@ -1478,7 +1478,7 @@
   <details>
   <summary><h3>E. Normalisasi nilai kategorikal, typo, dan pemetaan ulang</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 9E membahas normalisasi nilai kategorikal, typo, dan pemetaan ulang dengan cakupan inti spasi ganda.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9E pada Bab 9 (Pembersihan Data: Nilai Hilang, Duplikat, dan Anomali) adalah Normalisasi nilai kategorikal, typo, dan pemetaan ulang.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 9E, pembaca mampu menyeragamkan variasi penulisan label yang sebenarnya merujuk ke kategori yang sama.</p>
@@ -1517,7 +1517,7 @@
   <details>
   <summary><h3>A. Pembersihan string bervektor dengan aksesor .str</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 10A membahas pembersihan string bervektor dengan aksesor .str dengan cakupan inti .str.strip().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10A pada Bab 10 (Manipulasi Teks (.str) dan Pengelompokan Nilai) adalah Pembersihan string bervektor dengan aksesor .str.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 10A, pembaca mampu menyeragamkan teks di ratusan ribu baris secara efisien tanpa menulis perulangan Python.</p>
@@ -1549,7 +1549,7 @@
   <details>
   <summary><h3>B. Ekstraksi pola menggunakan ekspresi reguler (regex) praktis</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 10B membahas ekstraksi pola menggunakan ekspresi reguler (regex) praktis dengan cakupan inti .str.extract(pola).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10B pada Bab 10 (Manipulasi Teks (.str) dan Pengelompokan Nilai) adalah Ekstraksi pola menggunakan ekspresi reguler (regex) praktis.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 10B, pembaca mampu mengambil kode pos, domain email, atau kode SKU dari kolom teks tidak terstruktur.</p>
@@ -1581,7 +1581,7 @@
   <details>
   <summary><h3>C. Diskritisasi dan binning: pd.cut vs pd.qcut</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 10C membahas diskritisasi dan binning: pd.cut vs pd.qcut dengan cakupan inti pd.cut (lebar interval tetap / batas manual) vs pd.qcut (jumlah observasi seimbang per kuantil).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10C pada Bab 10 (Manipulasi Teks (.str) dan Pengelompokan Nilai) adalah Diskritisasi dan binning: pd.cut vs pd.qcut.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 10C, pembaca mampu mengubah variabel kontinu seperti umur atau nilai belanja menjadi kelompok interval yang mudah dibaca.</p>
@@ -1613,7 +1613,7 @@
   <details>
   <summary><h3>D. Variabel indikator dan encoding cepat untuk EDA</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 10D membahas variabel indikator dan encoding cepat untuk eda dengan cakupan inti pd.get_dummies(drop_first=.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10D pada Bab 10 (Manipulasi Teks (.str) dan Pengelompokan Nilai) adalah Variabel indikator dan encoding cepat untuk EDA.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 10D, pembaca mampu mengubah kolom kategori menjadi kolom biner 0/1 guna memeriksa korelasi atau proporsi kejadian.</p>
@@ -1645,7 +1645,7 @@
   <details>
   <summary><h3>E. Pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 10E membahas pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya dengan cakupan inti perbedaan series.map.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10E pada Bab 10 (Manipulasi Teks (.str) dan Pengelompokan Nilai) adalah Pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 10E, pembaca mampu menentukan kapan transformasi berbasis fungsi Python diperlukan dan kapan harus diganti operasi bervektor.</p>
@@ -1684,7 +1684,7 @@
   <details>
   <summary><h3>A. Pola split-apply-combine dengan groupby dan named aggregation</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 11A membahas pola split-apply-combine dengan groupby dan named aggregation dengan cakupan inti df.groupby(.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11A pada Bab 11 (Agregasi Split-Apply-Combine dan Penggabungan Tabel) adalah Pola split-apply-combine dengan groupby dan named aggregation.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 11A, pembaca mampu meringkas data menurut satu atau beberapa dimensi kategori menggunakan sintaks agregasi bernama yang jelas.</p>
@@ -1716,7 +1716,7 @@
   <details>
   <summary><h3>B. Transformasi per kelompok dengan transform() vs agg()</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 11B membahas transformasi per kelompok dengan transform() vs agg() dengan cakupan inti perbedaan bentuk keluaran agg (1 baris per grup) vs transform (n baris persis seperti tabel asal).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11B pada Bab 11 (Agregasi Split-Apply-Combine dan Penggabungan Tabel) adalah Transformasi per kelompok dengan transform() vs agg().</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 11B, pembaca mampu menempelkan hasil perhitungan tingkat kelompok kembali ke setiap baris asli tanpa menyusutkan jumlah baris.</p>
@@ -1748,7 +1748,7 @@
   <details>
   <summary><h3>C. Menyaring kelompok secara utuh dengan groupby().filter()</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 11C membahas menyaring kelompok secara utuh dengan groupby().filter() dengan cakupan inti predikat boolean per grup.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11C pada Bab 11 (Agregasi Split-Apply-Combine dan Penggabungan Tabel) adalah Menyaring kelompok secara utuh dengan groupby().filter().</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 11C, pembaca mampu membuang seluruh kelompok yang tidak memenuhi syarat ukuran sampel atau ambang aktivitas.</p>
@@ -1780,7 +1780,7 @@
   <details>
   <summary><h3>D. Menggabungkan tabel relasional dengan pd.merge()</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 11D membahas menggabungkan tabel relasional dengan pd.merge() dengan cakupan inti how='inner'|'left'|'right'|'outer'.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11D pada Bab 11 (Agregasi Split-Apply-Combine dan Penggabungan Tabel) adalah Menggabungkan tabel relasional dengan pd.merge().</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 11D, pembaca mampu memadukan dua tabel berdasarkan kunci bersama sambil mengontrol jenis join dan mencegah ledakan baris.</p>
@@ -1812,7 +1812,7 @@
   <details>
   <summary><h3>E. Menumpuk dan menyelaraskan tabel dengan pd.concat()</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 11E membahas menumpuk dan menyelaraskan tabel dengan pd.concat() dengan cakupan inti axis=0 (vertikal) vs axis=1 (horizontal).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11E pada Bab 11 (Agregasi Split-Apply-Combine dan Penggabungan Tabel) adalah Menumpuk dan menyelaraskan tabel dengan pd.concat().</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 11E, pembaca mampu menggabungkan banyak berkas bulanan yang berskema sama secara vertikal maupun menyandingkan tabel secara horizontal.</p>
@@ -1844,7 +1844,7 @@
   <details>
   <summary><h3>F. Memeriksa kehilangan baris dan rekonsiliasi pasca-merge</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 11F membahas memeriksa kehilangan baris dan rekonsiliasi pasca-merge dengan cakupan inti pengecekan baris tidak cocok (_merge == 'left_only').</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11F pada Bab 11 (Agregasi Split-Apply-Combine dan Penggabungan Tabel) adalah Memeriksa kehilangan baris dan rekonsiliasi pasca-merge.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 11F, pembaca mampu membangun kebiasaan audit wajib setelah setiap penggabungan tabel untuk menjaga keakuratan angka bisnis.</p>
@@ -1883,7 +1883,7 @@
   <details>
   <summary><h3>A. Mengubah bentuk tabel: pivot, pivot_table, dan melt</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 12A membahas mengubah bentuk tabel: pivot, pivot_table, dan melt dengan cakupan inti perbedaan pivot (wajib pasangan indeks-kolom unik) vs pivot_table (mendukung agregasi aggfunc).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12A pada Bab 12 (Membentuk Ulang Tabel dan Analisis Deret Waktu) adalah Mengubah bentuk tabel: pivot, pivot_table, dan melt.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 12A, pembaca mampu berpindah secara mulus antara format lebar (laporan baca manusia) dan format panjang (siap plot dan agregasi).</p>
@@ -1915,7 +1915,7 @@
   <details>
   <summary><h3>B. MultiIndex hierarkis, stack, dan unstack</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 12B membahas multiindex hierarkis, stack, dan unstack dengan cakupan inti atribut levels.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12B pada Bab 12 (Membentuk Ulang Tabel dan Analisis Deret Waktu) adalah MultiIndex hierarkis, stack, dan unstack.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 12B, pembaca mampu membaca, mengakses, dan meratakan tabel dengan indeks baris atau kolom bertingkat dua atau lebih.</p>
@@ -1947,7 +1947,7 @@
   <details>
   <summary><h3>C. Parsing tanggal, DatetimeIndex, dan ekstraksi komponen waktu (.dt)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 12C membahas parsing tanggal, datetimeindex, dan ekstraksi komponen waktu (.dt) dengan cakupan inti pd.to_datetime(format=.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12C pada Bab 12 (Membentuk Ulang Tabel dan Analisis Deret Waktu) adalah Parsing tanggal, DatetimeIndex, dan ekstraksi komponen waktu (.dt).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 12C, pembaca mampu mengubah kolom teks tanggal menjadi tipe datetime64 yang sah beserta manajemen zona waktu dasar.</p>
@@ -1979,7 +1979,7 @@
   <details>
   <summary><h3>D. Resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 12D membahas resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change) dengan cakupan inti resample('me').</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12D pada Bab 12 (Membentuk Ulang Tabel dan Analisis Deret Waktu) adalah Resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 12D, pembaca mampu mengubah granulitas waktu harian menjadi mingguan atau bulanan serta mengukur laju perubahan antar periode.</p>
@@ -2011,7 +2011,7 @@
   <details>
   <summary><h3>E. Jendela bergerak (rolling) dan akumulasi (expanding, ewm)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 12E membahas jendela bergerak (rolling) dan akumulasi (expanding, ewm) dengan cakupan inti rolling(window=7.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12E pada Bab 12 (Membentuk Ulang Tabel dan Analisis Deret Waktu) adalah Jendela bergerak (rolling) dan akumulasi (expanding, ewm).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 12E, pembaca mampu meratakan derau harian memakai rata-rata bergerak dan menghitung metrik kumulatif sepanjang waktu.</p>
@@ -2026,7 +2026,7 @@
   <p>Pilih jendela kelipatan 7 untuk data harian agar menghilangkan siklus akhir pekan; gunakan min_periods sesuai toleransi terhadap celah awal deret.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Trafik harian aplikasi yang melonjak tiap Sabtu-Minggu tampak stabil saat diratakan dengan rolling(7).mean(). Latihan: Jelaskan perbedaan output antara rolling(7).mean() dengan min_periods=7 dan min_periods=1 pada 6 hari pertama.</p>
+  <p>Contoh: Pada deret trafik harian 8 hari [100, 120, 110, 130, 120, 200, 220, 105] dengan lonjakan akhir pekan, nilai rolling(7).mean() pada hari ke-7 adalah 1.000/7 ≈ 142,9, dan hari ke-8 adalah 1.005/7 ≈ 143,6. Latihan: Jelaskan perbedaan output antara rolling(7).mean() dengan min_periods=7 dan min_periods=1 pada 6 hari pertama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model filter Kalman dan smoothing sinyal lanjutan tidak dibahas.</p>
@@ -2050,7 +2050,7 @@
   <details>
   <summary><h3>A. Pengukuran waktu eksekusi dan identifikasi bottleneck</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 13A membahas pengukuran waktu eksekusi dan identifikasi bottleneck dengan cakupan inti time.perf_counter().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13A pada Bab 13 (Efisiensi Kinerja, Pengujian Kualitas, dan Skalabilitas Lokal) adalah Pengukuran waktu eksekusi dan identifikasi bottleneck.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 13A, pembaca mampu mengukur durasi setiap tahap transformasi secara objektif sebelum mengoptimalkan kode.</p>
@@ -2082,7 +2082,7 @@
   <details>
   <summary><h3>B. Strategi vektorisasi lanjutan dan eval() pada pandas</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 13B membahas strategi vektorisasi lanjutan dan eval() pada pandas dengan cakupan inti akses .to_numpy() untuk perhitungan padat.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13B pada Bab 13 (Efisiensi Kinerja, Pengujian Kualitas, dan Skalabilitas Lokal) adalah Strategi vektorisasi lanjutan dan eval() pada pandas.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 13B, pembaca mampu mempercepat perhitungan aritmatika besar menggunakan kolom NumPy dan ekspresi pd.eval().</p>
@@ -2114,7 +2114,7 @@
   <details>
   <summary><h3>C. Penulisan assertion dan pemeriksaan kualitas data otomatis</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 13C membahas penulisan assertion dan pemeriksaan kualitas data otomatis dengan cakupan inti pernyataan assert untuk rentang nilai.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13C pada Bab 13 (Efisiensi Kinerja, Pengujian Kualitas, dan Skalabilitas Lokal) adalah Penulisan assertion dan pemeriksaan kualitas data otomatis.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 13C, pembaca mampu membangun gerbang validasi sederhana di dalam skrip EDA agar cacat data terdeteksi lebih awal.</p>
@@ -2146,7 +2146,7 @@
   <details>
   <summary><h3>D. Strategi manajemen memori dan pencegahan salinan berlebihan</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 13D membahas strategi manajemen memori dan pencegahan salinan berlebihan dengan cakupan inti membuang kolom tak terpakai lebih awal.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13D pada Bab 13 (Efisiensi Kinerja, Pengujian Kualitas, dan Skalabilitas Lokal) adalah Strategi manajemen memori dan pencegahan salinan berlebihan.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 13D, pembaca mampu menekan pemakaian RAM puncak selama rantai transformasi agar notebook tetap responsif.</p>
@@ -2178,7 +2178,7 @@
   <details>
   <summary><h3>E. Mengetahui kapan harus beralih dari pandas ke alat lain</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 13E membahas mengetahui kapan harus beralih dari pandas ke alat lain dengan cakupan inti heuristik rasio ukuran berkas terhadap ram (aturan 3x–5x).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13E pada Bab 13 (Efisiensi Kinerja, Pengujian Kualitas, dan Skalabilitas Lokal) adalah Mengetahui kapan harus beralih dari pandas ke alat lain.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 13E, pembaca mampu mengenali batas praktis pandas lokal agar analis tahu kapan SQL, DuckDB, Polars, atau Spark lebih sesuai.</p>
@@ -2217,7 +2217,7 @@
   <details>
   <summary><h3>A. Arsitektur Figure, Axes, dan keunggulan antarmuka OOP</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 14A membahas arsitektur figure, axes, dan keunggulan antarmuka oop dengan cakupan inti hierarki figure (kanvas).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14A pada Bab 14 (Visualisasi Dasar dengan Matplotlib (API Berorientasi Objek)) adalah Arsitektur Figure, Axes, dan keunggulan antarmuka OOP.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 14A, pembaca mampu membedakan antarmuka negara pyplot (plt.plot) dari antarmuka berorientasi objek (fig, ax = plt.subplots()).</p>
@@ -2249,7 +2249,7 @@
   <details>
   <summary><h3>B. Grafik garis, batang, dan batang horizontal untuk perbandingan</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 14B membahas grafik garis, batang, dan batang horizontal untuk perbandingan dengan cakupan inti ax.plot() untuk deret waktu.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14B pada Bab 14 (Visualisasi Dasar dengan Matplotlib (API Berorientasi Objek)) adalah Grafik garis, batang, dan batang horizontal untuk perbandingan.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 14B, pembaca mampu memilih dan menyusun grafik dasar guna menampilkan tren waktu dan peringkat kategori secara jujur.</p>
@@ -2281,7 +2281,7 @@
   <details>
   <summary><h3>C. Histogram dan scatter plot untuk melihat sebaran serta hubungan</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 14C membahas histogram dan scatter plot untuk melihat sebaran serta hubungan dengan cakupan inti ax.hist(bins=...).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14C pada Bab 14 (Visualisasi Dasar dengan Matplotlib (API Berorientasi Objek)) adalah Histogram dan scatter plot untuk melihat sebaran serta hubungan.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 14C, pembaca mampu mengungkap bentuk distribusi satu variabel dan pola pasangan dua variabel numerik.</p>
@@ -2313,7 +2313,7 @@
   <details>
   <summary><h3>D. Kustomisasi warna, tipografi, anotasi, dan skala log</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 14D membahas kustomisasi warna, tipografi, anotasi, dan skala log dengan cakupan inti anotasi ax.annotate().</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14D pada Bab 14 (Visualisasi Dasar dengan Matplotlib (API Berorientasi Objek)) adalah Kustomisasi warna, tipografi, anotasi, dan skala log.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 14D, pembaca mampu meningkatkan kejelasan pesan grafik lewat hirarki visual, penandaan titik penting, dan format angka lokal.</p>
@@ -2345,7 +2345,7 @@
   <details>
   <summary><h3>E. Menyimpan grafik tajam untuk laporan dan presentasi</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 14E membahas menyimpan grafik tajam untuk laporan dan presentasi dengan cakupan inti fig.savefig(path.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14E pada Bab 14 (Visualisasi Dasar dengan Matplotlib (API Berorientasi Objek)) adalah Menyimpan grafik tajam untuk laporan dan presentasi.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 14E, pembaca mampu mengekspor gambar dengan resolusi, rasio aspek, dan margin rapi tanpa terpotong.</p>
@@ -2384,7 +2384,7 @@
   <details>
   <summary><h3>A. Filosofi data rapi dan antarmuka axes-level vs figure-level</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 15A membahas filosofi data rapi dan antarmuka axes-level vs figure-level dengan cakupan inti pemetaan x.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15A pada Bab 15 (Visualisasi Statistik Tingkat Tinggi dengan seaborn) adalah Filosofi data rapi dan antarmuka axes-level vs figure-level.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 15A, pembaca mampu memahami perbedaan fungsi axes-level (histplot, boxplot) dari fungsi figure-level (displot, relplot, catplot).</p>
@@ -2416,7 +2416,7 @@
   <details>
   <summary><h3>B. Membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 15B membahas membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot dengan cakupan inti perbandingan kekuatan boxplot (ringkas kuartil/outlier.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15B pada Bab 15 (Visualisasi Statistik Tingkat Tinggi dengan seaborn) adalah Membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 15B, pembaca mampu memilih representasi distribusi yang tepat untuk melihat pemusatan, sebaran, ekor, dan multimodality.</p>
@@ -2448,7 +2448,7 @@
   <details>
   <summary><h3>C. Hubungan multivariat: scatterplot, regplot, dan pairplot</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 15C membahas hubungan multivariat: scatterplot, regplot, dan pairplot dengan cakupan inti sns.scatterplot dengan hue/style/size.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15C pada Bab 15 (Visualisasi Statistik Tingkat Tinggi dengan seaborn) adalah Hubungan multivariat: scatterplot, regplot, dan pairplot.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 15C, pembaca mampu mengeksplorasi hubungan antar beberapa variabel numerik secara serentak.</p>
@@ -2480,7 +2480,7 @@
   <details>
   <summary><h3>D. Matriks korelasi dan heatmap yang bersih</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 15D membahas matriks korelasi dan heatmap yang bersih dengan cakupan inti sns.heatmap(corr.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15D pada Bab 15 (Visualisasi Statistik Tingkat Tinggi dengan seaborn) adalah Matriks korelasi dan heatmap yang bersih.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 15D, pembaca mampu menyajikan pola asosiasi dan tabel silang 2D dalam format warna yang mudah dipindai.</p>
@@ -2512,7 +2512,7 @@
   <details>
   <summary><h3>E. Kisi multi-panel (FacetGrid) untuk perbandingan antar segmen</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 15E membahas kisi multi-panel (facetgrid) untuk perbandingan antar segmen dengan cakupan inti facetgrid.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15E pada Bab 15 (Visualisasi Statistik Tingkat Tinggi dengan seaborn) adalah Kisi multi-panel (FacetGrid) untuk perbandingan antar segmen.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 15E, pembaca mampu memecah satu pertanyaan visual menjadi beberapa sub-grafik berskala sumbu seragam menurut kategori.</p>
@@ -2551,7 +2551,7 @@
   <details>
   <summary><h3>A. Audit univariat menyeluruh untuk numerik dan kategorikal</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 16A membahas audit univariat menyeluruh untuk numerik dan kategorikal dengan cakupan inti profil otomatis per kolom: tipe data.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16A pada Bab 16 (Alur Kerja EDA Sistematis: Univariat hingga Multivariat) adalah Audit univariat menyeluruh untuk numerik dan kategorikal.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 16A, pembaca mampu memeriksa distribusi, kelengkapan, dan kejanggalan setiap kolom tunggal sebelum mengaitkan antar kolom.</p>
@@ -2583,7 +2583,7 @@
   <details>
   <summary><h3>B. Analisis bivariat dan perbandingan antar segmen</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 16B membahas analisis bivariat dan perbandingan antar segmen dengan cakupan inti pasangan numerik-numerik (scatter + pearson/spearman).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16B pada Bab 16 (Alur Kerja EDA Sistematis: Univariat hingga Multivariat) adalah Analisis bivariat dan perbandingan antar segmen.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 16B, pembaca mampu menguji hubungan antara variabel target dengan fitur kategorikal maupun numerik secara seimbang.</p>
@@ -2615,7 +2615,7 @@
   <details>
   <summary><h3>C. Mewaspadai paradoks Simpson dan variabel perancu</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 16C membahas mewaspadai paradoks simpson dan variabel perancu dengan cakupan inti agregasi tidak seimbang.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16C pada Bab 16 (Alur Kerja EDA Sistematis: Univariat hingga Multivariat) adalah Mewaspadai paradoks Simpson dan variabel perancu.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 16C, pembaca mampu mendeteksi situasi ketika tren agregat berbalik arah setelah data dipecah menurut sub-kelompok.</p>
@@ -2630,7 +2630,7 @@
   <p>Setiap kali menemukan perbedaan mengejutkan antar dua kelompok, pecah kembali analisis menurut minimal satu variabel konteks (wilayah, perangkat, waktu, atau segmen pelanggan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Aplikasi tampak mengalami penurunan tingkat konversi global dari 4,0% ke 3,8%, padahal konversi di desktop naik (5,0% ke 5,2%) dan di mobile naik (2,5% ke 2,6%); penyebabnya porsi trafik mobile berkonversi rendah melonjak dari 40% ke 70%. Latihan: Jelaskan langkah pandas untuk mendeteksi perubahan komposisi trafik seperti contoh tersebut.</p>
+  <p>Contoh: Aplikasi tampak mengalami penurunan tingkat konversi global dari 4,00% ke 3,38% (0,30x5,2% + 0,70x2,6% = 1,56% + 1,82%), padahal konversi di desktop naik (5,0% ke 5,2%) dan di mobile naik (2,5% ke 2,6%); penyebabnya porsi trafik mobile berkonversi rendah melonjak dari 40% ke 70%. Latihan: Jelaskan langkah pandas untuk mendeteksi perubahan komposisi trafik seperti contoh tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Diagram kausal DAG formal di luar cakupan EDA deskriptif.</p>
@@ -2647,7 +2647,7 @@
   <details>
   <summary><h3>D. Analisis kohort retensi dasar dengan pandas</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 16D membahas analisis kohort retensi dasar dengan pandas dengan cakupan inti penentuan bulan akuisisi (cohort_month).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16D pada Bab 16 (Alur Kerja EDA Sistematis: Univariat hingga Multivariat) adalah Analisis kohort retensi dasar dengan pandas.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 16D, pembaca mampu mengukur berapa persen kelompok pengguna baru yang kembali bertransaksi pada bulan-bulan berikutnya.</p>
@@ -2679,7 +2679,7 @@
   <details>
   <summary><h3>E. Mencatat temuan, batasan data, dan hipotesis tindak lanjut</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 16E membahas mencatat temuan, batasan data, dan hipotesis tindak lanjut dengan cakupan inti struktur log temuan: fakta + bukti angka + grafik pendukung + kemungkinan bias + rekomendasi validasi.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16E pada Bab 16 (Alur Kerja EDA Sistematis: Univariat hingga Multivariat) adalah Mencatat temuan, batasan data, dan hipotesis tindak lanjut.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 16E, pembaca mampu memisahkan fakta yang terbukti di data dari dugaan sebab-akibat yang masih memerlukan eksperimen lanjutan.</p>
@@ -2718,7 +2718,7 @@
   <details>
   <summary><h3>A. Studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 17A membahas studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel dengan cakupan inti pemeriksaan skema 4 tabel.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17A pada Bab 17 (Studi Kasus Industri Analis Data End-to-End) adalah Studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 17A, pembaca mampu menyatukan tabel pesanan, item transaksi, pelanggan, dan produk ke satu tabel analitik bersih.</p>
@@ -2750,7 +2750,7 @@
   <details>
   <summary><h3>B. Studi kasus 1: segmentasi RFM pelanggan menggunakan pandas</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 17B membahas studi kasus 1: segmentasi rfm pelanggan menggunakan pandas dengan cakupan inti perhitungan r.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17B pada Bab 17 (Studi Kasus Industri Analis Data End-to-End) adalah Studi kasus 1: segmentasi RFM pelanggan menggunakan pandas.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 17B, pembaca mampu mengelompokkan pelanggan berdasarkan kebaruan (Recency), frekuensi (Frequency), dan nilai belanja (Monetary).</p>
@@ -2782,7 +2782,7 @@
   <details>
   <summary><h3>C. Studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 17C membahas studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi dengan cakupan inti resampling bulanan.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17C pada Bab 17 (Studi Kasus Industri Analis Data End-to-End) adalah Studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 17C, pembaca mampu mengevaluasi tren omzet bulanan, kontribusi Pareto 80/20 produk, serta performa tiap kanal pemasaran.</p>
@@ -2814,7 +2814,7 @@
   <details>
   <summary><h3>D. Studi kasus 2: EDA operasional layanan dan waktu respons (SLA)</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 17D membahas studi kasus 2: eda operasional layanan dan waktu respons (sla) dengan cakupan inti distribusi miring waktu penyelesaian.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17D pada Bab 17 (Studi Kasus Industri Analis Data End-to-End) adalah Studi kasus 2: EDA operasional layanan dan waktu respons (SLA).</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 17D, pembaca mampu menganalisis tiket dukungan pelanggan, waktu tunggu, serta persentase pelanggaran target layanan.</p>
@@ -2846,7 +2846,7 @@
   <details>
   <summary><h3>E. Refleksi kualitas keputusan dan penentuan metrik pantauan lanjut</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 17E membahas refleksi kualitas keputusan dan penentuan metrik pantauan lanjut dengan cakupan inti membedakan metrik laporan sesaat dari kpi pantauan.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17E pada Bab 17 (Studi Kasus Industri Analis Data End-to-End) adalah Refleksi kualitas keputusan dan penentuan metrik pantauan lanjut.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 17E, pembaca mampu menerjemahkan temuan dua studi kasus menjadi metrik pantauan berkala dan eksperimen verifikasi.</p>
@@ -2885,7 +2885,7 @@
   <details>
   <summary><h3>A. Merapikan notebook eksplorasi menjadi laporan yang terbaca</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 18A membahas merapikan notebook eksplorasi menjadi laporan yang terbaca dengan cakupan inti pola piramida terbalik.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18A pada Bab 18 (Sintesis, Pelaporan Analitik, dan Langkah Berikutnya) adalah Merapikan notebook eksplorasi menjadi laporan yang terbaca.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 18A, pembaca mampu menyusun urutan narasi dari konteks bisnis, temuan utama, hingga lampiran teknis agar mudah dipahami pembaca nonteknis.</p>
@@ -2917,7 +2917,7 @@
   <details>
   <summary><h3>B. Prinsip desain grafik yang jujur dan tahan salah tafsir</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 18B membahas prinsip desain grafik yang jujur dan tahan salah tafsir dengan cakupan inti daftar periksa kejujuran visual: sumbu nol pada batang.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18B pada Bab 18 (Sintesis, Pelaporan Analitik, dan Langkah Berikutnya) adalah Prinsip desain grafik yang jujur dan tahan salah tafsir.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 18B, pembaca mampu mengaudit visualisasi akhir dari distorsi skala, dekorasi berlebihan, dan ambiguitas label.</p>
@@ -2949,7 +2949,7 @@
   <details>
   <summary><h3>C. Daftar periksa etika data, privasi, dan dokumentasi asumsi</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 18C membahas daftar periksa etika data, privasi, dan dokumentasi asumsi dengan cakupan inti anonimisasi id/nama/email sebelum berbagi grafik atau sampel csv.</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18C pada Bab 18 (Sintesis, Pelaporan Analitik, dan Langkah Berikutnya) adalah Daftar periksa etika data, privasi, dan dokumentasi asumsi.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 18C, pembaca mampu memastikan praktik EDA menghormati kerahasiaan data pribadi dan transparansi keterbatasan sampel.</p>
@@ -2981,7 +2981,7 @@
   <details>
   <summary><h3>D. Glosarium cepat pola kode pandas dan NumPy paling sering dipakai</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 18D membahas glosarium cepat pola kode pandas dan numpy paling sering dipakai dengan cakupan inti pola seleksi (.loc/.iloc/query).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18D pada Bab 18 (Sintesis, Pelaporan Analitik, dan Langkah Berikutnya) adalah Glosarium cepat pola kode pandas dan NumPy paling sering dipakai.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 18D, pembaca mampu merangkum perintah esensial menjadi lembar referensi satu halaman untuk mempercepat pekerjaan harian.</p>
@@ -3013,7 +3013,7 @@
   <details>
   <summary><h3>E. Jembatan belajar ke probabilitas, visualisasi BI, dan pemodelan</h3></summary>
 
-  <p><strong>Brief:</strong> Subbab 18E membahas jembatan belajar ke probabilitas, visualisasi bi, dan pemodelan dengan cakupan inti kaitan eda menuju penalaran probabilitas/bayes (buku 23).</p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18E pada Bab 18 (Sintesis, Pelaporan Analitik, dan Langkah Berikutnya) adalah Jembatan belajar ke probabilitas, visualisasi BI, dan pemodelan.</p>
 
   <h4>Tujuan</h4>
   <p>Setelah menyelesaikan 18E, pembaca mampu memetakan rute pengembangan keterampilan pembaca setelah menuntaskan fondasi eksplorasi data.</p>
