@@ -228,7 +228,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memastikan $FV_n = NPV \times (1+r)^n$ cocok dengan akumulasi langsung seluruh arus.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji silang `PV -> FV` pada tingkat bunga $r$ yang sama. Sumber: [S1] Broverman (2017) §5.1.3; [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Uji silang <code>PV -> FV</code> pada tingkat bunga $r$ yang sama. Sumber: [S1] Broverman (2017) §5.1.3; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\sum_{t=0}^{n} CF_t (1+r)^{n-t} = NPV(r) \cdot (1+r)^n$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -251,7 +251,7 @@
 
   <details>
   <summary><h3>A. Aturan terima atau tolak proyek independen</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan ambang batas objektif `NPV > 0` untuk menciptakan nilai pemegang saham.</p>
+  <p><strong>Catatan:</strong> Menetapkan ambang batas objektif <code>NPV > 0</code> untuk menciptakan nilai pemegang saham.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengambil keputusan terima, netral, atau tolak beserta tafsir ekonominya.</p>
@@ -367,7 +367,7 @@
 
   <details>
   <summary><h3>A. Definisi matematis IRR</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan IRR sebagai akar persamaan `NPV(IRR) = 0`.</p>
+  <p><strong>Catatan:</strong> Merumuskan IRR sebagai akar persamaan <code>NPV(IRR) = 0</code>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memaknai IRR sebagai laju pengembalian persentase majemuk per periode dari proyek.</p>
@@ -392,21 +392,21 @@
   <p><strong>Catatan:</strong> Membandingkan IRR proyek terhadap biaya peluang modal (<em>hurdle rate</em>) $r$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan aturan `IRR > r` untuk proyek investasi konvensional.</p>
+  <p>Pembaca mampu menerapkan aturan <code>IRR > r</code> untuk proyek investasi konvensional.</p>
   <h4>Poin bahasan</h4>
   <p>Syarat proyek konvensional (arus negatif di awal, positif sesudahnya); perbedaan proyek pinjaman vs investasi. Sumber: [S1] Broverman (2017) §5.1.1; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk proyek investasi konvensional: terima jika $IRR \gt r$, tolak jika $IRR \lt r$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa tanda arus kas terlebih dahulu; pastikan ini proyek investasi (bukan penerimaan kas di depan) sebelum memakai aturan `IRR > r`.</p>
+  <p>Periksa tanda arus kas terlebih dahulu; pastikan ini proyek investasi (bukan penerimaan kas di depan) sebelum memakai aturan <code>IRR > r</code>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Proyek A memiliki $IRR = 15.98\% \gt r = 10\%$ sehingga diterima. Latihan: Mengapa aturan dibalik menjadi `IRR < r` bila kita meminjam uang di $t=0$?</p>
+  <p>Contoh: Proyek A memiliki $IRR = 15.98\% \gt r = 10\%$ sehingga diterima. Latihan: Mengapa aturan dibalik menjadi <code>IRR < r</code> bila kita meminjam uang di $t=0$?</p>
   <h4>Batas Cakupan</h4>
   <p>Kasus konflik dengan NPV dibahas khusus di Bab 6.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi aturan NPV Bab 3; diperiksa keunikannya di Subbab 4.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai aturan `IRR > r` pada arus kas bertanda `(+100, -115)` yang sebenarnya adalah pinjaman.</p>
+  <p>Memakai aturan <code>IRR > r</code> pada arus kas bertanda <code>(+100, -115)</code> yang sebenarnya adalah pinjaman.</p>
   </details>
 
   <details>
@@ -516,7 +516,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Coba $r_1 = 10\%$ dan $r_2 = 20\%$; persempit ke selang 1%–2% agar taksiran akurat hingga 2 desimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Proyek A, $NPV(15\%) = Rp1.684.885$ dan $NPV(16\%) = Rp-42.027$, memberi taksiran $IRR \approx 15{,}98\%$. Latihan: Lakukan interpolasi ulang di selang $[15{,}9\%, 15{,}9\%]$.</p>
+  <p>Contoh: Pada Proyek A, $NPV(15\%) = Rp1.684.885$ dan $NPV(16\%) = Rp-42.027$, memberi taksiran $IRR \approx 15{,}98\%$. Latihan: Lakukan interpolasi ulang di selang $[15{,}9\%, 16{,}0\%]$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode secant penuh.</p>
   <h4>Keterkaitan</h4>
@@ -536,7 +536,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $NPV(r_m) \gt 0$, geser batas bawah $r_1 \leftarrow r_m$; jika negatif, geser $r_2 \leftarrow r_m$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat iterasi dalam tabel 4 kolom: `Iter`, `r_lo`, `r_hi`, `NPV(r_mid)`.</p>
+  <p>Catat iterasi dalam tabel 4 kolom: <code>Iter</code>, <code>r_lo</code>, <code>r_hi</code>, <code>NPV(r_mid)</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Biseksi Proyek A dari $[10\%, 20\%]$ konvergen mulus menuju $IRR = 15.9753\%$. Latihan: Jalankan 4 iterasi biseksi pertama untuk proyek $(-80, +30, +35, +40)$.</p>
   <h4>Batas Cakupan</h4>
@@ -544,7 +544,7 @@
   <h4>Keterkaitan</h4>
   <p>Memberi alternatif stabil dibanding interpolasi Subbab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membalik aturan pembaruan batas ketika `NPV(r_mid)` bertanda negatif.</p>
+  <p>Membalik aturan pembaruan batas ketika <code>NPV(r_mid)</code> bertanda negatif.</p>
   </details>
 
   <details>
@@ -552,7 +552,7 @@
   <p><strong>Catatan:</strong> Memastikan IRR hasil hitung benar-benar membuat NPV mendekati nol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung residu `NPV(IRR)` dan menilai apakah sudah cukup kecil.</p>
+  <p>Pembaca mampu menghitung residu <code>NPV(IRR)</code> dan menilai apakah sudah cukup kecil.</p>
   <h4>Poin bahasan</h4>
   <p>Uji substitusi balik; batas toleransi residu absolut dibanding investasi awal. Sumber: [S1] Broverman (2017) §5.1.1–§5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
@@ -574,7 +574,7 @@
   <p><strong>Catatan:</strong> Mengenali proyek yang kurva NPV-nya tidak pernah memotong sumbu nol.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi kasus diskriminan negatif di mana `NPV(r) > 0` atau `< 0` untuk semua $r$.</p>
+  <p>Pembaca mampu memverifikasi kasus diskriminan negatif di mana <code>NPV(r) > 0</code> atau <code>< 0</code> untuk semua $r$.</p>
   <h4>Poin bahasan</h4>
   <p>Contoh kurva NPV tanpa akar riil; mengapa NPV tetap dapat langsung dipakai. Sumber: [S1] Broverman (2017) §5.1.1–§5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
@@ -602,7 +602,7 @@
   <p><strong>Catatan:</strong> Menunjukkan mengapa proyek kecil ber-IRR tinggi bisa kalah nilai dari proyek besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan konflik skala dengan menghitung `NPV` proyek selisih (<em>incremental</em>).</p>
+  <p>Pembaca mampu menyelesaikan konflik skala dengan menghitung <code>NPV</code> proyek selisih (<em>incremental</em>).</p>
   <h4>Poin bahasan</h4>
   <p>Perbandingan proyek Kecil (-10, +15) vs Besar (-100, +125) pada $r=10\%$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S1] Broverman (2017) §5.1.2.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -646,7 +646,7 @@
   <p><strong>Catatan:</strong> Mengamati satu jadwal proyek yang memiliki dua akar positif sekaligus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi contoh klasik dua akar IRR dan menjelaskan mengapa keduanya membingungkan aturan `IRR > r`.</p>
+  <p>Pembaca mampu memverifikasi contoh klasik dua akar IRR dan menjelaskan mengapa keduanya membingungkan aturan <code>IRR > r</code>.</p>
   <h4>Poin bahasan</h4>
   <p>Contoh arus penutupan tambang/reklaimasi: $(-100, +230, -132)$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S1] Broverman (2017) §5.1.2.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -764,7 +764,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung DPB pada tingkat diskonto $r$ dan memahami bahwa $DPB \gt PB$ untuk $r \gt 0$.</p>
   <h4>Poin bahasan</h4>
-  <p>Arus kumulatif terdiskonto; kaitan antara DPB berhingga dan `NPV > 0`. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Arus kumulatif terdiskonto; kaitan antara DPB berhingga dan <code>NPV > 0</code>. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$DPB$ tercapai saat $\sum_{t=0}^{DPB} CF_t (1+r)^{-t} = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -875,12 +875,12 @@
 
   <details>
   <summary><h3>B. Aturan keputusan PI untuk proyek independen</h3></summary>
-  <p><strong>Catatan:</strong> Menyetarakan aturan `PI > 1` dengan `NPV > 0`.</p>
+  <p><strong>Catatan:</strong> Menyetarakan aturan <code>PI > 1</code> dengan <code>NPV > 0</code>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menunjukkan bahwa PI selalu memberi putusan terima/tolak yang identik dengan NPV pada proyek independen.</p>
   <h4>Poin bahasan</h4>
-  <p>Ekuivalensi `PI > 1 <=> NPV > 0`; interpretasi `PI = 1,11` sebagai Rp1,11 PV per Rp1 biaya. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Ekuivalensi <code>PI > 1 <=> NPV > 0</code>; interpretasi <code>PI = 1,11</code> sebagai Rp1,11 PV per Rp1 biaya. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Terima jika $PI \gt 1$; tolak jika $PI \lt 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -980,7 +980,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis semua asumsi parameter ($r$, umur proyek) di baris atas tabel agar terpisah dari angka transaksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tabel Proyek A memuat 4 kolom ($t=0..3$) dengan baris `CF`, `Faktor (1+10%)^-t`, `PV`, dan `PV Kumulatif` berakhir di +Rp11.119.459. Latihan: Tambahkan baris `CF Nominal Kumulatif` untuk membaca PB sekaligus DPB.</p>
+  <p>Contoh: Tabel Proyek A memuat 4 kolom ($t=0..3$) dengan baris <code>CF</code>, <code>Faktor (1+10%)^-t</code>, <code>PV</code>, dan <code>PV Kumulatif</code> berakhir di +Rp11.119.459. Latihan: Tambahkan baris <code>CF Nominal Kumulatif</code> untuk membaca PB sekaligus DPB.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup laporan laba rugi akuntansi dan neraca lengkap.</p>
   <h4>Keterkaitan</h4>
@@ -1038,7 +1038,7 @@
   <p><strong>Catatan:</strong> Memverifikasi akurasi tabel melalui tiga cek silang cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memastikan sudut kanan bawah `PV Kumulatif` tepat sama dengan jumlah baris `PV`.</p>
+  <p>Pembaca mampu memastikan sudut kanan bawah <code>PV Kumulatif</code> tepat sama dengan jumlah baris <code>PV</code>.</p>
   <h4>Poin bahasan</h4>
   <p>Tiga cek: (1) jumlah NWC = 0; (2) total PV = akhir PV Kumulatif; (3) faktor $t=0$ = $1{,}000000$. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1046,13 +1046,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan cek tiga poin setiap kali satu angka input di tabel diubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika nilai sisa ditambahkan di $t=3$, `PV` dan `PV Kumulatif` sama-sama naik sebesar nilai sisa $\times v^3$. Latihan: Temukan baris yang keliru bila kedua total berselisih Rp10jt.</p>
+  <p>Contoh: Jika nilai sisa ditambahkan di $t=3$, <code>PV</code> dan <code>PV Kumulatif</code> sama-sama naik sebesar nilai sisa $\times v^3$. Latihan: Temukan baris yang keliru bila kedua total berselisih Rp10jt.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>audit trail</em> perangkat lunak ERP.</p>
   <h4>Keterkaitan</h4>
   <p>Menjamin mutu angka Bab 9; dipakai kembali pada kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa memperbarui rumus `SUM` ketika menambah satu tahun baru pada tabel.</p>
+  <p>Lupa memperbarui rumus <code>SUM</code> ketika menambah satu tahun baru pada tabel.</p>
   </details>
 
   <details>
@@ -1082,7 +1082,7 @@
   <p><strong>Catatan:</strong> Membakukan blok parameter di bagian atas lembar kerja proyek.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memisahkan seluruh angka asumsi (`r`, umur, inflasi, pajak) dari sel rumus utama.</p>
+  <p>Pembaca mampu memisahkan seluruh angka asumsi (<code>r</code>, umur, inflasi, pajak) dari sel rumus utama.</p>
   <h4>Poin bahasan</h4>
   <p>Format blok asumsi 5 baris standar agar mudah dipakai ulang. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1090,7 +1090,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Letakkan seluruh parameter di blok atas dengan warna atau penanda batas yang jelas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Blok asumsi Proyek A memuat `r=10%`, `n=3 thn`, `Inflasi=0%`, `Pajak=0%`, `CF_0=-Rp100jt`. Latihan: Buat blok asumsi untuk ekspansi Bab 18.</p>
+  <p>Contoh: Blok asumsi Proyek A memuat <code>r=10%</code>, <code>n=3 thn</code>, <code>Inflasi=0%</code>, <code>Pajak=0%</code>, <code>CF_0=-Rp100jt</code>. Latihan: Buat blok asumsi untuk ekspansi Bab 18.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proteksi sel lembar kerja.</p>
   <h4>Keterkaitan</h4>
@@ -1200,11 +1200,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyelesaikan seleksi 4 proyek dengan kombinasi layak dan mencatat sisa anggaran.</p>
   <h4>Poin bahasan</h4>
-  <p>Integrasi kendala anggaran + kendala `P1 dan P2 tidak boleh bersama`. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
+  <p>Integrasi kendala anggaran + kendala <code>P1 dan P2 tidak boleh bersama</code>. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tambahkan aturan penyaring: buang seluruh kombinasi yang melanggar syarat eksklusif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tabel 4 kolom: `Bundel`, `Total Biaya`, `Total NPV`, `Status`.</p>
+  <p>Buat tabel 4 kolom: <code>Bundel</code>, <code>Total Biaya</code>, <code>Total NPV</code>, <code>Status</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Anggaran $B=$ Rp150jt dengan Q1 (50jt, NPV 18jt), Q2 (70jt, NPV 22jt), Q3 (80jt, NPV 25jt), Q4 (60jt, NPV 19jt) serta Q2 dan Q3 saling meniadakan: bundel Q1+Q3 (130jt, NPV 43jt) mengalahkan Q1+Q4+lain yang melebihi $B$, sehingga Q1+Q3 dipilih. Latihan: Tentukan pilihan terbaik saat anggaran Rp200jt dan P1–P2 saling meniadakan.</p>
   <h4>Batas Cakupan</h4>
@@ -1274,7 +1274,7 @@
   <h4>Poin bahasan</h4>
   <p>Hubungan Fisher $(1 + r_{\text{nom}}) = (1 + r_{\text{riil}})(1 + \pi)$. Sumber: [S1] Broverman (2017) §5.1.2; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hasil NPV identik hanya bila pasangan `(Nominal, r_nom)` atau `(Riil, r_riil)` dipakai konsisten.</p>
+  <p>Hasil NPV identik hanya bila pasangan <code>(Nominal, r_nom)</code> atau <code>(Riil, r_riil)</code> dipakai konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek apakah proyeksi pendapatan sudah menaikkan harga tiap tahun sebesar inflasi.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1348,7 +1348,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$NPV = -CF_0 + \sum CF_t (1+r)^{-t}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel kecil 3 kolom (`t`, `CF_t`, `PV_t`) lalu jumlahkan.</p>
+  <p>Susun tabel kecil 3 kolom (<code>t</code>, <code>CF_t</code>, <code>PV_t</code>) lalu jumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada Proyek A ($r=10\%$), $NPV = Rp11.119.459$ (terima). Latihan: Hitung NPV untuk $(-80, +30, +35, +40)$ pada $r=12\%$.</p>
   <h4>Batas Cakupan</h4>
@@ -1383,7 +1383,7 @@
 
   <details>
   <summary><h3>C. Soal perbandingan dua proyek saling meniadakan</h3></summary>
-  <p><strong>Catatan:</strong> Melatih keputusan `max NPV` beserta cek EAA bila umurnya berbeda.</p>
+  <p><strong>Catatan:</strong> Melatih keputusan <code>max NPV</code> beserta cek EAA bila umurnya berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih di antara dua mesin berbeda harga maupun berbeda umur pakai.</p>
@@ -1472,7 +1472,7 @@
   <h4>Keterkaitan</h4>
   <p>Menguji Bab 5.A; dilanjutkan ke interpolasi di Subbab 13.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan koefisien `2 * CF_2` pada penyebut rumus kuadrat.</p>
+  <p>Lupa mengalikan koefisien <code>2 * CF_2</code> pada penyebut rumus kuadrat.</p>
   </details>
 
   <details>
@@ -1578,7 +1578,7 @@
   <h4>Poin bahasan</h4>
   <p>Pemisahan biaya relevan vs <em>sunk cost</em>; pengenalan biaya modal acuan. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan pola `CF_0, CF_1, ..., CF_n` beserta catatan asumsi `r`.</p>
+  <p>Gunakan pola <code>CF_0, CF_1, ..., CF_n</code> beserta catatan asumsi <code>r</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Garis bawahi semua angka waktu dan nilai rupiah, lalu pisahkan yang historis dari yang akan datang.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1618,7 +1618,7 @@
   <p><strong>Catatan:</strong> Memilih antara membuka cabang kopi versus membeli kendaraan distribusi baru.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan pilihan terbaik menggunakan aturan `max NPV` dan mengecek konflik terhadap IRR.</p>
+  <p>Pembaca mampu menentukan pilihan terbaik menggunakan aturan <code>max NPV</code> dan mengecek konflik terhadap IRR.</p>
   <h4>Poin bahasan</h4>
   <p>Pembandingan proyek berbeda skala dan berbeda umur. Sumber: [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1898,7 +1898,7 @@
   <h4>Poin bahasan</h4>
   <p>Integrasi konversi arus dan rumus Fisher. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan pasangan `(Nominal, r_nom)` dan `(Riil, r_riil)`.</p>
+  <p>Gunakan pasangan <code>(Nominal, r_nom)</code> dan <code>(Riil, r_riil)</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi bahwa kedua NPV tepat sama hingga pembulatan rupiah terdekat.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2010,11 +2010,11 @@
   <p><strong>Catatan:</strong> Melakukan uji silang aljabar antar-metrik agar tidak ada kesalahan hitung yang lolos.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan hubungan `NPV > 0 <=> IRR > r <=> MIRR > r <=> PI > 1 <=> DPB <= n` pada proyek konvensional.</p>
+  <p>Pembaca mampu membuktikan hubungan <code>NPV > 0 <=> IRR > r <=> MIRR > r <=> PI > 1 <=> DPB <= n</code> pada proyek konvensional.</p>
   <h4>Poin bahasan</h4>
   <p>Identitas lima-arah pada arus kas konvensional. Sumber: [S1] Broverman (2017) §5.1; [S2] Brealey, Myers, & Allen (2017).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika satu saja arah bertentangan (misal `NPV > 0` tapi `PI < 1`), pasti terjadi salah hitung.</p>
+  <p>Jika satu saja arah bertentangan (misal <code>NPV > 0</code> tapi <code>PI < 1</code>), pasti terjadi salah hitung.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa kelima tanda secara berurutan pada baris akhir <em>scorecard</em>.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2086,7 +2086,7 @@
   <h4>Poin bahasan</h4>
   <p>Kartu skor lengkap kasus ekspansi; verifikasi konsistensi tanda. Sumber: [S2] Brealey, Myers, & Allen (2017); [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek `NPV > 0 <=> IRR > 12% <=> MIRR > 12% <=> PI > 1`.</p>
+  <p>Cek <code>NPV > 0 <=> IRR > 12% <=> MIRR > 12% <=> PI > 1</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung PI dan PB/DPB dari tabel Subbab 18.B, lalu cari IRR melalui interpolasi linear.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2110,7 +2110,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Evaluasi ulang $NPV$ untuk setiap skenario secara terpisah (<em>ceteris paribus</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sajikan tabel skenario 3 baris berisi `Skenario`, `NPV`, dan `Putusan`.</p>
+  <p>Sajikan tabel skenario 3 baris berisi <code>Skenario</code>, <code>NPV</code>, dan <code>Putusan</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada bunga naik $r=15\%$, $NPV = +$Rp82,80jt; pada omzet turun $-15\%$, $NPV = +$Rp55,68jt — proyek tetap tangguh di atas nol pada kedua uji tekan. Latihan: Cari berapa persen maksimum omzet boleh turun sebelum NPV tepat nol.</p>
   <h4>Batas Cakupan</h4>
