@@ -95,11 +95,11 @@ def load_secrets_map() -> dict[str, str]:
 
 
 def collect_api_keys() -> list[tuple[str, str]]:
-    """Kumpulkan GEMINI_API_KEY_01..54 (atau varian angka) dan rotasi otomatis setiap sesi."""
+    """Kumpulkan GEMINI_API_KEY_01..74 (atau varian angka) dan rotasi otomatis setiap sesi."""
     secrets_map = load_secrets_map()
     numbered: dict[int, tuple[str, str]] = {}
 
-    for i in range(1, 55):
+    for i in range(1, 75):
         for candidate_name in (f"GEMINI_API_KEY_{i:02d}", f"GEMINI_API_KEY_{i}"):
             val = secrets_map.get(candidate_name, "").strip()
             if val:
@@ -110,7 +110,7 @@ def collect_api_keys() -> list[tuple[str, str]]:
         m = re.fullmatch(r"GEMINI_API_KEY_0*([1-9][0-9]*)", k, flags=re.IGNORECASE)
         if m:
             idx = int(m.group(1))
-            if 1 <= idx <= 54 and idx not in numbered:
+            if 1 <= idx <= 74 and idx not in numbered:
                 numbered[idx] = (f"GEMINI_API_KEY_{idx:02d}", val)
 
     keys: list[tuple[str, str]] = [numbered[idx] for idx in sorted(numbered)]
@@ -259,7 +259,7 @@ def build_generation_config(model_id: str, use_thinking: bool) -> dict:
 def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> tuple[str, str, str]:
     """
     Coba model terbaik terlebih dahulu; jika key aktif terkena limit/403/404/503,
-    otomatis rotasi ke key berikutnya (01..54) dengan jeda cooldown TPM/RPM
+    otomatis rotasi ke key berikutnya (01..74) dengan jeda cooldown TPM/RPM
     sebelum turun ke model cadangan.
     """
     last_err = ""
@@ -376,7 +376,7 @@ def post_commit_comment(sha: str, body: str) -> None:
 def main() -> int:
     keys = collect_api_keys()
     if not keys:
-        print("ERROR: Tidak ada GEMINI_API_KEY_01..54 yang terpasang di Secrets.", file=sys.stderr)
+        print("ERROR: Tidak ada GEMINI_API_KEY_01..74 yang terpasang di Secrets.", file=sys.stderr)
         return 1
     models = resolve_models(keys)
     print(f"Sesi rotasi key aktif: {len(keys)} key terdeteksi, mulai dari {keys[0][0]}. Prioritas model: {models[:6]}")
