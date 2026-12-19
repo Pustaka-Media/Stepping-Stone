@@ -1,276 +1,238 @@
 <h1>Aliran Maksimum dan Aliran Biaya Minimum</h1>
 
-<h2>Daftar Bab Buku 24</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / Rumpun 08. Matematika Terapan / Cabang 04. Jaringan, Proyek, dan Pemrograman Dinamis / Blueprint Buku 24.md.</p>
 
-<p><strong>Batas Cakupan:</strong> Buku 24 aliran maksimum dan aliran biaya minimum beserta alokasinya; teori aliran graf beserta algoritmanya menjadi milik cabang Matematika Diskrit Buku 24–31, rute serta kapasitas dasar menjadi milik Buku 23.</p>
+<p><strong>Sumber Utama Terverifikasi:</strong> <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
+
+<h2>Daftar Bab Buku 24</h2>
+<ol>
+  <li>Bab 1: Gagasan aliran maksimum</li>
+  <li>Bab 2: Lintasan penambah</li>
+  <li>Bab 3: Aliran balik</li>
+  <li>Bab 4: Potongan minimum</li>
+  <li>Bab 5: Hubungan aliran dan potongan</li>
+  <li>Bab 6: Aliran maksimum berulang</li>
+  <li>Bab 7: Gagasan aliran biaya minimum</li>
+  <li>Bab 8: Menyelesaikan aliran berbiaya minimum</li>
+  <li>Bab 9: Aliran pada jaringan bertingkat</li>
+  <li>Bab 10: Tabel aliran per ruas</li>
+  <li>Bab 11: Kesalahan umum aliran</li>
+  <li>Bab 12: Latihan aliran maksimum</li>
+  <li>Bab 13: Latihan biaya minimum</li>
+  <li>Bab 14: Soal cerita jaringan pipa air</li>
+  <li>Bab 15: Menaksir kapasitas angkut</li>
+  <li>Bab 16: Aliran dan perluasan jaringan</li>
+  <li>Bab 17: Gabungan aliran dan biaya</li>
+  <li>Bab 18: Kajian kasus kapasitas jalan lingkar</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan aliran maksimum</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui mengalirkan sebanyak mungkin; Sumber dan tujuan; Contoh jaringan kecil; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan aliran maksimum sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Formulasi masalah Maximum Flow, fungsi aliran layak, dan arti operasional nilai v(f). Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Mengalirkan sebanyak mungkin</h3></summary>
+  <summary><h3>A. Pengertian nilai aliran v(f) dari S ke T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengalirkan sebanyak mungkin secara tepat dalam rangkaian gagasan aliran maksimum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengalirkan sebanyak mungkin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung total aliran bersih yang keluar dari sumber S menuju tujuan T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengalirkan sebanyak mungkin dalam gagasan aliran maksimum</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian nilai aliran v(f) dari S ke T: v(f) = Σ f(S, j) - Σ f(j, S).</li>
+    <li>Menghitung total aliran bersih yang keluar dari sumber S menuju tujuan T.</li>
+    <li>Contoh acuan: Sumber S mengirim 8 lewat A dan 7 lewat B memberi nilai aliran v(f) = 15 unit/jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengalirkan sebanyak mungkin dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — mengalirkan sebanyak mungkin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan aliran maksimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>v(f) = Σ f(S, j) - Σ f(j, S) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengalirkan sebanyak mungkin bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan tidak ada kebocoran sehingga nilai masuk di T tepat sama dengan v(f).</p>
   <ul>
-    <li>Tulis ulang soal mengalirkan sebanyak mungkin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi v(f) = Σ f(S, j) - Σ f(j, S) sesuai konteks pengertian nilai aliran v(f) dari s ke t.</li>
+    <li>Jalankan langkah hitung: Pastikan tidak ada kebocoran sehingga nilai masuk di T tepat sama dengan v(f).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Sumber S mengirim 8 lewat A dan 7 lewat B memberi nilai aliran v(f) = 15 unit/jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan aliran maksimum diambil kasus yang memuat mengalirkan sebanyak mungkin, lalu mengalirkan sebanyak mungkin dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sumber S mengirim 8 lewat A dan 7 lewat B memberi nilai aliran v(f) = 15 unit/jam.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengalirkan sebanyak mungkin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengalirkan sebanyak mungkin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buktikan Σ f(i, T) = v(f) dari hukum kekekalan simpul.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan aliran maksimum. Ruang subbab berikutnya ("Sumber dan tujuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1A berfokus pada pengertian nilai aliran v(f) dari s ke t tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengalirkan sebanyak mungkin meletakkan bekal bagi seluruh rangkaian gagasan aliran maksimum. Ke depan, hasilnya diteruskan ke "Sumber dan tujuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan aliran maksimum dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengalirkan sebanyak mungkin, kekeliruan khas pembaca adalah tertukar antara mengalirkan sebanyak mungkin dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 1A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Sumber dan tujuan</h3></summary>
+  <summary><h3>B. Syarat batas kapasitas dan kekekalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber dan tujuan secara tepat dalam rangkaian gagasan aliran maksimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sumber tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menulis dua kendala wajib setiap masalah aliran maksimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sumber dalam gagasan aliran maksimum</li>
-    <li>Pokok tujuan pada subbab ini</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat batas kapasitas dan kekekalan: 0 ≤ f_ij ≤ u_ij dan Σ f_in = Σ f_out.</li>
+    <li>Menulis dua kendala wajib setiap masalah aliran maksimum.</li>
+    <li>Contoh acuan: Ruas dengan kapasitas 10 dapat dialiri 0..10 tetapi tidak pernah 11.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sumber dan tujuan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (sumber; tujuan) diurai lebih dulu, sebab kekeliruan pada gagasan aliran maksimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>0 ≤ f_ij ≤ u_ij dan Σ f_in = Σ f_out (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sumber dan tujuan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa setiap ruas dan simpul transit sebelum menaikkan nilai v(f).</p>
   <ul>
-    <li>Tulis ulang soal sumber dan tujuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi 0 ≤ f_ij ≤ u_ij dan Σ f_in = Σ f_out sesuai konteks syarat batas kapasitas dan kekekalan.</li>
+    <li>Jalankan langkah hitung: Periksa setiap ruas dan simpul transit sebelum menaikkan nilai v(f).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ruas dengan kapasitas 10 dapat dialiri 0..10 tetapi tidak pernah 11.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan aliran maksimum diambil kasus yang memuat sumber, lalu sumber dan tujuan dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ruas dengan kapasitas 10 dapat dialiri 0..10 tetapi tidak pernah 11.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sumber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sumber dan tujuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa aliran negatif tidak diperbolehkan pada graf asli?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan aliran maksimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengalirkan sebanyak mungkin") dan subbab berikutnya ("Contoh jaringan kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1B berfokus pada syarat batas kapasitas dan kekekalan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengalirkan sebanyak mungkin" sebagai bekal masuk; tanpa bekal itu, sumber dan tujuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jaringan kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan aliran maksimum dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 1B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh jaringan kecil</h3></summary>
+  <summary><h3>C. Mengenali tujuan maksimasi aliran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jaringan kecil secara tepat dalam rangkaian gagasan aliran maksimum. Pada akhir subbab, pembaca sanggup membedakan contoh jaringan kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan aliran maksimum.</p>
+  <p>Memahami aplikasi nyata di pipa air, lalu lintas tol, dan bandwidth data.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh jaringan kecil dalam gagasan aliran maksimum</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengenali tujuan maksimasi aliran: max v(f) pada graf berkapasitas G(V,E,u).</li>
+    <li>Memahami aplikasi nyata di pipa air, lalu lintas tol, dan bandwidth data.</li>
+    <li>Contoh acuan: Operator air bersih ingin memompa debit maksimum tanpa memecahkan pipa.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh jaringan kecil, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — contoh jaringan kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan aliran maksimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>max v(f) pada graf berkapasitas G(V,E,u) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh jaringan kecil.</p>
+  <p>Bedakan masalah memaksimalkan volume dari meminimalkan jarak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh jaringan kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi max v(f) pada graf berkapasitas G(V,E,u) sesuai konteks mengenali tujuan maksimasi aliran.</li>
+    <li>Jalankan langkah hitung: Bedakan masalah memaksimalkan volume dari meminimalkan jarak.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Operator air bersih ingin memompa debit maksimum tanpa memecahkan pipa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan aliran maksimum yang memuat contoh jaringan kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada contoh jaringan kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Operator air bersih ingin memompa debit maksimum tanpa memecahkan pipa.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh jaringan kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh jaringan kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berikan satu contoh masalah yang memadukan max flow dengan biaya.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan aliran maksimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sumber dan tujuan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1C berfokus pada mengenali tujuan maksimasi aliran tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumber dan tujuan" sebagai bekal masuk; tanpa bekal itu, contoh jaringan kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 1C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Menangani banyak sumber atau banyak tujuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan aliran maksimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatukan multi-sumber dengan satu super-source S* berkapasitas tak hingga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan aliran maksimum</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menangani banyak sumber atau banyak tujuan: Tambah S* → s_i (u = ∞) dan t_j → T* (u = ∞).</li>
+    <li>Menyatukan multi-sumber dengan satu super-source S* berkapasitas tak hingga.</li>
+    <li>Contoh acuan: Dua waduk dan tiga kota disederhanakan menjadi satu graf S* ke T*.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan aliran maksimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tambah S* → s_i (u = ∞) dan t_j → T* (u = ∞) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ubah masalah menjadi satu sumber-satu tujuan standar.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Tambah S* → s_i (u = ∞) dan t_j → T* (u = ∞) sesuai konteks menangani banyak sumber atau banyak tujuan.</li>
+    <li>Jalankan langkah hitung: Ubah masalah menjadi satu sumber-satu tujuan standar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua waduk dan tiga kota disederhanakan menjadi satu graf S* ke T*.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan aliran maksimum diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dua waduk dan tiga kota disederhanakan menjadi satu graf S* ke T*.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bila waduk A hanya memasok maksimal 50, berapa kapasitas S*→A?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan aliran maksimum. Ruang subbab sebelumnya ("Contoh jaringan kecil") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1D berfokus pada menangani banyak sumber atau banyak tujuan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jaringan kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan aliran maksimum dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 1D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Peta algoritma penyelesaian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian gagasan aliran maksimum. Pada akhir subbab, pembaca sanggup membedakan latihan memperbesar aliran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan aliran maksimum.</p>
+  <p>Memetakan Ford-Fulkerson, Edmonds-Karp, dan Min-Cost Flow pada buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam gagasan aliran maksimum</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Peta algoritma penyelesaian: Augmenting Path → Residual → Min-Cut.</li>
+    <li>Memetakan Ford-Fulkerson, Edmonds-Karp, dan Min-Cost Flow pada buku ini.</li>
+    <li>Contoh acuan: Algoritma Edmonds-Karp (BFS) menjamin berhenti cepat bahkan pada kapasitas besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memperbesar aliran dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — latihan memperbesar aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan aliran maksimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Augmenting Path → Residual → Min-Cut (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memperbesar aliran bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke konsep lintasan penambah di Bab 2.</p>
   <ul>
-    <li>Tulis ulang soal latihan memperbesar aliran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Augmenting Path → Residual → Min-Cut sesuai konteks peta algoritma penyelesaian.</li>
+    <li>Jalankan langkah hitung: Lanjut ke konsep lintasan penambah di Bab 2.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Algoritma Edmonds-Karp (BFS) menjamin berhenti cepat bahkan pada kapasitas besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan aliran maksimum diambil kasus yang memuat latihan memperbesar aliran, lalu latihan memperbesar aliran dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Algoritma Edmonds-Karp (BFS) menjamin berhenti cepat bahkan pada kapasitas besar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memperbesar aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memperbesar aliran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke lintasan penambah di Bab 2.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan aliran maksimum. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1E berfokus pada peta algoritma penyelesaian tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan aliran maksimum dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian gagasan aliran maksimum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa potongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa potongan dalam gagasan aliran maksimum</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa potongan, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa potongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan aliran maksimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa potongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa potongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan aliran maksimum yang memuat memeriksa potongan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa potongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa potongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa potongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan aliran maksimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memperbesar aliran" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan aliran maksimum untuk dipakai pada bab berikutnya, "Lintasan penambah". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa potongan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 1E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -279,223 +241,210 @@
 <details>
 <summary><h2>Bab 2: Lintasan penambah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui menambah aliran lewat lintasan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lintasan penambah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menemukan augmenting path dari S ke T dan menaikkan nilai aliran bertahap sebesar bottleneck residual. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Menambah aliran lewat lintasan</h3></summary>
+  <summary><h3>A. Definisi lintasan penambah (augmenting path)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah aliran lewat lintasan secara tepat dalam rangkaian lintasan penambah. Pada akhir subbab, pembaca sanggup membedakan menambah aliran lewat lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lintasan penambah.</p>
+  <p>Mencari rute dari S ke T di jaringan residual di mana setiap ruas memiliki r_ij &gt; 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambah aliran lewat lintasan dalam lintasan penambah</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi lintasan penambah (augmenting path): ∀(i,j) ∈ P: r_ij &gt; 0.</li>
+    <li>Mencari rute dari S ke T di jaringan residual di mana setiap ruas memiliki r_ij &gt; 0.</li>
+    <li>Contoh acuan: Lintasan S→A(8)→B(5)→T(10) adalah augmenting path sah karena seluruh sisa kapasitas positif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambah aliran lewat lintasan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — menambah aliran lewat lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lintasan penambah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>∀(i,j) ∈ P: r_ij di atas  0 (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambah aliran lewat lintasan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan pencarian lebar (BFS) atau dalam (DFS) untuk menemukan lintasan.</p>
   <ul>
-    <li>Berangkat dari definisi menambah aliran lewat lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi ∀(i,j) ∈ P: r_ij &gt; 0 sesuai konteks definisi lintasan penambah (augmenting path).</li>
+    <li>Jalankan langkah hitung: Gunakan pencarian lebar (BFS) atau dalam (DFS) untuk menemukan lintasan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lintasan S→A(8)→B(5)→T(10) adalah augmenting path sah karena seluruh sisa kapasitas positif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambah aliran lewat lintasan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menambah aliran lewat lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lintasan S→A(8)→B(5)→T(10) adalah augmenting path sah karena seluruh sisa kapasitas positif.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambah aliran lewat lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambah aliran lewat lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa lintasan dengan satu ruas sisa 0 bukan augmenting path?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lintasan penambah. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2A berfokus pada definisi lintasan penambah (augmenting path) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah aliran lewat lintasan meletakkan bekal bagi seluruh rangkaian lintasan penambah. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambah aliran lewat lintasan sebagai bahan mentahnya.</p>
+  <p>Subbab 2A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Menghitung kapasitas penambah Δ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian lintasan penambah. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lintasan penambah.</p>
+  <p>Mengambil nilai minimum sisa kapasitas sepanjang lintasan penambah P.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam lintasan penambah</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung kapasitas penambah Δ: Δ = min_{(i,j) ∈ P} r_ij.</li>
+    <li>Mengambil nilai minimum sisa kapasitas sepanjang lintasan penambah P.</li>
+    <li>Contoh acuan: Pada jalur S→A(8)→B(5)→T(10), nilai penambah adalah Δ = min(8,5,10) = 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lintasan penambah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Δ = min_{(i,j) ∈ P} r_ij (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tambahkan Δ pada nilai aliran total v(f).</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Δ = min_{(i,j) ∈ P} r_ij sesuai konteks menghitung kapasitas penambah δ.</li>
+    <li>Jalankan langkah hitung: Tambahkan Δ pada nilai aliran total v(f).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada jalur S→A(8)→B(5)→T(10), nilai penambah adalah Δ = min(8,5,10) = 5.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada jalur S→A(8)→B(5)→T(10), nilai penambah adalah Δ = min(8,5,10) = 5.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Perbarui nilai v(f) dari 0 menjadi 5 setelah langkah ini.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lintasan penambah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menambah aliran lewat lintasan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2B berfokus pada menghitung kapasitas penambah δ tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah aliran lewat lintasan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam lintasan penambah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 2B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Memperbarui kapasitas ruas searah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian lintasan penambah. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lintasan penambah.</p>
+  <p>Mengurangi sisa kapasitas maju sebesar Δ di setiap ruas lintasan P.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam lintasan penambah</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memperbarui kapasitas ruas searah: r_ij(baru) = r_ij(lama) - Δ.</li>
+    <li>Mengurangi sisa kapasitas maju sebesar Δ di setiap ruas lintasan P.</li>
+    <li>Contoh acuan: Sesudah Δ=5: S→A tersisa 3, A→B menjadi 0 (jenuh), dan B→T tersisa 5.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lintasan penambah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>r_ij(baru) = r_ij(lama) - Δ (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tandai ruas yang mencapai nol sebagai jenuh (saturated).</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi r_ij(baru) = r_ij(lama) - Δ sesuai konteks memperbarui kapasitas ruas searah.</li>
+    <li>Jalankan langkah hitung: Tandai ruas yang mencapai nol sebagai jenuh (saturated).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Sesudah Δ=5: S→A tersisa 3, A→B menjadi 0 (jenuh), dan B→T tersisa 5.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lintasan penambah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sesudah Δ=5: S→A tersisa 3, A→B menjadi 0 (jenuh), dan B→T tersisa 5.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Ruas mana yang langsung hilang dari graf residual maju?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lintasan penambah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2C berfokus pada memperbarui kapasitas ruas searah tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan lintasan penambah dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 2C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Kriteria berhenti algoritma</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian lintasan penambah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengakhiri iterasi ketika tidak ada lagi jalur residual dari S ke T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam lintasan penambah</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kriteria berhenti algoritma: Berhenti ⇔ tidak ada augmenting path S→T.</li>
+    <li>Mengakhiri iterasi ketika tidak ada lagi jalur residual dari S ke T.</li>
+    <li>Contoh acuan: Jika semua ruas keluar S sudah jenuh, algoritma langsung berhenti optimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada lintasan penambah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Berhenti ⇔ tidak ada augmenting path S→T (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pada titik berhenti, nilai v(f) saat itu dijamin merupakan aliran maksimum.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Berhenti ⇔ tidak ada augmenting path S→T sesuai konteks kriteria berhenti algoritma.</li>
+    <li>Jalankan langkah hitung: Pada titik berhenti, nilai v(f) saat itu dijamin merupakan aliran maksimum.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika semua ruas keluar S sudah jenuh, algoritma langsung berhenti optimal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika semua ruas keluar S sudah jenuh, algoritma langsung berhenti optimal.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apakah ada kasus ketika S masih punya sisa namun T tak terjangkau?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lintasan penambah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2D berfokus pada kriteria berhenti algoritma tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab 2D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa potongan</h3></summary>
+  <summary><h3>E. Ringkasan iterasi Ford-Fulkerson</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian lintasan penambah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa potongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merekam tabel (Iterasi, Lintasan P, Δ, Aliran Kumulatif) agar mudah diaudit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa potongan dalam lintasan penambah</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ringkasan iterasi Ford-Fulkerson: Catat setiap langkah tanpa melompati.</li>
+    <li>Merekam tabel (Iterasi, Lintasan P, Δ, Aliran Kumulatif) agar mudah diaudit.</li>
+    <li>Contoh acuan: Tiga lintasan dengan Δ = 5, 4, 3 menghasilkan total aliran maksimum 12.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa potongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di lintasan penambah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Catat setiap langkah tanpa melompati (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa total kolom Δ tepat sama dengan nilai akhir v(f).</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Catat setiap langkah tanpa melompati sesuai konteks ringkasan iterasi ford-fulkerson.</li>
+    <li>Jalankan langkah hitung: Periksa total kolom Δ tepat sama dengan nilai akhir v(f).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tiga lintasan dengan Δ = 5, 4, 3 menghasilkan total aliran maksimum 12.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tiga lintasan dengan Δ = 5, 4, 3 menghasilkan total aliran maksimum 12.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke konsep aliran balik di Bab 3.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lintasan penambah. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2E berfokus pada ringkasan iterasi ford-fulkerson tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lintasan penambah untuk dipakai pada bab berikutnya, "Aliran balik". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
+  <p>Subbab 2E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -504,220 +453,210 @@
 <details>
 <summary><h2>Bab 3: Aliran balik</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui menghapus aliran lama; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aliran balik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membangun ruas balik (backward edge) pada jaringan residual untuk mengoreksi alokasi awal suboptimal. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Menghapus aliran lama</h3></summary>
+  <summary><h3>A. Mengapa ruas balik sangat penting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghapus aliran lama secara tepat dalam rangkaian aliran balik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghapus aliran lama dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghindari jebakan algoritma serakah yang mengunci ruas tengah secara keliru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghapus aliran lama dalam aliran balik</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa ruas balik sangat penting: Aliran maju f_ij membuka ruas balik j→i sebesar f_ij.</li>
+    <li>Menghindari jebakan algoritma serakah yang mengunci ruas tengah secara keliru.</li>
+    <li>Contoh acuan: Jaringan berlian klasik hanya mencapai aliran maksimum 20 jika aliran awal di tengah bisa ditarik balik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghapus aliran lama sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — menghapus aliran lama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran balik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aliran maju f_ij membuka ruas balik j→i sebesar f_ij (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghapus aliran lama diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan ruas balik sebagai mekanisme 'membatalkan dan mengalihkan' aliran.</p>
   <ul>
-    <li>Berangkat dari definisi menghapus aliran lama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Aliran maju f_ij membuka ruas balik j→i sebesar f_ij sesuai konteks mengapa ruas balik sangat penting.</li>
+    <li>Jalankan langkah hitung: Gunakan ruas balik sebagai mekanisme 'membatalkan dan mengalihkan' aliran.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jaringan berlian klasik hanya mencapai aliran maksimum 20 jika aliran awal di tengah bisa ditarik balik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghapus aliran lama dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada menghapus aliran lama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jaringan berlian klasik hanya mencapai aliran maksimum 20 jika aliran awal di tengah bisa ditarik balik.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghapus aliran lama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghapus aliran lama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa yang terjadi jika kita melarang ruas balik pada graf berlian?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aliran balik. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3A berfokus pada mengapa ruas balik sangat penting tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghapus aliran lama meletakkan bekal bagi seluruh rangkaian aliran balik. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghapus aliran lama sebagai bahan mentahnya.</p>
+  <p>Subbab 3A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Mekanisme graf residual G_f</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian aliran balik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatukan ruas maju (u_ij - f_ij) dan ruas balik (f_ij) dalam satu diagram.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam aliran balik</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mekanisme graf residual G_f: r(i,j) = u_ij - f_ij ; r(j,i) = f_ij.</li>
+    <li>Menyatukan ruas maju (u_ij - f_ij) dan ruas balik (f_ij) dalam satu diagram.</li>
+    <li>Contoh acuan: Ruas A→B (u=10, f=6) menghasilkan r(A,B)=4 dan ruas balik r(B,A)=6.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada aliran balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>r(i,j) = u_ij - f_ij ; r(j,i) = f_ij (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Sertakan hanya panah yang memiliki nilai residual &gt; 0.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi r(i,j) = u_ij - f_ij ; r(j,i) = f_ij sesuai konteks mekanisme graf residual g_f.</li>
+    <li>Jalankan langkah hitung: Sertakan hanya panah yang memiliki nilai residual &gt; 0.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ruas A→B (u=10, f=6) menghasilkan r(A,B)=4 dan ruas balik r(B,A)=6.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran balik yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Ruas A→B (u=10, f=6) menghasilkan r(A,B)=4 dan ruas balik r(B,A)=6.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung kedua nilai residual jika f_AB dinaikkan menjadi 10.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran balik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghapus aliran lama") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3B berfokus pada mekanisme graf residual g_f tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghapus aliran lama" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 3B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengurangi aliran saat melintasi ruas balik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aliran balik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami bahwa mengirim Δ lewat ruas balik j→i berarti mengurangi f_ij sebesar Δ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam aliran balik</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengurangi aliran saat melintasi ruas balik: Maju: f_ij + Δ ; Balik: f_ij - Δ.</li>
+    <li>Memahami bahwa mengirim Δ lewat ruas balik j→i berarti mengurangi f_ij sebesar Δ.</li>
+    <li>Contoh acuan: Mengalirkan 3 lewat ruas balik B→A menurunkan aliran A→B dari 6 menjadi 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada aliran balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Maju: f_ij + Δ ; Balik: f_ij - Δ (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pastikan hasil f_ij baru tetap memenuhi 0 ≤ f_ij ≤ u_ij.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Maju: f_ij + Δ ; Balik: f_ij - Δ sesuai konteks mengurangi aliran saat melintasi ruas balik.</li>
+    <li>Jalankan langkah hitung: Pastikan hasil f_ij baru tetap memenuhi 0 ≤ f_ij ≤ u_ij.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mengalirkan 3 lewat ruas balik B→A menurunkan aliran A→B dari 6 menjadi 3.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Mengalirkan 3 lewat ruas balik B→A menurunkan aliran A→B dari 6 menjadi 3.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Verifikasi kekekalan simpul A dan B tetap terjaga!</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran balik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3C berfokus pada mengurangi aliran saat melintasi ruas balik tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 3C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menelusuri contoh klasik pengalihan aliran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian aliran balik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengerjakan ulang graf 4 simpul di mana iterasi 2 menggunakan ruas balik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam aliran balik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menelusuri contoh klasik pengalihan aliran: Iterasi 1: S→A→B→T; Iterasi 2: S→B→A→T.</li>
+    <li>Mengerjakan ulang graf 4 simpul di mana iterasi 2 menggunakan ruas balik.</li>
+    <li>Contoh acuan: Aliran balik di B→A melepaskan ruang di A untuk dialirkan langsung ke T.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada aliran balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Iterasi 1: S→A→B→T; Iterasi 2: S→B→A→T (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Amati total aliran melonjak dari suboptimal 10 ke optimal 20.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Iterasi 1: S→A→B→T; Iterasi 2: S→B→A→T sesuai konteks menelusuri contoh klasik pengalihan aliran.</li>
+    <li>Jalankan langkah hitung: Amati total aliran melonjak dari suboptimal 10 ke optimal 20.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Aliran balik di B→A melepaskan ruang di A untuk dialirkan langsung ke T.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran balik yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Aliran balik di B→A melepaskan ruang di A untuk dialirkan langsung ke T.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Gambar graf akhir f_ij tanpa menyertakan ruas balik bantu.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran balik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3D berfokus pada menelusuri contoh klasik pengalihan aliran tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 3D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Validasi hasil akhir terhadap kapasitas asli</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian aliran balik. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aliran balik.</p>
+  <p>Memastikan aliran bersih akhir f_ij selalu positif dan memenuhi batas u_ij.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam aliran balik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Validasi hasil akhir terhadap kapasitas asli: 0 ≤ f_ij ≤ u_ij setelah pembatalan.</li>
+    <li>Memastikan aliran bersih akhir f_ij selalu positif dan memenuhi batas u_ij.</li>
+    <li>Contoh acuan: Seluruh ruas balik tidak pernah muncul pada solusi aliran akhir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada aliran balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>0 ≤ f_ij ≤ u_ij setelah pembatalan (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lanjut ke konsep potongan minimum di Bab 4.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi 0 ≤ f_ij ≤ u_ij setelah pembatalan sesuai konteks validasi hasil akhir terhadap kapasitas asli.</li>
+    <li>Jalankan langkah hitung: Lanjut ke konsep potongan minimum di Bab 4.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Seluruh ruas balik tidak pernah muncul pada solusi aliran akhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Seluruh ruas balik tidak pernah muncul pada solusi aliran akhir.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke potongan minimum di Bab 4.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran balik. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3E berfokus pada validasi hasil akhir terhadap kapasitas asli tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aliran balik untuk dipakai pada bab berikutnya, "Potongan minimum". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 3E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -726,263 +665,210 @@
 <details>
 <summary><h2>Bab 4: Potongan minimum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui memotong jaringan menjadi dua; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan potongan minimum sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Definisi partisi s-t cut (A, B), penghitungan kapasitas potongan, dan pencarian min-cut. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Memotong jaringan menjadi dua</h3></summary>
+  <summary><h3>A. Definisi partisi s-t cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memotong jaringan menjadi dua secara tepat dalam rangkaian potongan minimum. Pada akhir subbab, pembaca sanggup membedakan memotong jaringan menjadi dua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam potongan minimum.</p>
+  <p>Membagi seluruh simpul V menjadi dua himpunan saling lepas A (memuat S) dan B (memuat T).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memotong jaringan menjadi dua dalam potongan minimum</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi partisi s-t cut: V = A ∪ B, A ∩ B = ∅, S ∈ A, T ∈ B.</li>
+    <li>Membagi seluruh simpul V menjadi dua himpunan saling lepas A (memuat S) dan B (memuat T).</li>
+    <li>Contoh acuan: Pada 4 simpul (S, A, B, T), terdapat 2^2 = 4 kemungkinan partisi s-t cut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memotong jaringan menjadi dua, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memotong jaringan menjadi dua) diurai lebih dulu, sebab kekeliruan pada potongan minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>V = A ∪ B, A ∩ B = ∅, S ∈ A, T ∈ B (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memotong jaringan menjadi dua.</p>
+  <p>Tentukan semua kombinasi partisi valid untuk jaringan kecil.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memotong jaringan menjadi dua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi V = A ∪ B, A ∩ B = ∅, S ∈ A, T ∈ B sesuai konteks definisi partisi s-t cut.</li>
+    <li>Jalankan langkah hitung: Tentukan semua kombinasi partisi valid untuk jaringan kecil.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada 4 simpul (S, A, B, T), terdapat 2^2 = 4 kemungkinan partisi s-t cut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang potongan minimum yang memuat memotong jaringan menjadi dua: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memotong jaringan menjadi dua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada 4 simpul (S, A, B, T), terdapat 2^2 = 4 kemungkinan partisi s-t cut.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memotong jaringan menjadi dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memotong jaringan menjadi dua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa jumlah kemungkinan s-t cut untuk graf dengan 6 simpul total?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini potongan minimum dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4A berfokus pada definisi partisi s-t cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memotong jaringan menjadi dua meletakkan bekal bagi seluruh rangkaian potongan minimum. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 4A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Menghitung kapasitas potongan c(A, B)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian potongan minimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan kapasitas hanya ruas yang bergerak searah dari A menuju B.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam potongan minimum</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung kapasitas potongan c(A, B): c(A, B) = Σ_{i ∈ A, j ∈ B} u_ij.</li>
+    <li>Menjumlahkan kapasitas hanya ruas yang bergerak searah dari A menuju B.</li>
+    <li>Contoh acuan: Jika ruas A→B berkapasitas 8 dan 5 sedangkan B→A berkapasitas 10, kapasitas cut = 8 + 5 = 13.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada potongan minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>c(A, B) = Σ_{i ∈ A, j ∈ B} u_ij (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Abaikan ruas yang bergerak berlawanan arah dari B kembali ke A.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi c(A, B) = Σ_{i ∈ A, j ∈ B} u_ij sesuai konteks menghitung kapasitas potongan c(a, b).</li>
+    <li>Jalankan langkah hitung: Abaikan ruas yang bergerak berlawanan arah dari B kembali ke A.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika ruas A→B berkapasitas 8 dan 5 sedangkan B→A berkapasitas 10, kapasitas cut = 8 + 5 = 13.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi potongan minimum diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika ruas A→B berkapasitas 8 dan 5 sedangkan B→A berkapasitas 10, kapasitas cut = 8 + 5 = 13.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa ruas balik B→A tidak dihitung dalam kapasitas potongan?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam potongan minimum. Ruang subbab sebelumnya ("Memotong jaringan menjadi dua") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4B berfokus pada menghitung kapasitas potongan c(a, b) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memotong jaringan menjadi dua" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan potongan minimum dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 4B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengenali batas atas nilai aliran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian potongan minimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan setiap aliran layak v(f) tidak pernah melampaui kapasitas potongan mana pun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam potongan minimum</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengenali batas atas nilai aliran: v(f) ≤ c(A, B) untuk semua cut (A, B).</li>
+    <li>Membuktikan setiap aliran layak v(f) tidak pernah melampaui kapasitas potongan mana pun.</li>
+    <li>Contoh acuan: Cut terkecil 15 langsung membuktikan tidak mungkin ada aliran sebesar 18.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam potongan minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>v(f) ≤ c(A, B) untuk semua cut (A, B) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan potongan terkecil yang terlihat untuk menaksir batas atas aliran.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi v(f) ≤ c(A, B) untuk semua cut (A, B) sesuai konteks mengenali batas atas nilai aliran.</li>
+    <li>Jalankan langkah hitung: Gunakan potongan terkecil yang terlihat untuk menaksir batas atas aliran.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Cut terkecil 15 langsung membuktikan tidak mungkin ada aliran sebesar 18.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Cut terkecil 15 langsung membuktikan tidak mungkin ada aliran sebesar 18.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Cari satu cut yang segera menggagalkan klaim aliran 25.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam potongan minimum. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4C berfokus pada mengenali batas atas nilai aliran tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 4C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menemukan min-cut dari graf residual akhir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian potongan minimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengumpulkan semua simpul yang masih terjangkau dari S di graf residual akhir ke himpunan A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam potongan minimum</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menemukan min-cut dari graf residual akhir: A = {v : ada jalur S→v di G_f}; B = V \ A.</li>
+    <li>Mengumpulkan semua simpul yang masih terjangkau dari S di graf residual akhir ke himpunan A.</li>
+    <li>Contoh acuan: Jika setelah iterasi berakhir hanya S dan A yang terjangkau, min-cut memisahkan {S,A} dari {B,T}.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam potongan minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>A = {v : ada jalur S→v di G_f}; B = V \ A (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Jumlahkan kapasitas seluruh ruas asli dari A ke B.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi A = {v : ada jalur S→v di G_f}; B = V \ A sesuai konteks menemukan min-cut dari graf residual akhir.</li>
+    <li>Jalankan langkah hitung: Jumlahkan kapasitas seluruh ruas asli dari A ke B.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika setelah iterasi berakhir hanya S dan A yang terjangkau, min-cut memisahkan {S,A} dari {B,T}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang potongan minimum yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika setelah iterasi berakhir hanya S dan A yang terjangkau, min-cut memisahkan {S,A} dari {B,T}.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi bahwa seluruh ruas penyeberangan A→B pasti jenuh penuh.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam potongan minimum. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4D berfokus pada menemukan min-cut dari graf residual akhir tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 4D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Arti manajerial potongan minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian potongan minimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memperbesar aliran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan ruas-ruas di min-cut sebagai prioritas utama ekspansi kapasitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam potongan minimum</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Arti manajerial potongan minimum: Melebarkan ruas di luar min-cut tidak menaikkan max flow.</li>
+    <li>Menunjukkan ruas-ruas di min-cut sebagai prioritas utama ekspansi kapasitas.</li>
+    <li>Contoh acuan: Proyek pelebaran yang menyentuh satu ruas min-cut langsung membuka potensi debit baru.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memperbesar aliran sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — latihan memperbesar aliran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam potongan minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Melebarkan ruas di luar min-cut tidak menaikkan max flow (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memperbesar aliran diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Fokuskan anggaran investasi hanya pada ruas penyeberangan min-cut.</p>
   <ul>
-    <li>Berangkat dari definisi latihan memperbesar aliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Melebarkan ruas di luar min-cut tidak menaikkan max flow sesuai konteks arti manajerial potongan minimum.</li>
+    <li>Jalankan langkah hitung: Fokuskan anggaran investasi hanya pada ruas penyeberangan min-cut.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek pelebaran yang menyentuh satu ruas min-cut langsung membuka potensi debit baru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memperbesar aliran dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada latihan memperbesar aliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Proyek pelebaran yang menyentuh satu ruas min-cut langsung membuka potensi debit baru.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memperbesar aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memperbesar aliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke teorema Max-Flow Min-Cut di Bab 5.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam potongan minimum. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4E berfokus pada arti manajerial potongan minimum tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memperbesar aliran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian potongan minimum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa potongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa potongan dalam potongan minimum</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa potongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam potongan minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam potongan minimum. Ruang subbab sebelumnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memperbesar aliran" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal potongan minimum untuk dipakai pada bab berikutnya, "Hubungan aliran dan potongan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
+  <p>Subbab 4E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -991,229 +877,210 @@
 <details>
 <summary><h2>Bab 5: Hubungan aliran dan potongan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hubungan aliran dan potongan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Teorema Max-Flow Min-Cut sebagai sertifikat optimalitas matematis paling elegan di riset operasi. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pernyataan teorema Max-Flow Min-Cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hubungan aliran dan potongan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan aliran dan potongan.</p>
+  <p>Menyetarakan nilai aliran maksimum dengan kapasitas potongan minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam hubungan aliran dan potongan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pernyataan teorema Max-Flow Min-Cut: max v(f) = min c(A, B).</li>
+    <li>Menyetarakan nilai aliran maksimum dengan kapasitas potongan minimum.</li>
+    <li>Contoh acuan: Menemukan v(f)=15 sekaligus cut bernilai 15 langsung mengesahkan optimalitas tanpa ragu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada hubungan aliran dan potongan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>max v(f) = min c(A, B) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan persamaan ini sebagai bukti mutlak bahwa solusi tidak bisa diperbaiki lagi.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi max v(f) = min c(A, B) sesuai konteks pernyataan teorema max-flow min-cut.</li>
+    <li>Jalankan langkah hitung: Gunakan persamaan ini sebagai bukti mutlak bahwa solusi tidak bisa diperbaiki lagi.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menemukan v(f)=15 sekaligus cut bernilai 15 langsung mengesahkan optimalitas tanpa ragu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan aliran dan potongan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menemukan v(f)=15 sekaligus cut bernilai 15 langsung mengesahkan optimalitas tanpa ragu.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa v(f)=12 dan cut=15 berarti masih ada augmenting path?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan aliran dan potongan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5A berfokus pada pernyataan teorema max-flow min-cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian hubungan aliran dan potongan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan hubungan aliran dan potongan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 5A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Tiga kondisi ekuivalen optimalitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hubungan aliran dan potongan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan aliran dan potongan.</p>
+  <p>Memahami kesetaraan: tidak ada augmenting path, v(f)=c(A,B), dan aliran maksimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam hubungan aliran dan potongan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tiga kondisi ekuivalen optimalitas: 1) f max ⇔ 2) no aug path ⇔ 3) ∃ cut c=v(f).</li>
+    <li>Memahami kesetaraan: tidak ada augmenting path, v(f)=c(A,B), dan aliran maksimum.</li>
+    <li>Contoh acuan: Ketiadaan jalur di G_f otomatis menghasilkan partisi {A, B} yang tepat bernilai v(f).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan aliran dan potongan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>1) f max ⇔ 2) no aug path ⇔ 3) ∃ cut c=v(f) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan salah satu kondisi untuk memverifikasi kedua kondisi lainnya.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi 1) f max ⇔ 2) no aug path ⇔ 3) ∃ cut c=v(f) sesuai konteks tiga kondisi ekuivalen optimalitas.</li>
+    <li>Jalankan langkah hitung: Gunakan salah satu kondisi untuk memverifikasi kedua kondisi lainnya.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ketiadaan jalur di G_f otomatis menghasilkan partisi {A, B} yang tepat bernilai v(f).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan aliran dan potongan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ketiadaan jalur di G_f otomatis menghasilkan partisi {A, B} yang tepat bernilai v(f).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tunjukkan bahwa seluruh ruas B→A pada min-cut pasti beraliran 0.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hubungan aliran dan potongan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5B berfokus pada tiga kondisi ekuivalen optimalitas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan hubungan aliran dan potongan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 5B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Uji dualitas sebagai sertifikat jawaban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hubungan aliran dan potongan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan keuntungan menyediakan kedua angka (aliran dan cut) dalam laporan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam hubungan aliran dan potongan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji dualitas sebagai sertifikat jawaban: v(f) adalah batas bawah; c(A,B) batas atas.</li>
+    <li>Menjelaskan keuntungan menyediakan kedua angka (aliran dan cut) dalam laporan.</li>
+    <li>Contoh acuan: Menyertakan himpunan A={S,A} dan B={B,T} membuat laporan langsung dapat diaudit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan aliran dan potongan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>v(f) adalah batas bawah; c(A,B) batas atas (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Bila batas bawah = batas atas, celah optimalitas tepat 0%.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi v(f) adalah batas bawah; c(A,B) batas atas sesuai konteks uji dualitas sebagai sertifikat jawaban.</li>
+    <li>Jalankan langkah hitung: Bila batas bawah = batas atas, celah optimalitas tepat 0%.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menyertakan himpunan A={S,A} dan B={B,T} membuat laporan langsung dapat diaudit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan aliran dan potongan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menyertakan himpunan A={S,A} dan B={B,T} membuat laporan langsung dapat diaudit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buat contoh sertifikat optimalitas untuk jaringan 4 simpul.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hubungan aliran dan potongan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5C berfokus pada uji dualitas sebagai sertifikat jawaban tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 5C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Kepekaan max flow terhadap perubahan kapasitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hubungan aliran dan potongan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung dampak penambahan 1 unit kapasitas pada ruas min-cut vs non-min-cut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam hubungan aliran dan potongan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kepekaan max flow terhadap perubahan kapasitas: Ruas min-cut: +1 bisa menaikkan max flow.</li>
+    <li>Menghitung dampak penambahan 1 unit kapasitas pada ruas min-cut vs non-min-cut.</li>
+    <li>Contoh acuan: Menambah kapasitas ruas di luar min-cut memberi dampak nol pada max flow.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan aliran dan potongan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ruas min-cut: +1 bisa menaikkan max flow (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Cek apakah ada min-cut alternatif lain yang menahan aliran.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Ruas min-cut: +1 bisa menaikkan max flow sesuai konteks kepekaan max flow terhadap perubahan kapasitas.</li>
+    <li>Jalankan langkah hitung: Cek apakah ada min-cut alternatif lain yang menahan aliran.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menambah kapasitas ruas di luar min-cut memberi dampak nol pada max flow.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan aliran dan potongan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menambah kapasitas ruas di luar min-cut memberi dampak nol pada max flow.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Identifikasi kondisi ketika dua min-cut kembar sama-sama membatasi.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hubungan aliran dan potongan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5D berfokus pada kepekaan max flow terhadap perubahan kapasitas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 5D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa potongan</h3></summary>
+  <summary><h3>E. Ringkasan teori dasar sebelum Bab 6</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian hubungan aliran dan potongan. Pada akhir subbab, pembaca sanggup membedakan memeriksa potongan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan aliran dan potongan.</p>
+  <p>Menyiapkan transisi ke strategi mempercepat iterasi dan masalah biaya minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa potongan dalam hubungan aliran dan potongan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ringkasan teori dasar sebelum Bab 6: Teori selesai → Praktik &amp; Min-Cost.</li>
+    <li>Menyiapkan transisi ke strategi mempercepat iterasi dan masalah biaya minimum.</li>
+    <li>Contoh acuan: Teorema Max-Flow Min-Cut menjadi tolok ukur seluruh latihan Bab 12.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa potongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan aliran dan potongan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Teori selesai → Praktik &amp; Min-Cost (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 5 dengan penguatan bukti silang.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Teori selesai → Praktik &amp; Min-Cost sesuai konteks ringkasan teori dasar sebelum bab 6.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 5 dengan penguatan bukti silang.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Teorema Max-Flow Min-Cut menjadi tolok ukur seluruh latihan Bab 12.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Teorema Max-Flow Min-Cut menjadi tolok ukur seluruh latihan Bab 12.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke aliran maksimum berulang di Bab 6.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hubungan aliran dan potongan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5E berfokus pada ringkasan teori dasar sebelum bab 6 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan aliran dan potongan untuk dipakai pada bab berikutnya, "Aliran maksimum berulang". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
+  <p>Subbab 5E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1222,226 +1089,210 @@
 <details>
 <summary><h2>Bab 6: Aliran maksimum berulang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aliran maksimum berulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Algoritma Edmonds-Karp (BFS jalur terpendek) dan penanganan kapasitas bernilai besar/pecahan. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Aturan BFS pada algoritma Edmonds-Karp</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian aliran maksimum berulang. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aliran maksimum berulang.</p>
+  <p>Memilih selalu lintasan penambah dengan jumlah ruas paling sedikit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam aliran maksimum berulang</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Aturan BFS pada algoritma Edmonds-Karp: Pilih P dengan hop count minimum.</li>
+    <li>Memilih selalu lintasan penambah dengan jumlah ruas paling sedikit.</li>
+    <li>Contoh acuan: Pemilihan jalur 2 ruas menghindari bolak-balik ribuan kali pada kapasitas besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran maksimum berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pilih P dengan hop count minimum (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan antrean (queue) sederhana saat mencari di G_f.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Pilih P dengan hop count minimum sesuai konteks aturan bfs pada algoritma edmonds-karp.</li>
+    <li>Jalankan langkah hitung: Gunakan antrean (queue) sederhana saat mencari di G_f.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pemilihan jalur 2 ruas menghindari bolak-balik ribuan kali pada kapasitas besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pemilihan jalur 2 ruas menghindari bolak-balik ribuan kali pada kapasitas besar.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan jumlah iterasi BFS vs pemilihan acak DFS pada graf berlian.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran maksimum berulang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6A berfokus pada aturan bfs pada algoritma edmonds-karp tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian aliran maksimum berulang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aliran maksimum berulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 6A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Jaminan kompleksitas polinomial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aliran maksimum berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami alasan Edmonds-Karp selalu berhenti dalam O(V·E^2) langkah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam aliran maksimum berulang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Jaminan kompleksitas polinomial: Tidak bergantung pada besar angka kapasitas u_ij.</li>
+    <li>Memahami alasan Edmonds-Karp selalu berhenti dalam O(V·E^2) langkah.</li>
+    <li>Contoh acuan: Ford-Fulkerson biasa bisa lambat bila u=1.000.000, sedangkan Edmonds-Karp selesai dalam beberapa langkah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aliran maksimum berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tidak bergantung pada besar angka kapasitas u_ij (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Cocok untuk masalah pipa/telekomunikasi berkapasitas ribuan atau desimal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Tidak bergantung pada besar angka kapasitas u_ij sesuai konteks jaminan kompleksitas polinomial.</li>
+    <li>Jalankan langkah hitung: Cocok untuk masalah pipa/telekomunikasi berkapasitas ribuan atau desimal.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ford-Fulkerson biasa bisa lambat bila u=1.000.000, sedangkan Edmonds-Karp selesai dalam beberapa langkah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran maksimum berulang yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Ford-Fulkerson biasa bisa lambat bila u=1.000.000, sedangkan Edmonds-Karp selesai dalam beberapa langkah.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa pemilihan lintasan terpendek mencegah degenerasi?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran maksimum berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6B berfokus pada jaminan kompleksitas polinomial tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 6B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Pembaruan jaringan pada multi-periode</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian aliran maksimum berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengadaptasi aliran maksimum ketika kapasitas u_ij berubah antara pagi dan malam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam aliran maksimum berulang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembaruan jaringan pada multi-periode: Selesaikan per rezim waktu secara terpisah.</li>
+    <li>Mengadaptasi aliran maksimum ketika kapasitas u_ij berubah antara pagi dan malam.</li>
+    <li>Contoh acuan: Kapasitas jalan turun 30% saat hujan dapat memindahkan lokasi min-cut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aliran maksimum berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Selesaikan per rezim waktu secara terpisah (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan nilai v(f) pagi vs malam untuk penjadwalan staf.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Selesaikan per rezim waktu secara terpisah sesuai konteks pembaruan jaringan pada multi-periode.</li>
+    <li>Jalankan langkah hitung: Bandingkan nilai v(f) pagi vs malam untuk penjadwalan staf.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kapasitas jalan turun 30% saat hujan dapat memindahkan lokasi min-cut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kapasitas jalan turun 30% saat hujan dapat memindahkan lokasi min-cut.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ulang max flow bila satu jalur ditutup sementara.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran maksimum berulang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6C berfokus pada pembaruan jaringan pada multi-periode tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab 6C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Masalah penugasan sebagai max flow</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian aliran maksimum berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengubah pencocokan pekerja-tugas (bipartite matching) ke kapasitas 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam aliran maksimum berulang</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Masalah penugasan sebagai max flow: S→Pekerja(1)→Tugas(1)→T(1).</li>
+    <li>Mengubah pencocokan pekerja-tugas (bipartite matching) ke kapasitas 1.</li>
+    <li>Contoh acuan: Empat pekerja dan empat tugas terhubung maksimal terpecahkan sebagai max flow = 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran maksimum berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>S→Pekerja(1)→Tugas(1)→T(1) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Seluruh aliran akhir otomatis bulat (0 atau 1) berkat sifat integralitas.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi S→Pekerja(1)→Tugas(1)→T(1) sesuai konteks masalah penugasan sebagai max flow.</li>
+    <li>Jalankan langkah hitung: Seluruh aliran akhir otomatis bulat (0 atau 1) berkat sifat integralitas.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Empat pekerja dan empat tugas terhubung maksimal terpecahkan sebagai max flow = 4.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Empat pekerja dan empat tugas terhubung maksimal terpecahkan sebagai max flow = 4.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apakah hasil pencocokan dapat bernilai pecahan 0,5?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aliran maksimum berulang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6D berfokus pada masalah penugasan sebagai max flow tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 6D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Transisi dari max flow ke min-cost flow</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian aliran maksimum berulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memperbesar aliran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperkenalkan biaya c_ij per unit aliran pada Bab 7.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam aliran maksimum berulang</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Transisi dari max flow ke min-cost flow: Max Flow (abaikan biaya) → Min-Cost Flow.</li>
+    <li>Memperkenalkan biaya c_ij per unit aliran pada Bab 7.</li>
+    <li>Contoh acuan: Setelah tahu kapasitas cukup, perusahaan ingin mengirim pada biaya total termurah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memperbesar aliran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — latihan memperbesar aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran maksimum berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Max Flow (abaikan biaya) → Min-Cost Flow (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memperbesar aliran diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 6 dengan motivasi efisiensi biaya.</p>
   <ul>
-    <li>Berangkat dari definisi latihan memperbesar aliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Max Flow (abaikan biaya) → Min-Cost Flow sesuai konteks transisi dari max flow ke min-cost flow.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 6 dengan motivasi efisiensi biaya.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Setelah tahu kapasitas cukup, perusahaan ingin mengirim pada biaya total termurah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memperbesar aliran dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada latihan memperbesar aliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Setelah tahu kapasitas cukup, perusahaan ingin mengirim pada biaya total termurah.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memperbesar aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memperbesar aliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke gagasan aliran biaya minimum di Bab 7.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran maksimum berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6E berfokus pada transisi dari max flow ke min-cost flow tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aliran maksimum berulang untuk dipakai pada bab berikutnya, "Gagasan aliran biaya minimum". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memperbesar aliran sebagai bahan mentahnya.</p>
+  <p>Subbab 6E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1450,269 +1301,210 @@
 <details>
 <summary><h2>Bab 7: Gagasan aliran biaya minimum</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui biaya per satuan aliran; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan aliran biaya minimum sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Formulasi Minimum Cost Flow Problem (MCFP) yang menggeneralisasi transportasi, penugasan, dan rute terpendek. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Biaya per satuan aliran</h3></summary>
+  <summary><h3>A. Fungsi tujuan minimasi total biaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan biaya per satuan aliran secara tepat dalam rangkaian gagasan aliran biaya minimum. Pada akhir subbab, pembaca sanggup membedakan biaya per satuan aliran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan aliran biaya minimum.</p>
+  <p>Meminimalkan Σ c_ij · x_ij pada jaringan yang memenuhi pasokan dan kapasitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok biaya per satuan aliran dalam gagasan aliran biaya minimum</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Fungsi tujuan minimasi total biaya: min Z = Σ c_ij · x_ij.</li>
+    <li>Meminimalkan Σ c_ij · x_ij pada jaringan yang memenuhi pasokan dan kapasitas.</li>
+    <li>Contoh acuan: Aliran 10 unit (Rp4/unit) + 5 unit (Rp7/unit) menghasilkan total biaya Rp75.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah biaya per satuan aliran, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — biaya per satuan aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan aliran biaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>min Z = Σ c_ij · x_ij (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks biaya per satuan aliran.</p>
+  <p>Kalikan volume aliran tiap ruas dengan biaya per unitnya lalu jumlahkan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada biaya per satuan aliran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi min Z = Σ c_ij · x_ij sesuai konteks fungsi tujuan minimasi total biaya.</li>
+    <li>Jalankan langkah hitung: Kalikan volume aliran tiap ruas dengan biaya per unitnya lalu jumlahkan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Aliran 10 unit (Rp4/unit) + 5 unit (Rp7/unit) menghasilkan total biaya Rp75.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan aliran biaya minimum yang memuat biaya per satuan aliran: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada biaya per satuan aliran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Aliran 10 unit (Rp4/unit) + 5 unit (Rp7/unit) menghasilkan total biaya Rp75.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada biaya per satuan aliran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada biaya per satuan aliran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa masalah transportasi merupakan kasus khusus MCFP?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan aliran biaya minimum. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7A berfokus pada fungsi tujuan minimasi total biaya tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, biaya per satuan aliran meletakkan bekal bagi seluruh rangkaian gagasan aliran biaya minimum. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 7A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Kendala pasokan, transit, dan permintaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan aliran biaya minimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menulis keseimbangan aliran untuk seluruh simpul b_i.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gagasan aliran biaya minimum</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kendala pasokan, transit, dan permintaan: Σ x_out(i) - Σ x_in(i) = b_i.</li>
+    <li>Menulis keseimbangan aliran untuk seluruh simpul b_i.</li>
+    <li>Contoh acuan: Pabrik (+50), gudang transit (0), toko A (-30), toko B (-20) seimbang di jumlah 0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan aliran biaya minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Σ x_out(i) - Σ x_in(i) = b_i (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Pastikan Σ b_i = 0 agar masalah memiliki solusi layak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Σ x_out(i) - Σ x_in(i) = b_i sesuai konteks kendala pasokan, transit, dan permintaan.</li>
+    <li>Jalankan langkah hitung: Pastikan Σ b_i = 0 agar masalah memiliki solusi layak.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pabrik (+50), gudang transit (0), toko A (-30), toko B (-20) seimbang di jumlah 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan aliran biaya minimum yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pabrik (+50), gudang transit (0), toko A (-30), toko B (-20) seimbang di jumlah 0.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bagaimana menangani bila total pasokan melebihi permintaan?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan aliran biaya minimum. Ruang subbab sebelumnya ("Biaya per satuan aliran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7B berfokus pada kendala pasokan, transit, dan permintaan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Biaya per satuan aliran" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 7B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kendala kapasitas bawah dan atas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan aliran biaya minimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memasukkan syarat kontrak pengiriman minimum l_ij jika berlaku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan aliran biaya minimum</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kendala kapasitas bawah dan atas: l_ij ≤ x_ij ≤ u_ij.</li>
+    <li>Memasukkan syarat kontrak pengiriman minimum l_ij jika berlaku.</li>
+    <li>Contoh acuan: Ruas distribusi kontrak wajib dialiri minimal 5 dan maksimal 20 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan aliran biaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>l_ij ≤ x_ij ≤ u_ij (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pada masalah standar tanpa kontrak minimum, l_ij = 0.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi l_ij ≤ x_ij ≤ u_ij sesuai konteks kendala kapasitas bawah dan atas.</li>
+    <li>Jalankan langkah hitung: Pada masalah standar tanpa kontrak minimum, l_ij = 0.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ruas distribusi kontrak wajib dialiri minimal 5 dan maksimal 20 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan aliran biaya minimum diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ruas distribusi kontrak wajib dialiri minimal 5 dan maksimal 20 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan contoh situasi bisnis yang memiliki batas bawah l_ij &gt; 0.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan aliran biaya minimum. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7C berfokus pada kendala kapasitas bawah dan atas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan aliran biaya minimum dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 7C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Sifat integralitas otomatis solusi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan aliran biaya minimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan solusi optimal MCFP selalu bulat bila seluruh b_i dan u_ij bulat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan aliran biaya minimum</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sifat integralitas otomatis solusi: Unimodularitas matriks kendala jaringan.</li>
+    <li>Memastikan solusi optimal MCFP selalu bulat bila seluruh b_i dan u_ij bulat.</li>
+    <li>Contoh acuan: Sifat ini menghemat waktu komputasi secara dramatis dibanding integer programming.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan aliran biaya minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Unimodularitas matriks kendala jaringan (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Tidak perlu kendala integer khusus saat menyelesaikan MCFP di Solver LP.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Unimodularitas matriks kendala jaringan sesuai konteks sifat integralitas otomatis solusi.</li>
+    <li>Jalankan langkah hitung: Tidak perlu kendala integer khusus saat menyelesaikan MCFP di Solver LP.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Sifat ini menghemat waktu komputasi secara dramatis dibanding integer programming.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan aliran biaya minimum yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Sifat ini menghemat waktu komputasi secara dramatis dibanding integer programming.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berikan satu pengecualian yang merusak sifat bulat tersebut.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan aliran biaya minimum. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7D berfokus pada sifat integralitas otomatis solusi tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 7D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Hubungan MCFP dengan masalah klasik lain</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian gagasan aliran biaya minimum. Pada akhir subbab, pembaca sanggup membedakan latihan memperbesar aliran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan aliran biaya minimum.</p>
+  <p>Menunjukkan rute terpendek, transportasi, dan max flow sebagai kasus khusus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam gagasan aliran biaya minimum</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hubungan MCFP dengan masalah klasik lain: SP (b=±1, u=∞) · Transp (2 lapis) · Max Flow.</li>
+    <li>Menunjukkan rute terpendek, transportasi, dan max flow sebagai kasus khusus.</li>
+    <li>Contoh acuan: Pemahaman ini menyederhanakan formulasi model logistik multi-tingkat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memperbesar aliran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — latihan memperbesar aliran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan aliran biaya minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>SP (b=±1, u=∞) · Transp (2 lapis) · Max Flow (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memperbesar aliran diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan satu kerangka MCFP untuk memodelkan berbagai kasus industri.</p>
   <ul>
-    <li>Berangkat dari definisi latihan memperbesar aliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi SP (b=±1, u=∞) · Transp (2 lapis) · Max Flow sesuai konteks hubungan mcfp dengan masalah klasik lain.</li>
+    <li>Jalankan langkah hitung: Gunakan satu kerangka MCFP untuk memodelkan berbagai kasus industri.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pemahaman ini menyederhanakan formulasi model logistik multi-tingkat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memperbesar aliran dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada latihan memperbesar aliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pemahaman ini menyederhanakan formulasi model logistik multi-tingkat.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memperbesar aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memperbesar aliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke penyelesaian aliran berbiaya minimum di Bab 8.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan aliran biaya minimum. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7E berfokus pada hubungan mcfp dengan masalah klasik lain tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memperbesar aliran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian gagasan aliran biaya minimum. Pada akhir subbab, pembaca sanggup membedakan memeriksa potongan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan aliran biaya minimum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa potongan dalam gagasan aliran biaya minimum</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa potongan, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — memeriksa potongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan aliran biaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa potongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa potongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan aliran biaya minimum yang memuat memeriksa potongan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa potongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa potongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa potongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan aliran biaya minimum. Ruang subbab sebelumnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memperbesar aliran" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan aliran biaya minimum untuk dipakai pada bab berikutnya, "Menyelesaikan aliran berbiaya minimum". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa potongan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 7E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1721,226 +1513,210 @@
 <details>
 <summary><h2>Bab 8: Menyelesaikan aliran berbiaya minimum</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui menambah aliran termurah; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyelesaikan aliran berbiaya minimum sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Algoritma lintasan penambah termurah (successive shortest path) dan konsep biaya residual. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Menambah aliran termurah</h3></summary>
+  <summary><h3>A. Biaya negatif pada ruas balik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah aliran termurah secara tepat dalam rangkaian menyelesaikan aliran berbiaya minimum. Pada akhir subbab, pembaca sanggup membedakan menambah aliran termurah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan aliran berbiaya minimum.</p>
+  <p>Menetapkan biaya -c_ij saat aliran dibatalkan melalui ruas balik j→i.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambah aliran termurah dalam menyelesaikan aliran berbiaya minimum</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Biaya negatif pada ruas balik: Maju: +c_ij ; Balik: -c_ij.</li>
+    <li>Menetapkan biaya -c_ij saat aliran dibatalkan melalui ruas balik j→i.</li>
+    <li>Contoh acuan: Jika ruas A→B berbiaya +8, ruas balik residual B→A berbiaya -8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menambah aliran termurah dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (menambah aliran termurah) diurai lebih dulu, sebab kekeliruan pada menyelesaikan aliran berbiaya minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Maju: +c_ij ; Balik: -c_ij (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menambah aliran termurah bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Membatalkan aliran di ruas mahal mengembalikan uang sebesar c_ij.</p>
   <ul>
-    <li>Tulis ulang soal menambah aliran termurah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Maju: +c_ij ; Balik: -c_ij sesuai konteks biaya negatif pada ruas balik.</li>
+    <li>Jalankan langkah hitung: Membatalkan aliran di ruas mahal mengembalikan uang sebesar c_ij.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika ruas A→B berbiaya +8, ruas balik residual B→A berbiaya -8.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan aliran berbiaya minimum diambil kasus yang memuat menambah aliran termurah, lalu menambah aliran termurah dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika ruas A→B berbiaya +8, ruas balik residual B→A berbiaya -8.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menambah aliran termurah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menambah aliran termurah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa nilai -8 masuk akal secara akuntansi biaya?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan aliran berbiaya minimum. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8A berfokus pada biaya negatif pada ruas balik tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah aliran termurah meletakkan bekal bagi seluruh rangkaian menyelesaikan aliran berbiaya minimum. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyelesaikan aliran berbiaya minimum dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 8A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Langkah successive shortest path</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyelesaikan aliran berbiaya minimum. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan aliran berbiaya minimum.</p>
+  <p>Mengirim aliran Δ bertahap pada jalur biaya termurah di jaringan residual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menyelesaikan aliran berbiaya minimum</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Langkah successive shortest path: Ulangi: cari SP termurah → kirim Δ → update.</li>
+    <li>Mengirim aliran Δ bertahap pada jalur biaya termurah di jaringan residual.</li>
+    <li>Contoh acuan: Mengirim 10 unit: 6 lewat jalur Rp4 (penuh), lalu 4 lewat jalur Rp7 (total Rp52).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menyelesaikan aliran berbiaya minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ulangi: cari SP termurah → kirim Δ → update (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Berhenti setelah seluruh permintaan V terpenuhi.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Ulangi: cari SP termurah → kirim Δ → update sesuai konteks langkah successive shortest path.</li>
+    <li>Jalankan langkah hitung: Berhenti setelah seluruh permintaan V terpenuhi.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mengirim 10 unit: 6 lewat jalur Rp4 (penuh), lalu 4 lewat jalur Rp7 (total Rp52).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Mengirim 10 unit: 6 lewat jalur Rp4 (penuh), lalu 4 lewat jalur Rp7 (total Rp52).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan algoritma memerlukan Bellman-Ford dibanding Dijkstra?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan aliran berbiaya minimum. Ruang subbab sebelumnya ("Menambah aliran termurah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8B berfokus pada langkah successive shortest path tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah aliran termurah" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyelesaikan aliran berbiaya minimum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 8B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Deteksi siklus berbiaya negatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyelesaikan aliran berbiaya minimum. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan aliran berbiaya minimum.</p>
+  <p>Memahami bahwa keberadaan siklus negatif berarti total biaya masih bisa ditekan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menyelesaikan aliran berbiaya minimum</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Deteksi siklus berbiaya negatif: Total Σ c_ij sepanjang siklus &lt; 0.</li>
+    <li>Memahami bahwa keberadaan siklus negatif berarti total biaya masih bisa ditekan.</li>
+    <li>Contoh acuan: Jika mengirim 1 unit memutar menghemat Rp2, alirkan hingga satu ruas di siklus jenuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyelesaikan aliran berbiaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Total Σ c_ij sepanjang siklus di bawah  0 (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Dorong aliran sebesar bottleneck siklus untuk menurunkan total biaya Z.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Total Σ c_ij sepanjang siklus &lt; 0 sesuai konteks deteksi siklus berbiaya negatif.</li>
+    <li>Jalankan langkah hitung: Dorong aliran sebesar bottleneck siklus untuk menurunkan total biaya Z.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika mengirim 1 unit memutar menghemat Rp2, alirkan hingga satu ruas di siklus jenuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika mengirim 1 unit memutar menghemat Rp2, alirkan hingga satu ruas di siklus jenuh.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Buktikan solusi optimal bebas dari siklus negatif residual.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan aliran berbiaya minimum. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8C berfokus pada deteksi siklus berbiaya negatif tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 8C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghitung biaya total dan biaya rata-rata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menyelesaikan aliran berbiaya minimum. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan aliran berbiaya minimum.</p>
+  <p>Mengevaluasi Z = Σ c_ij·x_ij serta membandingkannya terhadap anggaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menyelesaikan aliran berbiaya minimum</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung biaya total dan biaya rata-rata: Biaya_rata = Z / Total_V.</li>
+    <li>Mengevaluasi Z = Σ c_ij·x_ij serta membandingkannya terhadap anggaran.</li>
+    <li>Contoh acuan: Pengiriman 10 unit berbiaya Rp52 memberi rata-rata Rp5,20/unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menyelesaikan aliran berbiaya minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Biaya_rata = Z / Total_V (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat perubahan biaya marginal tiap kali bergeser ke jalur cadangan.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Biaya_rata = Z / Total_V sesuai konteks menghitung biaya total dan biaya rata-rata.</li>
+    <li>Jalankan langkah hitung: Catat perubahan biaya marginal tiap kali bergeser ke jalur cadangan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pengiriman 10 unit berbiaya Rp52 memberi rata-rata Rp5,20/unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan aliran berbiaya minimum diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pengiriman 10 unit berbiaya Rp52 memberi rata-rata Rp5,20/unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung biaya rata-rata bila permintaan naik menjadi 12 unit.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan aliran berbiaya minimum. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8D berfokus pada menghitung biaya total dan biaya rata-rata tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyelesaikan aliran berbiaya minimum dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 8D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa potongan</h3></summary>
+  <summary><h3>E. Validasi hasil Solver / manual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian menyelesaikan aliran berbiaya minimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa potongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memeriksa kembali kelayakan kapasitas, kekekalan, dan tidak adanya siklus negatif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa potongan dalam menyelesaikan aliran berbiaya minimum</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Validasi hasil Solver / manual: Tiga cek: Layak · Bulat · Bebas siklus negatif.</li>
+    <li>Memeriksa kembali kelayakan kapasitas, kekekalan, dan tidak adanya siklus negatif.</li>
+    <li>Contoh acuan: Hasil tervalidasi siap dipakai sebagai jadwal distribusi perusahaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa potongan, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa potongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyelesaikan aliran berbiaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tiga cek: Layak · Bulat · Bebas siklus negatif (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa potongan.</p>
+  <p>Lanjut ke jaringan bertingkat pada Bab 9.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa potongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Tiga cek: Layak · Bulat · Bebas siklus negatif sesuai konteks validasi hasil solver / manual.</li>
+    <li>Jalankan langkah hitung: Lanjut ke jaringan bertingkat pada Bab 9.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil tervalidasi siap dipakai sebagai jadwal distribusi perusahaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyelesaikan aliran berbiaya minimum yang memuat memeriksa potongan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memeriksa potongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil tervalidasi siap dipakai sebagai jadwal distribusi perusahaan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa potongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa potongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke aliran pada jaringan bertingkat di Bab 9.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan aliran berbiaya minimum. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8E berfokus pada validasi hasil solver / manual tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyelesaikan aliran berbiaya minimum untuk dipakai pada bab berikutnya, "Aliran pada jaringan bertingkat". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 8E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1949,223 +1725,210 @@
 <details>
 <summary><h2>Bab 9: Aliran pada jaringan bertingkat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aliran pada jaringan bertingkat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Struktur rantai pasok berlapis (pabrik → gudang → ritel) dan penanganan transshipment. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Anatomi tiga lapis rantai pasok</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian aliran pada jaringan bertingkat. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aliran pada jaringan bertingkat.</p>
+  <p>Memodelkan aliran dari produsen, pusat distribusi (DC), hingga toko ritel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam aliran pada jaringan bertingkat</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Anatomi tiga lapis rantai pasok: Pabrik (+b) → DC (0) → Ritel (-d).</li>
+    <li>Memodelkan aliran dari produsen, pusat distribusi (DC), hingga toko ritel.</li>
+    <li>Contoh acuan: Dua pabrik, dua DC, dan tiga toko membentuk jaringan bertingkat 7 simpul.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aliran pada jaringan bertingkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pabrik (+b) → DC (0) → Ritel (-d) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Izinkan barang berpindah lewat DC agar memperoleh tarif angkut konsolidasi.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Pabrik (+b) → DC (0) → Ritel (-d) sesuai konteks anatomi tiga lapis rantai pasok.</li>
+    <li>Jalankan langkah hitung: Izinkan barang berpindah lewat DC agar memperoleh tarif angkut konsolidasi.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua pabrik, dua DC, dan tiga toko membentuk jaringan bertingkat 7 simpul.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aliran pada jaringan bertingkat diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dua pabrik, dua DC, dan tiga toko membentuk jaringan bertingkat 7 simpul.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kapan pengiriman langsung pabrik→toko tetap perlu dicantumkan?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aliran pada jaringan bertingkat. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9A berfokus pada anatomi tiga lapis rantai pasok tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian aliran pada jaringan bertingkat. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan aliran pada jaringan bertingkat dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 9A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menambahkan kapasitas simpan DC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aliran pada jaringan bertingkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan teknik node splitting untuk membatasi daya tampung gudang transit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam aliran pada jaringan bertingkat</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menambahkan kapasitas simpan DC: Pecah DC menjadi DC_in → DC_out (u = cap).</li>
+    <li>Menerapkan teknik node splitting untuk membatasi daya tampung gudang transit.</li>
+    <li>Contoh acuan: Gudang DC berdaya tampung 40 unit dipecah menjadi dua simpul dengan u=40.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada aliran pada jaringan bertingkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pecah DC menjadi DC_in → DC_out (u = cap) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Pasang biaya bongkar-muat per unit pada busur dalam DC.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Pecah DC menjadi DC_in → DC_out (u = cap) sesuai konteks menambahkan kapasitas simpan dc.</li>
+    <li>Jalankan langkah hitung: Pasang biaya bongkar-muat per unit pada busur dalam DC.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Gudang DC berdaya tampung 40 unit dipecah menjadi dua simpul dengan u=40.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran pada jaringan bertingkat yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Gudang DC berdaya tampung 40 unit dipecah menjadi dua simpul dengan u=40.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa node splitting menjaga format MCFP tetap baku?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aliran pada jaringan bertingkat. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9B berfokus pada menambahkan kapasitas simpan dc tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 9B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengatur penalti kekurangan pasokan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian aliran pada jaringan bertingkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memodelkan stok kurang (shortage) menggunakan ruas semu berbiaya penalti tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam aliran pada jaringan bertingkat</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengatur penalti kekurangan pasokan: Dummy S → Toko (c = penalti).</li>
+    <li>Memodelkan stok kurang (shortage) menggunakan ruas semu berbiaya penalti tinggi.</li>
+    <li>Contoh acuan: Penalti kehilangan penjualan Rp100/unit memaksa model melayani toko prioritas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aliran pada jaringan bertingkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dummy S → Toko (c = penalti) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Izinkan model memilih menunda pengiriman mahal bila melampaui nilai barang.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Dummy S → Toko (c = penalti) sesuai konteks mengatur penalti kekurangan pasokan.</li>
+    <li>Jalankan langkah hitung: Izinkan model memilih menunda pengiriman mahal bila melampaui nilai barang.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Penalti kehilangan penjualan Rp100/unit memaksa model melayani toko prioritas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran pada jaringan bertingkat yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Penalti kehilangan penjualan Rp100/unit memaksa model melayani toko prioritas.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan nilai penalti agar seluruh pesanan selalu diusahakan penuh.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran pada jaringan bertingkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9C berfokus pada mengatur penalti kekurangan pasokan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 9C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Perbandingan satu tahap vs dua tahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian aliran pada jaringan bertingkat. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aliran pada jaringan bertingkat.</p>
+  <p>Membuktikan keuntungan biaya konsolidasi muatan di gudang pusat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam aliran pada jaringan bertingkat</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbandingan satu tahap vs dua tahap: Bandingkan Z_langsung vs Z_bertingkat.</li>
+    <li>Membuktikan keuntungan biaya konsolidasi muatan di gudang pusat.</li>
+    <li>Contoh acuan: Konsolidasi truk besar pabrik→DC sering memangkas biaya total 10%–18%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada aliran pada jaringan bertingkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bandingkan Z_langsung vs Z_bertingkat (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Hitung penghematan total meski ada tambahan biaya bongkar-muat DC.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Bandingkan Z_langsung vs Z_bertingkat sesuai konteks perbandingan satu tahap vs dua tahap.</li>
+    <li>Jalankan langkah hitung: Hitung penghematan total meski ada tambahan biaya bongkar-muat DC.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Konsolidasi truk besar pabrik→DC sering memangkas biaya total 10%–18%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran pada jaringan bertingkat yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Konsolidasi truk besar pabrik→DC sering memangkas biaya total 10%–18%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa biaya bongkar-muat maksimum agar DC masih menguntungkan?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran pada jaringan bertingkat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9D berfokus pada perbandingan satu tahap vs dua tahap tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 9D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Ringkasan struktur bertingkat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian aliran pada jaringan bertingkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memperbesar aliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merapikan tabel aliran untuk tiap lapisan jaringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam aliran pada jaringan bertingkat</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan struktur bertingkat: Cek Σ keluar pabrik = Σ lewat DC = Σ masuk toko.</li>
+    <li>Merapikan tabel aliran untuk tiap lapisan jaringan.</li>
+    <li>Contoh acuan: Konsistensi antar-lapisan menjamin tidak ada kesalahan catat transit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memperbesar aliran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — latihan memperbesar aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran pada jaringan bertingkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek Σ keluar pabrik = Σ lewat DC = Σ masuk toko (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memperbesar aliran bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke penyusunan tabel aliran per ruas di Bab 10.</p>
   <ul>
-    <li>Tulis ulang soal latihan memperbesar aliran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cek Σ keluar pabrik = Σ lewat DC = Σ masuk toko sesuai konteks ringkasan struktur bertingkat.</li>
+    <li>Jalankan langkah hitung: Lanjut ke penyusunan tabel aliran per ruas di Bab 10.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Konsistensi antar-lapisan menjamin tidak ada kesalahan catat transit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aliran pada jaringan bertingkat diambil kasus yang memuat latihan memperbesar aliran, lalu latihan memperbesar aliran dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Konsistensi antar-lapisan menjamin tidak ada kesalahan catat transit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memperbesar aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memperbesar aliran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke tabel aliran per ruas di Bab 10.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aliran pada jaringan bertingkat. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9E berfokus pada ringkasan struktur bertingkat tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aliran pada jaringan bertingkat untuk dipakai pada bab berikutnya, "Tabel aliran per ruas". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan aliran pada jaringan bertingkat dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 9E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2174,263 +1937,210 @@
 <details>
 <summary><h2>Bab 10: Tabel aliran per ruas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui kolom ruas; Kolom aliran; Kolom sisa kapasitas; Contoh pengisian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel aliran per ruas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Template tabel audit profesional untuk mencatat kapasitas, aliran, residual, utilisasi, dan biaya tiap ruas. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom ruas</h3></summary>
+  <summary><h3>A. Anatomi kolom tabel aliran lengkap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom ruas secara tepat dalam rangkaian tabel aliran per ruas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom ruas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengatur kolom Asal, Tujuan, u_ij, f_ij, r_ij, c_ij, dan f_ij×c_ij.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom ruas dalam tabel aliran per ruas</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Anatomi kolom tabel aliran lengkap: r_ij = u_ij - f_ij ; Biaya = f_ij · c_ij.</li>
+    <li>Mengatur kolom Asal, Tujuan, u_ij, f_ij, r_ij, c_ij, dan f_ij×c_ij.</li>
+    <li>Contoh acuan: Ruas S→A: u=10, f=8, r=2, c=4, biaya=32.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom ruas dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (kolom ruas) diurai lebih dulu, sebab kekeliruan pada tabel aliran per ruas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>r_ij = u_ij - f_ij ; Biaya = f_ij · c_ij (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom ruas bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan satu baris per ruas aktif di graf.</p>
   <ul>
-    <li>Tulis ulang soal kolom ruas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi r_ij = u_ij - f_ij ; Biaya = f_ij · c_ij sesuai konteks anatomi kolom tabel aliran lengkap.</li>
+    <li>Jalankan langkah hitung: Gunakan satu baris per ruas aktif di graf.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ruas S→A: u=10, f=8, r=2, c=4, biaya=32.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel aliran per ruas diambil kasus yang memuat kolom ruas, lalu kolom ruas dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ruas S→A: u=10, f=8, r=2, c=4, biaya=32.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom ruas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom ruas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tambahkan kolom Utilisasi = f_ij / u_ij × 100%.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel aliran per ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10A berfokus pada anatomi kolom tabel aliran lengkap tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom ruas meletakkan bekal bagi seluruh rangkaian tabel aliran per ruas. Ke depan, hasilnya diteruskan ke "Kolom aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel aliran per ruas dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 10A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom aliran</h3></summary>
+  <summary><h3>B. Baris penjumlahan dan audit total biaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom aliran secara tepat dalam rangkaian tabel aliran per ruas. Pada akhir subbab, pembaca sanggup membedakan kolom aliran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel aliran per ruas.</p>
+  <p>Menjumlahkan kolom biaya untuk memperoleh Z akhir dengan cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom aliran dalam tabel aliran per ruas</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Baris penjumlahan dan audit total biaya: Z = SUM(f_ij · c_ij).</li>
+    <li>Menjumlahkan kolom biaya untuk memperoleh Z akhir dengan cepat.</li>
+    <li>Contoh acuan: Total biaya 5 baris aliran (32+20+18+12+10) tepat menghasilkan Z = 92.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom aliran dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — kolom aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel aliran per ruas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Z = SUM(f_ij · c_ij) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom aliran bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Cocokkan jumlah keluar S terhadap jumlah masuk T di kaki tabel.</p>
   <ul>
-    <li>Tulis ulang soal kolom aliran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Z = SUM(f_ij · c_ij) sesuai konteks baris penjumlahan dan audit total biaya.</li>
+    <li>Jalankan langkah hitung: Cocokkan jumlah keluar S terhadap jumlah masuk T di kaki tabel.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Total biaya 5 baris aliran (32+20+18+12+10) tepat menghasilkan Z = 92.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel aliran per ruas diambil kasus yang memuat kolom aliran, lalu kolom aliran dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Total biaya 5 baris aliran (32+20+18+12+10) tepat menghasilkan Z = 92.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom aliran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Periksa ulang baris dengan utilisasi tepat 100%.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel aliran per ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom ruas") dan subbab berikutnya ("Kolom sisa kapasitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10B berfokus pada baris penjumlahan dan audit total biaya tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom ruas" sebagai bekal masuk; tanpa bekal itu, kolom aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom sisa kapasitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel aliran per ruas dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 10B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Kolom sisa kapasitas</h3></summary>
+  <summary><h3>C. Mengenali ruas jenuh dan ruas menganggur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sisa kapasitas secara tepat dalam rangkaian tabel aliran per ruas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom sisa kapasitas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengelompokkan ruas dengan r_ij = 0 (penuh) vs r_ij besar (longgar).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom sisa kapasitas dalam tabel aliran per ruas</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengenali ruas jenuh dan ruas menganggur: Jenuh: f/u = 100%; Longgar: f/u &lt; 50%.</li>
+    <li>Mengelompokkan ruas dengan r_ij = 0 (penuh) vs r_ij besar (longgar).</li>
+    <li>Contoh acuan: Ruas S→B (100%) dan A→T (100%) langsung menjadi kandidat kuat evaluasi kapasitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom sisa kapasitas sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — kolom sisa kapasitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel aliran per ruas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jenuh: f/u = 100%; Longgar: f/u di bawah  50% (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom sisa kapasitas diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan daftar ruas jenuh untuk menyaring kandidat min-cut.</p>
   <ul>
-    <li>Berangkat dari definisi kolom sisa kapasitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Jenuh: f/u = 100%; Longgar: f/u &lt; 50% sesuai konteks mengenali ruas jenuh dan ruas menganggur.</li>
+    <li>Jalankan langkah hitung: Gunakan daftar ruas jenuh untuk menyaring kandidat min-cut.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ruas S→B (100%) dan A→T (100%) langsung menjadi kandidat kuat evaluasi kapasitas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom sisa kapasitas dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada kolom sisa kapasitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Ruas S→B (100%) dan A→T (100%) langsung menjadi kandidat kuat evaluasi kapasitas.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom sisa kapasitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom sisa kapasitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apakah ruas menganggur dapat dialihkan anggarannya?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel aliran per ruas. Ruang subbab sebelumnya ("Kolom aliran") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10C berfokus pada mengenali ruas jenuh dan ruas menganggur tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom aliran" sebagai bekal masuk; tanpa bekal itu, kolom sisa kapasitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom sisa kapasitas sebagai bahan mentahnya.</p>
+  <p>Subbab 10C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh pengisian</h3></summary>
+  <summary><h3>D. Tabel audit keseimbangan per simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel aliran per ruas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuat tabel ringkas kedua berisi Σ_in, Σ_out, dan (Σ_out - Σ_in) = b_i.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel aliran per ruas</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tabel audit keseimbangan per simpul: Cocokkan terhadap pasokan/permintaan awal.</li>
+    <li>Membuat tabel ringkas kedua berisi Σ_in, Σ_out, dan (Σ_out - Σ_in) = b_i.</li>
+    <li>Contoh acuan: Tabel 4 simpul mengonfirmasi S(+15), A(0), B(0), T(-15).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel aliran per ruas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cocokkan terhadap pasokan/permintaan awal (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
+  <p>Pastikan seluruh simpul transit menghasilkan tepat 0.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Cocokkan terhadap pasokan/permintaan awal sesuai konteks tabel audit keseimbangan per simpul.</li>
+    <li>Jalankan langkah hitung: Pastikan seluruh simpul transit menghasilkan tepat 0.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tabel 4 simpul mengonfirmasi S(+15), A(0), B(0), T(-15).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel aliran per ruas yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tabel 4 simpul mengonfirmasi S(+15), A(0), B(0), T(-15).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tutup Bab 10 sebelum audit kesalahan umum Bab 11.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel aliran per ruas. Ruang subbab sebelumnya ("Kolom sisa kapasitas") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10D berfokus pada tabel audit keseimbangan per simpul tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sisa kapasitas" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 10D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Standarisasi pelaporan operasional</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian tabel aliran per ruas. Pada akhir subbab, pembaca sanggup membedakan latihan memperbesar aliran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel aliran per ruas.</p>
+  <p>Menyajikan tabel aliran bersama diagram visual dan sertifikat cut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam tabel aliran per ruas</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Standarisasi pelaporan operasional: Diagram + Tabel Ruas + Tabel Simpul.</li>
+    <li>Menyajikan tabel aliran bersama diagram visual dan sertifikat cut.</li>
+    <li>Contoh acuan: Lanjut ke enam kesalahan umum aliran di Bab 11.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memperbesar aliran dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — latihan memperbesar aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel aliran per ruas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diagram + Tabel Ruas + Tabel Simpul (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memperbesar aliran bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan manajer non-teknis mudah membaca hasil.</p>
   <ul>
-    <li>Tulis ulang soal latihan memperbesar aliran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Diagram + Tabel Ruas + Tabel Simpul sesuai konteks standarisasi pelaporan operasional.</li>
+    <li>Jalankan langkah hitung: Pastikan manajer non-teknis mudah membaca hasil.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lanjut ke enam kesalahan umum aliran di Bab 11.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel aliran per ruas diambil kasus yang memuat latihan memperbesar aliran, lalu latihan memperbesar aliran dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Lanjut ke enam kesalahan umum aliran di Bab 11.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memperbesar aliran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memperbesar aliran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke kesalahan umum aliran di Bab 11.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel aliran per ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10E berfokus pada standarisasi pelaporan operasional tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel aliran per ruas dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian tabel aliran per ruas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa potongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa potongan dalam tabel aliran per ruas</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa potongan) diurai lebih dulu, sebab kekeliruan pada tabel aliran per ruas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel aliran per ruas. Ruang subbab sebelumnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memperbesar aliran" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel aliran per ruas untuk dipakai pada bab berikutnya, "Kesalahan umum aliran". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
+  <p>Subbab 10E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2439,226 +2149,251 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum aliran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui melebihi kapasitas ruas; Lupa aliran balik; Salah membaca potongan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum aliran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Enam kekeliruan paling sering muncul dalam max flow, ruas balik, potongan minimum, dan biaya minimum. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Melebihi kapasitas ruas</h3></summary>
+  <summary><h3>A. Lupa menambahkan ruas balik di graf residual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melebihi kapasitas ruas secara tepat dalam rangkaian kesalahan umum aliran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai melebihi kapasitas ruas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahaya berhenti pada nilai aliran suboptimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melebihi kapasitas ruas dalam kesalahan umum aliran</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Lupa menambahkan ruas balik di graf residual: Wajib sertakan r(j,i) = f_ij.</li>
+    <li>Menunjukkan bahaya berhenti pada nilai aliran suboptimal.</li>
+    <li>Contoh acuan: Tanpa ruas balik, graf berlian sering macet di aliran 10 padahal optimum 20.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melebihi kapasitas ruas sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (melebihi kapasitas ruas) diurai lebih dulu, sebab kekeliruan pada kesalahan umum aliran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Wajib sertakan r(j,i) = f_ij (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melebihi kapasitas ruas diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan selalu graf residual lengkap di tiap iterasi.</p>
   <ul>
-    <li>Berangkat dari definisi melebihi kapasitas ruas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Wajib sertakan r(j,i) = f_ij sesuai konteks lupa menambahkan ruas balik di graf residual.</li>
+    <li>Jalankan langkah hitung: Gunakan selalu graf residual lengkap di tiap iterasi.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tanpa ruas balik, graf berlian sering macet di aliran 10 padahal optimum 20.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melebihi kapasitas ruas dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada melebihi kapasitas ruas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tanpa ruas balik, graf berlian sering macet di aliran 10 padahal optimum 20.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melebihi kapasitas ruas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melebihi kapasitas ruas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tunjukkan satu iterasi koreksi melalui ruas balik.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum aliran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa aliran balik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11A berfokus pada lupa menambahkan ruas balik di graf residual tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melebihi kapasitas ruas meletakkan bekal bagi seluruh rangkaian kesalahan umum aliran. Ke depan, hasilnya diteruskan ke "Lupa aliran balik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melebihi kapasitas ruas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada melebihi kapasitas ruas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum aliran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 11A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa aliran balik</h3></summary>
+  <summary><h3>B. Menghitung ruas B→A dalam kapasitas cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa aliran balik secara tepat dalam rangkaian kesalahan umum aliran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa aliran balik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengoreksi salah jumlah pada penyeberangan potongan berlawanan arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa aliran balik dalam kesalahan umum aliran</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menghitung ruas B→A dalam kapasitas cut: Hanya jumlahkan u_ij dari A ke B.</li>
+    <li>Mengoreksi salah jumlah pada penyeberangan potongan berlawanan arah.</li>
+    <li>Contoh acuan: Salah menjumlahkan panah balik membuat kapasitas cut tampak terlalu besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa aliran balik sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — lupa aliran balik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum aliran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hanya jumlahkan u_ij dari A ke B (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa aliran balik diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Abaikan kapasitas panah yang kembali dari B ke A.</p>
   <ul>
-    <li>Berangkat dari definisi lupa aliran balik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Hanya jumlahkan u_ij dari A ke B sesuai konteks menghitung ruas b→a dalam kapasitas cut.</li>
+    <li>Jalankan langkah hitung: Abaikan kapasitas panah yang kembali dari B ke A.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Salah menjumlahkan panah balik membuat kapasitas cut tampak terlalu besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa aliran balik dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada lupa aliran balik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Salah menjumlahkan panah balik membuat kapasitas cut tampak terlalu besar.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa aliran balik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa aliran balik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji ulang perhitungan cut pada contoh Bab 4B.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum aliran. Ruang subbab sebelumnya ("Melebihi kapasitas ruas") dan subbab berikutnya ("Salah membaca potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11B berfokus pada menghitung ruas b→a dalam kapasitas cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melebihi kapasitas ruas" sebagai bekal masuk; tanpa bekal itu, lupa aliran balik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah membaca potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa aliran balik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lupa aliran balik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum aliran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 11B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah membaca potongan</h3></summary>
+  <summary><h3>C. Mengira aliran lewat ruas berarti biaya nol saat dibatalkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah membaca potongan secara tepat dalam rangkaian kesalahan umum aliran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah membaca potongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengabaikan tanda minus (-c_ij) pada ruas balik MCFP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah membaca potongan dalam kesalahan umum aliran</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengira aliran lewat ruas berarti biaya nol saat dibatalkan: Biaya balik = -c_ij.</li>
+    <li>Mengabaikan tanda minus (-c_ij) pada ruas balik MCFP.</li>
+    <li>Contoh acuan: Melupakan tanda negatif menggandakan biaya alih-alih mengembalikannya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah membaca potongan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — salah membaca potongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum aliran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Biaya balik = -c_ij (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah membaca potongan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan tanda negatif saat melacak pembatalan rute mahal.</p>
   <ul>
-    <li>Tulis ulang soal salah membaca potongan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Biaya balik = -c_ij sesuai konteks mengira aliran lewat ruas berarti biaya nol saat dibatalkan.</li>
+    <li>Jalankan langkah hitung: Gunakan tanda negatif saat melacak pembatalan rute mahal.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Melupakan tanda negatif menggandakan biaya alih-alih mengembalikannya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum aliran diambil kasus yang memuat salah membaca potongan, lalu salah membaca potongan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Melupakan tanda negatif menggandakan biaya alih-alih mengembalikannya.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah membaca potongan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah membaca potongan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan efek ini pada uji siklus negatif.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum aliran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa aliran balik") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11C berfokus pada mengira aliran lewat ruas berarti biaya nol saat dibatalkan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa aliran balik" sebagai bekal masuk; tanpa bekal itu, salah membaca potongan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum aliran dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 11C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Berhenti saat masih ada augmenting path</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum aliran. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum aliran.</p>
+  <p>Mengakhiri pencarian lebih awal sebelum nilai v(f) menyamai min-cut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum aliran</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Berhenti saat masih ada augmenting path: Uji silang dengan teorema Max-Flow Min-Cut.</li>
+    <li>Mengakhiri pencarian lebih awal sebelum nilai v(f) menyamai min-cut.</li>
+    <li>Contoh acuan: Jika masih ada sisa jalur memutar lewat ruas balik, aliran belum maksimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum aliran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji silang dengan teorema Max-Flow Min-Cut (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
+  <p>Pastikan tidak ada jalur S→T tersisa di graf residual.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Uji silang dengan teorema Max-Flow Min-Cut sesuai konteks berhenti saat masih ada augmenting path.</li>
+    <li>Jalankan langkah hitung: Pastikan tidak ada jalur S→T tersisa di graf residual.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika masih ada sisa jalur memutar lewat ruas balik, aliran belum maksimal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum aliran yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika masih ada sisa jalur memutar lewat ruas balik, aliran belum maksimal.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bagaimana DFS/BFS otomatis mencegah kesalahan ini?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum aliran. Ruang subbab sebelumnya ("Salah membaca potongan") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11D berfokus pada berhenti saat masih ada augmenting path tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah membaca potongan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 11D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa potongan</h3></summary>
+  <summary><h3>E. Total pasokan tidak sama dengan permintaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian kesalahan umum aliran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa potongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengabaikan syarat keseimbangan global Σ b_i = 0 pada MCFP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa potongan dalam kesalahan umum aliran</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Total pasokan tidak sama dengan permintaan: Tambah simpul dummy bila Σb ≠ 0.</li>
+    <li>Mengabaikan syarat keseimbangan global Σ b_i = 0 pada MCFP.</li>
+    <li>Contoh acuan: Pasokan 100 dan permintaan 85 tanpa dummy membuat model tidak layak (infeasible).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa potongan dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (memeriksa potongan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum aliran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tambah simpul dummy bila Σb ≠ 0 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa potongan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa jumlah pasokan dan permintaan sebelum masuk ke Solver.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa potongan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Tambah simpul dummy bila Σb ≠ 0 sesuai konteks total pasokan tidak sama dengan permintaan.</li>
+    <li>Jalankan langkah hitung: Periksa jumlah pasokan dan permintaan sebelum masuk ke Solver.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pasokan 100 dan permintaan 85 tanpa dummy membuat model tidak layak (infeasible).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum aliran diambil kasus yang memuat memeriksa potongan, lalu memeriksa potongan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pasokan 100 dan permintaan 85 tanpa dummy membuat model tidak layak (infeasible).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa potongan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa potongan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan peran biaya 0 pada ruas menuju simpul dummy.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum aliran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11E berfokus pada total pasokan tidak sama dengan permintaan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum aliran untuk dipakai pada bab berikutnya, "Latihan aliran maksimum". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum aliran dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 11E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Melampaui kapasitas bawah atau atas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Tidak mengecek batas 0 ≤ f_ij ≤ u_ij setelah pembaruan Δ.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Melampaui kapasitas bawah atau atas: Hitung Δ = min seluruh r_ij di jalur.</li>
+    <li>Tidak mengecek batas 0 ≤ f_ij ≤ u_ij setelah pembaruan Δ.</li>
+    <li>Contoh acuan: Mengambil angka rata-rata ruas membuat ruas tersempit meluap.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hitung Δ = min seluruh r_ij di jalur (Hillier &amp; Lieberman, 2021).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu pilih nilai terkecil sepanjang lintasan penambah.</p>
+  <ul>
+    <li>Gunakan relasi Hitung Δ = min seluruh r_ij di jalur sesuai konteks melampaui kapasitas bawah atau atas.</li>
+    <li>Jalankan langkah hitung: Selalu pilih nilai terkecil sepanjang lintasan penambah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mengambil angka rata-rata ruas membuat ruas tersempit meluap.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengambil angka rata-rata ruas membuat ruas tersempit meluap.</p>
+  <ul>
+    <li>Lanjut ke latihan aliran maksimum di Bab 12.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan 11F berfokus pada melampaui kapasitas bawah atau atas tanpa memasukkan model stokastik acak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab 11F terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2667,223 +2402,210 @@
 <details>
 <summary><h2>Bab 12: Latihan aliran maksimum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui soal empat simpul; Soal enam simpul; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan aliran maksimum sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan iterasi Ford-Fulkerson lengkap dengan graf residual, ruas balik, dan sertifikat min-cut. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal empat simpul</h3></summary>
+  <summary><h3>A. Iterasi graf 4 simpul (berlian)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal empat simpul secara tepat dalam rangkaian latihan aliran maksimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal empat simpul dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengerjakan S→A(10), S→B(10), A→B(1), A→T(10), B→T(10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal empat simpul dalam latihan aliran maksimum</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Iterasi graf 4 simpul (berlian): Iterasi 1: S→A→T(10); Iterasi 2: S→B→T(10).</li>
+    <li>Mengerjakan S→A(10), S→B(10), A→B(1), A→T(10), B→T(10).</li>
+    <li>Contoh acuan: Menggunakan ruas A→B pada iterasi 1 memaksa iterasi tambahan lewat ruas balik B→A.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal empat simpul, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — soal empat simpul — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan aliran maksimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Iterasi 1: S→A→T(10); Iterasi 2: S→B→T(10) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal empat simpul.</p>
+  <p>Amati bahwa nilai max flow adalah 20.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal empat simpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Iterasi 1: S→A→T(10); Iterasi 2: S→B→T(10) sesuai konteks iterasi graf 4 simpul (berlian).</li>
+    <li>Jalankan langkah hitung: Amati bahwa nilai max flow adalah 20.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menggunakan ruas A→B pada iterasi 1 memaksa iterasi tambahan lewat ruas balik B→A.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan aliran maksimum yang memuat soal empat simpul: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada soal empat simpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menggunakan ruas A→B pada iterasi 1 memaksa iterasi tambahan lewat ruas balik B→A.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal empat simpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal empat simpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buktikan kedua strategi akhirnya sama-sama mencapai 20.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan aliran maksimum. Ruang subbab berikutnya ("Soal enam simpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12A berfokus pada iterasi graf 4 simpul (berlian) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal empat simpul meletakkan bekal bagi seluruh rangkaian latihan aliran maksimum. Ke depan, hasilnya diteruskan ke "Soal enam simpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 12A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal enam simpul</h3></summary>
+  <summary><h3>B. Menyusun graf residual akhir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal enam simpul secara tepat dalam rangkaian latihan aliran maksimum. Pada akhir subbab, pembaca sanggup membedakan soal enam simpul dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan aliran maksimum.</p>
+  <p>Menggambar sisa kapasitas sesudah aliran maksimum tercapai di 12A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal enam simpul dalam latihan aliran maksimum</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menyusun graf residual akhir: S→A(0), S→B(0), A→T(0), B→T(0).</li>
+    <li>Menggambar sisa kapasitas sesudah aliran maksimum tercapai di 12A.</li>
+    <li>Contoh acuan: Karena tidak ada jalan keluar dari S di G_f, algoritma selesai optimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal enam simpul, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — soal enam simpul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan aliran maksimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>S→A(0), S→B(0), A→T(0), B→T(0) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal enam simpul.</p>
+  <p>Tunjukkan himpunan simpul terjangkau dari S hanya {S}.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal enam simpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi S→A(0), S→B(0), A→T(0), B→T(0) sesuai konteks menyusun graf residual akhir.</li>
+    <li>Jalankan langkah hitung: Tunjukkan himpunan simpul terjangkau dari S hanya {S}.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Karena tidak ada jalan keluar dari S di G_f, algoritma selesai optimal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan aliran maksimum yang memuat soal enam simpul: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada soal enam simpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Karena tidak ada jalan keluar dari S di G_f, algoritma selesai optimal.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal enam simpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal enam simpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan himpunan A dan B untuk potongan minimum.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan aliran maksimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal empat simpul") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12B berfokus pada menyusun graf residual akhir tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal empat simpul" sebagai bekal masuk; tanpa bekal itu, soal enam simpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 12B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Menghitung dan memvalidasi min-cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan aliran maksimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan kapasitas seluruh ruas dari A={S} ke B={A,B,T}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan aliran maksimum</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung dan memvalidasi min-cut: c(A,B) = u(S,A) + u(S,B) = 10 + 10.</li>
+    <li>Menjumlahkan kapasitas seluruh ruas dari A={S} ke B={A,B,T}.</li>
+    <li>Contoh acuan: Kesetaraan v(f) = c(A,B) = 20 mengesahkan optimalitas penuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan aliran maksimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>c(A,B) = u(S,A) + u(S,B) = 10 + 10 (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Cocokkan terhadap nilai aliran akhir v(f)=20.</p>
   <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi c(A,B) = u(S,A) + u(S,B) = 10 + 10 sesuai konteks menghitung dan memvalidasi min-cut.</li>
+    <li>Jalankan langkah hitung: Cocokkan terhadap nilai aliran akhir v(f)=20.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kesetaraan v(f) = c(A,B) = 20 mengesahkan optimalitas penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kesetaraan v(f) = c(A,B) = 20 mengesahkan optimalitas penuh.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Cari apakah ada min-cut lain yang juga bernilai 20.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan aliran maksimum. Ruang subbab sebelumnya ("Soal enam simpul") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12C berfokus pada menghitung dan memvalidasi min-cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal enam simpul" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Subbab 12C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan menaikkan kapasitas satu ruas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan aliran maksimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguji dampak menaikkan S→A dari 10 ke 15 tanpa mengubah ruas lain.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan aliran maksimum</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Latihan menaikkan kapasitas satu ruas: Cek min-cut baru.</li>
+    <li>Menguji dampak menaikkan S→A dari 10 ke 15 tanpa mengubah ruas lain.</li>
+    <li>Contoh acuan: Aliran naik dari 20 ke 25 bila ruas A→T ikut diperlebar ke 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan aliran maksimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek min-cut baru (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tentukan apakah max flow naik ke 25 atau tertahan di tempat lain.</p>
   <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cek min-cut baru sesuai konteks latihan menaikkan kapasitas satu ruas.</li>
+    <li>Jalankan langkah hitung: Tentukan apakah max flow naik ke 25 atau tertahan di tempat lain.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Aliran naik dari 20 ke 25 bila ruas A→T ikut diperlebar ke 15.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Aliran naik dari 20 ke 25 bila ruas A→T ikut diperlebar ke 15.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan sebab tertahan bila A→T tetap 10.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan aliran maksimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12D berfokus pada latihan menaikkan kapasitas satu ruas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Subbab 12D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Audit kunci Bab 12</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan aliran maksimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi kekekalan simpul dan batas kapasitas di setiap ruas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan aliran maksimum</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Audit kunci Bab 12: Semua A→B tidak melebihi u_ij.</li>
+    <li>Memverifikasi kekekalan simpul dan batas kapasitas di setiap ruas.</li>
+    <li>Contoh acuan: Seluruh iterasi dan sertifikat cut Bab 12 terverifikasi penuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan aliran maksimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Semua A→B tidak melebihi u_ij (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Tutup Bab 12 sebelum latihan biaya minimum di Bab 13.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Semua A→B tidak melebihi u_ij sesuai konteks audit kunci bab 12.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 12 sebelum latihan biaya minimum di Bab 13.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Seluruh iterasi dan sertifikat cut Bab 12 terverifikasi penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan aliran maksimum yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh iterasi dan sertifikat cut Bab 12 terverifikasi penuh.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke latihan biaya minimum di Bab 13.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan aliran maksimum. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12E berfokus pada audit kunci bab 12 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan aliran maksimum untuk dipakai pada bab berikutnya, "Latihan biaya minimum". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 12E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2892,263 +2614,210 @@
 <details>
 <summary><h2>Bab 13: Latihan biaya minimum</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui soal sederhana; Soal pembanding; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan biaya minimum sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan successive shortest path dan perbandingan biaya antaralokasi aliran. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal sederhana</h3></summary>
+  <summary><h3>A. Pengiriman 10 unit pada dua jalur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sederhana secara tepat dalam rangkaian latihan biaya minimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Jalur 1 (u=6, c=4) dan Jalur 2 (u=8, c=7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sederhana dalam latihan biaya minimum</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pengiriman 10 unit pada dua jalur: Isi Jalur 1 penuh (6), sisa 4 di Jalur 2.</li>
+    <li>Jalur 1 (u=6, c=4) dan Jalur 2 (u=8, c=7).</li>
+    <li>Contoh acuan: Hasil optimal: Z = 24 + 28 = 52 (rata-rata 5,20/unit).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal sederhana sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — soal sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan biaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Isi Jalur 1 penuh (6), sisa 4 di Jalur 2 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal sederhana diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung total biaya Z = 6×4 + 4×7.</p>
   <ul>
-    <li>Berangkat dari definisi soal sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Isi Jalur 1 penuh (6), sisa 4 di Jalur 2 sesuai konteks pengiriman 10 unit pada dua jalur.</li>
+    <li>Jalankan langkah hitung: Hitung total biaya Z = 6×4 + 4×7.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil optimal: Z = 24 + 28 = 52 (rata-rata 5,20/unit).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal sederhana dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada soal sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Hasil optimal: Z = 24 + 28 = 52 (rata-rata 5,20/unit).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung biaya suboptimal bila dibalik (8 lewat Jalur 2 + 2 lewat Jalur 1).</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan biaya minimum. Ruang subbab berikutnya ("Soal pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13A berfokus pada pengiriman 10 unit pada dua jalur tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sederhana meletakkan bekal bagi seluruh rangkaian latihan biaya minimum. Ke depan, hasilnya diteruskan ke "Soal pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal sederhana sebagai bahan mentahnya.</p>
+  <p>Subbab 13A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal pembanding</h3></summary>
+  <summary><h3>B. Menambah permintaan menjadi 14 unit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pembanding secara tepat dalam rangkaian latihan biaya minimum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengalirkan seluruh kapasitas tersedia 6 + 8 = 14 unit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal pembanding dalam latihan biaya minimum</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menambah permintaan menjadi 14 unit: Z = 6×4 + 8×7 = 80.</li>
+    <li>Mengalirkan seluruh kapasitas tersedia 6 + 8 = 14 unit.</li>
+    <li>Contoh acuan: Biaya rata-rata naik dari 5,20 menjadi 5,71/unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal pembanding sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — soal pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan biaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Z = 6×4 + 8×7 = 80 (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal pembanding diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Amati lonjakan biaya rata-rata akibat porsi jalur mahal membesar.</p>
   <ul>
-    <li>Berangkat dari definisi soal pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Z = 6×4 + 8×7 = 80 sesuai konteks menambah permintaan menjadi 14 unit.</li>
+    <li>Jalankan langkah hitung: Amati lonjakan biaya rata-rata akibat porsi jalur mahal membesar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Biaya rata-rata naik dari 5,20 menjadi 5,71/unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal pembanding dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada soal pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Biaya rata-rata naik dari 5,20 menjadi 5,71/unit.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa biaya marginal 4 unit tambahan tepat sebesar 7/unit?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan biaya minimum. Ruang subbab sebelumnya ("Soal sederhana") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13B berfokus pada menambah permintaan menjadi 14 unit tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sederhana" sebagai bekal masuk; tanpa bekal itu, soal pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal pembanding sebagai bahan mentahnya.</p>
+  <p>Subbab 13B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Uji jaringan bertingkat lewat transit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan biaya minimum. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan biaya minimum.</p>
+  <p>Menyelesaikan pengiriman dari S(+8) via A/B ke T(-8).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan biaya minimum</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji jaringan bertingkat lewat transit: Pilih lintasan termurah di G_f tiap langkah.</li>
+    <li>Menyelesaikan pengiriman dari S(+8) via A/B ke T(-8).</li>
+    <li>Contoh acuan: Jalur termurah S→A→T terisi penuh dulu sebelum sisa beralih ke S→B→T.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan biaya minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pilih lintasan termurah di G_f tiap langkah (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa kekekalan aliran di simpul transit A dan B.</p>
   <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Pilih lintasan termurah di G_f tiap langkah sesuai konteks uji jaringan bertingkat lewat transit.</li>
+    <li>Jalankan langkah hitung: Periksa kekekalan aliran di simpul transit A dan B.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jalur termurah S→A→T terisi penuh dulu sebelum sisa beralih ke S→B→T.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jalur termurah S→A→T terisi penuh dulu sebelum sisa beralih ke S→B→T.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Periksa ada tidaknya siklus negatif pada solusi akhir.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan biaya minimum. Ruang subbab sebelumnya ("Soal pembanding") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13C berfokus pada uji jaringan bertingkat lewat transit tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pembanding" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Subbab 13C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Menghitung dampak diskon biaya ruas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan biaya minimum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan biaya Jalur 2 dari 7 menjadi 5 pada soal 13A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan biaya minimum</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung dampak diskon biaya ruas: Z_baru = 6×4 + 4×5.</li>
+    <li>Menurunkan biaya Jalur 2 dari 7 menjadi 5 pada soal 13A.</li>
+    <li>Contoh acuan: Total biaya turun dari 52 menjadi 44 (hemat 8 satuan biaya).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan biaya minimum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Z_baru = 6×4 + 4×5 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ukur penghematan total Z_lama - Z_baru.</p>
   <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Z_baru = 6×4 + 4×5 sesuai konteks menghitung dampak diskon biaya ruas.</li>
+    <li>Jalankan langkah hitung: Ukur penghematan total Z_lama - Z_baru.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Total biaya turun dari 52 menjadi 44 (hemat 8 satuan biaya).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Total biaya turun dari 52 menjadi 44 (hemat 8 satuan biaya).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan aliran di Jalur 1 perlu dipindahkan seluruhnya ke Jalur 2?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan biaya minimum. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13D berfokus pada menghitung dampak diskon biaya ruas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Subbab 13D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Audit kunci Bab 13</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian latihan biaya minimum. Pada akhir subbab, pembaca sanggup membedakan latihan memperbesar aliran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan biaya minimum.</p>
+  <p>Merangkum verifikasi seluruh solusi latihan biaya minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam latihan biaya minimum</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Audit kunci Bab 13: Layak · Σb_i = 0 · Bebas siklus negatif.</li>
+    <li>Merangkum verifikasi seluruh solusi latihan biaya minimum.</li>
+    <li>Contoh acuan: Semua angka biaya Bab 13 lolos pemeriksaan ganda.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memperbesar aliran, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — latihan memperbesar aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan biaya minimum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Layak · Σb_i = 0 · Bebas siklus negatif (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memperbesar aliran.</p>
+  <p>Tutup Bab 13 sebelum soal cerita pipa air di Bab 14.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memperbesar aliran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Layak · Σb_i = 0 · Bebas siklus negatif sesuai konteks audit kunci bab 13.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 13 sebelum soal cerita pipa air di Bab 14.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Semua angka biaya Bab 13 lolos pemeriksaan ganda.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan biaya minimum yang memuat latihan memperbesar aliran: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada latihan memperbesar aliran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Semua angka biaya Bab 13 lolos pemeriksaan ganda.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memperbesar aliran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memperbesar aliran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke soal cerita jaringan pipa air di Bab 14.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan biaya minimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13E berfokus pada audit kunci bab 13 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian latihan biaya minimum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa potongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa potongan dalam latihan biaya minimum</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa potongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan biaya minimum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan biaya minimum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memperbesar aliran" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan biaya minimum untuk dipakai pada bab berikutnya, "Soal cerita jaringan pipa air". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
+  <p>Subbab 13E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3157,226 +2826,210 @@
 <details>
 <summary><h2>Bab 14: Soal cerita jaringan pipa air</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui membaca data; Menghitung aliran; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jaringan pipa air sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aplikasi nyata aliran maksimum dan potongan minimum pada sistem distribusi air bersih kota. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Memodelkan debit instalasi pengolahan ke kota</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita jaringan pipa air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan kapasitas setiap pipa dalam satuan liter/detik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita jaringan pipa air</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memodelkan debit instalasi pengolahan ke kota: u_ij dalam L/detik.</li>
+    <li>Menentukan kapasitas setiap pipa dalam satuan liter/detik.</li>
+    <li>Contoh acuan: Debit maksimum instalasi ke pusat kota tepat dibatasi oleh dua pipa utama min-cut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jaringan pipa air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>u_ij dalam L/detik (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tandai semua sambungan percabangan sebagai simpul transit.</p>
   <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi u_ij dalam L/detik sesuai konteks memodelkan debit instalasi pengolahan ke kota.</li>
+    <li>Jalankan langkah hitung: Tandai semua sambungan percabangan sebagai simpul transit.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Debit maksimum instalasi ke pusat kota tepat dibatasi oleh dua pipa utama min-cut.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Debit maksimum instalasi ke pusat kota tepat dibatasi oleh dua pipa utama min-cut.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa debit puncak yang dapat dilayani pada jam mandi pagi?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jaringan pipa air dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14A berfokus pada memodelkan debit instalasi pengolahan ke kota tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita jaringan pipa air. Ke depan, hasilnya diteruskan ke "Menghitung aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Subbab 14A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung aliran</h3></summary>
+  <summary><h3>B. Simulasi pipa pecah untuk perawatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung aliran secara tepat dalam rangkaian soal cerita jaringan pipa air. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung aliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghapus satu ruas pipa dari jaringan dan menghitung ulang max flow.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung aliran dalam soal cerita jaringan pipa air</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Simulasi pipa pecah untuk perawatan: Set u_rusak = 0 → hitung max flow.</li>
+    <li>Menghapus satu ruas pipa dari jaringan dan menghitung ulang max flow.</li>
+    <li>Contoh acuan: Pecahnya pipa sekunder menurunkan debit total dari 120 menjadi 95 L/detik (-20,8%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung aliran sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (menghitung aliran) diurai lebih dulu, sebab kekeliruan pada soal cerita jaringan pipa air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Set u_rusak = 0 → hitung max flow (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung aliran diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ukur persentase penurunan suplai air ke wilayah terdampak.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung aliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Set u_rusak = 0 → hitung max flow sesuai konteks simulasi pipa pecah untuk perawatan.</li>
+    <li>Jalankan langkah hitung: Ukur persentase penurunan suplai air ke wilayah terdampak.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pecahnya pipa sekunder menurunkan debit total dari 120 menjadi 95 L/detik (-20,8%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung aliran dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menghitung aliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pecahnya pipa sekunder menurunkan debit total dari 120 menjadi 95 L/detik (-20,8%).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung aliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apakah kota memerlukan tangki penampung cadangan untuk menutup celah 25 L/detik?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jaringan pipa air. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14B berfokus pada simulasi pipa pecah untuk perawatan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung aliran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung aliran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jaringan pipa air. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 14B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Prioritas penggantian pipa berdiameter kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jaringan pipa air. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan lokasi min-cut untuk menyusun anggaran belanja modal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jaringan pipa air</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prioritas penggantian pipa berdiameter kecil: Ganti pipa yang berada tepat di min-cut.</li>
+    <li>Menggunakan lokasi min-cut untuk menyusun anggaran belanja modal.</li>
+    <li>Contoh acuan: Mengganti 1 pipa min-cut mengangkat kapasitas total 20 L/detik dibanding 0 di pipa lain.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan pipa air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ganti pipa yang berada tepat di min-cut (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Hindari membuang biaya mengganti pipa yang saat ini belum terpakai penuh.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Ganti pipa yang berada tepat di min-cut sesuai konteks prioritas penggantian pipa berdiameter kecil.</li>
+    <li>Jalankan langkah hitung: Hindari membuang biaya mengganti pipa yang saat ini belum terpakai penuh.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mengganti 1 pipa min-cut mengangkat kapasitas total 20 L/detik dibanding 0 di pipa lain.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jaringan pipa air yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Mengganti 1 pipa min-cut mengangkat kapasitas total 20 L/detik dibanding 0 di pipa lain.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji perpindahan min-cut setelah pipa pertama diganti.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jaringan pipa air. Ruang subbab sebelumnya ("Menghitung aliran") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14C berfokus pada prioritas penggantian pipa berdiameter kecil tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung aliran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 14C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Menghitung biaya energi pemompaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita jaringan pipa air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memasukkan biaya listrik per liter/detik untuk menjadikannya masalah MCFP.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita jaringan pipa air</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung biaya energi pemompaan: min Σ biaya_listrik × f_ij.</li>
+    <li>Memasukkan biaya listrik per liter/detik untuk menjadikannya masalah MCFP.</li>
+    <li>Contoh acuan: Memilih jalur bergradien landai memangkas biaya listrik pemompaan 12%/bulan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita jaringan pipa air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>min Σ biaya_listrik × f_ij (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
+  <p>Seimbangkan debit maksimum dengan efisiensi energi pompa.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi min Σ biaya_listrik × f_ij sesuai konteks menghitung biaya energi pemompaan.</li>
+    <li>Jalankan langkah hitung: Seimbangkan debit maksimum dengan efisiensi energi pompa.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memilih jalur bergradien landai memangkas biaya listrik pemompaan 12%/bulan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jaringan pipa air yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Memilih jalur bergradien landai memangkas biaya listrik pemompaan 12%/bulan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Kapan pompa berbiaya tinggi tetap wajib dinyalakan?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jaringan pipa air. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14D berfokus pada menghitung biaya energi pemompaan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 14D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa potongan</h3></summary>
+  <summary><h3>E. Daftar periksa keandalan air kota</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian soal cerita jaringan pipa air. Pada akhir subbab, pembaca sanggup membedakan memeriksa potongan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jaringan pipa air.</p>
+  <p>Merangkum audit debit, cadangan saat pecah, dan biaya pompa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa potongan dalam soal cerita jaringan pipa air</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Daftar periksa keandalan air kota: Debit · Redundansi · Energi.</li>
+    <li>Merangkum audit debit, cadangan saat pecah, dan biaya pompa.</li>
+    <li>Contoh acuan: Lanjut ke teknik menaksir kapasitas angkut di Bab 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa potongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan pipa air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Debit · Redundansi · Energi (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Terapkan sebagai laporan tahunan utilitas kota.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Debit · Redundansi · Energi sesuai konteks daftar periksa keandalan air kota.</li>
+    <li>Jalankan langkah hitung: Terapkan sebagai laporan tahunan utilitas kota.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lanjut ke teknik menaksir kapasitas angkut di Bab 15.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lanjut ke teknik menaksir kapasitas angkut di Bab 15.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke taksiran kapasitas angkut di Bab 15.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jaringan pipa air dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14E berfokus pada daftar periksa keandalan air kota tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jaringan pipa air untuk dipakai pada bab berikutnya, "Menaksir kapasitas angkut". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
+  <p>Subbab 14E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3385,226 +3038,210 @@
 <details>
 <summary><h2>Bab 15: Menaksir kapasitas angkut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kapasitas angkut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Estimasi cepat batas atas aliran menggunakan potongan sederhana di sekitar sumber dan tujuan. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Batas cepat kapasitas keluar sumber</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir kapasitas angkut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan semua kapasitas ruas langsung keluar dari S.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir kapasitas angkut</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Batas cepat kapasitas keluar sumber: UB_S = Σ u(S, j).</li>
+    <li>Menjumlahkan semua kapasitas ruas langsung keluar dari S.</li>
+    <li>Contoh acuan: Jika S hanya punya dua jalan (15 dan 20), mustahil aliran melampaui 35.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir kapasitas angkut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>UB_S = Σ u(S, j) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
+  <p>Gunakan angka ini sebagai batas atas instan pertama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi UB_S = Σ u(S, j) sesuai konteks batas cepat kapasitas keluar sumber.</li>
+    <li>Jalankan langkah hitung: Gunakan angka ini sebagai batas atas instan pertama.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika S hanya punya dua jalan (15 dan 20), mustahil aliran melampaui 35.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kapasitas angkut yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika S hanya punya dua jalan (15 dan 20), mustahil aliran melampaui 35.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan UB_S terhadap batas masuk tujuan UB_T.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kapasitas angkut. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15A berfokus pada batas cepat kapasitas keluar sumber tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir kapasitas angkut. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 15A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Batas cepat kapasitas masuk tujuan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir kapasitas angkut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan semua kapasitas ruas langsung masuk ke T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir kapasitas angkut</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Batas cepat kapasitas masuk tujuan: UB_T = Σ u(i, T).</li>
+    <li>Menjumlahkan semua kapasitas ruas langsung masuk ke T.</li>
+    <li>Contoh acuan: Jika masuk ke T hanya 12 dan 16 (total 28), batas atas segera turun menjadi 28.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kapasitas angkut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>UB_T = Σ u(i, T) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
+  <p>Ambil nilai terkecil antara UB_S dan UB_T.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi UB_T = Σ u(i, T) sesuai konteks batas cepat kapasitas masuk tujuan.</li>
+    <li>Jalankan langkah hitung: Ambil nilai terkecil antara UB_S dan UB_T.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika masuk ke T hanya 12 dan 16 (total 28), batas atas segera turun menjadi 28.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kapasitas angkut yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika masuk ke T hanya 12 dan 16 (total 28), batas atas segera turun menjadi 28.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Apakah max flow bisa lebih kecil daripada min(UB_S, UB_T)?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kapasitas angkut. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15B berfokus pada batas cepat kapasitas masuk tujuan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kewajaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 15B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengenali potongan leher botol tengah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir kapasitas angkut. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kapasitas angkut.</p>
+  <p>Memindai secara visual batas sempit yang membelah tengah jaringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir kapasitas angkut</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengenali potongan leher botol tengah: Cari ruas tengah berkapasitas kecil.</li>
+    <li>Memindai secara visual batas sempit yang membelah tengah jaringan.</li>
+    <li>Contoh acuan: Dua jembatan tengah (10 dan 12) membatasi aliran hanya 22 meski UB_S=35 dan UB_T=28.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kapasitas angkut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cari ruas tengah berkapasitas kecil (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jumlahkan kapasitas seluruh panah pemisah kiri ke kanan.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cari ruas tengah berkapasitas kecil sesuai konteks mengenali potongan leher botol tengah.</li>
+    <li>Jalankan langkah hitung: Jumlahkan kapasitas seluruh panah pemisah kiri ke kanan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua jembatan tengah (10 dan 12) membatasi aliran hanya 22 meski UB_S=35 dan UB_T=28.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dua jembatan tengah (10 dan 12) membatasi aliran hanya 22 meski UB_S=35 dan UB_T=28.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Gambar garis potong vertikal untuk membuktikan batas 22.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kapasitas angkut. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15C berfokus pada mengenali potongan leher botol tengah tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir kapasitas angkut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 15C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menaksir efek menambah satu jalur pintas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir kapasitas angkut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung apakah jalan baru memotong min-cut atau tidak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir kapasitas angkut</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menaksir efek menambah satu jalur pintas: Harus menyeberang dari A ke B.</li>
+    <li>Menghitung apakah jalan baru memotong min-cut atau tidak.</li>
+    <li>Contoh acuan: Membangun jalur pintas dari S ke A hanya memperbesar UB_S tanpa menembus jembatan tengah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir kapasitas angkut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Harus menyeberang dari A ke B (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Ruas yang menghubungkan sesama simpul di dalam A tidak menambah max flow.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Harus menyeberang dari A ke B sesuai konteks menaksir efek menambah satu jalur pintas.</li>
+    <li>Jalankan langkah hitung: Ruas yang menghubungkan sesama simpul di dalam A tidak menambah max flow.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Membangun jalur pintas dari S ke A hanya memperbesar UB_S tanpa menembus jembatan tengah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kapasitas angkut yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Membangun jalur pintas dari S ke A hanya memperbesar UB_S tanpa menembus jembatan tengah.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tunjukkan penempatan jalur pintas yang paling efisien.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kapasitas angkut. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15D berfokus pada menaksir efek menambah satu jalur pintas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 15D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Kalibrasi taksiran terhadap algoritma</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian menaksir kapasitas angkut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memperbesar aliran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi bahwa taksiran cut cepat selalu ≥ nilai eksak max flow.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam menaksir kapasitas angkut</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kalibrasi taksiran terhadap algoritma: v(f*) ≤ min(UB_S, UB_T, UB_tengah).</li>
+    <li>Memverifikasi bahwa taksiran cut cepat selalu ≥ nilai eksak max flow.</li>
+    <li>Contoh acuan: Taksiran cepat sangat membantu memeriksa kewajaran output komputer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memperbesar aliran sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (latihan memperbesar aliran) diurai lebih dulu, sebab kekeliruan pada menaksir kapasitas angkut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>v(f*) ≤ min(UB_S, UB_T, UB_tengah) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memperbesar aliran diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lanjut ke perluasan jaringan pada Bab 16.</p>
   <ul>
-    <li>Berangkat dari definisi latihan memperbesar aliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi v(f*) ≤ min(UB_S, UB_T, UB_tengah) sesuai konteks kalibrasi taksiran terhadap algoritma.</li>
+    <li>Jalankan langkah hitung: Lanjut ke perluasan jaringan pada Bab 16.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Taksiran cepat sangat membantu memeriksa kewajaran output komputer.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memperbesar aliran dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada latihan memperbesar aliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Taksiran cepat sangat membantu memeriksa kewajaran output komputer.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memperbesar aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memperbesar aliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke aliran dan perluasan jaringan di Bab 16.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kapasitas angkut. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15E berfokus pada kalibrasi taksiran terhadap algoritma tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir kapasitas angkut untuk dipakai pada bab berikutnya, "Aliran dan perluasan jaringan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memperbesar aliran sebagai bahan mentahnya.</p>
+  <p>Subbab 15E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3613,272 +3250,210 @@
 <details>
 <summary><h2>Bab 16: Aliran dan perluasan jaringan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aliran dan perluasan jaringan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Perencanaan investasi peningkatan kapasitas ruas dan penambahan tautan baru dengan ROI tertinggi. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Aturan emas ekspansi pada min-cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian aliran dan perluasan jaringan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengalokasikan anggaran hanya pada ruas yang membatasi max flow.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam aliran dan perluasan jaringan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Aturan emas ekspansi pada min-cut: Prioritas = ruas ∈ min-cut.</li>
+    <li>Mengalokasikan anggaran hanya pada ruas yang membatasi max flow.</li>
+    <li>Contoh acuan: Ekspansi hanya pada 2 ruas min-cut menghemat separuh anggaran dibanding pelebaran seragam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada aliran dan perluasan jaringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prioritas = ruas ∈ min-cut (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hapus usulan proyek di luar himpunan potongan minimum.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Prioritas = ruas ∈ min-cut sesuai konteks aturan emas ekspansi pada min-cut.</li>
+    <li>Jalankan langkah hitung: Hapus usulan proyek di luar himpunan potongan minimum.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Ekspansi hanya pada 2 ruas min-cut menghemat separuh anggaran dibanding pelebaran seragam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aliran dan perluasan jaringan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ekspansi hanya pada 2 ruas min-cut menghemat separuh anggaran dibanding pelebaran seragam.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bagaimana menentukan urutan jika ada 2 ruas min-cut?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran dan perluasan jaringan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16A berfokus pada aturan emas ekspansi pada min-cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian aliran dan perluasan jaringan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan aliran dan perluasan jaringan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 16A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung biaya per tambahan unit kapasitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aliran dan perluasan jaringan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membagi biaya konstruksi dengan kenaikan bersih aliran Δv(f*).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam aliran dan perluasan jaringan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung biaya per tambahan unit kapasitas: Cost/unit = Biaya_proyek / Δv(f*).</li>
+    <li>Membagi biaya konstruksi dengan kenaikan bersih aliran Δv(f*).</li>
+    <li>Contoh acuan: Proyek A (Rp500 jt, +10 unit = Rp50 jt/unit) unggul atas Proyek B (Rp400 jt, +5 unit = Rp80 jt/unit).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran dan perluasan jaringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cost/unit = Biaya_proyek / Δv(f*) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pilih proyek dengan biaya per unit tambahan terendah.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cost/unit = Biaya_proyek / Δv(f*) sesuai konteks menghitung biaya per tambahan unit kapasitas.</li>
+    <li>Jalankan langkah hitung: Pilih proyek dengan biaya per unit tambahan terendah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek A (Rp500 jt, +10 unit = Rp50 jt/unit) unggul atas Proyek B (Rp400 jt, +5 unit = Rp80 jt/unit).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aliran dan perluasan jaringan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Proyek A (Rp500 jt, +10 unit = Rp50 jt/unit) unggul atas Proyek B (Rp400 jt, +5 unit = Rp80 jt/unit).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung ulang jika Proyek A memicu bottleneck baru di +8 unit.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran dan perluasan jaringan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16B berfokus pada menghitung biaya per tambahan unit kapasitas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan aliran dan perluasan jaringan dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 16B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Membentuk redundansi terhadap gangguan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian aliran dan perluasan jaringan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah ketergantungan seluruh kota pada satu jembatan utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam aliran dan perluasan jaringan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Membentuk redundansi terhadap gangguan: Uji kehilangan aliran per ruas rusak.</li>
+    <li>Mencegah ketergantungan seluruh kota pada satu jembatan utama.</li>
+    <li>Contoh acuan: Memiliki dua jalur 15 unit lebih tangguh daripada satu jalur raksasa 30 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aliran dan perluasan jaringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji kehilangan aliran per ruas rusak (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bangun dua jalur terpisah (edge-disjoint paths) untuk layanan vital.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Uji kehilangan aliran per ruas rusak sesuai konteks membentuk redundansi terhadap gangguan.</li>
+    <li>Jalankan langkah hitung: Bangun dua jalur terpisah (edge-disjoint paths) untuk layanan vital.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memiliki dua jalur 15 unit lebih tangguh daripada satu jalur raksasa 30 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Memiliki dua jalur 15 unit lebih tangguh daripada satu jalur raksasa 30 unit.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan risiko padam total kedua desain tersebut.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran dan perluasan jaringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16C berfokus pada membentuk redundansi terhadap gangguan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab 16C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Analisis bertahap perluasan multi-tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian aliran dan perluasan jaringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuat peta jalan investasi seiring pertumbuhan permintaan tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam aliran dan perluasan jaringan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Analisis bertahap perluasan multi-tahun: Tentukan tahun pemicu saat utilisasi &gt; 85%.</li>
+    <li>Membuat peta jalan investasi seiring pertumbuhan permintaan tahunan.</li>
+    <li>Contoh acuan: Pelebaran tahap 1 memenuhi 5 tahun pertama sebelum perluasan tahap 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada aliran dan perluasan jaringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tentukan tahun pemicu saat utilisasi di atas  85% (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Hindari membangun kapasitas jauh mendahului kebutuhan aktual.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Tentukan tahun pemicu saat utilisasi &gt; 85% sesuai konteks analisis bertahap perluasan multi-tahun.</li>
+    <li>Jalankan langkah hitung: Hindari membangun kapasitas jauh mendahului kebutuhan aktual.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pelebaran tahap 1 memenuhi 5 tahun pertama sebelum perluasan tahap 2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aliran dan perluasan jaringan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pelebaran tahap 1 memenuhi 5 tahun pertama sebelum perluasan tahap 2.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Kapan strategi modular lebih hemat NPV?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aliran dan perluasan jaringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16D berfokus pada analisis bertahap perluasan multi-tahun tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memperbesar aliran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 16D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memperbesar aliran</h3></summary>
+  <summary><h3>E. Ringkasan keputusan ekspansi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memperbesar aliran secara tepat dalam rangkaian aliran dan perluasan jaringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memperbesar aliran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyiapkan transisi ke integrasi aliran dan biaya di Bab 17.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memperbesar aliran dalam aliran dan perluasan jaringan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan keputusan ekspansi: Min-Cut · Biaya/Unit · Redundansi.</li>
+    <li>Menyiapkan transisi ke integrasi aliran dan biaya di Bab 17.</li>
+    <li>Contoh acuan: Keputusan infrastruktur yang berdasar max flow terhindar dari pemborosan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memperbesar aliran sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — latihan memperbesar aliran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran dan perluasan jaringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Min-Cut · Biaya/Unit · Redundansi (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memperbesar aliran diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 16 sebelum menggabungkan aliran dan biaya di Bab 17.</p>
   <ul>
-    <li>Berangkat dari definisi latihan memperbesar aliran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Min-Cut · Biaya/Unit · Redundansi sesuai konteks ringkasan keputusan ekspansi.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 16 sebelum menggabungkan aliran dan biaya di Bab 17.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Keputusan infrastruktur yang berdasar max flow terhindar dari pemborosan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memperbesar aliran dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada latihan memperbesar aliran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Keputusan infrastruktur yang berdasar max flow terhindar dari pemborosan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memperbesar aliran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memperbesar aliran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke gabungan aliran dan biaya di Bab 17.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aliran dan perluasan jaringan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16E berfokus pada ringkasan keputusan ekspansi tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memperbesar aliran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memperbesar aliran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa potongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian aliran dan perluasan jaringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa potongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa potongan dalam aliran dan perluasan jaringan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa potongan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa potongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aliran dan perluasan jaringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa potongan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa potongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa potongan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa potongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa potongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa potongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aliran dan perluasan jaringan. Ruang subbab sebelumnya ("Latihan memperbesar aliran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memperbesar aliran" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aliran dan perluasan jaringan untuk dipakai pada bab berikutnya, "Gabungan aliran dan biaya". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa potongan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa potongan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aliran dan perluasan jaringan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 16E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3887,226 +3462,210 @@
 <details>
 <summary><h2>Bab 17: Gabungan aliran dan biaya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui membaca soal; Menghitung; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan aliran dan biaya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyeimbangkan volume maksimum dan efisiensi biaya dalam kurva trade-off kapasitas-anggaran. Rujukan: <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
+  <summary><h3>A. Mencari biaya minimum untuk target volume V</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan aliran dan biaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca soal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyelesaikan MCFP pada variasi target V dari kecil hingga max flow.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan aliran dan biaya</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mencari biaya minimum untuk target volume V: Z*(V) = biaya minimum pada volume V.</li>
+    <li>Menyelesaikan MCFP pada variasi target V dari kecil hingga max flow.</li>
+    <li>Contoh acuan: Menyalin 10 unit berbiaya 52, tetapi memaksa 14 unit menaikkan biaya ke 80.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca soal dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — membaca soal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan aliran dan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Z*(V) = biaya minimum pada volume V (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca soal bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Amati bentuk fungsi Z*(V) yang makin curam (cembung) mendekati max flow.</p>
   <ul>
-    <li>Tulis ulang soal membaca soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Z*(V) = biaya minimum pada volume V sesuai konteks mencari biaya minimum untuk target volume v.</li>
+    <li>Jalankan langkah hitung: Amati bentuk fungsi Z*(V) yang makin curam (cembung) mendekati max flow.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menyalin 10 unit berbiaya 52, tetapi memaksa 14 unit menaikkan biaya ke 80.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan aliran dan biaya diambil kasus yang memuat membaca soal, lalu membaca soal dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menyalin 10 unit berbiaya 52, tetapi memaksa 14 unit menaikkan biaya ke 80.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa biaya marginal tidak pernah turun seiring kenaikan V?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan aliran dan biaya. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17A berfokus pada mencari biaya minimum untuk target volume v tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan aliran dan biaya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan aliran dan biaya dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 17A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Menentukan volume optimal bila ada pendapatan p/unit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan aliran dan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memaksimalkan laba bersih: p·V - Z*(V) dengan menghentikan aliran saat marginal &gt; p.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan aliran dan biaya</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menentukan volume optimal bila ada pendapatan p/unit: Hentikan saat c_marginal &gt; p.</li>
+    <li>Memaksimalkan laba bersih: p·V - Z*(V) dengan menghentikan aliran saat marginal &gt; p.</li>
+    <li>Contoh acuan: Jika harga jual Rp6/unit, jalur berbiaya marginal Rp7/unit sebaiknya tidak dipakai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan aliran dan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hentikan saat c_marginal di atas  p (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Volume maksimum belum tentu memaksimalkan laba perusahaan.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Hentikan saat c_marginal &gt; p sesuai konteks menentukan volume optimal bila ada pendapatan p/unit.</li>
+    <li>Jalankan langkah hitung: Volume maksimum belum tentu memaksimalkan laba perusahaan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika harga jual Rp6/unit, jalur berbiaya marginal Rp7/unit sebaiknya tidak dipakai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika harga jual Rp6/unit, jalur berbiaya marginal Rp7/unit sebaiknya tidak dipakai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa laba bersih bila tetap memaksa mengisi jalur Rp7?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan aliran dan biaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17B berfokus pada menentukan volume optimal bila ada pendapatan p/unit tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan aliran dan biaya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 17B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa</h3></summary>
+  <summary><h3>C. Uji kepekaan terhadap tarif biaya ruas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan aliran dan biaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah alokasi aliran berubah saat satu tarif naik 20%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan aliran dan biaya</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji kepekaan terhadap tarif biaya ruas: Bandingkan biaya dua jalur bersaing.</li>
+    <li>Memeriksa apakah alokasi aliran berubah saat satu tarif naik 20%.</li>
+    <li>Contoh acuan: Kenaikan tarif tol membuat aliran berpindah bertahap ke jalur alternatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan aliran dan biaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bandingkan biaya dua jalur bersaing (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tandai ambang perubahan tarif yang menggeser pemenang.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Bandingkan biaya dua jalur bersaing sesuai konteks uji kepekaan terhadap tarif biaya ruas.</li>
+    <li>Jalankan langkah hitung: Tandai ambang perubahan tarif yang menggeser pemenang.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kenaikan tarif tol membuat aliran berpindah bertahap ke jalur alternatif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan aliran dan biaya diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kenaikan tarif tol membuat aliran berpindah bertahap ke jalur alternatif.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan nilai tarif titik impas antar kedua jalur.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan aliran dan biaya. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17C berfokus pada uji kepekaan terhadap tarif biaya ruas tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan aliran dan biaya dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa, kekeliruan khas pembaca adalah tertukar antara memeriksa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 17C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Perbandingan efisiensi alokasi vs max flow murni</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan aliran dan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan selisih biaya besar antara solusi max flow sembarang dan Min-Cost Max-Flow.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gabungan aliran dan biaya</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbandingan efisiensi alokasi vs max flow murni: Selesaikan Max Flow lalu optimalkan biaya (hilangkan siklus negatif).</li>
+    <li>Menunjukkan selisih biaya besar antara solusi max flow sembarang dan Min-Cost Max-Flow.</li>
+    <li>Contoh acuan: Dua solusi sama-sama mencapai V=14 tetapi biaya berbeda dari 98 menjadi 80.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan aliran dan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Selesaikan Max Flow lalu optimalkan biaya (hilangkan siklus negatif) (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan tahap kedua ini agar kapasitas penuh tetap termurah.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Selesaikan Max Flow lalu optimalkan biaya (hilangkan siklus negatif) sesuai konteks perbandingan efisiensi alokasi vs max flow murni.</li>
+    <li>Jalankan langkah hitung: Gunakan tahap kedua ini agar kapasitas penuh tetap termurah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua solusi sama-sama mencapai V=14 tetapi biaya berbeda dari 98 menjadi 80.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dua solusi sama-sama mencapai V=14 tetapi biaya berbeda dari 98 menjadi 80.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa algoritma Ford-Fulkerson biasa tidak peduli biaya.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan aliran dan biaya. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa potongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17D berfokus pada perbandingan efisiensi alokasi vs max flow murni tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa potongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab 17D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa potongan</h3></summary>
+  <summary><h3>E. Peralihan ke penjadwalan proyek (PERT/CPM)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa potongan secara tepat dalam rangkaian gabungan aliran dan biaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa potongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan jaringan berarah menuju analisis waktu kegiatan proyek di Buku 25.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa potongan dalam gabungan aliran dan biaya</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Peralihan ke penjadwalan proyek (PERT/CPM): Buku 24 (Aliran) → Buku 25 (PERT &amp; CPM).</li>
+    <li>Menghubungkan jaringan berarah menuju analisis waktu kegiatan proyek di Buku 25.</li>
+    <li>Contoh acuan: Jaringan proyek memakai struktur graf berarah asiklik tanpa kapasitas aliran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa potongan dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — memeriksa potongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan aliran dan biaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Buku 24 (Aliran) → Buku 25 (PERT &amp; CPM) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa potongan bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tutup integrasi konseptual sebelum kajian kasus jalan lingkar.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa potongan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Buku 24 (Aliran) → Buku 25 (PERT &amp; CPM) sesuai konteks peralihan ke penjadwalan proyek (pert/cpm).</li>
+    <li>Jalankan langkah hitung: Tutup integrasi konseptual sebelum kajian kasus jalan lingkar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jaringan proyek memakai struktur graf berarah asiklik tanpa kapasitas aliran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan aliran dan biaya diambil kasus yang memuat memeriksa potongan, lalu memeriksa potongan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jaringan proyek memakai struktur graf berarah asiklik tanpa kapasitas aliran.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa potongan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa potongan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke kajian kasus kapasitas jalan lingkar di Bab 18.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan aliran dan biaya. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17E berfokus pada peralihan ke penjadwalan proyek (pert/cpm) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa potongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan aliran dan biaya untuk dipakai pada bab berikutnya, "Kajian kasus kapasitas jalan lingkar". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan aliran dan biaya dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 17E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -4115,226 +3674,210 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus kapasitas jalan lingkar</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Aliran Maksimum dan Aliran Biaya Minimum" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus kapasitas jalan lingkar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup menganalisis kapasitas arus lalu lintas jalan lingkar kota, identifikasi min-cut, dan usulan pelebaran bertahap. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://www.pearson.com/en-us/subject-catalog/p/network-flows-theory-algorithms-and-applications/P200000003456/9780136175490">Ahuja, Magnanti, &amp; Orlin (1993)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Spesifikasi jaringan jalan lingkar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus kapasitas jalan lingkar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendokumentasikan 5 simpang dan kapasitas satuan mobil penumpang (smp/jam).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus kapasitas jalan lingkar</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Spesifikasi jaringan jalan lingkar: u_ij dalam ratusan smp/jam.</li>
+    <li>Mendokumentasikan 5 simpang dan kapasitas satuan mobil penumpang (smp/jam).</li>
+    <li>Contoh acuan: Kapasitas keluar barat total 50, sedangkan jembatan sungai tengah hanya 32.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus kapasitas jalan lingkar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>u_ij dalam ratusan smp/jam (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tetapkan gerbang barat sebagai S dan kawasan industri timur sebagai T.</p>
   <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi u_ij dalam ratusan smp/jam sesuai konteks spesifikasi jaringan jalan lingkar.</li>
+    <li>Jalankan langkah hitung: Tetapkan gerbang barat sebagai S dan kawasan industri timur sebagai T.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kapasitas keluar barat total 50, sedangkan jembatan sungai tengah hanya 32.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus kapasitas jalan lingkar diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kapasitas keluar barat total 50, sedangkan jembatan sungai tengah hanya 32.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung batas atas cepat UB_S dan UB_T.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus kapasitas jalan lingkar. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18A berfokus pada spesifikasi jaringan jalan lingkar tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus kapasitas jalan lingkar. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus kapasitas jalan lingkar dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 18A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Menentukan arus maksimum dan min-cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus kapasitas jalan lingkar. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus kapasitas jalan lingkar.</p>
+  <p>Menjalankan Edmonds-Karp hingga diperoleh arus jenuh 32 (3.200 smp/jam).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus kapasitas jalan lingkar</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menentukan arus maksimum dan min-cut: max v(f) = min c(A,B) = 32.</li>
+    <li>Menjalankan Edmonds-Karp hingga diperoleh arus jenuh 32 (3.200 smp/jam).</li>
+    <li>Contoh acuan: Penutupan salah satu jembatan langsung memangkas arus masuk kota sebesar 50%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus kapasitas jalan lingkar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>max v(f) = min c(A,B) = 32 (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tunjukkan dua jembatan sungai sebagai potongan minimum tunggal.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi max v(f) = min c(A,B) = 32 sesuai konteks menentukan arus maksimum dan min-cut.</li>
+    <li>Jalankan langkah hitung: Tunjukkan dua jembatan sungai sebagai potongan minimum tunggal.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Penutupan salah satu jembatan langsung memangkas arus masuk kota sebesar 50%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Penutupan salah satu jembatan langsung memangkas arus masuk kota sebesar 50%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Catat seluruh iterasi BFS dari kondisi kosong hingga 32.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus kapasitas jalan lingkar. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18B berfokus pada menentukan arus maksimum dan min-cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus kapasitas jalan lingkar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 18B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Evaluasi pelebaran satu ruas min-cut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus kapasitas jalan lingkar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguji usulan menambah satu lajur jembatan (+10) menjadi 42.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus kapasitas jalan lingkar</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Evaluasi pelebaran satu ruas min-cut: Cek apakah min-cut berpindah ke simpang timur.</li>
+    <li>Menguji usulan menambah satu lajur jembatan (+10) menjadi 42.</li>
+    <li>Contoh acuan: Pelebaran jembatan mengangkat kapasitas dari 32 ke 42, melampaui permintaan puncak 40.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus kapasitas jalan lingkar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek apakah min-cut berpindah ke simpang timur (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan arus baru terhadap permintaan jam puncak 40 (4.000 smp/jam).</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cek apakah min-cut berpindah ke simpang timur sesuai konteks evaluasi pelebaran satu ruas min-cut.</li>
+    <li>Jalankan langkah hitung: Bandingkan arus baru terhadap permintaan jam puncak 40 (4.000 smp/jam).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pelebaran jembatan mengangkat kapasitas dari 32 ke 42, melampaui permintaan puncak 40.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus kapasitas jalan lingkar diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pelebaran jembatan mengangkat kapasitas dari 32 ke 42, melampaui permintaan puncak 40.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung persentase utilisasi baru (40/42 = 95,2%).</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus kapasitas jalan lingkar. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18C berfokus pada evaluasi pelebaran satu ruas min-cut tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus kapasitas jalan lingkar dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 18C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Menyeimbangkan biaya pengalihan waktu tempuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus kapasitas jalan lingkar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengalokasikan lalu lintas antara jalan lingkar baru (biaya waktu rendah) dan jalan kota.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus kapasitas jalan lingkar</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menyeimbangkan biaya pengalihan waktu tempuh: Min-Cost Max-Flow pada V = 40.</li>
+    <li>Mengalokasikan lalu lintas antara jalan lingkar baru (biaya waktu rendah) dan jalan kota.</li>
+    <li>Contoh acuan: Pengalihan 28 smp/jam ke jalan lingkar memangkas rata-rata waktu tempuh 14 menit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus kapasitas jalan lingkar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Min-Cost Max-Flow pada V = 40 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
+  <p>Pastikan jalan pusat kota bebas macet berlebih.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Min-Cost Max-Flow pada V = 40 sesuai konteks menyeimbangkan biaya pengalihan waktu tempuh.</li>
+    <li>Jalankan langkah hitung: Pastikan jalan pusat kota bebas macet berlebih.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pengalihan 28 smp/jam ke jalan lingkar memangkas rata-rata waktu tempuh 14 menit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus kapasitas jalan lingkar yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pengalihan 28 smp/jam ke jalan lingkar memangkas rata-rata waktu tempuh 14 menit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa nilai ekonomi penghematan waktu masyarakat per hari?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus kapasitas jalan lingkar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18D berfokus pada menyeimbangkan biaya pengalihan waktu tempuh tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 18D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 24</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus kapasitas jalan lingkar. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus kapasitas jalan lingkar.</p>
+  <p>Merangkum keputusan infrastruktur jalan lingkar beserta urutan tahap konstruksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus kapasitas jalan lingkar</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rekomendasi akhir dan penutup Buku 24: Prioritas 1: Jembatan min-cut → Prioritas 2: Simpang timur.</li>
+    <li>Merangkum keputusan infrastruktur jalan lingkar beserta urutan tahap konstruksi.</li>
+    <li>Contoh acuan: Analisis Max-Flow Min-Cut memastikan setiap rupiah anggaran menyentuh akar kemacetan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus kapasitas jalan lingkar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prioritas 1: Jembatan min-cut → Prioritas 2: Simpang timur (Ahuja, Magnanti, &amp; Orlin, 1993).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Tutup seluruh rangkaian Buku 24 menuju Buku 25.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Prioritas 1: Jembatan min-cut → Prioritas 2: Simpang timur sesuai konteks rekomendasi akhir dan penutup buku 24.</li>
+    <li>Jalankan langkah hitung: Tutup seluruh rangkaian Buku 24 menuju Buku 25.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Analisis Max-Flow Min-Cut memastikan setiap rupiah anggaran menyentuh akar kemacetan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus kapasitas jalan lingkar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Analisis Max-Flow Min-Cut memastikan setiap rupiah anggaran menyentuh akar kemacetan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tutup Buku 24 dan bersiap menuju Buku 25 (PERT dan CPM).</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus kapasitas jalan lingkar. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18E berfokus pada rekomendasi akhir dan penutup buku 24 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 18E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
