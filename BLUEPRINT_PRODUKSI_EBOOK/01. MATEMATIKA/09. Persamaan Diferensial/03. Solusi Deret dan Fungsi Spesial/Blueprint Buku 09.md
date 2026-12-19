@@ -1011,7 +1011,7 @@
   <p>1. Hitung r₁, r₂ dengan Δr ∉ Z. 2. Substitusi r₁ untuk memperoleh relasi a_n. 3. Substitusi r₂ untuk memperoleh relasi b_n. 4. Susun y = c₁ y₁ + c₂ y₂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada 2x²y'' − xy' + (1+x)y = 0, p₀ = −1/2, q₀ = 1/2 → 2r² − 3r + 1 = 0 → r₁ = 1, r₂ = 1/2 (Δr = 1/2 ∉ Z). Keduanya memberi deret murni. Latihan: Buktikan F(r₂ + n) ≠ 0 untuk n = 1, 2, 3 pada r₁ = 1, r₂ = 1/2 (1, 3, 6 ≠ 0).</p>
+  <p>Contoh: Pada 2x²y'' − xy' + (1+x)y = 0, p₀ = −1/2, q₀ = 1/2 → 2r² − 3r + 1 = 0 → r₁ = 1, r₂ = 1/2 (Δr = 1/2 ∉ Z). Keduanya memberi deret murni. Latihan: Buktikan F(r₂ + n) ≠ 0 untuk n = 1, 2, 3 pada r₁ = 1, r₂ = 1/2 (1, 6, 15 ≠ 0).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kasus akar berbeda bilangan bulat.</p>
