@@ -1,4 +1,4 @@
-name: Auditor AI (Multi-Model & 54 Key Rotasi)
+name: Auditor AI (Multi-Model & 74 Key Rotasi)
 
 on:
   push:
@@ -51,7 +51,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Jalankan Auditor AI (54 Key Rotasi & Auto-Model)
+      - name: Jalankan Auditor AI (74 Key Rotasi & Auto-Model)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_BEFORE: ${{ github.event.before }}
@@ -112,4 +112,24 @@ jobs:
           GEMINI_API_KEY_52: ${{ secrets.GEMINI_API_KEY_52 }}
           GEMINI_API_KEY_53: ${{ secrets.GEMINI_API_KEY_53 }}
           GEMINI_API_KEY_54: ${{ secrets.GEMINI_API_KEY_54 }}
+          GEMINI_API_KEY_55: ${{ secrets.GEMINI_API_KEY_55 }}
+          GEMINI_API_KEY_56: ${{ secrets.GEMINI_API_KEY_56 }}
+          GEMINI_API_KEY_57: ${{ secrets.GEMINI_API_KEY_57 }}
+          GEMINI_API_KEY_58: ${{ secrets.GEMINI_API_KEY_58 }}
+          GEMINI_API_KEY_59: ${{ secrets.GEMINI_API_KEY_59 }}
+          GEMINI_API_KEY_60: ${{ secrets.GEMINI_API_KEY_60 }}
+          GEMINI_API_KEY_61: ${{ secrets.GEMINI_API_KEY_61 }}
+          GEMINI_API_KEY_62: ${{ secrets.GEMINI_API_KEY_62 }}
+          GEMINI_API_KEY_63: ${{ secrets.GEMINI_API_KEY_63 }}
+          GEMINI_API_KEY_64: ${{ secrets.GEMINI_API_KEY_64 }}
+          GEMINI_API_KEY_65: ${{ secrets.GEMINI_API_KEY_65 }}
+          GEMINI_API_KEY_66: ${{ secrets.GEMINI_API_KEY_66 }}
+          GEMINI_API_KEY_67: ${{ secrets.GEMINI_API_KEY_67 }}
+          GEMINI_API_KEY_68: ${{ secrets.GEMINI_API_KEY_68 }}
+          GEMINI_API_KEY_69: ${{ secrets.GEMINI_API_KEY_69 }}
+          GEMINI_API_KEY_70: ${{ secrets.GEMINI_API_KEY_70 }}
+          GEMINI_API_KEY_71: ${{ secrets.GEMINI_API_KEY_71 }}
+          GEMINI_API_KEY_72: ${{ secrets.GEMINI_API_KEY_72 }}
+          GEMINI_API_KEY_73: ${{ secrets.GEMINI_API_KEY_73 }}
+          GEMINI_API_KEY_74: ${{ secrets.GEMINI_API_KEY_74 }}
         run: python3 .github/workflows/auditor_ai.py
