@@ -51,7 +51,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dimensi besaran turunan adalah hasil kali pangkat dimensi besaran penyusunnya menurut definisi fisika [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari definisi dasar (misal $p = F/A$), ganti tiap suku dengan dimensinya, lalu sederhanakan pangkat [S4].</p>
+  <p>Mulai dari definisi dasar (misal $p = F/A$), ganti tiap suku dengan dimensinya, lalu sederhanakan pangkat [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tekanan $p = F/A$ memiliki $[p] = (MLT^{-2}) / L^2 = M L^{-1} T^{-2}$; debit $Q = A v$ memiliki $[Q] = L^2 (LT^{-1}) = L^3 T^{-1}$. Latihan: tentukan dimensi viskositas dinamik $\mu$ dari $\tau = \mu (dv/dy)$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -92,7 +92,7 @@
   <p><strong>Catatan:</strong> Aturan eksponen saat besaran digabungkan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyederhanakan ekspresi dimensi kompleks memakai hukum eksponen [S4].</p>
+  <p>Pembaca mampu menyederhanakan ekspresi dimensi kompleks memakai hukum eksponen [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>$[AB] = [A][B]$</li>
@@ -101,11 +101,11 @@
     <li>Konstanta numerik $[c] = 1$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk sembarang konstanta bilangan murni $c$, berlaku $[c A^p B^q] = [A]^p [B]^q$ [S4].</p>
+  <p>Untuk sembarang konstanta bilangan murni $c$, berlaku $[c A^p B^q] = [A]^p [B]^q$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kumpulkan pangkat $M$, $L$, dan $T$ secara terpisah lalu jumlahkan eksponennya [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Energi kinetik $\frac{1}{2} m v^2$ berdimensi $M (LT^{-1})^2 = M L^2 T^{-2}$; faktor $\frac{1}{2}$ tidak menyumbang dimensi. Latihan: cek dimensi $\frac{1}{2}\rho v^2$ [S4].</p>
+  <p>Energi kinetik $\frac{1}{2} m v^2$ berdimensi $M (LT^{-1})^2 = M L^2 T^{-2}$; faktor $\frac{1}{2}$ tidak menyumbang dimensi. Latihan: cek dimensi $\frac{1}{2}\rho v^2$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Penjumlahan dua besaran berbeda dimensi tidak terdefinisi [S2].</p>
   <h4>Keterkaitan</h4>
@@ -129,7 +129,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Konstanta berdimensi memiliki dimensi unik agar kedua ruas hukum fisika homogen [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pindahkan seluruh variabel selain konstanta ke satu ruas lalu evaluasi dimensinya [S4].</p>
+  <p>Pindahkan seluruh variabel selain konstanta ke satu ruas lalu evaluasi dimensinya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dari $F = G m_1 m_2 / r^2$: $[G] = (MLT^{-2})(L^2)/M^2 = M^{-1} L^3 T^{-2}$. Latihan: turunkan dimensi konstanta pegas $k$ pada $F = kx$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -186,7 +186,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan $E_1 + E_2 = E_3$ homogen secara dimensional bila $[E_1] = [E_2] = [E_3]$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ganti tiap suku terpisah menjadi $M^a L^b T^c$ dan bandingkan pangkat ketiga huruf dasar tersebut [S4].</p>
+  <p>Ganti tiap suku terpisah menjadi $M^a L^b T^c$ dan bandingkan pangkat ketiga huruf dasar tersebut [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $s = v_0 t + \frac{1}{2} a t^2$: $[s]=L$, $[v_0 t]=(LT^{-1})T=L$, $[at^2]=(LT^{-2})T^2=L$ (sah homogen). Latihan: uji $v^2 = v_0^2 + 2as$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -201,7 +201,7 @@
   <p><strong>Catatan:</strong> Mencari dimensi koefisien empiris $a, b$ dari persamaan terukur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan dimensi setiap parameter pada persamaan polinomial fisik [S4].</p>
+  <p>Pembaca mampu menentukan dimensi setiap parameter pada persamaan polinomial fisik [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Persamaan $y(t) = a + bt + ct^2$</li>
@@ -210,17 +210,17 @@
     <li>Contoh jarak dan posisi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $y = a + bt + ct^2$, maka $[a]=[y]$, $[b]=[y]T^{-1}$, dan $[c]=[y]T^{-2}$ [S4].</p>
+  <p>Jika $y = a + bt + ct^2$, maka $[a]=[y]$, $[b]=[y]T^{-1}$, dan $[c]=[y]T^{-2}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Samakan dimensi masing-masing suku secara terpisah dengan dimensi ruas kiri [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika posisi $x$ (m) dinyatakan $x = A + Bt^2$, maka $[A]=L$ (m) dan $[B]=LT^{-2}$ ($	ext{m/s}^2$). Latihan: cari dimensi $b$ pada persamaan van der Waals $(p+a/V^2)(V-b)=RT$ [S4].</p>
+  <p>Jika posisi $x$ (m) dinyatakan $x = A + Bt^2$, maka $[A]=L$ (m) dan $[B]=LT^{-2}$ ($\text{m/s}^2$). Latihan: cari dimensi $b$ pada persamaan van der Waals $(p+a/V^2)(V-b)=RT$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Estimasi nilai numerik $A, B$ dari data dibahas di Buku 05–06 [S4].</p>
+  <p>Estimasi nilai numerik $A, B$ dari data dibahas di Buku 05–06 [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Dipakai dalam kalibrasi alat eksperimen [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap koefisien $B$ tidak bersatuan karena ditulis di depan variabel $t^2$ [S4].</p>
+  <p>Menganggap koefisien $B$ tidak bersatuan karena ditulis di depan variabel $t^2$ [S3].</p>
   </details>
   <details>
   <summary><h3>C. Uji dimensi argumen fungsi eksponensial, logaritma, dan trigonometri</h3></summary>
@@ -238,7 +238,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $f \in \{\exp, \ln, \sin, \cos\}$, argumen $u$ dalam $f(u)$ wajib memenuhi $[u] = 1$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ekstrak seluruh isi tanda kurung fungsi transenden lalu samakan dimensinya dengan $M^0 L^0 T^0$ [S4].</p>
+  <p>Ekstrak seluruh isi tanda kurung fungsi transenden lalu samakan dimensinya dengan $M^0 L^0 T^0$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada getaran teredam $x(t) = A e^{-\gamma t} \cos(\omega t)$, wajib $[\gamma]=T^{-1}$, $[\omega]=T^{-1}$, dan $[A]=L$. Latihan: cek dimensi $k$ pada $T(x)=T_0 e^{-kx}$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -253,7 +253,7 @@
   <p><strong>Catatan:</strong> Mencegah salah orde $10^3$ atau $10^6$ ketika memakai rumus baku.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi seluruh besaran ke satuan dasar SI (kg, m, s) sebelum substitusi [S4].</p>
+  <p>Pembaca mampu mengonversi seluruh besaran ke satuan dasar SI (kg, m, s) sebelum substitusi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Awalan $k=10^3, m=10^{-3}, \mu=10^{-6}$</li>
@@ -262,17 +262,17 @@
     <li>Verifikasi hasil akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satuan baku mekanika SI memakai kombinasi koheren $\text{kg}, \text{m}, \text{s}$ sehingga $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$ [S4].</p>
+  <p>Satuan baku mekanika SI memakai kombinasi koheren $\text{kg}, \text{m}, \text{s}$ sehingga $1\,\text{N} = 1\,\text{kg}\cdot\text{m/s}^2$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah seluruh input ke kg, m, dan s sebelum memasukkan ke rumus gaya, energi, atau daya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Massa $500$ g ($0{,}5$ kg) pada kecepatan $72$ km/jam ($20$ m/s) memiliki energi kinetik $\frac{1}{2}(0{,}5)(20)^2 = 100$ J. Latihan: hitung daya bila dilakukan selama $400$ ms [S4].</p>
+  <p>Massa $500$ g ($0{,}5$ kg) pada kecepatan $72$ km/jam ($20$ m/s) memiliki energi kinetik $\frac{1}{2}(0{,}5)(20)^2 = 100$ J. Latihan: hitung daya bila dilakukan selama $400$ ms [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Konversi satuan imperial rinci dilanjutkan di Bab 3 [S4].</p>
+  <p>Konversi satuan imperial rinci dilanjutkan di Bab 3 [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga ketelitian Bab 11 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan massa $500$ g langsung ke rumus Newton sehingga hasil meleset $1.000\times$ [S4].</p>
+  <p>Memasukkan massa $500$ g langsung ke rumus Newton sehingga hasil meleset $1.000\times$ [S3].</p>
   </details>
   <details>
   <summary><h3>E. Daftar periksa homogenitas sebelum simulasi numerik</h3></summary>
@@ -294,9 +294,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $p + \frac{1}{2}\rho v^2 + \rho g h = C$: semua suku berdimensi $ML^{-1}T^{-2}$ (Pa), sehingga sah. Latihan: audit $Q = v^2 A / g$ untuk debit aliran [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengujian konvergensi algoritma numerik di luar Buku 04 [S4].</p>
+  <p>Pengujian konvergensi algoritma numerik di luar Buku 04 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 menuju konversi gabungan Bab 3 [S4].</p>
+  <p>Menutup Bab 2 menuju konversi gabungan Bab 3 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung menghitung angka dengan rumus yang belum pernah diuji dimensinya [S1].</p>
   </details>
@@ -304,13 +304,13 @@
 
 <details>
 <summary><h2>Bab 3: Konversi Satuan Gabungan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih metode faktor rantai (*factor-label*) untuk mengonversi laju, massa jenis, tekanan, dan daya [S4].</p>
+<p><strong>Catatan:</strong> Bab ini melatih metode faktor rantai (*factor-label*) untuk mengonversi laju, massa jenis, tekanan, dan daya [S3].</p>
   <details>
   <summary><h3>A. Metode faktor rantai (pencoretan satuan)</h3></summary>
   <p><strong>Catatan:</strong> Menyusun pecahan konversi bernilai satu untuk menghindari salah kali/bagi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi satuan majemuk dua atau tiga dimensi secara bebas salah [S4].</p>
+  <p>Pembaca mampu mengonversi satuan majemuk dua atau tiga dimensi secara bebas salah [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Identitas pecahan bernilai 1 (misal $1\,\text{m}/100\,\text{cm}$)</li>
@@ -319,17 +319,17 @@
     <li>Cek satuan sisa akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Faktor konversi sah bernilai kuantitatif $1$, misalnya $\frac{1000\,\text{m}}{1\,\text{km}} = 1$ [S4].</p>
+  <p>Faktor konversi sah bernilai kuantitatif $1$, misalnya $\frac{1000\,\text{m}}{1\,\text{km}} = 1$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun rantai perkalian pecahan sehingga seluruh satuan lama tercoret diagonal dan tersisa satuan target [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Konversi $90$ km/jam: $90 \frac{\text{km}}{\text{jam}} \times \frac{1000\,\text{m}}{1\,\text{km}} \times \frac{1\,\text{jam}}{3600\,\text{s}} = 25$ m/s. Latihan: ubah $15$ m/s ke km/jam [S4].</p>
+  <p>Konversi $90$ km/jam: $90 \frac{\text{km}}{\text{jam}} \times \frac{1000\,\text{m}}{1\,\text{km}} \times \frac{1\,\text{jam}}{3600\,\text{s}} = 25$ m/s. Latihan: ubah $15$ m/s ke km/jam [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Satuan lokal kuno yang tidak baku di luar bahasan ini [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Aplikasi langsung Bab 2D [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Membagi dengan $3{,}6$ ketika seharusnya mengalikan (dari m/s ke km/jam) [S4].</p>
+  <p>Membagi dengan $3{,}6$ ketika seharusnya mengalikan (dari m/s ke km/jam) [S3].</p>
   </details>
   <details>
   <summary><h3>B. Konversi satuan berpangkat dua dan tiga</h3></summary>
@@ -347,13 +347,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Faktor konversi linear $c$ menjadi $c^2$ untuk luas dan $c^3$ untuk volume [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bungkus seluruh faktor linear di dalam tanda kurung lalu pangkatkan sesuai pangkat satuannya [S4].</p>
+  <p>Bungkus seluruh faktor linear di dalam tanda kurung lalu pangkatkan sesuai pangkat satuannya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Massa jenis $2{,}7\,\text{g/cm}^3$: $2{,}7 \frac{\text{g}}{\text{cm}^3} \times \frac{1\,\text{kg}}{1000\,\text{g}} \times \left(\frac{100\,\text{cm}}{1\,\text{m}}\right)^3 = 2.700\,\text{kg/m}^3$. Latihan: ubah $0{,}85\,\text{g/cm}^3$ ke $\text{kg/m}^3$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Koreksi kerapatan akibat suhu tidak dihitung di sini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat Bab 4B Buku 03 dengan metode pencoretan formal [S4].</p>
+  <p>Memperkuat Bab 4B Buku 03 dengan metode pencoretan formal [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis $100\,\text{cm}/1\,\text{m}$ tanpa pangkat tiga saat mengonversi $\text{cm}^3$ [S2].</p>
   </details>
@@ -362,7 +362,7 @@
   <p><strong>Catatan:</strong> Menghubungkan satuan praktis (bar, kWh, hp) ke satuan SI (Pa, J, W).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu berpindah antar-satuan teknik dengan faktor rantai akurat [S4].</p>
+  <p>Pembaca mampu berpindah antar-satuan teknik dengan faktor rantai akurat [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>$1\,\text{bar} = 10^5\,\text{Pa}$</li>
@@ -371,17 +371,17 @@
     <li>Pengubahan laju energi W = J/s</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satuan turunan dinyatakan sebagai kombinasi SI: $1\,\text{Pa} = 1\,\text{N/m}^2$, $1\,\text{W} = 1\,\text{J/s}$ [S4].</p>
+  <p>Satuan turunan dinyatakan sebagai kombinasi SI: $1\,\text{Pa} = 1\,\text{N/m}^2$, $1\,\text{W} = 1\,\text{J/s}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah satuan komersial ke padanan SI dasarnya lalu kalikan dengan waktu/luas terkait [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lampu $100$ W menyala $10$ jam memakai $1\,\text{kWh} = 3{,}6 \times 10^6\,\text{J}$. Tekanan $2{,}5$ bar sama dengan $250.000$ Pa. Latihan: ubah $1{,}8$ MJ ke kWh [S4].</p>
+  <p>Lampu $100$ W menyala $10$ jam memakai $1\,\text{kWh} = 3{,}6 \times 10^6\,\text{J}$. Tekanan $2{,}5$ bar sama dengan $250.000$ Pa. Latihan: ubah $1{,}8$ MJ ke kWh [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Tarif listrik progresif PLN berada di luar bahasan fisika satuan [S1].</p>
   <h4>Keterkaitan</h4>
   <p>Dipakai dalam kasus energi dan pompa [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan kW (daya) dengan kWh (energi) [S4].</p>
+  <p>Menyamakan kW (daya) dengan kWh (energi) [S3].</p>
   </details>
   <details>
   <summary><h3>D. Konversi debit, fluks, dan konsentrasi</h3></summary>
@@ -399,13 +399,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fluks massa terlarut dihitung sebagai $\dot{m} = Q \cdot C$ dengan satuan akhir $\text{kg/s}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi $Q$ ke $\text{m}^3/\text{s}$ dan $C$ ke $\text{kg/m}^3$ sebelum mengalikan [S4].</p>
+  <p>Konversi $Q$ ke $\text{m}^3/\text{s}$ dan $C$ ke $\text{kg/m}^3$ sebelum mengalikan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Debit $120\,\text{L/mnt} = 0{,}002\,\text{m}^3/\text{s}$ dengan konsentrasi $50\,\text{mg/L} = 0{,}05\,\text{kg/m}^3$ memberi laju massa $0{,}0001\,\text{kg/s}$ ($0{,}36$ kg/jam). Latihan: ubah ke gram/hari [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Kimia reaksi pelarut berada di Bidang Kimia [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Langsung menopang Bab 13 (debit saluran) [S4].</p>
+  <p>Langsung menopang Bab 13 (debit saluran) [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan L/menit dengan mg/L lalu memberi label kg/s [S1].</p>
   </details>
@@ -425,9 +425,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Konstanta berdimensi berubah ketika satuan input diganti sesuai faktor konversi tiap variabel [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Masukkan satuan baru yang dinyatakan dalam satuan lama ke dalam rumus lalu gabungkan semua angka konversi ke konstanta baru [S4].</p>
+  <p>Masukkan satuan baru yang dinyatakan dalam satuan lama ke dalam rumus lalu gabungkan semua angka konversi ke konstanta baru [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $d = 4{,}9 t^2$ ($d$ m, $t$ s) diubah ke satuan $d$ dalam cm, maka $d_{\text{cm}} = 490 t^2$. Latihan: ubah ke satuan $d$ dalam kaki ($1$ m $= 3{,}281$ ft) [S2].</p>
+  <p>Pada rumus empiris kecepatan pipa Hazen-Williams $v = k_{\text{HW}} C R_h^{0{,}63} S^{0{,}54}$, nilai $k_{\text{HW}} = 0{,}849$ (satuan SI: m, s) berubah menjadi $1{,}318$ (satuan imperial: ft, s) karena faktor $3{,}28084^{1-0{,}63} \approx 1{,}552$. Latihan: periksa dimensi tersirat $k_{\text{HW}}$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Rincian sejarah satuan imperial tidak dibahas [S2].</p>
   <h4>Keterkaitan</h4>
@@ -482,7 +482,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $F_D = C \rho^a A^b v^c$, penyamaan dimensi menghasilkan $a=1, b=1, c=2$, yaitu $F_D \propto \rho A v^2$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tiga persamaan $M, L, T$, selesaikan $a$ dari $M$, $c$ dari $T$, lalu $b$ dari $L$ [S4].</p>
+  <p>Susun tiga persamaan $M, L, T$, selesaikan $a$ dari $M$, $c$ dari $T$, lalu $b$ dari $L$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika kecepatan mobil naik $2\times$ ($v \to 2v$), gaya hambat udara naik $4\times$ dan daya hambat ($F_D v$) naik $8\times$. Latihan: cek dampak kenaikan luas penampang $30\%$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -508,9 +508,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dari $v = C g^a \lambda^b \rho^c$, hanya eksponen $c=0, a=1/2, b=1/2$ yang memenuhi homogenitas [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis dimensi ketiga variabel, selesaikan $c$ terlebih dahulu dari $M$, lalu $a$ dan $b$ [S4].</p>
+  <p>Tulis dimensi ketiga variabel, selesaikan $c$ terlebih dahulu dari $M$, lalu $a$ dan $b$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gelombang sepanjang $\lambda=10$ m dan $g=9{,}8\,\text{m/s}^2$ memiliki skala kecepatan $\sqrt{98}\approx 9{,}9$ m/s. Latihan: turunkan kecepatan suara di gas dari $p$ dan $\rho$ [S2].</p>
+  <p>Gelombang sepanjang $\lambda=10$ m dan $g=9{,}8\,\text{m/s}^2$ memiliki skala kecepatan $\sqrt{98}\a\approx 9{,}9$ m/s. Latihan: turunkan kecepatan suara di gas dari $p$ dan $\rho$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Gelombang permukaan dangkal ($h \ll \lambda$) memerlukan variabel kedalaman $h$ [S2].</p>
   <h4>Keterkaitan</h4>
@@ -534,7 +534,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jika terdapat lebih dari 3 variabel independen dalam sistem $M,L,T$, eksponen tersisa dikelompokkan menjadi peubah tanpa dimensi $\Pi_j$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pecahkan SPL dalam salah satu eksponen bebas (misal $d$ milik $\mu$), lalu kumpulkan suku berpangkat $d$ menjadi satu rasio [S4].</p>
+  <p>Pecahkan SPL dalam salah satu eksponen bebas (misal $d$ milik $\mu$), lalu kumpulkan suku berpangkat $d$ menjadi satu rasio [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Memasukkan $\mu$ pada gaya hambat memberi $F_D = \rho L^2 v^2 \cdot \Phi\left(\frac{\mu}{\rho v L}\right)$, memperkenalkan bilangan Reynolds. Latihan: uji kasus $d=1$ (aliran Stokes $F_D \propto \mu L v$) [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -560,11 +560,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Analisis dimensi hanya menentukan *struktur* perkalian pangkat yang mungkin, bukan konstanta numerik maupun kombinasi penjumlahan [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Padukan hasil analisis dimensi dengan satu atau dua titik eksperimen untuk menentukan nilai $C$ [S4].</p>
+  <p>Padukan hasil analisis dimensi dengan satu atau dua titik eksperimen untuk menentukan nilai $C$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada energi kinetik, dimensi hanya memberi $C m v^2$ tanpa bisa mengetahui $C = 1/2$. Pada gerak lurus, dimensi tidak dapat memastikan apakah $v_0 t + \frac{1}{2}at^2$ atau $v_0 t + at^2$. Latihan: beri satu contoh lain [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemilihan $C$ dari data dibahas di Buku 05–06 [S4].</p>
+  <p>Pemilihan $C$ dari data dibahas di Buku 05–06 [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 4 sebelum penskalaan Bab 5 [S2].</p>
   <h4>Kesalahan umum</h4>
@@ -591,7 +591,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Variabel tak berdimensi didefinisikan sebagai $x^* = x/L_c$ dan $t^* = t/T_c$ dengan $L_c, T_c > 0$ dipilih sesuai ukuran fisik masalah [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil parameter awal/geometri utama (misal panjang batang $L$ atau tinggi awal $h_0$) sebagai pembagi [S4].</p>
+  <p>Ambil parameter awal/geometri utama (misal panjang batang $L$ atau tinggi awal $h_0$) sebagai pembagi [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada jatuhnya benda dari tinggi $h_0=20$ m ($g=10$), pilih $y^*=y/h_0$ dan $T_c=\sqrt{h_0/g}=\sqrt{2}$ s sehingga persamaan gerak menjadi $d^2 y^*/dt^{*2} = -1$. Latihan: pilih skala untuk peluruhan $dN/dt = -kN$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -617,7 +617,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Mengubah $y=Y_c y^*, t=T_c t^*$ mengubah $m\ddot{y} + c\dot{y} + ky = 0$ menjadi $\ddot{y}^* + 2\zeta \dot{y}^* + y^* = 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan variabel bertanda bintang, bagi seluruh persamaan dengan koefisien suku utama, dan beri nama pada rasio konstanta yang tersisa [S4].</p>
+  <p>Substitusikan variabel bertanda bintang, bagi seluruh persamaan dengan koefisien suku utama, dan beri nama pada rasio konstanta yang tersisa [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada pertumbuhan logistik $dP/dt = rP(1-P/K)$, gunakan $u=P/K$ dan $\tau=rt$ sehingga menjadi $du/d\tau = u(1-u)$ tanpa parameter tersisa. Latihan: tak-dimensikan pendinginan Newton $dT/dt = -k(T-T_a)$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -643,7 +643,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jika seluruh variabel bertanda bintang berorde $O(1)$ dan suatu koefisien bernilai $\varepsilon \ll 1$, suku tersebut menyumbang efek kecil (kecuali masalah perturbasi singular) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi angka numerik semua koefisien tanpa dimensi sesudah penskalaan untuk melihat mana yang dominan [S4].</p>
+  <p>Evaluasi angka numerik semua koefisien tanpa dimensi sesudah penskalaan untuk melihat mana yang dominan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada bandul dengan redaman $\varepsilon = 0{,}02$, gerak 1–2 ayunan pertama mendekati harmonik sederhana $\ddot{\theta}+\theta=0$. Latihan: evaluasi $\varepsilon$ jika $c$ dinaikkan $20\times$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -658,7 +658,7 @@
   <p><strong>Catatan:</strong> Menghindari overflow/underflow antara ukuran nano dan mega.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan manfaat skala $O(1)$ dalam pemodelan komputer [S4].</p>
+  <p>Pembaca mampu menjelaskan manfaat skala $O(1)$ dalam pemodelan komputer [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Masalah angka $10^{-15}$ bercampur $10^{12}$</li>
@@ -667,17 +667,17 @@
     <li>Kemudahan perbandingan lintas eksperimen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penskalaan menjaga bilangan dalam rentang numerik sehat sehingga galat pembulatan komputasi berkurang [S4].</p>
+  <p>Penskalaan menjaga bilangan dalam rentang numerik sehat sehingga galat pembulatan komputasi berkurang [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan rentang besaran asli terhadap rentang variabel $O(1)$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengubah tegangan $10^7$ Pa menjadi $p^* = p/p_{\text{ref}} \in [0, 1]$ memudahkan perbandingan hasil dua mesin berbeda ukuran. Latihan: skalakan data $[0{,}002; 0{,}008]$ detik [S4].</p>
+  <p>Mengubah tegangan $10^7$ Pa menjadi $p^* = p/p_{\text{ref}} \in [0, 1]$ memudahkan perbandingan hasil dua mesin berbeda ukuran. Latihan: skalakan data $[0{,}002; 0{,}008]$ detik [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Standar IEEE-754 tidak dibahas detail [S4].</p>
+  <p>Standar IEEE-754 tidak dibahas detail [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung ke pemodelan data Buku 05 [S4].</p>
+  <p>Terhubung ke pemodelan data Buku 05 [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Memplot besaran $10^{-6}$ dan $10^3$ di satu sumbu tanpa penskalaan [S4].</p>
+  <p>Memplot besaran $10^{-6}$ dan $10^3$ di satu sumbu tanpa penskalaan [S3].</p>
   </details>
   <details>
   <summary><h3>E. Mengembalikan hasil tak berdimensi ke satuan fisik asli</h3></summary>
@@ -695,7 +695,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Transformasi balik adalah $y(t) = Y_c \cdot y^*(t/T_c)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan seluruh hasil variabel bertanda bintang dengan skala karakteristik asalnya dan periksa satuan akhirnya [S4].</p>
+  <p>Kalikan seluruh hasil variabel bertanda bintang dengan skala karakteristik asalnya dan periksa satuan akhirnya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dari $T_c = \sqrt{2}$ s dan $h_0 = 20$ m pada Bab 5A, waktu jatuh $t^* = \sqrt{2}$ kembali menjadi $t = \sqrt{2}\times\sqrt{2} = 2$ s. Latihan: kembalikan $u(\tau)=0{,}8$ untuk $K=5000$ dan $r=0{,}2$/thn [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -726,7 +726,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan Reynolds didefinisikan $Re = \frac{\rho v L}{\mu}$ dengan dimensi $(ML^{-3})(LT^{-1})(L)/(ML^{-1}T^{-1}) = 1$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah seluruh besaran ke SI, kalikan $\rho v L$, lalu bagi viskositas dinamik $\mu$ [S4].</p>
+  <p>Ubah seluruh besaran ke SI, kalikan $\rho v L$, lalu bagi viskositas dinamik $\mu$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Air ($\rho=1.000$, $\mu=10^{-3}$) mengalir $v=0{,}5$ m/s dalam pipa $D=0{,}04$ m memberi $Re = 20.000$ (turbulen). Latihan: hitung $Re$ untuk minyak ($\mu=0{,}05$ Pa·s) [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -752,9 +752,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bilangan Froude didefinisikan $Fr = \frac{v}{\sqrt{g L}}$ dengan $L$ kedalaman air atau panjang kapal [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $\sqrt{gL}$ dalam satuan m/s lalu bagi kecepatan $v$ dengannya [S4].</p>
+  <p>Hitung $\sqrt{gL}$ dalam satuan m/s lalu bagi kecepatan $v$ dengannya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saluran sedalam $h=1$ m dengan $v=2$ m/s ($g=9{,}81$) memberi $Fr = 2/\sqrt{9{,}81} \approx 0{,}639$ (subkritis). Latihan: cari $v$ kritis saat $Fr=1$ [S2].</p>
+  <p>Saluran sedalam $h=1$ m dengan $v=2$ m/s ($g=9{,}81$) memberi $Fr = 2/\sqrt{9{,}81} \a\approx 0{,}639$ (subkritis). Latihan: cari $v$ kritis saat $Fr=1$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Loncatan air hidrolik penuh dibahas di Teknik Sipil [S2].</p>
   <h4>Keterkaitan</h4>
@@ -804,7 +804,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio dua besaran sejenis $\Pi_g = L_1 / L_2$ wajib sama pada model dan prototipe untuk kesamaan geometris [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi seluruh dimensi sekunder oleh satu panjang karakteristik utama $L_c$ [S4].</p>
+  <p>Bagi seluruh dimensi sekunder oleh satu panjang karakteristik utama $L_c$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pipa sepanjang $12$ m berdiameter $0{,}2$ m memiliki $L/D = 60$; model berdiameter $0{,}05$ m wajib sepanjang $3$ m agar $L/D$ tetap $60$. Latihan: hitung kekasaran relatif jika $\varepsilon = 0{,}2$ mm dan $D = 200$ mm [S1].</p>
   <h4>Batas Cakupan</h4>
@@ -830,7 +830,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap bilangan $\Pi$ berbentuk rasio dua mekanisme fisik bersaing; $\Pi \gg 1$ menandakan pembilang dominan [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uraikan kembali pembilang dan penyebut ke nama gaya/skala waktu aslinya [S4].</p>
+  <p>Uraikan kembali pembilang dan penyebut ke nama gaya/skala waktu aslinya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $Re = 10^5$, gaya inersia mendominasi viskositas; pada $Re = 0{,}01$, viskositas mendominasi sehingga aliran merayap laminar. Latihan: tafsirkan makna $Fr = 0{,}1$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -887,13 +887,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan $r$ variabel berulang sah bila tidak dapat membentuk grup tanpa dimensi di antara sesamanya sendiri [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih satu variabel geometri ($L/D$), satu kinematika ($v$), dan satu sifat fluida ($\rho$) [S4].</p>
+  <p>Pilih satu variabel geometri ($L/D$), satu kinematika ($v$), dan satu sifat fluida ($\rho$) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $(F_D, \rho, v, D, \mu)$, pilih $(\rho, v, D)$ karena mencakup $M, L, T$ dan tidak saling bergantung secara dimensional. Latihan: cek mengapa $(\rho, A, D)$ gagal menjadi variabel berulang [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma dekomposisi QR matriks dimensi [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Langkah kunci sebelum Bab 7C [S4].</p>
+  <p>Langkah kunci sebelum Bab 7C [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih dua variabel berdimensi sejenis (misal $D$ dan $L$) sebagai variabel berulang [S2].</p>
   </details>
@@ -919,7 +919,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengubahan bentuk $\Pi$ lewat kombinasi perkalian pangkat dijelaskan di Bab 7D [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 4A secara berulang [S4].</p>
+  <p>Menerapkan Bab 4A secara berulang [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa menguji ulang dimensi grup $\Pi$ yang baru ditemukan [S2].</p>
   </details>
@@ -939,7 +939,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap fungsi satu-ke-satu dari grup $\Pi$ independen menghasilkan himpunan grup tanpa dimensi baru yang setara [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Balik atau pangkatkan grup hasil aljabar agar sesuai dengan konvensi literatur teknik [S4].</p>
+  <p>Balik atau pangkatkan grup hasil aljabar agar sesuai dengan konvensi literatur teknik [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Mengubah $\Pi_2 = \mu/(\rho v D)$ menjadi $\Pi_2' = \Pi_2^{-1} = \rho v D/\mu = Re$ agar sesuai standar buku fluida. Latihan: ubah $gL/v^2$ menjadi bilangan Froude $Fr$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -965,7 +965,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan $(\rho, v, D)$ berulang, diperoleh $\frac{\Delta p}{\rho v^2} = \Phi\left(Re,\, \frac{L}{D}\right)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan ketiga variabel sisa ($\Delta p, \mu, L$) satu per satu lalu rangkai fungsi $\Phi$ [S4].</p>
+  <p>Selesaikan ketiga variabel sisa ($\Delta p, \mu, L$) satu per satu lalu rangkai fungsi $\Phi$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Reduksi dari 6 variabel ke 3 grup memangkas biaya eksperimen drastis karena cukup memvariasikan $Re$ dan $L/D$. Latihan: tambahkan kekasaran pipa $\varepsilon$ sehingga muncul grup ke-4 $\varepsilon/D$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1002,7 +1002,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengujian getaran aeroelastis lanjutan berada di Teknik Dirgantara [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 7 [S4].</p>
+  <p>Penerapan langsung Bab 7 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Menyamakan bentuk saja (geometris) lalu langsung menyalin gaya hambat [S2].</p>
   </details>
@@ -1022,7 +1022,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada fluida sama ($\nu_m = \nu_p$), kesamaan $Re$ menuntut $v_m = v_p (L_p / L_m)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung rasio panjang $L_p/L_m$ lalu kalikan kecepatan prototipe untuk memperoleh $v_m$ [S4].</p>
+  <p>Hitung rasio panjang $L_p/L_m$ lalu kalikan kecepatan prototipe untuk memperoleh $v_m$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Model mobil skala $1:5$ diuji di udara sama; agar $Re$ sama dengan mobil asli $v_p = 20$ m/s, perlu $v_m = 20 \times 5 = 100$ m/s. Latihan: hitung jika diuji memakai udara bertekanan $2\times$ rapat [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1074,7 +1074,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kesamaan simultan $Re$ dan $Fr$ pada $g$ tetap menuntut rasio viskositas kinematik $\nu_m/\nu_p = (L_m/L_p)^{3/2}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan syarat $v_m$ dari Froude ke persamaan Reynolds lalu periksa apakah fluida dengan $\nu_m$ tersebut tersedia [S4].</p>
+  <p>Substitusikan syarat $v_m$ dari Froude ke persamaan Reynolds lalu periksa apakah fluida dengan $\nu_m$ tersebut tersedia [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk model skala $1:100$ ($\lambda=0{,}01$), perlu $\nu_m/\nu_p = 0{,}01^{3/2} = 0{,}001$ (tak ada fluida murah 1.000 kali lebih encer dari air). Latihan: uji untuk skala $1:4$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1106,7 +1106,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis getaran struktural [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 menuju tabel referensi Bab 9 [S4].</p>
+  <p>Menutup Bab 8 menuju tabel referensi Bab 9 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan gaya model dengan rasio volume $L^3$ saat hukumnya memakai $\rho v^2 L^2$ [S2].</p>
   </details>
@@ -1131,7 +1131,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap entri mencantumkan simbol, satuan SI, dan dimensi $M^a L^b T^c$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan definisi turunan untuk memeriksa ulang bila lupa satu pangkat [S4].</p>
+  <p>Gunakan definisi turunan untuk memeriksa ulang bila lupa satu pangkat [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Perhatikan bahwa usaha ($F\cdot d$) dan torsi ($F\times r$) sama-sama berdimensi $ML^2T^{-2}$ meski berbeda sifat vektor/skalar. Latihan: cek dimensi daya dari $F\cdot v$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1149,8 +1149,7 @@
   <p>Pembaca mampu membedakan dimensi $\mu$ dan $\nu$ dengan cepat [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>$
-ho$: $ML^{-3}$</li>
+    <li>$\rho$: $ML^{-3}$</li>
     <li>$p$ dan tegangan $\tau$: $ML^{-1}T^{-2}$</li>
     <li>$\mu$: $ML^{-1}T^{-1}$</li>
     <li>$\nu = \mu/\rho$: $L^2T^{-1}$</li>
@@ -1158,7 +1157,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Viskositas kinematik $\nu = \mu/\rho$ selalu berdimensi difusivitas $L^2 T^{-1}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan tabel ini saat menurunkan grup $Re$, $Fr$, atau Euler [S4].</p>
+  <p>Gunakan tabel ini saat menurunkan grup $Re$, $Fr$, atau Euler [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Cek cepat $vD/\nu$: $(LT^{-1})(L)/(L^2T^{-1}) = 1$. Latihan: cek dimensi tegangan permukaan $\sigma = F/L$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1166,7 +1165,7 @@ ho$: $ML^{-3}$</li>
   <h4>Keterkaitan</h4>
   <p>Mendukung penuh Bab 6–8 dan Bab 13 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar satuan $\mu$ ($	ext{Pa}\cdot\text{s}$) dengan $\nu$ ($	ext{m}^2/\text{s}$) [S2].</p>
+  <p>Menukar satuan $\mu$ ($\text{Pa}\cdot\text{s}$) dengan $\nu$ ($\text{m}^2/\text{s}$) [S2].</p>
   </details>
   <details>
   <summary><h3>C. Tabel dimensi besaran termal dengan suhu $\Theta$</h3></summary>
@@ -1184,7 +1183,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada sistem termomekanika $(M, L, T, \Theta)$, energi panas tetap berdimensi $ML^2T^{-2}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunkan dimensi dari hukum Fourier $q'' = -k\,dT/dx$ [S4].</p>
+  <p>Turunkan dimensi dari hukum Fourier $q'' = -k\,dT/dx$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dari $q''$ (daya/luas $= MT^{-3}$) dibagi $dT/dx$ ($\Theta L^{-1}$), didapat $[k] = MLT^{-3}\Theta^{-1}$. Latihan: cek dimensi bilangan Nusselt $hL/k$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1210,7 +1209,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan dimensi pokok $(M, L, T, I)$, setiap satuan listrik dapat diuraikan ke besaran dasar [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan daya $P=VI$ dan hukum Ohm $V=IR$ sebagai jembatan cepat [S4].</p>
+  <p>Gunakan daya $P=VI$ dan hukum Ohm $V=IR$ sebagai jembatan cepat [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dari $P=I^2R$, diperoleh $[R] = (ML^2T^{-3})/I^2 = ML^2T^{-3}I^{-2}$. Latihan: cek dimensi konstanta waktu $RC$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1225,7 +1224,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Prosedur menambah besaran baru tanpa menghafal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi setiap baris baru lewat satu hukum definisi [S4].</p>
+  <p>Pembaca mampu memverifikasi setiap baris baru lewat satu hukum definisi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Catat definisi simbolis</li>
@@ -1234,17 +1233,17 @@ ho$: $ML^{-3}$</li>
     <li>Uji satu contoh bilangan $\Pi$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Validitas baris tabel baru terjamin bila turunan dimensi dan satuan SI cocok seratus persen [S4].</p>
+  <p>Validitas baris tabel baru terjamin bila turunan dimensi dan satuan SI cocok seratus persen [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu sisipkan satu kolom 'Hukum Asal' di sebelah dimensi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk modulus elastisitas $E = \sigma/\varepsilon$: karena $\varepsilon$ tanpa dimensi, $[E] = [\sigma] = ML^{-1}T^{-2}$ (Pa). Latihan: tambahkan baris frekuensi sudut dan energi potensial [S4].</p>
+  <p>Untuk modulus elastisitas $E = \sigma/\varepsilon$: karena $\varepsilon$ tanpa dimensi, $[E] = [\sigma] = ML^{-1}T^{-2}$ (Pa). Latihan: tambahkan baris frekuensi sudut dan energi potensial [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup besaran skalar fisika dasar [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 9 menuju daftar kesalahan Bab 10 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyalin entri tabel tanpa mencocokkan satuan SI-nya [S4].</p>
+  <p>Menyalin entri tabel tanpa mencocokkan satuan SI-nya [S3].</p>
   </details>
 </details>
 
@@ -1273,7 +1272,7 @@ ho$: $ML^{-3}$</li>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis tensor [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 2A dan Bab 9A [S4].</p>
+  <p>Melengkapi Bab 2A dan Bab 9A [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan semua besaran berdimensi $ML^2T^{-2}$ boleh dijumlahkan [S2].</p>
   </details>
@@ -1293,7 +1292,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan tampak tidak homogen hampir selalu menyembunyikan konstanta berdimensi bernilai numerik khusus [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ubah angka tetap menjadi simbol (misal $g/2$) sebelum melakukan uji dimensi atau konversi satuan [S4].</p>
+  <p>Ubah angka tetap menjadi simbol (misal $g/2$) sebelum melakukan uji dimensi atau konversi satuan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $s = 4{,}9t^2$, angka $4{,}9$ sebenarnya bersatuan $\text{m/s}^2$; jika diuji dalam kaki, nilainya menjadi $16{,}1\,\text{ft/s}^2$. Latihan: bongkar konstanta pada $v = 3{,}6\,v_{\text{m/s}}$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1319,11 +1318,11 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap rumus dari analisis dimensi memuat faktor tak berdimensi $C$ atau fungsi $\Phi(\Pi)$ yang wajib ditentukan di luar dimensi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu tulis konstanta $C$ eksplisit hingga ada bukti teori/data yang menguncinya [S4].</p>
+  <p>Selalu tulis konstanta $C$ eksplisit hingga ada bukti teori/data yang menguncinya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $T \propto \sqrt{\ell/g}$, hanya eksperimen atau PDB yang memastikan $C = 2\pi \approx 6{,}283$. Latihan: jelaskan mengapa analisis dimensi tak bisa membedakan luas lingkaran $\pi r^2$ dari persegi $r^2$ [S1].</p>
+  <p>Dari $T \propto \sqrt{\ell/g}$, hanya eksperimen atau PDB yang memastikan $C = 2\pi \a\approx 6{,}283$. Latihan: jelaskan mengapa analisis dimensi tak bisa membedakan luas lingkaran $\pi r^2$ dari persegi $r^2$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Metode eksperimen dibahas pada Buku 05 [S4].</p>
+  <p>Metode eksperimen dibahas pada Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Mengingatkan kembali Bab 4E [S2].</p>
   <h4>Kesalahan umum</h4>
@@ -1345,13 +1344,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan variabel masukan harus *minimum dan cukup* untuk menjelaskan mekanisme fisik dominan [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek apakah tiap gaya utama (inersia, gravitasi, viskositas, tekanan) sudah diwakili dalam daftar variabel [S4].</p>
+  <p>Cek apakah tiap gaya utama (inersia, gravitasi, viskositas, tekanan) sudah diwakili dalam daftar variabel [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menjatuhkan benda di udara tanpa memasukkan massa jenis udara $\rho$ akan gagal memprediksi kecepatan terminal. Latihan: identifikasi variabel berlebih pada bandul sederhana [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Seleksi variabel statistik berada di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait erat dengan Bab 7A [S4].</p>
+  <p>Terkait erat dengan Bab 7A [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan seluruh variabel yang teringat hingga muncul 5 grup $\Pi$ sulit diuji [S2].</p>
   </details>
@@ -1377,7 +1376,7 @@ ho$: $ML^{-3}$</li>
   <h4>Batas Cakupan</h4>
   <p>Diameter hidraulik saluran tak bulat disinggung pada Bab 13 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 menuju latihan Bab 11–12 [S4].</p>
+  <p>Menutup Bab 10 menuju latihan Bab 11–12 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti definisi $L$ di tengah eksperimen tanpa menyesuaikan data awal [S2].</p>
   </details>
@@ -1385,7 +1384,7 @@ ho$: $ML^{-3}$</li>
 
 <details>
 <summary><h2>Bab 11: Latihan Konsistensi Satuan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyediakan lima paket latihan uji homogenitas dan konversi satuan SI [S4].</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan lima paket latihan uji homogenitas dan konversi satuan SI [S3].</p>
   <details>
   <summary><h3>A. Latihan uji homogenitas rumus mekanika</h3></summary>
   <p><strong>Catatan:</strong> Memeriksa lima rumus gerak dan energi terhadap $M,L,T$.</p>
@@ -1402,13 +1401,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Semua suku wajib sama dimensinya agar rumus sah [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis dimensi tiap suku di bawahnya secara sejajar [S4].</p>
+  <p>Tulis dimensi tiap suku di bawahnya secara sejajar [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Rumus $x = v_0 t^2 + at$ tidak homogen karena $[v_0 t^2]=LT$ dan $[at]=LT^{-1}$ sementara $[x]=L$. Latihan: uji $P = F v / t$ dan perbaiki [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Koefisien numerik tidak diuji [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Latihan Bab 2A [S4].</p>
+  <p>Latihan Bab 2A [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Melewatkan salah satu suku saat memeriksa persamaan tiga suku [S2].</p>
   </details>
@@ -1417,7 +1416,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Mencari satuan koefisien $a, b, c$ pada empat model.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan satuan SI parameter kalibrasi [S4].</p>
+  <p>Pembaca mampu menetapkan satuan SI parameter kalibrasi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Model $v = a + bt + ct^3$</li>
@@ -1426,43 +1425,43 @@ ho$: $ML^{-3}$</li>
     <li>Ringkasan satuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tiap konstanta mewarisi dimensi agar sukunyanya homogen terhadap ruas kiri [S4].</p>
+  <p>Tiap konstanta mewarisi dimensi agar sukunyanya homogen terhadap ruas kiri [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi dimensi ruas kiri dengan dimensi peubah yang menempel di koefisien [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $F = av + bv^2$: $[a] = MT^{-1}$ (kg/s) dan $[b] = ML^{-1}$ (kg/m). Latihan: cari dimensi $a, b$ pada $P = aT + bT^4$ [S4].</p>
+  <p>Pada $F = av + bv^2$: $[a] = MT^{-1}$ (kg/s) dan $[b] = ML^{-1}$ (kg/m). Latihan: cari dimensi $a, b$ pada $P = aT + bT^4$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi angka konstanta ada di Buku 06 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Latihan Bab 2B–C [S4].</p>
+  <p>Latihan Bab 2B–C [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $a$ dan $b$ sama-sama bersatuan Newton [S4].</p>
+  <p>Menulis $a$ dan $b$ sama-sama bersatuan Newton [S3].</p>
   </details>
   <details>
   <summary><h3>C. Latihan konversi rantai satuan majemuk</h3></summary>
   <p><strong>Catatan:</strong> Lima kasus kecepatan, massa jenis, tekanan, dan debit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan konversi tiga langkah tanpa galat [S4].</p>
+  <p>Pembaca mampu menyelesaikan konversi tiga langkah tanpa galat [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>$	ext{km/jam} \leftrightarrow \text{m/s}$</li>
-    <li>$	ext{g/cm}^3 \leftrightarrow \text{kg/m}^3$</li>
-    <li>$	ext{L/mnt} \leftrightarrow \text{m}^3/\text{s}$</li>
-    <li>$	ext{bar} \leftrightarrow \text{kPa}$</li>
+    <li>$\text{km/jam} \leftrightarrow \text{m/s}$</li>
+    <li>$\text{g/cm}^3 \leftrightarrow \text{kg/m}^3$</li>
+    <li>$\text{L/mnt} \leftrightarrow \text{m}^3/\text{s}$</li>
+    <li>$\text{bar} \leftrightarrow \text{kPa}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan rantai pecahan bernilai satu hingga satuan target tersisa [S4].</p>
+  <p>Gunakan rantai pecahan bernilai satu hingga satuan target tersisa [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Coret satuan berpasangan sebelum mengalikan angka numeriknya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Konversi $3{,}6$ g/cm³ ke kg/m³ $= 3.600$ kg/m³; $180$ L/mnt $= 0{,}003$ m³/s. Latihan: ubah $54$ km/jam ke cm/s [S4].</p>
+  <p>Konversi $3{,}6$ g/cm³ ke kg/m³ $= 3.600$ kg/m³; $180$ L/mnt $= 0{,}003$ m³/s. Latihan: ubah $54$ km/jam ke cm/s [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memakai kalkulator konversi otomatis [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Latihan Bab 3A–D [S4].</p>
+  <p>Latihan Bab 3A–D [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan pangkat dua/tiga di kurung konversi [S4].</p>
+  <p>Melupakan pangkat dua/tiga di kurung konversi [S3].</p>
   </details>
   <details>
   <summary><h3>D. Latihan menormalkan konstanta rumus ke satuan baru</h3></summary>
@@ -1480,11 +1479,11 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai fisik yang dihasilkan rumus lama dan baru wajib identik untuk titik uji sama [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji satu masukan (misal $t=1$ s) di kedua versi rumus untuk memastikan output setara [S4].</p>
+  <p>Uji satu masukan (misal $t=1$ s) di kedua versi rumus untuk memastikan output setara [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rumus $d = 4{,}9 t^2$ ($d$ m) menjadi $d_{\text{mm}} = 4.900 t^2$; uji $t=2$ s memberi $19{,}6$ m $= 19.600$ mm. Latihan: ubah ke $d$ dalam km [S2].</p>
+  <p>Rumus periode bandul $T = 2{,}006\sqrt{\ell}$ ($\ell$ meter, $T$ detik) berubah menjadi $T = 0{,}2006\sqrt{\ell_{\text{cm}}}$ saat panjang diubah ke sentimeter; uji $\ell = 1$ m $= 100$ cm memberi $T = 2{,}006$ s pada kedua versi. Latihan: ubah ke $\ell$ dalam milimeter [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pembulatan signifikan instrumen [S4].</p>
+  <p>Tidak mencakup pembulatan signifikan instrumen [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Latihan Bab 3E [S2].</p>
   <h4>Kesalahan umum</h4>
@@ -1506,13 +1505,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap kesalahan ditandai beserta dimensi bentrokan yang muncul [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji baris demi baris dari persamaan awal sampai akhir [S4].</p>
+  <p>Uji baris demi baris dari persamaan awal sampai akhir [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika laporan menulis $E = mgh + \frac{1}{2}mv$ dan $N = N_0 e^{-2t}$, segera tandai kurang kuadrat di $v$ dan kurang satuan $\text{s}^{-1}$ di $2$. Latihan: audit tiga rumus hidraulika [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup verifikasi bukti matematis panjang [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11 menuju latihan $\Pi$ Bab 12 [S4].</p>
+  <p>Menutup Bab 11 menuju latihan $\Pi$ Bab 12 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Hanya memperbaiki angka tanpa memeriksa satuan output akhir [S1].</p>
   </details>
@@ -1537,7 +1536,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Kedua sistem menghasilkan tepat satu grup tanpa dimensi karena $n=4, r=3$ atau $n=3, r=2$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis dimensi tiap variabel, pecahkan SPL eksponen, lalu cek ulang dimensi hasil [S4].</p>
+  <p>Tulis dimensi tiap variabel, pecahkan SPL eksponen, lalu cek ulang dimensi hasil [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada pegas-massa, $T = C m^a k^b$ memberi $a=1/2, b=-1/2$, yaitu $T = C\sqrt{m/k}$. Latihan: hitung perbandingan periode saat massa menjadi $4\times$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1563,7 +1562,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk dawai, dimensi gaya $MLT^{-2}$ dibagi rapat linear $ML^{-1}$ memberi $L^2T^{-2} = [v]^2$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan satuan $\mu_{\text{lin}}$ adalah kg/m bukan kg/m³ sebelum menghitung eksponen [S4].</p>
+  <p>Pastikan satuan $\mu_{\text{lin}}$ adalah kg/m bukan kg/m³ sebelum menghitung eksponen [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dawai bertegangan $F=100$ N dan $\mu_{\text{lin}}=0{,}01$ kg/m memiliki skala kecepatan $\sqrt{10.000} = 100$ m/s. Latihan: cek dampak menaikkan tegangan $4\times$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1589,7 +1588,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Hukum afinitas pompa berasal langsung dari $\frac{P}{\rho \omega^3 D^5} = \Phi\left(\frac{Q}{\omega D^3}\right)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ingat dimensi kecepatan sudut $[\omega] = T^{-1}$, lalu selesaikan SPL untuk $P$ dan $Q$ [S4].</p>
+  <p>Ingat dimensi kecepatan sudut $[\omega] = T^{-1}$, lalu selesaikan SPL untuk $P$ dan $Q$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika putaran pompa $\omega$ dinaikkan $2\times$ pada ukuran sama, debit naik $2\times$ sedangkan daya melonjak $2^3 = 8\times$. Latihan: cek efek menaikkan diameter $10\%$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1615,7 +1614,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada konveksi paksa berlaku $Nu = \Phi(Re, Pr)$ dengan ketiga grup berdimensi $1$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek dimensi tiap bilangan memakai tabel Bab 9C untuk memastikan semua eksponen nol [S4].</p>
+  <p>Cek dimensi tiap bilangan memakai tabel Bab 9C untuk memastikan semua eksponen nol [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Cek cepat $Pr = \mu c_p / k = (ML^{-1}T^{-1})(L^2T^{-2}\Theta^{-1})/(MLT^{-3}\Theta^{-1}) = 1$. Latihan: verifikasi dimensi $Nu = hL/k$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1647,7 +1646,7 @@ ho$: $ML^{-3}$</li>
   <h4>Batas Cakupan</h4>
   <p>Aljabar rank matriks lanjutan di cabang Aljabar Linear [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12 menuju studi kasus Bab 13–14 [S4].</p>
+  <p>Menutup Bab 12 menuju studi kasus Bab 13–14 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengklaim memiliki 3 grup independen padahal salah satunya turunan langsung dari dua lainnya [S2].</p>
   </details>
@@ -1672,7 +1671,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk peluap segiempat lebar $b$ dan tinggi air $h$, analisis dimensi memberi $Q = C_d b \sqrt{g}\, h^{3/2}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan $(h, g)$ sebagai variabel berulang sehingga muncul $Q/(g^{1/2} h^{5/2}) = \Phi(b/h)$ lalu ambil proporsional lebar $b/h$ [S4].</p>
+  <p>Gunakan $(h, g)$ sebagai variabel berulang sehingga muncul $Q/(g^{1/2} h^{5/2}) = \Phi(b/h)$ lalu ambil proporsional lebar $b/h$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika tinggi air di atas ambang naik $4\times$ ($h \to 4h$), maka debit melonjak $4^{3/2} = 8\times$. Latihan: hitung kenaikan debit saat $h$ naik dari $0{,}2$ m ke $0{,}3$ m [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1698,7 +1697,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Jari-jari hidraulik didefinisikan $R_h = A/P$ dengan $A$ luas penampang basah dan $P$ keliling basah [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $A$ dan $P$ (hanya sisi dinding+dasar yang tersentuh air), lalu bagi $A/P$ [S4].</p>
+  <p>Hitung $A$ dan $P$ (hanya sisi dinding+dasar yang tersentuh air), lalu bagi $A/P$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saluran persegi lebar $2$ m dengan kedalaman air $1$ m memiliki $A=2\,\text{m}^2$, $P=1+2+1=4$ m, sehingga $R_h=0{,}5$ m. Latihan: cek $R_h$ pipa penuh berdiameter $D$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1724,9 +1723,9 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Agar rumus Manning homogen, koefisien konversi satuan $k_u/n$ wajib berdimensi $L^{1/3} T^{-1}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konversikan $1\,\text{m}^{1/3}/\text{s}$ menjadi kaki$^{1/3}$/s untuk membuktikan munculnya angka $1{,}486$ [S4].</p>
+  <p>Konversikan $1\,\text{m}^{1/3}/\text{s}$ menjadi kaki$^{1/3}$/s untuk membuktikan munculnya angka $1{,}486$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Cek cepat: $3{,}28084^{1/3} \approx 1{,}4859$, tepat menjelaskan faktor imperial pada rumus Manning. Latihan: hitung $Q$ untuk $n=0{,}015, A=2, R_h=0{,}5, S=0{,}001$ [S2].</p>
+  <p>Cek cepat: $3{,}28084^{1/3} \a\approx 1{,}4859$, tepat menjelaskan faktor imperial pada rumus Manning. Latihan: hitung $Q$ untuk $n=0{,}015, A=2, R_h=0{,}5, S=0{,}001$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Tabel lengkap nilai $n$ Manning berada pada Hidraulika/Teknik Sipil [S2].</p>
   <h4>Keterkaitan</h4>
@@ -1756,7 +1755,7 @@ ho$: $ML^{-3}$</li>
   <h4>Batas Cakupan</h4>
   <p>Angkutan sedimen dasar tidak berskala sederhana dengan Froude [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 8C [S4].</p>
+  <p>Penerapan langsung Bab 8C [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan faktor $25^3$ (volume) alih-alih $25^{5/2}$ (debit) [S2].</p>
   </details>
@@ -1765,7 +1764,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Audit akhir seluruh besaran dalam kasus saluran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi hasil debit memakai $v = Q/A$ dan bilangan $Fr$ [S4].</p>
+  <p>Pembaca mampu memverifikasi hasil debit memakai $v = Q/A$ dan bilangan $Fr$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Uji $v = Q/A$</li>
@@ -1774,17 +1773,17 @@ ho$: $ML^{-3}$</li>
     <li>Pencatatan asumsi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Audit kesebandingan berhasil bila $Fr_m$ dan $Fr_p$ sama persis setelah ekstrapolasi debit [S4].</p>
+  <p>Audit kesebandingan berhasil bila $Fr_m$ dan $Fr_p$ sama persis setelah ekstrapolasi debit [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $v_p = Q_p/A_p$ dan $Fr_p$; bandingkan dengan $Fr_m$ di laboratorium [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika model kedalaman $0{,}2$ m dan $v_m=0{,}5$ m/s memberi $Fr_m=0{,}357$, maka di skala $1:25$ ($h_p=5$ m, $v_p=2{,}5$ m/s) wajib $Fr_p = 2{,}5/\sqrt{9{,}81\times 5} = 0{,}357$. Latihan: cek untuk skala $1:16$ [S4].</p>
+  <p>Jika model kedalaman $0{,}2$ m dan $v_m=0{,}5$ m/s memberi $Fr_m=0{,}357$, maka di skala $1:25$ ($h_p=5$ m, $v_p=2{,}5$ m/s) wajib $Fr_p = 2{,}5/\sqrt{9{,}81\times 5} = 0{,}357$. Latihan: cek untuk skala $1:16$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perhitungan banjir rencana statistik [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 13 menuju taksiran prototipe Bab 14 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Tidak memeriksa kembali apakah $Fr_p$ tetap sama dengan $Fr_m$ [S4].</p>
+  <p>Tidak memeriksa kembali apakah $Fr_p$ tetap sama dengan $Fr_m$ [S3].</p>
   </details>
 </details>
 
@@ -1807,9 +1806,9 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk dua hukum skala berbeda, eksponen $\lambda = L_p/L_m$ berubah drastis pada kecepatan, waktu, gaya, dan daya [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan hukum dominan terlebih dulu, lalu gunakan kolom faktor yang sesuai [S4].</p>
+  <p>Tentukan hukum dominan terlebih dulu, lalu gunakan kolom faktor yang sesuai [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $\lambda=10$: rasio waktu skala Froude ialah $\sqrt{10}\approx 3{,}16$, sedangkan gaya ialah $1.000\times$ (bila $\rho$ sama). Latihan: hitung rasio daya $P = Fv$ pada skala Froude [S2].</p>
+  <p>Pada $\lambda=10$: rasio waktu skala Froude ialah $\sqrt{10}\a\approx 3{,}16$, sedangkan gaya ialah $1.000\times$ (bila $\rho$ sama). Latihan: hitung rasio daya $P = Fv$ pada skala Froude [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup skala elastisitas Cauchy [S2].</p>
   <h4>Keterkaitan</h4>
@@ -1833,11 +1832,11 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Skala waktu Froude memenuhi $t_m / t_p = (L_m / L_p)^{1/2}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bagi durasi lapangan dengan akar rasio panjang $L_p/L_m$ untuk mengetahui durasi perekaman lab [S4].</p>
+  <p>Bagi durasi lapangan dengan akar rasio panjang $L_p/L_m$ untuk mengetahui durasi perekaman lab [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada model skala $1:100$ ($\sqrt{100}=10$), banjir berdurasi $5$ jam di lapangan selesai hanya dalam $30$ menit di laboratorium. Latihan: hitung untuk skala $1:25$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Laju respons sensor perekam dibahas di instrumentasi [S4].</p>
+  <p>Laju respons sensor perekam dibahas di instrumentasi [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Dipakai di Bab 17 [S2].</p>
   <h4>Kesalahan umum</h4>
@@ -1865,7 +1864,7 @@ ho$: $ML^{-3}$</li>
   <h4>Batas Cakupan</h4>
   <p>Efisiensi mesin bakar dan baling-baling tidak termasuk [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 8E [S4].</p>
+  <p>Melengkapi Bab 8E [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa mengalikan rasio kecepatan $v_p/v_m$ saat naik dari gaya ke daya [S2].</p>
   </details>
@@ -1885,7 +1884,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Penyimpangan ekstrapolasi (*scale effect*) muncul ketika salah satu bilangan $\Pi$ sekunder tidak dapat disamakan penuh [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cantumkan baik nilai $\Pi$ utama maupun selisih orde $\Pi$ sekunder pada tabel perbandingan [S4].</p>
+  <p>Cantumkan baik nilai $\Pi$ utama maupun selisih orde $\Pi$ sekunder pada tabel perbandingan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Model kapal yang menyamakan $Fr$ sering memiliki $Re$ $100\times$ lebih kecil dari kapal asli sehingga gesekan kulit sedikit berbeda. Latihan: sebutkan dampak serupa pada model bendung [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -1900,7 +1899,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Uji kewajaran akhir memakai patokan fisik nyata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memastikan daya, debit, dan gaya prototipe berada dalam rentang masuk akal [S4].</p>
+  <p>Pembaca mampu memastikan daya, debit, dan gaya prototipe berada dalam rentang masuk akal [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bandingkan hasil dengan sistem eksisting</li>
@@ -1909,29 +1908,29 @@ ho$: $ML^{-3}$</li>
     <li>Deteksi salah pangkat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji patokan memverifikasi output prototipe terhadap nilai tipikal industri sejenis [S4].</p>
+  <p>Uji patokan memverifikasi output prototipe terhadap nilai tipikal industri sejenis [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika daya kapal keluar ribuan MW atau debit sungai keluar $0{,}1\,\text{m}^3/\text{s}$, periksa kembali pangkat $\lambda$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil $3{,}28$ MW pada Bab 14C sesuai untuk kapal niaga sedang; bila tertulis $328$ MW, segera cek eksponen $16^{7/2}$. Latihan: cek kewajaran debit Bab 13D [S4].</p>
+  <p>Hasil $3{,}28$ MW pada Bab 14C sesuai untuk kapal niaga sedang; bila tertulis $328$ MW, segera cek eksponen $16^{7/2}$. Latihan: cek kewajaran debit Bab 13D [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Studi kelayakan ekonomi proyek berada di luar Buku 04 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14 menuju analisis dimensi biaya Bab 15 [S4].</p>
+  <p>Menutup Bab 14 menuju analisis dimensi biaya Bab 15 [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengirim angka hasil ekstrapolasi tanpa pengecekan orde fisik [S4].</p>
+  <p>Mengirim angka hasil ekstrapolasi tanpa pengecekan orde fisik [S3].</p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Analisis Dimensi pada Biaya</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan konsistensi satuan uang-waktu-unit dalam pemodelan biaya sederhana [S4].</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsistensi satuan uang-waktu-unit dalam pemodelan biaya sederhana [S3].</p>
   <details>
   <summary><h3>A. Dimensi moneter (Rp), laju biaya (Rp/jam), dan biaya satuan (Rp/unit)</h3></summary>
   <p><strong>Catatan:</strong> Memperlakukan mata uang sebagai dimensi pokok independen $C$ dalam model ekonomi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji homogenitas persamaan biaya dan pendapatan [S4].</p>
+  <p>Pembaca mampu menguji homogenitas persamaan biaya dan pendapatan [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dimensi mata uang $C$</li>
@@ -1940,17 +1939,17 @@ ho$: $ML^{-3}$</li>
     <li>Laba = Pendapatan $-$ Biaya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan dimensi mata uang $C$, kuantitas $N$, dan waktu $T$, persamaan biaya $TC = F + v\cdot N$ homogen bila $[F]=C$ dan $[v]=C N^{-1}$ [S4].</p>
+  <p>Dengan dimensi mata uang $C$, kuantitas $N$, dan waktu $T$, persamaan biaya $TC = F + v\cdot N$ homogen bila $[F]=C$ dan $[v]=C N^{-1}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Perlakukan `Rp` persis seperti `m` atau `kg`: jangan pernah menjumlahkan `Rp/jam` dengan `Rp` tanpa mengalikan durasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Total biaya $TC = 5.000.000 + 25.000\,N$ ($5$ jt Rp + $25$ rb Rp/unit $\times$ unit). Menjumlahkan $5\,\text{jt} + 25\,\text{rb}$ tanpa mengalikan $N$ melanggar homogenitas. Latihan: uji dimensi titik impas $N^* = F/(p-v)$ [S4].</p>
+  <p>Total biaya $TC = 5.000.000 + 25.000\,N$ ($5$ jt Rp + $25$ rb Rp/unit $\times$ unit). Menjumlahkan $5\,\text{jt} + 25\,\text{rb}$ tanpa mengalikan $N$ melanggar homogenitas. Latihan: uji dimensi titik impas $N^* = F/(p-v)$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai waktu uang dan bunga dibahas di Matematika Keuangan [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 2A ke domain biaya operasional [S4].</p>
+  <p>Memperluas Bab 2A ke domain biaya operasional [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan tarif listrik (Rp/kWh) dengan biaya abodemen (Rp/bulan) secara langsung [S4].</p>
+  <p>Menjumlahkan tarif listrik (Rp/kWh) dengan biaya abodemen (Rp/bulan) secara langsung [S3].</p>
   </details>
   <details>
   <summary><h3>B. Menurunkan dimensi titik impas dan laju pengembalian</h3></summary>
@@ -1968,13 +1967,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Titik impas memenuhi $[N^*] = C / (C N^{-1}) = N$ (unit) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa dimensi pembilang dan penyebut tiap rasio keuangan operasional [S4].</p>
+  <p>Periksa dimensi pembilang dan penyebut tiap rasio keuangan operasional [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Investasi $I=120$ jt Rp dengan kas bersih $R-E = 15$ jt Rp/bulan memberi $T_{\text{balik}} = 8$ bulan. Latihan: cek dimensi margin $(p-v)/p$ [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan NPV/IRR terdiskonto dibahas di Matematika Keuangan Buku 19 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Aplikasi cepat Bab 1C [S4].</p>
+  <p>Aplikasi cepat Bab 1C [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Membagi investasi (Rp) dengan keuntungan tahunan (Rp/tahun) lalu menyebutnya bulan [S1].</p>
   </details>
@@ -1994,13 +1993,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Total biaya tangki memenuhi $TC(V) = c_0 + c_1 V^{2/3} + c_2 V$ dengan $[c_1] = C L^{-2}$ dan $[c_2] = C L^{-3}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan biaya bahan dalam kapasitas $V$ memakai hubungan geometri Buku 03 lalu periksa rasio biaya per liter $TC(V)/V$ [S4].</p>
+  <p>Nyatakan biaya bahan dalam kapasitas $V$ memakai hubungan geometri Buku 03 lalu periksa rasio biaya per liter $TC(V)/V$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika tangki diperbesar $V \to 8V$, biaya dinding naik $8^{2/3} = 4\times$ sehingga biaya dinding per liter turun menjadi setengahnya ($4/8 = 0{,}5$). Latihan: hitung untuk $V \to 27V$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Optimasi biaya minimum memakai turunan ada di Calculus [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan Buku 03 Bab 7D dengan dimensi biaya [S4].</p>
+  <p>Menyatukan Buku 03 Bab 7D dengan dimensi biaya [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan tangki $8\times$ lebih besar selalu berbiaya pelat baja $8\times$ lebih mahal [S2].</p>
   </details>
@@ -2009,7 +2008,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Metode faktor rantai untuk biaya sewa internasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi tarif USD/hari/m² menjadi Rp/jam/m² [S4].</p>
+  <p>Pembaca mampu mengonversi tarif USD/hari/m² menjadi Rp/jam/m² [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Faktor kurs Rp/USD</li>
@@ -2018,17 +2017,17 @@ ho$: $ML^{-3}$</li>
     <li>Pencoretan satuan lengkap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konversi tarif memakai rantai identitas seperti $\frac{\text{Rp}}{\text{USD}} \times \frac{1\,\text{hari}}{24\,\text{jam}}$ [S4].</p>
+  <p>Konversi tarif memakai rantai identitas seperti $\frac{\text{Rp}}{\text{USD}} \times \frac{1\,\text{hari}}{24\,\text{jam}}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis seluruh label mata uang, waktu, dan luas lalu coret secara diagonal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tarif $24$ USD/hari pada kurs Rp16.000/USD setara $24 \times 16.000 / 24 = Rp16.000$/jam. Latihan: ubah $12$ USD/m²/bulan (30 hari) ke Rp/m²/hari [S4].</p>
+  <p>Tarif $24$ USD/hari pada kurs Rp16.000/USD setara $24 \times 16.000 / 24 = Rp16.000$/jam. Latihan: ubah $12$ USD/m²/bulan (30 hari) ke Rp/m²/hari [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Fluktuasi risiko kurs tidak dimodelkan [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Penerapan Bab 3A [S4].</p>
+  <p>Penerapan Bab 3A [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah membagi dengan $24$ menjadi mengalikan $24$ [S4].</p>
+  <p>Salah membagi dengan $24$ menjadi mengalikan $24$ [S3].</p>
   </details>
   <details>
   <summary><h3>E. Rasio biaya tanpa dimensi (indeks efisiensi)</h3></summary>
@@ -2046,13 +2045,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Indeks efisiensi tanpa dimensi seperti $C_{\text{opr}} / R$ bebas dari perubahan skala mata uang [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan pembilang dan penyebut dinyatakan dalam mata uang dan rentang waktu identik [S4].</p>
+  <p>Pastikan pembilang dan penyebut dinyatakan dalam mata uang dan rentang waktu identik [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika biaya energi $Rp2.400.000$/bulan dan nilai produksi $Rp12.000.000$/bulan, rasio biaya energi $= 0{,}20$ ($20\%$). Latihan: bandingkan dua cabang berbeda kapasitas [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Rasio laporan keuangan pasar modal dibahas di Manajemen Keuangan [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 menuju gabungan Bab 16 [S4].</p>
+  <p>Menutup Bab 15 menuju gabungan Bab 16 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan biaya harian terhadap pendapatan bulanan tanpa penyetaraan waktu [S1].</p>
   </details>
@@ -2078,7 +2077,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Alur lengkap memetakan variabel fisik $\to$ grup $\Pi$ $\to$ syarat model $\to$ prediksi prototipe [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ikuti lima tahap berurutan tanpa melompati pemeriksaan independensi grup $\Pi$ [S4].</p>
+  <p>Ikuti lima tahap berurutan tanpa melompati pemeriksaan independensi grup $\Pi$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada pompa sentrifugal: identifikasi $(P,\rho,\omega,D,Q)$ $\to$ bentuk $(P/\rho\omega^3D^5, Q/\omega D^3)$ $\to$ pilih skala $1:2$ $\to$ uji dan ekstrapolasi $P_p$. Latihan: susun 5 langkah untuk layang-layang [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2104,7 +2103,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Kesamaan penuh dua parameter menuntut $\Pi_{2,m}=\Pi_{2,p}$ dan $\Pi_{3,m}=\Pi_{3,p}$ secara serempak [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kunci rasio geometri terlebih dulu lewat desain fisik model, lalu sesuaikan kecepatan atau fluida untuk $\Pi$ dinamik [S4].</p>
+  <p>Kunci rasio geometri terlebih dulu lewat desain fisik model, lalu sesuaikan kecepatan atau fluida untuk $\Pi$ dinamik [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pipa $L_p=20$ m, $D_p=0{,}4$ m ($L/D=50$): model $D_m=0{,}08$ m wajib dibuat sepanjang $4$ m agar $L/D=50$, baru kecepatan $v_m$ disesuaikan. Latihan: hitung $v_m$ agar $Re$ sama [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2130,7 +2129,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Dua jalur independen selalu menghasilkan grup tanpa dimensi ekuivalen [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan salah satu jalur untuk menurunkan dan jalur lainnya sebagai verifikasi silang [S4].</p>
+  <p>Gunakan salah satu jalur untuk menurunkan dan jalur lainnya sebagai verifikasi silang [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada gerak jatuh dengan hambat kuadratik, kedua jalur menghasilkan parameter skala waktu $\sqrt{m/(c g)}$ yang identik. Latihan: cocokkan untuk bandul teredam [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2145,7 +2144,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Bagaimana salah ukur massa jenis atau viskositas menggeser prediksi $Re$ dan $F_p$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu melakukan analisis kepekaan relatif $\varepsilon_F \approx \varepsilon_\rho + 2\varepsilon_v + 2\varepsilon_L$ [S4].</p>
+  <p>Pembaca mampu melakukan analisis kepekaan relatif $\varepsilon_F \a\approx \varepsilon_\rho + 2\varepsilon_v + 2\varepsilon_L$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perambatan galat relatif pada perkalian pangkat</li>
@@ -2154,17 +2153,17 @@ ho$: $ML^{-3}$</li>
     <li>Rentang batas atas-bawah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $F = C \rho v^2 L^2$, galat relatif kecil memenuhi $\varepsilon_F \approx |\varepsilon_\rho| + 2|\varepsilon_v| + 2|\varepsilon_L|$ [S4].</p>
+  <p>Untuk $F = C \rho v^2 L^2$, galat relatif kecil memenuhi $\varepsilon_F \a\approx |\varepsilon_\rho| + 2|\varepsilon_v| + 2|\varepsilon_L|$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan galat persen tiap variabel dengan nilai mutlak pangkatnya lalu jumlahkan sebagai batas atas konservatif [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $\rho$ meleset $1\%$, $v$ meleset $2\%$, dan $L$ meleset $0{,}5\%$, batas atas galat gaya ialah $1 + 4 + 1 = 6\%$. Latihan: hitung untuk daya $P \propto \rho v^3 L^2$ [S4].</p>
+  <p>Jika $\rho$ meleset $1\%$, $v$ meleset $2\%$, dan $L$ meleset $0{,}5\%$, batas atas galat gaya ialah $1 + 4 + 1 = 6\%$. Latihan: hitung untuk daya $P \propto \rho v^3 L^2$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Galat kuadratik acak (RSS) dibahas pada cabang Statistika/Fisika [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 15B–C Buku 03 [S4].</p>
+  <p>Melengkapi Bab 15B–C Buku 03 [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan pangkat $2$ atau $3$ pada kecepatan saat menaksir galat gaya dan daya [S4].</p>
+  <p>Mengabaikan pangkat $2$ atau $3$ pada kecepatan saat menaksir galat gaya dan daya [S3].</p>
   </details>
   <details>
   <summary><h3>E. Format laporan analisis kesebandingan teknis</h3></summary>
@@ -2182,13 +2181,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Laporan lengkap wajib mencantumkan nilai numerik setiap $\Pi_j$ di kedua kolom (Model dan Prototipe) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sertakan uji balik satuan pada tiap rumus ekstrapolasi yang dipakai [S4].</p>
+  <p>Sertakan uji balik satuan pada tiap rumus ekstrapolasi yang dipakai [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Satu tabel menampilkan $(L, v, \rho, Fr, Re, Q)$ untuk kolom Model dan Prototipe berdampingan sehingga pembaca langsung melihat kesamaan $Fr$. Latihan: susun kerangka tabel untuk Bab 17 [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Format dokumen standar ISO eksternal di luar Buku 04 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dua studi kasus penutup Bab 17–18 [S4].</p>
+  <p>Menyiapkan dua studi kasus penutup Bab 17–18 [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Menulis kesimpulan akhir tanpa menyertakan tabel nilai $\Pi$ [S1].</p>
   </details>
@@ -2213,13 +2212,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada pelimpah terbuka berdebit besar, gaya gravitasi dominan sehingga kesamaan Froude ($Fr_m = Fr_p$) wajib dipenuhi [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah $Re$ model masih cukup besar (turbulen) agar efek viskositas tetap kecil [S4].</p>
+  <p>Periksa apakah $Re$ model masih cukup besar (turbulen) agar efek viskositas tetap kecil [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Model bendung skala $1:16$ memiliki $\lambda = L_p/L_m = 16$, sehingga lebar puncak asli $16$ m dibuat $1$ m di laboratorium. Latihan: tentukan tinggi model jika bendung asli $4{,}8$ m [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Geometri kolam olak rinci berada di Teknik Sipil [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 8A dan Bab 8C [S4].</p>
+  <p>Menerapkan Bab 8A dan Bab 8C [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba menyamakan $Re$ pada bendung terbuka menggunakan air biasa [S2].</p>
   </details>
@@ -2239,7 +2238,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $\lambda=16$: $v_p = 4 v_m$, $t_p = 4 t_m$, dan $Q_p = 1.024 Q_m$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $v_p$ dan $Q_p$ lalu uji ulang rasio $Q_p / (A_p v_p)$ untuk memastikan sama dengan model [S4].</p>
+  <p>Hitung $v_p$ dan $Q_p$ lalu uji ulang rasio $Q_p / (A_p v_p)$ untuk memastikan sama dengan model [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika model melimpahkan $Q_m = 0{,}04\,\text{m}^3/\text{s}$ dengan $v_m = 0{,}8$ m/s, maka lapangan melimpahkan $Q_p = 40{,}96\,\text{m}^3/\text{s}$ dengan $v_p = 3{,}2$ m/s. Latihan: konversi tinggi muka air model $0{,}15$ m [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2265,13 +2264,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kesamaan Froude dan fluida identik, rasio gaya ialah $F_p/F_m = (L_p/L_m)^3$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan gaya terukur di model ($F_m$) dengan $16^3 = 4.096$ [S4].</p>
+  <p>Kalikan gaya terukur di model ($F_m$) dengan $16^3 = 4.096$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Gaya $F_m = 25$ N pada model pintu air setara $25 \times 4.096 = 102.400$ N ($102{,}4$ kN) di bendung asli. Latihan: hitung gaya untuk skala $1:20$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis tegangan beton bertulang berada di Teknik Sipil [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Penerapan Bab 8E [S4].</p>
+  <p>Penerapan Bab 8E [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengalikan gaya air dengan $16^2$ saja (melupakan kenaikan kecepatan kuadrat $v^2 \propto 16$) [S2].</p>
   </details>
@@ -2291,7 +2290,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Aliran pelimpah model bebas distorsi kapiler signifikan bila kedalaman air di atas ambang cukup besar ($h_m \ge 0{,}05$ m) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek $h_m = h_p / \lambda$; bila terlalu tipis, perbesar ukuran model (misal dari $1:16$ ke $1:10$) [S4].</p>
+  <p>Cek $h_m = h_p / \lambda$; bila terlalu tipis, perbesar ukuran model (misal dari $1:16$ ke $1:10$) [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila aliran normal asli $h_p = 0{,}4$ m, pada $1:16$ menjadi $h_m = 0{,}025$ m ($2{,}5$ cm, rawan efek kapiler). Pada $1:10$, $h_m = 0{,}04$ m lebih aman. Latihan: hitung $h_m$ saat banjir $h_p = 2{,}4$ m [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2306,7 +2305,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Satu tabel terpadu hasil konversi dan verifikasi $Fr_m = Fr_p$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyajikan lembar akhir yang lengkap dan konsisten secara dimensi [S4].</p>
+  <p>Pembaca mampu menyajikan lembar akhir yang lengkap dan konsisten secara dimensi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tabel $(L, h, v, Q, F, Fr)$ Model vs Asli</li>
@@ -2315,17 +2314,17 @@ ho$: $ML^{-3}$</li>
     <li>Kesiapan dasar desain</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan dinyatakan tuntas bila setiap baris rasio cocok dengan eksponen Froude dan $Fr_m = Fr_p$ [S4].</p>
+  <p>Laporan dinyatakan tuntas bila setiap baris rasio cocok dengan eksponen Froude dan $Fr_m = Fr_p$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa kembali seluruh satuan dan nilai $Fr$ sebelum menandatangani ringkasan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Kolom verifikasi pada Bab 17B: $h_m=0{,}15$ m ($v_m=0{,}8$) memberi $Fr_m = 0{,}6595$; $h_p=2{,}4$ m ($v_p=3{,}2$) memberi $Fr_p = 0{,}6595$ (identik). Latihan: tambahkan baris daya $P = Fv$ [S4].</p>
+  <p>Kolom verifikasi pada Bab 17B: $h_m=0{,}15$ m ($v_m=0{,}8$) memberi $Fr_m = 0{,}6595$; $h_p=2{,}4$ m ($v_p=3{,}2$) memberi $Fr_p = 0{,}6595$ (identik). Latihan: tambahkan baris daya $P = Fv$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Menyiapkan transisi ke Bab 18 (model pesawat) [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan format Bab 16E [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa menguji kesamaan numerik $Fr_m$ dan $Fr_p$ di baris bawah tabel [S4].</p>
+  <p>Lupa menguji kesamaan numerik $Fr_m$ dan $Fr_p$ di baris bawah tabel [S3].</p>
   </details>
 </details>
 
@@ -2348,7 +2347,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Gaya aerodinamika memenuhi $C_D = \Phi_D(Re, Ma, \alpha)$ dan $C_L = \Phi_L(Re, Ma, \alpha)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan sudut serang $\alpha$ dan rasio bentuk sayap identik antara model dan pesawat asli [S4].</p>
+  <p>Pastikan sudut serang $\alpha$ dan rasio bentuk sayap identik antara model dan pesawat asli [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk pesawat jelajah rendah ($Ma < 0{,}3$), efek kompresibilitas diabaikan sehingga $C_D$ terutama bergantung pada $Re$ dan $\alpha$. Latihan: cek dimensi $C_D$ dan $C_L$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2374,7 +2373,7 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Menyamakan $Re$ pada udara identik ($\lambda=10$) menuntut $v_m = 10 v_p$, yang segera melampaui kecepatan bunyi [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $v_m$ lalu bagi dengan $c = 340$ m/s untuk menguji apakah $Ma_m$ melanggar batas aliran [S4].</p>
+  <p>Hitung $v_m$ lalu bagi dengan $c = 340$ m/s untuk menguji apakah $Ma_m$ melanggar batas aliran [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pesawat $v_p = 60$ m/s ($Ma = 0{,}176$) jika dimodelkan $1:10$ di udara biasa menuntut $v_m = 600$ m/s ($Ma = 1{,}76$, berubah menjadi supersonik!). Latihan: berapa tekanan/kerapatan udara $\rho_m/\rho_p$ agar $v_m = v_p$ [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2400,13 +2399,13 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Saat $Re_m=Re_p$ dan $Ma_m=Ma_p$ tercapai (misal $\rho_m=10\rho_p, v_m=v_p$), maka $F_p = 10 F_m$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan rasio $(\rho_p/\rho_m)=1/10$, $(v_p/v_m)=1$, dan $(L_p/L_m)^2=100$ [S4].</p>
+  <p>Substitusikan rasio $(\rho_p/\rho_m)=1/10$, $(v_p/v_m)=1$, dan $(L_p/L_m)^2=100$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada terowongan $\rho_m = 10\rho_p$ dan $v_m = v_p$, gaya angkat model $F_{L,m} = 3.500$ N memberi gaya angkat pesawat asli $F_{L,p} = 3.500 \times (1/10) \times 1 \times 100 = 35.000$ N ($35$ kN). Latihan: hitung gaya hambat asli bila $F_{D,m} = 280$ N [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis kestabilan penerbangan 6-DOF tidak dibahas [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Penerapan Bab 8E [S4].</p>
+  <p>Penerapan Bab 8E [S3].</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa memasukkan faktor $\rho_p/\rho_m = 1/10$ sehingga hasil meleset $10\times$ menjadi $350$ kN [S2].</p>
   </details>
@@ -2415,7 +2414,7 @@ ho$: $ML^{-3}$</li>
   <p><strong>Catatan:</strong> Mengalikan $F_{D,p}$ dengan kecepatan terbang jelajah $v_p$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung daya dalam MW/kW beserta estimasi batas galatnya [S4].</p>
+  <p>Pembaca mampu menghitung daya dalam MW/kW beserta estimasi batas galatnya [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Daya $P_p = F_{D,p} \cdot v_p$</li>
@@ -2424,17 +2423,17 @@ ho$: $ML^{-3}$</li>
     <li>Pengecekan kewajaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daya hambat prototipe ialah $P_p = F_{D,p} \cdot v_p$ dengan satuan Watt [S4].</p>
+  <p>Daya hambat prototipe ialah $P_p = F_{D,p} \cdot v_p$ dengan satuan Watt [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan gaya hambat asli (N) dengan kecepatan jelajah (m/s), bagi $1.000$ untuk kW, lalu hitung batas atas galatnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan $F_{D,p} = 2.800$ N dan $v_p = 60$ m/s, daya minimum $= 168.000$ W ($168$ kW). Jika galat $F_D$ adalah $4\%$ dan $v_p$ adalah $1\%$, batas galat daya $5\%$. Latihan: hitung bila $v_p$ naik menjadi $75$ m/s [S4].</p>
+  <p>Dengan $F_{D,p} = 2.800$ N dan $v_p = 60$ m/s, daya minimum $= 168.000$ W ($168$ kW). Jika galat $F_D$ adalah $4\%$ dan $v_p$ adalah $1\%$, batas galat daya $5\%$. Latihan: hitung bila $v_p$ naik menjadi $75$ m/s [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Efisiensi propeler dan konsumsi bahan bakar jet dibahas di Teknik Dirgantara [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Memadukan Bab 14C dan Bab 16D [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan persen galat daya tanpa memperhatikan pangkat kecepatan [S4].</p>
+  <p>Menjumlahkan persen galat daya tanpa memperhatikan pangkat kecepatan [S3].</p>
   </details>
   <details>
   <summary><h3>E. Daftar periksa akhir analisis dimensi dan kesebandingan</h3></summary>
@@ -2452,15 +2451,15 @@ ho$: $ML^{-3}$</li>
   <h4>Definisi &amp; notasi</h4>
   <p>Analisis lulus audit apabila seluruh suku homogen, grup $\Pi$ berdimensi $1$ dan independen, serta keterbatasan skala ditulis transparan [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Centang ketujuh cek sebelum menyerahkan hasil eksperimen atau desain [S4].</p>
+  <p>Centang ketujuh cek sebelum menyerahkan hasil eksperimen atau desain [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Kasus pesawat Bab 18 memenuhi: (1) SI penuh; (2) $C_D, C_L$ tak berdimensi; (3) $Re$ dan $Ma$ lengkap; (4) $\rho_m=10\rho_p$ menyelesaikan konflik $Ma$; (5) rasio $F_p/F_m=10$; (6) daya $168$ kW wajar; (7) galat $5\%$ dicatat. Latihan: audit Bab 17 dengan 7 cek ini [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Menutup Buku 04; tahap berikutnya adalah pemodelan eksperimen dan interpolasi pada Buku 05 [S4].</p>
+  <p>Menutup Buku 04; tahap berikutnya adalah pemodelan eksperimen dan interpolasi pada Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Sintesis seluruh Bab 1–18 Buku 04 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyajikan hasil uji model pesawat tanpa menuliskan bilangan $Re$ dan $Ma$ saat pengujian [S4].</p>
+  <p>Menyajikan hasil uji model pesawat tanpa menuliskan bilangan $Re$ dan $Ma$ saat pengujian [S3].</p>
   </details>
 </details>
 
@@ -2469,5 +2468,5 @@ ho$: $ML^{-3}$</li>
 <ul>
   <li><strong>[S1]</strong> Giordano, F. R., Fox, W. P., &amp; Horton, S. B. (2014). <em>A First Course in Mathematical Modeling</em> (ed. ke-5). Brooks/Cole, Cengage Learning. ISBN: 978-1-285-05090-4. (Konsep dasar analisis dimensi, kesamaan model, dan validasi hasil.)</li>
   <li><strong>[S2]</strong> Logan, J. D. (2013). <em>Applied Mathematics</em> (ed. ke-4). John Wiley &amp; Sons. ISBN: 978-1-118-47580-5. (Bab 1: analisis dimensi, Teorema Buckingham Pi, bilangan tanpa-dimensi, dan penskalaan persamaan.)</li>
-  <li><strong>[S4]</strong> Meerschaert, M. M. (2013). <em>Mathematical Modeling</em> (ed. ke-4). Academic Press. ISBN: 978-0-12-386912-8. (Prosedur perumusan satuan, analisis kepekaan relatif, dan konsistensi model terapan.)</li>
+  <li><strong>[S3]</strong> Meerschaert, M. M. (2013). <em>Mathematical Modeling</em> (ed. ke-4). Academic Press. ISBN: 978-0-12-386912-8. (Prosedur perumusan satuan, analisis kepekaan relatif, dan konsistensi model terapan.)</li>
 </ul>
