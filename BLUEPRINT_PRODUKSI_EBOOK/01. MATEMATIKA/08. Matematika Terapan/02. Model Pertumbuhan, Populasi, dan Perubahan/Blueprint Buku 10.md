@@ -3284,7 +3284,7 @@
 <p>Pembahasan 17C mengenai Tumpang sari polong-polongan dan tanaman serealia (mutualisme) dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Menerapkan pembatasan realistis model mutualisme Bab 8 pada desain pertanian berkelanjutan. <strong>Sumber:</strong> Kot (2001), Bab 7; Brauer & Castillo-Chavez (2012), Bab 1.</p>
+<p>Menerapkan pembatasan realistis model mutualisme Bab 9 pada desain pertanian berkelanjutan. <strong>Sumber:</strong> Kot (2001), Bab 7; Brauer & Castillo-Chavez (2012), Bab 1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan populer ialah memakai mutualisme linear tanpa batas jenuh ketika efek saling menguntungkan sangat besar sehingga model menghasilkan populasi tak terhingga.</p>
@@ -3320,7 +3320,7 @@
 <p>Pembahasan 17D mengenai Pemulihan ekosistem yang melibatkan penyerbuk dan tumbuhan berbunga dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Memadukan konsep Bab 8 (Mutualisme) dengan kebijakan konservasi pada Bab 18. <strong>Sumber:</strong> Murray (2002), Bab 3; Edelstein-Keshet (2005), Bab 6.</p>
+<p>Memadukan konsep Bab 9 (Mutualisme) dengan kebijakan konservasi pada Bab 18. <strong>Sumber:</strong> Murray (2002), Bab 3; Edelstein-Keshet (2005), Bab 6.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan program restorasi sering terjadi ketika pengelola hanya menanam satu spesies tanpa mengembalikan mitra mutualismenya.</p>
@@ -3399,7 +3399,7 @@
 <p>Pembahasan 18A mengenai Menetapkan populasi minimum layak (MVP) dari ambang model dibatasi secara ketat pada penerjemahan ambang model ke target konservasi dan kawasan lindung; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Menerapkan konsep efek Allee Bab 4 dan prinsip ketidakpastian Bab 14–15. <strong>Sumber:</strong> Kot (2001), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
+<p>Menerapkan konsep efek Allee Bab 3 dan prinsip ketidakpastian Bab 14–15. <strong>Sumber:</strong> Kot (2001), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menetapkan target konservasi hanya sedikit di atas ambang A (misalnya 125 ekor saat A = 120), yang membuat satu musim kering cukup memicu kepunahan.</p>
