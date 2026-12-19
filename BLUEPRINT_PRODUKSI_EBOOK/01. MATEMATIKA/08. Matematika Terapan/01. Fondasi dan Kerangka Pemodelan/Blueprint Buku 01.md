@@ -2,4363 +2,1285 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku 01 klasifikasi diskret-kontinu, deterministik-stokastik, statis-dinamik beserta toolbox pemecahannya; detail siklus empat fase menjadi milik Buku 02.</p>
+<p><strong>Batas Cakupan:</strong> Buku 01 klasifikasi diskret-kontinu, deterministik-stokastik, statis-dinamik, linear-nonlinier beserta toolbox pemecahannya (analitik, numerik, simulasi, heuristik); detail siklus empat fase menjadi milik Buku 02, proporsionalitas dan kesamaan bentuk menjadi milik Buku 03, satuan dan analisis dimensi menjadi milik Buku 04, serta model pertumbuhan populasi menjadi milik Buku 09.</p>
 
 <details>
 <summary><h2>Bab 1: Apa itu model matematika</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui definisi model; Peran asumsi penyederhana; Contoh model sederhana; Batas keberlakuan model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan apa itu model matematika sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan model matematika sebagai representasi yang dibangun untuk menjawab pertanyaan tertentu tentang suatu sistem, lalu membedakannya dari sistem nyata dan model konseptual. Pembahasan mencakup unsur model, pemilihan variabel dan parameter, kriteria kesesuaian, serta pemeriksaan matematis dan empiris awal, tanpa menguraikan siklus pemodelan secara lengkap.</p>
   <details>
-  <summary><h3>A. Definisi model</h3></summary>
-
+  <summary><h3>A. Definisi triplet formal model (S, Q, M) dan sifat teleologis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merumuskan model sebagai hubungan antara sistem yang dikaji, pertanyaan yang hendak dijawab, dan representasi matematis yang dipilih. Sifat teleologis berarti bentuk dan rincian model ditentukan oleh tujuan penggunaannya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definisi model secara tepat dalam rangkaian apa itu model matematika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil definisi model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok definisi model dalam apa itu model matematika</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: definisi model dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — definisi model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di apa itu model matematika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada definisi model bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal definisi model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi apa itu model matematika diambil kasus yang memuat definisi model, lalu definisi model dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data definisi model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga definisi model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam apa itu model matematika. Ruang subbab berikutnya ("Peran asumsi penyederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definisi model meletakkan bekal bagi seluruh rangkaian apa itu model matematika. Ke depan, hasilnya diteruskan ke "Peran asumsi penyederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan apa itu model matematika dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menjelaskan model matematika melalui triplet (S, Q, M), yaitu S sebagai sistem atau bagian sistem yang menjadi sasaran kajian, Q sebagai pertanyaan atau tujuan analisis, dan M sebagai representasi matematis yang menghubungkan unsur sistem dengan besaran yang dapat dianalisis. Peserta juga dapat menerangkan bahwa satu sistem dapat mempunyai beberapa model yang sah untuk pertanyaan berbeda.</p>
+  <h4>Poin bahasan</h4><p>Tetapkan batas sistem dan rentang kondisi yang dikaji sebelum memilih persamaan. Nyatakan Q secara operasional, misalnya menghitung waktu tempuh atau memperkirakan suhu, bukan sekadar “memahami sistem”. Pilih M sesuai pertanyaan: persamaan, fungsi, relasi logika, atau gabungan bentuk tersebut. Sifat teleologis tidak berarti hasil boleh direkayasa; tujuan menentukan representasi, sedangkan data dan prinsip yang relevan membatasi jawabannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Triplet formal ditulis (S, Q, M). Sebagai contoh, S dapat berupa perjalanan kendaraan pada satu ruas jalan; Q dapat berupa “berapa lama kendaraan menempuh 120 km pada kecepatan rata-rata 60 km/jam?”; dan M dapat berupa persamaan t = d/v. Di sini d adalah jarak, v adalah kecepatan rata-rata, dan t adalah waktu tempuh. M bukan sistem itu sendiri, melainkan representasi yang dipilih untuk menjawab Q tentang S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun model dengan urutan: nyatakan S dan batas kajiannya; rumuskan Q beserta besaran yang diminta; pilih M; lalu periksa apakah M memuat besaran yang diperlukan dan menghasilkan keluaran yang dapat ditafsirkan. Untuk contoh perjalanan, t = d/v berlaku jika v positif dan mewakili kecepatan rata-rata pada seluruh ruas. Dengan d = 120 km dan v = 60 km/jam, diperoleh t = 120/60 = 2 jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk S berupa perjalanan 120 km dan Q berupa waktu tempuh pada kecepatan rata-rata 60 km/jam, model t = d/v memberikan t = 2 jam. Latihan terarah: tuliskan S, Q, dan M untuk pertanyaan “berapa biaya perjalanan 180 km jika konsumsi bahan bakar 1 liter per 15 km dan harga bahan bakar Rp13.000 per liter?” Hitung keluaran model dengan mengalikan kebutuhan bahan bakar dan harga per liter, serta sebutkan satu kondisi penggunaan yang perlu dinyatakan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas langkah-langkah lengkap siklus pemodelan, pengujian parameter secara mendalam, atau penentuan model terbaik melalui perbandingan statistik. Pembahasan terbatas pada definisi model, pertanyaan yang dilayani, dan hubungan tujuan dengan pemilihan representasi.</p>
+  <h4>Keterkaitan</h4><p>Triplet (S, Q, M) menjadi kerangka untuk membedakan sistem nyata, model konseptual, dan model matematika pada Subbab B. Kerangka ini juga mendasari pemilihan variabel, asumsi, dan kriteria kesesuaian pada subbab berikutnya. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan persamaan dengan sistem nyata atau menyebut model tanpa menjelaskan pertanyaan yang dijawab. Kesalahan lainnya adalah menganggap satu model harus menjawab semua pertanyaan tentang sistem, padahal perubahan Q dapat menuntut representasi M yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>B. Peran asumsi penyederhana</h3></summary>
-
+  <summary><h3>B. Perbedaan sistem nyata, model konseptual, dan model matematika</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan objek yang diamati dari uraian kualitatif dan representasi simboliknya. Contoh pemanasan ruangan digunakan untuk menunjukkan bagaimana satu fenomena dapat dinyatakan pada tiga tingkat tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran asumsi penyederhana secara tepat dalam rangkaian apa itu model matematika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran asumsi penyederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peran asumsi penyederhana dalam apa itu model matematika</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran asumsi penyederhana, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — peran asumsi penyederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu model matematika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran asumsi penyederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran asumsi penyederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang apa itu model matematika yang memuat peran asumsi penyederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada peran asumsi penyederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran asumsi penyederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran asumsi penyederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam apa itu model matematika. Ruang subbab sebelumnya ("Definisi model") dan subbab berikutnya ("Contoh model sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Definisi model" sebagai bekal masuk; tanpa bekal itu, peran asumsi penyederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh model sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peran asumsi penyederhana ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat mengidentifikasi sistem nyata, menyusun model konseptual dalam bentuk uraian hubungan sebab-akibat, lalu menerjemahkan bagian yang relevan ke model matematika. Peserta dapat menjelaskan bahwa setiap perpindahan tingkat representasi melibatkan pemilihan informasi, bukan penyalinan seluruh kenyataan.</p>
+  <h4>Poin bahasan</h4><p>Sistem nyata mencakup benda, proses, kondisi lingkungan, serta variasi yang benar-benar terjadi. Model konseptual menyatakan unsur dan hubungan penting dengan kata-kata, diagram, atau skema tanpa harus menetapkan persamaan. Model matematika menyatakan hubungan terpilih itu menggunakan variabel, parameter, persamaan, atau aturan kuantitatif. Ketiganya berkaitan, tetapi tidak identik: model matematika adalah representasi terbatas untuk tujuan tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan sistem nyata adalah ruangan yang sedang dipanaskan. Model konseptualnya menyatakan bahwa suhu ruangan meningkat ketika pemanas memberi energi dan menurun ketika panas hilang ke lingkungan. Model matematika sederhana dapat menuliskan laju perubahan suhu sebagai dT/dt = aP − b(T − Tₑ), dengan T suhu ruangan, t waktu, P daya pemanas, Tₑ suhu lingkungan, serta a dan b parameter yang bergantung pada karakteristik ruangan dan pemanas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menerjemahkan fenomena, daftar dahulu entitas dan proses yang relevan; nyatakan hubungan kualitatifnya; tentukan besaran yang dapat diukur; lalu tulis hubungan kuantitatif yang konsisten dengan uraian tersebut. Pada persamaan dT/dt = aP − b(T − Tₑ), suku aP menyatakan pengaruh pemanas dan suku −b(T − Tₑ) menyatakan kehilangan panas yang bertambah saat selisih suhu membesar. Persamaan ini perlu ditafsirkan sebagai pendekatan, bukan gambaran lengkap semua mekanisme termal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: ambil a = 0,02 °C/(menit·W), P = 500 W, b = 0,01 menit⁻¹, T = 24 °C, dan Tₑ = 20 °C. Model memberikan dT/dt = 0,02(500) − 0,01(24 − 20) = 10 − 0,04 = 9,96 °C/menit pada keadaan tersebut. Latihan terarah: gunakan a = 0,015 °C/(menit·W), P = 400 W, b = 0,02 menit⁻¹, T = 22 °C, dan Tₑ = 18 °C; hitung laju perubahan suhu menurut persamaan, lalu tuliskan satu unsur sistem nyata yang tidak dinyatakan secara eksplisit dalam model.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini hanya mengenalkan perbedaan tingkat representasi dan tidak dimaksudkan sebagai model termal terkalibrasi untuk desain bangunan. Pembahasan tidak mencakup estimasi parameter, distribusi suhu dalam ruang, atau mekanisme perpindahan panas secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan ini menjelaskan mengapa asumsi dan penyederhanaan harus dicatat saat fenomena diterjemahkan menjadi persamaan. Model matematika yang sudah dirumuskan juga menjadi dasar untuk menentukan variabel dan parameter pada Subbab D. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memperlakukan diagram konseptual seolah-olah sudah menghasilkan prediksi kuantitatif atau menganggap persamaan merangkum semua rincian sistem nyata. Kesalahan lain ialah menafsirkan setiap koefisien sebagai konstanta universal tanpa memeriksa kondisi berlakunya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh model sederhana</h3></summary>
-
+  <summary><h3>C. Peran penyederhanaan, abstraksi, dan asumsi pengabaian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara membatasi kerumitan sistem agar model dapat dirumuskan dan digunakan. Fokusnya adalah menyatakan apa yang disederhanakan, alasan penyederhanaan, serta akibatnya terhadap ruang berlaku model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh model sederhana secara tepat dalam rangkaian apa itu model matematika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh model sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh model sederhana dalam apa itu model matematika</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh model sederhana sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh model sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu model matematika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh model sederhana diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh model sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh model sederhana dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada contoh model sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh model sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh model sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam apa itu model matematika. Ruang subbab sebelumnya ("Peran asumsi penyederhana") dan subbab berikutnya ("Batas keberlakuan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran asumsi penyederhana" sebagai bekal masuk; tanpa bekal itu, contoh model sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keberlakuan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh model sederhana sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membedakan abstraksi, penyederhanaan, dan asumsi pengabaian serta menilai pengaruhnya terhadap hasil model. Peserta dapat menuliskan asumsi dalam bentuk yang dapat diperiksa, bukan sebagai frasa umum yang tidak membatasi penggunaan model.</p>
+  <h4>Poin bahasan</h4><p>Abstraksi memilih aspek sistem yang relevan dengan pertanyaan dan tidak merepresentasikan setiap detail. Penyederhanaan mengurangi jumlah unsur atau kerumitan hubungan, misalnya mengganti bentuk lintasan dengan garis lurus. Asumsi pengabaian menyatakan faktor yang tidak dimasukkan, misalnya hambatan udara diabaikan. Pengabaian dapat diterima bila pengaruhnya kecil dibanding ketelitian yang dibutuhkan pada kondisi kajian; jika kondisi berubah, asumsi harus ditinjau kembali.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk benda yang bergerak pada bidang miring, pendekatan tanpa gesekan mengabaikan gaya gesek. Jika massa benda m, percepatan gravitasi g, dan sudut bidang θ, percepatan sepanjang bidang dimodelkan sebagai a = g sin θ. Model berlaku sebagai pendekatan hanya jika gesekan memang tidak signifikan untuk pertanyaan dan kondisi yang ditinjau. Mengabaikan gesekan bukan pernyataan bahwa gesekan tidak ada di sistem nyata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat setiap asumsi dengan tiga unsur: faktor yang diabaikan, alasan pengabaian, dan kondisi yang membatasi berlakunya. Selanjutnya, tentukan apakah model masih dapat menjawab Q dengan ketelitian yang dikehendaki. Untuk model tanpa gesekan, gunakan a = g sin θ; bila gesekan kinetik perlu dimasukkan, untuk koefisien gesek μ model sederhana menjadi a = g(sin θ − μ cos θ), dengan arah gerak yang diasumsikan menuruni bidang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada bidang miring dengan θ = 30° dan g = 9,8 m/s², model tanpa gesekan memberi a = 9,8 sin 30° = 4,9 m/s². Jika μ = 0,10 dan gesekan dimasukkan, a = 9,8(sin 30° − 0,10 cos 30°) ≈ 4,05 m/s². Perbedaan sekitar 0,85 m/s² menunjukkan bahwa pengabaian dapat berpengaruh nyata. Latihan terarah: untuk θ = 20°, g = 9,8 m/s², dan μ = 0,15, hitung percepatan dengan kedua model; bandingkan hasil dan tuliskan kondisi yang dapat membuat model tanpa gesekan kurang sesuai.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan ini menggunakan model mekanika sederhana dan tidak membahas perubahan koefisien gesek, hambatan udara, rotasi, atau ketidakpastian pengukuran sudut. Pembahasan juga tidak menetapkan ambang universal tentang kapan suatu faktor boleh diabaikan; penilaiannya bergantung pada tujuan dan toleransi kesalahan.</p>
+  <h4>Keterkaitan</h4><p>Penyederhanaan membantu membentuk model yang dapat dianalisis, sedangkan konsekuensinya dinilai melalui kriteria kesesuaian pada Subbab E. Pencatatan asumsi juga diperlukan sebelum model diperiksa secara matematis atau dibandingkan dengan pengamatan. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut faktor “tidak penting” tanpa alasan kuantitatif atau batas kondisi. Kesalahan lain adalah menggunakan model yang mengabaikan gesekan pada situasi ketika selisih hasil akibat gesekan justru lebih besar daripada ketelitian yang dibutuhkan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keberlakuan model</h3></summary>
-
+  <summary><h3>D. Variabel input, variabel keadaan, output, dan parameter</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengelompokkan besaran model berdasarkan fungsinya agar persamaan dapat dibaca dan digunakan dengan benar. Contoh tangki berisi air memperlihatkan perbedaan antara masukan yang dikendalikan, keadaan sistem, keluaran, dan parameter tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas keberlakuan model secara tepat dalam rangkaian apa itu model matematika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas keberlakuan model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keberlakuan model dalam apa itu model matematika</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas keberlakuan model dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — batas keberlakuan model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam apa itu model matematika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas keberlakuan model bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas keberlakuan model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi apa itu model matematika diambil kasus yang memuat batas keberlakuan model, lalu batas keberlakuan model dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas keberlakuan model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas keberlakuan model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini apa itu model matematika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh model sederhana") dan subbab berikutnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh model sederhana" sebagai bekal masuk; tanpa bekal itu, batas keberlakuan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggolongkan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan apa itu model matematika dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas keberlakuan model, kekeliruan khas pembaca adalah tertukar antara batas keberlakuan model dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat mengidentifikasi input, variabel keadaan, output, dan parameter dalam suatu model serta membedakan besaran yang berubah selama proses dari besaran yang ditetapkan untuk satu kajian. Peserta dapat menuliskan keterkaitan antarkelompok besaran dalam persamaan sederhana.</p>
+  <h4>Poin bahasan</h4><p>Input adalah besaran eksternal yang memengaruhi sistem dan dapat ditentukan atau diamati sebagai masukan. Variabel keadaan menggambarkan kondisi sistem pada waktu tertentu. Output adalah besaran yang menjadi hasil pengamatan atau sasaran analisis; output dapat sama dengan variabel keadaan atau diturunkan darinya. Parameter mencirikan sifat sistem dalam rentang kajian dan umumnya diperlakukan tetap pada satu penerapan model, meskipun nilainya dapat berbeda antarsistem.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk tangki berpenampang tetap, misalkan q_in adalah laju aliran masuk, h(t) adalah tinggi air, q_out adalah laju aliran keluar, A adalah luas penampang tangki, dan k adalah koefisien aliran keluar. Model sederhana dapat ditulis A dh/dt = q_in − q_out dengan q_out = kh. Dalam rumusan ini, q_in adalah input, h adalah variabel keadaan dan dapat menjadi output, sedangkan A dan k adalah parameter. Satuan harus konsisten, misalnya A dalam m², h dalam m, q dalam m³/menit, dan k dalam m²/menit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi dahulu besaran yang diberikan dari luar sebagai input; tentukan besaran yang menyatakan kondisi internal sebagai keadaan; tetapkan besaran yang hendak dilaporkan sebagai output; lalu pisahkan koefisien sifat sistem sebagai parameter. Dari model, dh/dt = (q_in − kh)/A. Pemeriksaan satuan menunjukkan kedua ruas berdimensi m/menit: q/A memiliki satuan m/menit, dan kh/A juga m/menit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: jika A = 2 m², h = 0,5 m, q_in = 0,03 m³/menit, dan k = 0,04 m²/menit, maka q_out = kh = 0,02 m³/menit dan dh/dt = (0,03 − 0,02)/2 = 0,005 m/menit. Latihan terarah: gunakan A = 1,5 m², h = 0,8 m, q_in = 0,05 m³/menit, dan k = 0,03 m²/menit; hitung q_out serta dh/dt, lalu kelompokkan kembali setiap besaran sebagai input, keadaan, output, atau parameter sesuai fungsi yang dijelaskan.</p>
+  <h4>Batas Cakupan</h4><p>Model ini mengasumsikan luas penampang tetap dan hubungan linear q_out = kh. Subbab ini tidak membahas rancangan sistem kendali, aliran turbulen, atau penyelesaian lengkap persamaan diferensial untuk seluruh rentang waktu.</p>
+  <h4>Keterkaitan</h4><p>Pengelompokan besaran membantu menentukan bentuk model dan memeriksa konsistensi satuan serta interpretasi hasil. Klasifikasi ini juga mendukung pemilihan metode analitik, numerik, simulasi, atau heuristik yang dibahas dalam kerangka toolbox buku. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut semua besaran yang berubah sebagai input, padahal keadaan biasanya menggambarkan kondisi internal sistem. Kesalahan lain ialah menganggap parameter selalu universal atau mencampuradukkan output yang diukur dengan variabel keadaan yang membentuknya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggolongkan model</h3></summary>
-
+  <summary><h3>E. Kriteria kesesuaian model: akurasi, keumuman, dan ketertangangan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menimbang kesesuaian model melalui akurasi, keumuman, dan ketertangangan, yang di sini dimaknai sebagai kemudahan model ditangani untuk tujuan analisis. Ketiga kriteria dapat saling berkompromi sehingga penilaian harus dikaitkan dengan pertanyaan, data, dan sumber daya yang tersedia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggolongkan model secara tepat dalam rangkaian apa itu model matematika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggolongkan model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggolongkan model dalam apa itu model matematika</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggolongkan model sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — latihan menggolongkan model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di apa itu model matematika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggolongkan model diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menggolongkan model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggolongkan model dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada latihan menggolongkan model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggolongkan model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggolongkan model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam apa itu model matematika. Ruang subbab sebelumnya ("Batas keberlakuan model") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keberlakuan model" sebagai bekal masuk; tanpa bekal itu, latihan menggolongkan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggolongkan model sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membandingkan model menggunakan ukuran kesalahan konkret, ruang kondisi yang dapat diwakili, dan beban penyelesaian atau komputasinya. Peserta dapat menjelaskan mengapa model dengan kecocokan terbaik pada data yang tersedia belum tentu paling berguna di luar kondisi tersebut.</p>
+  <h4>Poin bahasan</h4><p>Akurasi menunjukkan kedekatan keluaran model dengan nilai acuan atau pengamatan yang relevan. Keumuman menunjukkan keluasan kondisi atau kasus yang dapat ditangani tanpa perubahan mendasar pada model. Ketertangangan, sebagaimana digunakan di sini, menunjukkan tingkat kemudahan model untuk diselesaikan, dihitung, ditafsirkan, dan diterapkan. Model sederhana dapat mudah ditangani tetapi kurang akurat pada kondisi tertentu; model yang lebih rinci dapat lebih akurat namun memerlukan data dan komputasi tambahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk data acuan y_i dan prediksi model ŷ_i, galat mutlak pada pengamatan ke-i adalah e_i = |y_i − ŷ_i|. Rata-rata galat mutlak untuk n pengamatan adalah MAE = (1/n)∑|y_i − ŷ_i|. Keumuman tidak diringkas oleh satu rumus universal; nilailah rentang input dan kondisi tempat model dapat digunakan. Ketertangangan dapat dinilai secara operasional melalui kebutuhan data, jumlah langkah penyelesaian, waktu komputasi, dan kemudahan penafsiran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kandidat model pada data dan kondisi yang sama; hitung ukuran galat yang sesuai dengan satuan serta tujuan; catat rentang kondisi yang telah diuji; lalu nilai kebutuhan penyelesaian dan keterjelasan asumsi. Jangan menyimpulkan keumuman hanya dari kecocokan pada satu titik. Jika akurasi tinggi diperlukan untuk prediksi di luar data kalibrasi, sisihkan data pengujian atau kumpulkan pengamatan tambahan, bukan hanya menilai kecocokan pada data yang dipakai menyusun model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk tiga nilai acuan 10, 20, dan 30, model P menghasilkan 12, 18, dan 33, sedangkan model Q menghasilkan 11, 21, dan 28. MAE model P adalah (2 + 2 + 3)/3 = 7/3 ≈ 2,33; MAE model Q adalah (1 + 1 + 2)/3 = 4/3 ≈ 1,33. Pada tiga titik ini, Q lebih akurat menurut MAE, tetapi hasil tersebut belum membuktikan bahwa Q lebih umum atau lebih mudah ditangani. Latihan terarah: model R menghasilkan 8, 20, dan 31 pada nilai acuan yang sama; hitung MAE R, urutkan ketiga model berdasarkan MAE, lalu ajukan satu pertanyaan tentang rentang kondisi atau beban komputasi yang perlu dijawab sebelum memilih model untuk penggunaan baru.</p>
+  <h4>Batas Cakupan</h4><p>Contoh hanya membandingkan galat pada tiga nilai dan tidak memberikan dasar untuk klaim statistik tentang kinerja di populasi data yang lebih luas. Subbab ini tidak mengembangkan teori pemilihan model, validasi silang, atau optimasi kompleksitas secara formal.</p>
+  <h4>Keterkaitan</h4><p>Kriteria ini memberi dasar untuk menilai dampak penyederhanaan dan asumsi pada Subbab C. Kebutuhan akan akurasi, keumuman, dan ketertangangan juga membantu memilih pendekatan pemecahan yang sesuai tanpa menganggap satu metode selalu unggul. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan akurasi pada data yang tersedia dengan kemampuan model berlaku umum. Kesalahan lain ialah memilih model yang rumit hanya karena lebih banyak parameternya, atau menyebut model mudah ditangani tanpa menilai waktu, data, dan keterbacaan hasil.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>F. Perbedaan verifikasi matematis dan validasi empiris awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memisahkan pemeriksaan apakah perhitungan sesuai dengan rumusan model dari pemeriksaan awal apakah keluaran model selaras dengan pengamatan sistem. Keduanya menjawab pertanyaan berbeda dan tidak dapat saling menggantikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian apa itu model matematika. Pada akhir subbab, pembaca sanggup membedakan memeriksa alasan penggolongan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam apa itu model matematika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam apa itu model matematika</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa alasan penggolongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di apa itu model matematika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang apa itu model matematika yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam apa itu model matematika. Ruang subbab sebelumnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggolongkan model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal apa itu model matematika untuk dipakai pada bab berikutnya, "Klasifikasi menurut cabang matematika". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa alasan penggolongan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membedakan verifikasi matematis sebagai pemeriksaan konsistensi perhitungan dan implementasi terhadap model yang ditetapkan dari validasi empiris awal sebagai perbandingan keluaran model dengan data sistem nyata. Peserta dapat melakukan pemeriksaan sederhana yang relevan sebelum menyatakan model layak digunakan lebih jauh.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi menanyakan apakah persamaan disusun, diolah, atau dihitung dengan benar, misalnya melalui pemeriksaan aljabar, satuan, kondisi batas, dan perbandingan dua cara hitung. Validasi empiris awal menanyakan apakah hasil model cukup selaras dengan pengamatan untuk tujuan dan kondisi tertentu. Validasi awal memerlukan data yang relevan dan tidak membuktikan kebenaran universal; ketidakcocokan dapat berasal dari asumsi, data, parameter, atau perhitungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan model memprediksi posisi benda x(t) = 2t² untuk t ≥ 0, dengan x dalam meter dan t dalam detik. Verifikasi dapat memeriksa bahwa substitusi t = 3 menghasilkan x = 18 m, satuan koefisien konsisten, dan evaluasi numerik sesuai persamaan. Validasi empiris awal membandingkan prediksi tersebut dengan posisi yang diukur pada kondisi eksperimen yang sepadan. Kecocokan terhadap data bukan pengganti pemeriksaan bahwa persamaan dan perhitungan diterapkan dengan benar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk verifikasi, hitung keluaran secara mandiri menggunakan substitusi langsung atau metode hitung kedua; periksa satuan dan kondisi penggunaan. Untuk validasi awal, pasangkan setiap prediksi ŷ_i dengan pengamatan y_i pada kondisi yang sama, hitung e_i = y_i − ŷ_i, dan tinjau pola selisih, bukan hanya satu angka ringkasan. Pastikan data pembanding tidak tertukar dengan data yang digunakan untuk menentukan parameter bila tujuan penilaiannya adalah kemampuan prediksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk x(t) = 2t², prediksi pada t = 3 s adalah 18 m; substitusi ulang ke rumus mengonfirmasi perhitungan, sehingga ini pemeriksaan verifikasi. Jika pengukuran pada t = 3 s adalah 17 m, galat bertanda e = 17 − 18 = −1 m dan galat mutlaknya 1 m; ini satu perbandingan empiris awal, bukan bukti validitas pada semua waktu. Latihan terarah: gunakan prediksi x(t) = 1,5t² dan data pengamatan 6,4 m pada t = 2 s; hitung prediksi, galat bertanda, dan galat mutlak. Lalu sebutkan satu pemeriksaan verifikasi yang berbeda dari perbandingan dengan data tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan hanya mengenalkan pemeriksaan awal dan tidak membahas rancangan eksperimen, estimasi ketidakpastian, pengujian hipotesis, atau validasi menyeluruh. Satu kecocokan dengan data tidak cukup untuk memastikan bahwa model tepat pada kondisi lain.</p>
+  <h4>Keterkaitan</h4><p>Verifikasi memastikan bahwa model matematis digunakan secara konsisten, sedangkan validasi empiris awal menilai kesesuaiannya terhadap sistem yang diwakili. Hasil kedua pemeriksaan dapat mengarahkan peninjauan asumsi, variabel, parameter, dan kriteria kesesuaian yang telah dibahas dalam bab ini. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut perhitungan yang benar sebagai bukti bahwa model sesuai dengan kenyataan, atau menyebut kecocokan satu data sebagai verifikasi matematis. Kesalahan lain adalah mengabaikan satuan, membandingkan data pada kondisi berbeda, atau menggunakan hasil awal untuk membuat klaim yang lebih luas daripada cakupan pengujiannya.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Klasifikasi menurut cabang matematika</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui model aljabar; Model perubahan; Model peluang; Model diskret. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan klasifikasi menurut cabang matematika sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengelompokkan model berdasarkan perangkat matematika yang dominan: aljabar, kalkulus, matematika diskret, probabilitas dan statistika, serta optimasi. Pengelompokan ini tidak menggantikan klasifikasi silang seperti diskret-kontinu atau deterministik-stokastik, dan tidak membahas siklus pemodelan secara terperinci.</p>
   <details>
-  <summary><h3>A. Model aljabar</h3></summary>
-
+  <summary><h3>A. Model aljabar dan persamaan fungsi eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas model yang menyatakan hubungan antarkuantitas melalui persamaan aljabar atau fungsi eksplisit. Fokusnya adalah menetapkan variabel, parameter, dan domain agar persamaan dapat ditafsirkan serta diuji terhadap data.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model aljabar secara tepat dalam rangkaian klasifikasi menurut cabang matematika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok model aljabar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model aljabar dalam klasifikasi menurut cabang matematika</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah model aljabar, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — model aljabar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi menurut cabang matematika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks model aljabar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada model aljabar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi menurut cabang matematika yang memuat model aljabar: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada model aljabar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada model aljabar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada model aljabar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam klasifikasi menurut cabang matematika. Ruang subbab berikutnya ("Model perubahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, model aljabar meletakkan bekal bagi seluruh rangkaian klasifikasi menurut cabang matematika. Ke depan, hasilnya diteruskan ke "Model perubahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada model aljabar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu membedakan variabel dari parameter, menyusun fungsi eksplisit dari asumsi sederhana, dan menghitung keluaran model untuk masukan tertentu. Peserta juga menilai apakah bentuk aljabar yang dipilih sesuai dengan satuan dan domain persoalan.</p>
+  <h4>Poin bahasan</h4><p>Bahas fungsi linear <em>y = a + bx</em>, fungsi kuadrat, fungsi berpangkat, serta persamaan implisit seperti <em>F(x,y)=0</em>. Jelaskan bahwa bentuk eksplisit <em>y=f(x)</em> memberikan satu keluaran untuk setiap masukan dalam domainnya, sedangkan hubungan implisit dapat memiliki lebih dari satu cabang solusi. Model aljabar dapat bersifat deterministik dan kontinu, tetapi sifat tersebut harus ditentukan dari struktur masalah, bukan dari nama cabang matematikanya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel adalah kuantitas yang nilainya berubah dalam persoalan; parameter adalah kuantitas yang dianggap tetap selama analisis. Dalam <em>y=a+bx</em>, <em>x</em> dan <em>y</em> adalah variabel, sedangkan <em>a</em> dan <em>b</em> adalah parameter. Domain <em>D</em> menyatakan nilai masukan yang diizinkan, dan satuan setiap suku harus konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk model linear, tentukan dua pasangan data atau asumsi yang relevan, lalu selesaikan <em>b=(y₂−y₁)/(x₂−x₁)</em> dan <em>a=y₁−bx₁</em>, dengan <em>x₁ ≠ x₂</em>. Substitusikan masukan untuk memperoleh prediksi, periksa domain dan satuan, lalu bandingkan prediksi dengan pengamatan jika tersedia. Untuk hubungan implisit, susun persamaan dari kendala dan cari solusi yang memenuhi konteks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Biaya layanan terdiri atas biaya tetap Rp12.000 dan biaya Rp3.500 per jam. Modelnya <em>C(h)=12.000+3.500h</em>; untuk <em>h=4</em>, diperoleh <em>C(4)=12.000+14.000=Rp26.000</em>. Latihan: sebuah alat mengonsumsi 18 kWh saat beroperasi 3 jam dan 30 kWh saat beroperasi 5 jam; dengan asumsi hubungan linear <em>E(h)=a+bh</em>, tentukan <em>a</em>, <em>b</em>, lalu prediksi konsumsi pada 7 jam serta jelaskan makna parameter.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan proporsionalitas dan kesamaan bentuk sebagai pokok tersendiri; materi tersebut termasuk Buku 03. Analisis dimensi secara sistematis termasuk Buku 04, sedangkan contoh dan penerapan model pertumbuhan populasi termasuk Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Model aljabar sering menjadi bentuk ringkas hubungan masukan-keluaran dan dapat menyediakan komponen bagi model optimasi atau statistika. Untuk konteks umum pemodelan matematis, pembaca dapat merujuk Meerschaert (2013) atau Giordano, Fox, Horton, dan Weir (2009/2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari meliputi menganggap parameter sebagai variabel bebas, menggunakan fungsi di luar domain yang masuk akal, dan menafsirkan kecocokan pada beberapa data sebagai bukti bahwa model selalu berlaku. Model aljabar juga tidak otomatis linear hanya karena ditulis dalam satu persamaan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Model perubahan</h3></summary>
-
+  <summary><h3>B. Model kalkulus dan persamaan diferensial biasa maupun parsial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan model yang menggunakan laju perubahan serta persamaan diferensial biasa (PDB) atau persamaan diferensial parsial (PDP). Penekanan diberikan pada hubungan antara variabel keadaan, perubahan terhadap waktu atau ruang, dan kondisi awal maupun batas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model perubahan secara tepat dalam rangkaian klasifikasi menurut cabang matematika. Pada akhir subbab, pembaca sanggup membedakan model perubahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi menurut cabang matematika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model perubahan dalam klasifikasi menurut cabang matematika</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model perubahan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (model perubahan) diurai lebih dulu, sebab kekeliruan pada klasifikasi menurut cabang matematika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model perubahan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model perubahan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi menurut cabang matematika diambil kasus yang memuat model perubahan, lalu model perubahan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model perubahan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model perubahan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi menurut cabang matematika. Ruang subbab sebelumnya ("Model aljabar") dan subbab berikutnya ("Model peluang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model aljabar" sebagai bekal masuk; tanpa bekal itu, model perubahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model peluang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan klasifikasi menurut cabang matematika dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu mengenali kapan perubahan lokal lebih tepat dimodelkan dengan turunan daripada persamaan aljabar langsung. Peserta dapat membaca struktur PDB dan PDP sederhana, serta membedakan solusi analitik dari pendekatan numerik tanpa menganggap bahwa setiap model diferensial memiliki solusi tertutup.</p>
+  <h4>Poin bahasan</h4><p>Bahas turunan sebagai laju perubahan, PDB yang melibatkan turunan terhadap satu variabel bebas, dan PDP yang melibatkan turunan parsial terhadap lebih dari satu variabel bebas. Uraikan peran kondisi awal untuk evolusi waktu dan kondisi batas untuk distribusi ruang. Klasifikasikan bentuk model secara terpisah dari metode penyelesaiannya: persamaan diferensial dapat linear atau taklinear, deterministik atau stokastik, serta memiliki variabel keadaan kontinu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi <em>dx/dt</em> menyatakan laju perubahan <em>x</em> terhadap waktu <em>t</em>. Contoh PDB adalah <em>dx/dt=f(t,x)</em>; contoh PDP adalah <em>∂u/∂t=κ∂²u/∂x²</em>, dengan <em>u(x,t)</em> bergantung pada posisi dan waktu serta <em>κ</em> sebagai parameter. Solusi harus disertai kondisi awal dan, bila domain ruang terbatas, kondisi batas yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk PDB linear <em>dx/dt=kx</em> dengan kondisi awal <em>x(0)=x₀</em>, solusi analitiknya <em>x(t)=x₀e<sup>kt</sup></em>. Prosedur dasar: tetapkan variabel keadaan dan variabel bebas, nyatakan hukum perubahan dalam bentuk turunan, tentukan parameter serta kondisi awal atau batas, kemudian selesaikan secara analitik bila memungkinkan atau pilih diskretisasi numerik yang sesuai. Periksa kembali perilaku solusi terhadap kondisi yang ditetapkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Suhu selisih sebuah benda dari suhu ruang dimodelkan oleh <em>dθ/dt=−0,2θ</em> dengan <em>θ(0)=10</em> °C. Maka <em>θ(t)=10e<sup>−0,2t</sup></em>; pada <em>t=5</em> menit, <em>θ(5)=10e<sup>−1</sup>≈3,68</em> °C. Latihan: untuk <em>dy/dt=−0,1y</em> dan <em>y(0)=24</em>, tentukan solusi analitik dan nilai <em>y(10)</em>; jelaskan satuan konstanta laju jika <em>t</em> diukur dalam jam.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas model pertumbuhan populasi sebagai aplikasi khusus; materi tersebut termasuk Buku 09. Analisis dimensi terperinci termasuk Buku 04, dan pemaparan siklus empat fase pemodelan termasuk Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Persamaan diferensial berguna ketika mekanisme persoalan dinyatakan sebagai laju perubahan, sedangkan simulasi numerik membantu saat solusi analitik sulit diperoleh. Pengantar pemodelan dan simulasi dapat dibandingkan dengan Velten (2009) serta Bender (1978/1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum mencakup menghilangkan kondisi awal, mencampuradukkan PDB dan PDP, serta mengabaikan makna satuan pada turunan. Hasil numerik juga tidak boleh dianggap tepat tanpa pemeriksaan ukuran langkah, kestabilan, dan kesesuaian kondisi batas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Model peluang</h3></summary>
-
+  <summary><h3>C. Model matematika diskret, graf, dan kombinatorika</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas model yang unsur atau keadaannya berupa bilangan bulat, himpunan berhingga, urutan, atau hubungan dalam graf. Fokusnya adalah menyatakan struktur diskret dan menghitung kemungkinan atau jalur tanpa mengubah persoalan menjadi kontinu secara tidak perlu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model peluang secara tepat dalam rangkaian klasifikasi menurut cabang matematika. Pada akhir subbab, pembaca sanggup membedakan model peluang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi menurut cabang matematika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model peluang dalam klasifikasi menurut cabang matematika</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah model peluang, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — model peluang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi menurut cabang matematika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks model peluang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada model peluang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi menurut cabang matematika yang memuat model peluang: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada model peluang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada model peluang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada model peluang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi menurut cabang matematika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Model perubahan") dan subbab berikutnya ("Model diskret") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model perubahan" sebagai bekal masuk; tanpa bekal itu, model peluang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model diskret", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu mengenali variabel diskret, merepresentasikan jaringan dengan graf, serta menggunakan aturan pencacahan sederhana untuk menghitung kemungkinan. Peserta dapat menjelaskan mengapa hasil berupa bilangan bulat atau pilihan terbatas sesuai dengan konteks aplikasi.</p>
+  <h4>Poin bahasan</h4><p>Bahas himpunan simpul dan sisi, graf berarah maupun tak berarah, derajat simpul, lintasan, serta matriks ketetanggaan. Perkenalkan prinsip penjumlahan dan perkalian dalam pencacahan. Tegaskan bahwa model diskret dapat deterministik atau stokastik; sifat diskret merujuk pada bentuk keadaan atau pilihan, bukan pada kepastian hasilnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf ditulis <em>G=(V,E)</em>, dengan <em>V</em> himpunan simpul dan <em>E</em> himpunan sisi. Matriks ketetanggaan <em>A</em> memiliki <em>A<sub>ij</sub>=1</em> bila terdapat sisi dari simpul <em>i</em> ke simpul <em>j</em>, dan 0 bila tidak. Untuk memilih satu unsur dari tiap kelompok berukuran <em>m</em> dan <em>n</em>, prinsip perkalian menghasilkan <em>mn</em> pilihan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk jaringan sederhana, tetapkan simpul dan sisi sesuai hubungan nyata, lalu bentuk daftar atau matriks ketetanggaan. Untuk menghitung lintasan sepanjang dua sisi, elemen <em>(A²)<sub>ij</sub></em> menyatakan jumlah lintasan dua langkah dari simpul <em>i</em> ke simpul <em>j</em> pada graf tak berbobot. Dalam pencacahan, tentukan apakah urutan penting dan apakah pengulangan diperbolehkan sebelum memilih aturan atau rumus kombinatorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Empat halte memiliki sisi langsung 1–2, 1–3, 2–3, dan 3–4. Dari halte 1 ke halte 4 terdapat dua lintasan sederhana: 1–3–4 dan 1–2–3–4; jumlahnya 2. Latihan: untuk graf dengan sisi 1–2, 1–3, 2–3, 2–4, dan 3–4, tuliskan matriks ketetanggaan dalam urutan simpul 1, 2, 3, 4, lalu hitung jumlah lintasan dua sisi dari simpul 1 ke simpul 4.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan struktur dan pencacahan dasar, bukan algoritma jaringan tingkat lanjut atau pembuktian kombinatorial mendalam. Pemilihan rute dengan biaya minimum sebagai persoalan optimasi dibahas pada subbab E.</p>
+  <h4>Keterkaitan</h4><p>Matematika diskret menjadi dasar representasi jaringan, penjadwalan, dan sistem dengan pilihan terbatas. Graf dapat dihubungkan dengan optimasi, sedangkan peluang pada jaringan atau urutan acak dapat memerlukan perangkat subbab D. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Hindari menganggap sisi berarah dan tak berarah sama, menghitung lintasan yang mengulang simpul ketika yang diminta lintasan sederhana, atau menggunakan perkalian pencacahan tanpa memeriksa ketergantungan pilihan. Penomoran simpul dan urutan matriks juga harus dinyatakan dengan jelas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Model diskret</h3></summary>
-
+  <summary><h3>D. Model probabilitas, statistika, dan proses stokastik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan model untuk ketidakpastian, variasi pengamatan, dan evolusi acak. Peserta membedakan probabilitas sebagai representasi ketidakpastian, statistika sebagai perangkat untuk mempelajari data, dan proses stokastik sebagai keluarga variabel acak yang berubah menurut indeks waktu atau keadaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model diskret secara tepat dalam rangkaian klasifikasi menurut cabang matematika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model diskret — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model diskret dalam klasifikasi menurut cabang matematika</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model diskret dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — model diskret — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi menurut cabang matematika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model diskret bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model diskret dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi menurut cabang matematika diambil kasus yang memuat model diskret, lalu model diskret dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model diskret dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model diskret harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi menurut cabang matematika. Ruang subbab sebelumnya ("Model peluang") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model peluang" sebagai bekal masuk; tanpa bekal itu, model diskret kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan klasifikasi menurut cabang matematika dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada model diskret, kekeliruan khas pembaca adalah tertukar antara model diskret dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu membangun model peluang sederhana, menghitung nilai harapan dan varians, serta membaca parameter hasil estimasi dasar. Peserta juga mengenali bahwa prediksi stokastik umumnya dinyatakan sebagai distribusi atau ukuran ringkasan, bukan satu nilai pasti.</p>
+  <h4>Poin bahasan</h4><p>Bahas ruang sampel, kejadian, variabel acak diskret dan kontinu, distribusi peluang, nilai harapan, varians, serta estimasi parameter dari data. Perkenalkan proses stokastik sebagai urutan variabel acak, misalnya rantai Markov dengan peluang transisi yang ditentukan. Bedakan model deterministik yang memberikan keluaran tunggal dari model stokastik yang mengakomodasi variasi acak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk variabel acak diskret <em>X</em>, peluang <em>P(X=x)</em> memenuhi jumlah seluruh peluang sama dengan 1. Nilai harapan adalah <em>E[X]=ΣxP(X=x)</em>, sedangkan varians adalah <em>Var(X)=E[(X−E[X])²]</em>. Dalam proses Markov, <em>P<sub>ij</sub>=P(X<sub>t+1</sub>=j | X<sub>t</sub>=i)</em> menyatakan peluang transisi dari keadaan <em>i</em> ke keadaan <em>j</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kejadian atau variabel acak, tetapkan distribusi dengan parameter yang bermakna, lalu pastikan peluangnya ternormalisasi. Hitung ringkasan seperti nilai harapan dan varians untuk merangkum keluaran. Jika parameter ditaksir dari data, nyatakan metode dan asumsi pengamatan; untuk simulasi, ulangi pengambilan sampel agar variasi hasil dapat diperkirakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah komponen memiliki peluang 0,9 untuk berfungsi pada satu uji, dan jumlah komponen berfungsi dari dua komponen independen dinyatakan <em>X</em>. Maka <em>X∼Binomial(2,0,9)</em>, <em>E[X]=2(0,9)=1,8</em>, dan <em>Var(X)=2(0,9)(0,1)=0,18</em>. Latihan: untuk lima komponen independen dengan peluang berfungsi 0,8 per komponen, tuliskan distribusi jumlah komponen berfungsi, lalu hitung peluang tepat empat berfungsi menggunakan <em>P(X=4)=C(5,4)(0,8)⁴(0,2)</em>.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teori inferensi statistik tingkat lanjut, proses stokastik kontinu, atau analisis risiko menyeluruh. Contoh digunakan untuk memperjelas klasifikasi dan perhitungan dasar, bukan untuk menetapkan kebijakan keandalan pada sistem nyata.</p>
+  <h4>Keterkaitan</h4><p>Probabilitas dan statistika dapat digunakan untuk mengestimasi parameter model aljabar maupun diferensial dari data, sementara simulasi membantu menilai perilaku saat ketidakpastian sulit dihitung langsung. Meerschaert (2013) dan Giordano, Fox, Horton, dan Weir (2009/2014) menyediakan konteks umum pemodelan yang dapat mendukung pembahasan ini.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyamakan frekuensi sampel dengan peluang pasti, mengabaikan asumsi independensi, dan melaporkan nilai harapan seolah-olah hasil aktual harus sama dengannya. Pastikan seluruh peluang tidak negatif dan berjumlah satu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>E. Model optimasi linear, taklinear, dan pemrograman bulat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas model yang memilih keputusan terbaik berdasarkan fungsi tujuan dan kendala. Fokusnya adalah perumusan variabel keputusan, fungsi tujuan, serta batasan, lalu membedakan optimasi linear, taklinear, dan pemrograman bulat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian klasifikasi menurut cabang matematika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa alasan penggolongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam klasifikasi menurut cabang matematika</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa alasan penggolongan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa alasan penggolongan) diurai lebih dulu, sebab kekeliruan pada klasifikasi menurut cabang matematika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa alasan penggolongan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa alasan penggolongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa alasan penggolongan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa alasan penggolongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa alasan penggolongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa alasan penggolongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi menurut cabang matematika. Ruang subbab sebelumnya ("Model diskret") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model diskret" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi menurut cabang matematika untuk dipakai pada bab berikutnya, "Klasifikasi menurut tujuan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa alasan penggolongan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa alasan penggolongan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam klasifikasi menurut cabang matematika. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menerjemahkan kebutuhan alokasi sumber daya menjadi fungsi tujuan dan kendala matematika, mengidentifikasi jenis model optimasi, serta memeriksa apakah solusi memenuhi seluruh batasan. Peserta memahami bahwa pilihan metode bergantung pada struktur model dan ukuran persoalan.</p>
+  <h4>Poin bahasan</h4><p>Bahas variabel keputusan, fungsi tujuan minimisasi atau maksimisasi, kendala persamaan dan pertidaksamaan, serta daerah layak. Dalam program linear, fungsi tujuan dan kendala bersifat linear. Model taklinear memiliki sedikitnya satu komponen nonlinier, sedangkan pemrograman bulat mewajibkan sebagian atau seluruh variabel bernilai bulat; kategori-kategori ini dapat beririsan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk program linear umum adalah mengoptimalkan <em>cᵀx</em> dengan kendala <em>Ax≤b</em> dan <em>x≥0</em>. Vektor <em>x</em> memuat keputusan, <em>c</em> koefisien fungsi tujuan, dan <em>A</em> serta <em>b</em> menyatakan batasan. Jika <em>xᵢ∈ℤ</em> untuk variabel tertentu, model memiliki kendala bilangan bulat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan keputusan yang dapat dikendalikan, susun fungsi tujuan dari ukuran kinerja, lalu terjemahkan setiap keterbatasan menjadi kendala dengan satuan dan arah pertidaksamaan yang tepat. Tentukan syarat nonnegativitas atau keutuhan variabel. Untuk dua variabel, daerah layak dapat digambar dan titik sudut diperiksa; untuk persoalan lebih besar, gunakan metode numerik atau perangkat optimasi yang sesuai dan verifikasi kelayakan solusinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah bengkel membuat produk A dan B dengan laba masing-masing Rp30.000 dan Rp50.000. Produk A memerlukan 2 jam mesin, B memerlukan 4 jam, dan tersedia 40 jam; bahan membatasi jumlah unit hingga <em>x+y≤15</em>. Modelnya memaksimalkan <em>30x+50y</em> dalam ribuan rupiah, dengan <em>2x+4y≤40</em>, <em>x+y≤15</em>, serta <em>x,y≥0</em>. Titik <em>(10,0)</em> memberi laba 300, sedangkan <em>(0,10)</em> memberi 500; titik potong kendala adalah <em>(10,5)</em> dengan laba 550, sehingga titik tersebut lebih baik di antara ketiga kandidat itu. Latihan: tambahkan syarat <em>x,y∈ℤ</em>, periksa titik sudut layak yang bulat, dan tentukan keputusan dengan laba terbesar.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan perumusan dan pemeriksaan solusi, bukan teori dualitas, bukti optimalitas umum, atau rincian algoritma optimasi skala besar. Heuristik dapat menghasilkan solusi praktis, tetapi tidak selalu menjamin optimum global.</p>
+  <h4>Keterkaitan</h4><p>Optimasi memanfaatkan model aljabar atau diskret untuk menyatakan pilihan dan sumber daya, sedangkan data statistika dapat digunakan untuk memperkirakan koefisien atau kebutuhan. Toolbox pemecahan mencakup metode analitik, numerik, simulasi, dan heuristik; pemilihannya harus mempertimbangkan struktur serta kebutuhan ketelitian. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi membalik arah kendala, menghilangkan syarat nonnegativitas atau keutuhan, dan membandingkan solusi tanpa memeriksa kelayakannya. Jangan menyebut solusi terbaik di antara beberapa kandidat sebagai optimum global kecuali pencarian atau argumen optimalitasnya memadai.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Klasifikasi menurut tujuan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui model deskriptif; Model prediktif; Model preskriptif; Membandingkan ketiganya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan klasifikasi menurut tujuan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengelompokkan model berdasarkan tujuan penggunaannya: merangkum data, membuat prediksi, menjelaskan mekanisme, atau mendukung keputusan. Pembahasan berfokus pada perbedaan fungsi tersebut dan cara menjaga agar tujuan model selaras dengan bentuk serta metode penyelesaiannya; rincian siklus pemodelan dan topik khusus yang menjadi cakupan buku lain tidak dibahas.</p>
   <details>
-  <summary><h3>A. Model deskriptif</h3></summary>
-
+  <summary><h3>A. Model deskriptif untuk merangkum pola dan struktur data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas model yang menyederhanakan pengamatan menjadi ringkasan pola, kelompok, atau hubungan yang dapat ditafsirkan. Model deskriptif tidak dengan sendirinya menyatakan bahwa pola tersebut menjelaskan sebab-akibat atau berlaku untuk masa depan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model deskriptif secara tepat dalam rangkaian klasifikasi menurut tujuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model deskriptif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model deskriptif dalam klasifikasi menurut tujuan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah model deskriptif, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (model deskriptif) diurai lebih dulu, sebab kekeliruan pada klasifikasi menurut tujuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks model deskriptif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada model deskriptif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi menurut tujuan yang memuat model deskriptif: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada model deskriptif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada model deskriptif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada model deskriptif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam klasifikasi menurut tujuan. Ruang subbab berikutnya ("Model prediktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, model deskriptif meletakkan bekal bagi seluruh rangkaian klasifikasi menurut tujuan. Ke depan, hasilnya diteruskan ke "Model prediktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun representasi ringkas dari data agar ciri utama sistem mudah dibandingkan dan dikomunikasikan. Tujuan operasionalnya dapat berupa menghitung ukuran pemusatan dan penyebaran, mengelompokkan objek, atau menggambarkan hubungan antara dua variabel dalam rentang pengamatan yang tersedia.</p>
+  <h4>Poin bahasan</h4><p>Bedakan ringkasan numerik, visualisasi pola, dan pengelompokan data. Periksa satuan, rentang pengamatan, pencilan, serta kemungkinan bahwa pola agregat menutupi variasi antarkelompok. Hasil deskriptif menjawab “apa yang tampak pada data yang diamati”, bukan otomatis “mengapa hal itu terjadi” atau “apa yang akan terjadi berikutnya”.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pengamatan x₁, x₂, …, xₙ, rata-rata sampel didefinisikan sebagai x̄ = (1/n)∑ᵢ₌₁ⁿxᵢ, sedangkan rentang adalah max(xᵢ) − min(xᵢ). Pada ringkasan dua variabel, pasangan (xᵢ, yᵢ) dapat ditampilkan melalui diagram pencar; pola visualnya merupakan deskripsi, bukan bukti hubungan kausal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan unit pengamatan dan variabel yang akan diringkas; periksa kelengkapan serta satuan; hitung ukuran yang sesuai; lalu sajikan hasil beserta konteks dan batas datanya. Untuk data numerik, simpangan baku sampel dapat dihitung dengan s = √[∑ᵢ₌₁ⁿ(xᵢ − x̄)²/(n − 1)]. Pilih ukuran yang tahan terhadap pencilan bila distribusi sangat menceng, dan jangan menafsirkan korelasi sebagai sebab-akibat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: waktu tunggu lima pelanggan adalah 4, 5, 5, 6, dan 10 menit. Rata-ratanya 6 menit, mediannya 5 menit, dan rentangnya 6 menit; perbedaan rata-rata dan median menunjukkan bahwa nilai 10 menit menarik rata-rata ke atas. Latihan terarah: untuk data konsumsi energi harian 8, 9, 9, 10, dan 14 kWh, hitung rata-rata, median, dan rentang, lalu tulis satu kalimat yang menjelaskan ukuran mana yang lebih mewakili hari tipikal.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan inferensi kausal, peramalan, atau pengujian hipotesis secara terperinci. Ringkasan data tidak boleh ditafsirkan sebagai hukum mekanistik maupun jaminan bahwa pola yang sama akan bertahan di luar data yang diamati.</p>
+  <h4>Keterkaitan</h4><p>Deskripsi sering menjadi langkah awal untuk mengenali struktur data sebelum memilih model prediktif atau eksplanatif. Pembedaan tujuan dan penekanan pada formulasi model sejalan dengan pengantar pemodelan dalam Giordano, Fox, Horton, dan Weir (2009/2014) serta Meerschaert (2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari meliputi melaporkan rata-rata tanpa ukuran variasi, mengabaikan satuan, menyimpulkan sebab dari korelasi, serta menggeneralisasi ringkasan sampel ke populasi yang tidak terwakili. Grafik dengan sumbu yang dipotong atau skala tidak jelas juga dapat membuat pola tampak lebih kuat daripada yang didukung data.</p>
   </details>
-
   <details>
-  <summary><h3>B. Model prediktif</h3></summary>
-
+  <summary><h3>B. Model prediktif untuk proyeksi perilaku sistem ke depan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas penggunaan model untuk memperkirakan keluaran yang belum diamati berdasarkan masukan dan pola yang tersedia. Fokusnya adalah ketepatan prediksi pada kondisi sasaran, bukan penjelasan mekanisme penyebab.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model prediktif secara tepat dalam rangkaian klasifikasi menurut tujuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai model prediktif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model prediktif dalam klasifikasi menurut tujuan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: model prediktif dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (model prediktif) diurai lebih dulu, sebab kekeliruan pada klasifikasi menurut tujuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada model prediktif bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal model prediktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi menurut tujuan diambil kasus yang memuat model prediktif, lalu model prediktif dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data model prediktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga model prediktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi menurut tujuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Model deskriptif") dan subbab berikutnya ("Model preskriptif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model deskriptif" sebagai bekal masuk; tanpa bekal itu, model prediktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Model preskriptif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan klasifikasi menurut tujuan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghasilkan perkiraan nilai atau kategori untuk waktu, objek, atau kondisi yang belum diamati. Secara operasional, tujuan prediksi harus menyebutkan keluaran yang diperkirakan, masukan yang tersedia saat prediksi dibuat, serta jangka waktu atau populasi sasaran.</p>
+  <h4>Poin bahasan</h4><p>Pisahkan data untuk membangun model dari data untuk menguji kinerjanya; bandingkan hasil prediksi dengan nilai aktual menggunakan ukuran galat yang sesuai; dan periksa apakah kondisi penggunaan menyerupai kondisi data pelatihan. Prediksi dapat berupa titik tunggal atau rentang ketidakpastian. Model prediktif dapat deterministik dalam bentuk perhitungannya, tetapi ketidakpastian keluaran tetap perlu dinilai berdasarkan variasi data dan galat model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model prediktif ditulis sebagai ŷ = f(x), dengan x menyatakan masukan dan ŷ perkiraan keluaran. Untuk pengamatan uji yᵢ dan prediksi ŷᵢ, galat absolut rata-rata adalah MAE = (1/n)∑ᵢ₌₁ⁿ|yᵢ − ŷᵢ|; nilai MAE lebih kecil berarti galat absolut rata-rata pada data uji lebih kecil, tetapi tidak menjamin kinerja pada semua kondisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan sasaran dan waktu prediksi; susun masukan yang memang tersedia pada saat prediksi; bangun fungsi f pada data latihan; evaluasi pada data yang tidak digunakan untuk penyesuaian; lalu laporkan ukuran galat dan domain berlakunya. Untuk proyeksi linear sederhana, ŷ(t) = a + bt. Gunakan model hanya dalam rentang yang didukung bukti atau nyatakan secara eksplisit bahwa penggunaan di luar rentang merupakan ekstrapolasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: jumlah pesanan mingguan pada empat minggu adalah 20, 22, 24, dan 26. Garis dengan kenaikan 2 pesanan per minggu memberikan proyeksi minggu kelima sebesar 28 pesanan. Jika nilai aktual minggu kelima ternyata 30, galat absolut proyeksi itu adalah |30 − 28| = 2 pesanan. Latihan terarah: gunakan data 12, 15, 18, dan 21 unit pada empat periode berjarak sama untuk membentuk proyeksi linear periode kelima; kemudian hitung galat absolut jika nilai aktualnya 20 unit.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak merinci teknik deret waktu, validasi silang, atau pemilihan algoritma prediksi. Proyeksi bukan kepastian, dan ekstrapolasi dapat menyesatkan ketika proses atau kondisi sistem berubah.</p>
+  <h4>Keterkaitan</h4><p>Ringkasan deskriptif membantu memeriksa data yang akan digunakan, sedangkan model mekanistik dapat memberi dasar untuk struktur prediksi. Meerschaert (2013) dan Giordano, Fox, Horton, dan Weir (2009/2014) membahas pemodelan sebagai penghubung antara asumsi, representasi matematis, dan persoalan terapan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menguji model pada data yang sama dengan data pembangunannya lalu menganggap hasilnya sebagai ukuran kinerja masa depan. Kesalahan lain ialah memasukkan informasi yang belum tersedia pada waktu prediksi, menyajikan satu angka tanpa konteks ketidakpastian, dan menggunakan tren lokal untuk proyeksi jauh tanpa pemeriksaan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Model preskriptif</h3></summary>
-
+  <summary><h3>C. Model eksplanatif dan mekanistik berbasis hukum dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menempatkan model sebagai representasi matematis tentang bagaimana komponen sistem berinteraksi menurut asumsi atau hukum dasar yang relevan. Kecocokan terhadap data saja tidak cukup untuk membuktikan bahwa mekanisme yang diusulkan benar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model preskriptif secara tepat dalam rangkaian klasifikasi menurut tujuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model preskriptif dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model preskriptif dalam klasifikasi menurut tujuan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model preskriptif sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — model preskriptif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi menurut tujuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model preskriptif diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model preskriptif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model preskriptif dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada model preskriptif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model preskriptif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model preskriptif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam klasifikasi menurut tujuan. Ruang subbab sebelumnya ("Model prediktif") dan subbab berikutnya ("Membandingkan ketiganya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model prediktif" sebagai bekal masuk; tanpa bekal itu, model preskriptif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan ketiganya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model preskriptif sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan hubungan antarvariabel melalui struktur yang memiliki makna terhadap proses sistem. Tujuan operasionalnya adalah merumuskan asumsi, besaran, dan hubungan matematis yang dapat diperiksa konsistensinya serta dibandingkan dengan pengamatan.</p>
+  <h4>Poin bahasan</h4><p>Bedakan model mekanistik yang menyatakan proses atau hukum dasar dari model empiris yang terutama merangkum hubungan teramati. Jelaskan variabel keadaan, parameter, kondisi awal, serta asumsi yang menyederhanakan sistem. Persamaan dapat bersifat statik atau dinamik, linear atau nonlinier, dan deterministik atau stokastik; kategori-kategori tersebut menjelaskan sifat matematis model, bukan tujuan penggunaannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model mekanistik menghubungkan besaran sistem melalui persamaan yang diturunkan dari asumsi proses. Sebagai contoh, hukum pendinginan sederhana dapat ditulis dT/dt = −k(T − Tₐ), dengan T suhu benda, Tₐ suhu lingkungan, dan k &gt; 0 konstanta laju. Persamaan diferensial ini adalah model dinamik deterministik dan linear terhadap selisih suhu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan proses yang dimodelkan; tentukan variabel dan parameter; tulis hubungan berdasarkan hukum atau neraca yang relevan; tetapkan kondisi awal atau batas; kemudian bandingkan konsekuensi model dengan pengamatan. Untuk suhu awal T(0) = T₀ pada suhu lingkungan konstan, solusi model tersebut adalah T(t) = Tₐ + (T₀ − Tₐ)e^(−kt). Periksa bahwa saat t = 0 solusi kembali menghasilkan T₀ dan bahwa selisih suhu mengecil untuk k &gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: suatu benda bersuhu awal 80 °C berada di lingkungan 20 °C, dengan k = 0,2 menit⁻¹. Setelah 5 menit, T(5) = 20 + 60e⁻¹ ≈ 42,1 °C. Latihan terarah: untuk T₀ = 90 °C, Tₐ = 30 °C, dan k = 0,1 menit⁻¹, hitung T(10) menggunakan solusi yang diberikan, lalu nyatakan apakah hasilnya berada di antara suhu awal dan suhu lingkungan.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini hanya mengenalkan bentuk penjelasan mekanistik dan pemeriksaan konsekuensi model. Pembahasan mendalam tentang penurunan hukum khusus, identifikasi parameter, analisis dimensi, dan model pertumbuhan populasi berada di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4><p>Model mekanistik dapat menghasilkan prediksi dan membantu menjelaskan mengapa perubahan masukan mengubah keluaran. Untuk pengantar konstruksi serta penafsiran model matematika, pembaca dapat merujuk Bender (1978/1991), Giordano, Fox, Horton, dan Weir (2009/2014), atau Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut model mekanistik hanya karena persamaannya tampak rumit atau cocok dengan data. Asumsi yang tidak dinyatakan, kondisi awal yang tidak sesuai, dan parameter tanpa makna operasional dapat membuat penjelasan tidak dapat diuji; kecocokan data juga tidak meniadakan kemungkinan adanya mekanisme alternatif.</p>
   </details>
-
   <details>
-  <summary><h3>D. Membandingkan ketiganya</h3></summary>
-
+  <summary><h3>D. Model preskriptif dan optimasi untuk pengambilan keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas model yang membandingkan pilihan tindakan untuk membantu mencapai sasaran dengan batasan yang dinyatakan. Hasil optimasi merupakan rekomendasi bersyarat pada fungsi tujuan, data, dan kendala yang dipilih, bukan keputusan otomatis yang bebas pertimbangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan ketiganya secara tepat dalam rangkaian klasifikasi menurut tujuan. Pada akhir subbab, pembaca sanggup membedakan membandingkan ketiganya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi menurut tujuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan ketiganya dalam klasifikasi menurut tujuan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan ketiganya sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (membandingkan ketiganya) diurai lebih dulu, sebab kekeliruan pada klasifikasi menurut tujuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan ketiganya diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan ketiganya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan ketiganya dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada membandingkan ketiganya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan ketiganya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan ketiganya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi menurut tujuan. Ruang subbab sebelumnya ("Model preskriptif") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model preskriptif" sebagai bekal masuk; tanpa bekal itu, membandingkan ketiganya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan ketiganya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan ketiganya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam klasifikasi menurut tujuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan keputusan yang paling baik menurut ukuran kinerja tertentu, misalnya meminimalkan biaya atau memaksimalkan hasil, sambil memenuhi batas sumber daya dan aturan operasional. Rumusan harus menyatakan siapa pengambil keputusan, variabel apa yang dapat dikendalikan, dan apa arti “terbaik”.</p>
+  <h4>Poin bahasan</h4><p>Kenali variabel keputusan, fungsi tujuan, kendala, dan satuan setiap besaran. Model optimasi dapat berupa kontinu, diskret, linear, atau nonlinier; pemilihan bentuk ditentukan oleh struktur persoalan. Periksa kelayakan solusi dan sensitivitas rekomendasi terhadap perubahan biaya, kapasitas, atau sasaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah optimasi ditulis sebagai memaksimalkan atau meminimalkan f(x) dengan kendala gⱼ(x) ≤ bⱼ. Variabel x menyatakan keputusan, f(x) mengukur kinerja, dan setiap kendala membatasi himpunan keputusan yang dapat diterapkan. Solusi layak memenuhi seluruh kendala; solusi optimal adalah solusi layak dengan nilai tujuan terbaik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan variabel keputusan dan satuannya; tuliskan fungsi tujuan; rumuskan kendala kapasitas atau kebutuhan; tentukan domain variabel; lalu cari dan periksa solusi. Untuk model linear, gunakan bentuk f(x) = cᵀx dengan kendala linear. Jika keputusan harus berupa bilangan bulat, nyatakan syarat tersebut secara eksplisit karena pembulatan solusi kontinu dapat melanggar kendala atau mengubah nilai terbaik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah bengkel membuat produk A dan B. Laba per unit masing-masing Rp30.000 dan Rp50.000. Produk A memakai 2 jam mesin dan B memakai 4 jam; tersedia 40 jam, dengan batas produksi x ≤ 12 dan y ≤ 8. Untuk keputusan x = 12 dan y = 4, pemakaian mesin adalah 2(12) + 4(4) = 40 jam dan laba Rp30.000(12) + Rp50.000(4) = Rp560.000. Latihan terarah: rumuskan fungsi tujuan dan semua kendala untuk persoalan tersebut, lalu bandingkan laba titik (x, y) = (12, 4) dengan (8, 6) dan tentukan mana yang lebih besar tanpa mengabaikan kapasitas mesin.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini mengenalkan formulasi keputusan dan pemeriksaan kelayakan, bukan membahas algoritma optimasi secara lengkap. Analisis risiko, banyak tujuan yang saling bertentangan, dan penerapan kebijakan di lapangan memerlukan pertimbangan tambahan di luar hasil matematis dasar.</p>
+  <h4>Keterkaitan</h4><p>Model preskriptif dapat menggunakan model prediktif untuk memperkirakan dampak pilihan atau model mekanistik untuk menggambarkan batas fisik sistem. Velten (2009) membahas hubungan pemodelan dan simulasi, sedangkan kerangka pemodelan dalam Bender (1978/1991) membantu menempatkan formulasi matematis dalam konteks persoalan terapan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi memilih fungsi tujuan yang tidak mewakili kebutuhan, melupakan kendala penting, mencampur satuan, serta melaporkan solusi tanpa memeriksa kelayakannya. Rekomendasi juga dapat menyesatkan bila asumsi dan dampak terhadap pihak yang terdampak tidak diungkapkan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Pemilihan tujuan utama agar desain model tetap terfokus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberikan cara operasional untuk menetapkan tujuan utama model dan membedakannya dari tujuan tambahan. Penetapan tujuan membantu memilih keluaran, asumsi, bentuk model, serta ukuran keberhasilan tanpa mencampur tugas deskripsi, prediksi, penjelasan, dan rekomendasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian klasifikasi menurut tujuan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi menurut tujuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam klasifikasi menurut tujuan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi menurut tujuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi menurut tujuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan ketiganya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan ketiganya" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi menurut tujuan untuk dipakai pada bab berikutnya, "Model deterministik dan stokastik". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membuat pernyataan tujuan yang dapat diuji dan menjadi acuan desain model. Pada akhir subbab, pembaca diharapkan mampu mengubah kebutuhan umum menjadi sasaran yang menyebutkan objek, keluaran, pengguna hasil, kondisi penggunaan, dan kriteria keberhasilan.</p>
+  <h4>Poin bahasan</h4><p>Mulailah dengan pertanyaan keputusan atau pengetahuan yang hendak diperoleh. Pilih satu tujuan utama: deskriptif untuk merangkum data, prediktif untuk memperkirakan keluaran belum teramati, eksplanatif untuk menerangkan mekanisme, atau preskriptif untuk memilih tindakan. Tujuan sekunder boleh dicatat, tetapi ukuran keberhasilan masing-masing harus dibedakan. Selanjutnya tentukan apakah model perlu diskret atau kontinu, deterministik atau stokastik, statik atau dinamik, serta linear atau nonlinier sesuai struktur persoalan—bukan semata-mata karena metode tertentu mudah digunakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tujuan utama adalah fungsi yang menjadi prioritas desain dan evaluasi model. Nyatakan secara ringkas sebagai “memperkirakan Y dari X untuk konteks C dengan galat paling tinggi ε” atau “memilih keputusan x yang memaksimalkan f(x) dengan kendala g(x) ≤ b”. Notasi ε menyatakan toleransi galat yang ditetapkan untuk penggunaan tertentu, bukan nilai universal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: tulis pertanyaan; identifikasi keluaran dan pengguna; pilih satu tujuan utama; tetapkan kriteria keberhasilan; sebutkan batas data dan konteks; kemudian cocokkan struktur model dan alat penyelesaian. Sebagai contoh, sasaran prediksi dapat dinyatakan dengan MAE ≤ ε pada data uji yang mewakili konteks penggunaan, sedangkan sasaran keputusan dapat dinyatakan dengan memaksimalkan f(x) di bawah kendala kapasitas. Jika dua tujuan bertentangan, nyatakan prioritas atau rumuskan ukuran gabungan secara terbuka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah layanan ingin memperkirakan waktu antre dari jumlah pelanggan masuk per jam. Jika prediksi yang diuji menghasilkan galat absolut 3, 2, 4, dan 1 menit, MAE = (3 + 2 + 4 + 1)/4 = 2,5 menit. Pernyataan tujuan yang terfokus ialah “memperkirakan waktu antre per jam dari jumlah pelanggan masuk untuk penjadwalan petugas, dengan MAE tidak lebih dari 3 menit pada jam operasi yang diuji”; pernyataan ini menetapkan tugas prediktif, keluaran, penggunaan, dan kriteria. Latihan terarah: sebuah klinik ingin mengurangi biaya penjadwalan sekaligus memahami penyebab keterlambatan. Tulis satu tujuan utama yang dapat diukur, pilih salah satu dari empat kategori tujuan, dan rumuskan satu kriteria keberhasilan numerik yang sesuai tanpa menggabungkan kedua tujuan menjadi ukuran yang tidak jelas.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membantu merumuskan dan memprioritaskan tujuan, tetapi tidak menetapkan satu metode yang selalu terbaik untuk semua persoalan. Detail siklus empat fase pemodelan dibahas dalam Buku 02; proporsionalitas dan kesamaan bentuk dalam Buku 03; analisis dimensi dalam Buku 04; dan model pertumbuhan populasi dalam Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Pemilihan tujuan menghubungkan klasifikasi model dengan pemilihan toolbox: pendekatan analitik dapat memberi solusi tertutup, metode numerik menghitung pendekatan, simulasi mengeksplorasi perilaku sistem, dan heuristik mencari solusi praktis ketika pencarian eksak tidak sesuai. Pilihan tersebut bergantung pada struktur masalah dan kriteria keberhasilan, sebagaimana ditekankan dalam pembahasan pemodelan oleh Meerschaert (2013), Giordano, Fox, Horton, dan Weir (2009/2014), serta Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Hindari tujuan kabur seperti “membuat model yang akurat” tanpa menentukan keluaran, konteks, dan ukuran akurasi. Jangan menganggap satu model harus sekaligus merangkum data, meramal, menerangkan sebab, dan menentukan tindakan; jangan pula memilih metode penyelesaian sebelum memahami tujuan serta batas persoalan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Model deterministik dan stokastik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui sumber ketakpastian; Contoh deterministik; Contoh stokastik; Kapan memilih masing-masing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model deterministik dan stokastik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedakan model deterministik, yang menghasilkan keluaran tunggal untuk masukan dan kondisi awal tertentu, dari model stokastik, yang merepresentasikan keacakan dengan peubah acak dan distribusi peluang. Pembahasan mencakup sumber keacakan serta kecukupan nilai harapan, tanpa menguraikan siklus lengkap pemodelan atau masuk ke model pertumbuhan populasi.</p>
   <details>
-  <summary><h3>A. Sumber ketakpastian</h3></summary>
-
+  <summary><h3>A. Struktur deterministik dengan luaran tunggal dari kondisi awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana aturan deterministik memetakan kondisi awal dan parameter menjadi satu hasil. Fokusnya adalah keterulangan hasil ketika seluruh masukan ditetapkan sama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumber ketakpastian secara tepat dalam rangkaian model deterministik dan stokastik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sumber ketakpastian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sumber ketakpastian dalam model deterministik dan stokastik</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sumber ketakpastian sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — sumber ketakpastian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model deterministik dan stokastik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sumber ketakpastian diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sumber ketakpastian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sumber ketakpastian dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada sumber ketakpastian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sumber ketakpastian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sumber ketakpastian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model deterministik dan stokastik. Ruang subbab berikutnya ("Contoh deterministik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sumber ketakpastian meletakkan bekal bagi seluruh rangkaian model deterministik dan stokastik. Ke depan, hasilnya diteruskan ke "Contoh deterministik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sumber ketakpastian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sumber ketakpastian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model deterministik dan stokastik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali struktur deterministik dan menghitung keluaran model sederhana dari kondisi awal serta parameter yang diketahui, lalu menjelaskan asumsi yang membuat hasilnya tunggal.</p>
+  <h4>Poin bahasan</h4><p>Model deterministik dapat dinyatakan sebagai aturan aljabar, persamaan beda, atau persamaan diferensial dengan kondisi awal. Jika aturan, parameter, dan kondisi awal ditetapkan, pengulangan perhitungan memberikan keluaran yang sama; hal ini tidak berarti model pasti menggambarkan kenyataan secara sempurna.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan keadaan pada langkah ke-k adalah xₖ, kondisi awalnya x₀, dan parameter tetapnya θ. Model deterministik diskret berbentuk xₖ₊₁ = f(xₖ; θ), sehingga urutan keadaan ditentukan oleh x₀, θ, dan fungsi f.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan x₀ dan θ, terapkan fungsi transisi secara berurutan, lalu periksa satuan dan konsistensi hasil. Untuk model linear sederhana xₖ₊₁ = a xₖ + b, hitung setiap langkah dengan memasukkan keadaan sebelumnya; jangan menafsirkan parameter atau aturan yang belum diuji sebagai fakta universal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah alat memiliki saldo kredit awal 120 unit dan menghabiskan 7 unit setiap hari tanpa pengisian. Modelnya xₖ₊₁ = xₖ − 7 dengan x₀ = 120, sehingga setelah 5 hari x₅ = 120 − 5(7) = 85 unit. Latihan: gunakan kondisi awal 96 unit dan pengurangan tetap 8 unit per hari untuk menentukan saldo setelah 7 hari, serta nyatakan asumsi yang diperlukan agar hasilnya tunggal.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pengembangan seluruh fase pemodelan, yang menjadi fokus Buku 02. Klasifikasi diskret-kontinu, linear-nonlinier, serta analisis dimensi hanya disebut sebagai klasifikasi lain dan tidak diuraikan mendalam di sini.</p>
+  <h4>Keterkaitan</h4><p>Struktur ini menjadi pembanding bagi representasi stokastik pada Subbab C. Perbedaan utamanya adalah apakah masukan dan aturan menghasilkan satu keluaran atau suatu distribusi kemungkinan keluaran. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah menganggap deterministik berarti tepat atau bebas dari kesalahan, padahal ketepatan bergantung pada kesesuaian asumsi dan data. Kesalahan lain ialah menyebut hasil tunggal tanpa menyatakan kondisi awal, parameter, dan aturan yang digunakan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh deterministik</h3></summary>
-
+  <summary><h3>B. Sumber keacakan: galat pengukuran, variabilitas intrinsik, dan ketidakpastian parameter</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memisahkan tiga sumber ketidakpastian yang kerap tercampur dalam penerapan model. Pembedaan tersebut membantu menentukan apakah keacakan berasal dari pengamatan, proses, atau pengetahuan tentang parameter.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh deterministik secara tepat dalam rangkaian model deterministik dan stokastik. Pada akhir subbab, pembaca sanggup membedakan contoh deterministik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model deterministik dan stokastik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh deterministik dalam model deterministik dan stokastik</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh deterministik sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — contoh deterministik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model deterministik dan stokastik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh deterministik diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh deterministik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh deterministik dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada contoh deterministik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh deterministik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh deterministik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model deterministik dan stokastik. Ruang subbab sebelumnya ("Sumber ketakpastian") dan subbab berikutnya ("Contoh stokastik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumber ketakpastian" sebagai bekal masuk; tanpa bekal itu, contoh deterministik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh stokastik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh deterministik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh deterministik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model deterministik dan stokastik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi sumber keacakan pada suatu persoalan terapan dan menjelaskan konsekuensi pemodelannya tanpa menyamakan galat pengukuran dengan variasi proses.</p>
+  <h4>Poin bahasan</h4><p>Galat pengukuran muncul karena instrumen atau prosedur observasi tidak sempurna; variabilitas intrinsik merupakan variasi yang melekat pada proses; ketidakpastian parameter terjadi ketika nilai parameter belum diketahui secara memadai. Ketiganya dapat hadir bersamaan, tetapi memerlukan interpretasi dan data pendukung yang berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika nilai terukur yₘ dibandingkan dengan besaran sebenarnya y, galat pengukuran dapat ditulis ε = yₘ − y. Variabilitas intrinsik dapat direpresentasikan oleh gangguan acak η pada proses, sedangkan parameter tidak pasti dapat ditulis sebagai Θ, suatu peubah acak atau rentang nilai yang masuk akal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mengklasifikasikan sumber ketidakpastian, tanyakan apakah variasi berubah saat pengukuran diulang pada objek yang sama, tetap muncul pada proses meskipun alat dianggap sempurna, atau berkurang ketika lebih banyak informasi tentang parameter diperoleh. Secara ilustratif, pengamatan dapat ditulis yₘ = g(x; θ) + ε, sementara prosesnya sendiri dapat memuat η dan θ dapat belum diketahui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: panjang komponen sebenarnya 50,0 mm, sedangkan alat mencatat 50,3 mm; galat pengukuran pada pembacaan itu adalah ε = 50,3 − 50,0 = 0,3 mm. Jika laju produksi rata-rata diketahui hanya berada antara 18 dan 22 komponen per jam, ketidakpastian tersebut menyangkut parameter, bukan galat panjang. Latihan: pada pengujian aliran, catatan debit berfluktuasi sebesar ±0,2 L/s karena resolusi alat, debit proses juga berubah antarmenit, dan koefisien kalibrasi hanya diketahui berada pada 0,97–1,03; klasifikasikan ketiga sumber dan usulkan satu cara memperoleh informasi tambahan untuk masing-masing.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan metode lengkap estimasi parameter, kalibrasi, atau analisis dimensi. Fokusnya terbatas pada pengenalan dan pemisahan konseptual sumber keacakan.</p>
+  <h4>Keterkaitan</h4><p>Setelah sumber ketidakpastian dikenali, Subbab C memperkenalkan cara menyatakan keacakan secara matematis. Pembedaan ini juga membantu menilai apakah penggunaan nilai harapan pada Subbab D dapat dibenarkan. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah memperlakukan setiap variasi data sebagai variabilitas intrinsik, padahal variasi bisa berasal dari instrumen atau parameter yang belum pasti. Menghapus variasi dengan merata-ratakan data juga tidak otomatis menyelesaikan ketidakpastian parameter atau bias pengukuran.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh stokastik</h3></summary>
-
+  <summary><h3>C. Representasi stokastik melalui peubah acak dan distribusi peluang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan peubah acak dan distribusi peluang sebagai representasi hasil yang tidak tunggal. Penekanan diberikan pada interpretasi peluang, nilai harapan, dan ukuran penyebaran dalam konteks terapan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh stokastik secara tepat dalam rangkaian model deterministik dan stokastik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh stokastik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh stokastik dalam model deterministik dan stokastik</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh stokastik, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (contoh stokastik) diurai lebih dulu, sebab kekeliruan pada model deterministik dan stokastik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh stokastik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh stokastik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model deterministik dan stokastik yang memuat contoh stokastik: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada contoh stokastik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh stokastik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh stokastik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model deterministik dan stokastik. Ruang subbab sebelumnya ("Contoh deterministik") dan subbab berikutnya ("Kapan memilih masing-masing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh deterministik" sebagai bekal masuk; tanpa bekal itu, contoh stokastik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan memilih masing-masing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membaca model stokastik sederhana, menghitung peluang dan nilai harapan untuk distribusi diskret terbatas, serta membedakan nilai harapan dari hasil yang pasti terjadi.</p>
+  <h4>Poin bahasan</h4><p>Peubah acak memetakan hasil yang mungkin ke nilai numerik, sedangkan distribusi peluang menetapkan peluang bagi nilai-nilai tersebut. Distribusi diskret digunakan untuk hasil yang dapat dihitung satu per satu; distribusi kontinu digunakan untuk rentang nilai. Nilai harapan merangkum pusat distribusi, sedangkan varians dan simpangan baku mengukur penyebarannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk peubah acak X diskret, peluang P(X = x) tidak negatif dan jumlah peluang seluruh hasil adalah 1. Nilai harapan ditulis E[X] = Σₓ xP(X = x), sedangkan varians Var(X) = E[(X − E[X])²]. Untuk peubah kontinu, peluang pada rentang dihitung melalui distribusi atau fungsi kepadatan peluang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftarkan hasil yang mungkin, tetapkan peluang yang jumlahnya 1, lalu hitung peluang kejadian dengan menjumlahkan peluang hasil terkait. Hitung E[X] dengan menjumlahkan hasil berbobot peluang dan, bila relevan, ukur penyebaran menggunakan Var(X); satu nilai harapan tidak menggantikan keseluruhan distribusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sensor mengirim 0, 1, atau 2 paket per siklus dengan peluang masing-masing 0,2; 0,5; dan 0,3. Maka E[X] = 0(0,2) + 1(0,5) + 2(0,3) = 1,1 paket per siklus, dan P(X ≥ 1) = 0,5 + 0,3 = 0,8. Latihan: suatu komponen mengalami 0, 1, atau 2 gangguan dalam satu hari dengan peluang 0,6; 0,3; dan 0,1; hitung nilai harapan jumlah gangguan serta peluang mengalami setidaknya satu gangguan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membatasi perhitungan pada pengantar distribusi peluang dan tidak membahas inferensi statistik, proses stokastik tingkat lanjut, atau teknik simulasi Monte Carlo secara terperinci. Model pertumbuhan populasi bukan cakupan bab ini dan dibahas pada Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Peubah acak menyediakan bahasa matematis untuk merepresentasikan sumber keacakan yang dibahas pada Subbab B. Sifat distribusi, bukan hanya nilai harapannya, menjadi dasar untuk menilai kecukupan pendekatan deterministik pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah menafsirkan E[X] sebagai hasil yang pasti terjadi, padahal ia merupakan rata-rata teoretis jangka panjang atau ringkasan distribusi. Kesalahan lain adalah menggunakan peluang yang jumlahnya tidak sama dengan 1 atau menjumlahkan hasil tanpa membobotnya dengan peluang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kapan memilih masing-masing</h3></summary>
-
+  <summary><h3>D. Kapan nilai harapan deterministik cukup dan kapan gagal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menilai kapan nilai harapan dapat menjadi pendekatan praktis dan kapan penyebaran atau bentuk distribusi mengubah keputusan. Perhatian khusus diberikan pada fungsi biaya atau dampak yang tidak linear terhadap keluaran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan memilih masing-masing secara tepat dalam rangkaian model deterministik dan stokastik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan memilih masing-masing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kapan memilih masing-masing dalam model deterministik dan stokastik</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan memilih masing-masing, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — kapan memilih masing-masing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model deterministik dan stokastik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan memilih masing-masing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan memilih masing-masing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model deterministik dan stokastik yang memuat kapan memilih masing-masing: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada kapan memilih masing-masing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan memilih masing-masing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan memilih masing-masing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model deterministik dan stokastik. Ruang subbab sebelumnya ("Contoh stokastik") dan subbab berikutnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh stokastik" sebagai bekal masuk; tanpa bekal itu, kapan memilih masing-masing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggolongkan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membandingkan hasil yang dihitung dari nilai harapan dengan nilai harapan dari suatu hasil nonlinier, serta mengidentifikasi informasi distribusi yang hilang ketika ketidakpastian diringkas menjadi satu angka.</p>
+  <h4>Poin bahasan</h4><p>Nilai harapan dapat memadai untuk perencanaan agregat ketika hubungan keluaran dan ukuran kinerja linear, variasi relatif kecil, serta keputusan tidak sensitif terhadap kejadian ekstrem. Pendekatan tersebut dapat gagal untuk ambang, batas kapasitas, fungsi biaya nonlinier, atau keputusan yang sangat dipengaruhi ekor distribusi. Secara umum, E[g(X)] tidak harus sama dengan g(E[X]).</p>
+  <h4>Definisi &amp; notasi</h4><p>X menyatakan keluaran acak, E[X] nilai harapannya, dan g(X) dampak atau biaya yang bergantung pada keluaran. Ukuran kinerja yang relevan dapat berupa E[g(X)], peluang P(X &gt; c), atau kuantil, bergantung pada keputusan yang hendak dibuat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung g(E[X]) dan bandingkan dengan E[g(X)] atau peluang melampaui ambang c. Jika kedua hasil berbeda secara material bagi keputusan, nilai harapan saja tidak cukup; pertahankan distribusi atau gunakan ukuran risiko yang sesuai. Untuk g linear, g(x) = ax + b, berlaku E[g(X)] = g(E[X]).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: hasil sensor X bernilai 0 atau 2 dengan peluang masing-masing 0,5, sehingga E[X] = 1. Jika biaya salah-alarm adalah g(X) = X², biaya berdasarkan nilai harapan ialah g(E[X]) = 1² = 1, sedangkan biaya harapan ialah E[g(X)] = 0,5(0²) + 0,5(2²) = 2. Latihan: untuk X bernilai 1 dan 5 dengan peluang masing-masing 0,75 dan 0,25 serta g(X) = X², hitung g(E[X]) dan E[g(X)]; jelaskan apakah ringkasan nilai harapan cukup jika keputusan bergantung pada biaya kuadrat.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas teori keputusan, optimasi stokastik, atau ukuran risiko lanjutan secara formal. Tujuannya adalah menguji batas pendekatan nilai harapan pada contoh matematis sederhana.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini mengandalkan peubah acak dan distribusi peluang dari Subbab C, lalu menjadi landasan untuk membandingkan perencanaan persediaan pada Subbab E. Pilihan antara analitik, numerik, simulasi, dan heuristik bergantung pada struktur model serta kebutuhan keputusan. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah mengganti semua nilai acak dengan rata-ratanya sebelum menerapkan fungsi nonlinier. Kesalahan lain ialah menyimpulkan model deterministik memadai hanya karena nilai harapan dapat dihitung, tanpa memeriksa ambang keputusan atau konsekuensi kejadian ekstrem.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggolongkan model</h3></summary>
-
+  <summary><h3>E. Perbandingan kasus: persediaan gudang deterministik vs stokastik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan perbedaan deterministik dan stokastik pada keputusan jumlah persediaan dengan permintaan yang tidak pasti. Perbandingan dibatasi pada biaya kekurangan sederhana, bukan optimasi kebijakan persediaan yang lengkap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggolongkan model secara tepat dalam rangkaian model deterministik dan stokastik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggolongkan model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggolongkan model dalam model deterministik dan stokastik</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggolongkan model sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (latihan menggolongkan model) diurai lebih dulu, sebab kekeliruan pada model deterministik dan stokastik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggolongkan model diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menggolongkan model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggolongkan model dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada latihan menggolongkan model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggolongkan model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggolongkan model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model deterministik dan stokastik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kapan memilih masing-masing") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan memilih masing-masing" sebagai bekal masuk; tanpa bekal itu, latihan menggolongkan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggolongkan model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggolongkan model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model deterministik dan stokastik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghitung biaya kekurangan pada asumsi permintaan tetap dan pada distribusi permintaan diskret, lalu menjelaskan bagaimana asumsi tersebut memengaruhi penilaian jumlah stok.</p>
+  <h4>Poin bahasan</h4><p>Dalam model deterministik, permintaan selama periode dianggap diketahui sehingga biaya dapat dihitung langsung. Dalam model stokastik, permintaan menjadi peubah acak dan biaya kekurangan dihitung sebagai nilai harapan atau peluang kehabisan stok. Model stokastik lebih informatif ketika variasi permintaan relevan terhadap biaya atau layanan, tetapi memerlukan distribusi yang dapat dipertanggungjawabkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan Q adalah stok awal, D permintaan selama periode, c biaya per unit kekurangan, dan L = c max(D − Q, 0) biaya kekurangan. Pada model deterministik D = d tetap; pada model stokastik D memiliki distribusi peluang dan biaya rata-ratanya adalah E[L].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk kasus deterministik, hitung L = c max(d − Q, 0). Untuk kasus stokastik diskret, hitung L pada setiap kemungkinan D, kalikan dengan peluangnya, lalu jumlahkan: E[L] = Σ_d c max(d − Q, 0)P(D = d). Bandingkan biaya yang dihasilkan dan catat bahwa biaya pembelian stok atau biaya penyimpanan belum termasuk jika tidak dinyatakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: gudang memiliki Q = 8 unit dan biaya kekurangan c = Rp12.000 per unit. Jika model deterministik menetapkan permintaan d = 10 unit, biaya kekurangan adalah Rp12.000 × max(10 − 8, 0) = Rp24.000. Jika permintaan stokastik bernilai 6, 8, atau 11 unit dengan peluang 0,2; 0,5; dan 0,3, biaya harapan adalah 0,2(0) + 0,5(0) + 0,3[Rp12.000 × 3] = Rp10.800. Latihan: gunakan Q = 9 unit, c = Rp5.000 per unit, dan distribusi permintaan 7, 9, atau 12 unit dengan peluang 0,25; 0,50; dan 0,25; hitung biaya deterministik jika d = 12 serta biaya kekurangan harapan pada model stokastik.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan ini tidak mencakup biaya pemesanan, biaya penyimpanan, waktu tunggu, atau optimasi jumlah pesanan. Nilai peluang dalam contoh merupakan asumsi ilustratif, bukan estimasi empiris untuk gudang tertentu.</p>
+  <h4>Keterkaitan</h4><p>Kasus ini menggabungkan struktur keluaran tunggal dari Subbab A, representasi distribusi dari Subbab C, dan pemeriksaan kecukupan nilai harapan dari Subbab D. Untuk model yang lebih rumit, toolbox pemecahan dapat mencakup metode analitik, numerik, simulasi, atau heuristik sesuai bentuk masalah dan data yang tersedia. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah membandingkan permintaan rata-rata dengan stok lalu menganggap hasilnya sama dengan biaya kekurangan harapan; fungsi max bersifat nonlinier sehingga keduanya dapat berbeda. Kesalahan lain adalah melaporkan biaya kekurangan tanpa menyebut stok, tarif biaya, distribusi permintaan, atau komponen biaya yang sengaja diabaikan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa alasan penggolongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian model deterministik dan stokastik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa alasan penggolongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam model deterministik dan stokastik</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa alasan penggolongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model deterministik dan stokastik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model deterministik dan stokastik yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model deterministik dan stokastik. Ruang subbab sebelumnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggolongkan model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model deterministik dan stokastik untuk dipakai pada bab berikutnya, "Model statik dan dinamik". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Model statik dan dinamik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui peran waktu; Contoh statik; Contoh dinamik; Menandai peubah waktu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model statik dan dinamik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedakan model yang menggambarkan keadaan pada satu waktu dari model yang menyatakan perubahan keadaan terhadap waktu, lalu menunjukkan bagaimana keduanya digunakan dalam persoalan terapan. Pembahasan dibatasi pada struktur model, persamaan laju, kondisi awal atau batas, serta perbandingan neraca biaya dan arus kas; siklus pemodelan lengkap dan topik khusus lain dibahas dalam buku yang sesuai.</p>
   <details>
-  <summary><h3>A. Peran waktu</h3></summary>
-
+  <summary><h3>A. Model statik pada satu titik waktu dan keadaan setimbang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas model statik sebagai hubungan antarbesaran pada satu waktu atau keadaan yang dianggap tetap. Fokusnya mencakup neraca dan keadaan setimbang, bukan proses yang membawa sistem menuju keadaan tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran waktu secara tepat dalam rangkaian model statik dan dinamik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peran waktu dalam model statik dan dinamik</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran waktu dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — peran waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model statik dan dinamik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran waktu bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model statik dan dinamik diambil kasus yang memuat peran waktu, lalu peran waktu dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran waktu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model statik dan dinamik. Ruang subbab berikutnya ("Contoh statik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran waktu meletakkan bekal bagi seluruh rangkaian model statik dan dinamik. Ke depan, hasilnya diteruskan ke "Contoh statik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model statik dan dinamik dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali asumsi statik, menyusun persamaan keseimbangan sederhana, dan menafsirkan solusi sebagai gambaran keadaan pada waktu tertentu.</p>
+  <h4>Poin bahasan</h4><p>Model statik menghubungkan peubah masukan dan keluaran tanpa memodelkan evolusi waktu. Keadaan setimbang memenuhi syarat bahwa besaran yang dinyatakan sebagai saldo atau resultan tidak berubah dalam neraca pada saat yang ditinjau. Keseimbangan dalam model statik tidak dengan sendirinya menjelaskan kestabilan ataupun cara sistem mencapai keadaan tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>x</em> adalah peubah keadaan pada waktu pengamatan dan <em>u</em> adalah masukan. Model statik dapat ditulis sebagai <code>F(x,u)=0</code>. Untuk neraca gaya satu dimensi, keadaan setimbang memenuhi <code>ΣF=0</code>; simbol <code>Σ</code> menyatakan penjumlahan semua gaya yang diperhitungkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan sistem dan waktu pengamatan, tetapkan peubah serta satuannya, lalu tulis neraca besaran yang relevan. Selesaikan persamaan <code>F(x,u)=0</code> dan periksa apakah solusi memenuhi batas fisik atau operasional yang diketahui. Jangan menambahkan suku laju perubahan terhadap waktu kecuali proses dinamik memang sedang dimodelkan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah beban 12 N ditahan oleh dua gaya ke atas, masing-masing sebesar <em>T</em> dan 5 N. Pada keadaan setimbang, <code>T + 5 − 12 = 0</code>, sehingga <code>T = 7 N</code>. <strong>Latihan terarah:</strong> Sebuah rak menerima beban 18 N dan ditopang dua gaya ke atas, yaitu 11 N dan <em>R</em>. Gunakan <code>ΣF=0</code> untuk menghitung <em>R</em>, lalu nyatakan apakah model ini memberi informasi tentang perubahan gaya terhadap waktu.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas kestabilan setimbang, gerak menuju setimbang, ataupun siklus empat fase pemodelan. Proporsionalitas dan kesamaan bentuk, analisis dimensi, serta model pertumbuhan populasi berada di luar cakupan buku ini dan dibahas masing-masing dalam Buku 03, Buku 04, dan Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Persamaan statik menjadi pembanding bagi model dinamik pada Subbab B dan C. Pembaca dapat menggunakan konsep neraca ini pada Subbab E untuk membedakan biaya yang dihitung pada satu periode dari arus kas yang berubah selama beberapa periode. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menganggap keadaan setimbang sebagai bukti bahwa sistem stabil, mencampuradukkan gaya dengan perubahan gaya, atau mengabaikan arah dan satuan saat menjumlahkan besaran. Periksa tanda setiap suku dan pastikan kesimpulan tidak melampaui informasi yang diberikan model.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh statik</h3></summary>
-
+  <summary><h3>B. Model dinamik dengan peubah keadaan berevolusi terhadap waktu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan model dinamik melalui peubah keadaan yang nilainya berubah terhadap waktu. Pembahasan berfokus pada persamaan yang mendeskripsikan evolusi, tanpa menguraikan prosedur umum penyelesaian numerik secara mendalam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh statik secara tepat dalam rangkaian model statik dan dinamik. Pada akhir subbab, pembaca sanggup membedakan contoh statik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model statik dan dinamik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh statik dalam model statik dan dinamik</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh statik, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh statik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model statik dan dinamik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh statik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh statik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model statik dan dinamik yang memuat contoh statik: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada contoh statik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh statik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh statik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model statik dan dinamik. Ruang subbab sebelumnya ("Peran waktu") dan subbab berikutnya ("Contoh dinamik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran waktu" sebagai bekal masuk; tanpa bekal itu, contoh statik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dinamik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan peubah keadaan dari laju perubahannya, membaca model dinamik sederhana, dan menafsirkan solusi sebagai lintasan waktu.</p>
+  <h4>Poin bahasan</h4><p>Model dinamik menyatakan hubungan antara keadaan sistem saat ini dan perubahan keadaannya. Bentuk kontinu lazim ditulis sebagai persamaan diferensial, sedangkan bentuk diskret waktu dapat ditulis sebagai aturan pembaruan. Memilih salah satu bentuk bergantung pada cara waktu diamati serta asumsi mengenai perubahan yang terjadi di antara pengamatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peubah keadaan <em>x(t)</em> menyatakan kondisi sistem pada waktu <em>t</em>. Laju perubahannya ditulis <code>dx/dt</code>. Bentuk umum model kontinu adalah <code>dx/dt = f(t,x,u)</code>, dengan <em>u</em> sebagai masukan; bentuk diskret waktu dapat ditulis <code>xₙ₊₁ = g(n,xₙ,uₙ)</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi keadaan yang hendak dilacak, pilih representasi waktu, dan nyatakan mekanisme perubahan sebagai laju atau aturan pembaruan. Untuk laju konstan <em>r</em>, model sederhana ialah <code>dx/dt=r</code> dengan solusi <code>x(t)=x(0)+rt</code>. Pastikan satuan laju konsisten dengan satuan keadaan dibagi satuan waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Volume air dalam tangki bertambah dengan laju tetap 3 L/menit. Jika pada menit ke-0 volumenya 20 L, modelnya <code>dV/dt=3</code> dan <code>V(t)=20+3t</code>. Setelah 4 menit, <code>V(4)=20+3(4)=32 L</code>. <strong>Latihan terarah:</strong> Suatu persediaan bertambah 2,5 kg/jam dan mula-mula berjumlah 14 kg. Tuliskan persamaan diferensial dan solusi eksplisitnya, lalu hitung jumlah setelah 6 jam.</p>
+  <h4>Batas Cakupan</h4><p>Contoh laju konstan hanya memperkenalkan bentuk dinamik dan tidak dimaksudkan sebagai model untuk semua proses pertumbuhan atau persediaan. Model pertumbuhan populasi dibahas dalam Buku 09; pembahasan ini juga tidak merinci siklus empat fase pemodelan yang menjadi cakupan Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Model dinamik melengkapi model statik dengan menyatakan bagaimana keadaan berubah, dan menjadi dasar transisi persamaan yang dibahas pada Subbab C. Persamaan tersebut memerlukan kondisi yang sesuai, yang dibahas pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan <em>x(t)</em> dengan <code>dx/dt</code>: yang pertama adalah keadaan, sedangkan yang kedua adalah laju perubahan. Kesalahan lain adalah menggunakan satuan waktu yang tidak konsisten atau menganggap laju tetap ketika asumsi tersebut tidak dinyatakan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh dinamik</h3></summary>
-
+  <summary><h3>C. Transisi dari keseimbangan statik menuju persamaan laju perubahan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana neraca yang semula menyatakan kesetaraan sesaat dapat diperluas menjadi neraca perubahan terhadap waktu. Fokusnya adalah penambahan suku akumulasi secara eksplisit, bukan pembahasan mendalam tentang siklus penyusunan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dinamik secara tepat dalam rangkaian model statik dan dinamik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dinamik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dinamik dalam model statik dan dinamik</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dinamik, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (contoh dinamik) diurai lebih dulu, sebab kekeliruan pada model statik dan dinamik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dinamik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dinamik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model statik dan dinamik yang memuat contoh dinamik: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada contoh dinamik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dinamik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dinamik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model statik dan dinamik. Ruang subbab sebelumnya ("Contoh statik") dan subbab berikutnya ("Menandai peubah waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh statik" sebagai bekal masuk; tanpa bekal itu, contoh dinamik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai peubah waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengubah neraca statik menjadi persamaan laju dengan membedakan masukan, keluaran, dan akumulasi, serta memeriksa kapan bentuk statik dapat digunakan sebagai pendekatan.</p>
+  <h4>Poin bahasan</h4><p>Dalam neraca dinamik, perubahan jumlah yang tersimpan sama dengan laju masuk dikurangi laju keluar, jika tidak ada sumber atau kehilangan lain. Untuk volume tetap dan fluida tak termampatkan, laju volume yang masuk sama dengan laju volume yang keluar pada keadaan tunak. Keadaan tunak merupakan kondisi khusus dengan laju akumulasi nol, bukan sinonim bagi semua model statik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>M(t)</em> adalah massa di dalam suatu wadah, <em>q<sub>in</sub></em> laju massa masuk, dan <em>q<sub>out</sub></em> laju massa keluar. Neraca dinamiknya adalah <code>dM/dt = q<sub>in</sub> − q<sub>out</sub></code>. Pada keadaan tunak, <code>dM/dt=0</code>, sehingga <code>q<sub>in</sub>=q<sub>out</sub></code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan besaran yang terakumulasi dan batas sistem, tulis laju masuk dengan tanda positif serta laju keluar dengan tanda negatif, lalu samakan jumlahnya dengan laju akumulasi. Jika laju-laju konstan, integrasikan persamaan terhadap waktu dan gunakan nilai awal untuk menentukan konstanta. Uji konsistensi satuan, misalnya kg/menit pada setiap suku.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Sebuah wadah menerima massa cairan 8 kg/menit dan mengeluarkan 5 kg/menit. Maka <code>dM/dt=8−5=3 kg/menit</code>. Jika massa mula-mula 40 kg, setelah 6 menit massanya <code>M(6)=40+3(6)=58 kg</code>. <strong>Latihan terarah:</strong> Sebuah tangki menerima 12 kg/menit dan mengeluarkan 12 kg/menit. Tuliskan neraca dinamik, tentukan laju akumulasi, dan jelaskan apa yang dapat disimpulkan tentang massa tangki selama laju tersebut tetap.</p>
+  <h4>Batas Cakupan</h4><p>Contoh mengasumsikan laju masuk dan keluar konstan serta mengabaikan reaksi, kebocoran tambahan, dan perubahan kondisi lain. Penyusunan model ini tidak menggantikan pembahasan khusus siklus empat fase pemodelan di Buku 02 ataupun analisis dimensi di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Neraca ini menerapkan prinsip perubahan keadaan pada model dinamik di Subbab B dan memberi contoh konkret tentang kapan laju akumulasi menjadi nol. Konsep yang sama mendukung pembedaan biaya satu waktu dan arus kas dari waktu ke waktu pada Subbab E. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah menulis <code>q<sub>in</sub>=q<sub>out</sub></code> untuk semua keadaan, padahal kesetaraan itu hanya berlaku ketika akumulasi nol. Pastikan juga bahwa besaran yang diseimbangkan sejenis, misalnya laju massa dengan laju massa, bukan massa dengan laju massa.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menandai peubah waktu</h3></summary>
-
+  <summary><h3>D. Peran kondisi awal dan kondisi batas pada sistem dinamik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan informasi tambahan yang diperlukan agar persamaan dinamik dapat menghasilkan solusi tertentu. Fokusnya pada perbedaan kondisi awal dan kondisi batas serta pengaruhnya terhadap interpretasi solusi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai peubah waktu secara tepat dalam rangkaian model statik dan dinamik. Pada akhir subbab, pembaca sanggup membedakan menandai peubah waktu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model statik dan dinamik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai peubah waktu dalam model statik dan dinamik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai peubah waktu dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menandai peubah waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model statik dan dinamik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai peubah waktu bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai peubah waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model statik dan dinamik diambil kasus yang memuat menandai peubah waktu, lalu menandai peubah waktu dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai peubah waktu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai peubah waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model statik dan dinamik. Ruang subbab sebelumnya ("Contoh dinamik") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dinamik" sebagai bekal masuk; tanpa bekal itu, menandai peubah waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model statik dan dinamik dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali kondisi awal untuk persamaan evolusi waktu, membedakannya dari kondisi batas pada persoalan ruang, dan menerapkannya untuk menentukan solusi tertentu.</p>
+  <h4>Poin bahasan</h4><p>Persamaan diferensial umumnya memiliki keluarga solusi; kondisi awal memilih solusi yang sesuai dengan keadaan sistem pada waktu acuan. Kondisi batas menetapkan nilai atau hubungan pada batas domain, lazimnya pada persoalan yang bergantung pada posisi. Kebutuhan kondisi bergantung pada bentuk dan orde persamaan, sehingga tidak boleh ditentukan hanya dari kebiasaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi awal untuk model waktu dapat berbentuk <code>x(0)=x₀</code>. Kondisi batas untuk fungsi posisi <em>u(x)</em> pada domain <code>0≤x≤L</code> dapat berbentuk <code>u(0)=a</code> dan <code>u(L)=b</code>. Simbol <em>x</em> pada kondisi awal sebagai peubah keadaan dibedakan dari koordinat ruang dalam <em>u(x)</em> melalui konteks dan definisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan umum terlebih dahulu, kemudian terapkan kondisi yang diberikan untuk menentukan konstanta atau memilih solusi. Untuk persamaan laju <code>dy/dt=−ky</code>, dengan <code>k&gt;0</code>, solusi umumnya <code>y(t)=Ce<sup>−kt</sup></code>; kondisi awal <code>y(0)=y₀</code> memberi <code>C=y₀</code>, sehingga <code>y(t)=y₀e<sup>−kt</sup></code>.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk <code>dy/dt=−0,2y</code> dan <code>y(0)=50</code>, solusi ialah <code>y(t)=50e<sup>−0,2t</sup></code>. Pada <code>t=5</code>, nilainya <code>y(5)=50e<sup>−1</sup>≈18,4</code>. <strong>Latihan terarah:</strong> Selesaikan <code>dz/dt=−0,1z</code> dengan kondisi awal <code>z(0)=80</code>, kemudian hitung <code>z(10)</code> dan jelaskan peran kondisi awal dalam menentukan konstanta solusi.</p>
+  <h4>Batas Cakupan</h4><p>Contoh hanya menggunakan persamaan diferensial orde satu dengan koefisien tetap. Teori keberadaan dan keunikan solusi, persamaan diferensial parsial, serta metode numerik untuk persoalan nilai batas tidak dibahas secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Kondisi awal melengkapi persamaan laju yang diperkenalkan pada Subbab B dan C agar solusi dapat ditafsirkan untuk keadaan tertentu. Penentuan kondisi yang tepat juga penting saat membandingkan prediksi dari model biaya yang berubah terhadap waktu. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap persamaan laju saja sudah menentukan lintasan unik; biasanya diperlukan kondisi awal atau informasi tambahan yang sesuai. Jangan pula menyebut nilai pada batas ruang sebagai kondisi awal waktu tanpa memeriksa variabel bebas yang digunakan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>E. Penerapan komparatif: neraca biaya statik vs arus kas dinamik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan keputusan biaya pada satu periode dengan aliran kas yang berkembang selama beberapa periode. Contoh menekankan pilihan representasi waktu dan tidak membahas teori investasi atau model keuangan secara menyeluruh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian model statik dan dinamik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa alasan penggolongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam model statik dan dinamik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa alasan penggolongan) diurai lebih dulu, sebab kekeliruan pada model statik dan dinamik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model statik dan dinamik yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model statik dan dinamik. Ruang subbab sebelumnya ("Menandai peubah waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai peubah waktu" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model statik dan dinamik untuk dipakai pada bab berikutnya, "Model kontinu dan diskret". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun neraca biaya statik, membangun model dinamik sederhana untuk saldo kas, dan menjelaskan perbedaan informasi yang diberikan oleh kedua pendekatan.</p>
+  <h4>Poin bahasan</h4><p>Model statik dapat membandingkan biaya dan pendapatan pada satu periode yang ditetapkan, tanpa melacak saldo antarkala. Model dinamik melacak saldo dari periode ke periode melalui pembaruan yang mencakup saldo sebelumnya dan arus kas bersih. Kesimpulan perbandingan hanya sah untuk asumsi dan rentang waktu yang dinyatakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>C</em> biaya, <em>R</em> pendapatan, dan <em>P=R−C</em> surplus satu periode. Untuk saldo kas diskret, <em>Bₙ</em> menyatakan saldo pada akhir periode ke-<em>n</em>, <em>Iₙ</em> pemasukan, dan <em>Oₙ</em> pengeluaran; aturan pembaruannya <code>Bₙ₊₁=Bₙ+Iₙ−Oₙ</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk analisis statik, tetapkan periode lalu hitung <code>P=R−C</code> untuk periode tersebut. Untuk analisis dinamik, tentukan saldo awal, susun pemasukan dan pengeluaran per periode, lalu terapkan <code>Bₙ₊₁=Bₙ+Iₙ−Oₙ</code> secara berurutan. Bandingkan hasil dengan menyatakan apakah yang dinilai adalah surplus periode atau saldo kas kumulatif.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Dalam satu bulan, sebuah unit menerima pendapatan Rp15 juta dan mengeluarkan biaya Rp11 juta. Neraca statiknya memberi surplus <code>P=15−11=Rp4 juta</code>. Jika saldo awal Rp20 juta, pemasukan Rp15 juta, dan pengeluaran Rp11 juta, model dinamik memberi saldo akhir <code>B₁=20+15−11=Rp24 juta</code>; angka surplus dan saldo akhir berbeda karena mengukur hal yang berbeda. <strong>Latihan terarah:</strong> Sebuah usaha memiliki saldo awal Rp30 juta. Selama dua bulan berturut-turut, pemasukan masing-masing Rp9 juta dan Rp12 juta, sedangkan pengeluaran masing-masing Rp10 juta dan Rp8 juta. Hitung surplus tiap bulan, saldo akhir tiap bulan dengan aturan pembaruan, lalu jelaskan informasi tambahan yang diberikan model dinamik.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan mengabaikan inflasi, pajak, bunga, ketidakpastian, serta nilai waktu uang. Analisis ini hanya membandingkan struktur statik dan dinamik, bukan memberikan rekomendasi investasi atau proyeksi keuangan profesional.</p>
+  <h4>Keterkaitan</h4><p>Perbandingan ini menerapkan neraca statik pada Subbab A dan pembaruan keadaan dinamik pada Subbab B serta C. Kebutuhan saldo awal menunjukkan hubungan langsung dengan peran kondisi awal yang dibahas pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan surplus satu periode dengan saldo kas akhir, karena saldo akhir juga bergantung pada saldo awal. Hindari menjumlahkan arus kas tanpa memperhatikan periode atau mengubah satuan rupiah dan juta rupiah di tengah perhitungan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Model kontinu dan diskret</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui langkah peubah; Contoh kontinu; Contoh diskret; Pengaruh pilihan langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model kontinu dan diskret sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedakan representasi kontinu dan diskret melalui jenis variabel, waktu, serta aturan perubahan keadaan, lalu menunjukkan implikasinya bagi pemilihan metode penyelesaian. Cakupan dibatasi pada dasar representasi dan pendekatan komputasi; siklus lengkap pemodelan, analisis dimensi, kesamaan bentuk, dan model pertumbuhan populasi dibahas dalam buku lain pada seri ini.</p>
   <details>
-  <summary><h3>A. Langkah peubah</h3></summary>
-
+  <summary><h3>A. Variabel kontinu, diferensiabilitas, dan ruang keadaan riil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan keadaan yang mengambil nilai riil dan perubahan yang dinyatakan sebagai fungsi waktu kontinu. Fokusnya ialah makna diferensiabilitas dan kegunaannya untuk merumuskan laju perubahan, bukan teknik menyelesaikan seluruh kelas persamaan diferensial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan langkah peubah secara tepat dalam rangkaian model kontinu dan diskret. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok langkah peubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok langkah peubah dalam model kontinu dan diskret</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti langkah peubah sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — langkah peubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model kontinu dan diskret, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur langkah peubah diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi langkah peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus langkah peubah dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada langkah peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data langkah peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang langkah peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model kontinu dan diskret. Ruang subbab berikutnya ("Contoh kontinu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, langkah peubah meletakkan bekal bagi seluruh rangkaian model kontinu dan diskret. Ke depan, hasilnya diteruskan ke "Contoh kontinu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil langkah peubah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada langkah peubah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model kontinu dan diskret. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali variabel kontinu, menyatakan keadaan sebagai vektor dalam ruang riil, dan menafsirkan turunan sebagai laju perubahan sesaat. Pembaca juga dapat memeriksa apakah penggunaan turunan masuk akal bagi besaran dan skala waktu yang dimodelkan.</p>
+  <h4>Poin bahasan</h4><p>Variabel kontinu dapat mengambil nilai pada suatu interval riil, misalnya suhu, posisi, atau konsentrasi. Keadaan berdimensi n ditulis sebagai x(t) ∈ ℝⁿ; lintasan keadaan menghubungkan nilai awal x(t₀) dengan nilai pada waktu berikutnya. Jika x terdiferensialkan, x′(t) menyatakan laju perubahan sesaat, sedangkan sistem diferensial umum dapat ditulis x′(t) = f(t, x(t)).</p>
+  <h4>Definisi &amp; notasi</h4><p>ℝ menyatakan himpunan bilangan riil dan ℝⁿ ruang vektor keadaan dengan n komponen. t adalah waktu kontinu, x(t) keadaan pada waktu t, dan x′(t) = dx/dt turunannya. Diferensiabilitas berarti turunan tersebut ada pada waktu yang ditinjau; asumsi ini tidak otomatis sesuai untuk besaran yang hanya dapat diamati atau berubah pada kejadian terpisah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk skalar x(t), laju sesaat didefinisikan melalui limit [x(t + h) − x(t)]/h saat h → 0, jika limit itu ada. Untuk menilai kelayakan model, tentukan dahulu variabel keadaan dan satuannya, tetapkan apakah perubahan berlangsung sepanjang waktu, lalu nyatakan aturan laju sebagai x′ = f(t, x). Pastikan nilai awal diberikan, misalnya x(0) = x₀, sebelum lintasan dapat ditentukan secara khusus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah tangki berisi 12 L larutan pada t = 0 dan menerima cairan dengan laju bersih konstan 0,8 L/menit. Model kontinu V′(t) = 0,8 dengan V(0) = 12 memberi V(t) = 12 + 0,8t; pada t = 5 menit, V(5) = 16 L. Latihan terarah: jika posisi benda dinyatakan s(t) = 3t² + 2t meter, hitung s′(t), tentukan laju sesaat pada t = 4 detik, dan jelaskan mengapa s(t) merupakan variabel kontinu dalam model tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan teori keberadaan dan ketunggalan solusi, kestabilan, ataupun teknik analitik persamaan diferensial. Pemilihan satuan dan analisis dimensi juga tidak dibahas sebagai prosedur tersendiri.</p>
+  <h4>Keterkaitan</h4><p>Representasi keadaan riil menjadi dasar bagi model dinamik kontinu dan bagi metode numerik pada subbab C. Pembedaan ini melengkapi klasifikasi deterministik atau stokastik serta statik atau dinamik yang dibahas dalam kerangka buku. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap kata “kontinu” berarti data pasti diketahui tanpa galat, padahal kontinu hanya menerangkan jenis nilai yang diizinkan model. Kesalahan lain ialah menggunakan turunan ketika keadaan sebenarnya hanya berubah pada waktu pencatatan atau kejadian tertentu tanpa menjelaskan pendekatan yang mendasarinya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kontinu</h3></summary>
-
+  <summary><h3>B. Variabel diskret, langkah pencacahan, dan persamaan beda</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas keadaan yang nilainya berupa bilangan cacah atau diperbarui pada langkah indeks tertentu. Persamaan beda diperkenalkan sebagai aturan perubahan dari satu langkah ke langkah berikutnya, tanpa mengembangkannya menjadi model pertumbuhan populasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kontinu secara tepat dalam rangkaian model kontinu dan diskret. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kontinu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kontinu dalam model kontinu dan diskret</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kontinu, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh kontinu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model kontinu dan diskret. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kontinu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kontinu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model kontinu dan diskret yang memuat contoh kontinu: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada contoh kontinu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kontinu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kontinu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model kontinu dan diskret dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Langkah peubah") dan subbab berikutnya ("Contoh diskret") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Langkah peubah" sebagai bekal masuk; tanpa bekal itu, contoh kontinu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh diskret", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan indeks langkah n dari waktu kontinu t, menulis aturan pembaruan diskret, dan menghitung keadaan beberapa langkah ke depan. Pembaca juga dapat mengenali kapan jumlah objek harus tetap berupa bilangan bulat.</p>
+  <h4>Poin bahasan</h4><p>Variabel diskret dapat berupa jumlah barang, jumlah transaksi, atau keadaan yang dicatat pada periode tertentu. Indeks n ∈ ℕ menandai langkah pencacahan, sedangkan xₙ menyatakan keadaan pada langkah ke-n. Persamaan beda seperti xₙ₊₁ = g(n, xₙ) menentukan pembaruan; aturan tersebut dapat bersifat deterministik atau memuat komponen acak, tetapi kedua jenis itu tetap diskret dalam indeks waktunya.</p>
+  <h4>Definisi &amp; notasi</h4><p>xₙ adalah nilai keadaan pada langkah n dan Δxₙ = xₙ₊₁ − xₙ adalah perubahan selama satu langkah. Persamaan beda orde satu memakai keadaan saat ini untuk menentukan keadaan berikutnya. Bilangan cacah seperti 0, 1, 2, … sesuai untuk hitungan objek yang tidak dapat dipecah menjadi bagian, sementara besaran terukur lain dapat bernilai riil meskipun dicatat secara diskret.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk aturan xₙ₊₁ = xₙ + uₙ − dₙ, uₙ menyatakan penambahan dan dₙ pengurangan selama langkah n. Mulailah dari nilai awal x₀, masukkan nilai uₙ dan dₙ secara berurutan, lalu periksa apakah setiap hasil memenuhi batas yang relevan, misalnya xₙ ≥ 0 untuk jumlah barang. Bila model menyatakan jumlah benda, aturan pembaruan perlu mempertahankan hasil bilangan bulat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: persediaan awal sebuah kios adalah x₀ = 28 unit. Selama tiga hari berturut-turut, penambahan dan penjualan bersih menghasilkan perubahan +6, −9, dan +4 unit, sehingga x₁ = 28 + 6 = 34, x₂ = 34 − 9 = 25, dan x₃ = 25 + 4 = 29 unit. Latihan terarah: mulai dari x₀ = 17 unit dan gunakan xₙ₊₁ = xₙ + 5 − 3 untuk empat langkah; susun tabel n dan xₙ, lalu nyatakan apakah aturan tersebut mempertahankan jumlah bulat dan tidak negatif.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas model pertumbuhan populasi, proses stokastik secara mendalam, atau analisis jangka panjang persamaan beda. Fokusnya adalah struktur pembaruan dan kecocokan representasi diskret untuk pencacahan.</p>
+  <h4>Keterkaitan</h4><p>Persamaan beda menyediakan bentuk alami untuk data berindeks waktu dan menjadi pembanding bagi persamaan diferensial. Hubungan antara keduanya muncul saat model kontinu didekati dengan langkah waktu hingga, yang dibahas pada subbab C. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencampur indeks n dengan besaran waktu tanpa menyatakan durasi setiap langkah. Kesalahan lain ialah membiarkan aturan menghasilkan pecahan untuk jumlah benda, atau menganggap setiap data diskret pasti berasal dari proses yang secara fisik diskret.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh diskret</h3></summary>
-
+  <summary><h3>C. Diskritisasi waktu dan ruang untuk pendekatan komputasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana domain kontinu diganti oleh kisi berhingga agar persoalan dapat dihitung secara numerik. Pembahasan berpusat pada rumus pendekatan, ukuran langkah, dan sumber galat; bukan pada pembuktian konvergensi atau perangkat lunak tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh diskret secara tepat dalam rangkaian model kontinu dan diskret. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh diskret dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh diskret dalam model kontinu dan diskret</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh diskret dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh diskret) diurai lebih dulu, sebab kekeliruan pada model kontinu dan diskret umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh diskret bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh diskret dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kontinu dan diskret diambil kasus yang memuat contoh diskret, lalu contoh diskret dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh diskret dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh diskret harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model kontinu dan diskret. Ruang subbab sebelumnya ("Contoh kontinu") dan subbab berikutnya ("Pengaruh pilihan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kontinu" sebagai bekal masuk; tanpa bekal itu, contoh diskret kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh pilihan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kontinu dan diskret dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membentuk kisi waktu atau ruang, menerapkan beda hingga sederhana, dan menafsirkan pengaruh ukuran langkah terhadap ketelitian. Pembaca dapat membedakan nilai hampiran komputasi dari solusi eksak.</p>
+  <h4>Poin bahasan</h4><p>Diskritisasi waktu mengganti interval kontinu dengan titik tₙ = t₀ + nΔt. Diskritisasi ruang membagi domain menjadi titik atau sel berjarak Δx. Turunan dapat dihampiri menggunakan selisih maju, selisih mundur, atau selisih tengah; setiap pilihan memiliki galat pemotongan dan biaya komputasi yang berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δt adalah ukuran langkah waktu, Δx ukuran langkah ruang, dan xₙ hampiran x(tₙ). Selisih maju untuk turunan pertama ialah [xₙ₊₁ − xₙ]/Δt, yang menghampiri x′(tₙ). Galat pemotongan adalah selisih akibat penggantian operasi kontinu oleh rumus diskret; galat pembulatan dapat pula muncul dalam aritmetika komputer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk persamaan x′ = f(t, x), skema Euler maju ialah xₙ₊₁ = xₙ + Δt f(tₙ, xₙ). Tetapkan kondisi awal dan interval, pilih Δt, hitung nilai berurutan, lalu ulangi dengan langkah lebih kecil untuk membandingkan hasil. Untuk fungsi u(x), turunan kedua di titik interior dapat dihampiri dengan [uᵢ₊₁ − 2uᵢ + uᵢ₋₁]/(Δx)².</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk x′ = −2x, x(0) = 1, dan Δt = 0,1, Euler maju memberi x₁ = 1 + 0,1(−2 × 1) = 0,8. Langkah kedua memberi x₂ = 0,8 + 0,1(−2 × 0,8) = 0,64; nilai eksak pada t = 0,2 adalah e⁻⁰·⁴ ≈ 0,6703, sehingga hampiran dua langkah ini lebih kecil sekitar 0,0303. Latihan terarah: gunakan Δt = 0,05 untuk menghitung dua langkah pertama pada model yang sama, lalu bandingkan x₂ dengan nilai eksak dan hampiran Δt = 0,1.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menyajikan analisis kestabilan formal, metode adaptif, atau skema khusus untuk persamaan diferensial parsial. Penjelasan galat bersifat pengantar dan tidak menggantikan analisis numerik yang lebih lanjut.</p>
+  <h4>Keterkaitan</h4><p>Diskritisasi menghubungkan model kontinu pada subbab A dengan perhitungan berulang yang menyerupai persamaan beda pada subbab B. Hasilnya dapat dipakai dalam metode numerik dan simulasi, dua pendekatan pemecahan yang termasuk toolbox buku ini. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengira hasil numerik sebagai nilai eksak atau memperkecil Δt tanpa memeriksa konsistensi satuan dan perubahan hasil. Pada diskritisasi ruang, kesalahan yang sering terjadi ialah menerapkan rumus titik interior pada batas tanpa menetapkan kondisi batas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengaruh pilihan langkah</h3></summary>
-
+  <summary><h3>D. Pendekatan kontinu terhadap populasi atau antrean besar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerangkan kapan jumlah objek yang secara hakiki diskret dapat dihampiri sebagai besaran kontinu karena skalanya besar. Contoh diarahkan pada aliran dan antrean, bukan pada model pertumbuhan populasi yang cakupannya berada dalam Buku 09.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh pilihan langkah secara tepat dalam rangkaian model kontinu dan diskret. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh pilihan langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengaruh pilihan langkah dalam model kontinu dan diskret</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh pilihan langkah sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (pengaruh pilihan langkah) diurai lebih dulu, sebab kekeliruan pada model kontinu dan diskret umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh pilihan langkah diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh pilihan langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh pilihan langkah dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada pengaruh pilihan langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh pilihan langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh pilihan langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model kontinu dan diskret. Ruang subbab sebelumnya ("Contoh diskret") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh diskret" sebagai bekal masuk; tanpa bekal itu, pengaruh pilihan langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh pilihan langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh pilihan langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model kontinu dan diskret. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nash tanggapan terbaik dan strategi campuran titik pelana, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menilai alasan penggunaan pendekatan kontinu untuk jumlah besar, menghitung perubahan agregat melalui laju masuk dan keluar, serta menyatakan keterbatasan hampiran tersebut. Pembaca dapat membedakan jumlah aktual dari nilai rata-rata atau nilai kontinu yang dipakai untuk analisis.</p>
+  <h4>Poin bahasan</h4><p>Jumlah individu atau pelanggan bersifat diskret, tetapi ketika jumlahnya besar, perubahan agregat sering lebih mudah diringkas dengan fungsi bernilai riil. Dalam pendekatan aliran, laju masuk dan laju keluar menentukan perubahan bersih. Hampiran kontinu dapat merangkum kecenderungan rata-rata, tetapi tidak dengan sendirinya menggambarkan variasi acak, identitas individu, atau batas kapasitas secara tepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>N(t) menyatakan jumlah agregat yang dihampiri sebagai fungsi riil terhadap waktu, λ(t) laju masuk, dan μ(t) laju keluar, dengan satuan jumlah per satuan waktu. Untuk sistem antrean, Q(t) dapat menyatakan jumlah yang menunggu; nilai aktualnya bilangan bulat, sedangkan hampiran kontinu Q(t) dapat berupa riil. Laju bersih adalah λ(t) − μ(t) selama asumsi sistem dan rentang yang dikaji mendukung neraca tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Model neraca kontinu paling sederhana ialah dN/dt = λ(t) − μ(t). Untuk laju konstan, perubahan selama interval Δt dihampiri dengan ΔN ≈ (λ − μ)Δt. Tentukan batas bawah dan kapasitas, hitung perubahan, lalu periksa apakah hasil hampiran tetap bermakna; jika jumlah kecil atau lonjakan individual dominan, gunakan representasi diskret atau stokastik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah pusat layanan menerima rata-rata λ = 42 pelanggan per jam dan menyelesaikan μ = 38 pelanggan per jam. Jika antrean awal dihampiri Q(0) = 120 pelanggan dan laju dianggap konstan selama 0,5 jam, maka Q(0,5) ≈ 120 + (42 − 38) × 0,5 = 122 pelanggan. Latihan terarah: gunakan Q(0) = 75, λ = 30 pelanggan per jam, dan μ = 36 pelanggan per jam selama 2 jam; hitung hampiran kontinu, lalu jelaskan mengapa hasil yang negatif menandakan asumsi atau rentang penerapan model perlu ditinjau.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membangun teori antrean, distribusi waktu tunggu, atau model pertumbuhan populasi. Pendekatan neraca yang diberikan hanya berlaku selama asumsi laju agregat dan batas sistem yang digunakan masih sesuai.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menerapkan gagasan variabel kontinu pada besaran yang secara alami merupakan hitungan diskret, sehingga memperjelas bahwa pilihan representasi bergantung pada tujuan dan skala. Jika variasi kedatangan atau layanan penting, pendekatan ini dapat dilengkapi simulasi atau model stokastik. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menafsirkan hasil kontinu sebagai jumlah aktual pecahan orang atau mengabaikan batas Q ≥ 0 dan kapasitas sistem. Kesalahan lain ialah menganggap laju rata-rata konstan selalu mewakili perubahan pada setiap interval pendek.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Model hibrida yang memadukan lonjakan diskret dan evolusi kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas sistem yang berkembang secara kontinu di antara kejadian, tetapi mengalami perubahan seketika pada waktu tertentu. Fokusnya adalah notasi dan urutan pembaruan keadaan, bukan teori kendali atau analisis kestabilan sistem hibrida.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian model kontinu dan diskret. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model kontinu dan diskret.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam model kontinu dan diskret</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model kontinu dan diskret, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kontinu dan diskret diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model kontinu dan diskret. Ruang subbab sebelumnya ("Pengaruh pilihan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh pilihan langkah" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model kontinu dan diskret untuk dipakai pada bab berikutnya, "Model linear dan nonlinier". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kontinu dan diskret dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi bagian kontinu dan diskret dalam satu model, menyatakan aturan evolusi di antara kejadian, dan menghitung lonjakan keadaan saat suatu peristiwa terjadi. Pembaca juga dapat membedakan perubahan seketika dari perubahan yang berlangsung selama interval.</p>
+  <h4>Poin bahasan</h4><p>Model hibrida menggabungkan variabel kontinu, seperti suhu atau posisi, dengan kejadian diskret, seperti sakelar yang berpindah keadaan atau benda yang menerima impuls. Di antara kejadian, keadaan mengikuti persamaan diferensial; pada waktu kejadian, aturan lompatan mengubah keadaan. Pemicu kejadian dapat ditentukan oleh waktu, ambang keadaan, atau logika pengendali.</p>
+  <h4>Definisi &amp; notasi</h4><p>tₖ menyatakan waktu kejadian ke-k, x(tₖ⁻) keadaan tepat sebelum kejadian, dan x(tₖ⁺) keadaan tepat sesudahnya. Aturan lompatan ditulis x(tₖ⁺) = R(x(tₖ⁻)), sedangkan evolusi di antara kejadian dapat ditulis x′ = f(x, q), dengan q keadaan diskret, misalnya posisi sakelar. Perbedaan tanda − dan + menandai sisi sebelum dan sesudah kejadian pada waktu yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menyusun model, tetapkan keadaan kontinu x dan keadaan diskret q, nyatakan persamaan evolusi selama q tetap, tentukan pemicu kejadian, lalu berikan aturan pembaruan x dan q saat pemicu tercapai. Setelah lompatan, lanjutkan evolusi dari keadaan pascakejadian. Periksa agar urutan kejadian tidak ambigu dan aturan lompatan menjaga batas fisik yang relevan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: kecepatan benda di antara tumbukan berkurang menurut v′ = −2 m/s², dengan v(0) = 10 m/s. Tepat pada t = 3 s, sebelum tumbukan, v(3⁻) = 10 − 2 × 3 = 4 m/s; jika aturan tumbukan memberi v(3⁺) = −0,6v(3⁻), maka v(3⁺) = −2,4 m/s. Latihan terarah: sebuah tangki memiliki volume V(0) = 20 L dan bertambah menurut V′ = 1,5 L/menit; pada t = 4 menit, katup membuang 7 L seketika. Hitung V(4⁻) dan V(4⁺), lalu tuliskan aturan lompatan yang digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penurunan model mekanika tumbukan, desain pengendali, atau klasifikasi formal semua sistem hibrida. Contoh hanya menunjukkan struktur perubahan kontinu dan aturan lompatan diskret.</p>
+  <h4>Keterkaitan</h4><p>Model hibrida menyatukan representasi kontinu pada subbab A dan representasi diskret pada subbab B. Simulasi hibrida dapat menggabungkan langkah numerik di antara kejadian dengan penerapan aturan lompatan saat pemicu tercapai. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerapkan aturan lompatan selama seluruh interval, padahal perubahan itu hanya terjadi seketika. Kesalahan lain ialah tidak membedakan keadaan sebelum dan sesudah kejadian, sehingga pembaruan dapat diterapkan dua kali atau tidak diterapkan sama sekali.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Model linear dan nonlinier</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui ciri kelinieran; Contoh linear; Contoh nonlinier; Akibat bagi cara menyelesaikan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model linear dan nonlinier sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedakan model linear dan nonlinier melalui sifat matematisnya, lalu membahas linearisasi lokal, konsekuensi nonlinieritas, dan uji diagnostik yang dapat diterapkan pada perumusan masalah. Pembahasan berfokus pada bentuk persamaan dan pilihan pendekatan pemecahan; siklus pemodelan terperinci, analisis dimensi, dan model pertumbuhan populasi berada di luar cakupan.</p>
   <details>
-  <summary><h3>A. Ciri kelinieran</h3></summary>
-
+  <summary><h3>A. Sifat superposisi, homogenitas, dan aditivitas pada model linear</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menguji linearitas melalui homogenitas dan aditivitas, termasuk pada fungsi dan operator. Contoh dibatasi pada pemetaan masukan-ke-keluaran yang dapat diuji dengan perhitungan langsung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ciri kelinieran secara tepat dalam rangkaian model linear dan nonlinier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ciri kelinieran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ciri kelinieran dalam model linear dan nonlinier</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ciri kelinieran, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — ciri kelinieran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model linear dan nonlinier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ciri kelinieran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ciri kelinieran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model linear dan nonlinier yang memuat ciri kelinieran: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada ciri kelinieran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ciri kelinieran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ciri kelinieran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model linear dan nonlinier dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh linear") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ciri kelinieran meletakkan bekal bagi seluruh rangkaian model linear dan nonlinier. Ke depan, hasilnya diteruskan ke "Contoh linear", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa apakah suatu pemetaan memenuhi sifat linear, membedakan pemetaan linear dari model yang hanya tampak berbentuk garis, serta menggunakan prinsip superposisi untuk menggabungkan respons terhadap masukan.</p>
+  <h4>Poin bahasan</h4><p>Untuk pemetaan T, linearitas berarti T(a u + b v) = aT(u) + bT(v) untuk semua masukan u, v dan skalar a, b. Sifat ini setara dengan dua syarat: aditivitas, T(u + v) = T(u) + T(v), dan homogenitas, T(cu) = cT(u). Pada persamaan y = Ax, bentuk tanpa suku tambahan memenuhi linearitas terhadap x; persamaan y = Ax + b dengan b tidak nol bersifat afin, bukan linear terhadap x.</p>
+  <h4>Definisi &amp; notasi</h4><p>u dan v menyatakan masukan, c menyatakan skalar, T menyatakan pemetaan atau operator, dan y menyatakan keluaran. Prinsip superposisi adalah konsekuensi linearitas: respons gabungan terhadap masukan gabungan sama dengan gabungan berbobot dari respons masing-masing.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji aditivitas dengan membandingkan T(u + v) dan T(u) + T(v); uji homogenitas dengan membandingkan T(cu) dan cT(u). Jika salah satu syarat gagal untuk setidaknya satu pilihan masukan atau skalar, T tidak linear. Untuk sistem linear y = Ax, keluaran dari masukan u + v adalah A(u + v) = Au + Av.</p>
+  <h4>Contoh &amp; latihan</h4><p><em>Contoh terhitung:</em> Misalkan biaya proses dinyatakan oleh T(x) = 5x, dengan x dalam kilogram dan keluaran dalam satuan biaya. Untuk x₁ = 2 dan x₂ = 3, T(2 + 3) = 25, sedangkan T(2) + T(3) = 10 + 15 = 25; untuk c = 4, T(4 × 2) = 40 = 4T(2). Kedua uji terpenuhi. <em>Latihan terarah:</em> Uji aditivitas dan homogenitas untuk T(x) = 5x + 7 dengan x₁ = 2, x₂ = 3, dan c = 4; tentukan apakah T linear terhadap x dan jelaskan peran konstanta 7.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menguji linearitas pemetaan, bukan membahas seluruh penyelesaian sistem persamaan linear atau syarat keberadaan solusi. Pembahasan tentang satuan dan konsistensi dimensi juga tidak dikembangkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Sifat superposisi menjadi pembanding utama ketika ciri nonlinier dibahas pada Subbab B. Uji yang sama digunakan kembali sebagai bagian dari pemeriksaan perumusan masalah pada Subbab E. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap persamaan dengan grafik berupa garis sebagai pemetaan linear, padahal suku konstanta tak nol menghasilkan pemetaan afin. Kesalahan lain ialah hanya memeriksa aditivitas atau hanya homogenitas, bukan keduanya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh linear</h3></summary>
-
+  <summary><h3>B. Ciri nonlinier: interaksi peubah, ambang batas, dan kejenuhan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenali sumber nonlinieritas yang lazim muncul pada model terapan, yaitu hasil kali antarpeubah, fungsi ambang, dan respons yang jenuh. Contoh menggunakan hubungan laju proses terhadap konsentrasi, tanpa mengembangkan model pertumbuhan populasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh linear secara tepat dalam rangkaian model linear dan nonlinier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh linear tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh linear dalam model linear dan nonlinier</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh linear, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh linear — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model linear dan nonlinier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh linear.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh linear, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model linear dan nonlinier yang memuat contoh linear: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada contoh linear baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh linear diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh linear, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model linear dan nonlinier. Ruang subbab sebelumnya ("Ciri kelinieran") dan subbab berikutnya ("Contoh nonlinier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ciri kelinieran" sebagai bekal masuk; tanpa bekal itu, contoh linear kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh nonlinier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi bentuk aljabar atau perilaku respons yang melanggar superposisi, serta menjelaskan makna interaksi, ambang, dan kejenuhan dalam konteks penerapan.</p>
+  <h4>Poin bahasan</h4><p>Interaksi muncul, misalnya, pada suku xy atau x²; kontribusi satu peubah kemudian bergantung pada nilai peubah lain atau pada tingkat x itu sendiri. Ambang batas membuat respons berubah aturan setelah masukan melewati nilai tertentu. Kejenuhan menyebabkan tambahan masukan menghasilkan tambahan keluaran yang makin kecil, sehingga hubungan tidak lagi proporsional.</p>
+  <h4>Definisi &amp; notasi</h4><p>x dan y adalah peubah masukan; k, K, dan θ adalah parameter. Suku interaksi xy menggabungkan dua peubah dalam satu suku. Fungsi ambang dapat ditulis max(0, x − θ), sedangkan bentuk jenuh sederhana dapat dinyatakan sebagai f(x) = Vx/(K + x), untuk x ≥ 0 dan V, K &gt; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah terdapat pangkat selain satu, hasil kali antarpeubah, pembagian dengan ekspresi yang memuat peubah, fungsi potongan, atau kurvatur yang bergantung pada masukan. Untuk menguji superposisi, pilih dua masukan sederhana dan bandingkan f(x₁ + x₂) dengan f(x₁) + f(x₂). Untuk mengenali kejenuhan pada f(x) = Vx/(K + x), perhatikan bahwa f(x) mendekati V ketika x membesar.</p>
+  <h4>Contoh &amp; latihan</h4><p><em>Contoh terhitung:</em> Laju proses jenuh dinyatakan oleh f(x) = 12x/(3 + x), dengan x dalam satuan konsentrasi dan f dalam satuan laju. Pada x = 3, f(3) = 36/6 = 6; pada x = 9, f(9) = 108/12 = 9, sehingga pelipatan konsentrasi tidak melipatgandakan laju. <em>Latihan terarah:</em> Untuk g(x, y) = 2x + 3y + xy, hitung g(1, 2), g(2, 2), dan g(1, 2) + g(1, 0); identifikasi suku yang menyebabkan interaksi dan uji apakah prinsip superposisi berlaku.</p>
+  <h4>Batas Cakupan</h4><p>Contoh hanya memperkenalkan bentuk nonlinier dan interpretasi dasarnya. Penurunan model proses tertentu, penaksiran parameter, serta model pertumbuhan populasi tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Ciri-ciri ini memberi alasan untuk memeriksa linearitas sebelum memilih metode pemecahan. Linearisasi lokal pada Subbab C dapat mendekati perilaku model nonlinier di sekitar satu titik, tetapi tidak menghapus nonlinieritas pada seluruh rentang masukan. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap keberadaan satu suku linear membuat seluruh model linear, meskipun terdapat suku xy atau x². Kesalahan lain ialah menyamakan kejenuhan dengan ambang: kejenuhan mengurangi pertambahan respons secara bertahap, sedangkan ambang mengubah aturan atau mengaktifkan respons pada nilai tertentu.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh nonlinier</h3></summary>
-
+  <summary><h3>C. Linearisasi lokal di sekitar titik operasi atau kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan pendekatan Taylor orde pertama untuk mengganti model nonlinier dengan model linear lokal di sekitar titik yang dipilih. Validitas pendekatan dibatasi pada lingkungan titik operasi atau kesetimbangan, bukan seluruh domain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh nonlinier secara tepat dalam rangkaian model linear dan nonlinier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh nonlinier — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh nonlinier dalam model linear dan nonlinier</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh nonlinier, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (contoh nonlinier) diurai lebih dulu, sebab kekeliruan pada model linear dan nonlinier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh nonlinier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh nonlinier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model linear dan nonlinier yang memuat contoh nonlinier: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada contoh nonlinier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh nonlinier diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh nonlinier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model linear dan nonlinier. Ruang subbab sebelumnya ("Contoh linear") dan subbab berikutnya ("Akibat bagi cara menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh linear" sebagai bekal masuk; tanpa bekal itu, contoh nonlinier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akibat bagi cara menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung linearisasi lokal suatu fungsi terdiferensialkan, menyatakan asumsi pendekatannya, dan menilai apakah titik evaluasi sesuai dengan pertanyaan terapan.</p>
+  <h4>Poin bahasan</h4><p>Linearisasi menggunakan nilai fungsi dan kemiringan di titik operasi. Untuk beberapa peubah, kemiringan digeneralisasi menjadi gradien atau matriks Jacobian. Jika titik yang dipilih adalah kesetimbangan suatu sistem, linearisasi membantu mengkaji perubahan kecil di sekitarnya, tetapi tidak otomatis menggambarkan perilaku jauh dari titik tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>x₀ adalah titik operasi, f′(x₀) adalah turunan fungsi di titik itu, dan Δx = x − x₀ adalah gangguan kecil. Linearisasi lokal menyatakan f(x) ≈ f(x₀) + f′(x₀)(x − x₀). Untuk fungsi multipeubah, bentuknya f(x) ≈ f(x₀) + ∇f(x₀)·(x − x₀).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan titik operasi x₀, hitung f(x₀), lalu hitung turunan f′(x₀). Susun pendekatan f(x₀) + f′(x₀)(x − x₀), kemudian nyatakan bahwa galat umumnya dipengaruhi suku berorde dua dan lebih tinggi. Uji pendekatan dengan membandingkan nilai hampiran dan nilai fungsi asli pada beberapa masukan dekat x₀.</p>
+  <h4>Contoh &amp; latihan</h4><p><em>Contoh terhitung:</em> Untuk f(x) = x² di sekitar x₀ = 2, diperoleh f(2) = 4 dan f′(2) = 4, sehingga L(x) = 4 + 4(x − 2). Pada x = 2,1, hampiran memberi L(2,1) = 4,4, sedangkan nilai tepatnya f(2,1) = 4,41; galatnya 0,01. <em>Latihan terarah:</em> Linearisasikan h(x) = √x di sekitar x₀ = 4, lalu gunakan hasilnya untuk memperkirakan √4,2 dan bandingkan dengan kalkulator; catat selisih kedua nilai.</p>
+  <h4>Batas Cakupan</h4><p>Bahasan ini terbatas pada pendekatan turunan orde pertama dan interpretasi galat lokal. Analisis kestabilan menyeluruh, metode perturbasi, dan penurunan solusi eksak persamaan nonlinier tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Linearisasi menghubungkan analisis model nonlinier dengan teknik yang tersedia untuk model linear, khususnya ketika perubahan masukan kecil di sekitar titik acuan. Pilihan metode numerik atau simulasi tetap perlu mempertimbangkan rentang operasi yang hendak dikaji. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan garis singgung sebagai pengganti fungsi asli untuk rentang yang jauh dari titik operasi tanpa memeriksa galat. Kesalahan lain ialah mengabaikan bahwa titik acuan harus sesuai dengan keadaan yang dianalisis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Akibat bagi cara menyelesaikan</h3></summary>
-
+  <summary><h3>D. Dampak nonlinieritas terhadap banyaknya solusi dan kepekaan awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa persamaan nonlinier dapat mempunyai beberapa solusi dan bahwa proses iteratif dapat peka terhadap nilai awal. Pembahasan memakai persamaan dan iterasi sederhana untuk menegaskan perlunya pemeriksaan solusi, bukan untuk merinci algoritme numerik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akibat bagi cara menyelesaikan secara tepat dalam rangkaian model linear dan nonlinier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai akibat bagi cara menyelesaikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok akibat bagi cara menyelesaikan dalam model linear dan nonlinier</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akibat bagi cara menyelesaikan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — akibat bagi cara menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model linear dan nonlinier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akibat bagi cara menyelesaikan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal akibat bagi cara menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model linear dan nonlinier diambil kasus yang memuat akibat bagi cara menyelesaikan, lalu akibat bagi cara menyelesaikan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akibat bagi cara menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akibat bagi cara menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model linear dan nonlinier. Ruang subbab sebelumnya ("Contoh nonlinier") dan subbab berikutnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh nonlinier" sebagai bekal masuk; tanpa bekal itu, akibat bagi cara menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggolongkan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model linear dan nonlinier dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada akibat bagi cara menyelesaikan, kekeliruan khas pembaca adalah tertukar antara akibat bagi cara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan banyaknya solusi suatu persamaan dari satu hasil perhitungan numerik, serta menjelaskan bagaimana tebakan awal memengaruhi solusi yang ditemukan oleh prosedur iteratif.</p>
+  <h4>Poin bahasan</h4><p>Persamaan nonlinier dapat memiliki beberapa akar, satu akar, atau tidak memiliki akar riil, bergantung pada bentuk dan parameter. Metode iteratif biasanya menghasilkan urutan pendekatan yang dipengaruhi tebakan awal; urutan itu dapat menuju akar berbeda, gagal konvergen, atau bergerak tanpa mendekati akar. Karena itu, hasil perlu diuji dengan substitusi dan dibandingkan dengan tebakan awal lain.</p>
+  <h4>Definisi &amp; notasi</h4><p>Akar persamaan f(x) = 0 adalah nilai x yang membuat f(x) bernilai nol. Iterasi xₙ₊₁ = φ(xₙ) menghasilkan pendekatan berurutan dari tebakan awal x₀. Konvergensi berarti urutan pendekatan mendekati suatu nilai batas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk persamaan yang hendak diselesaikan, tulis f(x) = 0 dan periksa kandidat akar melalui faktorisasi, grafik, atau evaluasi numerik. Jika memakai iterasi, tetapkan x₀, hitung beberapa langkah xₙ₊₁ = φ(xₙ), lalu periksa perubahan |xₙ₊₁ − xₙ| dan residu |f(xₙ)|. Ulangi dari tebakan awal berbeda dan jangan menyatakan konvergensi hanya berdasarkan satu langkah.</p>
+  <h4>Contoh &amp; latihan</h4><p><em>Contoh terhitung:</em> Persamaan x² − 5x + 6 = 0 dapat difaktorkan menjadi (x − 2)(x − 3) = 0, sehingga mempunyai dua akar, yaitu 2 dan 3. Satu nilai awal dalam prosedur pencarian akar tidak dengan sendirinya menjamin kedua akar ditemukan. <em>Latihan terarah:</em> Gunakan iterasi xₙ₊₁ = (xₙ + 6/xₙ)/2 untuk memperkirakan akar positif dari x² − 6 = 0, masing-masing dengan x₀ = 1 dan x₀ = 4; hitung tiga langkah untuk tiap nilai awal dan bandingkan hasilnya dengan √6.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini tidak memberikan jaminan konvergensi untuk metode iteratif umum dan tidak membahas seluruh teknik pencarian akar. Kepekaan terhadap kondisi awal dalam sistem dinamik yang kompleks juga berada di luar bahasan.</p>
+  <h4>Keterkaitan</h4><p>Banyaknya solusi dan perilaku iterasi merupakan pertimbangan penting saat memilih pendekatan analitik atau numerik. Toolbox pemecahan juga mencakup simulasi dan heuristik, yang hasilnya tetap perlu ditafsirkan sesuai batas model dan diperiksa terhadap persamaan asal. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap satu keluaran perangkat lunak sebagai bukti bahwa solusi hanya satu atau bahwa solusi tersebut benar. Kesalahan lain ialah menyebut metode gagal hanya karena satu tebakan awal tidak menghasilkan konvergensi, tanpa menguji nilai awal lain atau memeriksa residu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggolongkan model</h3></summary>
-
+  <summary><h3>E. Uji diagnostik linearitas pada perumusan masalah terapan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun pemeriksaan praktis untuk menentukan apakah asumsi linearitas layak digunakan dalam rumusan masalah terapan. Pemeriksaan mencakup bentuk persamaan, prinsip superposisi, rentang data, dan kesesuaian pilihan metode pemecahan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggolongkan model secara tepat dalam rangkaian model linear dan nonlinier. Pada akhir subbab, pembaca sanggup membedakan latihan menggolongkan model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model linear dan nonlinier.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggolongkan model dalam model linear dan nonlinier</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggolongkan model dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — latihan menggolongkan model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model linear dan nonlinier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggolongkan model bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggolongkan model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model linear dan nonlinier diambil kasus yang memuat latihan menggolongkan model, lalu latihan menggolongkan model dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggolongkan model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggolongkan model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model linear dan nonlinier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Akibat bagi cara menyelesaikan") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akibat bagi cara menyelesaikan" sebagai bekal masuk; tanpa bekal itu, latihan menggolongkan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model linear dan nonlinier dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu melakukan diagnosis awal linearitas secara sistematis dan memilih langkah lanjutan yang proporsional, baik memakai penyelesaian analitik, metode numerik, simulasi, maupun heuristik.</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah peubah muncul berpangkat satu dan tidak saling dikalikan, apakah koefisiennya konstan terhadap peubah yang ditinjau, dan apakah suku konstanta menjadikan model afin. Uji respons terhadap penjumlahan dan pengalian skalar; periksa pula apakah data atau konteks menunjukkan ambang, kejenuhan, atau perubahan kemiringan. Jika model hanya mendekati linear pada rentang terbatas, nyatakan rentang tersebut dengan jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model dikatakan linear terhadap peubah x jika operator yang memetakan x ke keluaran memenuhi aditivitas dan homogenitas. Model afin berbentuk y = Ax + b dengan b tak nol; meskipun tidak linear terhadap x, model ini dapat diubah menjadi bentuk linear setelah pemusatan keluaran, y − b = Ax, jika b diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan berikut: identifikasi peubah dan parameter; tandai suku pangkat, hasil kali, pembagian, atau fungsi potongan; uji T(u + v) = T(u) + T(v) dan T(cu) = cT(u); bandingkan prediksi dengan data pada rentang operasi; lalu catat asumsi dan keterbatasannya. Untuk model linear yang layak, pertimbangkan analisis aljabar; untuk bentuk yang lebih rumit, pertimbangkan metode numerik atau simulasi, dan gunakan heuristik sebagai pendekatan yang perlu divalidasi.</p>
+  <h4>Contoh &amp; latihan</h4><p><em>Contoh terhitung:</em> Model kalibrasi y = 2,5x + 4 memiliki kemiringan tetap, tetapi tidak linear terhadap x karena konstanta 4. Pada x = 2, y = 9; jika respons dipusatkan sebagai z = y − 4, diperoleh z = 2,5x, yang linear terhadap x. <em>Latihan terarah:</em> Diagnosis model biaya C(q) = 3q + 0,2q² untuk q = 1 dan q = 2. Bandingkan C(1 + 1) dengan C(1) + C(1), tentukan apakah model linear terhadap q, lalu sarankan satu alasan terapan yang mungkin mendasari suku kuadrat.</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis ini merupakan pemeriksaan awal, bukan bukti bahwa model sesuai dengan mekanisme nyata atau bahwa parameternya telah tervalidasi. Perumusan siklus pemodelan secara lengkap, analisis dimensi, dan pembahasan domain terapan khusus tidak termasuk di sini.</p>
+  <h4>Keterkaitan</h4><p>Uji ini merangkum sifat linear pada Subbab A dan ciri nonlinier pada Subbab B, sambil mempertimbangkan keterbatasan linearisasi lokal dari Subbab C. Dampak banyaknya solusi dan tebakan awal pada Subbab D membantu menentukan kehati-hatian yang diperlukan saat menggunakan metode numerik atau simulasi. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan model linear hanya dari kecocokan garis pada beberapa titik data, tanpa menguji struktur persamaan dan rentang penggunaannya. Kesalahan lain ialah memilih metode pemecahan sebelum menetapkan peubah, asumsi, dan kriteria untuk memeriksa hasil.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa alasan penggolongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian model linear dan nonlinier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa alasan penggolongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam model linear dan nonlinier</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa alasan penggolongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model linear dan nonlinier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model linear dan nonlinier yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model linear dan nonlinier. Ruang subbab sebelumnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggolongkan model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model linear dan nonlinier untuk dipakai pada bab berikutnya, "Tingkat kerumitan model". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Tingkat kerumitan model</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui model ramping; Model kaya peubah; Untung rugi keduanya; Cara memilih tingkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tingkat kerumitan model sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara memilih dan mengembangkan tingkat kerumitan model dengan mempertimbangkan tujuan, bukti, dan kemampuan analisis. Pembahasan dibatasi pada prinsip parsimoni, fidelitas, hierarki model, risiko overfitting, dan penambahan kompleksitas bertahap; rincian siklus pemodelan dan topik khusus buku lain tidak dibahas.</p>
   <details>
-  <summary><h3>A. Model ramping</h3></summary>
-
+  <summary><h3>A. Prinsip parsimoni dan pisau cukur Occam dalam pemodelan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan alasan memilih model paling sederhana yang tetap memadai untuk menjawab pertanyaan. Kesederhanaan dinilai berdasarkan kecocokan terhadap tujuan dan bukti, bukan sekadar sedikitnya simbol atau parameter.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model ramping secara tepat dalam rangkaian tingkat kerumitan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok model ramping tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model ramping dalam tingkat kerumitan model</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model ramping sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (model ramping) diurai lebih dulu, sebab kekeliruan pada tingkat kerumitan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model ramping diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model ramping pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model ramping dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada model ramping, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model ramping yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model ramping dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tingkat kerumitan model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Model kaya peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, model ramping meletakkan bekal bagi seluruh rangkaian tingkat kerumitan model. Ke depan, hasilnya diteruskan ke "Model kaya peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model ramping sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan model dengan tingkat kerumitan berbeda dan memilih model yang cukup menjelaskan data tanpa menambahkan asumsi atau parameter yang belum diperlukan. Prinsip parsimoni membantu membatasi model, tetapi tidak membenarkan pengabaian mekanisme yang penting bagi keputusan.</p>
+  <h4>Poin bahasan</h4><p>Pisau cukur Occam adalah kaidah praktis untuk menghindari kerumitan yang tidak didukung bukti; kaidah ini bukan pernyataan bahwa model paling sederhana selalu benar. Bandingkan model berdasarkan tujuan, kecocokan terhadap data, jumlah parameter, interpretabilitas, dan konsekuensi kesalahan. Model dengan satu parameter lebih sedikit dapat lebih berguna jika ketepatan prediksi dan kecocokan pada rentang penggunaan tetap memadai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan data pengamatan adalah pasangan (xᵢ, yᵢ), dengan i = 1, …, n. Model M memetakan masukan x ke prediksi ŷ = f(x; θ), dengan θ sebagai vektor parameter. Ukuran kecocokan berupa jumlah kuadrat galat, SSE(M) = Σᵢ₌₁ⁿ(yᵢ − ŷᵢ)², sedangkan k menyatakan banyaknya parameter yang diestimasi. SSE lebih kecil tidak otomatis berarti model lebih baik apabila penurunannya dicapai dengan banyak parameter tambahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan model kandidat, tetapkan dahulu tujuan dan ukuran kecocokan, lalu hitung ukuran tersebut pada data yang sama. Sebagai aturan penyaringan sederhana, gunakan skor J(M) = SSE(M) + λk, dengan λ &gt; 0 sebagai penalti kompleksitas yang ditetapkan sebelum membandingkan hasil; skor terendah menjadi kandidat, bukan keputusan otomatis. Periksa juga apakah parameter dapat ditafsirkan, apakah prediksi sesuai kebutuhan, dan apakah kesimpulan berubah secara berarti ketika asumsi model diuji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk data kalibrasi sensor, model M₁ memakai satu parameter kemiringan dan menghasilkan SSE = 12, sedangkan M₂ memakai kemiringan dan intersep serta menghasilkan SSE = 8. Jika λ = 3, maka J(M₁) = 12 + 3(1) = 15 dan J(M₂) = 8 + 3(2) = 14; menurut skor ini M₂ dipilih, meskipun keunggulannya kecil dan perlu dinilai terhadap tujuan penggunaan. Latihan: bandingkan model dengan k = 2, SSE = 15 dan model dengan k = 4, SSE = 9 menggunakan λ = 2; hitung kedua skor, tentukan kandidat, lalu jelaskan satu alasan praktis untuk memeriksa model selain skor tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan satu penalti kompleksitas yang berlaku untuk semua masalah dan tidak membahas pembuktian formal pisau cukur Occam. Pemilihan λ, ukuran galat, dan kriteria kecukupan harus disesuaikan dengan mutu data serta tujuan penerapan.</p>
+  <h4>Keterkaitan</h4><p>Prinsip parsimoni menjadi dasar untuk membandingkan model pada hierarki di Subbab C dan mengendalikan penambahan parameter di Subbab D–E. Cara menyusun model sebagai representasi matematis dan membandingkan pendekatan pemecahan sejalan dengan cakupan umum Meerschaert (2013) serta Giordano, Fox, Horton, dan Weir (2009/2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan sederhana dengan selalu lebih akurat, memilih model hanya karena SSE terkecil, atau memberi penalti parameter tanpa menetapkan dasar perbandingannya. Hindari pula menghapus variabel yang secara substansial memengaruhi keputusan hanya demi memperoleh bentuk yang ringkas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Model kaya peubah</h3></summary>
-
+  <summary><h3>B. Pertukaran antara fidelitas terhadap realitas dan keterlacakan analisis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pertukaran antara representasi proses nyata yang lebih rinci dan kemudahan untuk menelusuri perhitungan serta alasan di balik hasil. Fokusnya adalah memilih rincian yang relevan bagi pertanyaan, bukan menyalin seluruh kompleksitas sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model kaya peubah secara tepat dalam rangkaian tingkat kerumitan model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model kaya peubah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok model kaya peubah dalam tingkat kerumitan model</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model kaya peubah sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — model kaya peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tingkat kerumitan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model kaya peubah diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model kaya peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model kaya peubah dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada model kaya peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model kaya peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model kaya peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tingkat kerumitan model. Ruang subbab sebelumnya ("Model ramping") dan subbab berikutnya ("Untung rugi keduanya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model ramping" sebagai bekal masuk; tanpa bekal itu, model kaya peubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Untung rugi keduanya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model kaya peubah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menilai apakah penambahan mekanisme atau variabel meningkatkan fidelitas yang berguna, dan apakah manfaat tersebut sepadan dengan berkurangnya keterlacakan. Hasil penilaian dinyatakan sebagai pilihan model yang dapat dijelaskan serta batas penggunaan yang eksplisit.</p>
+  <h4>Poin bahasan</h4><p>Fidelitas mengacu pada seberapa baik struktur model merepresentasikan aspek sistem nyata yang relevan, bukan pada banyaknya detail semata. Keterlacakan berarti asumsi, masukan, langkah hitung, dan keluaran dapat diikuti serta diperiksa. Model rinci dapat memerlukan data sulit diperoleh dan menghasilkan banyak parameter yang saling berpengaruh; model ringkas mungkin lebih transparan, tetapi dapat melewatkan variasi yang penting. Pilihan bergantung pada tujuan: penjelasan, perkiraan, atau dukungan keputusan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Anggap P sebagai ukuran galat prediksi pada besaran yang relevan; nilai lebih kecil menunjukkan kecocokan lebih baik menurut ukuran tersebut. Anggap T sebagai ukuran keterlacakan, misalnya jumlah langkah perhitungan yang perlu diaudit atau jumlah parameter yang harus ditafsirkan; ukuran ini bersifat operasional dan harus didefinisikan untuk proyek. Untuk dua model, selisih manfaat prediksi dapat ditulis ΔP = P_ringkas − P_rinci, sedangkan tambahan beban keterlacakan adalah ΔT = T_rinci − T_ringkas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan keluaran yang penting dan toleransi galatnya terlebih dahulu. Bangun model ringkas dan model dengan satu mekanisme tambahan, lalu bandingkan P pada kondisi penggunaan yang sama serta dokumentasikan perubahan T. Jika ΔP positif dan cukup besar untuk mengubah keputusan, tambahan rincian mungkin beralasan; jika penurunan galat tidak berarti bagi keputusan atau tidak dapat diverifikasi dengan data yang tersedia, pertahankan model yang lebih mudah ditelusuri. Catat asumsi dan rentang kondisi yang mendukung perbandingan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki diperkirakan mengalirkan air selama 10 menit. Model ringkas menganggap laju tetap 2 L/menit, sehingga volume keluar diperkirakan V = 2 × 10 = 20 L. Model rinci membagi waktu menjadi dua interval: 5 menit pertama pada 2,2 L/menit dan 5 menit berikutnya pada 1,8 L/menit; hasilnya V = 5(2,2) + 5(1,8) = 20 L. Rincian laju berubah tidak mengubah total pada contoh ini, tetapi dapat membantu jika keluaran per interval penting. Latihan: bandingkan model laju tetap 3 L/menit selama 8 menit dengan model dua interval masing-masing 4 menit pada 3,4 dan 2,6 L/menit; hitung volume total keduanya dan tentukan kondisi ketika rincian interval lebih berguna.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan analisis dimensi, proporsionalitas, atau kesamaan bentuk, yang dibahas pada Buku 04 dan Buku 03. Pembahasan tidak menetapkan ukuran universal untuk fidelitas ataupun keterlacakan; keduanya harus didefinisikan sesuai keluaran dan kebutuhan pemeriksaan.</p>
+  <h4>Keterkaitan</h4><p>Pertukaran ini melengkapi prinsip parsimoni pada Subbab A: model sederhana dipertahankan hanya selama cukup untuk tujuan. Gagasan pemodelan dan simulasi sebagai representasi yang perlu dinilai terhadap sistem dan tujuan penggunaan juga sejalan dengan Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap model dengan detail terbanyak pasti paling realistis, atau menganggap model yang mudah dihitung pasti cukup untuk keputusan. Kesalahan lain adalah membandingkan galat dari keluaran atau kondisi yang berbeda, sehingga manfaat tambahan rincian tidak dapat ditafsirkan secara adil.</p>
   </details>
-
   <details>
-  <summary><h3>C. Untung rugi keduanya</h3></summary>
-
+  <summary><h3>C. Hierarki model: dari model mainan hingga model skala penuh</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun model sebagai tingkatan yang meningkat dalam cakupan dan rincian, dari bentuk sederhana untuk menguji gagasan hingga model yang mewakili komponen sistem lebih lengkap. Setiap tingkat harus memiliki fungsi yang jelas dan dapat dibandingkan dengan tingkat lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan untung rugi keduanya secara tepat dalam rangkaian tingkat kerumitan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok untung rugi keduanya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok untung rugi keduanya dalam tingkat kerumitan model</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: untung rugi keduanya dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — untung rugi keduanya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tingkat kerumitan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada untung rugi keduanya bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal untung rugi keduanya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tingkat kerumitan model diambil kasus yang memuat untung rugi keduanya, lalu untung rugi keduanya dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data untung rugi keduanya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga untung rugi keduanya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tingkat kerumitan model. Ruang subbab sebelumnya ("Model kaya peubah") dan subbab berikutnya ("Cara memilih tingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model kaya peubah" sebagai bekal masuk; tanpa bekal itu, untung rugi keduanya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memilih tingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tingkat kerumitan model dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada untung rugi keduanya, kekeliruan khas pembaca adalah tertukar antara untung rugi keduanya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membangun hierarki model yang mendukung pemeriksaan asumsi secara bertahap. Pembaca juga mampu menjelaskan kapan model mainan bermanfaat dan bukti apa yang diperlukan sebelum beralih ke model yang lebih lengkap.</p>
+  <h4>Poin bahasan</h4><p>Model mainan sengaja menyederhanakan sistem untuk menguji struktur, satuan keluaran, atau perilaku dasar. Model antara menambahkan komponen yang telah didukung data atau kebutuhan analisis. Model skala penuh mencakup rincian yang diperlukan untuk penggunaan sasaran, tetapi tetap tidak identik dengan sistem nyata. Setiap tingkat sebaiknya mempertahankan definisi keluaran yang sama agar hasilnya dapat dibandingkan, serta menyatakan asumsi, parameter, dan rentang penerapan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan M₀, M₁, dan M₂ berturut-turut menyatakan model mainan, model antara, dan model skala penuh. Dengan data uji yang sama, eⱼ menyatakan galat model Mⱼ dan kⱼ jumlah parameternya. Hierarki yang bertambah kompleks biasanya memiliki k₀ ≤ k₁ ≤ k₂, tetapi hubungan ini tidak menjamin e₂ ≤ e₁ ≤ e₀ pada data baru atau di luar kondisi kalibrasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan keluaran dan data pembanding, kemudian rumuskan M₀ dengan asumsi minimum. Tambahkan satu komponen pada M₁ dan catat perubahan prediksi; lanjutkan ke M₂ hanya jika komponen tambahan diperlukan dan dapat ditentukan dari data atau pengetahuan yang tersedia. Hitung eⱼ = Σᵢ(yᵢ − ŷᵢ,ⱼ)² pada himpunan pembanding yang sama, lalu laporkan eⱼ, kⱼ, dan asumsi tiap tingkat. Periksa apakah perbedaan hasil mengubah interpretasi atau keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk memperkirakan waktu pemrosesan 100 berkas, model mainan M₀ menganggap waktu tetap 0,5 detik per berkas: T₀ = 100 × 0,5 = 50 detik. Model antara M₁ memisahkan biaya tetap 8 detik dan waktu 0,42 detik per berkas: T₁ = 8 + 100(0,42) = 50 detik. Keduanya memberi total sama pada 100 berkas, tetapi dapat berbeda untuk jumlah berkas lain karena struktur biaya berbeda. Latihan: susun model mainan T₀ = 0,6n dan model antara T₁ = 5 + 0,5n; hitung waktu untuk n = 20 dan n = 80, lalu jelaskan data tambahan apa yang diperlukan sebelum memilih model untuk perencanaan kapasitas.</p>
+  <h4>Batas Cakupan</h4><p>Model skala penuh tetap merupakan penyederhanaan dan tidak dimaksudkan untuk mencakup setiap keadaan yang mungkin. Subbab ini tidak membahas siklus empat fase pemodelan secara terperinci karena cakupan tersebut merupakan milik Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Hierarki ini menerapkan prinsip parsimoni dan pertukaran fidelitas-keterlacakan pada Subbab A–B. Perbandingan tingkat model juga menjadi dasar untuk menguji risiko overfitting di Subbab D sebelum kompleksitas ditambah pada Subbab E. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut model skala penuh sebagai model yang memuat semua faktor, menganggap model mainan tidak berguna, atau membandingkan model dengan keluaran yang tidak sepadan. Hindari pula meningkatkan kompleksitas tanpa mencatat asumsi dan perubahan prediksi yang dihasilkan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memilih tingkat</h3></summary>
-
+  <summary><h3>D. Identifikasi risiko overfitting dan kelebihan parameter</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tanda bahwa model terlalu menyesuaikan diri dengan data yang tersedia atau memiliki lebih banyak parameter daripada yang dapat didukung bukti. Fokusnya adalah diagnosis praktis dan penafsiran terbatas, bukan prosedur inferensi statistik lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memilih tingkat secara tepat dalam rangkaian tingkat kerumitan model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memilih tingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memilih tingkat dalam tingkat kerumitan model</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memilih tingkat dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (cara memilih tingkat) diurai lebih dulu, sebab kekeliruan pada tingkat kerumitan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memilih tingkat bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memilih tingkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tingkat kerumitan model diambil kasus yang memuat cara memilih tingkat, lalu cara memilih tingkat dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memilih tingkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memilih tingkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tingkat kerumitan model. Ruang subbab sebelumnya ("Untung rugi keduanya") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Untung rugi keduanya" sebagai bekal masuk; tanpa bekal itu, cara memilih tingkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tingkat kerumitan model dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cara memilih tingkat, kekeliruan khas pembaca adalah tertukar antara cara memilih tingkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali ketidakseimbangan antara jumlah parameter dan informasi data, lalu membandingkan kecocokan pada data pemodelan dengan data pemeriksaan. Pembaca dapat menyatakan risiko tersebut tanpa menyimpulkan bahwa kompleksitas saja membuktikan model salah.</p>
+  <h4>Poin bahasan</h4><p>Overfitting terjadi ketika model mengikuti pola khusus atau gangguan pada data yang tersedia sehingga kinerjanya menurun pada data lain yang relevan. Risiko meningkat apabila banyak parameter diperkirakan dari sedikit pengamatan, parameter saling menggantikan, atau model menunjukkan perubahan ekstrem di antara titik data. Selisih galat data pemodelan dan data pemeriksaan merupakan tanda yang perlu ditelaah, bukan bukti tunggal. Parameter yang tidak teridentifikasi dengan baik dapat menghasilkan banyak kombinasi nilai yang memberi kecocokan serupa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan SSE_latih adalah jumlah kuadrat galat pada data yang digunakan untuk menyusun model dan SSE_uji adalah jumlah kuadrat galat pada data pemeriksaan terpisah. Rasio R = SSE_uji / SSE_latih dapat digunakan sebagai indikator kasar jika SSE_latih &gt; 0; nilai R yang jauh lebih besar dari 1 patut diperiksa, tetapi tidak memiliki ambang universal. Banyaknya pengamatan n dan parameter k perlu dilaporkan bersama ukuran galat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan data pemodelan dan pemeriksaan sebelum memilih bentuk akhir, bila jumlah data memungkinkan. Hitung SSE_latih dan SSE_uji menggunakan definisi keluaran serta satuan yang sama; bandingkan selisih absolut atau rasio R. Periksa pula kestabilan parameter dengan mengubah sebagian data atau rentang masukan secara wajar. Jika galat uji meningkat tajam, parameter tidak stabil, atau kesimpulan berubah besar, sederhanakan model atau kumpulkan bukti tambahan sebelum menggunakannya di luar data pemodelan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 10 pengamatan waktu layanan, model linear dengan k = 2 menghasilkan SSE_latih = 18 dan SSE_uji = 24, sehingga R = 24/18 ≈ 1,33. Model polinomial dengan k = 5 menghasilkan SSE_latih = 4 dan SSE_uji = 40, sehingga R = 40/4 = 10. Walaupun galat latih model polinomial lebih kecil, kesenjangan besar dan jumlah parameter yang lebih tinggi menunjukkan risiko overfitting yang patut ditelaah. Latihan: model A memiliki SSE_latih = 12 dan SSE_uji = 15; model B memiliki SSE_latih = 5 dan SSE_uji = 30. Hitung rasio R keduanya, bandingkan tanda risikonya, dan sebutkan satu pemeriksaan tambahan yang dapat dilakukan.</p>
+  <h4>Batas Cakupan</h4><p>Rasio R merupakan alat pemeriksaan sederhana, bukan kriteria universal untuk menerima atau menolak model. Subbab ini tidak merinci teknik statistik khusus, validasi silang, atau pemilihan penalti formal; hasilnya harus ditafsirkan sesuai ukuran dan struktur data.</p>
+  <h4>Keterkaitan</h4><p>Diagnosis risiko ini membantu menentukan apakah model perlu kembali ke tingkat lebih sederhana pada hierarki Subbab C. Temuannya juga memberi alasan berbasis bukti untuk menunda atau membatasi penambahan kompleksitas pada Subbab E. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan galat latih kecil dengan kemampuan prediksi yang baik, menafsirkan R tanpa memeriksa ukuran sampel, atau menganggap satu pembagian data membuktikan kinerja model untuk semua keadaan. Hindari juga menyimpulkan bahwa setiap parameter tambahan pasti menyebabkan overfitting.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>E. Strategi penambahan kompleksitas bertahap berbasis bukti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merumuskan prosedur untuk menambah struktur model satu langkah demi satu langkah, dengan bukti yang dapat diperiksa pada setiap perubahan. Penambahan dihentikan ketika manfaatnya tidak lagi sebanding dengan biaya, ketidakpastian, atau kesulitan penelusuran.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian tingkat kerumitan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa alasan penggolongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam tingkat kerumitan model</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa alasan penggolongan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa alasan penggolongan) diurai lebih dulu, sebab kekeliruan pada tingkat kerumitan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa alasan penggolongan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa alasan penggolongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa alasan penggolongan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada memeriksa alasan penggolongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa alasan penggolongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa alasan penggolongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tingkat kerumitan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memilih tingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memilih tingkat" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tingkat kerumitan model untuk dipakai pada bab berikutnya, "Pendekatan analitik". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa alasan penggolongan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun rencana peningkatan model yang menjelaskan komponen apa yang ditambahkan, bukti apa yang mendukungnya, dan ukuran apa yang menentukan keberhasilannya. Strategi ini mencegah pengembangan model berdasarkan kompleksitas semata.</p>
+  <h4>Poin bahasan</h4><p>Mulailah dengan model dasar yang menjawab pertanyaan utama, lalu identifikasi selisih hasil yang relevan terhadap tujuan. Ajukan satu hipotesis mekanisme tambahan pada satu waktu, tentukan data atau pengujian yang dapat menilai hipotesis itu, dan tetapkan kriteria keberhasilan sebelum melihat hasil. Catat pengaruh perubahan terhadap kecocokan, kestabilan parameter, keterlacakan, dan keputusan. Hentikan penambahan jika bukti tidak mendukung mekanisme atau peningkatan kinerja tidak penting untuk penggunaan sasaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan Mⱼ adalah model pada tahap j dan Δⱼ = Eⱼ₋₁ − Eⱼ menyatakan pengurangan galat setelah penambahan komponen, dengan Eⱼ dihitung pada data pemeriksaan yang sama. Misalkan cⱼ menyatakan biaya tambahan yang dinyatakan secara operasional, misalnya jumlah parameter baru atau waktu komputasi. Penambahan dipertimbangkan jika Δⱼ memenuhi ambang manfaat yang ditetapkan dan cⱼ dapat diterima untuk tujuan proyek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan model dasar, keluaran, data pemeriksaan, dan ukuran galat E. Rumuskan satu komponen kandidat beserta alasan matematis atau empirisnya, lalu tentukan ambang perbaikan δ &gt; 0 sebelum menghitung hasil. Tambahkan komponen hanya jika Δⱼ ≥ δ, parameter tambahan dapat ditaksir secara wajar, dan hasilnya meningkatkan kegunaan model tanpa mengaburkan penafsiran. Catat versi model, asumsi, nilai parameter, Eⱼ, dan cⱼ pada setiap tahap; jika kriteria gagal, pertahankan model sebelumnya atau kumpulkan data yang diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model dasar memperkirakan biaya produksi dengan C₀(q) = 120 + 4q dan galat pemeriksaan E₀ = 36 satuan kuadrat. Tim menguji tambahan suku kuadrat, C₁(q) = 120 + 4q + 0,02q², yang menghasilkan E₁ = 28; maka Δ₁ = 36 − 28 = 8. Jika ambang yang ditetapkan sebelumnya δ = 5, tambahan lolos kriteria galat, tetapi tetap perlu diperiksa kestabilan koefisien dan keterlacakan. Latihan: model dasar memiliki E₀ = 50, sedangkan model dengan satu komponen tambahan memiliki E₁ = 47; gunakan δ = 5 untuk menentukan keputusan sementara, lalu jelaskan bukti apa yang perlu dikumpulkan sebelum komponen tersebut diterima atau ditolak.</p>
+  <h4>Batas Cakupan</h4><p>Strategi ini merupakan kerangka keputusan, bukan jaminan bahwa model akhir benar atau berlaku di semua kondisi. Bab ini tidak menguraikan detail siklus empat fase pemodelan; fokusnya hanya pada pengendalian tingkat kerumitan selama model dibandingkan dan diperluas.</p>
+  <h4>Keterkaitan</h4><p>Strategi bertahap menggabungkan parsimoni, pertukaran fidelitas-keterlacakan, hierarki model, dan pemeriksaan overfitting dari Subbab A–D. Kerangka ini mendukung pemilihan pendekatan analitik, numerik, simulasi, atau heuristik sesuai bentuk masalah dan kemampuan penyelesaiannya. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menambahkan beberapa komponen sekaligus sehingga sumber perbaikan tidak dapat diketahui, menentukan ambang setelah melihat hasil, atau menerima penurunan galat kecil tanpa menilai biaya tambahan. Hindari pula menghentikan pengembangan hanya karena model dasar mudah dihitung jika bukti menunjukkan bahwa penyederhanaannya merusak keputusan penting.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Pendekatan analitik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui mencari bentuk tertutup; Contoh yang dapat diselesaikan; Syarat pemakaian; Keterbatasannya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendekatan analitik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara memperoleh dan menilai solusi eksak menggunakan manipulasi simbolik, teknik aljabar, serta metode klasik persamaan diferensial. Pembahasan dibatasi pada pendekatan analitik sebagai salah satu alat pemecahan; rincian analisis dimensi dan siklus pemodelan dibahas dalam buku lain.</p>
   <details>
-  <summary><h3>A. Mencari bentuk tertutup</h3></summary>
-
+  <summary><h3>A. Konsep solusi bentuk tertutup dan sifat eksak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan makna solusi bentuk tertutup dan membedakannya dari hasil pendekatan numerik. Fokusnya adalah ketepatan matematis, syarat keberlakuan, dan penafsiran solusi terhadap masalah terapan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari bentuk tertutup secara tepat dalam rangkaian pendekatan analitik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencari bentuk tertutup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari bentuk tertutup dalam pendekatan analitik</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencari bentuk tertutup dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — mencari bentuk tertutup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan analitik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencari bentuk tertutup bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencari bentuk tertutup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan analitik diambil kasus yang memuat mencari bentuk tertutup, lalu mencari bentuk tertutup dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencari bentuk tertutup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencari bentuk tertutup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan analitik. Ruang subbab berikutnya ("Contoh yang dapat diselesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencari bentuk tertutup meletakkan bekal bagi seluruh rangkaian pendekatan analitik. Ke depan, hasilnya diteruskan ke "Contoh yang dapat diselesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan analitik dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali solusi bentuk tertutup, memeriksa apakah solusi memenuhi persamaan dan kondisi awal, serta menjelaskan bahwa “eksak” berarti memenuhi model secara matematis—bukan otomatis menggambarkan kenyataan tanpa galat.</p>
+  <h4>Poin bahasan</h4><p>Solusi bentuk tertutup menyatakan besaran yang dicari melalui sejumlah operasi atau fungsi yang dituliskan secara eksplisit, misalnya fungsi eksponensial, logaritma, atau akar. Bentuk tertutup berbeda dari prosedur iteratif yang menghasilkan pendekatan berurutan. Keeksakan perlu dinilai bersama domain, parameter, kondisi awal atau batas, serta asumsi model; solusi eksak bagi model tetap dapat berbeda dari data karena idealisasi atau ketidakpastian pengukuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk persamaan <em>F(x, y; θ) = 0</em>, dengan <em>x</em> sebagai peubah, <em>y</em> sebagai besaran tak diketahui, dan <em>θ</em> sebagai parameter, solusi eksplisit berbentuk <em>y = g(x; θ)</em> jika fungsi tersebut memenuhi persamaan pada domain yang ditentukan. Solusi implisit, seperti <em>y² + y = x</em>, menyatakan hubungan tanpa mengisolasi <em>y</em>. Keduanya dapat bersifat eksak; istilah bentuk tertutup tidak selalu memiliki batas definisi yang sama di semua konteks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa kandidat solusi, substitusikan bentuk yang diusulkan ke persamaan asal, periksa kondisi awal atau batas, lalu tentukan domain tempat semua operasi terdefinisi. Jika model menyatakan <em>y′ = ky</em> dengan <em>y(0) = y₀</em>, kandidat <em>y(t) = y₀e<sup>kt</sup></em> memenuhi persamaan karena <em>y′(t) = ky₀e<sup>kt</sup> = ky(t)</em> dan <em>y(0) = y₀</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk persamaan peluruhan <em>y′ = −0,2y</em> dan <em>y(0) = 50</em>, solusi eksaknya ialah <em>y(t) = 50e<sup>−0,2t</sup></em>. Pada <em>t = 5</em>, diperoleh <em>y(5) = 50e<sup>−1</sup> ≈ 18,39</em>; substitusi turunan mengonfirmasi bahwa solusi memenuhi persamaan. Latihan: tentukan solusi bentuk tertutup untuk <em>z′ = 0,3z</em>, <em>z(0) = 12</em>, lalu hitung <em>z(4)</em> dan verifikasi solusi dengan substitusi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas prosedur lengkap pembentukan dan validasi model, juga tidak menguraikan analisis galat data secara mendalam. Bentuk tertutup tidak dijanjikan tersedia bagi setiap persamaan, dan penyebutan eksak tidak menggantikan penilaian kecocokan model terhadap sistem nyata.</p>
+  <h4>Keterkaitan</h4><p>Konsep solusi eksak menjadi dasar untuk memahami teknik aljabar dan persamaan diferensial pada Subbab B, serta menyediakan pembanding ketika pendekatan numerik atau simulasi digunakan. Kerangka umum siklus pemodelan berada pada Buku 02, <em>Fondasi dan Kerangka Pemodelan</em>. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut setiap rumus eksplisit sebagai solusi sebelum memeriksa substitusi dan kondisi awal. Kekeliruan lain adalah menganggap solusi eksak berarti prediksi dunia nyata tanpa ketidakpastian, atau mengabaikan domain parameter yang membuat rumus tidak terdefinisi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh yang dapat diselesaikan</h3></summary>
-
+  <summary><h3>B. Teknik aljabar, eliminasi, dan metode klasik persamaan diferensial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum teknik simbolik yang lazim untuk sistem aljabar dan persamaan diferensial sederhana. Penekanan diberikan pada pemilihan metode berdasarkan struktur persamaan, bukan pada pengembangan seluruh teori setiap metode.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh yang dapat diselesaikan secara tepat dalam rangkaian pendekatan analitik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh yang dapat diselesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh yang dapat diselesaikan dalam pendekatan analitik</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh yang dapat diselesaikan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — contoh yang dapat diselesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan analitik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh yang dapat diselesaikan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh yang dapat diselesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan analitik diambil kasus yang memuat contoh yang dapat diselesaikan, lalu contoh yang dapat diselesaikan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh yang dapat diselesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh yang dapat diselesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan analitik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencari bentuk tertutup") dan subbab berikutnya ("Syarat pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari bentuk tertutup" sebagai bekal masuk; tanpa bekal itu, contoh yang dapat diselesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Syarat pemakaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan analitik dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan sistem linear kecil dengan eliminasi, mengenali persamaan diferensial orde satu yang dapat dipisahkan, dan memeriksa hasil terhadap kondisi yang diberikan. Pembaca juga dapat menjelaskan kapan manipulasi aljabar perlu mempertahankan beberapa kemungkinan solusi.</p>
+  <h4>Poin bahasan</h4><p>Teknik yang dibahas mencakup substitusi, eliminasi variabel, pemfaktoran, dan penyelesaian sistem linear. Untuk persamaan diferensial, metode klasik yang diperkenalkan meliputi pemisahan variabel serta penggunaan faktor integrasi pada bentuk linear orde satu. Pemilihan metode dimulai dengan mengidentifikasi bentuk persamaan dan syaratnya; langkah aljabar yang membagi dengan suatu ekspresi perlu disertai pemeriksaan kemungkinan ekspresi itu bernilai nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem linear <em>A x = b</em> memiliki matriks koefisien <em>A</em>, vektor peubah <em>x</em>, dan vektor ruas kanan <em>b</em>. Persamaan diferensial terpisahkan dapat ditulis <em>dy/dt = f(t)g(y)</em>. Persamaan linear orde satu berbentuk <em>y′ + p(t)y = q(t)</em>; faktor integrasinya ialah <em>μ(t) = e<sup>∫p(t)dt</sup></em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sistem linear kecil, susun persamaan, eliminasi satu peubah dengan operasi baris yang sah, lalu substitusikan kembali dan uji kedua persamaan. Untuk persamaan terpisahkan, susun <em>dy/g(y) = f(t)dt</em>, integralkan kedua sisi, dan gunakan kondisi awal untuk menentukan konstanta. Untuk persamaan linear orde satu, kalikan kedua sisi dengan <em>μ(t)</em> sehingga ruas kiri menjadi <em>d[μ(t)y]/dt</em>, kemudian integralkan dan terapkan kondisi awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sistem <em>2x + y = 7</em> dan <em>x − y = 2</em> memberikan <em>y = x − 2</em>; substitusi ke persamaan pertama menghasilkan <em>3x = 9</em>, sehingga <em>x = 3</em> dan <em>y = 1</em>. Latihan: selesaikan sistem <em>3u + 2v = 16</em> dan <em>u − v = 2</em> dengan eliminasi, lalu substitusikan pasangan hasil ke kedua persamaan untuk memeriksanya.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya memperkenalkan teknik standar untuk sistem berukuran kecil dan persamaan diferensial yang memiliki bentuk yang dapat dikenali. Metode untuk persamaan diferensial parsial, sistem besar, dan pembuktian teoretis menyeluruh berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Teknik simbolik ini dapat menghasilkan solusi yang kemudian ditafsirkan secara kuantitatif seperti pada Subbab C. Jika sistem tidak dapat diselesaikan dengan teknik tersebut, pendekatan numerik, simulasi, atau heuristik dapat dipertimbangkan sebagai bagian dari toolbox pemecahan. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mengubah tanda saat eliminasi, membagi dengan ekspresi yang mungkin nol tanpa memeriksa kasus tersebut, dan menghilangkan konstanta integrasi. Pada persamaan diferensial, solusi umum juga kerap dianggap sebagai solusi khusus sebelum kondisi awal diterapkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Syarat pemakaian</h3></summary>
-
+  <summary><h3>C. Keunggulan interpretasi sensitivitas simbolik dan analisis kualitatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana solusi simbolik membantu menjelaskan pengaruh parameter dan perilaku umum suatu model. Analisis dibatasi pada interpretasi turunan dan tanda laju perubahan, bukan pada teori kestabilan yang lebih lanjut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat pemakaian secara tepat dalam rangkaian pendekatan analitik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat pemakaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok syarat pemakaian dalam pendekatan analitik</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: syarat pemakaian dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — syarat pemakaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan analitik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada syarat pemakaian bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal syarat pemakaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan analitik diambil kasus yang memuat syarat pemakaian, lalu syarat pemakaian dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data syarat pemakaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga syarat pemakaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan analitik. Ruang subbab sebelumnya ("Contoh yang dapat diselesaikan") dan subbab berikutnya ("Keterbatasannya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh yang dapat diselesaikan" sebagai bekal masuk; tanpa bekal itu, syarat pemakaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keterbatasannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan analitik dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan turunan terhadap parameter untuk menilai sensitivitas, serta membaca tanda turunan terhadap waktu untuk menentukan apakah besaran model meningkat atau menurun. Pembaca dapat membedakan perubahan absolut dari perubahan relatif.</p>
+  <h4>Poin bahasan</h4><p>Jika keluaran dinyatakan sebagai <em>y = g(t, θ)</em>, turunan parsial <em>∂y/∂θ</em> menyatakan perubahan lokal keluaran ketika parameter <em>θ</em> berubah dengan peubah lain tetap. Tanda turunan waktu <em>dy/dt</em> menunjukkan arah perubahan sesaat. Bentuk simbolik dapat memperlihatkan ketergantungan pada parameter secara langsung, sedangkan hasil numerik untuk satu set parameter saja mungkin menyamarkan ketergantungan tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sensitivitas absolut terhadap parameter <em>θ</em> adalah <em>S<sub>θ</sub> = ∂y/∂θ</em>. Untuk besaran positif, sensitivitas relatif dapat ditulis <em>R<sub>θ</sub> = (θ/y)(∂y/∂θ)</em>, yang mengukur perubahan persentase keluaran untuk perubahan persentase parameter secara lokal. Notasi <em>y′(t)</em> menyatakan laju perubahan terhadap waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis solusi atau keluaran dalam fungsi parameter, hitung turunan parsial, lalu evaluasi pada nilai parameter yang relevan. Untuk analisis kualitatif waktu, tentukan interval ketika <em>y′(t) &gt; 0</em>, <em>y′(t) &lt; 0</em>, atau <em>y′(t) = 0</em>. Nilai turunan perlu ditafsirkan dengan memperhatikan satuan dan asumsi model; tanda positif menunjukkan kenaikan lokal, bukan jaminan bahwa semua aspek sistem membaik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: keluaran <em>Q = aP</em>, dengan koefisien <em>a = 0,8</em> dan masukan <em>P = 25</em>, menghasilkan <em>Q = 20</em>. Sensitivitas absolutnya <em>∂Q/∂a = P = 25</em>, sedangkan sensitivitas relatif <em>R<sub>a</sub> = (a/Q)P = 1</em>; secara lokal, kenaikan 1% pada <em>a</em> menghasilkan kenaikan 1% pada <em>Q</em> jika <em>P</em> tetap. Latihan: untuk <em>W = cP²</em>, hitung <em>W</em> saat <em>c = 0,04</em> dan <em>P = 10</em>, lalu tentukan sensitivitas absolut serta relatif terhadap <em>P</em>.</p>
+  <h4>Batas Cakupan</h4><p>Turunan sensitivitas lokal tidak dengan sendirinya mengukur ketidakpastian parameter secara statistik atau menjamin perilaku pada perubahan besar. Analisis kestabilan sistem dinamik, inferensi parameter, dan propagasi ketidakpastian mendalam tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Interpretasi simbolik melengkapi solusi bentuk tertutup pada Subbab A dan dapat membantu menentukan parameter mana yang perlu diuji lebih teliti. Jika turunan sulit diperoleh atau model hanya tersedia sebagai prosedur komputasi, sensitivitas dapat ditaksir dengan metode numerik yang sesuai. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering muncul ialah menafsirkan sensitivitas absolut sebagai persentase, mengubah parameter dan peubah lain sekaligus saat membaca turunan parsial, atau menarik kesimpulan global dari pendekatan lokal. Tanda laju perubahan juga tidak boleh disamakan dengan besar atau pentingnya perubahan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Keterbatasannya</h3></summary>
-
+  <summary><h3>D. Keterbatasan analitik pada sistem nonlinier dan dimensi tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan alasan solusi analitik dapat sulit ditemukan atau kurang praktis pada model nonlinier dan sistem dengan banyak peubah. Pembahasan menekankan pemilihan alternatif pemecahan tanpa menyajikan algoritme komputasi terperinci.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keterbatasannya secara tepat dalam rangkaian pendekatan analitik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keterbatasannya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok keterbatasannya dalam pendekatan analitik</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keterbatasannya dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (keterbatasannya) diurai lebih dulu, sebab kekeliruan pada pendekatan analitik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keterbatasannya bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keterbatasannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan analitik diambil kasus yang memuat keterbatasannya, lalu keterbatasannya dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keterbatasannya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keterbatasannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan analitik. Ruang subbab sebelumnya ("Syarat pemakaian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat pemakaian" sebagai bekal masuk; tanpa bekal itu, keterbatasannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan analitik dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keterbatasannya, kekeliruan khas pembaca adalah tertukar antara keterbatasannya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali hambatan analitik, membedakan “tidak ditemukan dalam bentuk tertutup” dari “tidak ada solusi”, dan memilih pendekatan numerik, simulasi, atau heuristik sesuai kebutuhan. Pembaca juga dapat menyebutkan pemeriksaan dasar yang diperlukan sebelum menerima hasil komputasi.</p>
+  <h4>Poin bahasan</h4><p>Persamaan nonlinier dapat memiliki beberapa solusi, tidak memiliki solusi real, atau berubah perilaku secara sensitif terhadap parameter dan kondisi awal. Pada dimensi tinggi, eliminasi simbolik dapat menghasilkan ekspresi yang sangat panjang, sementara jumlah kombinasi interaksi ant peubah menyulitkan penafsiran langsung. Alternatifnya meliputi metode numerik untuk menghitung pendekatan, simulasi untuk menelusuri perilaku sistem, dan heuristik untuk mencari solusi yang memadai pada masalah optimasi sulit. Hasil pendekatan perlu diuji terhadap residu, batasan, dan sensitivitas numerik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan disebut nonlinier terhadap peubah jika tidak dapat dinyatakan sebagai kombinasi linear peubah dengan koefisien yang tetap terhadap peubah tersebut. Untuk sistem <em>F(x) = 0</em>, residu suatu pendekatan <em>x̂</em> adalah <em>r = F(x̂)</em>; residu kecil menunjukkan persamaan hampir dipenuhi secara numerik, tetapi belum memastikan solusi unik atau bermakna secara terapan. Dimensi sistem dapat dinyatakan sebagai banyaknya komponen dalam vektor peubah <em>x ∈ ℝⁿ</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika solusi tertutup tidak tersedia, rumuskan dahulu sasaran komputasi dan kendalanya, pilih metode sesuai struktur masalah, tetapkan toleransi, lalu evaluasi residu dan kewajaran hasil. Untuk persoalan mencari akar <em>F(x) = 0</em>, ukuran residu seperti <em>‖F(x̂)‖</em> dapat digunakan sebagai salah satu pemeriksaan. Untuk optimasi, bandingkan nilai fungsi tujuan dan pastikan batasan terpenuhi; heuristik dapat memberi kandidat yang baik, tetapi tidak selalu menjamin optimum global.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: persamaan nonlinier <em>x² − 2 = 0</em> memiliki akar positif <em>√2</em> yang dapat didekati dengan <em>x̂ = 1,414</em>. Residu <em>|x̂² − 2| = |1,999396 − 2| = 0,000604</em>, sehingga pendekatan tersebut dekat dengan akar positif, tetapi bukan nilai eksak. Latihan: gunakan kalkulator atau lembar kerja untuk mencari akar positif <em>x³ − x − 1 = 0</em> hingga tiga angka di belakang koma, lalu hitung besar residunya dan jelaskan mengapa residu kecil saja tidak membuktikan keunikan akar.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan implementasi algoritme akar, pemrograman simulasi, atau pembuktian konvergensi metode optimasi. Model pertumbuhan populasi, sebagai contoh khusus, merupakan cakupan Buku 09; pembahasan di sini tetap pada keterbatasan dan pilihan pendekatan secara umum.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melengkapi teknik analitik Subbab B dengan kriteria praktis untuk beralih ke metode numerik, simulasi, atau heuristik. Solusi pendekatan dapat dibandingkan dengan solusi eksak jika tersedia, sebagaimana konsep verifikasi dibahas lebih lanjut dalam Subbab E. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap kegagalan memperoleh bentuk tertutup sebagai bukti bahwa solusi tidak ada, atau memperlakukan satu keluaran simulasi sebagai bukti bahwa perilaku sistem selalu sama. Residu kecil, banyak angka desimal, maupun hasil heuristik tidak otomatis menjamin ketepatan, keunikan, atau optimum global.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Contoh penyelesaian analitik dan verifikasi dimensi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyatukan penyelesaian analitik sederhana dengan pemeriksaan konsistensi satuan pada hasil. Pemeriksaan dimensi hanya digunakan sebagai verifikasi dasar; teori dan prosedur analisis dimensi secara lengkap merupakan cakupan Buku 04.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pendekatan analitik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pendekatan analitik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan analitik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan analitik yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan analitik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Keterbatasannya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keterbatasannya" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendekatan analitik untuk dipakai pada bab berikutnya, "Pendekatan numerik". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan model laju konstan dengan kondisi awal, menafsirkan hasil pada waktu tertentu, serta memeriksa apakah suku-suku persamaan dan keluaran memiliki dimensi yang konsisten. Pembaca dapat membedakan verifikasi satuan dari pembuktian kebenaran model secara empiris.</p>
+  <h4>Poin bahasan</h4><p>Pada model diferensial sederhana, solusi analitik dapat menyatakan perubahan besaran sebagai fungsi waktu dan parameter. Verifikasi dimensi memeriksa kesetaraan satuan pada kedua ruas persamaan dan memastikan satuan hasil sesuai dengan besaran yang dimodelkan. Pemeriksaan ini dapat menemukan kesalahan penulisan atau penggunaan satuan, tetapi tidak membuktikan bahwa asumsi model sesuai dengan sistem nyata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>V(t)</em> adalah volume cairan dalam liter, <em>r</em> laju perubahan volume dalam liter per menit, dan <em>V₀</em> volume awal dalam liter. Tanda kurung siku seperti <em>[V]</em> menyatakan dimensi atau satuan besaran; untuk model ini, <em>[V] = L</em>, <em>[r] = L/menit</em>, dan <em>[t] = menit</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk laju konstan <em>dV/dt = r</em> dengan kondisi awal <em>V(0) = V₀</em>, integrasi menghasilkan <em>V(t) = V₀ + rt</em>. Verifikasi dilakukan dengan mensubstitusikan bentuk tersebut ke persamaan dan memeriksa kondisi awal; pemeriksaan satuan memastikan <em>[rt] = (L/menit)(menit) = L</em>, sehingga kedua suku pada ruas kanan sejenis dengan <em>V₀</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah wadah berisi <em>V₀ = 12 L</em> dan menerima cairan dengan laju tetap <em>r = 1,5 L/menit</em>. Setelah <em>t = 8 menit</em>, model memberi <em>V(8) = 12 L + (1,5 L/menit)(8 menit) = 24 L</em>; turunan solusi adalah <em>dV/dt = 1,5 L/menit</em>, sesuai laju yang ditentukan. Latihan: jika <em>V₀ = 7 L</em> dan <em>r = 0,6 L/menit</em>, tulis solusi <em>V(t)</em>, hitung volume setelah 15 menit, dan tunjukkan satuan setiap suku serta hasilnya.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan satuan di sini hanya memeriksa konsistensi dasar dalam persamaan dan hasil, bukan membangun model melalui analisis dimensi atau menurunkan kelompok tak berdimensi. Asumsi laju tetap juga tidak diuji terhadap data; kelayakannya bergantung pada konteks dan rentang waktu penerapan.</p>
+  <h4>Keterkaitan</h4><p>Contoh ini menerapkan gagasan solusi eksak dari Subbab A dan memperlihatkan verifikasi langsung melalui substitusi serta pemeriksaan satuan. Pendekatan analitik tersebut dapat menjadi acuan ketika hasil numerik atau simulasi dipakai untuk model yang lebih rumit. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menjumlahkan besaran dengan satuan berbeda, lupa mengalikan laju dengan waktu, atau menuliskan satuan laju sebagai satuan volume. Konsistensi satuan juga kerap disalahartikan sebagai bukti bahwa nilai parameter dan asumsi model sudah benar.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Pendekatan numerik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui hampiran berulang; Contoh persamaan sulit; Peran galat; Kapan dipakai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendekatan numerik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas alasan memilih pendekatan numerik dan prinsip dasar untuk memperoleh serta menilai solusi hampiran bagi model matematika terapan. Cakupan dibatasi pada iterasi, metode Newton, beda hingga dasar, galat, kestabilan, dan verifikasi; bab ini tidak menguraikan siklus pemodelan secara lengkap atau aplikasi model tertentu.</p>
   <details>
-  <summary><h3>A. Hampiran berulang</h3></summary>
-
+  <summary><h3>A. Kapan metode numerik menggantikan solusi bentuk tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membantu menentukan kapan solusi numerik lebih layak daripada mencari rumus eksplisit. Keputusan mempertimbangkan bentuk persamaan, data, dan ketelitian yang dibutuhkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hampiran berulang secara tepat dalam rangkaian pendekatan numerik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hampiran berulang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hampiran berulang dalam pendekatan numerik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hampiran berulang sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — hampiran berulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan numerik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hampiran berulang diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hampiran berulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hampiran berulang dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada hampiran berulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hampiran berulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hampiran berulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan numerik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh persamaan sulit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hampiran berulang meletakkan bekal bagi seluruh rangkaian pendekatan numerik. Ke depan, hasilnya diteruskan ke "Contoh persamaan sulit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hampiran berulang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menilai kelayakan solusi bentuk tertutup dan memilih pendekatan numerik ketika persamaan tidak dapat diselesaikan secara analitik dengan cara yang praktis, ketika masukan berupa data diskret, atau ketika solusi eksplisit terlalu rumit untuk digunakan. Pembaca membedakan ketiadaan rumus sederhana dari ketiadaan solusi matematis.</p>
+  <h4>Poin bahasan</h4><p>Solusi bentuk tertutup menyatakan hasil melalui sejumlah operasi atau fungsi yang dikenal; solusi numerik menghitung hampiran pada ketelitian tertentu. Metode numerik lazim digunakan untuk akar persamaan nonlinier, sistem besar, fungsi yang diketahui melalui pengukuran, dan persamaan diferensial yang tidak memiliki solusi eksplisit praktis. Pilihan metode juga bergantung pada biaya komputasi, rentang nilai, dan toleransi galat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk persamaan <code>f(x) = 0</code>, <code>x*</code> menyatakan akar eksak dan <code>x̃</code> menyatakan hampiran numeriknya. Galat absolutnya adalah <code>|x̃ − x*|</code>; apabila <code>x*</code> diketahui, galat relatifnya adalah <code>|x̃ − x*|/|x*|</code> untuk <code>x* ≠ 0</code>. Toleransi <code>ε</code> menyatakan batas galat yang dapat diterima.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk persamaan yang sukar diselesaikan langsung, pilih fungsi residu <code>f</code>, tentukan selang yang relevan, lalu gunakan metode akar yang sesuai. Dalam pembelahan dua, jika <code>f(a)f(b) &lt; 0</code> dan <code>f</code> kontinu, hitung <code>m = (a + b)/2</code>, pilih separuh selang yang tetap mengapit perubahan tanda, dan ulangi sampai lebar selang cukup kecil atau residu memenuhi toleransi. Bila solusi tertutup tersedia, bandingkan biaya evaluasi dan ketelitiannya dengan pendekatan numerik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk <code>f(x) = x³ + x − 1</code> pada selang <code>[0, 1]</code>, nilai ujungnya adalah <code>f(0) = −1</code> dan <code>f(1) = 1</code>. Titik tengah pertama <code>m = 0,5</code> menghasilkan <code>f(0,5) = −0,375</code>, sehingga akar tetap terkurung pada <code>[0,5; 1]</code>; setelah langkah kedua, titik tengah <code>0,75</code> memberikan <code>f(0,75) = 0,171875</code>, sehingga selang baru ialah <code>[0,5; 0,75]</code>. Latihan: lakukan dua langkah pembelahan dua berikutnya pada persamaan tersebut dan laporkan selang yang masih mengapit akar.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas bukti lengkap teorema keberadaan akar, implementasi perangkat lunak, atau algoritme khusus untuk sistem persamaan berskala besar. Pembahasan tetap pada alasan pemilihan dan prosedur dasar pendekatan numerik.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar pemilihan teknik iterasi pada Subbab B dan penilaian ketelitian pada Subbab C. Penekanan pada pemodelan matematika terapan sejalan dengan pembahasan umum mengenai pemodelan dalam Meerschaert (2013) dan Giordano, Fox, Horton, dan Weir (2009/2014).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap nilai numerik sebagai nilai eksak hanya karena perangkat lunak menampilkan banyak digit. Jangan pula menyimpulkan akar ada hanya dari hasil iterasi; periksa syarat metode, domain, perubahan tanda, dan toleransi yang digunakan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh persamaan sulit</h3></summary>
-
+  <summary><h3>B. Ide iterasi, metode Newton, dan skema beda hingga dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengenalkan iterasi sebagai pengulangan aturan hitung untuk memperbaiki hampiran, lalu menghubungkannya dengan metode Newton dan beda hingga. Contoh mencakup pencarian akar dan pendekatan turunan dalam model dinamik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh persamaan sulit secara tepat dalam rangkaian pendekatan numerik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh persamaan sulit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh persamaan sulit dalam pendekatan numerik</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh persamaan sulit sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — contoh persamaan sulit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan numerik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh persamaan sulit diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh persamaan sulit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh persamaan sulit dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh persamaan sulit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh persamaan sulit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh persamaan sulit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan numerik. Ruang subbab sebelumnya ("Hampiran berulang") dan subbab berikutnya ("Peran galat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hampiran berulang" sebagai bekal masuk; tanpa bekal itu, contoh persamaan sulit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Peran galat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh persamaan sulit sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh persamaan sulit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendekatan numerik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun langkah iterasi untuk mencari akar dan menghitung pendekatan turunan atau solusi persamaan diferensial biasa. Pembaca dapat mengidentifikasi masukan awal, rumus pembaruan, dan kondisi berhenti suatu prosedur.</p>
+  <h4>Poin bahasan</h4><p>Iterasi menghasilkan barisan hampiran dari aturan berulang. Metode Newton menggunakan kemiringan lokal untuk memperbaiki akar, sedangkan beda hingga mengganti turunan dengan perubahan nilai fungsi pada jarak terbatas. Skema Euler maju menerapkan gagasan beda hingga untuk mengaproksimasi solusi persamaan diferensial biasa.</p>
+  <h4>Definisi &amp; notasi</h4><p><code>xₖ</code> adalah hampiran pada iterasi ke-<code>k</code>, <code>f′(xₖ)</code> adalah turunan fungsi pada hampiran itu, dan <code>h</code> adalah jarak langkah. Beda maju untuk turunan pertama ialah <code>[f(x + h) − f(x)]/h</code>; skema Euler maju untuk <code>y′ = F(t, y)</code> ialah <code>yₙ₊₁ = yₙ + hF(tₙ, yₙ)</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk akar <code>f(x) = 0</code>, metode Newton menggunakan <code>xₖ₊₁ = xₖ − f(xₖ)/f′(xₖ)</code>. Pilih <code>x₀</code>, hitung pembaruan, lalu berhenti ketika perubahan <code>|xₖ₊₁ − xₖ|</code> atau residu <code>|f(xₖ₊₁)|</code> memenuhi toleransi. Untuk persamaan diferensial, tetapkan <code>tₙ₊₁ = tₙ + h</code> dan hitung nilai berikutnya dengan Euler maju.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menghampiri <code>√2</code>, gunakan <code>f(x) = x² − 2</code> dan tebakan awal <code>x₀ = 1,5</code>. Newton memberi <code>x₁ = 1,5 − (1,5² − 2)/(2 × 1,5) = 1,4166667</code>. Latihan: lanjutkan satu iterasi Newton dengan nilai tersebut sebagai <code>x₁</code>, lalu hitung hampiran beda maju bagi turunan <code>g(x) = x³</code> di <code>x = 2</code> dengan <code>h = 0,1</code>.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas metode Newton untuk sistem multivariabel, skema beda hingga tingkat lanjut, atau pembuktian konvergensi. Rumus yang disajikan merupakan pengantar dan perlu digunakan dengan pemeriksaan galat serta kestabilan.</p>
+  <h4>Keterkaitan</h4><p>Metode iterasi pada subbab ini membangun prosedur yang ketelitiannya dinilai pada Subbab C dan kestabilannya ditinjau pada Subbab D. Untuk konteks pemodelan dan simulasi, Velten (2009) membahas pendekatan komputasional dalam pemodelan matematika.</p>
+  <h4>Kesalahan umum</h4><p>Newton dapat gagal atau bergerak ke akar yang tidak diinginkan jika tebakan awal buruk, turunan nol, atau fungsi berperilaku tidak baik di sekitar iterasi. Pada beda hingga, jangan melupakan satuan dan ukuran <code>h</code>; langkah besar dapat memberi hampiran kasar, sedangkan langkah sangat kecil dapat memperbesar pengaruh pembulatan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Peran galat</h3></summary>
-
+  <summary><h3>C. Galat pemotongan, galat pembulatan, dan kriteria konvergensi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan galat yang timbul karena penggantian rumus matematis dengan skema hampiran dari galat akibat representasi angka terbatas. Fokusnya adalah menafsirkan galat dan menetapkan kriteria berhenti yang dapat diperiksa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran galat secara tepat dalam rangkaian pendekatan numerik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran galat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peran galat dalam pendekatan numerik</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran galat dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (peran galat) diurai lebih dulu, sebab kekeliruan pada pendekatan numerik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran galat bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran galat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan numerik diambil kasus yang memuat peran galat, lalu peran galat dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran galat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran galat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan numerik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh persamaan sulit") dan subbab berikutnya ("Kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh persamaan sulit" sebagai bekal masuk; tanpa bekal itu, peran galat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan numerik dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada peran galat, kekeliruan khas pembaca adalah tertukar antara peran galat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengenali sumber galat utama dalam perhitungan numerik serta memilih ukuran galat dan kriteria konvergensi yang sesuai dengan besaran yang dihitung. Pembaca menghindari klaim ketelitian yang tidak didukung oleh uji numerik.</p>
+  <h4>Poin bahasan</h4><p>Galat pemotongan muncul ketika proses matematis yang tepat diganti oleh pendekatan hingga, misalnya deret yang dipotong atau turunan beda hingga. Galat pembulatan muncul karena bilangan direpresentasikan dengan jumlah digit terbatas. Mengurangi ukuran langkah dapat menurunkan galat pemotongan, tetapi tidak selalu menurunkan galat total karena pembulatan dapat membesar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika nilai acuan adalah <code>y</code> dan hampiran adalah <code>ỹ</code>, galat absolutnya <code>Eₐ = |ỹ − y|</code> dan, untuk <code>y ≠ 0</code>, galat relatifnya <code>Eᵣ = Eₐ/|y|</code>. Pada iterasi, perubahan berturut-turut <code>|xₖ₊₁ − xₖ|</code> dan residu <code>|f(xₖ₊₁)|</code> dapat dipakai sebagai indikator berhenti, tetapi keduanya bukan otomatis galat terhadap solusi eksak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan toleransi sebelum menghitung, lalu pantau residu dan perubahan relatif, misalnya <code>|xₖ₊₁ − xₖ| ≤ εₐ + εᵣ|xₖ₊₁|</code>. Untuk menilai galat pemotongan, bandingkan hasil pada ukuran langkah <code>h</code> dengan hasil pada langkah lebih kecil, jika acuan eksak tidak tersedia. Catat pula banyak digit yang disimpan dan hindari menyamakan kestabilan tampilan desimal dengan akurasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menghitung turunan <code>f(x) = eˣ</code> di <code>x = 0</code> dengan beda maju dan <code>h = 0,1</code>, diperoleh <code>[e⁰·¹ − 1]/0,1 ≈ 1,05171</code>. Turunan eksaknya adalah <code>1</code>, sehingga galat absolutnya sekitar <code>0,05171</code>; selisih ini terutama mencerminkan galat pemotongan skema beda maju, sementara pembulatan digit komputer juga dapat berkontribusi. Latihan: ulangi hitungan dengan <code>h = 0,05</code>, hitung galat absolut terhadap nilai eksak, dan bandingkan kedua hasil.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menyajikan analisis galat formal untuk setiap metode atau rincian aritmetika titik-mengambang pada perangkat keras tertentu. Kriteria berhenti yang dibahas merupakan indikator praktis dan tidak menjamin galat terhadap solusi eksak tanpa asumsi tambahan.</p>
+  <h4>Keterkaitan</h4><p>Konsep galat digunakan untuk menilai hasil Newton dan beda hingga dari Subbab B. Pemantauan galat juga diperlukan ketika ukuran langkah dan kestabilan numerik dibahas pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Perubahan antariterasi yang kecil tidak selalu berarti hampiran dekat dengan solusi, terutama jika iterasi stagnan. Jangan melaporkan banyak angka signifikan tanpa membandingkan dengan acuan, menguji perubahan langkah, atau menyatakan toleransi yang dipakai.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kapan dipakai</h3></summary>
-
+  <summary><h3>D. Kestabilan numerik dan sensitivitas terhadap ukuran langkah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana kesalahan kecil dapat diperbesar atau dikendalikan oleh skema numerik. Contoh menggunakan persamaan diferensial sederhana untuk memperlihatkan pengaruh ukuran langkah terhadap perilaku hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan dipakai secara tepat dalam rangkaian pendekatan numerik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kapan dipakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kapan dipakai dalam pendekatan numerik</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan dipakai, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — kapan dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan numerik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan numerik yang memuat kapan dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada kapan dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan numerik. Ruang subbab sebelumnya ("Peran galat") dan subbab berikutnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peran galat" sebagai bekal masuk; tanpa bekal itu, kapan dipakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggolongkan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah suatu skema numerik mempertahankan perilaku kualitatif solusi dan menentukan kapan ukuran langkah perlu dikurangi. Pembaca membedakan ketelitian lokal dari kestabilan proses perhitungan berulang.</p>
+  <h4>Poin bahasan</h4><p>Skema stabil mengendalikan pengaruh galat kecil selama iterasi, sedangkan skema tidak stabil dapat memperbesar galat sehingga hasil menyimpang. Ukuran langkah memengaruhi baik galat pemotongan maupun kestabilan. Karena itu, memperkecil langkah bukan aturan tunggal yang menjamin hasil baik; hasil tetap perlu diperiksa terhadap perilaku model dan toleransi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk persamaan <code>y′ = λy</code>, solusi eksak memenuhi <code>y(t) = y(0)e^(λt)</code>. Dengan Euler maju, faktor pengali tiap langkah adalah <code>G = 1 + hλ</code>. Untuk <code>λ &lt; 0</code>, solusi eksak meluruh; skema Euler menjaga peluruhan tanpa osilasi jika <code>0 &lt; h|λ| &lt; 1</code>, dan memenuhi kestabilan linear jika <code>0 &lt; h|λ| &lt; 2</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan skala laju perubahan melalui <code>λ</code> atau ukuran laju yang relevan, lalu periksa faktor pengali skema untuk ukuran langkah yang dipilih. Jalankan perhitungan dengan beberapa nilai <code>h</code>, bandingkan hasil pada waktu yang sama, dan amati pertumbuhan, peluruhan, atau osilasi yang tidak sesuai. Bila skema menunjukkan perilaku tidak wajar, kurangi langkah atau pilih metode yang lebih sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk <code>y′ = −10y</code>, Euler maju memberi faktor <code>G = 1 − 10h</code>. Jika <code>h = 0,25</code>, maka <code>G = −1,5</code>; dari <code>y₀ = 1</code>, hasil pertama <code>y₁ = −1,5</code> berosilasi dan membesar, berlawanan dengan solusi eksak yang meluruh. Jika <code>h = 0,1</code>, maka <code>G = 0</code> dan hasil satu langkah menjadi nol. Latihan: untuk persamaan yang sama, gunakan <code>h = 0,05</code> dan <code>y₀ = 1</code>; hitung tiga langkah Euler dan jelaskan apakah besar nilai hampiran meluruh.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya memberi ilustrasi kestabilan untuk persamaan uji skalar dan Euler maju. Analisis kestabilan skema lain, sistem kaku, serta metode langkah adaptif berada di luar pembahasan.</p>
+  <h4>Keterkaitan</h4><p>Kestabilan melengkapi pemeriksaan galat pada Subbab C: hasil dengan galat lokal kecil masih dapat menyimpang jika skemanya tidak stabil. Pemeriksaan ini juga membantu merancang verifikasi numerik pada Subbab E. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan skema stabil hanya karena satu langkah menghasilkan angka yang tampak masuk akal. Periksa perilaku berulang dan konsistensinya dengan sifat solusi; osilasi akibat skema tidak selalu menunjukkan osilasi pada model.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggolongkan model</h3></summary>
-
+  <summary><h3>E. Verifikasi solusi numerik dengan kasus uji analitik sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan masalah dengan solusi eksak yang diketahui untuk memeriksa implementasi dan kecenderungan galat metode numerik. Verifikasi yang dibahas merupakan uji terbatas, bukan bukti bahwa model atau seluruh perhitungan telah benar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggolongkan model secara tepat dalam rangkaian pendekatan numerik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggolongkan model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggolongkan model dalam pendekatan numerik</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggolongkan model, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — latihan menggolongkan model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan numerik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggolongkan model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggolongkan model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan numerik yang memuat latihan menggolongkan model: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada latihan menggolongkan model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggolongkan model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggolongkan model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan numerik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kapan dipakai") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan dipakai" sebagai bekal masuk; tanpa bekal itu, latihan menggolongkan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggolongkan model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguji perhitungan numerik melalui perbandingan dengan solusi analitik pada kasus sederhana. Pembaca dapat menghitung galat, membandingkan ukuran langkah, dan melaporkan hasil uji secara dapat diulang.</p>
+  <h4>Poin bahasan</h4><p>Kasus uji analitik menyediakan nilai acuan untuk memeriksa rumus pembaruan, kondisi awal, satuan langkah, dan keluaran program atau hitungan tangan. Perbandingan pada beberapa ukuran langkah menunjukkan apakah hampiran membaik saat langkah diperkecil, sesuai dengan sifat metode yang digunakan. Uji ini dapat menemukan kesalahan implementasi, tetapi tidak mengesahkan semua penggunaan metode.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi eksak pada waktu <code>tₙ</code> ditulis <code>y(tₙ)</code>, sedangkan hasil numerik ialah <code>yₙ</code>. Galat pada waktu itu adalah <code>Eₙ = |yₙ − y(tₙ)|</code>. Pada pembandingan ukuran langkah, pastikan semua nilai dievaluasi pada waktu akhir yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih masalah awal yang memiliki solusi analitik, tetapkan kondisi awal dan waktu akhir, lalu hitung solusi numerik dengan ukuran langkah yang diketahui. Evaluasi solusi eksak pada waktu akhir yang sama, hitung galat absolut, dan ulangi dengan langkah lebih kecil. Catat skema, kondisi awal, ukuran langkah, nilai hampiran, nilai acuan, dan galat agar uji dapat direproduksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk <code>y′ = y</code>, <code>y(0) = 1</code>, solusi eksaknya <code>y(t) = eᵗ</code>. Satu langkah Euler maju dengan <code>h = 0,1</code> memberi <code>y₁ = 1 + 0,1 × 1 = 1,1</code>, sedangkan nilai eksak di <code>t = 0,1</code> adalah <code>e⁰·¹ ≈ 1,10517</code>; galat absolutnya sekitar <code>0,00517</code>. Latihan: hitung dua langkah Euler dengan <code>h = 0,05</code> hingga <code>t = 0,1</code>, lalu bandingkan galatnya dengan hasil satu langkah tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas validasi empiris model terhadap data nyata atau pembuktian ketepatan umum suatu algoritme. Kasus uji analitik hanya memeriksa perilaku perhitungan pada masalah dan rentang yang diuji.</p>
+  <h4>Keterkaitan</h4><p>Uji acuan menggabungkan penggunaan skema pada Subbab B dengan pengukuran galat dan pemeriksaan kestabilan dari Subbab C dan D. Pendekatan ini melengkapi pembahasan metode pemodelan matematika dan simulasi dalam Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Jangan membandingkan hasil numerik pada waktu akhir yang berbeda atau memakai pembulatan nilai acuan yang terlalu kasar. Satu kasus uji yang berhasil bukan jaminan bahwa rumus, kode, atau model benar untuk semua kondisi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa alasan penggolongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian pendekatan numerik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa alasan penggolongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam pendekatan numerik</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (memeriksa alasan penggolongan) diurai lebih dulu, sebab kekeliruan pada pendekatan numerik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan numerik yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan numerik. Ruang subbab sebelumnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggolongkan model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendekatan numerik untuk dipakai pada bab berikutnya, "Pendekatan simulasi". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Pendekatan simulasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui menirukan perilaku sistem; Contoh sistem antrean; Kebutuhan bilangan acak; Kapan dipakai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendekatan simulasi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas simulasi sebagai pendekatan untuk mempelajari model ketika ketidakpastian, urutan kejadian, interaksi dinamis, atau kerumitan perhitungan membuat penyelesaian langsung kurang praktis. Cakupan dibatasi pada simulasi Monte Carlo, kejadian diskret, dinamika sistem, ketelitian hasil simulasi, dan perbedaan simulasi eksploratif dengan optimasi eksak; bab ini tidak menguraikan siklus empat fase pemodelan secara terperinci.</p>
   <details>
-  <summary><h3>A. Menirukan perilaku sistem</h3></summary>
-
+  <summary><h3>A. Simulasi Monte Carlo untuk ketidakpastian dan model stokastik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menggunakan bilangan acak untuk memperkirakan keluaran model yang memuat masukan tak pasti atau proses stokastik. Fokusnya adalah merumuskan peubah acak, melakukan replikasi, dan menafsirkan perkiraan beserta variasinya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menirukan perilaku sistem secara tepat dalam rangkaian pendekatan simulasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menirukan perilaku sistem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menirukan perilaku sistem dalam pendekatan simulasi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menirukan perilaku sistem dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — menirukan perilaku sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan simulasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menirukan perilaku sistem bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menirukan perilaku sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan simulasi diambil kasus yang memuat menirukan perilaku sistem, lalu menirukan perilaku sistem dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menirukan perilaku sistem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menirukan perilaku sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan simulasi. Ruang subbab berikutnya ("Contoh sistem antrean") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menirukan perilaku sistem meletakkan bekal bagi seluruh rangkaian pendekatan simulasi. Ke depan, hasilnya diteruskan ke "Contoh sistem antrean", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan simulasi dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah masukan tak pasti menjadi peubah acak yang dapat disimulasikan, menghitung keluaran model untuk setiap sampel, serta memperkirakan ukuran seperti nilai harapan dan peluang melampaui batas. Simulasi Monte Carlo diposisikan sebagai alat estimasi, bukan bukti bahwa asumsi distribusi masukan sudah benar.</p>
+  <h4>Poin bahasan</h4><p>Tetapkan distribusi bagi masukan yang belum pasti, seperti permintaan atau waktu proses, lalu tentukan hubungan masukan-keluaran melalui fungsi model. Ambil sampel berulang, hitung keluaran pada setiap replikasi, dan rangkum hasil dengan rata-rata, kuantil, atau proporsi kejadian. Jika masukan saling bergantung, struktur ketergantungannya perlu dinyatakan, bukan diganti begitu saja dengan sampel independen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan X adalah peubah acak masukan dan Y = g(X) keluaran model. Untuk n sampel, keluaran simulasi ialah Yᵢ = g(Xᵢ), dengan i = 1, …, n. Rata-rata sampel Ȳ = (1/n)ΣYᵢ memperkirakan E[Y], sedangkan (1/n)ΣI(Yᵢ &gt; c) memperkirakan peluang keluaran melampaui ambang c; I bernilai 1 jika kondisi benar dan 0 jika tidak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan model dan distribusi masukan; tetapkan jumlah replikasi n; hasilkan sampel masukan sesuai distribusi; hitung Yᵢ untuk setiap sampel; lalu rangkum distribusi keluaran. Untuk estimasi rata-rata, galat baku sampel dapat dihitung sebagai s/√n, dengan s simpangan baku sampel. Galat baku ini mengukur ketidakpastian akibat jumlah sampel terbatas, bukan seluruh ketidakpastian model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan X berdistribusi seragam pada [0, 10] dan keluaran biaya Y = 100 + 20X. Nilai harapan teoretisnya E[Y] = 100 + 20(5) = 200. Dalam satu simulasi dengan sampel X = 2, 7, 4, keluaran masing-masing 140, 240, 180, sehingga rata-ratanya 186,7; selisih dari 200 wajar untuk tiga sampel saja. Latihan: untuk 1.000 sampel X dari distribusi seragam [0, 10], hitung Ȳ dan proporsi Y &gt; 250, lalu bandingkan dengan E[Y] = 200 dan peluang teoretis P(Y &gt; 250) = 0,25.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas secara mendalam pemilihan distribusi dari data, inferensi statistik, atau metode sampling lanjutan seperti sampling kepentingan. Hasil simulasi tetap bergantung pada bentuk model, distribusi masukan, dan asumsi ketergantungan yang ditetapkan.</p>
+  <h4>Keterkaitan</h4><p>Simulasi Monte Carlo menggunakan kerangka model dan klasifikasi stokastik yang dibahas dalam buku ini, serta dapat diterapkan pada model statik maupun model yang dihitung berulang menurut waktu. Rancangan jumlah replikasi dan penilaian presisi dibahas lebih lanjut pada Subbab D. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap satu keluaran simulasi sebagai nilai pasti, menyamakan banyaknya sampel dengan kebenaran asumsi, atau mengabaikan ketergantungan antarvariabel dapat menghasilkan kesimpulan keliru. Laporkan ukuran sampel, asumsi distribusi, dan ukuran ketidakpastian, bukan hanya rata-rata.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sistem antrean</h3></summary>
-
+  <summary><h3>B. Simulasi kejadian diskret untuk sistem antrean dan layanan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memodelkan sistem yang keadaannya berubah pada saat kejadian tertentu, misalnya kedatangan pelanggan dan selesainya layanan. Pembahasan menekankan kalender kejadian, pembaruan keadaan, dan pengukuran kinerja antrean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sistem antrean secara tepat dalam rangkaian pendekatan simulasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sistem antrean — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sistem antrean dalam pendekatan simulasi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sistem antrean sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — contoh sistem antrean — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan simulasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sistem antrean diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sistem antrean pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sistem antrean dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada contoh sistem antrean, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sistem antrean yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sistem antrean dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan simulasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menirukan perilaku sistem") dan subbab berikutnya ("Kebutuhan bilangan acak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menirukan perilaku sistem" sebagai bekal masuk; tanpa bekal itu, contoh sistem antrean kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kebutuhan bilangan acak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sistem antrean sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sistem antrean rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendekatan simulasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun simulasi kejadian diskret sederhana untuk satu pelayan, mengikuti waktu kedatangan dan keberangkatan, serta menghitung waktu tunggu dan panjang antrean. Tujuannya adalah memperoleh ukuran kinerja berdasarkan aturan sistem yang dinyatakan secara eksplisit.</p>
+  <h4>Poin bahasan</h4><p>Keadaan sistem dapat memuat waktu saat ini, status pelayan, jumlah pelanggan dalam sistem, dan daftar kejadian mendatang. Kedatangan dapat memulai layanan bila pelayan kosong atau masuk ke antrean bila pelayan sibuk; keberangkatan mengakhiri layanan dan dapat memulai layanan pelanggan berikutnya. Ukuran hasil antara lain waktu tunggu rata-rata dan utilisasi pelayan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pelanggan i, Aᵢ adalah waktu kedatangan, Sᵢ lama layanan, Bᵢ waktu mulai layanan, dan Dᵢ waktu selesai layanan. Pada antrean satu pelayan dengan aturan datang-dulu-dilayani-dulu, Bᵢ = max(Aᵢ, Dᵢ₋₁), Dᵢ = Bᵢ + Sᵢ, dan Wᵢ = Bᵢ − Aᵢ adalah waktu tunggu sebelum layanan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan kejadian menurut waktunya dan mulai dari keadaan awal yang ditetapkan. Pada kedatangan, catat Aᵢ lalu hitung Bᵢ dan Dᵢ sesuai keadaan pelayan; pada keberangkatan, perbarui jumlah pelanggan serta jadwalkan layanan berikutnya bila antrean tidak kosong. Setelah periode pengamatan, hitung W̄ = (1/n)ΣWᵢ dan, bila lama pengamatan T diketahui, utilisasi sebagai total waktu pelayan sibuk dibagi T.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tiga pelanggan dengan A = (0, 2, 3) menit dan S = (3, 2, 1) menit, pelanggan pertama mulai pada 0 dan selesai pada 3. Pelanggan kedua mulai pada 3, selesai pada 5, dan menunggu 1 menit; pelanggan ketiga mulai pada 5, selesai pada 6, dan menunggu 2 menit. Waktu tunggu rata-rata adalah (0 + 1 + 2)/3 = 1 menit, sedangkan pelayan sibuk selama 6 menit. Latihan: gunakan A = (0, 1, 4, 6) dan S = (2, 3, 1, 2); tentukan Bᵢ, Dᵢ, Wᵢ, serta waktu tunggu rata-rata.</p>
+  <h4>Batas Cakupan</h4><p>Contoh dibatasi pada satu pelayan, disiplin antrean datang-dulu-dilayani-dulu, dan waktu yang terukur dalam satuan konsisten. Jaringan antrean, prioritas, pembatalan, dan estimasi distribusi kedatangan tidak dikembangkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Simulasi kejadian diskret sesuai untuk model yang berubah pada waktu kejadian, berbeda dari model kontinu yang keadaan perubahannya berlangsung sepanjang waktu. Jika waktu antarkedatangan atau layanan bersifat acak, metode Monte Carlo pada Subbab A dapat digunakan untuk menghasilkan nilainya. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memproses kejadian tidak menurut urutan waktunya, menghitung waktu tunggu dari waktu selesai alih-alih waktu mulai, atau tidak memperbarui status pelayan setelah keberangkatan. Pastikan juga apakah waktu tunggu yang dilaporkan mencakup waktu layanan atau hanya waktu sebelum layanan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kebutuhan bilangan acak</h3></summary>
-
+  <summary><h3>C. Simulasi dinamika sistem dan eksperimen skenario berganda</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan simulasi keadaan yang berubah pada langkah waktu berurutan dan penggunaan skenario untuk membandingkan asumsi kebijakan. Fokusnya adalah persamaan pembaruan, kondisi awal, dan interpretasi perbedaan hasil antarskenario.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kebutuhan bilangan acak secara tepat dalam rangkaian pendekatan simulasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kebutuhan bilangan acak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kebutuhan bilangan acak dalam pendekatan simulasi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kebutuhan bilangan acak sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (kebutuhan bilangan acak) diurai lebih dulu, sebab kekeliruan pada pendekatan simulasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kebutuhan bilangan acak diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kebutuhan bilangan acak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kebutuhan bilangan acak dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada kebutuhan bilangan acak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kebutuhan bilangan acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kebutuhan bilangan acak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan simulasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sistem antrean") dan subbab berikutnya ("Kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sistem antrean" sebagai bekal masuk; tanpa bekal itu, kebutuhan bilangan acak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kebutuhan bilangan acak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kebutuhan bilangan acak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendekatan simulasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan persamaan beda sederhana untuk melacak keadaan sistem dari satu periode ke periode berikutnya. Pembaca juga dapat membandingkan skenario dengan mengubah satu atau beberapa parameter secara terencana dan menjelaskan batas makna perbandingan itu.</p>
+  <h4>Poin bahasan</h4><p>Model dinamika sistem dalam bentuk diskret menyatakan keadaan berikutnya sebagai fungsi keadaan saat ini dan masukan. Simulasi dimulai dari kondisi awal, mengulangi aturan pembaruan untuk sejumlah langkah, lalu mencatat keluaran. Skenario dapat mewakili nilai parameter atau kebijakan alternatif, tetapi perbandingan yang berguna mengharuskan asumsi dan rentang waktu dinyatakan jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan xₜ adalah keadaan pada waktu t dan uₜ adalah masukan, dengan aturan umum xₜ₊₁ = f(xₜ, uₜ; θ), di mana θ menyatakan parameter. Satu skenario adalah satu penetapan nilai parameter dan masukan; lintasan simulasi adalah urutan x₀, x₁, …, x_T yang dihasilkan dari kondisi awal x₀.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan satuan waktu, keadaan awal, persamaan pembaruan, masukan, dan parameter setiap skenario. Hitung xₜ₊₁ dari xₜ secara berurutan hingga t = T, simpan keluaran yang relevan, lalu bandingkan ukuran seperti keadaan akhir atau jumlah kumulatif. Bila hanya satu parameter diubah, perbedaan hasil dapat dikaitkan langsung dengan perubahan itu dalam model, tetapi tidak otomatis membuktikan hubungan sebab-akibat di dunia nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan persediaan mengikuti Iₜ₊₁ = Iₜ + q − d, dengan persediaan awal I₀ = 20 unit, permintaan d = 7 unit per minggu, dan pasokan tetap q. Jika q = 5, maka I₁ = 18, I₂ = 16, dan I₃ = 14. Pada skenario q = 8, persediaan bertambah 1 unit per minggu sehingga I₃ = 23. Latihan: gunakan I₀ = 12, d = 6, dan pasokan q = 4 serta q = 7; hitung lintasan selama empat minggu dan bandingkan persediaan akhir tiap skenario.</p>
+  <h4>Batas Cakupan</h4><p>Contoh menggunakan persamaan pembaruan deterministik dan langkah waktu tetap. Formulasi diagram stok-aliran yang lebih luas, kalibrasi parameter, analisis kestabilan, dan model pertumbuhan populasi tidak menjadi bahasan subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Model ini memperlihatkan cara simulasi mengikuti perilaku sistem sepanjang waktu, sedangkan Subbab B berfokus pada perubahan yang dipicu kejadian. Konsep proporsionalitas dan kesamaan bentuk dibahas dalam Buku 03, analisis dimensi dalam Buku 04, dan model pertumbuhan populasi dalam Buku 09. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum mencakup mencampur satuan waktu, memakai kondisi awal berbeda tanpa mencatatnya, atau membandingkan skenario yang mengubah banyak hal sekaligus sehingga sumber perbedaan tidak jelas. Periksa pula apakah aturan pembaruan menghasilkan nilai yang masuk akal bagi konteks sistem.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kapan dipakai</h3></summary>
-
+  <summary><h3>D. Jumlah replikasi, selang kepercayaan, dan kualitas pembangkit acak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas cara menilai ketelitian estimasi simulasi melalui replikasi independen dan selang kepercayaan, serta alasan mutu pembangkit bilangan acak perlu diperhatikan. Pembahasan membedakan galat sampling simulasi dari keterbatasan model dan data.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan dipakai secara tepat dalam rangkaian pendekatan simulasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kapan dipakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kapan dipakai dalam pendekatan simulasi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kapan dipakai, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — kapan dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan simulasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kapan dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kapan dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan simulasi yang memuat kapan dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada kapan dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kapan dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kapan dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan simulasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kebutuhan bilangan acak") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kebutuhan bilangan acak" sebagai bekal masuk; tanpa bekal itu, kapan dipakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung selang kepercayaan sederhana bagi rata-rata hasil simulasi, memperkirakan kebutuhan replikasi berdasarkan ketelitian yang diinginkan, dan mengenali pemeriksaan dasar terhadap pembangkit bilangan acak. Hasil ini membantu menyatakan seberapa stabil estimasi, bukan meniadakan ketidakpastian struktural model.</p>
+  <h4>Poin bahasan</h4><p>Untuk keluaran tiap replikasi yang independen, variasi antarreplikasi dapat diringkas dengan simpangan baku sampel. Selang kepercayaan rata-rata menggunakan galat baku s/√n dan nilai kritis distribusi t; penambahan replikasi umumnya memperkecil galat baku sebanding dengan 1/√n. Pembangkit acak perlu menghasilkan nilai dengan distribusi sasaran dan perilaku yang memadai; benih acak yang tetap memudahkan pengulangan eksperimen.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika Z₁, …, Zₙ adalah hasil dari n replikasi independen, rata-ratanya Z̄ = (1/n)ΣZᵢ dan simpangan baku sampelnya s = √[Σ(Zᵢ − Z̄)²/(n − 1)]. Selang kepercayaan 95% untuk rata-rata berbentuk Z̄ ± t₀․₉₇₅,ₙ₋₁(s/√n), dengan t₀․₉₇₅,ₙ₋₁ nilai kritis distribusi t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan n replikasi dengan aliran acak yang sesuai untuk menghasilkan hasil yang independen, hitung Z̄ dan s, lalu bentuk selang kepercayaan. Untuk perkiraan awal kebutuhan replikasi agar setengah lebar selang tidak melebihi ε, gunakan n ≈ (z₀․₉₇₅s/ε)², kemudian perbarui dengan estimasi s dan nilai t saat ukuran sampel terbatas. Tetapkan serta catat benih acak; periksa distribusi dan korelasi keluaran pembangkit sesuai kebutuhan, tanpa menganggap uji sederhana sebagai jaminan universal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan 25 replikasi memberi rata-rata waktu tunggu 12 menit dan simpangan baku 5 menit. Dengan t₀․₉₇₅,₂₄ ≈ 2,064, selang kepercayaan 95% adalah 12 ± 2,064(5/√25) = 12 ± 2,064, atau sekitar [9,94; 14,06] menit. Latihan: untuk n = 16, Z̄ = 40 dan s = 8, gunakan t₀․₉₇₅,₁₅ ≈ 2,131 untuk menghitung selang kepercayaan 95%; kemudian tentukan perkiraan n awal agar setengah lebar selang sekitar 2 satuan dengan z₀․₉₇₅ = 1,96 dan s = 8.</p>
+  <h4>Batas Cakupan</h4><p>Rumus selang kepercayaan mengandalkan asumsi yang sesuai, khususnya independensi replikasi dan perilaku rata-rata sampel yang memadai. Pengendalian varians lanjutan, pengujian formal pembangkit acak, dan perbandingan berpasangan yang mendalam berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melengkapi simulasi Monte Carlo dengan ukuran ketelitian yang dapat dilaporkan. Jumlah replikasi yang memadai meningkatkan presisi sampling, tetapi tidak memperbaiki distribusi masukan yang salah atau persamaan model yang tidak sesuai. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan selang kepercayaan sebagai rentang yang pasti memuat setiap keluaran individual atau sebagai ukuran semua sumber ketidakpastian. Mengulang simulasi dengan aliran acak identik tanpa alasan, melaporkan banyak digit yang tidak didukung, dan memilih jumlah replikasi tanpa sasaran ketelitian juga merupakan praktik yang lemah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>E. Perbedaan simulasi eksploratif dengan optimasi eksak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan simulasi yang digunakan untuk memahami perilaku dan membandingkan skenario dari optimasi eksak yang mencari optimum di bawah formulasi matematis tertentu. Fokusnya adalah keluaran yang dapat disimpulkan dari masing-masing pendekatan serta alasan keduanya dapat digunakan bersama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian pendekatan simulasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa alasan penggolongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam pendekatan simulasi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (memeriksa alasan penggolongan) diurai lebih dulu, sebab kekeliruan pada pendekatan simulasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan simulasi yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan simulasi. Ruang subbab sebelumnya ("Kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan dipakai" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendekatan simulasi untuk dipakai pada bab berikutnya, "Pendekatan heuristik". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memilih pendekatan sesuai pertanyaan: simulasi untuk mengeksplorasi kinerja sistem di bawah asumsi atau kebijakan tertentu, dan optimasi eksak untuk menentukan solusi terbaik bagi fungsi tujuan dan kendala yang dirumuskan. Pembaca memahami bahwa hasil simulasi yang terbaik di antara skenario yang dicoba belum tentu optimum global.</p>
+  <h4>Poin bahasan</h4><p>Simulasi menerima keputusan atau parameter sebagai masukan lalu memperkirakan kinerja keluarannya; simulasi tidak dengan sendirinya mencari keputusan terbaik. Optimasi eksak merumuskan variabel keputusan, fungsi tujuan, dan kendala, kemudian menggunakan metode yang sesuai untuk memperoleh optimum atau sertifikat batas tertentu. Untuk sistem rumit atau stokastik, optimasi dapat menyaring kandidat dan simulasi dapat menilai kinerja kandidat di bawah ketidakpastian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam optimasi, x adalah variabel keputusan dan masalah dapat ditulis meminimumkan f(x) dengan kendala x ∈ Ω. Simulasi menghasilkan ukuran kinerja ŷ(x) untuk keputusan x, sering kali sebagai estimasi dari keluaran acak; memilih x terbaik dari sejumlah kandidat hanya mengidentifikasi yang terbaik di antara kandidat dan anggaran eksperimen yang digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan pertanyaan keputusan, variabel, fungsi tujuan, dan kendala. Jika seluruh struktur dapat dianalisis dengan metode optimasi yang sesuai, selesaikan masalah dan verifikasi kelayakan serta status optimalnya. Jika simulasi digunakan, tetapkan kumpulan kandidat atau aturan pencarian, jalankan replikasi yang memadai untuk setiap kandidat, lalu bandingkan estimasi kinerja dan ketidakpastiannya. Jangan menyebut pencarian simulasi sebagai optimasi eksak kecuali ada jaminan matematis yang mendukung klaim tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah bengkel memilih produksi x unit, dengan 0 ≤ x ≤ 10 dan keuntungan pasti P(x) = 30x − 2x². Karena P(x) adalah kuadrat cekung, turunannya P′(x) = 30 − 4x menghasilkan optimum kontinu x = 7,5 dan P(7,5) = 112,5. Jika hanya kandidat bilangan bulat x = 6, 7, dan 8 diuji melalui simulasi, keuntungan deterministiknya berturut-turut 108, 112, dan 112; hasil terbaik yang teruji adalah x = 7, tetapi pengujian tiga kandidat saja tidak membuktikan optimum untuk ruang keputusan yang lebih luas. Latihan: untuk P(x) = 24x − x² pada bilangan bulat 0 ≤ x ≤ 20, tentukan optimum dengan perbandingan nilai atau metode optimasi, kemudian jelaskan mengapa simulasi kandidat x = 10, 11, 12 saja tidak cukup untuk menyatakan optimum global.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan algoritme optimasi khusus secara rinci dan tidak menjamin bahwa suatu masalah dapat diselesaikan secara eksak dengan mudah. Istilah eksak merujuk pada ketepatan terhadap formulasi dan asumsi matematis yang diberikan, bukan kebenaran otomatis formulasi tersebut untuk sistem nyata.</p>
+  <h4>Keterkaitan</h4><p>Simulasi eksploratif melengkapi klasifikasi model dan toolbox pemecahan dengan cara menguji konsekuensi asumsi secara komputasional. Pendekatan analitik atau optimasi dapat memberikan hasil eksak pada masalah yang sesuai, sedangkan simulasi dapat digunakan untuk menilai kandidat ketika perilaku sistem kompleks atau stokastik. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut skenario dengan hasil tertinggi sebagai optimum global tanpa memeriksa kandidat lain, mengabaikan galat simulasi ketika membandingkan keputusan yang hasilnya berdekatan, atau menyamakan optimum matematis dengan rekomendasi kebijakan yang sudah mempertimbangkan semua tujuan praktis. Selalu nyatakan ruang keputusan, fungsi tujuan, kendala, dan metode pencarian.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Pendekatan heuristik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui aturan praktis; Contoh penjadwalan cepat; Jaminan kualitas jawaban; Kapan dipakai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendekatan heuristik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas heuristik sebagai cara praktis untuk mencari solusi yang baik ketika masalah kombinatorial sulit diselesaikan secara eksak dalam batas waktu atau sumber daya yang tersedia. Cakupan dibatasi pada konsep, strategi pencarian, evaluasi mutu, dan pertimbangan penggunaan; bab ini tidak menguraikan siklus pemodelan secara lengkap atau membahas model pertumbuhan populasi.</p>
   <details>
-  <summary><h3>A. Aturan praktis</h3></summary>
-
+  <summary><h3>A. Konsep heuristik dan metaheuristik untuk masalah kombinatorial sulit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan heuristik khusus masalah dari metaheuristik yang menyediakan kerangka pencarian lebih umum. Fokusnya adalah merumuskan ruang solusi dan fungsi tujuan tanpa menganggap bahwa solusi yang ditemukan pasti optimal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan praktis secara tepat dalam rangkaian pendekatan heuristik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aturan praktis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok aturan praktis dalam pendekatan heuristik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aturan praktis sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — aturan praktis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan heuristik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aturan praktis diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aturan praktis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aturan praktis dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada aturan praktis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aturan praktis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aturan praktis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan heuristik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh penjadwalan cepat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan praktis meletakkan bekal bagi seluruh rangkaian pendekatan heuristik. Ke depan, hasilnya diteruskan ke "Contoh penjadwalan cepat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aturan praktis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa masalah kombinatorial dapat memiliki banyak kandidat solusi, membedakan heuristik dari algoritma eksak, serta mengenali peran metaheuristik dalam menjelajahi ruang solusi. Pembaca juga mampu menyatakan fungsi tujuan dan kendala yang relevan sebelum memilih strategi pencarian.</p>
+  <h4>Poin bahasan</h4><p>Masalah kombinatorial memilih satu konfigurasi dari himpunan kandidat diskret, misalnya urutan kunjungan, penugasan, atau pilihan subset. Jumlah konfigurasi dapat meningkat tajam seiring ukuran masalah; untuk memilih urutan 20 objek, terdapat 20! kemungkinan sebelum simetri atau kendala diperhitungkan. Heuristik memanfaatkan struktur masalah atau aturan praktis untuk memperoleh solusi layak dengan cepat, sedangkan metaheuristik—seperti simulated annealing, tabu search, atau algoritma genetika—mengatur eksplorasi yang lebih luas dan dapat digunakan pada berbagai masalah dengan penyesuaian representasi serta fungsi tujuan. Keduanya umumnya tidak menjamin optimalitas global.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan S adalah himpunan solusi layak, f(s) adalah nilai tujuan yang hendak diminimalkan, dan s ∈ S adalah suatu kandidat solusi. Solusi optimal s* memenuhi f(s*) ≤ f(s) untuk setiap s ∈ S. Heuristik menghasilkan kandidat ŝ ∈ S atau, jika kendala belum dipenuhi, kandidat yang perlu diperbaiki; metaheuristik adalah kerangka pencarian yang mengatur pembentukan, penerimaan, atau pembaruan kandidat. Fungsi penalti dapat dipakai untuk menangani pelanggaran kendala, tetapi penalti tidak dengan sendirinya membuktikan kelayakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah minimisasi berkendala, tulis min f(s) dengan s ∈ S, atau secara ekuivalen min f(x) dengan kendala gᵢ(x) ≤ 0 dan hⱼ(x) = 0. Prosedur dasar: tentukan representasi solusi; tetapkan fungsi tujuan dan kendala; buat solusi awal; terapkan aturan pembentukan atau perubahan kandidat; periksa kelayakan; simpan kandidat terbaik; dan hentikan pencarian menurut batas iterasi, waktu, atau kriteria stagnasi. Dalam metode berbasis penalti, fungsi yang dicari dapat berbentuk F(s) = f(s) + ρV(s), dengan V(s) mengukur pelanggaran dan ρ &gt; 0 sebagai bobot penalti yang harus dipilih serta diuji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah tugas harus dialokasikan ke satu dari dua mesin. Biaya pemrosesan tugas pada mesin 1 dan 2 berturut-turut adalah (4, 7), (6, 3), dan (5, 4) untuk tugas 1, 2, dan 3. Jika tujuan hanya meminimalkan jumlah biaya dan tidak ada kendala kapasitas, memilih mesin 1 untuk tugas 1 dan mesin 2 untuk tugas 2 serta 3 memberi total 4 + 3 + 4 = 11. Enumerasi semua 2³ = 8 penugasan menunjukkan nilai minimum 11, sehingga pada contoh kecil ini kandidat tersebut optimal; heuristik tidak boleh menyimpulkan jaminan serupa untuk masalah yang lebih besar hanya dari hasil ini. Latihan: ubah data biaya menjadi (4, 7), (6, 3), (5, 8), lalu hitung penugasan terbaik dengan enumerasi 8 kemungkinan dan bandingkan dengan aturan sederhana “pilih biaya terkecil per tugas”; jelaskan apakah aturan itu memberi jaminan umum.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan konsep dan formulasi umum, bukan analisis kompleksitas formal atau pembuktian bahwa suatu kelas masalah bersifat NP-sulit. Perincian algoritma metaheuristik tertentu, penyetelan parameter, dan implementasi perangkat lunak berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Formulasi tujuan dan kendala menghubungkan klasifikasi model dengan pilihan metode pemecahan. Konsep ini menjadi landasan bagi strategi tamak dan pencarian lokal pada Subbab B serta evaluasi mutu kandidat pada Subbab D; pengantar pemodelan matematika yang lebih luas dapat dijumpai dalam Meerschaert (2013) dan Giordano, Fox, Horton, dan Weir (2009/2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut setiap pendekatan numerik sebagai heuristik, mengabaikan kendala saat membandingkan kandidat, atau menyamakan solusi yang ditemukan dengan solusi optimal. Pastikan pula arah optimasi konsisten: nilai lebih kecil lebih baik untuk minimisasi, sedangkan nilai lebih besar lebih baik untuk maksimisasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh penjadwalan cepat</h3></summary>
-
+  <summary><h3>B. Algoritma tamak, pencarian lokal, dan perbaikan bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara membangun solusi melalui keputusan lokal dan cara memperbaikinya melalui perubahan kecil. Perbandingan difokuskan pada konsekuensi pemilihan langkah, bukan pada klaim bahwa satu strategi selalu unggul.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penjadwalan cepat secara tepat dalam rangkaian pendekatan heuristik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh penjadwalan cepat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh penjadwalan cepat dalam pendekatan heuristik</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh penjadwalan cepat dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh penjadwalan cepat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendekatan heuristik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh penjadwalan cepat bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh penjadwalan cepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan heuristik diambil kasus yang memuat contoh penjadwalan cepat, lalu contoh penjadwalan cepat dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh penjadwalan cepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh penjadwalan cepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan heuristik. Ruang subbab sebelumnya ("Aturan praktis") dan subbab berikutnya ("Jaminan kualitas jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan praktis" sebagai bekal masuk; tanpa bekal itu, contoh penjadwalan cepat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Jaminan kualitas jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pendekatan heuristik dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh penjadwalan cepat, kekeliruan khas pembaca adalah tertukar antara contoh penjadwalan cepat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun aturan tamak untuk masalah sederhana, mendefinisikan lingkungan solusi bagi pencarian lokal, dan menjalankan perbaikan bertahap sambil menjaga kelayakan. Pembaca juga mampu mengenali bahwa keputusan terbaik pada satu langkah belum tentu menghasilkan solusi terbaik secara keseluruhan.</p>
+  <h4>Poin bahasan</h4><p>Algoritma tamak memilih tindakan yang tampak paling menguntungkan pada langkah saat ini menurut suatu skor lokal. Pencarian lokal memulai dari solusi layak, lalu memeriksa tetangga yang diperoleh melalui perubahan yang ditentukan, misalnya pertukaran dua posisi atau pemindahan satu objek. Perbaikan bertahap menerima perubahan yang memperbaiki nilai tujuan, sedangkan strategi yang menerima perubahan sesaat lebih buruk memerlukan aturan tambahan untuk mengendalikan pencarian. Mutu hasil bergantung pada representasi, definisi tetangga, titik awal, dan kriteria berhenti.</p>
+  <h4>Definisi &amp; notasi</h4><p>N(s) menyatakan lingkungan solusi s, yaitu himpunan kandidat yang dapat dicapai melalui satu perubahan yang diizinkan. Untuk minimisasi, langkah perbaikan ketat dari s ke s′ memenuhi s′ ∈ N(s) dan f(s′) &lt; f(s). Solusi optimum lokal terhadap N memenuhi f(s) ≤ f(t) untuk semua t ∈ N(s), tetapi belum tentu optimum global. Aturan tamak dapat ditulis sebagai pemilihan tindakan a yang meminimalkan skor lokal c(a) di antara tindakan layak yang tersedia pada langkah tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pencarian lokal minimisasi: pilih s₀ yang layak; pada iterasi k, bentuk N(sₖ); pilih s′ dengan nilai f terkecil di antara tetangga yang memenuhi f(s′) &lt; f(sₖ); tetapkan sₖ₊₁ = s′; berhenti jika tidak ada tetangga yang memperbaiki nilai atau batas komputasi tercapai. Untuk algoritma tamak, tentukan skor tindakan, pilih tindakan layak dengan skor terbaik, perbarui keadaan, lalu ulangi sampai semua objek diproses atau kendala mencegah langkah berikutnya. Simpan solusi terbaik yang pernah ditemukan apabila aturan pencarian dapat menerima langkah yang memburuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada ransel berkapasitas 10 kg, tersedia barang A dengan berat 6 kg dan nilai 12, B dengan berat 5 kg dan nilai 10, serta C dengan berat 4 kg dan nilai 7. Aturan tamak berdasarkan rasio nilai/berat memberi rasio A = 2, B = 2, dan C = 1,75; jika A dipilih lebih dahulu lalu B tidak muat, hasilnya bernilai 12. Namun kombinasi B dan C berbobot 9 kg dengan nilai 17, sehingga keputusan lokal awal tidak menghasilkan solusi terbaik. Latihan: gunakan aturan pencarian lokal pada urutan tur 1–2–3–4–1 dengan jarak antarkota d₁₂ = 4, d₂₃ = 6, d₃₄ = 5, d₄₁ = 7, d₁₃ = 3, d₂₄ = 4, d₃₁ = 3, dan d₄₂ = 4. Hitung panjang tur awal, lalu uji pertukaran posisi kota 2 dan 3; nyatakan apakah perubahan itu memperbaiki tur dan sebutkan aturan penghentian yang digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Contoh bertujuan menunjukkan mekanisme pemilihan dan keterbatasan keputusan lokal, bukan memberikan algoritma universal untuk ransel atau perutean. Pembuktian rasio aproksimasi, pencarian lokal dengan penerimaan langkah memburuk, dan desain struktur data tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menerapkan representasi solusi dan fungsi tujuan dari Subbab A. Perbedaan antara perbaikan lokal dan optimum global menjadi dasar untuk membahas trade-off komputasi pada Subbab C serta pengukuran mutu solusi pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih skor lokal tanpa memeriksa pengaruhnya pada kelayakan keseluruhan, mengubah solusi dengan operasi yang tidak terdefinisi jelas, atau berhenti hanya karena satu tetangga gagal tanpa memastikan seluruh lingkungan yang dimaksud telah diperiksa. Jangan menyatakan optimum global hanya karena pencarian lokal tidak lagi menemukan perbaikan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Jaminan kualitas jawaban</h3></summary>
-
+  <summary><h3>C. Trade-off antara kecepatan komputasi dan jaminan keoptimalan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pertukaran antara waktu pencarian, kualitas solusi, dan kekuatan jaminan hasil. Fokusnya adalah memilih kedalaman pencarian yang sesuai dengan kebutuhan, bukan membuktikan batas kompleksitas suatu algoritma.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jaminan kualitas jawaban secara tepat dalam rangkaian pendekatan heuristik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jaminan kualitas jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jaminan kualitas jawaban dalam pendekatan heuristik</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jaminan kualitas jawaban, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — jaminan kualitas jawaban — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan heuristik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jaminan kualitas jawaban.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jaminan kualitas jawaban, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan heuristik yang memuat jaminan kualitas jawaban: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada jaminan kualitas jawaban baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jaminan kualitas jawaban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jaminan kualitas jawaban, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan heuristik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh penjadwalan cepat") dan subbab berikutnya ("Kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penjadwalan cepat" sebagai bekal masuk; tanpa bekal itu, jaminan kualitas jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan pencarian eksak dan heuristik berdasarkan waktu, skala masalah, serta jaminan mutu. Pembaca juga mampu menetapkan batas waktu atau kriteria berhenti yang dapat dipertanggungjawabkan untuk kebutuhan aplikasi tertentu.</p>
+  <h4>Poin bahasan</h4><p>Pencarian eksak berusaha menemukan optimum global dan, bila prosedur selesai secara sah, dapat memberikan bukti optimalitas. Namun, jumlah kandidat yang harus dipertimbangkan dapat tumbuh cepat; misalnya enumerasi permutasi memerlukan hingga n! kandidat untuk n objek. Heuristik sering mengurangi waktu dengan memeriksa sebagian kecil kandidat, tetapi hasilnya dapat bergantung pada titik awal dan aturan pencarian. Keputusan praktis mempertimbangkan ukuran masalah, biaya keterlambatan, dampak selisih mutu, ketersediaan batas bawah atau atas, serta kemampuan mengulang percobaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>T(n) menyatakan waktu komputasi untuk masukan berukuran n. Untuk masalah minimisasi, f* adalah nilai optimum global dan f̂ adalah nilai solusi layak yang ditemukan, sehingga f̂ ≥ f*. Waktu berhenti dapat ditentukan sebagai batas tetap t_max, batas jumlah evaluasi K, atau penghentian setelah tidak ada perbaikan selama sejumlah iterasi. Jaminan optimalitas berbeda dari kriteria berhenti: mencapai batas waktu tidak membuktikan bahwa solusi terbaik telah ditemukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk minimisasi, jika tersedia batas bawah L dan solusi layak bernilai U, maka L ≤ f* ≤ U. Selisih absolut terhadap batas adalah U − L, sedangkan gap relatif terhadap batas dapat dilaporkan sebagai (U − L)/max(|U|, ε) × 100%, dengan ε &gt; 0 untuk menghindari pembagian nol. Tetapkan terlebih dahulu batas komputasi, kondisi penghentian, dan toleransi gap yang dapat diterima; jalankan pencarian; catat nilai solusi terbaik, waktu, jumlah evaluasi, serta batas pembanding; kemudian hentikan ketika kriteria tercapai atau anggaran habis. Angka kinerja perlu dilaporkan bersama perangkat, ukuran masukan, dan pengaturan percobaan agar perbandingan dapat ditafsirkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam masalah minimisasi, pencarian eksak untuk masukan kecil menghasilkan nilai optimum 125 dalam 40 detik. Pada masukan lebih besar, heuristik menemukan solusi bernilai 132 dalam 2 detik dan tersedia batas bawah 120. Gap relatif terhadap batas bawah adalah (132 − 120)/120 × 100% = 10%. Heuristik memenuhi sasaran waktu 5 detik, tetapi data itu tidak membuktikan bahwa nilainya hanya 10% di atas optimum; nilai optimum sebenarnya mungkin lebih tinggi daripada batas bawah. Latihan: sebuah metode menemukan solusi minimisasi bernilai 84 dalam 3,5 detik, sedangkan batas bawah yang diketahui adalah 70 dan anggaran waktu maksimum 4 detik. Hitung gap relatif, tentukan apakah metode memenuhi anggaran, dan jelaskan informasi tambahan yang diperlukan untuk menyatakan optimalitas.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan gap di sini mengasumsikan bahwa batas bawah untuk minimisasi memang sah. Subbab ini tidak menetapkan batas universal mengenai waktu yang dibutuhkan atau mutu yang akan dicapai, karena keduanya bergantung pada masalah, implementasi, data, dan sumber daya komputasi.</p>
+  <h4>Keterkaitan</h4><p>Pertukaran antara waktu dan jaminan menjelaskan mengapa metode analitik atau eksak dapat cocok untuk masalah kecil, sementara pendekatan numerik, simulasi, atau heuristik dapat dipertimbangkan untuk kebutuhan lain. Kerangka ini melengkapi evaluasi mutu pada Subbab D dan pertimbangan konteks aplikasi pada Subbab E. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan penghentian tepat waktu dengan konvergensi ke optimum, atau membandingkan waktu dua metode tanpa menyebut ukuran masukan dan kondisi komputasinya. Gap terhadap batas bawah juga bukan otomatis selisih terhadap optimum, kecuali batas bawah tersebut sama dengan nilai optimum yang telah dibuktikan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kapan dipakai</h3></summary>
-
+  <summary><h3>D. Evaluasi mutu solusi heuristik terhadap batas bawah atau patokan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyajikan cara mengukur dan melaporkan mutu solusi heuristik secara terukur. Perbandingan dilakukan terhadap batas matematis yang sah atau patokan yang dijelaskan, dengan membedakan keduanya secara tegas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan dipakai secara tepat dalam rangkaian pendekatan heuristik. Pada akhir subbab, pembaca sanggup membedakan kapan dipakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendekatan heuristik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kapan dipakai dalam pendekatan heuristik</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan dipakai sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (kapan dipakai) diurai lebih dulu, sebab kekeliruan pada pendekatan heuristik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan dipakai diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan dipakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan dipakai dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada kapan dipakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan dipakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan dipakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan heuristik. Ruang subbab sebelumnya ("Jaminan kualitas jawaban") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jaminan kualitas jawaban" sebagai bekal masuk; tanpa bekal itu, kapan dipakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan dipakai sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung gap untuk masalah minimisasi maupun maksimisasi, membedakan batas bawah dari nilai patokan, dan menyajikan evaluasi yang mencakup kelayakan, mutu, serta biaya komputasi. Pembaca juga mampu menjelaskan keterbatasan kesimpulan ketika nilai optimum tidak diketahui.</p>
+  <h4>Poin bahasan</h4><p>Untuk minimisasi, nilai solusi layak memberi batas atas terhadap optimum, sedangkan relaksasi atau argumen matematis yang sah dapat memberi batas bawah. Untuk maksimisasi, arah batas berbalik: solusi layak memberi batas bawah dan batas atas membatasi nilai optimum. Patokan dapat berupa hasil metode lain, solusi historis, atau nilai yang diketahui untuk contoh kecil; patokan tidak selalu merupakan batas matematis. Evaluasi yang layak mencatat apakah solusi memenuhi kendala, nilai tujuan, lama komputasi, aturan penghentian, dan sumber pembanding.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam minimisasi, L ≤ f* ≤ U, dengan L batas bawah dan U nilai solusi layak. Gap absolut adalah U − L; gap relatif terhadap L yang positif adalah (U − L)/L × 100%. Dalam maksimisasi, L ≤ f* ≤ U dengan L nilai solusi layak dan U batas atas; gap absolut adalah U − L dan gap relatif terhadap U yang positif adalah (U − L)/U × 100%. Jika patokan P bukan batas yang terbukti, selisih terhadap P hanya merupakan perbandingan empiris, bukan sertifikat kedekatan terhadap optimum.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: validasi kelayakan solusi; pastikan arah optimasi; identifikasi asal serta status batas atau patokan; hitung gap dengan penyebut yang sesuai dan positif; laporkan nilai mentah, persentase, waktu komputasi, dan kondisi penghentian. Untuk beberapa ulangan dengan hasil yang bervariasi, catat nilai terbaik, median, dan rentang hasil, serta nyatakan jumlah ulangan. Jika pembanding adalah patokan P, laporkan selisih bertanda U − P atau P − L sesuai tujuan, tetapi jangan menyebutnya gap optimalitas kecuali P memang batas yang sah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah heuristik maksimisasi menghasilkan nilai layak 76 dan tersedia batas atas 80. Karena 76 ≤ f* ≤ 80, gap relatif terhadap batas atas adalah (80 − 76)/80 × 100% = 5%. Hasil tersebut membatasi selisih terhadap optimum, tetapi belum membuktikan bahwa nilai 76 optimal. Latihan: untuk masalah minimisasi, solusi layak bernilai 210 dan batas bawah yang sah adalah 195. Hitung gap absolut dan gap relatif terhadap batas bawah; lalu jelaskan mengapa membandingkan nilai 210 dengan patokan historis 200 saja tidak memberi sertifikat optimalitas.</p>
+  <h4>Batas Cakupan</h4><p>Rumus gap relatif yang diberikan mengandaikan penyebut positif dan tidak nol; untuk nilai nol atau bertanda negatif, pilih ukuran selisih yang sesuai dan jelaskan konvensinya. Pembuktian validitas relaksasi, batas ganda, atau batas statistik tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Evaluasi ini menggunakan notasi fungsi tujuan dan kandidat layak dari Subbab A serta menjawab pertanyaan trade-off pada Subbab C dengan ukuran yang dapat dilaporkan. Praktik pemodelan dan simulasi yang lebih luas juga dibahas dalam Velten (2009), tetapi pemilihan batas tetap harus disesuaikan dengan formulasi masalah yang sedang dianalisis.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan penting ialah menggunakan rumus gap maksimisasi untuk minimisasi, menyebut patokan empiris sebagai batas matematis, atau mengabaikan kelayakan solusi. Hindari pula membulatkan terlalu dini sehingga urutan kandidat atau besarnya gap berubah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Kapan heuristik tepat digunakan dalam konteks praktis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberi kriteria pemilihan heuristik berdasarkan kebutuhan keputusan, karakter masalah, serta sumber daya yang tersedia. Fokusnya adalah keputusan metodologis yang dapat dijelaskan, bukan rekomendasi satu algoritma untuk semua aplikasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pendekatan heuristik. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendekatan heuristik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pendekatan heuristik</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan heuristik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendekatan heuristik yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan heuristik. Ruang subbab sebelumnya ("Kapan dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan dipakai" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendekatan heuristik untuk dipakai pada bab berikutnya, "Memilih pendekatan pemecahan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menilai apakah penggunaan heuristik sesuai ketika solusi perlu diperoleh dalam waktu terbatas, ruang solusi besar, atau formulasi memiliki struktur yang menyulitkan pencarian eksak. Pembaca juga mampu merancang pemeriksaan minimum agar solusi heuristik tetap dapat dipertanggungjawabkan.</p>
+  <h4>Poin bahasan</h4><p>Heuristik patut dipertimbangkan bila metode eksak tidak selesai dalam anggaran waktu yang relevan, solusi layak yang cepat lebih berguna daripada menunggu optimum, atau keputusan perlu diperbarui berulang kali. Sebelum memilihnya, tentukan biaya kesalahan, konsekuensi ketidaklayakan, toleransi mutu, frekuensi perubahan data, dan ketersediaan pembanding. Pada keputusan berisiko tinggi, heuristik dapat dipakai sebagai pembangkit kandidat, tetapi perlu disertai validasi kendala, pemeriksaan oleh metode independen, atau prosedur eskalasi bila mutu tidak memenuhi ambang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang mutu τ menyatakan tingkat penerimaan yang ditetapkan pengguna, misalnya gap maksimum yang diizinkan terhadap batas sah. Batas waktu operasional t_max adalah waktu maksimum yang masih berguna untuk menghasilkan keputusan. Solusi layak memenuhi seluruh kendala model; solusi dapat diterima memerlukan kelayakan sekaligus mutu yang memenuhi kriteria aplikasi. Kelayakan matematis tidak menjamin bahwa data, asumsi, atau fungsi tujuan sudah mewakili kebutuhan nyata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur keputusan: tetapkan batas waktu t_max dan ambang mutu τ; uji apakah metode eksak dapat menyelesaikan contoh representatif dalam batas itu; jika tidak, pilih heuristik yang sesuai dengan struktur solusi; tentukan pemeriksaan kelayakan otomatis; jalankan beberapa titik awal atau ulangan bila hasil sensitif; hitung gap terhadap batas atau patokan; dan siapkan aturan untuk menerima, meninjau, atau menolak hasil. Untuk minimisasi dengan batas bawah L &gt; 0 dan nilai solusi U, salah satu kriteria penerimaan adalah (U − L)/L ≤ τ, selain syarat waktu dan kelayakan. Jika tidak ada batas sah, nyatakan bahwa ambang tersebut hanya dapat dinilai melalui patokan empiris yang dijelaskan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pusat distribusi harus memilih rute dalam waktu paling lama 30 detik. Uji pembanding pada kasus representatif menunjukkan metode eksak memerlukan 180 detik, sedangkan heuristik menghasilkan rute layak dengan panjang 248 km dalam 8 detik; batas bawah yang sah adalah 240 km. Gap relatifnya adalah (248 − 240)/240 × 100% ≈ 3,33%. Jika kebijakan menetapkan τ = 5% dan pemeriksaan mengonfirmasi semua batas waktu pengiriman terpenuhi, hasil itu memenuhi kriteria yang dinyatakan—tanpa klaim bahwa rute tersebut pasti optimal. Latihan: sebuah tim penjadwalan memiliki anggaran komputasi 12 detik dan toleransi gap 4%. Tentukan data uji serta tiga pemeriksaan yang perlu dilakukan sebelum heuristik digunakan rutin; gunakan kriteria waktu, kelayakan jadwal, dan perbandingan terhadap batas sah atau patokan yang terdokumentasi.</p>
+  <h4>Batas Cakupan</h4><p>Keputusan penggunaan heuristik bergantung pada tujuan, risiko, dan mutu data; angka ambang harus ditentukan oleh pemilik aplikasi, bukan dianggap universal. Subbab ini tidak menggantikan kajian validasi model, tata kelola keputusan, atau analisis risiko khusus bidang.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menyatukan konsep heuristik, strategi pencarian, trade-off, dan evaluasi menjadi kerangka pemilihan metode. Klasifikasi model dan toolbox pemecahan dalam buku ini membantu menyusun pilihan awal; rincian siklus empat fase pemodelan, proporsionalitas, kesamaan bentuk, analisis dimensi, dan model pertumbuhan populasi dibahas dalam buku-buku lain sesuai batas cakupan seri. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan memilih heuristik hanya karena populer atau menganggap waktu komputasi singkat cukup untuk membuktikan hasil dapat diterima. Kesalahan lain ialah tidak menetapkan ambang sebelum melihat hasil, tidak menguji kasus tepi, dan mengabaikan dampak solusi yang tidak layak terhadap operasi nyata.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Memilih pendekatan pemecahan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui daftar pertimbangan; Membandingkan dua pilihan; Contoh masalah nyata; Menyimpulkan pilihan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih pendekatan pemecahan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyusun cara memilih pendekatan pemecahan berdasarkan klasifikasi model, sasaran akurasi, data, dan sumber daya komputasi. Cakupan dibatasi pada pemilihan serta perencanaan metode analitik, numerik, simulasi, dan heuristik; rincian siklus pemodelan, analisis dimensi, dan model pertumbuhan populasi tidak dibahas.</p>
   <details>
-  <summary><h3>A. Daftar pertimbangan</h3></summary>
-
+  <summary><h3>A. Matriks keputusan berdasarkan jenis model dan ketersediaan alat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan sifat model dengan metode yang layak dicoba lebih dahulu dan alat yang diperlukan. Matriksnya berfungsi sebagai panduan awal, bukan aturan mutlak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan daftar pertimbangan secara tepat dalam rangkaian memilih pendekatan pemecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok daftar pertimbangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok daftar pertimbangan dalam memilih pendekatan pemecahan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: daftar pertimbangan dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — daftar pertimbangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih pendekatan pemecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada daftar pertimbangan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal daftar pertimbangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih pendekatan pemecahan diambil kasus yang memuat daftar pertimbangan, lalu daftar pertimbangan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data daftar pertimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga daftar pertimbangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih pendekatan pemecahan. Ruang subbab berikutnya ("Membandingkan dua pilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, daftar pertimbangan meletakkan bekal bagi seluruh rangkaian memilih pendekatan pemecahan. Ke depan, hasilnya diteruskan ke "Membandingkan dua pilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih pendekatan pemecahan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada daftar pertimbangan, kekeliruan khas pembaca adalah tertukar antara daftar pertimbangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menyaring pendekatan pemecahan dari empat pasangan klasifikasi: diskret–kontinu, deterministik–stokastik, statik–dinamik, dan linear–nonlinier. Pemilihan akhir mempertimbangkan apakah tersedia kalkulator, lembar kerja, perangkat lunak numerik, atau fasilitas simulasi.</p>
+  <h4>Poin bahasan</h4><p>Untuk sistem linear berukuran kecil, penyelesaian analitik atau eliminasi aljabar dapat menjadi pilihan pertama. Model dinamik kontinu dapat ditangani dengan solusi analitik bila persamaannya sederhana, atau integrasi numerik bila tidak; model stokastik umumnya memerlukan pengulangan simulasi. Model diskret dapat diselesaikan melalui iterasi, enumerasi terbatas, atau heuristik jika ruang kemungkinan besar. Ketersediaan perangkat lunak tidak menghapus kewajiban memeriksa asumsi dan hasil.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Metode analitik</em> menghasilkan bentuk solusi atau hubungan eksak; <em>metode numerik</em> menghitung pendekatan pada nilai atau titik tertentu; <em>simulasi</em> menelusuri perilaku model melalui komputasi berulang; <em>heuristik</em> mencari solusi yang memadai dengan aturan praktis tanpa menjamin optimum global. Tuliskan jenis model sebagai pasangan sifat, misalnya “dinamik, kontinu, deterministik, nonlinier”.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: (1) klasifikasikan model; (2) tentukan apakah solusi eksak tersedia; (3) periksa kebutuhan pengulangan atau ketidakpastian; (4) cocokkan skala komputasi dengan alat; (5) tetapkan pemeriksaan hasil. Sebagai peta ringkas: linear dan kecil → analitik; dinamik kontinu tanpa solusi tertutup → numerik; stokastik → simulasi; optimasi diskret berskala besar → heuristik atau optimasi komputasional.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk model statik linear 2x + y = 7 dan x − y = 2, penjumlahan kedua persamaan memberi 3x = 9, sehingga x = 3 dan y = 1. Penyelesaian analitik tepat dan cukup dilakukan dengan alat hitung sederhana. <strong>Latihan terarah:</strong> Klasifikasikan model x<sub>n+1</sub> = 0,8x<sub>n</sub> + 5 dengan x<sub>0</sub> = 0, lalu hitung x<sub>1</sub> dan x<sub>2</sub>; tentukan apakah iterasi numerik atau simulasi stokastik diperlukan dan jelaskan alasannya.</p>
+  <h4>Batas Cakupan</h4><p>Matriks ini tidak menggantikan pembuktian keberadaan solusi, analisis kestabilan, atau pemilihan algoritma khusus untuk kelas persamaan tertentu. Pembahasan hanya sampai pada penyaringan metode yang relevan.</p>
+  <h4>Keterkaitan</h4><p>Klasifikasi model yang dibahas pada fondasi pemodelan menjadi masukan langsung bagi pemilihan metode. Untuk rujukan umum tentang pemodelan dan simulasi, pembaca dapat merujuk Meerschaert (2013) atau Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memilih simulasi hanya karena perangkat lunaknya tersedia, menganggap semua model nonlinier harus diselesaikan dengan heuristik, atau menyamakan keluaran numerik dengan solusi eksak. Catat pula bahwa metode yang cocok untuk model deterministik belum tentu memadai untuk model stokastik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Membandingkan dua pilihan</h3></summary>
-
+  <summary><h3>B. Menimbang akurasi target, waktu hitung, dan kebutuhan interpretasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengubah tiga kebutuhan praktis—ketelitian, biaya komputasi, dan keterjelasan hasil—menjadi kriteria pemilihan metode. Penekanannya pada kompromi yang dinyatakan secara eksplisit, bukan pada klaim bahwa satu metode selalu terbaik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua pilihan secara tepat dalam rangkaian memilih pendekatan pemecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dua pilihan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dua pilihan dalam memilih pendekatan pemecahan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membandingkan dua pilihan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (membandingkan dua pilihan) diurai lebih dulu, sebab kekeliruan pada memilih pendekatan pemecahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membandingkan dua pilihan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membandingkan dua pilihan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih pendekatan pemecahan yang memuat membandingkan dua pilihan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada membandingkan dua pilihan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membandingkan dua pilihan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membandingkan dua pilihan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilih pendekatan pemecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Daftar pertimbangan") dan subbab berikutnya ("Contoh masalah nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Daftar pertimbangan" sebagai bekal masuk; tanpa bekal itu, membandingkan dua pilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh masalah nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membandingkan dua pilihan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melatih pembaca menetapkan toleransi kesalahan dan batas waktu sebelum menjalankan perhitungan. Pembaca juga membandingkan apakah keluaran yang mudah ditafsirkan lebih penting daripada memperoleh hasil secara cepat atau dengan ketelitian tinggi.</p>
+  <h4>Poin bahasan</h4><p>Akurasi target dapat dinyatakan sebagai galat absolut atau relatif. Waktu hitung bergantung pada jumlah operasi, ukuran masukan, perangkat, dan jumlah pengulangan. Kebutuhan interpretasi memengaruhi pilihan antara rumus tertutup yang transparan, prosedur numerik yang dapat ditelusuri, dan keluaran simulasi yang mungkin memerlukan ringkasan statistik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika nilai acuan adalah x dan pendekatan adalah x̂, galat absolutnya e<sub>a</sub> = |x̂ − x|. Untuk x ≠ 0, galat relatifnya e<sub>r</sub> = |x̂ − x|/|x|. Toleransi ε menyatakan batas galat yang diterima; biaya waktu dapat dicatat sebagai waktu komputasi T.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan lebih dahulu ε, batas T maksimum, dan bentuk keluaran yang harus dapat dijelaskan. Jalankan metode kandidat pada kasus uji, ukur e<sub>a</sub> atau e<sub>r</sub>, catat T, lalu periksa apakah hasilnya dapat ditafsirkan sesuai kebutuhan. Terima metode hanya jika memenuhi batas yang relevan, bukan berdasarkan satu ukuran saja.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Nilai acuan suatu besaran adalah 50, sedangkan metode numerik menghasilkan 49,6. Maka e<sub>a</sub> = |49,6 − 50| = 0,4 dan e<sub>r</sub> = 0,4/50 = 0,008 atau 0,8%. Jika toleransi yang ditetapkan 1%, hasil memenuhi target akurasi; keputusan akhir tetap perlu mempertimbangkan waktu hitung dan keterjelasan prosedurnya. <strong>Latihan terarah:</strong> Dua metode menghasilkan 12,48 dan 12,62 untuk nilai acuan 12,5. Hitung galat relatif keduanya, lalu pilih metode untuk toleransi 1% dan jelaskan informasi waktu atau interpretasi apa yang masih perlu dikumpulkan.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menetapkan toleransi universal karena tingkat akurasi yang dibutuhkan bergantung pada tujuan penerapan dan kualitas data. Analisis propagasi ketidakpastian dan validasi menyeluruh berada di luar pembahasan ini.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melanjutkan pemilihan awal pada Subbab A dengan kriteria kinerja yang dapat diuji. Meerschaert (2013) serta Giordano, Fox, Horton, dan Weir (2009/2014) dapat digunakan sebagai rujukan umum untuk pendekatan pemodelan dan penyelesaian.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyatakan metode “akurat” tanpa menyebut nilai acuan, toleransi, atau ukuran galat. Jangan pula membandingkan waktu hitung dari perangkat berbeda seolah-olah hasilnya berlaku universal, atau mengabaikan kemudahan menjelaskan hasil kepada pengguna model.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh masalah nyata</h3></summary>
-
+  <summary><h3>C. Strategi hibrida: menggabungkan model analitik, numerik, dan simulasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara membagi pekerjaan antara pendekatan analitik, numerik, dan simulasi agar tiap metode menangani bagian yang paling sesuai. Strategi hibrida tetap memerlukan pemeriksaan konsistensi antartahap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh masalah nyata secara tepat dalam rangkaian memilih pendekatan pemecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh masalah nyata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh masalah nyata dalam memilih pendekatan pemecahan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh masalah nyata, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — contoh masalah nyata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih pendekatan pemecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh masalah nyata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh masalah nyata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih pendekatan pemecahan yang memuat contoh masalah nyata: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada contoh masalah nyata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh masalah nyata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh masalah nyata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilih pendekatan pemecahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan dua pilihan") dan subbab berikutnya ("Menyimpulkan pilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua pilihan" sebagai bekal masuk; tanpa bekal itu, contoh masalah nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh masalah nyata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alur pemecahan ketika model memiliki bagian yang dapat disederhanakan secara analitik, bagian yang perlu dihitung numerik, atau parameter yang perlu dieksplorasi melalui simulasi. Pembaca belajar membedakan fungsi tiap tahap dan keluaran yang harus diteruskan.</p>
+  <h4>Poin bahasan</h4><p>Solusi analitik dapat memberi hubungan dasar atau nilai pemeriksaan. Metode numerik menghitung lintasan ketika masukan berubah terhadap waktu atau solusi tertutup tidak tersedia. Simulasi dapat mengulang perhitungan untuk banyak skenario atau variasi masukan. Batas antartahap harus dinyatakan, termasuk satuan, kondisi awal, parameter, dan cara membandingkan hasil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam persamaan diferensial x′(t) = f(t,x), x<sub>0</sub> menyatakan kondisi awal dan h menyatakan langkah waktu. Metode Euler maju menggunakan x<sub>n+1</sub> = x<sub>n</sub> + h f(t<sub>n</sub>,x<sub>n</sub>). Simulasi skenario berarti menjalankan model untuk sejumlah masukan atau parameter yang ditentukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan alur: (1) sederhanakan bagian yang dapat diselesaikan analitik; (2) pilih metode numerik untuk bagian yang tersisa; (3) tentukan rentang skenario simulasi; (4) bandingkan hasil pada kasus yang sama; (5) dokumentasikan asumsi dan galat diskretisasi. Jika model memiliki hasil acuan analitik untuk kasus khusus, gunakan hasil itu untuk menguji implementasi numerik sebelum memperluas skenario.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk pendinginan tanpa pemanasan tambahan, gunakan T′ = −0,2(T − 20), dengan T(0) = 80. Solusi analitiknya T(t) = 20 + 60e<sup>−0,2t</sup>. Dengan Euler maju, h = 1 dan T<sub>0</sub> = 80, diperoleh T<sub>1</sub> = 80 − 0,2(80 − 20) = 68. Solusi analitik pada t = 1 sekitar 69,12, sehingga selisih langkah pertama sekitar 1,12; simulasi dapat mengulang perhitungan untuk beberapa nilai h. <strong>Latihan terarah:</strong> Ulangi perhitungan Euler untuk h = 0,5 sampai t = 1, bandingkan hasilnya dengan 69,12, lalu jelaskan bagaimana solusi analitik, integrasi numerik, dan simulasi skenario berperan dalam alur tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini hanya memperkenalkan penggabungan metode pada satu persamaan sederhana; tidak membahas analisis kestabilan numerik secara mendalam atau pemodelan termal yang lengkap. Simulasi skenario juga tidak dengan sendirinya membuktikan bahwa model sesuai dengan keadaan nyata.</p>
+  <h4>Keterkaitan</h4><p>Strategi hibrida menggunakan klasifikasi model dan pertimbangan akurasi dari Subbab A dan B. Penjelasan umum mengenai pemodelan serta simulasi dapat ditelusuri dalam Velten (2009) dan Bender (1978/1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencampur hasil dari metode dengan kondisi awal atau parameter yang berbeda, menganggap langkah waktu lebih kecil selalu cukup tanpa pengujian, dan tidak menyimpan nilai perantara untuk audit. Setiap tahap perlu memakai definisi variabel dan konvensi yang konsisten.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan pilihan</h3></summary>
-
+  <summary><h3>D. Peran ukuran data dan kapasitas komputasi dalam seleksi metode</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengaitkan jumlah data dan ukuran masalah dengan kebutuhan memori serta waktu komputasi. Tujuannya ialah memperkirakan kelayakan pendekatan sebelum implementasi berskala penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pilihan secara tepat dalam rangkaian memilih pendekatan pemecahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pilihan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pilihan dalam memilih pendekatan pemecahan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan pilihan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan pilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih pendekatan pemecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan pilihan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan pilihan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyimpulkan pilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan pilihan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan pilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih pendekatan pemecahan. Ruang subbab sebelumnya ("Contoh masalah nyata") dan subbab berikutnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh masalah nyata" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggolongkan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan pilihan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menilai apakah metode yang dipilih dapat dijalankan pada perangkat yang tersedia. Pertimbangan meliputi jumlah variabel, banyaknya operasi, penyimpanan data, dan kebutuhan mengulang perhitungan.</p>
+  <h4>Poin bahasan</h4><p>Metode langsung dapat praktis untuk sistem kecil, sementara metode iteratif sering lebih layak untuk sistem besar yang jarang atau dapat dipecahkan bertahap. Simulasi berulang menambah biaya seiring jumlah skenario. Ukuran data mentah bukan satu-satunya penentu: struktur matriks, keterjarangan, presisi numerik, serta kebutuhan menyimpan seluruh lintasan juga berpengaruh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan N menyatakan jumlah titik data, n jumlah variabel, dan r jumlah pengulangan simulasi. Kompleksitas waktu menyatakan laju pertumbuhan operasi terhadap ukuran masukan; notasi O(n³), misalnya, menggambarkan pertumbuhan kubik secara asimtotik, bukan waktu pasti pada perangkat tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perkirakan biaya total sebagai C ≈ rC<sub>run</sub>, dengan C<sub>run</sub> biaya satu kali proses. Untuk penyimpanan sederhana atas N nilai bertipe 8 byte, kebutuhan minimum sekitar 8N byte, belum termasuk indeks dan struktur program. Ukur waktu pada cuplikan data yang representatif, lalu ekstrapolasikan secara hati-hati dan sediakan margin memori serta waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Penyimpanan 2.000.000 nilai bertipe 8 byte memerlukan 16.000.000 byte, sekitar 16 MB dalam satuan desimal, sebelum biaya tambahan struktur data. Jika satu simulasi memerlukan 0,4 detik dan dijalankan untuk r = 500 skenario, waktu proses serial perkiraan adalah 500 × 0,4 = 200 detik. <strong>Latihan terarah:</strong> Sebuah studi menyimpan 750.000 nilai bertipe 8 byte dan menjalankan 240 pengulangan, masing-masing 0,25 detik. Hitung kebutuhan penyimpanan minimum dan waktu serial perkiraan, lalu sebutkan dua faktor perangkat lunak atau perangkat keras yang perlu diperiksa sebelum menyimpulkan proses itu layak.</p>
+  <h4>Batas Cakupan</h4><p>Perkiraan ini tidak memasukkan seluruh overhead perangkat lunak, sistem operasi, transfer data, atau optimasi khusus perangkat keras. Pembahasan juga tidak mengajarkan pemrograman paralel atau pengelolaan data berskala besar secara terperinci.</p>
+  <h4>Keterkaitan</h4><p>Ukuran data dan sumber daya mempersempit pilihan yang telah disaring menurut sifat model dan tujuan akurasi. Velten (2009) memberi konteks umum mengenai pemodelan dan simulasi komputasional.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap kompleksitas asimtotik sebagai prediksi waktu yang tepat tanpa pengukuran, atau menyamakan ukuran berkas dengan kebutuhan memori saat program berjalan. Mengabaikan jumlah skenario dan penyimpanan hasil antara juga dapat membuat estimasi terlalu rendah.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggolongkan model</h3></summary>
-
+  <summary><h3>E. Daftar periksa pra-implementasi sebelum memilih algoritma</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum pertanyaan yang perlu dijawab sebelum algoritma diterapkan pada masalah terapan. Daftar periksa mengarahkan pemilihan dan pengujian awal, bukan menggantikan dokumentasi implementasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggolongkan model secara tepat dalam rangkaian memilih pendekatan pemecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggolongkan model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggolongkan model dalam memilih pendekatan pemecahan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggolongkan model, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — latihan menggolongkan model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih pendekatan pemecahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggolongkan model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggolongkan model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih pendekatan pemecahan yang memuat latihan menggolongkan model: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada latihan menggolongkan model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggolongkan model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggolongkan model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih pendekatan pemecahan. Ruang subbab sebelumnya ("Menyimpulkan pilihan") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pilihan" sebagai bekal masuk; tanpa bekal itu, latihan menggolongkan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan prosedur singkat untuk memastikan jenis model, masukan, keluaran, batas galat, sumber daya, dan cara pemeriksaan telah ditetapkan. Hasilnya adalah alasan pemilihan algoritma yang dapat ditinjau kembali.</p>
+  <h4>Poin bahasan</h4><p>Periksa: klasifikasi model; bentuk dan rentang masukan; kondisi awal atau batas; ketersediaan solusi acuan; toleransi galat; batas waktu dan memori; kebutuhan keterjelasan; serta kasus uji. Untuk model stokastik, catat jumlah pengulangan dan cara merangkum hasil. Untuk model deterministik, pastikan hasil dapat direproduksi dengan masukan yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kasus uji adalah masukan terpilih untuk memeriksa perilaku algoritma. Invarian adalah sifat yang diharapkan tetap terpenuhi, seperti jumlah total atau batas nilai yang ditentukan oleh model. Kriteria penerimaan adalah syarat terukur, misalnya e<sub>r</sub> ≤ 0,5% atau waktu proses ≤ 10 detik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Isi lembar periksa dengan: (1) jenis model dan metode kandidat; (2) data, parameter, serta satuannya; (3) keluaran yang diharapkan; (4) toleransi galat dan batas komputasi; (5) kasus uji kecil dengan hasil acuan; (6) pemeriksaan invarian; (7) keputusan lanjut, revisi, atau ganti metode. Implementasi dimulai setelah kriteria penerimaan dapat diuji.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh terhitung:</strong> Untuk persoalan pencampuran dengan volume awal 3 L berkonsentrasi 2 g/L dan 2 L berkonsentrasi 5 g/L, massa zat terlarut total adalah 3 × 2 + 2 × 5 = 16 g, sedangkan volume total 5 L. Konsentrasi campuran acuan menjadi 16/5 = 3,2 g/L; algoritma yang menghitung 3,2 g/L lolos kasus uji dasar dengan toleransi 0,01 g/L. <strong>Latihan terarah:</strong> Lengkapi daftar periksa untuk menghitung konsentrasi campuran dari 4 L pada 1,5 g/L dan 6 L pada 2,5 g/L. Hitung nilai acuan, tetapkan toleransi 0,02 g/L, dan tuliskan satu pemeriksaan tambahan serta satu batas komputasi yang relevan.</p>
+  <h4>Batas Cakupan</h4><p>Daftar ini tidak mencakup seluruh tata kelola data, validasi empiris, analisis dimensi, atau tahapan lengkap proses pemodelan. Fokusnya ialah keputusan pra-implementasi tentang algoritma dan uji awal.</p>
+  <h4>Keterkaitan</h4><p>Daftar periksa menyatukan matriks metode, pertimbangan akurasi, strategi hibrida, dan kapasitas komputasi dari Subbab A–D. Rujukan umum yang dapat mendukung pembelajaran lebih lanjut meliputi Giordano, Fox, Horton, dan Weir (2009/2014) serta Bender (1978/1991).</p>
+  <h4>Kesalahan umum</h4><p>Jangan mulai mengodekan algoritma sebelum keluaran yang diharapkan dan kriteria penerimaan dirumuskan. Hindari pula menguji hanya satu kasus normal: sertakan kasus batas yang relevan dan pastikan pemeriksaan benar-benar menguji sifat model.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa alasan penggolongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian memilih pendekatan pemecahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa alasan penggolongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam memilih pendekatan pemecahan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa alasan penggolongan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa alasan penggolongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih pendekatan pemecahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa alasan penggolongan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa alasan penggolongan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih pendekatan pemecahan diambil kasus yang memuat memeriksa alasan penggolongan, lalu memeriksa alasan penggolongan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa alasan penggolongan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa alasan penggolongan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih pendekatan pemecahan. Ruang subbab sebelumnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggolongkan model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih pendekatan pemecahan untuk dipakai pada bab berikutnya, "Asumsi dan keberlakuannya". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih pendekatan pemecahan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa alasan penggolongan, kekeliruan khas pembaca adalah tertukar antara memeriksa alasan penggolongan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Asumsi dan keberlakuannya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui menuliskan asumsi; Menguji keabsahan; Contoh asumsi gugur; Memperbaiki model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan asumsi dan keberlakuannya sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara mengelompokkan asumsi, menetapkan domain keberlakuan model, dan menilai dampaknya terhadap kesimpulan. Pembahasan dibatasi pada dokumentasi dan evaluasi asumsi; rincian siklus pemodelan, analisis dimensi, dan model khusus dibahas dalam buku lain pada seri ini.</p>
   <details>
-  <summary><h3>A. Menuliskan asumsi</h3></summary>
-
+  <summary><h3>A. Klasifikasi asumsi: struktural, parameter, dan lingkungan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan asumsi tentang bentuk hubungan matematis, nilai parameter, dan kondisi lingkungan. Pembedaan tersebut membantu menentukan bagian model yang perlu diuji atau diperbarui.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan asumsi secara tepat dalam rangkaian asumsi dan keberlakuannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan asumsi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan asumsi dalam asumsi dan keberlakuannya</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan asumsi sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menuliskan asumsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam asumsi dan keberlakuannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan asumsi diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan asumsi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan asumsi dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada menuliskan asumsi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan asumsi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan asumsi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini asumsi dan keberlakuannya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menguji keabsahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menuliskan asumsi meletakkan bekal bagi seluruh rangkaian asumsi dan keberlakuannya. Ke depan, hasilnya diteruskan ke "Menguji keabsahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan asumsi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengelompokkan asumsi model ke dalam tiga kategori dan menjelaskan konsekuensi tiap kategori bagi perumusan serta penggunaan model.</p>
+  <h4>Poin bahasan</h4><p>Asumsi struktural menetapkan bentuk atau mekanisme hubungan dalam model, misalnya hubungan keluaran yang linear terhadap masukan. Asumsi parameter menetapkan nilai atau rentang konstanta, misalnya koefisien efisiensi η. Asumsi lingkungan menetapkan kondisi eksternal yang dianggap tetap atau dibatasi, misalnya suhu ruang, tegangan sumber, atau kondisi operasi. Satu model dapat memuat ketiganya sekaligus; kategori ini menjelaskan jenis asumsi, bukan tingkat kepastiannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan model keluaran daya listrik berguna dinyatakan sebagai P<sub>u</sub> = ηVI. Bentuk perkalian dan anggapan efisiensi tidak berubah selama pengukuran adalah asumsi struktural; η merupakan parameter; V dan I adalah besaran masukan yang terukur, sedangkan kondisi suhu dan kestabilan catu daya dapat menjadi asumsi lingkungan. Nilai parameter perlu disertai satuan atau definisi operasional yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap asumsi, catat: kategori, pernyataan yang dapat diperiksa, alasan penggunaannya, bukti atau sumber data, serta dampak jika asumsi dilanggar. Contoh format ringkas: “Parameter: η = 0,90; ditaksir dari uji bangku; berlaku pada rentang beban yang diuji.” Asumsi struktural diuji dengan membandingkan bentuk alternatif atau pola residu; parameter diuji dengan pengukuran atau estimasi; asumsi lingkungan diperiksa melalui pencatatan kondisi operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika V = 12 V, I = 2 A, dan η = 0,90, maka P<sub>u</sub> = 0,90 × 12 × 2 = 21,6 W. Penghitungan ini bergantung pada bentuk P<sub>u</sub> = ηVI, nilai efisiensi yang dipakai, dan kondisi operasi yang membuat η tetap layak digunakan. Latihan: untuk model P<sub>u</sub> = ηVI dengan V = 24 V, I = 1,5 A, dan η = 0,85, hitung P<sub>u</sub>; kelompokkan asumsi bahwa η tetap, nilai η, dan suhu sekitar 25 °C menurut kategorinya.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan penurunan model rangkaian listrik atau prosedur kalibrasi instrumen secara lengkap. Klasifikasi asumsi juga tidak dengan sendirinya membuktikan bahwa model benar.</p>
+  <h4>Keterkaitan</h4><p>Pengelompokan asumsi menjadi dasar untuk mendokumentasikan domain validitas pada Subbab B dan memilih asumsi yang diuji sensitivitasnya pada Subbab C. Kerangka umum pemodelan dan pemecahan masalah dapat dibaca bersama Meerschaert (2013) serta Giordano, Fox, Horton, dan Weir (2009/2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut semua masukan sebagai parameter, padahal masukan terukur tidak selalu merupakan konstanta model; mencampur bentuk hubungan dengan nilai koefisien; atau menulis asumsi lingkungan seperti “kondisi normal” tanpa definisi terukur. Hindari pula menyatakan suatu parameter pasti hanya karena nilainya ditulis sebagai satu angka.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menguji keabsahan</h3></summary>
-
+  <summary><h3>B. Mendokumentasikan domain validitas dan rezim operasi model</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menyatakan rentang masukan dan kondisi saat model telah diuji atau didukung bukti. Perhatian utamanya adalah membedakan penggunaan di dalam rentang bukti dari ekstrapolasi di luarnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji keabsahan secara tepat dalam rangkaian asumsi dan keberlakuannya. Pada akhir subbab, pembaca sanggup membedakan menguji keabsahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam asumsi dan keberlakuannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menguji keabsahan dalam asumsi dan keberlakuannya</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menguji keabsahan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (menguji keabsahan) diurai lebih dulu, sebab kekeliruan pada asumsi dan keberlakuannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menguji keabsahan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menguji keabsahan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menguji keabsahan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada menguji keabsahan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menguji keabsahan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menguji keabsahan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini asumsi dan keberlakuannya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan asumsi") dan subbab berikutnya ("Contoh asumsi gugur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan asumsi" sebagai bekal masuk; tanpa bekal itu, menguji keabsahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh asumsi gugur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menguji keabsahan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menguji keabsahan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam asumsi dan keberlakuannya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menulis batas domain validitas model secara eksplisit, termasuk rentang variabel, satuan, kondisi operasi, serta sumber bukti yang mendukung batas tersebut.</p>
+  <h4>Poin bahasan</h4><p>Domain validitas dapat dinyatakan sebagai himpunan nilai masukan, misalnya 0 ≤ x ≤ 10, disertai definisi x dan satuannya. Rezim operasi menjelaskan kondisi yang menyertai domain tersebut, seperti jenis bahan, laju proses, atau rentang suhu. Dokumentasi sebaiknya membedakan rentang yang benar-benar diuji, rentang yang didukung alasan teoritis, dan rentang yang belum diketahui; batas validitas bukan jaminan bahwa semua nilai di dalam rentang memiliki galat yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk fungsi keluaran y = f(x), domain validitas D<sub>v</sub> adalah himpunan nilai x dan kondisi lain tempat penggunaan model didukung bukti atau alasan yang dinyatakan. Rezim operasi merupakan deskripsi kondisi sistem saat hubungan tersebut berlaku. Jika terdapat beberapa masukan, domain dapat ditulis sebagai daerah, misalnya 0 ≤ x ≤ 10 dan 15 ≤ T ≤ 25 °C.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun catatan domain dalam urutan berikut: definisikan variabel dan satuan; tulis rentang tiap variabel; sebutkan kondisi operasi; cantumkan jenis serta cakupan data pendukung; dan tandai bagian yang belum diuji. Untuk model yang hanya diuji pada satu variabel, jangan menyiratkan validitas terhadap variabel lingkungan lain yang tidak dicatat. Nyatakan secara terpisah apakah prediksi di luar domain dilarang, memerlukan validasi tambahan, atau hanya boleh dipakai sebagai skenario eksploratif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kurva kalibrasi y = 2x + 1 diuji untuk 0 ≤ x ≤ 10. Pada x = 7, prediksi y = 2(7) + 1 = 15 berada di dalam rentang uji. Pada x = 14, model menghasilkan 29, tetapi nilai itu merupakan ekstrapolasi dan tidak otomatis tervalidasi. Latihan: sebuah sensor memiliki model y = 0,5x + 3 yang diuji untuk 2 ≤ x ≤ 18 °C pada kelembapan 30–60%. Nyatakan apakah prediksi pada x = 12 °C dan kelembapan 45% berada dalam domain terdokumentasi, lalu tuliskan satu batas penggunaan yang perlu dicantumkan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan metode universal untuk memilih batas domain ataupun menjamin akurasi di dalam rentang uji. Penilaian memerlukan pengetahuan tentang data, proses, dan tujuan penggunaan model.</p>
+  <h4>Keterkaitan</h4><p>Domain validitas merujuk pada asumsi yang diklasifikasikan di Subbab A dan menyediakan batas praktis untuk membaca hasil uji sensitivitas pada Subbab C. Dalam pemodelan dan simulasi, dokumentasi kondisi penggunaan juga penting sebagaimana dibahas secara umum oleh Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan rentang nilai yang mungkin secara fisik dengan rentang yang telah divalidasi. Kesalahan lain ialah menghilangkan satuan, melupakan kondisi operasi, dan menyebut prediksi di luar rentang sebagai hasil yang pasti hanya karena persamaannya dapat dievaluasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh asumsi gugur</h3></summary>
-
+  <summary><h3>C. Uji sensitivitas asumsi terhadap kesimpulan utama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca untuk menilai apakah perubahan asumsi atau parameter mengubah besaran maupun kesimpulan yang menjadi fokus analisis. Uji sensitivitas yang dibahas bersifat sederhana dan tidak menggantikan analisis ketidakpastian menyeluruh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh asumsi gugur secara tepat dalam rangkaian asumsi dan keberlakuannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh asumsi gugur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh asumsi gugur dalam asumsi dan keberlakuannya</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh asumsi gugur, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh asumsi gugur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam asumsi dan keberlakuannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh asumsi gugur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh asumsi gugur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang asumsi dan keberlakuannya yang memuat contoh asumsi gugur: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada contoh asumsi gugur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh asumsi gugur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh asumsi gugur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam asumsi dan keberlakuannya. Ruang subbab sebelumnya ("Menguji keabsahan") dan subbab berikutnya ("Memperbaiki model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji keabsahan" sebagai bekal masuk; tanpa bekal itu, contoh asumsi gugur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memperbaiki model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memilih asumsi penting, menetapkan variasi yang masuk akal, menghitung dampaknya pada keluaran, dan menyatakan apakah kesimpulan utama tetap bertahan.</p>
+  <h4>Poin bahasan</h4><p>Mulailah dari kesimpulan yang hendak diperiksa, bukan dari semua masukan model tanpa prioritas. Variasikan satu asumsi atau parameter pada satu waktu untuk mengenali pengaruh langsung, lalu pertimbangkan kombinasi perubahan jika interaksi mungkin penting. Bandingkan bukan hanya angka keluaran, tetapi juga keputusan atau klaim yang dibangun dari angka tersebut; rentang variasi harus memiliki alasan, misalnya hasil pengukuran atau batas spesifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk keluaran y = f(θ), θ menyatakan parameter atau asumsi yang dapat divariasikan. Perubahan keluaran Δy = f(θ + Δθ) − f(θ) menunjukkan dampak absolut, sedangkan perubahan relatif dapat dihitung sebagai Δy/y × 100% jika y ≠ 0. Sensitivitas lokal terhadap θ dapat diringkas dengan turunan ∂y/∂θ pada nilai acuan, tetapi ukuran ini tidak menggantikan pemeriksaan pada seluruh rentang yang relevan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan keluaran dan kesimpulan acuan; tetapkan nilai dasar; pilih rentang variasi yang masuk akal; hitung ulang keluaran untuk nilai batas atau skenario alternatif; lalu bandingkan perubahan terhadap ambang keputusan. Untuk y = Q/(1 + αT), pengaruh α dapat diperiksa dengan menghitung y pada α dasar dan pada nilai α yang dinaikkan atau diturunkan. Catat apakah perubahan berasal dari parameter, struktur model, atau kondisi lingkungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y = Q/(1 + αT), ambil Q = 100, T = 10, dan α = 0,02. Nilai dasar adalah y = 100/(1 + 0,2) = 83,33. Jika α naik 10% menjadi 0,022, y = 100/(1 + 0,22) = 81,97, turun sekitar 1,36 atau 1,63% dari nilai dasar. Latihan: gunakan model yang sama dengan Q = 120, T = 8, dan α = 0,025; hitung nilai dasar, lalu hitung ulang saat α turun 20%. Nyatakan perubahan relatif dan apakah kesimpulan “y sekurang-kurangnya 100” tetap benar.</p>
+  <h4>Batas Cakupan</h4><p>Contoh variasi satu parameter tidak menangkap seluruh ketidakpastian, korelasi antarparameter, atau kesalahan bentuk model. Kesimpulan sensitivitas hanya berlaku untuk rentang variasi dan struktur yang diperiksa.</p>
+  <h4>Keterkaitan</h4><p>Uji sensitivitas menggunakan asumsi yang telah diklasifikasikan pada Subbab A serta rentang keberlakuan dari Subbab B. Jika perubahan yang masuk akal membalik kesimpulan, hasil tersebut perlu disampaikan secara jelas kepada pemangku kepentingan sebagaimana dibahas pada Subbab E. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Hindari memilih variasi tanpa dasar, hanya melaporkan perubahan angka tanpa menilai dampak terhadap kesimpulan, atau menganggap hasil uji satu parameter membuktikan ketahanan model secara menyeluruh. Jangan pula memakai perubahan relatif ketika nilai acuan nol tanpa memilih ukuran lain yang sesuai.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memperbaiki model</h3></summary>
-
+  <summary><h3>D. Gejala kegagalan asumsi dan tanda peringatan ekstrapolasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan petunjuk bahwa asumsi model mungkin tidak lagi sesuai dengan data atau kondisi penggunaan. Tanda peringatan berfungsi sebagai alasan untuk memeriksa ulang model, bukan sebagai bukti tunggal bahwa model pasti gagal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memperbaiki model secara tepat dalam rangkaian asumsi dan keberlakuannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memperbaiki model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memperbaiki model dalam asumsi dan keberlakuannya</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memperbaiki model, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — memperbaiki model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam asumsi dan keberlakuannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memperbaiki model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memperbaiki model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang asumsi dan keberlakuannya yang memuat memperbaiki model: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada memperbaiki model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memperbaiki model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memperbaiki model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam asumsi dan keberlakuannya. Ruang subbab sebelumnya ("Contoh asumsi gugur") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh asumsi gugur" sebagai bekal masuk; tanpa bekal itu, memperbaiki model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memperbaiki model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali gejala ketidakcocokan, membedakan evaluasi di dalam rentang data dari ekstrapolasi, dan merumuskan tindak lanjut yang sepadan dengan risikonya.</p>
+  <h4>Poin bahasan</h4><p>Gejala yang perlu diperiksa meliputi pola sistematis pada residu, perubahan perilaku keluaran antarrezim, prediksi yang melanggar batas fisik atau operasional, serta perbedaan besar antara prediksi dan pengamatan baru. Tanda ekstrapolasi mencakup masukan di luar rentang data, kombinasi kondisi yang belum diamati, atau perubahan mekanisme proses. Satu tanda tidak otomatis membuktikan kegagalan; pemeriksaan tambahan dan konteks penggunaan tetap diperlukan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Residu untuk pengamatan ke-i dapat ditulis sebagai r<sub>i</sub> = y<sub>i</sub> − ŷ<sub>i</sub>, dengan y<sub>i</sub> nilai teramati dan ŷ<sub>i</sub> nilai prediksi. Ekstrapolasi adalah penggunaan model pada masukan atau kondisi di luar dukungan data atau domain validitas yang telah ditetapkan. Residual yang berpola terhadap masukan dapat menandakan bahwa asumsi bentuk model perlu ditinjau.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa rentang masukan terlebih dahulu; hitung dan plot residu terhadap masukan atau urutan pengamatan; tandai pelanggaran batas fisik; dan bandingkan prediksi dengan pengamatan baru jika tersedia. Bila muncul pola, pertimbangkan perubahan struktur, parameter, atau kondisi lingkungan secara terpisah. Sebelum menggunakan hasil ekstrapolasi, nyatakan ketidakpastian dan lakukan pengukuran tambahan atau pembandingan dengan model alternatif jika keputusan berisiko tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: data kalibrasi hanya mencakup 0 ≤ x ≤ 5 dan menghasilkan pendekatan linear y = 2x. Pada x = 10, model linear memprediksi y = 20. Model alternatif yang jenuh, y = 20x/(5 + x), menghasilkan y = 20(10)/(5 + 10) = 13,33. Perbedaan 6,67 menunjukkan bahwa prediksi jauh di luar rentang kalibrasi bergantung kuat pada asumsi struktur; kedua bentuk tidak dapat diputuskan hanya dari penghitungan ekstrapolasi tersebut. Latihan: sebuah model linear ŷ = 4 + 3x disusun dari data 1 ≤ x ≤ 6. Hitung prediksi pada x = 9, tandai apakah itu interpolasi atau ekstrapolasi, lalu sebutkan dua pemeriksaan yang diperlukan sebelum hasil dipakai untuk menetapkan batas operasi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan uji statistik formal untuk semua jenis residu dan tidak menyediakan prosedur khusus untuk setiap bidang aplikasi. Penilaian tanda kegagalan harus mempertimbangkan kualitas data serta konsekuensi keputusan.</p>
+  <h4>Keterkaitan</h4><p>Gejala kegagalan dapat ditelusuri kembali ke asumsi struktural, parameter, atau lingkungan pada Subbab A dan dibandingkan dengan domain validitas pada Subbab B. Dampaknya pada keputusan perlu diringkas secara transparan sebagaimana dibahas pada Subbab E. Landasan konseptual subbab ini mengacu pada (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap kecocokan baik pada data pelatihan menjamin prediksi di luar rentang; jangan menafsirkan satu residu besar tanpa memeriksa mutu pengukuran; dan jangan memperbaiki gejala dengan mengubah parameter tanpa menilai kemungkinan kesalahan struktur atau perubahan rezim.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>E. Komunikasi transparan batas keberlakuan kepada pemangku kepentingan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas cara menyampaikan cakupan, keterbatasan, dan ketidakpastian model dalam bahasa yang dapat ditindaklanjuti oleh pengguna hasil. Fokusnya adalah komunikasi yang jujur dan relevan terhadap keputusan, bukan penyederhanaan batas model hingga hilang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian asumsi dan keberlakuannya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa alasan penggolongan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam asumsi dan keberlakuannya</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa alasan penggolongan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa alasan penggolongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di asumsi dan keberlakuannya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa alasan penggolongan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa alasan penggolongan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi asumsi dan keberlakuannya diambil kasus yang memuat memeriksa alasan penggolongan, lalu memeriksa alasan penggolongan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa alasan penggolongan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa alasan penggolongan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini asumsi dan keberlakuannya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memperbaiki model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memperbaiki model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal asumsi dan keberlakuannya untuk dipakai pada bab berikutnya, "Kesalahan umum klasifikasi model". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan asumsi dan keberlakuannya dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa alasan penggolongan, kekeliruan khas pembaca adalah tertukar antara memeriksa alasan penggolongan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyusun ringkasan penggunaan model yang menyebutkan apa yang diprediksi, dalam kondisi apa, seberapa kuat dukungannya, serta tindakan yang perlu dilakukan jika kondisi penggunaan berubah.</p>
+  <h4>Poin bahasan</h4><p>Komunikasi perlu membedakan hasil hitung, asumsi, bukti validasi, dan penilaian profesional. Nyatakan unit, rentang masukan, kondisi operasi, ketidakpastian atau sensitivitas yang diketahui, serta risiko penggunaan di luar domain. Sesuaikan rincian dengan kebutuhan pemangku kepentingan, tetapi jangan menghapus informasi yang dapat mengubah keputusan; gunakan contoh skenario dan kalimat tindakan, seperti meminta pengukuran tambahan sebelum memperluas rentang operasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pernyataan batas keberlakuan adalah uraian ringkas mengenai kondisi tempat prediksi model didukung dan kondisi yang belum didukung. Skenario dapat ditulis sebagai pasangan masukan dan keluaran, misalnya (n, C), sedangkan rentang validitas menyatakan himpunan kondisi yang telah diuji atau memiliki dukungan yang dinyatakan. Angka keluaran tidak boleh dipisahkan dari unit dan konteksnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan format laporan singkat: tujuan keluaran; persamaan atau metode; domain dan kondisi penggunaan; bukti pendukung; asumsi dominan; hasil uji sensitivitas atau peringatan; serta batas tindakan. Pisahkan angka prediksi dari rekomendasi keputusan. Jika asumsi tidak terpenuhi atau masukan berada di luar domain, tetapkan langkah tindak lanjut, misalnya pengukuran, validasi, atau penundaan keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: suatu model kapasitas layanan menyatakan C = 0,8n, dengan C dalam satuan paket per jam dan n jumlah petugas, serta hanya diuji untuk 5 ≤ n ≤ 20 pada satu jenis paket. Untuk n = 12, C = 0,8 × 12 = 9,6 paket per jam. Ringkasan yang transparan menyebutkan bahwa angka tersebut adalah prediksi dalam kondisi uji, bukan jaminan kapasitas untuk jenis paket lain atau jumlah petugas di luar rentang. Latihan: model yang sama dipakai untuk merencanakan n = 24 petugas. Tulis pemberitahuan tiga kalimat kepada pengelola yang memuat hasil hitung, status ekstrapolasi, dan satu langkah validasi yang disarankan.</p>
+  <h4>Batas Cakupan</h4><p>Komunikasi yang transparan tidak menggantikan validasi model, analisis risiko, ataupun keputusan pemangku kepentingan. Subbab ini tidak menentukan format regulasi atau standar pelaporan yang berlaku khusus untuk setiap sektor.</p>
+  <h4>Keterkaitan</h4><p>Komunikasi yang baik merangkum klasifikasi asumsi pada Subbab A, domain pada Subbab B, hasil sensitivitas pada Subbab C, dan tanda peringatan pada Subbab D. Untuk pembahasan umum tentang pemodelan matematika dan simulasi, pembaca dapat merujuk pada Bender (1978/1991) dan Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Hindari menyajikan keluaran seolah-olah merupakan fakta terukur, memakai istilah “akurat” tanpa menyebut bukti, atau menyembunyikan ekstrapolasi di dalam tabel hasil. Jangan menyampaikan batas model dengan istilah teknis saja tanpa menjelaskan dampaknya terhadap keputusan pengguna.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Kesalahan umum klasifikasi model</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui mencampur tujuan dengan bentuk; Mengabaikan ketakpastian; Memilih model terlalu rumit; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum klasifikasi model sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan saat menetapkan sifat model dan membedakan klasifikasi model dari pemilihan cara penyelesaian. Fokusnya adalah mengenali asumsi yang tidak sesuai dengan sistem dan memperbaikinya melalui pemeriksaan matematis sederhana; bab ini tidak menguraikan siklus pemodelan secara lengkap atau teori khusus dari bidang lain.</p>
   <details>
-  <summary><h3>A. Mencampur tujuan dengan bentuk</h3></summary>
-
+  <summary><h3>A. Memaksakan model deterministik pada sistem yang sangat acak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguji kapan satu nilai keluaran tetap tidak cukup untuk mewakili sistem yang hasilnya berubah secara acak. Pembahasan dibatasi pada pengenalan variasi dan representasi stokastik dasar, bukan inferensi statistik mendalam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur tujuan dengan bentuk secara tepat dalam rangkaian kesalahan umum klasifikasi model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencampur tujuan dengan bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur tujuan dengan bentuk dalam kesalahan umum klasifikasi model</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur tujuan dengan bentuk dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencampur tujuan dengan bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum klasifikasi model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur tujuan dengan bentuk bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur tujuan dengan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum klasifikasi model diambil kasus yang memuat mencampur tujuan dengan bentuk, lalu mencampur tujuan dengan bentuk dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur tujuan dengan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur tujuan dengan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum klasifikasi model. Ruang subbab berikutnya ("Mengabaikan ketakpastian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur tujuan dengan bentuk meletakkan bekal bagi seluruh rangkaian kesalahan umum klasifikasi model. Ke depan, hasilnya diteruskan ke "Mengabaikan ketakpastian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum klasifikasi model dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali saat model deterministik menghilangkan variasi yang penting bagi keputusan, membedakan nilai rata-rata dari hasil individual, dan menyatakan alternatif stokastik yang sesuai. Model deterministik tetap layak jika variasi acak kecil terhadap ketelitian yang diperlukan atau jika sasaran memang nilai rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah pengamatan berulang pada kondisi serupa menghasilkan keluaran yang tersebar, apakah keputusan bergantung pada peluang kejadian ekstrem, dan apakah penggunaan satu angka prediksi menutupi risiko. Jika variasi relevan, nyatakan keluaran sebagai peubah acak atau distribusi peluang, bukan hanya satu nilai tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model deterministik memetakan masukan <em>x</em> ke keluaran tunggal <em>y = f(x)</em>. Model stokastik dapat menuliskan keluaran sebagai peubah acak <em>Y</em>, dengan nilai harapan <em>E[Y]</em> dan varians <em>Var(Y)</em>. Nilai harapan tidak berarti setiap hasil akan sama dengan nilai tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk <em>n</em> pengamatan <em>y₁, …, yₙ</em>, hitung rata-rata sampel <em>ȳ = (Σyᵢ)/n</em> dan varians sampel <em>s² = Σ(yᵢ − ȳ)²/(n − 1)</em>, jika <em>n &gt; 1</em>. Bandingkan simpangan baku <em>s</em> dengan skala keputusan: bila perubahan sebesar beberapa <em>s</em> dapat mengubah keputusan, gunakan representasi stokastik atau analisis beberapa skenario, bukan hanya <em>ȳ</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan jumlah permintaan harian tercatat 8, 10, 12, 10, dan 20 unit. Rata-ratanya <em>ȳ = 60/5 = 12</em> unit, sedangkan varians sampelnya <em>s² = [(−4)² + (−2)² + 0² + (−2)² + 8²]/4 = 21</em>, sehingga <em>s ≈ 4,58</em> unit. Model deterministik yang selalu memakai 12 unit tidak menunjukkan peluang kebutuhan mencapai 20 unit. Latihan: untuk data 4, 5, 5, 6, dan 10 waktu kedatangan per jam, hitung rata-rata dan varians sampel, lalu jelaskan apakah rata-rata saja memadai untuk merencanakan kapasitas 6 kedatangan per jam.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan pemilihan distribusi peluang, estimasi parameter, pengujian hipotesis, atau peramalan deret waktu. Nilai sampel yang sedikit juga tidak cukup untuk menyimpulkan distribusi populasi secara meyakinkan.</p>
+  <h4>Keterkaitan</h4><p>Setelah sifat deterministik atau stokastik dinilai, pembaca dapat menimbang apakah penyelesaian analitik, numerik, simulasi, atau heuristik paling sesuai. Simulasi dapat memperlihatkan variasi hasil, tetapi tidak dengan sendirinya membuat asumsi model menjadi benar. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan rata-rata dengan hasil yang pasti, menganggap setiap variasi sebagai bukti proses acak, dan memilih simulasi tanpa memeriksa data atau asumsi. Kesalahan lain adalah menyatakan model deterministik selalu keliru; kecocokannya bergantung pada tujuan dan toleransi keputusan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mengabaikan ketakpastian</h3></summary>
-
+  <summary><h3>B. Menganggap hubungan nonlinier sebagai linear tanpa uji lokal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa pendekatan linear dapat berguna di sekitar titik operasi tertentu, tetapi belum tentu berlaku pada rentang masukan yang luas. Fokusnya adalah memeriksa galat pendekatan sebelum menggunakan model linear.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan ketakpastian secara tepat dalam rangkaian kesalahan umum klasifikasi model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengabaikan ketakpastian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan ketakpastian dalam kesalahan umum klasifikasi model</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengabaikan ketakpastian dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — mengabaikan ketakpastian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum klasifikasi model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengabaikan ketakpastian bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengabaikan ketakpastian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum klasifikasi model diambil kasus yang memuat mengabaikan ketakpastian, lalu mengabaikan ketakpastian dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengabaikan ketakpastian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengabaikan ketakpastian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum klasifikasi model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencampur tujuan dengan bentuk") dan subbab berikutnya ("Memilih model terlalu rumit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur tujuan dengan bentuk" sebagai bekal masuk; tanpa bekal itu, mengabaikan ketakpastian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih model terlalu rumit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum klasifikasi model dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan model linear dari linearisasi lokal, menetapkan titik acuan, dan menilai galat saat pendekatan dipakai pada masukan lain. Pembaca juga dapat menjelaskan kapan model nonlinier perlu dipertahankan.</p>
+  <h4>Poin bahasan</h4><p>Periksa bentuk fungsi, rentang masukan yang digunakan, dan besar perubahan keluaran akibat perubahan masukan. Linearisasi berpusat di <em>x₀</em> menggunakan nilai fungsi dan kemiringan di titik tersebut; akurasinya umumnya menurun ketika <em>x</em> semakin jauh dari <em>x₀</em>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model linear satu variabel berbentuk <em>y = ax + b</em>. Untuk fungsi terdiferensialkan <em>f(x)</em>, linearisasi lokal di <em>x₀</em> ialah <em>L(x) = f(x₀) + f′(x₀)(x − x₀)</em>. Galat pada masukan <em>x</em> dapat diukur sebagai <em>|f(x) − L(x)|</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan <em>x₀</em> yang mewakili kondisi operasi, hitung <em>f(x₀)</em> dan <em>f′(x₀)</em>, lalu bentuk <em>L(x)</em>. Uji pendekatan pada batas rentang yang akan dipakai dengan menghitung galat absolut atau relatif. Terima pendekatan hanya jika galat masih di bawah toleransi yang ditetapkan untuk tujuan model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk hubungan <em>f(x) = x²</em> di sekitar <em>x₀ = 3</em>, diperoleh <em>f(3) = 9</em> dan <em>f′(3) = 6</em>, sehingga <em>L(x) = 9 + 6(x − 3) = 6x − 9</em>. Pada <em>x = 3,2</em>, nilai sebenarnya <em>10,24</em> dan pendekatannya <em>10,2</em>, dengan galat absolut <em>0,04</em>; pada <em>x = 5</em>, nilai sebenarnya <em>25</em> sedangkan pendekatannya <em>21</em>, dengan galat <em>4</em>. Latihan: linearisasikan <em>f(x) = √x</em> di <em>x₀ = 4</em>, kemudian hitung galat absolut pendekatan pada <em>x = 5</em>.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas metode optimasi nonlinier, kestabilan sistem, atau teori aproksimasi tingkat lanjut. Pemeriksaan beberapa titik membantu mengukur kecocokan pada rentang terbatas, tetapi tidak membuktikan batas galat untuk semua masukan.</p>
+  <h4>Keterkaitan</h4><p>Klasifikasi linear atau nonlinier adalah sifat hubungan matematis model, sedangkan pilihan penyelesaian merupakan keputusan terpisah. Model nonlinier dapat ditangani secara numerik atau simulasi; model yang dilinearisasi tetap harus disertai rentang validitasnya. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kemiringan yang hampir tetap pada beberapa data sebagai bukti hubungan linear untuk semua rentang, atau mengabaikan titik acuan linearisasi. Kesalahan lainnya adalah menyebut pendekatan lokal sebagai model linear asli tanpa mencatat galat dan domain penggunaannya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memilih model terlalu rumit</h3></summary>
-
+  <summary><h3>C. Memilih model statik untuk fenomena transien yang cepat berubah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kekeliruan menggunakan hubungan masukan-keluaran sesaat untuk proses yang keadaan internalnya berubah terhadap waktu. Perhatian diarahkan pada identifikasi variabel keadaan dan skala waktu, bukan analisis sistem dinamik secara lengkap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih model terlalu rumit secara tepat dalam rangkaian kesalahan umum klasifikasi model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih model terlalu rumit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih model terlalu rumit dalam kesalahan umum klasifikasi model</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih model terlalu rumit, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memilih model terlalu rumit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum klasifikasi model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih model terlalu rumit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih model terlalu rumit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum klasifikasi model yang memuat memilih model terlalu rumit: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memilih model terlalu rumit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih model terlalu rumit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih model terlalu rumit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum klasifikasi model. Ruang subbab sebelumnya ("Mengabaikan ketakpastian") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan ketakpastian" sebagai bekal masuk; tanpa bekal itu, memilih model terlalu rumit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih model terlalu rumit ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan model statik yang tidak menyimpan keadaan masa lalu dari model dinamik yang menggambarkan perubahan keadaan. Pembaca dapat mengenali kapan keluaran transien membuat pendekatan keseimbangan statik tidak memadai.</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah keluaran berubah setelah masukan berubah, apakah keadaan sistem memiliki laju perubahan terbatas, dan apakah waktu menuju keseimbangan penting bagi keputusan. Jika proses berlangsung cepat dibanding interval pengamatan atau waktu respons yang dibutuhkan, model statik dapat menghilangkan puncak, jeda, atau waktu pemulihan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model statik menyatakan hubungan seperti <em>y = g(u)</em> tanpa variabel waktu atau keadaan. Model dinamik menyertakan keadaan <em>x(t)</em>, misalnya melalui persamaan diferensial <em>dx/dt = F(x,u,t)</em>, dengan keluaran <em>y(t) = G(x,u,t)</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah tujuan hanya memerlukan nilai tunak atau juga lintasan waktu. Jika respons transien diperlukan, tulis keseimbangan laju perubahan, tetapkan kondisi awal <em>x(0)</em>, lalu tentukan masukan <em>u(t)</em>. Model statik dapat digunakan sebagai pendekatan tunak bila laju perubahan keadaan mendekati nol dan periode transien tidak relevan terhadap keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki berisi 100 L air memiliki suhu awal 20 °C. Pemanas memberi kenaikan suhu konstan 2 °C per menit, dengan model awal <em>dT/dt = 2</em>. Maka <em>T(t) = 20 + 2t</em> dan setelah 3 menit suhunya <em>26 °C</em>. Model statik yang hanya melaporkan suhu akhir sasaran 30 °C tidak menunjukkan bahwa suhu 26 °C tercapai setelah 3 menit. Latihan: untuk model <em>dT/dt = 1,5</em> °C/menit dengan <em>T(0) = 18</em> °C, hitung suhu setelah 4 menit dan waktu untuk mencapai 27 °C; jelaskan informasi apa yang hilang jika hanya digunakan model statik.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan model perpindahan panas lengkap, parameter konveksi, atau analisis kestabilan. Persamaan contoh menganggap laju perubahan konstan agar perbedaan statik-dinamik terlihat dengan jelas.</p>
+  <h4>Keterkaitan</h4><p>Model dinamik dapat diselesaikan secara analitik untuk bentuk sederhana atau secara numerik ketika bentuknya lebih rumit. Simulasi dapat menampilkan lintasan waktu, tetapi klasifikasi dinamik ditentukan oleh struktur model, bukan oleh perangkat lunak yang digunakan. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan nilai tunak dengan seluruh perilaku sistem, mengabaikan kondisi awal, dan memakai data pada satu waktu untuk menyimpulkan respons sepanjang waktu. Kesalahan sebaliknya adalah menambahkan dinamika yang tidak diperlukan ketika sasaran hanya nilai keseimbangan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Mengabaikan sifat diskret entitas kecil seperti jumlah mesin</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyoroti penggunaan variabel kontinu untuk besaran yang secara fisik harus berupa bilangan bulat. Pembahasan mencakup dampak pembulatan dan batas penggunaan pendekatan kontinu, bukan metode optimasi bilangan bulat secara mendalam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum klasifikasi model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum klasifikasi model</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum klasifikasi model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum klasifikasi model diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum klasifikasi model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih model terlalu rumit") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih model terlalu rumit" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum klasifikasi model dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi variabel hitungan yang diskret dan menjelaskan mengapa hasil pecahan mungkin tidak dapat diwujudkan. Pembaca dapat memilih pembulatan atau model diskret dengan mempertimbangkan kendala dan akibat keputusan.</p>
+  <h4>Poin bahasan</h4><p>Jumlah mesin, kendaraan, operator, dan benda satuan hanya dapat mengambil nilai bilangan bulat tak negatif. Pendekatan kontinu lebih mungkin memadai ketika jumlah entitas besar dan tujuan berupa perkiraan agregat, tetapi tetap perlu diuji terhadap galat pembulatan dan batas kapasitas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel kontinu dapat mengambil nilai pada suatu interval bilangan riil, sedangkan variabel hitungan diskret dapat ditulis <em>n ∈ ℤ≥0</em>. Kendala seperti <em>nq ≥ D</em> menyatakan kapasitas <em>q</em> unit per mesin harus memenuhi kebutuhan <em>D</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika solusi kontinu menghasilkan <em>n* = D/q</em> tetapi <em>n</em> harus bilangan bulat, gunakan pembulatan ke atas untuk kendala kapasitas minimal: <em>n = ⌈D/q⌉</em>. Setelah pembulatan, periksa kembali semua kendala dan hitung dampak biaya atau kapasitas berlebih. Jangan membulatkan otomatis ke bilangan terdekat jika pelanggaran kendala dapat terjadi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah bengkel perlu memproses 53 unit per hari dan satu mesin mampu memproses 18 unit per hari. Perhitungan kontinu memberi <em>n* = 53/18 ≈ 2,94</em>; karena mesin tidak dapat dibeli sebagai pecahan, kebutuhan minimum adalah <em>⌈2,94⌉ = 3</em> mesin, dengan kapasitas total 54 unit per hari. Latihan: kebutuhan sebuah pusat sortir adalah 127 paket per jam dan satu alat menangani 24 paket per jam. Hitung hasil kontinu, jumlah alat bulat minimum, dan kapasitas tersisa setelah kebutuhan terpenuhi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas algoritma pemrograman bilangan bulat, penjadwalan, atau biaya tetap dan biaya variabel secara rinci. Pembulatan ke atas hanya menjamin kendala kapasitas sederhana yang dituliskan terpenuhi.</p>
+  <h4>Keterkaitan</h4><p>Sifat diskret-kontinu adalah klasifikasi variabel model, sedangkan penyelesaian dapat dilakukan dengan pemeriksaan langsung, metode numerik, atau heuristik sesuai skala persoalan. Perangkat komputasi kontinu tidak mengubah variabel hitungan menjadi entitas yang boleh pecahan. Landasan konseptual subbab ini mengacu pada (Velten, 2009).</p>
+  <h4>Kesalahan umum</h4><p>Menerima hasil seperti 2,94 mesin sebagai keputusan fisik, membulatkan ke bawah sehingga kapasitas kurang, atau menganggap setiap besaran yang diukur dengan angka desimal pasti kontinu. Variabel seperti jumlah mesin tetap diskret walaupun kapasitasnya dinyatakan dalam unit per jam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Tumpang tindih antara klasifikasi model dan pemilihan alat komputasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memisahkan pertanyaan tentang sifat model dari pertanyaan tentang cara menyelesaikannya. Fokusnya adalah mencocokkan struktur persamaan dan tujuan perhitungan dengan toolbox tanpa menjadikan nama perangkat lunak sebagai klasifikasi model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum klasifikasi model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum klasifikasi model</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum klasifikasi model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum klasifikasi model yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum klasifikasi model. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum klasifikasi model untuk dipakai pada bab berikutnya, "Latihan menggolongkan model". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengklasifikasikan model berdasarkan variabel dan hubungan matematisnya, lalu memilih metode penyelesaian berdasarkan bentuk masalah, ketelitian, dan sumber daya. Pembaca dapat menjelaskan bahwa metode analitik, numerik, simulasi, dan heuristik bukan kategori yang saling menggantikan dalam klasifikasi model.</p>
+  <h4>Poin bahasan</h4><p>Klasifikasi menjawab apakah model diskret atau kontinu, deterministik atau stokastik, statik atau dinamik, serta linear atau nonlinier. Pemilihan alat komputasi menjawab bagaimana solusi atau perkiraan diperoleh. Satu kelas model dapat ditangani dengan lebih dari satu metode, dan satu metode dapat digunakan pada beragam kelas model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyelesaian analitik memberikan rumus atau bentuk eksak, penyelesaian numerik menghitung pendekatan dengan prosedur numerik, simulasi menghasilkan perilaku model melalui iterasi atau pengambilan sampel, dan heuristik mencari solusi praktis tanpa jaminan optimum umum. Istilah-istilah tersebut mengacu pada pendekatan pemecahan, bukan sifat dasar model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Klasifikasikan struktur model terlebih dahulu. Selanjutnya, tentukan sasaran perhitungan dan periksa apakah solusi eksak tersedia; jika tidak, pilih metode numerik untuk persamaan terumuskan, simulasi untuk mempelajari lintasan atau variasi hasil, dan heuristik untuk pencarian solusi yang sukar dihitung secara eksak. Nyatakan toleransi galat, kondisi berhenti, serta batas interpretasi hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Persamaan deterministik statik <em>2x + 3 = 11</em> bersifat linear dan kontinu; penyelesaian analitik memberi <em>x = 4</em>. Jika iterasi numerik diterapkan, misalnya metode Newton pada <em>f(x) = 2x − 8</em> dengan tebakan <em>x₀ = 1</em>, pembaruan <em>x₁ = x₀ − f(x₀)/f′(x₀) = 1 − (−6)/2 = 4</em>; penggunaan metode numerik tidak mengubah klasifikasi modelnya. Latihan: untuk model diskret deterministik <em>C(n) = 7n + 20</em>, dengan <em>n ∈ ℤ≥0</em> dan syarat kapasitas <em>5n ≥ 23</em>, tentukan nilai minimum <em>n</em>, hitung <em>C(n)</em>, lalu jelaskan mengapa pencarian nilai bulat tidak menjadikan model tersebut stokastik.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan panduan penggunaan perangkat lunak tertentu, pembuktian konvergensi algoritma, atau resep memilih metode untuk semua persoalan. Kecocokan metode harus dinilai terhadap struktur model dan kebutuhan ketelitian.</p>
+  <h4>Keterkaitan</h4><p>Pemisahan ini merangkum seluruh bab: klasifikasi membantu mengungkap asumsi, sedangkan toolbox membantu menghitung konsekuensi asumsi tersebut. Untuk pembahasan yang lebih luas tentang pemodelan matematika, rujukan yang dapat digunakan antara lain Meerschaert, <em>Mathematical Modeling</em> edisi keempat (2013), dan Velten, <em>Mathematical Modeling and Simulation</em> (2009).</p>
+  <h4>Kesalahan umum</h4><p>Menyebut model sebagai simulasi hanya karena dihitung dengan komputer, menganggap penggunaan metode numerik membuat model nonlinier, atau menyamakan hasil heuristik dengan solusi optimum yang terbukti. Kesalahan lain adalah memilih alat sebelum menetapkan variabel, asumsi, dan sasaran perhitungan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Latihan menggolongkan model</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal deskriptif; Soal preskriptif; Soal stokastik; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menggolongkan model sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menggolongkan model berdasarkan lima sumbu: diskret–kontinu, deterministik–stokastik, statik–dinamik, linear–nonlinier, serta pendekatan pemecahannya. Latihan menggunakan kasus fisika, teknik, ekonomi, ekologi, penjadwalan, dan jaringan tanpa membahas siklus pemodelan secara lengkap atau menurunkan model khusus yang menjadi cakupan buku lain.</p>
   <details>
-  <summary><h3>A. Soal deskriptif</h3></summary>
-
+  <summary><h3>A. Latihan klasifikasi fenomena fisika dan teknik dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan contoh pengukuran gerak dan rangkaian listrik untuk membedakan jenis variabel, hubungan antarvariabel, serta cara penyelesaian yang sesuai. Fokusnya adalah klasifikasi dan perhitungan dasar, bukan penurunan hukum fisika secara mendalam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal deskriptif secara tepat dalam rangkaian latihan menggolongkan model. Pada akhir subbab, pembaca sanggup membedakan soal deskriptif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menggolongkan model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal deskriptif dalam latihan menggolongkan model</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal deskriptif dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — soal deskriptif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menggolongkan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal deskriptif bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal deskriptif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menggolongkan model diambil kasus yang memuat soal deskriptif, lalu soal deskriptif dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal deskriptif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal deskriptif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menggolongkan model. Ruang subbab berikutnya ("Soal preskriptif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal deskriptif meletakkan bekal bagi seluruh rangkaian latihan menggolongkan model. Ke depan, hasilnya diteruskan ke "Soal preskriptif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan menggolongkan model dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi apakah besaran keadaan dinyatakan pada waktu kontinu atau langkah diskret, menentukan sifat deterministik dan dinamik, serta mengenali linearitas dari persamaan model. Pembaca juga dapat memilih penyelesaian analitik atau numerik berdasarkan bentuk persamaan dan informasi yang tersedia.</p>
+  <h4>Poin bahasan</h4><p>Perhatikan variabel bebas, satuan waktu, bentuk hubungan, dan asumsi gangguan. Gerak dengan posisi x(t) yang berubah terus terhadap waktu biasanya kontinu; pencatatan posisi setiap satu detik menghasilkan data diskret, tetapi tidak otomatis mengubah fenomena dasarnya menjadi model diskret. Persamaan diferensial linear seperti m x″ + c x′ + kx = F(t) berbeda dari hubungan nonlinier seperti F = kx + αx³ ketika α ≠ 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>x(t) menyatakan posisi pada waktu t; v(t) = dx/dt adalah kecepatan; a(t) = d²x/dt² adalah percepatan. Dalam contoh rangkaian, V adalah tegangan, I arus, R hambatan, dan hukum Ohm ditulis V = RI. Model deterministik menganggap keadaan dan parameter yang ditentukan menghasilkan keluaran tertentu; model stokastik memasukkan unsur acak secara eksplisit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mengklasifikasikan, tentukan dahulu apakah waktu dan variabel keadaan diperlakukan kontinu atau berupa indeks langkah. Selanjutnya, periksa apakah ada variabel acak, apakah keluaran bergantung pada perubahan waktu, dan apakah persamaan memenuhi sifat penjumlahan serta penggandaan skalar. Untuk gerak dengan percepatan konstan, gunakan x(t) = x₀ + v₀t + ½at²; bila hanya data pada selang waktu tersedia, pendekatan beda hingga dapat digunakan, misalnya v ≈ Δx/Δt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah benda mulai dari x₀ = 2 m dengan v₀ = 3 m/s dan percepatan tetap a = 2 m/s². Pada t = 4 s, x(4) = 2 + 3(4) + ½(2)(4²) = 30 m. Model kinematika ini kontinu, deterministik, dinamik, dan linear terhadap x₀, v₀, serta a jika t ditetapkan; penyelesaian analitik tersedia. Latihan terarah: untuk rangkaian dengan R = 5 Ω dan V = 10 V, hitung I, lalu klasifikasikan model V = RI menurut linearitas dan sifat deterministik; jelaskan bagaimana klasifikasi waktu berubah jika tegangan dicatat setiap 0,1 s.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pembuktian hukum gerak, desain rangkaian, maupun analisis dimensi. Perbedaan antara waktu kontinu pada fenomena dan sampel diskret pada pengamatan ditekankan, tetapi teori pengolahan sinyal tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Klasifikasi persamaan gerak menjadi dasar untuk membandingkan model kontinu dengan model diskret pada subbab D dan memilih prosedur analitik atau numerik. Pembahasan ini melengkapi pengenalan karakter model yang menjadi fondasi bagi pendekatan pemecahan dalam buku ini. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut model kontinu sebagai diskret hanya karena datanya dicatat pada waktu tertentu, atau menyebut semua persamaan dengan perkalian sebagai nonlinier. Periksa variabel yang menjadi masukan persamaan: V = RI linear terhadap V dan I untuk R tetap, tetapi hubungan dapat berubah jika R bergantung pada keadaan atau suhu.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal preskriptif</h3></summary>
-
+  <summary><h3>B. Latihan klasifikasi kasus ekonomi, biaya, dan inventori</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih klasifikasi fungsi biaya dan aturan inventori sederhana berdasarkan sifat keadaan, waktu, ketidakpastian, dan bentuk hubungan. Kasus digunakan sebagai latihan pemilihan pendekatan, bukan sebagai uraian teori ekonomi atau optimasi yang lengkap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal preskriptif secara tepat dalam rangkaian latihan menggolongkan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal preskriptif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal preskriptif dalam latihan menggolongkan model</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal preskriptif, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (soal preskriptif) diurai lebih dulu, sebab kekeliruan pada latihan menggolongkan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal preskriptif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal preskriptif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menggolongkan model yang memuat soal preskriptif: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada soal preskriptif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal preskriptif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal preskriptif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menggolongkan model. Ruang subbab sebelumnya ("Soal deskriptif") dan subbab berikutnya ("Soal stokastik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal deskriptif" sebagai bekal masuk; tanpa bekal itu, soal preskriptif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal stokastik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan model biaya statik dari model inventori dinamik, memeriksa linearitas fungsi biaya, dan mengenali kapan ketidakpastian permintaan memerlukan model stokastik. Pembaca dapat menghitung keluaran model sederhana dan menyarankan pendekatan penyelesaian yang sepadan.</p>
+  <h4>Poin bahasan</h4><p>Fungsi biaya total pada satu periode dapat bersifat statik jika hanya menghubungkan jumlah produksi dengan biaya pada periode tersebut. Inventori berubah antarkala, sehingga memerlukan persamaan pembaruan. Biaya tetap dan biaya per unit menghasilkan hubungan affine; biaya dengan penalti kuadrat dapat menjadi nonlinier. Permintaan yang diasumsikan tetap menghasilkan model deterministik, sedangkan permintaan acak menghasilkan model stokastik.</p>
+  <h4>Definisi &amp; notasi</h4><p>q adalah jumlah unit yang diproduksi, C(q) biaya total, Iₜ jumlah inventori pada akhir periode t, dₜ permintaan, dan rₜ jumlah pengadaan. Suatu fungsi affine berbentuk C(q) = a + bq; fungsi itu linear dalam penggunaan umum yang memasukkan intersep, meskipun secara ketat linearitas mensyaratkan a = 0. Persamaan inventori sederhana ialah Iₜ₊₁ = Iₜ + rₜ − dₜ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat apakah keputusan dan keluaran berlaku untuk satu periode atau berulang dari periode ke periode. Jika permintaan tetap diketahui, gunakan pembaruan inventori secara deterministik; jika permintaan dinyatakan sebagai variabel acak, tandai model sebagai stokastik. Untuk biaya C(q) = a + bq, hitung biaya dengan substitusi langsung; untuk fungsi seperti C(q) = a + bq + cq², identifikasi suku kuadrat sebagai penanda nonlinier.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: sebuah gudang memiliki I₁ = 40 unit, menerima r₁ = 25 unit, dan menghadapi permintaan d₁ = 30 unit. Maka I₂ = 40 + 25 − 30 = 35 unit. Persamaan pembaruan ini diskret, deterministik bila ketiga nilai diketahui, dinamik, dan linear terhadap I₁, r₁, serta d₁. Latihan terarah: untuk biaya C(q) = 120 + 8q + 0,5q², hitung C(10), tentukan apakah fungsi tersebut linear atau nonlinier, dan jelaskan satu asumsi yang akan mengubah model permintaan tetap menjadi stokastik.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penetapan harga, teori keputusan, atau algoritme optimasi persediaan. Rumus inventori hanya digunakan untuk mengenali struktur diskret dan dinamik, bukan untuk menyusun kebijakan pemesanan optimal.</p>
+  <h4>Keterkaitan</h4><p>Latihan ini menghubungkan klasifikasi statik–dinamik dengan pemilihan model berdasarkan tujuan analisis. Perbedaan antara rumus biaya satu periode dan pembaruan inventori membantu pembaca menerapkan rubrik pada subbab E. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut fungsi biaya affine sebagai nonlinier hanya karena memiliki konstanta, atau menganggap model inventori statik karena setiap periode dihitung terpisah. Periksa apakah keadaan akhir suatu periode menjadi keadaan awal periode berikutnya; jika ya, terdapat struktur dinamik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal stokastik</h3></summary>
-
+  <summary><h3>C. Latihan klasifikasi dinamika populasi dan ekologi sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memakai penghitungan organisme pada petak pengamatan dan neraca sederhana untuk melatih klasifikasi model ekologi. Persamaan pertumbuhan populasi khusus dan analisisnya tidak dikembangkan karena pembahasannya menjadi cakupan Buku 09.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal stokastik secara tepat dalam rangkaian latihan menggolongkan model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal stokastik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal stokastik dalam latihan menggolongkan model</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal stokastik, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal stokastik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menggolongkan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal stokastik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal stokastik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menggolongkan model yang memuat soal stokastik: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada soal stokastik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal stokastik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal stokastik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menggolongkan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal preskriptif") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal preskriptif" sebagai bekal masuk; tanpa bekal itu, soal stokastik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal stokastik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan jumlah individu diskret dari besaran lingkungan kontinu, mengenali unsur acak dalam pengamatan, serta mengklasifikasikan model ekologi sebagai statik atau dinamik dan linear atau nonlinier. Pembaca juga dapat membatasi kesimpulan sesuai asumsi serta rentang data yang diberikan.</p>
+  <h4>Poin bahasan</h4><p>Jumlah individu merupakan bilangan cacah, sedangkan suhu atau konsentrasi zat terlarut lazim diperlakukan sebagai besaran kontinu. Sensus pada satu waktu memberi gambaran statik; pencatatan berulang dan hubungan antarkala memberi model dinamik. Variasi cuaca, kelahiran, atau deteksi dapat dimasukkan sebagai unsur stokastik, tetapi tidak boleh dianggap ada jika model hanya menetapkan nilai tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nₜ menyatakan jumlah individu pada waktu pengamatan ke-t, Bₜ jumlah kelahiran, Dₜ jumlah kematian, dan Mₜ perpindahan masuk bersih. Neraca pencatatan sederhana dapat ditulis Nₜ₊₁ = Nₜ + Bₜ − Dₜ + Mₜ. Simbol-simbol ini menyatakan komponen perubahan, bukan klaim bahwa setiap komponen selalu diketahui atau konstan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan unit waktu pengamatan dan apakah keadaan berupa hitungan atau besaran kontinu. Klasifikasikan persamaan neraca menurut keberadaan indeks t, unsur acak, dan bentuk fungsi perubahan terhadap keadaan. Jika nilai komponen diketahui, hitung pembaruan secara aritmetis; jika data berisik atau komponen dinyatakan sebagai peluang, jelaskan bahwa estimasi atau simulasi dapat lebih sesuai daripada satu ramalan pasti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: pada satu petak terdapat N₁ = 120 individu, selama selang pengamatan tercatat B₁ = 18, D₁ = 11, dan M₁ = −4. Maka N₂ = 120 + 18 − 11 − 4 = 123 individu. Neraca ini diskret, deterministik berdasarkan hitungan yang diberikan, dinamik, dan linear terhadap komponen-komponennya. Latihan terarah: gunakan N₁ = 75, B₁ = 9, D₁ = 6, dan M₁ = 2 untuk menghitung N₂; kemudian sebutkan perubahan klasifikasi jika B₁ dan D₁ tidak diketahui pasti dan dimodelkan sebagai peubah acak.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menurunkan hukum pertumbuhan populasi, hubungan pemangsa-mangsa, atau parameter ekologi. Neraca sederhana hanya berfungsi sebagai bahan klasifikasi; kajian model pertumbuhan populasi dirujuk ke Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Contoh ini memperjelas bahwa satu ranah dapat memuat variabel diskret dan kontinu sekaligus, sehingga klasifikasi harus menyebut variabel atau komponen yang dimaksud. Kebutuhan membedakan data pasti dari variasi acak juga menjadi pengantar bagi penggunaan simulasi pada subbab E. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyatakan seluruh model ekologi diskret hanya karena jumlah organisme berupa bilangan bulat, atau menyimpulkan bahwa pencatatan berulang otomatis menjadikan model stokastik. Sebutkan variabel dan asumsi yang mendasari klasifikasi, serta jangan menafsirkan hasil hitungan sebagai hukum pertumbuhan umum.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan klasifikasi masalah penjadwalan dan jaringan diskret</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas graf sederhana dan penjadwalan berbasis langkah atau slot waktu untuk mengenali struktur diskret dan pilihan metode pemecahan. Fokusnya bukan pada algoritme optimasi jaringan atau penjadwalan berskala besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menggolongkan model. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menggolongkan model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan menggolongkan model</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menggolongkan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menggolongkan model diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menggolongkan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal stokastik") dan subbab berikutnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal stokastik" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggolongkan model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan menggolongkan model dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali variabel keputusan diskret, membedakan kendala linear dari hubungan nonlinier, dan menentukan apakah masalah bersifat statik atau dinamik. Pembaca dapat menjelaskan kapan pemeriksaan langsung, metode numerik, simulasi, atau heuristik lebih masuk akal daripada mencari rumus analitik.</p>
+  <h4>Poin bahasan</h4><p>Jaringan dapat direpresentasikan dengan simpul dan sisi; keputusan apakah sisi dipakai sering bernilai biner. Penjadwalan memakai pilihan tugas, urutan, dan slot waktu, sehingga ruang pilihannya diskret. Masalah dengan data tetap bersifat deterministik, sedangkan durasi tugas yang tidak pasti dapat dimodelkan secara stokastik. Kendala jumlah kapasitas dapat linear, sementara aturan yang melibatkan hasil kali variabel keputusan dapat menghasilkan bentuk nonlinier atau kombinatorial.</p>
+  <h4>Definisi &amp; notasi</h4><p>G = (V, E) menyatakan graf dengan himpunan simpul V dan sisi E. xᵢⱼ ∈ {0,1} menandakan apakah sisi dari i ke j dipilih; cᵢⱼ adalah biayanya. Untuk penjadwalan, yᵢₜ ∈ {0,1} dapat menandakan apakah tugas i mulai pada slot t. Variabel biner membuat pilihan diskret, meskipun fungsi tujuan atau kendalanya mungkin linear.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlahkan biaya sisi terpilih melalui C = Σ cᵢⱼxᵢⱼ, dengan kendala aliran atau aturan penugasan yang sesuai. Periksa apakah koefisien tetap dan setiap suku berupa variabel berpangkat satu; jika demikian, bentuknya linear meskipun variabel biner. Untuk kasus kecil, enumerasi semua pilihan dapat dilakukan; kasus lebih besar dapat memerlukan algoritme numerik, simulasi untuk ketidakpastian, atau heuristik untuk memperoleh solusi layak dengan cepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: terdapat tiga rute dari P ke Q dengan biaya 7, 4, dan 6 satuan. Jika x₁, x₂, x₃ ∈ {0,1} dan harus dipilih tepat satu rute, kendalanya x₁ + x₂ + x₃ = 1 dan biayanya C = 7x₁ + 4x₂ + 6x₃. Pilihan termurah adalah x₂ = 1 dengan biaya 4. Model ini diskret, deterministik, statik untuk satu keputusan, dan linear pada fungsi tujuan serta kendala; penyelesaian langsung memadai untuk ukuran ini. Latihan terarah: sebuah teknisi harus menjadwalkan dua tugas yang masing-masing memerlukan satu slot pada satu mesin, dengan urutan bebas dalam tiga slot. Daftarkan dua jadwal yang memenuhi syarat, nyatakan variabel biner yang dapat mewakili penugasan, dan jelaskan bagaimana durasi acak akan mengubah klasifikasi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menguraikan algoritme lintasan terpendek, pemrograman bilangan bulat, atau jaminan optimalitas heuristik. Contoh jaringan dibatasi pada pemilihan satu dari sedikit alternatif agar klasifikasi dapat diperiksa secara transparan.</p>
+  <h4>Keterkaitan</h4><p>Kasus ini menunjukkan bahwa diskret tidak berarti nonlinier: variabel biner dapat muncul dalam model dengan fungsi tujuan linear. Keterkaitan antara struktur masalah dan pendekatan pemecahan menjadi dasar untuk menggunakan rubrik koreksi mandiri. Landasan konseptual subbab ini mengacu pada (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan “diskret” dengan “nonlinier” atau menganggap semua masalah penjadwalan bersifat dinamik. Periksa apakah keputusan merujuk pada satu rencana tetap atau perubahan keadaan dari waktu ke waktu, lalu klasifikasikan bentuk persamaan secara terpisah dari jenis variabelnya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggolongkan model</h3></summary>
-
+  <summary><h3>E. Rubrik koreksi mandiri untuk lima sumbu klasifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum prosedur pemeriksaan jawaban dan pemilihan pendekatan pemecahan berdasarkan lima sumbu klasifikasi. Rubrik ini membantu menemukan alasan yang hilang, tetapi tidak menggantikan penjelasan asumsi atau pemeriksaan kecocokan model dengan tujuan kajian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggolongkan model secara tepat dalam rangkaian latihan menggolongkan model. Pada akhir subbab, pembaca sanggup membedakan latihan menggolongkan model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menggolongkan model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggolongkan model dalam latihan menggolongkan model</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggolongkan model dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (latihan menggolongkan model) diurai lebih dulu, sebab kekeliruan pada latihan menggolongkan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggolongkan model bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggolongkan model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menggolongkan model diambil kasus yang memuat latihan menggolongkan model, lalu latihan menggolongkan model dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggolongkan model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggolongkan model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menggolongkan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menggolongkan model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan menggolongkan model dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengoreksi klasifikasi model secara konsisten, membedakan jenis model dari metode penyelesaiannya, dan memilih toolbox awal yang sesuai. Pembaca juga dapat menyatakan ketidakpastian klasifikasi secara eksplisit ketika informasi soal belum cukup.</p>
+  <h4>Poin bahasan</h4><p>Lima sumbu diperiksa secara terpisah: domain waktu atau keadaan diskret–kontinu; deterministik–stokastik; statik–dinamik; linear–nonlinier; dan pendekatan pemecahan analitik, numerik, simulasi, atau heuristik. Sebuah model dapat berada pada kombinasi apa pun yang konsisten, misalnya diskret, deterministik, dinamik, dan linear. Metode pemecahan bukan sumbu yang menentukan sifat model, melainkan pilihan kerja yang dipengaruhi struktur, ukuran, data, serta ketelitian yang dibutuhkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk model umum F(x, θ, t) = 0, x adalah variabel keadaan atau keputusan, θ parameter, dan t waktu bila relevan. Model linear memenuhi sifat superposisi pada variabel yang ditinjau; konstanta tambahan menghasilkan bentuk affine. Model deterministik memberikan keluaran tertentu dari masukan dan parameter tertentu, sedangkan model stokastik memuat variabel acak atau distribusi peluang secara eksplisit. Statik tidak memakai evolusi keadaan lintas waktu; dinamik menghubungkan keadaan pada waktu berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan koreksi berikut: (1) tandai variabel dan satuannya; (2) nyatakan apakah nilainya kontinu atau berupa himpunan diskret; (3) cari sumber acak yang benar-benar dimodelkan; (4) periksa adanya pembaruan keadaan lintas waktu; (5) uji bentuk persamaan terhadap variabel yang dinilai; (6) pilih metode pemecahan. Penyelesaian analitik cocok bila bentuk tertutup dapat diturunkan; metode numerik menghitung pendekatan pada persamaan yang sulit diselesaikan tertutup; simulasi menelusuri banyak kemungkinan atau realisasi; heuristik mencari solusi praktis tanpa selalu menjamin optimum global.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk model statik C(q) = 50 + 3q dengan q = 12, diperoleh C = 50 + 36 = 86 satuan biaya. Jika q kontinu pada rentang yang dikaji, biaya deterministik, statik, dan affine (linear terhadap perubahan q); substitusi langsung adalah metode analitik yang memadai. Rubrik menilai jawaban benar bila setiap klasifikasi disertai alasan, bukan hanya label. Latihan terarah: klasifikasikan persamaan zₖ₊₁ = 0,8zₖ + uₖ + εₖ, dengan zₖ dan uₖ bernilai kontinu, indeks k diskret, serta εₖ sebagai gangguan acak. Nyatakan lima klasifikasinya, jelaskan asumsi yang diperlukan untuk menyebut hubungan linearnya, dan pilih pendekatan pemecahan untuk menghitung satu langkah jika z₀ = 10, u₀ = 2, dan ε₀ = 0.</p>
+  <h4>Batas Cakupan</h4><p>Rubrik ini tidak menguraikan siklus empat fase pemodelan, yang menjadi cakupan Buku 02; proporsionalitas dan kesamaan bentuk, yang menjadi cakupan Buku 03; atau analisis dimensi, yang menjadi cakupan Buku 04. Rubrik juga tidak mengembangkan model pertumbuhan populasi, yang menjadi cakupan Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Rubrik mengintegrasikan latihan fisika, ekonomi, ekologi, dan jaringan dengan membedakan klasifikasi model dari cara menyelesaikannya. Kerangka tersebut sejalan dengan pengantar pemodelan dan simulasi dalam Meerschaert (2013), Giordano, Fox, Horton, dan Weir (2009/2014), Bender (1978/1991), serta Velten (2009).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi satu label untuk seluruh model tanpa menyebut variabel atau asumsi, menyamakan linear dengan deterministik, atau menganggap simulasi selalu berarti model stokastik. Pastikan setiap sumbu memiliki alasan tersendiri; bila informasi seperti sifat gangguan atau domain keputusan belum diberikan, tuliskan bahwa klasifikasi tersebut bersyarat.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa alasan penggolongan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian latihan menggolongkan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa alasan penggolongan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam latihan menggolongkan model</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa alasan penggolongan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menggolongkan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menggolongkan model yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menggolongkan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggolongkan model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggolongkan model" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menggolongkan model untuk dipakai pada bab berikutnya, "Latihan memilih pendekatan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Latihan memilih pendekatan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal analitik; Soal numerik; Soal simulasi; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan memilih pendekatan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih pemilihan pendekatan pemecahan berdasarkan bentuk model, sifat data, ukuran masalah, serta kebutuhan ketelitian dan waktu komputasi. Pembahasan dibatasi pada keputusan antara metode analitik, numerik, simulasi, dan heuristik; bab ini tidak menguraikan siklus pemodelan secara lengkap.</p>
   <details>
-  <summary><h3>A. Soal analitik</h3></summary>
-
+  <summary><h3>A. Pemilihan pendekatan untuk model satu peubah dengan solusi eksak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kapan persamaan satu peubah dapat diselesaikan langsung dengan aljabar dan kapan hasilnya perlu diperiksa terhadap konteks terapan. Fokusnya bukan pada analisis dimensi atau pengembangan model dari awal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal analitik secara tepat dalam rangkaian latihan memilih pendekatan. Pada akhir subbab, pembaca sanggup membedakan soal analitik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan memilih pendekatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal analitik dalam latihan memilih pendekatan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal analitik sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — soal analitik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilih pendekatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal analitik diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal analitik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal analitik dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada soal analitik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal analitik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal analitik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilih pendekatan. Ruang subbab berikutnya ("Soal numerik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal analitik meletakkan bekal bagi seluruh rangkaian latihan memilih pendekatan. Ke depan, hasilnya diteruskan ke "Soal numerik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal analitik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal analitik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan memilih pendekatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat mengenali model satu peubah yang memiliki solusi eksak sederhana, menyelesaikannya secara analitik, dan menilai apakah solusi tersebut memenuhi batas fisik atau operasional masalah.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi peubah tak diketahui, parameter yang diketahui, dan hubungan aljabar; isolasi peubah; pemeriksaan satuan dan domain; serta perbandingan ringkas dengan pendekatan numerik yang tidak diperlukan jika solusi eksak sudah memadai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi eksak adalah nilai atau bentuk matematis yang memenuhi persamaan tanpa galat pendekatan numerik. Dalam contoh, <em>x</em> menyatakan volume air yang ditambahkan dalam liter, sedangkan koefisien dan konstanta menyatakan hubungan antara volume dan biaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk hubungan linear <em>C = ax + b</em>, dengan <em>a ≠ 0</em>, solusi analitiknya ialah <em>x = (C − b)/a</em>. Prosedurnya: susun persamaan dari data, isolasi peubah, substitusikan hasil ke persamaan awal, lalu periksa domain dan interpretasi satuannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: biaya pengisian air terdiri atas biaya tetap Rp12.000 dan biaya Rp3.000 per liter. Jika anggaran tepat Rp42.000, persamaannya <em>42.000 = 3.000x + 12.000</em>, sehingga <em>x = (42.000 − 12.000)/3.000 = 10</em> liter. Substitusi memberi Rp3.000(10) + Rp12.000 = Rp42.000. Latihan: suatu layanan mengenakan biaya tetap Rp8.000 dan Rp2.500 per unit. Susun persamaan dan tentukan banyak unit yang dapat dibeli dengan anggaran Rp33.000; periksa hasilnya dengan substitusi.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada persamaan satu peubah yang dapat diselesaikan dengan manipulasi aljabar elementer. Model yang memerlukan sistem persamaan, optimasi, atau penaksiran parameter tidak diselesaikan di sini.</p>
+  <h4>Keterkaitan</h4><p>Contoh ini menunjukkan bahwa pemilihan metode dimulai dari struktur matematis model: jika persamaan sederhana dan memiliki solusi eksak, metode analitik menghindari galat iterasi. Landasan pemodelan yang lebih luas dibahas oleh Giordano, Fox, Horton, dan Weir dalam <em>A First Course in Mathematical Modeling</em>. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengabaikan biaya tetap, salah mengisolasi peubah, atau melaporkan nilai tanpa satuan. Periksa pula bahwa nilai yang diperoleh masuk akal dan memenuhi persamaan semula.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal numerik</h3></summary>
-
+  <summary><h3>B. Pemilihan pendekatan untuk persamaan nonlinier tanpa solusi tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan metode numerik ketika persamaan nonlinier tidak menyediakan solusi tertutup yang praktis. Penekanan diberikan pada iterasi Newton dan pemeriksaan galat, bukan pada pembuktian umum konvergensinya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal numerik secara tepat dalam rangkaian latihan memilih pendekatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal numerik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal numerik dalam latihan memilih pendekatan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal numerik sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — soal numerik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilih pendekatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal numerik diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal numerik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal numerik dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada soal numerik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal numerik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal numerik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilih pendekatan. Ruang subbab sebelumnya ("Soal analitik") dan subbab berikutnya ("Soal simulasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal analitik" sebagai bekal masuk; tanpa bekal itu, soal numerik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal simulasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal numerik sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menentukan alasan penggunaan metode numerik, menjalankan beberapa iterasi untuk persamaan nonlinier, dan menilai kecukupan hasil berdasarkan toleransi yang ditetapkan.</p>
+  <h4>Poin bahasan</h4><p>Persamaan akar <em>f(x) = 0</em>; pemilihan tebakan awal; iterasi Newton; kriteria berhenti berdasarkan perubahan nilai atau residu; serta risiko kegagalan jika turunan nol atau tebakan awal buruk.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>xₙ</em> adalah taksiran akar pada iterasi ke-<em>n</em>, <em>f′(x)</em> adalah turunan fungsi, dan residu <em>|f(xₙ)|</em> mengukur seberapa jauh taksiran memenuhi persamaan. Solusi tertutup berarti solusi dapat dinyatakan dengan rumus analitik yang tersedia; ketiadaan bentuk praktis seperti itu tidak menghalangi pencarian pendekatan numerik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode Newton menggunakan <em>xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)</em>. Tetapkan tebakan awal dan toleransi, hitung iterasi, kemudian berhenti jika perubahan antartaksiran atau residu cukup kecil. Untuk keandalan, bandingkan juga tanda fungsi pada interval yang relevan atau gunakan metode pencarian akar dengan kurung jika iterasi Newton tidak stabil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cari akar <em>f(x) = x³ + x − 1</em> dengan <em>x₀ = 0,7</em>. Karena <em>f′(x) = 3x² + 1</em>, iterasi pertama menghasilkan <em>x₁ = 0,7 − (0,043)/(2,47) ≈ 0,6826</em>. Iterasi kedua memberi <em>x₂ ≈ 0,6823</em>, sehingga akar pendekatannya sekitar 0,6823; residunya kurang dari 0,001. Latihan: gunakan Newton dengan <em>x₀ = 1</em> untuk <em>f(x) = x² − 2</em>; lakukan dua iterasi dan hitung residu pada taksiran kedua.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membatasi pembahasan pada akar persamaan skalar dan ilustrasi Newton. Analisis lengkap tentang batas galat, konvergensi global, serta metode untuk sistem nonlinier berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Metode numerik tepat dipilih ketika model sudah dirumuskan, tetapi solusi analitik tidak tersedia atau tidak praktis. Meerschaert, dalam <em>Mathematical Modeling</em>, membahas peran alat matematis dan komputasional dalam penyelesaian model. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan perubahan iterasi yang kecil dengan kepastian bahwa solusi benar; periksa residu dan relevansi akar. Hindari pula pembagian dengan turunan yang mendekati nol serta penggunaan terlalu banyak angka desimal tanpa alasan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal simulasi</h3></summary>
-
+  <summary><h3>C. Pemilihan pendekatan untuk sistem antrean dengan kedatangan acak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan kapan model probabilistik dan simulasi lebih sesuai daripada satu nilai deterministik untuk sistem antrean. Contoh dibatasi pada antrean M/M/1 dalam keadaan tunak dengan asumsi yang dinyatakan secara eksplisit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal simulasi secara tepat dalam rangkaian latihan memilih pendekatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal simulasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal simulasi dalam latihan memilih pendekatan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal simulasi, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — soal simulasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memilih pendekatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal simulasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal simulasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih pendekatan yang memuat soal simulasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada soal simulasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal simulasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal simulasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memilih pendekatan. Ruang subbab sebelumnya ("Soal numerik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal numerik" sebagai bekal masuk; tanpa bekal itu, soal simulasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat mengenali sifat stokastik kedatangan dan pelayanan, menghitung ukuran kinerja dasar model M/M/1, serta menjelaskan kapan simulasi diperlukan untuk memeriksa variasi kinerja.</p>
+  <h4>Poin bahasan</h4><p>Kedatangan Poisson dengan laju <em>λ</em>, waktu pelayanan eksponensial dengan laju <em>μ</em>, satu pelayan, kestabilan <em>λ &lt; μ</em>, ukuran panjang antrean dan waktu tunggu rata-rata, serta perbedaan antara nilai harapan teoretis dan hasil satu realisasi simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>λ</em> adalah laju kedatangan rata-rata per satuan waktu, <em>μ</em> adalah laju pelayanan rata-rata, dan <em>ρ = λ/μ</em> adalah tingkat pemanfaatan pelayan. <em>L</em> menyatakan jumlah rata-rata pelanggan dalam sistem dan <em>W</em> waktu rata-rata pelanggan dalam sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk antrean M/M/1 stabil, <em>ρ = λ/μ</em>, <em>L = ρ/(1 − ρ)</em>, dan <em>W = 1/(μ − λ)</em>. Pastikan satuan laju sama, periksa <em>ρ &lt; 1</em>, lalu hitung ukuran kinerja. Gunakan simulasi ketika dibutuhkan distribusi waktu tunggu, efek aturan antrean, atau variasi pada durasi pengamatan yang terbatas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pelanggan datang rata-rata 8 orang per jam dan satu pelayan melayani rata-rata 10 orang per jam. Diperoleh <em>ρ = 8/10 = 0,8</em>, <em>L = 0,8/(1 − 0,8) = 4</em> orang, dan <em>W = 1/(10 − 8) = 0,5</em> jam atau 30 menit. Latihan: untuk <em>λ = 6</em> pelanggan per jam dan <em>μ = 9</em> pelanggan per jam, hitung <em>ρ</em>, <em>L</em>, dan <em>W</em>; jelaskan mengapa rumus keadaan tunak tidak dapat langsung digunakan jika <em>λ ≥ μ</em>.</p>
+  <h4>Batas Cakupan</h4><p>Rumus yang diberikan berlaku untuk antrean M/M/1 dengan asumsi kedatangan dan pelayanan yang sesuai serta kapasitas dan populasi sumber yang tidak membatasi. Antrean majemuk, prioritas, dan estimasi parameter dari data tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Unsur acak membuat pendekatan deterministik saja tidak cukup untuk menggambarkan variasi antrean. Simulasi dapat melengkapi hasil teoretis, sedangkan Velten dalam <em>Mathematical Modeling and Simulation</em> membahas simulasi sebagai sarana mengkaji perilaku model. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencampur satuan laju, menafsirkan <em>W</em> sebagai waktu tunggu sebelum pelayanan padahal rumus di sini mencakup waktu dalam sistem, dan menerapkan rumus saat <em>ρ ≥ 1</em>. Bedakan pula rata-rata teoretis dari hasil satu simulasi yang dapat berfluktuasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Pemilihan pendekatan untuk masalah rute kendaraan berskala besar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas alasan heuristik sering dipilih untuk masalah rute kendaraan dengan banyak lokasi. Contoh memakai satu rute sederhana untuk memperlihatkan perhitungan dan batas jaminan heuristik, bukan untuk menyatakan solusi optimal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan memilih pendekatan. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan memilih pendekatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan memilih pendekatan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan memilih pendekatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memilih pendekatan diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih pendekatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal simulasi") dan subbab berikutnya ("Memeriksa alasan penggolongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal simulasi" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan penggolongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan memilih pendekatan dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membedakan pencarian solusi eksak dari heuristik, menghitung panjang rute kandidat, dan menilai apakah kualitas solusi perlu dibandingkan dengan batas atau rute alternatif.</p>
+  <h4>Poin bahasan</h4><p>Representasi lokasi dan jarak; tujuan meminimalkan total jarak; ledakan jumlah kemungkinan urutan kunjungan; heuristik tetangga terdekat; serta evaluasi rute berdasarkan jarak, kapasitas, dan batas operasional yang relevan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Graf berbobot merepresentasikan lokasi sebagai simpul dan jarak sebagai bobot sisi. Untuk rute tertutup yang berawal dan berakhir di depot 0, total jarak adalah jumlah jarak setiap sisi pada urutan kunjungan, termasuk sisi kembali ke depot.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk koordinat bidang, jarak Euclid antara lokasi <em>i</em> dan <em>j</em> ialah <em>dᵢⱼ = √((xᵢ − xⱼ)² + (yᵢ − yⱼ)²)</em>. Heuristik tetangga terdekat memilih lokasi belum dikunjungi yang jaraknya paling kecil dari lokasi saat ini, lalu menutup rute kembali ke depot. Hitung total jarak dan bandingkan dengan rute alternatif; heuristik ini tidak menjamin optimum global.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: depot berada di (0,0), sedangkan tiga pelanggan berada di A(2,0), B(2,2), dan C(0,2). Heuristik tetangga terdekat dapat memberi rute 0–A–B–C–0 dengan panjang <em>2 + 2 + 2 + 2 = 8</em> satuan. Rute 0–A–C–B–0 memiliki panjang <em>2 + √8 + 2 + √8 ≈ 9,66</em> satuan. Latihan: gunakan depot (0,0) dan pelanggan P(3,0), Q(3,4), serta R(0,4); susun rute dengan aturan tetangga terdekat, hitung jaraknya, lalu bandingkan dengan satu urutan kunjungan lain.</p>
+  <h4>Batas Cakupan</h4><p>Contoh mengabaikan kapasitas kendaraan, jendela waktu, kemacetan, dan beberapa kendaraan. Pembahasan tidak mencakup pembuktian kompleksitas formal atau algoritme optimasi rute tertentu.</p>
+  <h4>Keterkaitan</h4><p>Ketika jumlah lokasi meningkat, pencarian semua urutan kunjungan menjadi tidak praktis sehingga heuristik dapat memberi solusi layak dengan biaya komputasi lebih rendah. Bender, dalam <em>An Introduction to Mathematical Modeling</em>, memberi landasan umum untuk menerjemahkan masalah terapan ke dalam bentuk matematis. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut rute heuristik sebagai rute optimal tanpa pembuktian atau pembandingan yang memadai. Pastikan pula jarak kembali ke depot dihitung dan satuan jarak konsisten.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa alasan penggolongan</h3></summary>
-
+  <summary><h3>E. Evaluasi ulang pilihan pendekatan saat skala masalah meningkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan bahwa pendekatan yang memadai untuk masalah kecil belum tentu efisien ketika jumlah peubah, data, atau skenario bertambah. Fokusnya ialah meninjau ulang biaya komputasi, ketelitian, dan kebutuhan keluaran tanpa menetapkan satu metode sebagai pilihan universal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan penggolongan secara tepat dalam rangkaian latihan memilih pendekatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa alasan penggolongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan penggolongan dalam latihan memilih pendekatan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa alasan penggolongan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa alasan penggolongan) diurai lebih dulu, sebab kekeliruan pada latihan memilih pendekatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa alasan penggolongan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa alasan penggolongan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih pendekatan yang memuat memeriksa alasan penggolongan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa alasan penggolongan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa alasan penggolongan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa alasan penggolongan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih pendekatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan penggolongan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan memilih pendekatan untuk dipakai pada bab berikutnya, "Kajian kasus memilih model gudang". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat mengevaluasi kembali pilihan analitik, numerik, simulasi, atau heuristik ketika skala masalah meningkat, dengan mempertimbangkan penggunaan memori, waktu, ketelitian, dan sifat keputusan yang dibutuhkan.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan biaya model padat dan jarang; kebutuhan menyelesaikan satu kasus dibandingkan banyak skenario; pengaruh toleransi galat; pemanfaatan struktur model; serta alasan melakukan uji coba bertahap dan pencatatan ukuran kinerja komputasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala masalah dapat dinyatakan dengan jumlah peubah <em>n</em>, banyak data atau kendala, dan jumlah skenario <em>s</em>. Matriks padat menyimpan hampir semua entri, sedangkan matriks jarang memiliki sebagian besar entri nol; representasi jarang dapat mengurangi penyimpanan jika algoritme memanfaatkannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Matriks padat berukuran <em>n × n</em> dengan bilangan 64-bit memerlukan kira-kira <em>8n²</em> byte untuk menyimpan entri saja. Evaluasi ulang dilakukan dengan mengukur waktu dan memori pada ukuran bertahap, memeriksa galat terhadap toleransi, lalu memilih metode yang memenuhi mutu hasil dan batas sumber daya. Jika keluaran yang dibutuhkan adalah rentang perilaku, pertimbangkan simulasi; jika diperlukan keputusan cepat pada optimasi besar, pertimbangkan heuristik dan ukur kualitas solusinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penyimpanan matriks padat dengan <em>n = 100</em> memerlukan sekitar <em>8(100)² = 80.000</em> byte atau 80 kB. Pada <em>n = 10.000</em>, kebutuhan menjadi <em>8(10.000)² = 800.000.000</em> byte atau sekitar 800 MB, belum termasuk memori tambahan algoritme. Karena itu, untuk sistem besar yang matriksnya jarang, representasi jarang patut diuji sebelum menaikkan skala. Latihan: hitung perkiraan memori matriks padat untuk <em>n = 5.000</em> menggunakan 8 byte per entri; nyatakan hasil dalam byte dan perkiraan MB, lalu jelaskan satu kondisi yang dapat membuat metode numerik atau representasi jarang lebih sesuai daripada penyimpanan padat.</p>
+  <h4>Batas Cakupan</h4><p>Perkiraan memori hanya menghitung penyimpanan entri matriks dan tidak memperhitungkan struktur data, variabel kerja, atau perangkat keras tertentu. Analisis kompleksitas algoritme secara formal dan optimasi implementasi tingkat perangkat lunak berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Evaluasi skala menghubungkan karakteristik model dengan pemilihan alat pemecahan dan membantu mencegah penggunaan metode yang tidak sesuai kapasitas komputasi. Meerschaert serta Giordano, Fox, Horton, dan Weir dapat digunakan sebagai rujukan umum untuk pemodelan matematika dan pilihan teknik penyelesaian. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan memperkirakan waktu komputasi hanya dari ukuran masukan tanpa menguji algoritme dan perangkat yang digunakan. Jangan pula menganggap pendekatan heuristik selalu lebih baik: bandingkan mutu hasilnya, sedangkan untuk pendekatan numerik periksa galat dan kestabilan pada skala yang relevan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus memilih model gudang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Klasifikasi Model dan Pendekatan Pemecahan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca masalah; Menggolongkan; Memilih pendekatan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus memilih model gudang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menggunakan kasus persediaan gudang multi-produk untuk membandingkan klasifikasi model dan memilih pendekatan pemecahan yang sesuai dengan data, tujuan, serta batas operasional. Pembahasan berhenti pada alasan pemilihan model dan rancangan analisis awal; siklus empat fase pemodelan dibahas di Buku 02.</p>
   <details>
-  <summary><h3>A. Membaca masalah</h3></summary>
-
+  <summary><h3>A. Deskripsi masalah persediaan dan operasi gudang multi-produk</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merumuskan kasus gudang sebagai persoalan keputusan tentang jumlah pemesanan, persediaan, dan biaya. Fokusnya ialah menetapkan variabel, parameter, serta batas operasi tanpa mengembangkan model pertumbuhan atau membahas analisis dimensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca masalah secara tepat dalam rangkaian kajian kasus memilih model gudang. Pada akhir subbab, pembaca sanggup membedakan membaca masalah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus memilih model gudang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca masalah dalam kajian kasus memilih model gudang</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca masalah dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (membaca masalah) diurai lebih dulu, sebab kekeliruan pada kajian kasus memilih model gudang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca masalah bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca masalah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus memilih model gudang diambil kasus yang memuat membaca masalah, lalu membaca masalah dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca masalah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca masalah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus memilih model gudang. Ruang subbab berikutnya ("Menggolongkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca masalah meletakkan bekal bagi seluruh rangkaian kajian kasus memilih model gudang. Ke depan, hasilnya diteruskan ke "Menggolongkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus memilih model gudang dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengubah uraian operasional gudang menjadi deskripsi matematika awal yang dapat digunakan untuk membandingkan model. Pembaca diharapkan dapat membedakan data masukan, keputusan pengelola, ukuran kinerja, dan kendala kapasitas.</p>
+  <h4>Poin bahasan</h4><p>Kasus mencakup tiga produk yang disimpan dalam satu gudang. Untuk setiap produk, pengelola perlu menentukan jumlah pesan, sedangkan permintaan, biaya pemesanan, biaya simpan, waktu tunggu pemasok, dan kapasitas gudang memengaruhi keputusan. Ukuran kinerja dapat berupa biaya total selama horizon tertentu, tingkat pemenuhan permintaan, atau gabungan keduanya; ukuran yang dipilih harus dinyatakan sebelum model dibandingkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk produk ke-i, dengan i = 1, 2, 3, gunakan Dᵢ sebagai permintaan per tahun (unit/tahun), Kᵢ sebagai biaya tetap per pesanan (rupiah/pesanan), hᵢ sebagai biaya simpan tahunan (rupiah/unit/tahun), dan Qᵢ sebagai jumlah unit per pesanan. Misalkan vᵢ adalah ruang per unit (m³/unit), C adalah kapasitas gudang (m³), serta Lᵢ adalah waktu tunggu pemenuhan (hari). Persediaan Iᵢ(t) menyatakan jumlah unit produk ke-i pada waktu t; kebijakan dan satuan waktunya harus konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan awal dengan permintaan tetap dan tanpa kekurangan, pendekatan biaya tahunan sederhana per produk adalah TCᵢ(Qᵢ) = KᵢDᵢ/Qᵢ + hᵢQᵢ/2. Suku pertama mewakili biaya pemesanan tahunan dan suku kedua mengaproksimasi biaya simpan dengan persediaan rata-rata Qᵢ/2. Kendala kapasitas pada suatu waktu dapat ditulis Σᵢ vᵢIᵢ(t) ≤ C; rumus biaya tersebut belum memasukkan biaya kekurangan, diskon kuantitas, atau perubahan permintaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk satu produk dengan D = 1.200 unit/tahun, K = Rp50.000/pesanan, dan h = Rp2.000/unit/tahun, jika Q = 200 unit, frekuensi pesan adalah 1.200/200 = 6 pesanan/tahun. Biaya pemesanan tahunan = 6 × Rp50.000 = Rp300.000; persediaan rata-rata = 100 unit dan biaya simpannya = 100 × Rp2.000 = Rp200.000, sehingga TC = Rp500.000/tahun sebelum biaya lain. Latihan terarah: gudang memiliki dua produk dengan v₁ = 0,04 m³/unit, v₂ = 0,06 m³/unit, I₁ = 300 unit, dan I₂ = 200 unit; hitung ruang terpakai dan tentukan apakah kapasitas 25 m³ terpenuhi, lalu sebutkan satu data tambahan yang diperlukan untuk menilai biaya total.</p>
+  <h4>Batas Cakupan</h4><p>Deskripsi ini tidak menetapkan kebijakan pemesanan optimal untuk semua kondisi dan tidak merinci seluruh proses pemodelan. Model pertumbuhan populasi, proporsionalitas dan kesamaan bentuk, serta analisis dimensi berada di luar buku ini dan ditangani masing-masing pada Buku 09, Buku 03, dan Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Variabel dan ukuran kinerja pada subbab ini menjadi dasar untuk mengklasifikasikan alternatif deterministik atau stokastik pada Subbab B, serta statik atau dinamik pada Subbab C. Penetapan tujuan dan asumsi juga memengaruhi pilihan metode pemecahan pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyamakan permintaan tahunan dengan permintaan yang diketahui pasti, mengabaikan satuan waktu, atau menganggap kapasitas gudang sebagai biaya. Hindari pula menjumlahkan biaya tanpa menyatakan horizon waktu dan komponen biaya yang disertakan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menggolongkan</h3></summary>
-
+  <summary><h3>B. Klasifikasi alternatif model: EOQ deterministik vs stokastik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan model EOQ deterministik dengan kebijakan persediaan yang mengakomodasi ketidakpastian permintaan. Perbedaan utamanya terletak pada asumsi informasi yang tersedia dan ukuran kinerja yang dapat dihitung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggolongkan secara tepat dalam rangkaian kajian kasus memilih model gudang. Pada akhir subbab, pembaca sanggup membedakan menggolongkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus memilih model gudang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggolongkan dalam kajian kasus memilih model gudang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggolongkan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — menggolongkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus memilih model gudang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggolongkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggolongkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus memilih model gudang yang memuat menggolongkan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada menggolongkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggolongkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggolongkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus memilih model gudang. Ruang subbab sebelumnya ("Membaca masalah") dan subbab berikutnya ("Memilih pendekatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca masalah" sebagai bekal masuk; tanpa bekal itu, menggolongkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memilih pendekatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kapan model deterministik cukup untuk keputusan awal dan kapan variasi permintaan atau waktu tunggu mengharuskan model stokastik. Pembaca berlatih mengaitkan asumsi dengan jenis data yang perlu dikumpulkan.</p>
+  <h4>Poin bahasan</h4><p>EOQ deterministik lazim mengasumsikan permintaan rata-rata konstan dan diketahui, pemesanan dapat dilakukan berulang, serta biaya pemesanan dan simpan relatif stabil. Model stokastik mewakili permintaan atau waktu tunggu sebagai besaran acak, sehingga keputusan dapat dinilai dengan peluang kekurangan, tingkat layanan, atau biaya harapan. Pilihan bukan semata-mata soal kerumitan: model yang lebih rinci tidak berguna jika data untuk mengestimasi variasi tidak tersedia atau tujuan keputusan belum jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam EOQ dasar, Q* adalah kuantitas pesanan yang meminimumkan biaya pemesanan dan simpan. Untuk kebijakan titik pesan ulang, r adalah ambang persediaan untuk memicu pesanan dan SS adalah stok pengaman. Jika permintaan selama waktu tunggu, X, acak, tingkat layanan siklus dapat ditulis P(X ≤ r); nilai ini adalah peluang tidak mengalami kekurangan selama waktu tunggu, bukan jaminan pemenuhan untuk setiap periode.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan asumsi EOQ dasar, Q* = √(2KD/h). Untuk model stokastik, tentukan distribusi atau estimasi empiris permintaan selama waktu tunggu X, lalu pilih r menurut sasaran layanan, misalnya P(X ≤ r) ≥ α. Jika permintaan harian independen dengan rata-rata μ dan simpangan baku σ, serta waktu tunggu tetap L hari, pendekatan umum adalah r ≈ μL + zασ√L, dengan zα kuantil normal yang sesuai; pendekatan ini hanya layak bila asumsi distribusi dan independensi cukup masuk akal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk D = 1.200 unit/tahun, K = Rp50.000/pesanan, dan h = Rp2.000/unit/tahun, EOQ dasar memberi Q* = √(2 × 50.000 × 1.200/2.000) = √60.000 ≈ 245 unit. Jika permintaan harian rata-rata 4 unit, simpangan baku 1,5 unit, waktu tunggu 5 hari, dan sasaran layanan sekitar 95% dengan z ≈ 1,645, maka r ≈ 4 × 5 + 1,645 × 1,5 × √5 ≈ 25,5, sehingga ambang praktis dapat dibulatkan menjadi 26 unit. Latihan terarah: hitung Q* untuk D = 900 unit/tahun, K = Rp40.000/pesanan, dan h = Rp1.600/unit/tahun; kemudian, untuk μ = 3 unit/hari, σ = 2 unit/hari, serta L = 4 hari, hitung r pada sasaran sekitar 90% dengan z ≈ 1,282 dan jelaskan asumsi yang digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Rumus stok pengaman di sini merupakan pendekatan untuk permintaan harian independen dan waktu tunggu tetap; ia tidak mencakup semua distribusi, korelasi, pesanan tertunda, maupun banyak tingkat layanan. EOQ yang dihitung juga tidak otomatis memenuhi kendala ruang, batas minimum pemasok, atau diskon kuantitas.</p>
+  <h4>Keterkaitan</h4><p>Jika data menunjukkan variasi yang berarti, klasifikasi stokastik berpengaruh pada pemilihan model waktu dan metode pemecahan. Keluaran seperti Q* atau r tetap harus ditafsirkan terhadap kapasitas gudang dan tujuan operasional yang dirumuskan pada Subbab A. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi memasukkan simpangan baku permintaan tanpa menyesuaikan satuan waktu, menggunakan kuantil normal tanpa memeriksa kewajaran asumsi distribusi, dan menyebut r sebagai jumlah pesanan. Q adalah kuantitas pesanan, sedangkan r adalah tingkat persediaan pemicu pemesanan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memilih pendekatan</h3></summary>
-
+  <summary><h3>C. Perbandingan model statik periodik dengan dinamik berbasis waktu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan model yang merangkum keadaan pada satu periode atau kondisi rata-rata dari model yang melacak perubahan persediaan sepanjang waktu. Pemilihan dibahas berdasarkan kebutuhan informasi waktu dan perubahan operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih pendekatan secara tepat dalam rangkaian kajian kasus memilih model gudang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih pendekatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih pendekatan dalam kajian kasus memilih model gudang</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih pendekatan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (memilih pendekatan) diurai lebih dulu, sebab kekeliruan pada kajian kasus memilih model gudang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih pendekatan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih pendekatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus memilih model gudang diambil kasus yang memuat memilih pendekatan, lalu memilih pendekatan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih pendekatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih pendekatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus memilih model gudang. Ruang subbab sebelumnya ("Menggolongkan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggolongkan" sebagai bekal masuk; tanpa bekal itu, memilih pendekatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus memilih model gudang dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memilih pendekatan, kekeliruan khas pembaca adalah tertukar antara memilih pendekatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menentukan apakah ringkasan periodik memadai atau diperlukan representasi eksplisit atas waktu, kedatangan barang, dan perubahan persediaan. Pembaca juga berlatih membaca persamaan keseimbangan persediaan dalam dua bentuk.</p>
+  <h4>Poin bahasan</h4><p>Model statik periodik dapat membandingkan biaya rata-rata per bulan atau per tahun tanpa mencatat urutan setiap kejadian di dalam periode. Model dinamik berbasis waktu menyatakan persediaan sebagai fungsi waktu atau indeks periode, sehingga perubahan akibat permintaan, penerimaan, dan pemesanan dapat ditelusuri. Model dinamik lebih tepat ketika waktu tunggu, lonjakan permintaan, atau jadwal penerimaan berpengaruh pada keputusan; model statik lebih sederhana untuk penyaringan awal ketika agregasi tidak menghilangkan informasi penting.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan Iₜ adalah persediaan pada awal periode t, Rₜ adalah jumlah yang diterima selama periode itu, Dₜ adalah permintaan, dan Bₜ adalah kekurangan atau pesanan tertunda yang dicatat secara eksplisit. Indeks t dapat berarti hari, minggu, atau bulan, tetapi satuannya harus konsisten. Model statik memakai nilai agregat seperti D̄ per periode dan biaya rata-rata, sedangkan model dinamik memakai urutan {Iₜ, Rₜ, Dₜ}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk model dinamik sederhana tanpa kehilangan penjualan, persamaan keseimbangan dapat ditulis Iₜ₊₁ = Iₜ + Rₜ − Dₜ + Bₜ, dengan definisi Bₜ disesuaikan agar mencatat kekurangan secara konsisten; pada model tanpa kekurangan, syarat Iₜ + Rₜ ≥ Dₜ menjaga persediaan tidak negatif. Dalam pendekatan statik, biaya tahunan EOQ dapat dihitung dari rata-rata, TC(Q) = KD/Q + hQ/2, tanpa merekonstruksi setiap nilai Iₜ. Prosedur pemilihan: periksa apakah urutan kejadian mengubah biaya atau layanan; jika ya, gunakan representasi dinamik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: persediaan awal 30 unit, penerimaan 20 unit, dan permintaan 35 unit menghasilkan persediaan akhir 30 + 20 − 35 = 15 unit pada model dinamik satu periode. Model statik yang hanya memakai total penerimaan 20 dan total permintaan 35 akan mencatat perubahan bersih −15 unit, tetapi tidak menunjukkan apakah penerimaan datang sebelum atau sesudah permintaan; urutan itu dapat menentukan apakah terjadi kekurangan sementara. Latihan terarah: gunakan persediaan awal 18 unit, permintaan 6 unit per hari selama tiga hari, dan penerimaan 12 unit pada awal hari ketiga; hitung persediaan akhir tiap hari dengan asumsi penerimaan tersedia sebelum permintaan hari ketiga, lalu jelaskan informasi apa yang hilang jika kasus diringkas menjadi satu total periode.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan persediaan ini merupakan neraca sederhana dan belum memodelkan kapasitas penerimaan, waktu pemrosesan pesanan, atau beberapa lokasi gudang. Pemilihan langkah waktu perlu disesuaikan dengan frekuensi data; langkah yang terlalu panjang dapat menyembunyikan kekurangan sementara.</p>
+  <h4>Keterkaitan</h4><p>Klasifikasi statik-dinamik melengkapi klasifikasi deterministik-stokastik pada Subbab B: model dinamik dapat bersifat deterministik maupun stokastik. Representasi yang dipilih akan menentukan apakah metode analitik sederhana cukup atau simulasi perlu dipertimbangkan pada Subbab D. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap model statik selalu deterministik atau model dinamik selalu stokastik. Kesalahan lain adalah mengubah satuan periode di tengah perhitungan atau mengabaikan urutan penerimaan dan permintaan padahal keduanya memengaruhi kekurangan sementara.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Seleksi pendekatan pemecahan: analitik, simulasi, atau heuristik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memilih pendekatan pemecahan sesuai struktur model, kualitas data, dan ukuran persoalan. Pembahasan membedakan hasil rumus, estimasi melalui eksperimen komputasi, dan aturan praktis yang menghasilkan solusi layak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus memilih model gudang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus memilih model gudang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus memilih model gudang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus memilih model gudang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus memilih model gudang. Ruang subbab sebelumnya ("Memilih pendekatan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih pendekatan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus memilih model gudang dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memberikan prosedur operasional untuk memilih antara metode analitik, simulasi, dan heuristik pada persoalan persediaan gudang. Pembaca diharapkan dapat menyebutkan keluaran dan keterbatasan tiap pendekatan, bukan hanya menjalankan perhitungan.</p>
+  <h4>Poin bahasan</h4><p>Metode analitik sesuai jika asumsi cukup sederhana sehingga rumus atau optimasi matematis dapat menghasilkan keputusan langsung, seperti EOQ dasar. Simulasi berguna untuk menilai kinerja sistem dinamik atau stokastik yang memiliki aturan, variasi, dan kejadian berurutan; hasilnya berupa estimasi kinerja, bukan bukti optimalitas. Heuristik menyusun solusi layak dengan aturan praktis, misalnya memprioritaskan produk berdampak tinggi atau menyesuaikan jumlah pesan untuk memenuhi kapasitas, tetapi kualitasnya perlu diuji terhadap pembanding yang jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan J adalah himpunan produk, Qᵢ jumlah pesanan produk i, dan V(Q) = Σᵢ vᵢQᵢ adalah ruang yang dibutuhkan untuk satu gelombang pesanan. Sebuah solusi disebut layak bila memenuhi kendala yang ditetapkan, misalnya V(Q) ≤ C; nilai fungsi biaya yang lebih kecil hanya dapat dibandingkan jika horizon dan komponen biaya sama. Dalam simulasi, replikasi adalah satu pelaksanaan model dengan masukan acak yang berbeda atau benih acak yang ditentukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur seleksi: (1) uji apakah asumsi model menghasilkan rumus analitik yang sesuai; (2) jika keluaran bergantung pada urutan kejadian atau variasi acak, rancang simulasi dan ukur biaya rata-rata serta tingkat layanan pada banyak replikasi; (3) jika optimasi multi-produk berkendala sulit diselesaikan langsung, bangun heuristik yang menjaga kelayakan, lalu bandingkan dengan solusi dasar. Untuk penyesuaian kapasitas sederhana, faktor skala λ = min(1, C/V) dapat menghasilkan Qᵢ′ = λQᵢ, tetapi aturan ini hanya menjaga ruang total dan tidak menjamin biaya minimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: dua produk memiliki saran kuantitas 100 dan 80 unit, dengan kebutuhan ruang 0,05 m³ dan 0,10 m³ per unit. Ruang total = 100 × 0,05 + 80 × 0,10 = 13 m³. Jika kapasitas untuk pesanan tersebut 10 m³, faktor skala λ = 10/13 ≈ 0,769; kuantitas hasil pembulatan ke bawah menjadi 76 dan 61 unit, dengan ruang 76 × 0,05 + 61 × 0,10 = 9,9 m³. Ini solusi layak menurut kendala ruang, tetapi belum tentu optimal; analisis biaya atau perbandingan lebih lanjut tetap diperlukan. Latihan terarah: untuk saran kuantitas 60 dan 50 unit, kebutuhan ruang 0,08 dan 0,12 m³/unit, serta kapasitas 10 m³, hitung V dan λ, bulatkan kuantitas ke bawah, lalu tentukan apakah metode analitik, simulasi, atau heuristik paling tepat untuk menilai tingkat layanan ketika permintaan harian berubah secara acak.</p>
+  <h4>Batas Cakupan</h4><p>Faktor skala hanya contoh heuristik untuk kendala ruang dan dapat mengabaikan perbedaan nilai, biaya, serta risiko kekurangan antarproduk. Rancangan simulasi yang sah juga memerlukan masukan yang dapat dipertanggungjawabkan dan pemeriksaan kestabilan hasil; rincian perangkat lunak tidak menjadi fokus subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan pemecahan mengikuti klasifikasi model: EOQ deterministik sederhana mendukung analisis analitik, sedangkan dinamika dan ketidakpastian dapat mendorong simulasi. Heuristik dapat menjadi alternatif praktis ketika banyak produk dan kendala membuat optimasi langsung sulit, dengan hasil yang tetap harus dievaluasi. Landasan konseptual subbab ini mengacu pada (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut hasil simulasi sebagai optimum tanpa pembuktian, menganggap solusi heuristik layak berarti terbaik, atau membandingkan biaya dari horizon yang berbeda. Pada simulasi, satu replikasi saja juga tidak cukup untuk menilai variasi hasil.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Sintesis rekomendasi, batas cakupan, dan arah ke Buku 02</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum cara memilih model dan pendekatan pemecahan untuk kasus gudang multi-produk dengan menyatakan asumsi secara terbuka. Arah lanjutan dibatasi pada kebutuhan perumusan proses pemodelan yang lebih terstruktur di Buku 02.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus memilih model gudang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus memilih model gudang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus memilih model gudang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus memilih model gudang. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Fondasi dan Kerangka Pemodelan. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun rekomendasi bersyarat yang menghubungkan karakter data, dinamika operasi, kendala, dan metode pemecahan. Pembaca diharapkan dapat menyatakan keputusan awal beserta alasan dan informasi yang masih perlu diperoleh.</p>
+  <h4>Poin bahasan</h4><p>Untuk penyaringan awal, gunakan EOQ deterministik bila permintaan dapat diperlakukan stabil, biaya diketahui, dan kebijakan sederhana sudah memadai. Jika permintaan atau waktu tunggu berubah secara berarti, pilih formulasi stokastik dan pertimbangkan ukuran layanan; jika urutan penerimaan dan permintaan berpengaruh, gunakan model dinamik. Mulai dengan analisis analitik sebagai tolok ukur bila tersedia, lalu gunakan simulasi atau heuristik untuk menilai sistem multi-produk yang lebih rumit. Rekomendasi akhir perlu menyebut tujuan, asumsi, batas kapasitas, serta keterbatasan data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam sintesis ini, A adalah pendekatan analitik, S adalah simulasi, dan H adalah heuristik; ketiganya merupakan pilihan metode pemecahan, bukan jenis ketidakpastian model. Label deterministik-stokastik dan statik-dinamik menjelaskan asumsi serta struktur model, sedangkan linear-nonlinier menjelaskan bentuk hubungan matematis. Satu model dapat, misalnya, bersifat dinamik, stokastik, dan nonlinier sekaligus; klasifikasi ini tidak saling menggantikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan keputusan berikut: tetapkan ukuran kinerja dan horizon; klasifikasikan apakah masukan utama dianggap pasti atau acak; tentukan apakah perubahan waktu perlu dilacak; periksa bentuk hubungan dan kendala; pilih metode pemecahan; lalu laporkan asumsi dan keterbatasan. Sebagai pemeriksaan awal kapasitas, hitung utilisasi U = V/C. Jika U &gt; 1, solusi yang diuji tidak layak; jika U ≤ 1, kapasitas terpenuhi untuk perhitungan tersebut, tetapi kelayakan kapasitas saja belum memastikan biaya atau layanan memadai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh terhitung: untuk kebutuhan ruang terencana V = 18 m³ dan kapasitas C = 20 m³, utilisasi U = 18/20 = 0,90 atau 90%; rencana memenuhi kendala ruang dengan sisa 2 m³. Jika permintaan juga berfluktuasi dan penerimaan datang pada waktu yang berbeda, rekomendasi awal adalah mempertahankan perhitungan analitik sebagai pembanding, lalu menguji kebijakan dalam simulasi dinamik stokastik; angka utilisasi sendiri belum membuktikan tingkat layanan. Latihan terarah: sebuah gudang memakai kapasitas 16 m³, dengan rencana yang memerlukan 17,6 m³. Hitung U, nyatakan status kelayakan, dan tulis rekomendasi metode jika permintaan bersifat tetap dalam satu kasus tetapi acak dalam kasus lain. Sertakan satu alasan berbasis asumsi untuk setiap pilihan.</p>
+  <h4>Batas Cakupan</h4><p>Bab ini tidak menyelesaikan siklus empat fase pemodelan, menentukan kebijakan optimal universal, ataupun membahas rincian proporsionalitas, kesamaan bentuk, dan analisis dimensi. Model pertumbuhan populasi juga bukan bagian dari kasus gudang ini; topik tersebut ditempatkan di Buku 09.</p>
+  <h4>Keterkaitan</h4><p>Buku 02 melanjutkan pembahasan dengan menguraikan siklus empat fase pemodelan secara terperinci, sehingga deskripsi, asumsi, pilihan representasi, dan metode yang diperkenalkan di sini dapat ditempatkan dalam alur kerja yang sistematis. Untuk landasan umum, pembahasan kasus ini sejalan dengan tema pemodelan dalam Meerschaert (2013), Giordano, Fox, Horton, dan Weir (2009/2014), Bender (1978/1991), serta Velten (2009); rujukan tersebut tidak digunakan untuk mengklaim angka atau hasil khusus pada kasus ini.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih metode sebelum menetapkan ukuran kinerja, menyimpulkan bahwa model paling kompleks pasti paling baik, atau mengabaikan keterbatasan data. Rekomendasi yang baik bersifat bersyarat: menyebutkan kapan model berlaku, hasil apa yang diharapkan, dan data apa yang dapat mengubah pilihan.</p>
   </details>
-
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Bender, E. A. (1978/1991). <em>An Introduction to Mathematical Modeling</em>. New York: Wiley / Dover Publications. (ISBN 978-0-486-41180-4)</li>
+<li>Giordano, F. R., Fox, W. P., Horton, S. B., &amp; Weir, M. D. (2009/2014). <em>A First Course in Mathematical Modeling</em> (Edisi ke-4/ke-5). Belmont, CA: Brooks/Cole, Cengage Learning. (ISBN 978-1-285-05090-4)</li>
+<li>Meerschaert, M. M. (2013). <em>Mathematical Modeling</em> (Edisi ke-4). Waltham, MA: Academic Press / Elsevier.</li>
+<li>Velten, K. (2009). <em>Mathematical Modeling and Simulation: Introduction for Scientists and Engineers</em>. Weinheim: Wiley-VCH.</li>
+</ul>
