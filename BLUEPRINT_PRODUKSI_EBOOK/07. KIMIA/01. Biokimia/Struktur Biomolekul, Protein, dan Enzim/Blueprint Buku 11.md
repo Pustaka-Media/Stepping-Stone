@@ -250,7 +250,7 @@
   <p>Tidak membahas desain sekuens primer degenerat spesifik untuk gen patogen tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memudahkan perhitungan konsentrasi molar dan rasio ng/μL pada diagnostik molekuler (Bab 13).</p>
+  <p>Memudahkan perhitungan konsentrasi molar dan rasio ng/μL pada diagnostik molekuler (Bab 11.D &amp; Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan faktor 330 g/mol (untuk untai tunggal) ketika menghitung massa molar molekul dsDNA beruntai ganda.</p>
@@ -467,7 +467,7 @@
   <p>Tidak menurunkan parameter ΔH° dan ΔS° lengkap untuk kesepuluh dinukleotida SantaLucia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung struktur cincin aromatik (Bab 1.C) dengan teknik spektrofotometri UV dan kurva leleh (Bab 6 &amp; 13).</p>
+  <p>Menghubungkan langsung struktur cincin aromatik (Bab 1.C) dengan teknik spektrofotometri UV dan kurva leleh (Bab 6 &amp; Bab 11).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira kenaikan serapan UV 260 nm saat pemanasan disebabkan oleh putusnya tulang punggung fosfodiester; ikatan kovalen fosfodiester tetap utuh.</p>
@@ -691,7 +691,7 @@
   <p>Tidak membahas enzimologi replikasi DNA secara lengkap (Bidang 06 BIOLOGI).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemahaman pengemasan kromosom (Bab 7) dan pemisahan elektroforesis topoisomer (Bab 11).</p>
+  <p>Menjadi dasar pemahaman pengemasan kromosom (Bab 7) dan pemisahan elektroforesis topoisomer (Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membandingkan tingkat superkoiling dua plasmid berbeda ukuran hanya memakai ΔLk; perbandingan lintas ukuran wajib memakai rasio σ = ΔLk / Lk_0.</p>
@@ -781,7 +781,7 @@
   <p>Tidak merinci protokol pewarnaan fluoresensi gel di ruang gelap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan topologi teoretis (Bab 5.A–B) dengan teknik elektroforesis gel praktis (Bab 11).</p>
+  <p>Menghubungkan topologi teoretis (Bab 5.A–B) dengan teknik elektroforesis gel praktis (Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ketiga pita plasmid pada gel agarosa pasti memiliki berat molekul berbeda; ketiganya memiliki panjang pasangan basa identik namun berbeda topologi/bentuk fisik.</p>
@@ -818,7 +818,7 @@
   <p>Tidak membahas dekonvolusi puncak multiphasic dari spektroskopi CD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan gaya tumpukan basa (Bab 3.E) langsung dengan metode kuantifikasi spektrofotometri (Bab 13).</p>
+  <p>Mengaitkan gaya tumpukan basa (Bab 3.E) langsung dengan metode kuantifikasi spektrofotometri (Bab 11).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira A_260 naik akibat pecahnya ikatan fosfodiester menjadi nukleotida bebas; pemanasan moderat hanya memutus ikatan non-kovalen antar-untai.</p>
@@ -878,7 +878,7 @@
   <p>Tidak membahas stabilitas DNA dalam cairan ionik non-akuos.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan pemahaman hidrasi polianionik dari Bab 2.D pada optimasi hibridisasi (Bab 14).</p>
+  <p>Memanfaatkan pemahaman hidrasi polianionik dari Bab 2.D pada optimasi hibridisasi (Bab 13).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan pH 12 untuk mendenaturasi RNA dengan asumsi sama amannya seperti DNA; RNA cepat hancur oleh hidrolisis basa.</p>
@@ -908,7 +908,7 @@
   <p>Tidak menurunkan persamaan diferensial integrasi orde dua renaturasi Wetmur–Davidson.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari konsep hibridisasi selektif probe DNA pada Southern blot dan mikroarray (Bab 14).</p>
+  <p>Mendasari konsep hibridisasi selektif probe DNA pada Southern blot dan mikroarray (Bab 13).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mendinginkan DNA terdenaturasi secara sangat cepat di atas es (snap cooling) lalu mengharapkan renaturasi sempurna; pendinginan mendadak menjebak struktur salah lipat dan jepit rambut intramolekuler.</p>
@@ -1349,7 +1349,7 @@
   <p>Tidak membahas mekanisme pemanjangan rantai polipeptida selama translasi (Bidang 06 BIOLOGI).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjelaskan asal dua pita utama rRNA yang tampak saat kontrol kualitas integritas RNA (RIN, Bab 13).</p>
+  <p>Menjelaskan asal dua pita utama rRNA yang tampak saat kontrol kualitas integritas RNA (RIN, Bab 11.E).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menjumlahkan nilai S secara aritmetika seperti satuan massa gram.</p>
@@ -1784,7 +1784,7 @@
   <p>Hitung volume natrium asetat 3 M dan etanol absolut yang diperlukan untuk mempresipitasi volume sampel DNA tertentu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Anda memiliki 200 μL larutan DNA dan ingin mempresipitasinya dengan Na-asetat 3 M (akhir 0,3 M) dan 2,5 volume etanol absolut. Hitung volume masing-masing reagen. (Jawaban: Na-asetat 3 M = 20 μL (total larutan menjadi 220 μL); etanol = 2,5 × 220 = 550 μL.)</p>
+  <p>Anda memiliki 200 μL larutan DNA dan ingin mempresipitasinya dengan Na-asetat 3 M (aturan praktis 0,1 volume, akhir ~0,27–0,3 M) dan 2,5 volume etanol absolut. Hitung volume masing-masing reagen. (Jawaban: Na-asetat 3 M = 20 μL (total larutan menjadi 220 μL); etanol = 2,5 × 220 = 550 μL.)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penggunaan glikogen/karier RNA untuk sampel mikrogram rendah.</p>
@@ -2336,7 +2336,7 @@
   <p>Membaca dan membedakan struktur berkas teks sekuens mentah FASTA (2 bagian) dan FASTQ (4 baris per bacaan).</p>
 
   <h4>Poin bahasan</h4>
-  <p>Format FASTA menyimpan sekuens murni yang diawali baris tajuk bertanda lebih-besar (`lebih dari id_sekuens`) diikuti urutan huruf basa. Format FASTQ (keluaran standar NGS) menggunakan empat baris untuk setiap bacaan: (1) tajuk bertanda `@`, (2) urutan nukleotida, (3) pemisah `+`, dan (4) string karakter ASCII yang menyandikan skor kualitas Phred tiap basa. Sumber: Nelson, Cox &amp; Hoskins, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 9.3.</p>
+  <p>Format FASTA menyimpan sekuens murni yang diawali baris tajuk bertanda lebih-besar (`&gt;id_sekuens`) diikuti urutan huruf basa. Format FASTQ (keluaran standar NGS) menggunakan empat baris untuk setiap bacaan: (1) tajuk bertanda `@`, (2) urutan nukleotida, (3) pemisah `+`, dan (4) string karakter ASCII yang menyandikan skor kualitas Phred tiap basa. Sumber: Nelson, Cox &amp; Hoskins, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 9.3.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>FASTA (header + sekuens); FASTQ (4 baris per read: @header, sekuens, +, skor ASCII).</p>
