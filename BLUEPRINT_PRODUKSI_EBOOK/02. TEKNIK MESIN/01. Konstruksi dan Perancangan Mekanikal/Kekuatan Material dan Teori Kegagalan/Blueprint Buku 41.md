@@ -38,7 +38,7 @@
 <h4>Contoh &amp; latihan</h4><p>Profil WF menekuk memutar terhadap sumbu lemah y-y bila tanpa pengaku. Latihan: hitung r_min persegi 40x80 mm (kunci: 11,55 mm).</p>
 <h4>Batas Cakupan</h4><p>Tekuk torsi-lentur profil tipis terbuka di Bab 20 sekilas.</p>
 <h4>Keterkaitan</h4><p>Dipakai hingga Bab 24.</p>
-<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.2; Baldogan Sac Metal (2026).</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.2; Budynas &amp; Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>D. Klasifikasi Tiga Rezim Kolom: Pendek, Menengah, dan Panjang</h3></summary>
 <p><strong>Catatan:</strong> Hubungan tegangan kritis terhadap kelangsingan KL/r.</p>
@@ -346,7 +346,7 @@
 <h4>Contoh &amp; latihan</h4><p>W250x89 (A=11400, r=65,3 mm, L=10 m), sigma_c=320 MPa: P_R = 884,0 kN. Latihan: bila alpha=0? (kunci: sigma_c*A).</p>
 <h4>Batas Cakupan</h4><p>alpha bergantung material.</p>
 <h4>Keterkaitan</h4><p>Pembanding historis Johnson-Euler.</p>
-<p><strong>Sumber:</strong> Baldogan Sac Metal (2026); Timoshenko & Gere (1961).</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961), Theory of Elastic Stability; Budynas & Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>B. Perbandingan Numerik Tiga Kurva pada Rentang KL/r 0–200</h3></summary>
 <p><strong>Catatan:</strong> Konservatisme Rankine-Gordon vs Johnson-Euler.</p>
@@ -358,7 +358,7 @@
 <h4>Contoh &amp; latihan</h4><p>Pada KL/r=100, Rankine ~15–20% lebih rendah dari Johnson. Latihan: model utama buku elemen mesin modern? (kunci: Johnson-Euler).</p>
 <h4>Batas Cakupan</h4><p>Khusus kolom konsentris.</p>
 <h4>Keterkaitan</h4><p>Melengkapi Bab 15.</p>
-<p><strong>Sumber:</strong> Beer et al. (2020); Budynas & Nisbett (2020).</p>
+<p><strong>Sumber:</strong> Beer et al. (2020), Sec. 10.2-10.3; Budynas & Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>C. Pemakaian Praktis Rankine-Gordon pada Material Rapuh (Besi Cor)</h3></summary>
 <p><strong>Catatan:</strong> Besi cor lebih cocok memakai Rankine dengan alpha khusus.</p>
@@ -410,7 +410,7 @@
 <h4>Contoh &amp; latihan</h4><p>Baja A36 pada KL/r=15 menahan hingga ~250 MPa*A. Latihan: nilai Johnson pada KL/r=0? (kunci: tepat Sy).</p>
 <h4>Batas Cakupan</h4><p>Batas bawah sangat pendek di Bab 22.</p>
 <h4>Keterkaitan</h4><p>Melengkapi Bab 4 dan 5.</p>
-<p><strong>Sumber:</strong> Callister & Rethwisch (2020); Beer et al. (2020).</p>
+<p><strong>Sumber:</strong> Callister & Rethwisch (2020), Bab 6; Beer et al. (2020), Sec. 10.1.</p>
 </details>
 <details><summary><h3>B. Perbandingan Baja vs Aluminium pada Kolom Pendek dan Panjang</h3></summary>
 <p><strong>Catatan:</strong> Rasio kapasitas-per-berat antara rezim pendek dan panjang.</p>
@@ -830,7 +830,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan n=4, f_n bertahan di 86,6%. Latihan: persen f_n tersisa bila n=2? (kunci: 70,7%).</p>
 <h4>Batas Cakupan</h4><p>Khusus kolom ramping elastis.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan Bab 16.</p>
-<p><strong>Sumber:</strong> Budynas & Nisbett (2020).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>E. Ringkasan Batas Antara Buku 41 dan Rumpun Getaran</h3></summary>
 <p><strong>Catatan:</strong> Fokus Buku 41 pada stabilitas statik kuasi-tunak.</p>
@@ -882,7 +882,7 @@
 <h4>Contoh &amp; latihan</h4><p>KL/r = 187,3 (Euler, <= 200!). Latihan: rasio D/t? (kunci: 20, aman non-slender).</p>
 <h4>Batas Cakupan</h4><p>Beban angin perlu cek lentur tambahan.</p>
 <h4>Keterkaitan</h4><p>Menerapkan Bab 3, 4, dan 8.</p>
-<p><strong>Sumber:</strong> AISC 360-22; Baldogan Sac Metal (2026).</p>
+<p><strong>Sumber:</strong> AISC 360-22; Budynas &amp; Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>D. Kasus 2: Kapasitas Kritis dan Manfaat Pemasangan Palang Pengaku</h3></summary>
 <p><strong>Catatan:</strong> P_cr tiang kanopi dan lonjakan kapasitas bila ujung atas ditahan.</p>
@@ -906,13 +906,13 @@
 <h4>Contoh &amp; latihan</h4><p>K dan KL/r adalah penentu utama keberhasilan desain kolom. Latihan: langkah paling sering salah dilakukan pemula? (kunci: memakai K=1 atau memakai d nominal ulir).</p>
 <h4>Batas Cakupan</h4><p>Menutup studi kasus utama.</p>
 <h4>Keterkaitan</h4><p>Mengarah ke Bab 15.</p>
-<p><strong>Sumber:</strong> Budynas & Nisbett (2020).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>F. Ringkasan Verifikasi Akhir Dua Kasus Studi Kolom</h3></summary>
 <p><strong>Catatan:</strong> Checklist akhir sebelum hasil studi diteruskan ke produksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pastikan tidak ada langkah K, r_min, D/t, atau rezim terlewat.</p>
-<h4>Poin bahasan</h4><ul><li>Kasus 1: d_r=28, K=2,0, Euler, n=3,97 (LULUS).</li><li>Kasus 2: D/t=20 (non-slender), K=2,10, KL/r=186,9 <= 200 (Euler).</li><li>Rekomendasi: perkuat sambungan atas kanopi.</li></ul>
+<h4>Poin bahasan</h4><ul><li>Kasus 1: d_r=28, K=2,0, Euler, n=3,97 (LULUS).</li><li>Kasus 2: D/t=20 (non-slender), K=2,10, KL/r=187,3 <= 200 (Euler).</li><li>Rekomendasi: perkuat sambungan atas kanopi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Lembar audit akhir studi kasus.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek ulang tiap angka P_cr dengan skrip independen.</p>
 <h4>Contoh &amp; latihan</h4><p>Perubahan kecil K atau r bisa memindah rezim Euler-Johnson. Latihan: kesimpulan teknis bila beban atap kanopi naik 50%? (kunci: wajib perbesar pipa atau ikat ujung atas).</p>
@@ -970,7 +970,7 @@
 <h4>Contoh &amp; latihan</h4><p>Selisih di KL/r=60: Johnson 221,5 vs Euler 548,3 MPa. Latihan: persen over-prediction? (kunci: +147,5%).</p>
 <h4>Batas Cakupan</h4><p>Cek akhir menangkap salah rezim.</p>
 <h4>Keterkaitan</h4><p>Mencegah salah hitung Bab 12.</p>
-<p><strong>Sumber:</strong> Beer et al. (2020).</p>
+<p><strong>Sumber:</strong> Beer et al. (2020), Sec. 10.2.</p>
 </details>
 <details><summary><h3>E. Latihan Mandiri Lima Soal Ringkas dengan Kunci</h3></summary>
 <p><strong>Catatan:</strong> Bank latihan cepat mandiri.</p>
@@ -979,7 +979,7 @@
 <h4>Poin bahasan</h4><ul><li>E=200 GPa (baja), 69 GPa (alu).</li><li>Tentukan (KL/r)_1, KL/r, rezim, sigma_cr.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Latihan mandiri terukur.</p>
 <h4>Rumus &amp; prosedur</h4><p>Ikuti algoritma Subbab 15A.</p>
-<h4>Contoh &amp; latihan</h4><p>Baja Sy=300, L=1800, r=15, K=1 -> batas 114,7, KL/r=120 -> Euler -> 137,1 MPa. Latihan: alu Sy=276, KL/r=60? (kunci: batas 70,2 -> Johnson -> 175,1 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=300, L=1800, r=15, K=1 -> batas 114,7, KL/r=120 -> Euler -> 137,1 MPa. Latihan: alu Sy=276, KL/r=60? (kunci: batas 70,2 -> Johnson -> 175,3 MPa).</p>
 <h4>Batas Cakupan</h4><p>Gunakan satuan MPa dan mm.</p>
 <h4>Keterkaitan</h4><p>Menutup latihan penentu rezim.</p>
 <p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
@@ -1019,7 +1019,7 @@
 <h4>Poin bahasan</h4><ul><li>Error K +20% menggerus P_cr Euler 30,6%.</li><li>Beban kejut +40% menghabiskan n=2,0.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Margin tersisa pasca-deviasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji skenario terburuk (K +15%, beban +20%).</p>
-<h4>Contoh &amp; latihan</h4><p>P_cr=100, P=50 (n=2,0) dengan deviasi tersebut menyisakan n efektif 1,26. Latihan: sisa n bila P=30 kN? (kunci: 2,52).</p>
+<h4>Contoh &amp; latihan</h4><p>P_cr=100, P=50 (n=2,0) dengan deviasi tersebut menyisakan n efektif 1,26. Latihan: sisa n bila P=30 kN dengan K +15% tanpa kenaikan beban? (kunci: 2,52; bila beban ikut +20% menjadi 36 kN maka n = 2,10).</p>
 <h4>Batas Cakupan</h4><p>Pendekatan deterministik sederhana.</p>
 <h4>Keterkaitan</h4><p>Cegah rasa aman semu.</p>
 <p><strong>Sumber:</strong> Norton (2020), Bab 1.</p>
@@ -1110,7 +1110,7 @@
 <h4>Contoh &amp; latihan</h4><p>Catatan 'D/t=20 <= 88 (non-slender)' memastikan validitas. Latihan: risiko jika D/t=120 dipaksa Euler murni? (kunci: over-prediction, tekuk lokal duluan).</p>
 <h4>Batas Cakupan</h4><p>Pengantar ringkas.</p>
 <h4>Keterkaitan</h4><p>Menuju Bab 18.</p>
-<p><strong>Sumber:</strong> AISC 360-22.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Chapter E.</p>
 </details>
 </details>
 
@@ -1138,7 +1138,7 @@
 <h4>Contoh &amp; latihan</h4><p>e*c/r^2=0,5 dapat memangkas kapasitas menengah 30–40%. Latihan: apakah superposisi linear sah untuk P_y,ecc? (kunci: tidak, non-linear).</p>
 <h4>Batas Cakupan</h4><p>Pasca-luluh tidak dibahas.</p>
 <h4>Keterkaitan</h4><p>Melengkapi Bab 6.</p>
-<p><strong>Sumber:</strong> Hibbeler (2017); Beer et al. (2020).</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3; Beer et al. (2020), Sec. 10.3.</p>
 </details>
 <details><summary><h3>C. Hubungan Rumus Secant dengan Kurva Desain Eksentrisitas</h3></summary>
 <p><strong>Catatan:</strong> Keluarga kurva e*c/r^2 = 0, 0,1, 0,5, 1,0.</p>
@@ -1312,13 +1312,13 @@
 <p><strong>Catatan:</strong> Kenaikan kuadratik P_cr Euler terhadap jumlah segmen N.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Hitung kenaikan saat dibagi N segmen sama.</p>
-<h4>Poin bahasan</h4><ul><li>N=2 -> 4x; N=3 -> 9x (rezim Euler).</li><li>Akhirnya dibatasi luluh Sy (Johnson).</li></ul>
+<h4>Poin bahasan</h4><ul><li>Fokus pada batas kejenuhan ketika N terus ditambah (transisi Euler ke Johnson).</li><li>Pembagian segmen dasar merujuk Subbab 11A.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>N = jumlah segmen sama panjang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung ulang KL/r dan cek perpindahan ke Johnson.</p>
 <h4>Contoh &amp; latihan</h4><p>KL/r=240 dibagi 2 jadi 120 (naik besar); dibagi 4 jadi 60 tertahan Sy. Latihan: alasan penguat berlebih akhirnya jenuh? (kunci: dibatasi luluh tekan Sy).</p>
 <h4>Batas Cakupan</h4><p>Batas fisik Bab 11.</p>
 <h4>Keterkaitan</h4><p>Menghubungkan Bab 5, 11, dan 22.</p>
-<p><strong>Sumber:</strong> Hibbeler (2017); Beer et al. (2020).</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3; Beer et al. (2020), Sec. 10.3.</p>
 </details>
 <details><summary><h3>B. Desain Cincin Pengarah (Guide Bushings) pada Batang Tekan Panjang</h3></summary>
 <p><strong>Catatan:</strong> Bushing tengah mencegah tekuk batang ulir/poros panjang.</p>
@@ -1330,7 +1330,7 @@
 <h4>Contoh &amp; latihan</h4><p>Penyangga tengah lipat CNC mencegah tekuk sekaligus whipping. Latihan: dampak clearance terlalu longgar? (kunci: gagal membentuk simpul tekuk tepat waktu).</p>
 <h4>Batas Cakupan</h4><p>Periksa gesek dan keausan bushing.</p>
 <h4>Keterkaitan</h4><p>Melengkapi Subbab 8B dan 8D.</p>
-<p><strong>Sumber:</strong> Budynas & Nisbett (2020).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
 </details>
 <details><summary><h3>C. Mengatur Jarak Penguat untuk Batang Berpenampang Tidak Simetris</h3></summary>
 <p><strong>Catatan:</strong> Pasang penguat lebih rapat pada sumbu lemah y-y saja.</p>
@@ -1342,16 +1342,16 @@
 <h4>Contoh &amp; latihan</h4><p>r_x=60, r_y=20 (rasio 3) -> butuh 2 pengaku tengah (3 segmen). Latihan: r_x=50, r_y=25? (kunci: 2 segmen / 1 pengaku tengah).</p>
 <h4>Batas Cakupan</h4><p>Perhatikan akses ruang Subbab 11D.</p>
 <h4>Keterkaitan</h4><p>Optimasi bracing hemat material.</p>
-<p><strong>Sumber:</strong> AISC 360-22.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Chapter E.</p>
 </details>
 <details><summary><h3>D. Cek Kekakuan dan Stabilitas Batang Penguat Sendiri</h3></summary>
 <p><strong>Catatan:</strong> Pastikan bracing tak menekuk duluan.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Ukuran minimum bracing memakai aturan 2%.</p>
+<h4>Tujuan</h4><p>Verifikasi stabilitas tekuk batang penguat mengacu aturan gaya 2% dari Subbab 11C.</p>
 <h4>Poin bahasan</h4><ul><li>Palang juga batang tekan.</li><li>Jaga KL/r bracing <= 200.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>P_brace = 0,02 * P_kolom.</p>
+<h4>Definisi &amp; notasi</h4><p>Gaya desain P_brace diambil dari Subbab 11C; fokus di sini adalah cek kelangsingan L_b/r_b <= 200.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek tekuk bracing terhadap 0,02*P_kolom.</p>
-<h4>Contoh &amp; latihan</h4><p>Kolom 300 kN -> bracing kuat minimal 6 kN. Latihan: mengapa kabel baja tipis hanya menahan tarik? (kunci: kekakuan lentur EI mendekati nol).</p>
+<h4>Contoh &amp; latihan</h4><p>Palang siku L40x40x4 (r_z = 7,8 mm) sepanjang 1200 mm memberi L_b/r_z = 153,8 <= 200 (lulus kelangsingan). Latihan: mengapa kabel baja tipis hanya menahan tarik? (kunci: kekakuan lentur EI mendekati nol).</p>
 <h4>Batas Cakupan</h4><p>Rujuk AISC Appendix 6.</p>
 <h4>Keterkaitan</h4><p>Melengkapi Subbab 11C.</p>
 <p><strong>Sumber:</strong> AISC 360-22, Appendix 6.</p>
@@ -1430,7 +1430,7 @@
 <h4>Contoh &amp; latihan</h4><p>Blok 100 mm diameter 50 mm (KL/r=8) dirancang berdasar Sy*A dan tumpu. Latihan: batas KL/r ketika tekuk mulai nyata? (kunci: > 20–30).</p>
 <h4>Batas Cakupan</h4><p>Menutup kolom pendek.</p>
 <h4>Keterkaitan</h4><p>Menuju Bab 23.</p>
-<p><strong>Sumber:</strong> Beer et al. (2020).</p>
+<p><strong>Sumber:</strong> Beer et al. (2020), Sec. 10.2.</p>
 </details>
 </details>
 
