@@ -12,8 +12,12 @@
   <li><strong>[S2]</strong> Nawaz, M., Enscore, E. E., Jr., &amp; Ham, I. (1983). A heuristic algorithm for the m-machine, n-job flow-shop sequencing problem. <em>OMEGA</em>, 11(1), 91–95.</li>
   <li><strong>[S3]</strong> Pinedo, M. L. (2016). <em>Scheduling: Theory, Algorithms, and Systems</em> (5th ed.). Springer (Ch. 6, Flow Shops).</li>
   <li><strong>[S4]</strong> Baker, K. R. (1974). <em>Introduction to Sequencing and Scheduling</em>. John Wiley &amp; Sons (Ch. 5, Flow Shop).</li>
-  <li><strong>[S5]</strong> Palmer, D. S. (1965). Sequencing jobs through a multi-stage process in the minimum total time. <em>Operational Research Quarterly</em>, 16(1), 101–107; Garey, M. R., Johnson, D. S., &amp; Sethi, R. (1976). <em>Mathematics of Operations Research</em>, 1(2), 117–129.</li>
-  <li><strong>[S6]</strong> Gupta, J. N. D. (1971). <em>Operational Research Quarterly</em>, 22(1), 39–53; Dannenbring, D. G. (1977). <em>Management Science</em>, 23(11), 1174–1182; Taillard, E. (1990/1993). <em>EJOR</em>, 47 &amp; 64; Ruiz, R., &amp; Stützle, T. (2007). <em>EJOR</em>, 177(3), 2033–2049.</li>
+  <li><strong>[S5]</strong> Palmer, D. S. (1965). Sequencing jobs through a multi-stage process in the minimum total time. <em>Operational Research Quarterly</em>, 16(1), 101–107.</li>
+  <li><strong>[S6]</strong> Garey, M. R., Johnson, D. S., &amp; Sethi, R. (1976). The complexity of flowshop and jobshop scheduling. <em>Mathematics of Operations Research</em>, 1(2), 117–129.</li>
+  <li><strong>[S7]</strong> Gupta, J. N. D. (1971). A functional heuristic algorithm for the flowshop scheduling problem. <em>Operational Research Quarterly</em>, 22(1), 39–53.</li>
+  <li><strong>[S8]</strong> Dannenbring, D. G. (1977). An evaluation of flow shop sequencing heuristics. <em>Management Science</em>, 23(11), 1174–1182.</li>
+  <li><strong>[S9]</strong> Taillard, E. (1990/1993). Some efficient heuristic methods for the flow shop sequencing problem &amp; Benchmarks. <em>EJOR</em>, 47(1) &amp; 64(2).</li>
+  <li><strong>[S10]</strong> Ruiz, R., &amp; Stützle, T. (2007). A simple and effective iterated greedy algorithm for the permutation flowshop scheduling problem. <em>EJOR</em>, 177(3), 2033–2049.</li>
 </ul>
 
 <details>
@@ -22,12 +26,12 @@
 
   <details>
   <summary><h3>A. Aliran pekerjaan berderet</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Aliran pekerjaan berderet</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rute seragam $M_1 \to M_2 \to \dots \to M_m$; kode Graham $F_m \mid \text{perm} \mid C_{\max}$ — diterapkan dalam konteks fokus pada <em>permutation flow shop</em> (pfsp); <em>job shop</em> umum berada di luar buku ini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan struktur <em>permutation flow shop</em> untuk $n$ pekerjaan di $m$ mesin.</p>
   <h4>Poin bahasan</h4>
-  <p>Rute seragam $M_1 \to M_2 \to \dots \to M_m$; kode Graham $F_m \mid \text{perm} \mid C_{\max}$. Rujukan bab: [S3] Ch. 6, [S5] Garey et al. (1976).</p>
+  <p>Rute seragam $M_1 \to M_2 \to \dots \to M_m$; kode Graham $F_m \mid \text{perm} \mid C_{\max}$. Rujukan bab: [S3] Ch. 6, [S6] Garey et al. (1976).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada <em>permutation flow shop</em>, seluruh pekerjaan diproses dengan urutan mesin yang identik dan urutan antrean pekerjaan yang sama di setiap mesin.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -44,12 +48,12 @@
 
   <details>
   <summary><h3>B. Mengapa $m \ge 3$ menjadi NP-hard</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Mengapa $m \ge 3$ menjadi NP-hard</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Ledakan kombinatorial $n!$; kebutuhan beralih ke heuristik konstruktif dan pencarian lokal — diterapkan dalam konteks membatasi ekspektasi: heuristik mencari solusi <em>mendekati optimal</em> dalam milidetik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami alasan tidak adanya aturan tertutup $O(n \log n)$ seperti Johnson untuk $m \ge 3$.</p>
   <h4>Poin bahasan</h4>
-  <p>Ledakan kombinatorial $n!$; kebutuhan beralih ke heuristik konstruktif dan pencarian lokal. Rujukan bab: [S3] Ch. 6, [S5] Garey et al. (1976).</p>
+  <p>Ledakan kombinatorial $n!$; kebutuhan beralih ke heuristik konstruktif dan pencarian lokal. Rujukan bab: [S3] Ch. 6, [S6] Garey et al. (1976).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Masalah $F_m \parallel C_{\max}$ untuk $m \ge 3$ terbukti NP-hard (Garey et al., 1976), sehingga waktu pencarian eksak tumbuh eksponensial terhadap $n$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -66,12 +70,12 @@
 
   <details>
   <summary><h3>C. Parameter matriks waktu proses</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Parameter matriks waktu proses</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Total beban per mesin $L_i = \sum_j p_{j,i}$ dan total beban per pekerjaan $T_j = \sum_i p_{j,i}$ — diterapkan dalam konteks waktu setup dianggap sudah menyatu dalam $p_{j,i}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun tabel data waktu proses $P = [p_{j,i}]$ berukuran $n \times m$ dengan rapi.</p>
   <h4>Poin bahasan</h4>
-  <p>Total beban per mesin $L_i = \sum_j p_{j,i}$ dan total beban per pekerjaan $T_j = \sum_i p_{j,i}$. Rujukan bab: [S3] Ch. 6, [S5] Garey et al. (1976).</p>
+  <p>Total beban per mesin $L_i = \sum_j p_{j,i}$ dan total beban per pekerjaan $T_j = \sum_i p_{j,i}$. Rujukan bab: [S3] Ch. 6, [S6] Garey et al. (1976).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks waktu proses merangkum seluruh durasi operasi deterministik dari setiap pasangan pekerjaan $j$ dan mesin $i$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -88,12 +92,12 @@
 
   <details>
   <summary><h3>D. Rekursi waktu selesai multimesin</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Rekursi waktu selesai multimesin</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $C_{i,k} = \max(C_{i-1,k}, C_{i,k-1}) + p_{[k],i}$ — diterapkan dalam konteks berlaku pada kondisi penyangga antar-mesin tak terbatas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung tabel waktu selesai $C_{i,k}$ pada $m$ mesin secara baris demi baris.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus $C_{i,k} = \max(C_{i-1,k}, C_{i,k-1}) + p_{[k],i}$. Rujukan bab: [S3] Ch. 6, [S5] Garey et al. (1976).</p>
+  <p>Rumus $C_{i,k} = \max(C_{i-1,k}, C_{i,k-1}) + p_{[k],i}$. Rujukan bab: [S3] Ch. 6, [S6] Garey et al. (1976).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Operasi pekerjaan ke-$k$ pada mesin ke-$i$ baru dapat dimulai setelah pekerjaan tersebut selesai di mesin $i-1$ <strong>dan</strong> mesin $i$ kosong.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -110,12 +114,12 @@
 
   <details>
   <summary><h3>E. Batas bawah per mesin</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Batas bawah per mesin</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus kepala + beban mesin + ekor terkecil pada tiap mesin $i=1..m$ — diterapkan dalam konteks semakin dekat makespan heuristik ke $lb$, semakin tinggi jaminan kualitasnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung batas bawah teoretis ($LB$) sebagai pembanding kualitas heuristik saat optimum eksak tak diketahui.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus kepala + beban mesin + ekor terkecil pada tiap mesin $i=1..m$. Rujukan bab: [S3] Ch. 6, [S5] Garey et al. (1976).</p>
+  <p>Rumus kepala + beban mesin + ekor terkecil pada tiap mesin $i=1..m$. Rujukan bab: [S3] Ch. 6, [S6] Garey et al. (1976).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas bawah mesin ke-$i$ menjumlahkan waktu datang tercepat ke mesin $i$, seluruh beban kerja mesin $i$, dan waktu keluar tercepat menuju mesin $m$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -138,7 +142,7 @@
 
   <details>
   <summary><h3>A. Tujuh asumsi dasar PFSP</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Tujuh asumsi dasar PFSP</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Siap di $t=0$, deterministik, tanpa interupsi, buffer tak terbatas, tanpa kerusakan mesin, satu job per mesin, urutan sama — diterapkan dalam konteks asumsi khusus seperti <em>blocking</em> dan <em>no-wait</em> dibahas singkat di bab 13.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memverifikasi syarat berlakunya model <em>permutation flow shop</em> klasik.</p>
@@ -160,7 +164,7 @@
 
   <details>
   <summary><h3>B. Waktu menganggur (<em>idle time</em>) dan penundaan</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Waktu menganggur (<em>idle time</em>) dan penundaan</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Total idle pada mesin akhir: $I_m = C_{\max} - L_m$; efisiensi mesin $U_i = L_i / C_{\max}$ — diterapkan dalam konteks mengukur efisiensi operasional per mesin dengan jelas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan <em>front delay</em>, <em>internal idle time</em>, dan <em>back delay</em> pada setiap mesin.</p>
@@ -182,7 +186,7 @@
 
   <details>
   <summary><h3>C. Rata-rata waktu alir dan WIP</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Rata-rata waktu alir dan WIP</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $\bar{F} = \frac{1}{n} \sum C_{m,j}$ dan $\overline{\text{WIP}} = \frac{\sum C_{m,j}}{C_{\max}}$ — diterapkan dalam konteks digunakan sebagai kriteria sekunder (<em>tie-breaker</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung $\bar{F}$ dan estimasi persediaan setengah jadi untuk melengkapi makespan.</p>
@@ -204,7 +208,7 @@
 
   <details>
   <summary><h3>D. Indeks ketidakseimbangan beban</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Indeks ketidakseimbangan beban</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rasio beban tertinggi terhadap rata-rata beban per mesin — diterapkan dalam konteks membantu membaca karakter instans sebelum memilih heuristik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengukur seberapa merata beban kerja tersebar di antara $m$ mesin.</p>
@@ -226,7 +230,7 @@
 
   <details>
   <summary><h3>E. Standar perbandingan <em>gap</em></h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Standar perbandingan <em>gap</em></strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $\text{Gap}_{\text{opt}}$ dan $\text{Gap}_{\text{LB}}$ — diterapkan dalam konteks ketika optimum eksak belum diketahui, selalu laporkan $\text{gap}_{lb}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mendefinisikan metrik persen selisih terhadap optimum eksak maupun batas bawah $LB$.</p>
@@ -254,7 +258,7 @@
 
   <details>
   <summary><h3>A. Jadwal dasar FCFS</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Jadwal dasar FCFS</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Tanpa optimasi; langsung memakai urutan <code>J1-J2-...-Jn</code> — diterapkan dalam konteks wajib disajikan agar dampak metode baru terukur jelas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung kinerja urutan kedatangan asli sebagai acuan awal perbaikan.</p>
@@ -276,7 +280,7 @@
 
   <details>
   <summary><h3>B. Urutan total kerja (SPT-Total vs LPT-Total)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Urutan total kerja (SPT-Total vs LPT-Total)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: LPT-Total menjadi langkah pertama pada algoritma NEH (Bab 6) — diterapkan dalam konteks berbeda dari mesin tunggal di mana spt justru meminimalkan waktu alir.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menguji efek mengurutkan total durasi $T_j = \sum p_{j,i}$ naik vs turun.</p>
@@ -287,7 +291,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\text{LPT-Total}: T_{[1]} \ge T_{[2]} \ge \dots \ge T_{[n]}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Total beban per pekerjaan adalah {'J1': 18, 'J2': 18, 'J3': 21, 'J4': 20, 'J5': 20}; urutan LPT-Total menjadi <code>J3-J4-J5-J1-J2</code>. <strong>Latihan:</strong> Hitung makespan urutan LPT-Total murni dan bandingkan terhadap FCFS (41).</p>
+  <p><strong>Contoh terhitung:</strong> Total beban per pekerjaan adalah $T_1=18, T_2=18, T_3=21, T_4=20, T_5=20$ jam; urutan LPT-Total menjadi <code>J3-J4-J5-J1-J2</code>. <strong>Latihan:</strong> Hitung makespan urutan LPT-Total murni dan bandingkan terhadap FCFS (41).</p>
   <h4>Batas Cakupan</h4>
   <p>Berbeda dari mesin tunggal di mana SPT justru meminimalkan waktu alir.</p>
   <h4>Keterkaitan</h4>
@@ -298,7 +302,7 @@
 
   <details>
   <summary><h3>C. Urutan mesin pertama vs mesin terakhir</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Urutan mesin pertama vs mesin terakhir</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: SPT pada $M_1$ mempercepat start awal; LPT pada $M_m$ memperkecil ekor — diterapkan dalam konteks menunjukkan perlunya metode yang membaca seluruh $m$ mesin sekaligus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengamati kelemahan aturan yang hanya melihat satu ujung mesin saja.</p>
@@ -309,7 +313,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\text{SPT-}M_1 \text{ vs LPT-}M_m.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Jika satu pekerjaan cepat di $M_1$ ternyata lambat di $M_2$–$M_3$ lalu cepat di $M_4$, aturan SPT-$M_1$ tetap menempatkannya di depan tanpa menyadari hambatan di tengah. <strong>Latihan:</strong> Sebutkan kondisi ekstrem saat LPT-$M_m$ kebetulan cukup baik.</p>
+  <p><strong>Contoh terhitung:</strong> Misal <code>J2(2,6,3,7)</code> ($p_1=2$) masuk pertama diikuti <code>J4(4,7,4,5)</code> ($p_1=4$), sementara <code>J3(8,2,5,6)</code> ($p_1=8$) mundur ke belakang sehingga menunda beban awal $M_3/M_4$ yang besar. <strong>Latihan:</strong> Sebutkan kondisi ekstrem saat LPT-$M_m$ kebetulan cukup baik.</p>
   <h4>Batas Cakupan</h4>
   <p>Menunjukkan perlunya metode yang membaca seluruh $m$ mesin sekaligus.</p>
   <h4>Keterkaitan</h4>
@@ -320,7 +324,7 @@
 
   <details>
   <summary><h3>D. Enumerasi mini sebagai uji kebenaran</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Enumerasi mini sebagai uji kebenaran</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Fungsi <code>itertools.permutations</code> untuk menemukan $C_{\max}^*$ sesungguhnya — diterapkan dalam konteks terbatas hanya untuk validasi laboratorium skala kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menggunakan pencarian seluruh $n!$ permutasi hanya untuk kasus uji kecil ($n \le 6$).</p>
@@ -342,7 +346,7 @@
 
   <details>
   <summary><h3>E. Kriteria kapan heuristik sudah cukup</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Kriteria kapan heuristik sudah cukup</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Contoh ambang: <em>gap</em> $\le 3\%$ dalam waktu $\lt  1$ detik — diterapkan dalam konteks menyeimbangkan ketelitian matematis terhadap kebutuhan operasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menetapkan ambang batas <em>gap</em> dan waktu eksekusi untuk kebutuhan produksi nyata.</p>
@@ -370,7 +374,7 @@
 
   <details>
   <summary><h3>A. Rumus indeks kemiringan Palmer</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Rumus indeks kemiringan Palmer</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Bobot simetris $w_i = 2i - m - 1$ yang negatif di mesin awal dan positif di mesin akhir — diterapkan dalam konteks dapat dihitung langsung di selembar kertas dalam hitungan menit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung skor kemiringan $S_j$ bagi setiap pekerjaan di $m$ mesin.</p>
@@ -381,7 +385,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$S_j = \sum_{i=1}^{m} (2i - m - 1)\, p_{j,i}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk $m=4$, vektor bobotnya adalah $(-3, -1, +1, +3)$. Skor Palmer kasus utama: {'J1': -4, 'J2': 12, 'J3': -3, 'J4': 0, 'J5': -2}. <strong>Latihan:</strong> Tuliskan vektor bobot $(2i-m-1)$ untuk $m=3$ dan $m=5$ mesin.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk $m=4$, vektor bobotnya adalah $(-3, -1, +1, +3)$. Skor Palmer kasus utama: $S_1=-4, S_2=+12, S_3=-3, S_4=0, S_5=-2$. <strong>Latihan:</strong> Tuliskan vektor bobot $(2i-m-1)$ untuk $m=3$ dan $m=5$ mesin.</p>
   <h4>Batas Cakupan</h4>
   <p>Dapat dihitung langsung di selembar kertas dalam hitungan menit.</p>
   <h4>Keterkaitan</h4>
@@ -392,7 +396,7 @@
 
   <details>
   <summary><h3>B. Pengurutan dan evaluasi makespan</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Pengurutan dan evaluasi makespan</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pekerjaan dengan $S_j$ terbesar ditaruh paling depan — diterapkan dalam konteks sangat cepat ($o(nm + n \log n)$) namun belum sekuat cds atau neh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengurutkan pekerjaan menurut $S_j$ menurun lalu mengevaluasi makespan sejati.</p>
@@ -414,7 +418,7 @@
 
   <details>
   <summary><h3>C. Keunggulan dan kelemahan Palmer</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Keunggulan dan kelemahan Palmer</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Kelebihan: satu lintasan hitung, super cepat; kelemahan: mesin tengah berbobot mendekati nol — diterapkan dalam konteks perbaikan bobot non-linear dibahas di literatur gupta (1971) & hundal–rajgopal (1988).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menilai kapan indeks kemiringan efektif dan kapan ia melewatkan struktur <em>bottleneck</em> tengah.</p>
@@ -436,7 +440,7 @@
 
   <details>
   <summary><h3>D. Kompleksitas komputasi linear-log</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Kompleksitas komputasi linear-log</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Total operasi $O(nm + n \log n)$ — diterapkan dalam konteks ideal untuk penyaringan awal <em>real-time</em> berskala besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung biaya komputasi Palmer untuk instans berukuran sangat besar ($n=1.000$).</p>
@@ -458,7 +462,7 @@
 
   <details>
   <summary><h3>E. Contoh pembanding variasi bobot</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Contoh pembanding variasi bobot</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Uji perubahan skor jika semua bobot dikalikan konstanta positif (urutan tetap sama) — diterapkan dalam konteks memudahkan pemahaman rumus palmer versi literatur berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan hasil Palmer asli terhadap bobot simetris saat $m$ bernilai genap.</p>
@@ -486,7 +490,7 @@
 
   <details>
   <summary><h3>A. Gagasan agregasi $m-1$ tahap</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Gagasan agregasi $m-1$ tahap</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Tahap $z=1..m-1$: gabungkan $z$ mesin pertama vs $z$ mesin terakhir — diterapkan dalam konteks setiap masalah bantu diselesaikan secara eksak oleh aturan johnson (buku 27).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami bagaimana CDS membentuk $m-1$ pasangan mesin maya $(T_{j,1}^{(z)}, T_{j,2}^{(z)})$.</p>
@@ -508,7 +512,7 @@
 
   <details>
   <summary><h3>B. Eksekusi tahap $z=1, 2, 3$</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Eksekusi tahap $z=1, 2, 3$</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Wajib mengevaluasi ulang tiap urutan $\pi^{(z)}$ pada keempat mesin asli — diterapkan dalam konteks sangat mudah dijalankan dalam spreadsheet maupun python.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjalankan ketiga submasalah Johnson pada kasus 4 mesin dan mencatat makespan aslinya.</p>
@@ -530,7 +534,7 @@
 
   <details>
   <summary><h3>C. Memilih jadwal pemenang CDS</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Memilih jadwal pemenang CDS</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pengambilan minimum dari $m-1$ kandidat; penanganan seri menggunakan $\bar{F}$ — diterapkan dalam konteks untuk $m=2$, cds otomatis tereduksi tepat menjadi aturan johnson optimal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan urutan final serta mencatat tahap $z^*$ yang menghasilkannya.</p>
@@ -552,7 +556,7 @@
 
   <details>
   <summary><h3>D. Kompleksitas waktu CDS</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Kompleksitas waktu CDS</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Memanggil Johnson ($O(n \log n)$) dan evaluasi ($O(nm)$) sebanyak $m-1$ kali — diterapkan dalam konteks tepat di tengah antara kecepatan palmer dan akurasi neh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung biaya eksekusi algoritma CDS terhadap jumlah pekerjaan $n$ dan mesin $m$.</p>
@@ -574,7 +578,7 @@
 
   <details>
   <summary><h3>E. Kapan CDS lebih kuat dari Palmer</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Kapan CDS lebih kuat dari Palmer</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pada tahap tengah $z \approx m/2$, semua mesin ikut teragregasi merata tanpa bobot nol — diterapkan dalam konteks acuan praktis pemilihan heuristik bagi lini produksi 3–10 mesin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa CDS berhasil menangkap pengaruh mesin tengah pada kasus tertentu.</p>
@@ -602,18 +606,18 @@
 
   <details>
   <summary><h3>A. Tahap 1: pengurutan prioritas beban</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Tahap 1: pengurutan prioritas beban</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Asumsi dasar NEH: pekerjaan berbeban terbesar diprioritaskan agar tidak merusak ujung jadwal — diterapkan dalam konteks identik dengan urutan lpt-total dari bab 3.b.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung total waktu proses tiap pekerjaan $T_j$ dan mengurutkannya menurun.</p>
   <h4>Poin bahasan</h4>
-  <p>Asumsi dasar NEH: pekerjaan berbeban terbesar diprioritaskan agar tidak merusak ujung jadwal. Rujukan bab: [S2] NEH (1983), [S6] Taillard (1990).</p>
+  <p>Asumsi dasar NEH: pekerjaan berbeban terbesar diprioritaskan agar tidak merusak ujung jadwal. Rujukan bab: [S2] NEH (1983), [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Langkah pertama NEH membentuk daftar prioritas dengan mengurutkan $T_j = \sum_{i=1}^m p_{j,i}$ dari terbesar ke terkecil.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>$T_{\pi_1} \ge T_{\pi_2} \ge \dots \ge T_{\pi_n}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Total waktu proses kasus utama: {'J1': 18, 'J2': 18, 'J3': 21, 'J4': 20, 'J5': 20}. Urutan prioritas awal NEH adalah <code>J3-J4-J5-J1-J2</code>. <strong>Latihan:</strong> Verifikasi penjumlahan $T_j$ untuk pekerjaan <code>J1</code> dan <code>J3</code>.</p>
+  <p><strong>Contoh terhitung:</strong> Total waktu proses kasus utama: $T_1=18, T_2=18, T_3=21, T_4=20, T_5=20$ jam. Urutan prioritas awal NEH adalah <code>J3-J4-J5-J1-J2</code>. <strong>Latihan:</strong> Verifikasi penjumlahan $T_j$ untuk pekerjaan <code>J1</code> dan <code>J3</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Identik dengan urutan LPT-Total dari Bab 3.B.</p>
   <h4>Keterkaitan</h4>
@@ -624,12 +628,12 @@
 
   <details>
   <summary><h3>B. Tahap 2: pasangan terbaik pertama</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Tahap 2: pasangan terbaik pertama</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Uji $(j_1, j_2)$ vs $(j_2, j_1)$; kunci urutan pemenang sebagai jadwal parsial awal — diterapkan dalam konteks hanya ada 2 kandidat pada langkah $k=2$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan kedua urutan dua pekerjaan teratas lalu memilih makespan parsial terkecil.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji $(j_1, j_2)$ vs $(j_2, j_1)$; kunci urutan pemenang sebagai jadwal parsial awal. Rujukan bab: [S2] NEH (1983), [S6] Taillard (1990).</p>
+  <p>Uji $(j_1, j_2)$ vs $(j_2, j_1)$; kunci urutan pemenang sebagai jadwal parsial awal. Rujukan bab: [S2] NEH (1983), [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Dua pekerjaan terberat ditempatkan lebih dulu agar posisi relatifnya menjadi fondasi paling efisien bagi pekerjaan selanjutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -646,12 +650,12 @@
 
   <details>
   <summary><h3>C. Tahap 3: penyisipan terbaik $k=3..n$</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Tahap 3: penyisipan terbaik $k=3..n$</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Untuk $k=3$: coba posisi 1, 2, 3; pilih $C_{\max}$ parsial terkecil; ulangi hingga $k=n$ — diterapkan dalam konteks total evaluasi hanya $o(n^2)$ jadwal parsial (percepatan taillard mencapai $o(n^2 m)$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyisipkan pekerjaan ke-$k$ ke seluruh $k$ celah posisi yang tersedia tanpa mengubah urutan relatif pekerjaan sebelumnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Untuk $k=3$: coba posisi 1, 2, 3; pilih $C_{\max}$ parsial terkecil; ulangi hingga $k=n$. Rujukan bab: [S2] NEH (1983), [S6] Taillard (1990).</p>
+  <p>Untuk $k=3$: coba posisi 1, 2, 3; pilih $C_{\max}$ parsial terkecil; ulangi hingga $k=n$. Rujukan bab: [S2] NEH (1983), [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Inti keunggulan NEH adalah penyisipan selektif (<em>best insertion</em>) yang mengevaluasi $k$ posisi pada langkah ke-$k$ dan langsung memilih penempatan terbaik.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -668,12 +672,12 @@
 
   <details>
   <summary><h3>D. Aturan pemecah seri pada NEH</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Aturan pemecah seri pada NEH</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Opsi umum: ambil posisi paling kiri, paling kanan, atau pilih <em>mean flow time</em> / <em>idle time</em> terkecil — diterapkan dalam konteks inovasi <em>tie-breaking</em> menjadi topik penelitian lanjutan pfsp hingga kini.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menangani kasus dua posisi penyisipan yang menghasilkan makespan parsial sama persis.</p>
   <h4>Poin bahasan</h4>
-  <p>Opsi umum: ambil posisi paling kiri, paling kanan, atau pilih <em>mean flow time</em> / <em>idle time</em> terkecil. Rujukan bab: [S2] NEH (1983), [S6] Taillard (1990).</p>
+  <p>Opsi umum: ambil posisi paling kiri, paling kanan, atau pilih <em>mean flow time</em> / <em>idle time</em> terkecil. Rujukan bab: [S2] NEH (1983), [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan <em>tie-breaking</em> yang baik (mis. NEHKK1 atau minimasi <em>idle time</em>) meningkatkan kualitas akhir jadwal tanpa menambah kompleksitas.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -690,12 +694,12 @@
 
   <details>
   <summary><h3>E. Efisiensi evaluasi NEH</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Efisiensi evaluasi NEH</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Tabel perbandingan $n=5, 10, 20$ — diterapkan dalam konteks percepatan taillard (1990) memangkas biaya evaluasi tiap posisi menjadi $o(m)$ sehingga total tetap $o(n^2 m)$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan pertumbuhan jumlah evaluasi NEH $\frac{n(n+1)}{2}-1$ terhadap faktorial $n!$.</p>
   <h4>Poin bahasan</h4>
-  <p>Tabel perbandingan $n=5, 10, 20$. Rujukan bab: [S2] NEH (1983), [S6] Taillard (1990).</p>
+  <p>Tabel perbandingan $n=5, 10, 20$. Rujukan bab: [S2] NEH (1983), [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pertumbuhan kuadratik NEH membuat masalah ratusan pekerjaan dapat dipecahkan sangat cepat dengan kualitas sangat tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -718,12 +722,12 @@
 
   <details>
   <summary><h3>A. Tabel skor empat metode</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Tabel skor empat metode</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Kolom: metode, urutan, $C_{\max}$, <em>gap</em> ke optimum, <em>gap</em> ke $LB$ — diterapkan dalam konteks pada satu instans kecil, dua metode bisa kebetulan seri; uji banyak instans untuk tren statistik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyajikan hasil FCFS, Palmer, CDS, NEH, dan Eksak secara berdampingan.</p>
   <h4>Poin bahasan</h4>
-  <p>Kolom: metode, urutan, $C_{\max}$, <em>gap</em> ke optimum, <em>gap</em> ke $LB$. Rujukan bab: [S1], [S2], [S6] Taillard (1993).</p>
+  <p>Kolom: metode, urutan, $C_{\max}$, <em>gap</em> ke optimum, <em>gap</em> ke $LB$. Rujukan bab: [S1], [S2], [S9] Taillard (1993).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Perbandingan langsung pada instans identik memperlihatkan keunggulan relatif masing-masing metode secara objektif.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -740,12 +744,12 @@
 
   <details>
   <summary><h3>B. Analisis akurasi vs kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Analisis akurasi vs kecepatan</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Palmer (tercepat) $\to$ CDS (menengah) $\to$ NEH (paling akurat) — diterapkan dalam konteks strategi portofolio heuristik standar pada perangkat lunak penjadwalan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan <em>trade-off</em> waktu komputasi terhadap kedekatan optimum.</p>
   <h4>Poin bahasan</h4>
-  <p>Palmer (tercepat) $\to$ CDS (menengah) $\to$ NEH (paling akurat). Rujukan bab: [S1], [S2], [S6] Taillard (1993).</p>
+  <p>Palmer (tercepat) $\to$ CDS (menengah) $\to$ NEH (paling akurat). Rujukan bab: [S1], [S2], [S9] Taillard (1993).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak ada heuristik konstruktif tunggal yang selalu terbaik pada setiap instans, namun NEH unggul secara rata-rata pada studi benchmark luas.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -762,12 +766,12 @@
 
   <details>
   <summary><h3>C. Uji multi-instans sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Uji multi-instans sederhana</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Metrik rata-rata <em>gap</em>, <em>gap</em> maksimum, dan frekuensi menang — diterapkan dalam konteks benchmark akademik klasik yang sering dipakai adalah taillard (1993).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang protokol uji dengan 10–30 dataset acak untuk menilai konsistensi algoritma.</p>
   <h4>Poin bahasan</h4>
-  <p>Metrik rata-rata <em>gap</em>, <em>gap</em> maksimum, dan frekuensi menang. Rujukan bab: [S1], [S2], [S6] Taillard (1993).</p>
+  <p>Metrik rata-rata <em>gap</em>, <em>gap</em> maksimum, dan frekuensi menang. Rujukan bab: [S1], [S2], [S9] Taillard (1993).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengujian rata-rata di banyak dataset menghilangkan faktor keberuntungan pada satu kasus tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -784,12 +788,12 @@
 
   <details>
   <summary><h3>D. Menilai jarak terhadap batas bawah $LB$</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menilai jarak terhadap batas bawah $LB$</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Faktor kelonggaran intrinsik (<em>integrality/combinatorial gap</em>) pada batas bawah — diterapkan dalam konteks mencegah kesalahan menuduh algoritma kurang akurat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menginterpretasi kasus ketika <em>gap</em> ke $LB$ tampak masih besar meski jadwal sudah optimal.</p>
   <h4>Poin bahasan</h4>
-  <p>Faktor kelonggaran intrinsik (<em>integrality/combinatorial gap</em>) pada batas bawah. Rujukan bab: [S1], [S2], [S6] Taillard (1993).</p>
+  <p>Faktor kelonggaran intrinsik (<em>integrality/combinatorial gap</em>) pada batas bawah. Rujukan bab: [S1], [S2], [S9] Taillard (1993).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Bahkan optimum eksak $C_{\max}^*$ pada PFSP jarang tepat sama dengan $LB$, sehingga selisih kecil terhadap $LB$ tidak otomatis berarti heuristik buruk.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -806,12 +810,12 @@
 
   <details>
   <summary><h3>E. Rekomendasi strategi portofolio</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Rekomendasi strategi portofolio</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Jalankan Palmer + CDS + NEH $\to$ ambil terbaik $\to$ perbaiki dengan <em>local search</em> — diterapkan dalam konteks standar industri untuk jadwal <em>batch</em> harian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun prosedur praktis 3-tahap untuk produksi nyata.</p>
   <h4>Poin bahasan</h4>
-  <p>Jalankan Palmer + CDS + NEH $\to$ ambil terbaik $\to$ perbaiki dengan <em>local search</em>. Rujukan bab: [S1], [S2], [S6] Taillard (1993).</p>
+  <p>Jalankan Palmer + CDS + NEH $\to$ ambil terbaik $\to$ perbaiki dengan <em>local search</em>. Rujukan bab: [S1], [S2], [S9] Taillard (1993).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Menggabungkan beberapa heuristik cepat lalu menyempurnakan pemenangnya dengan pencarian lokal memberikan hasil sangat kokoh.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -828,12 +832,12 @@
 
   <details>
   <summary><h3>F. Ringkasan perbandingan kompleksitas</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Ringkasan perbandingan kompleksitas</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Tabel notasi asimtotik lengkap — diterapkan dalam konteks acuan cepat sebelum membangun modul kode di bab 16.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merangkum notasi Big-O waktu dan ruang bagi Palmer, CDS, NEH, dan <em>brute force</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Tabel notasi asimtotik lengkap. Rujukan bab: [S1], [S2], [S6] Taillard (1993).</p>
+  <p>Tabel notasi asimtotik lengkap. Rujukan bab: [S1], [S2], [S9] Taillard (1993).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ringkasan kompleksitas memudahkan estimasi skalabilitas saat jumlah pesanan pabrik melonjak sepuluh kali lipat.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -856,12 +860,12 @@
 
   <details>
   <summary><h3>A. Operator tukar (<em>adjacent & general swap</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Operator tukar (<em>adjacent & general swap</em>)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Adjacent swap ($n-1$ tetangga) vs general swap ($\binom{n}{2}$ tetangga) — diterapkan dalam konteks pencarian lokal berhenti pada <em>local optimum</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menukar posisi dua pekerjaan dalam jadwal untuk mencari penurunan makespan.</p>
   <h4>Poin bahasan</h4>
-  <p>Adjacent swap ($n-1$ tetangga) vs general swap ($\binom{n}{2}$ tetangga). Rujukan bab: [S6] Ruiz & Stützle (2007).</p>
+  <p>Adjacent swap ($n-1$ tetangga) vs general swap ($\binom{n}{2}$ tetangga). Rujukan bab: [S10] Ruiz & Stützle (2007).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Operator <em>swap</em> menguji pertukaran sepasang pekerjaan dan menerima perubahan segera bila makespan turun.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -878,12 +882,12 @@
 
   <details>
   <summary><h3>B. Operator sisip (<em>insertion move</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Operator sisip (<em>insertion move</em>)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Umumnya lebih efektif daripada <em>swap</em> untuk PFSP; $(n-1)^2$ tetangga — diterapkan dalam konteks perbaikan lokal <em>insertion</em> adalah operator standar pada algoritma <em>iterated greedy</em> (ruiz & stützle).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengangkat satu pekerjaan dan menyisipkannya ke posisi lain yang memberi makespan lebih kecil.</p>
   <h4>Poin bahasan</h4>
-  <p>Umumnya lebih efektif daripada <em>swap</em> untuk PFSP; $(n-1)^2$ tetangga. Rujukan bab: [S6] Ruiz & Stützle (2007).</p>
+  <p>Umumnya lebih efektif daripada <em>swap</em> untuk PFSP; $(n-1)^2$ tetangga. Rujukan bab: [S10] Ruiz & Stützle (2007).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Operator <em>insertion</em> memindahkan satu elemen secara bebas sehingga dapat menggeser sekumpulan pekerjaan lain satu posisi sekaligus.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -900,12 +904,12 @@
 
   <details>
   <summary><h3>C. First improvement vs best improvement</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>First improvement vs best improvement</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: <em>First improvement</em> lebih cepat per langkah; <em>best improvement</em> mengambil penurunan terbesar — diterapkan dalam konteks keduanya tetap dijamin konvergen ke minimum lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan strategi menerima perbaikan pertama dibanding mengevaluasi seluruh tetangga.</p>
   <h4>Poin bahasan</h4>
-  <p><em>First improvement</em> lebih cepat per langkah; <em>best improvement</em> mengambil penurunan terbesar. Rujukan bab: [S6] Ruiz & Stützle (2007).</p>
+  <p><em>First improvement</em> lebih cepat per langkah; <em>best improvement</em> mengambil penurunan terbesar. Rujukan bab: [S10] Ruiz & Stützle (2007).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Strategi <em>first improvement</em> langsung berpindah begitu menemukan satu tetangga lebih baik, sedangkan <em>best improvement</em> memeriksa seluruh lingkungan sebelum berpindah.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -922,12 +926,12 @@
 
   <details>
   <summary><h3>D. Masalah optimum lokal</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Masalah optimum lokal</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Konsep lembah lokal vs lembah global; pengenalan <em>multi-start</em> dan <em>perturbation</em> — diterapkan dalam konteks pengantar ringan menuju metaheuristik tanpa membahas seluruh detail ga/sa/ts.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa <em>local search</em> biasa dapat terjebak dan cara keluar darinya.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep lembah lokal vs lembah global; pengenalan <em>multi-start</em> dan <em>perturbation</em>. Rujukan bab: [S6] Ruiz & Stützle (2007).</p>
+  <p>Konsep lembah lokal vs lembah global; pengenalan <em>multi-start</em> dan <em>perturbation</em>. Rujukan bab: [S10] Ruiz & Stützle (2007).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal disebut minimum lokal apabila tidak ada satu pun tetangga tunggal yang memiliki makespan lebih kecil, meskipun ada jadwal lebih baik yang berjarak beberapa langkah.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -944,12 +948,12 @@
 
   <details>
   <summary><h3>E. Gagasan Iterated Greedy ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Gagasan Iterated Greedy ringkas</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Buang $d$ pekerjaan acak $\to$ sisip ulang gaya NEH $\to$ jalankan <em>local search</em> — diterapkan dalam konteks pengayaan lanjutan di luar fokus inti palmer/cds/neh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenal pola <em>destroy–reconstruct–local search</em> yang sangat populer untuk PFSP.</p>
   <h4>Poin bahasan</h4>
-  <p>Buang $d$ pekerjaan acak $\to$ sisip ulang gaya NEH $\to$ jalankan <em>local search</em>. Rujukan bab: [S6] Ruiz & Stützle (2007).</p>
+  <p>Buang $d$ pekerjaan acak $\to$ sisip ulang gaya NEH $\to$ jalankan <em>local search</em>. Rujukan bab: [S10] Ruiz & Stützle (2007).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Iterated Greedy</em> (IG) merupakan salah satu algoritma terbaik untuk PFSP karena hanya menggunakan sedikit parameter dan sangat mudah diimplementasikan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -972,7 +976,7 @@
 
   <details>
   <summary><h3>A. Menyusun $m$ baris sumbu waktu</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menyusun $m$ baris sumbu waktu</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Warna atau label berbeda per pekerjaan untuk pelacakan lintas mesin — diterapkan dalam konteks wajib dipakai untuk audit visual jadwal final sebelum rilis ke produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menggambar baris $M_1, M_2, \dots, M_m$ dengan skala horizontal seragam.</p>
@@ -994,7 +998,7 @@
 
   <details>
   <summary><h3>B. Melacak jalur kritis multimesin</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Melacak jalur kritis multimesin</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pindah vertikal (pindah mesin) saat $C_{i-1,k} \ge C_{i,k-1}$; pindah horizontal saat $C_{i,k-1} \gt C_{i-1,k}$ — diterapkan dalam konteks identik dengan penelusuran mundur jalur terpanjang pada dag (buku 26).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menelusuri rantai operasi tanpa jeda dari sudut kiri atas $(M_1, t=0)$ ke sudut kanan bawah $(M_m, C_{\max})$.</p>
@@ -1016,7 +1020,7 @@
 
   <details>
   <summary><h3>C. Mengenali pola tangga awal</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Mengenali pola tangga awal</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Jeda minimum masuk ke $M_m$ minimal $\min_j \sum_{i=1}^{m-1} p_{j,i}$ — diterapkan dalam konteks menjelaskan secara visual mengapa pekerjaan berdurasi awal pendek sangat bagus untuk pembuka.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami <em>front delay</em> berjenjang yang tak terhindarkan saat batch dimulai dari kosong.</p>
@@ -1038,7 +1042,7 @@
 
   <details>
   <summary><h3>D. Mendeteksi rongga kosong internal</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Mendeteksi rongga kosong internal</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rongga kosong (<em>internal idle</em>) adalah target utama pemangkasan heuristik — diterapkan dalam konteks menjadi umpan balik visual untuk perbaikan jadwal manual.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan jeda di tengah produksi yang bisa diperbaiki oleh pengurutan ulang.</p>
@@ -1060,7 +1064,7 @@
 
   <details>
   <summary><h3>E. Validasi visual presedensi</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Validasi visual presedensi</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Cek horizontal (tidak tumpang tindih dalam 1 mesin) dan vertikal (selesai mesin atas $\le$ mulai mesin bawah) — diterapkan dalam konteks langkah kendali mutu wajib sebelum membagikan gantt ke operator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memastikan tidak ada satu pun batang pekerjaan yang tumpang tindih atau mulai terlalu dini.</p>
@@ -1088,7 +1092,7 @@
 
   <details>
   <summary><h3>A. Pohon pencarian jadwal parsial</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Pohon pencarian jadwal parsial</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Tingkat 0 = kosong; tingkat $k$ = $k$ pekerjaan sudah terkunci; cabang daun = permutasi penuh — diterapkan dalam konteks pengantar konseptual; implementasi b&b penuh melampaui skala pengantar buku 28.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami bagaimana B&B membangun jadwal lengkap secara bercabang dari posisi pertama.</p>
@@ -1110,7 +1114,7 @@
 
   <details>
   <summary><h3>B. Batas bawah berbasis sisa pekerjaan</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Batas bawah berbasis sisa pekerjaan</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $LB_i(S) = C_{i}(S) + \sum_{j \in U} p_{j,i} + \min_{j \in U} \sum_{r=i+1}^m p_{j,r}$ — diterapkan dalam konteks makin ketat rumus $lb$, makin sedikit simpul yang perlu dibuka.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung batas bawah untuk simpul parsial berisi subset $S$ yang sudah terjadwal dan $U$ yang belum.</p>
@@ -1132,7 +1136,7 @@
 
   <details>
   <summary><h3>C. Mengapa B&B tetap melambat saat $n$ besar</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Mengapa B&B tetap melambat saat $n$ besar</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Worst-case tetap $O(n!)$ bila banyak cabang punya $LB$ tipis di bawah $UB$ — diterapkan dalam konteks standar praktis: beri batas waktu (mis. 60 detik) lalu kembalikan $ub$ terbaik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami batas praktis B&B terhadap ukuran pekerjaan $n$.</p>
@@ -1154,7 +1158,7 @@
 
   <details>
   <summary><h3>D. Peran solusi heuristik sebagai <em>incumbent</em></h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Peran solusi heuristik sebagai <em>incumbent</em></strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Semakin kecil $UB_0$, semakin cepat pemangkasan cabang bekerja — diterapkan dalam konteks kolaborasi ideal antara metode konstruktif dan metode eksak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menempatkan hasil NEH/CDS sebagai batas atas awal ($UB_0$) terbaik.</p>
@@ -1176,7 +1180,7 @@
 
   <details>
   <summary><h3>E. Ringkasan perbandingan B&B vs NEH</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Ringkasan perbandingan B&B vs NEH</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Ukuran kecil & nilai strategis tinggi $\to$ B&B; harian & besar $\to$ NEH + <em>local search</em> — diterapkan dalam konteks menumbuhkan pertimbangan rekayasa (<em>engineering judgment</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyajikan kapan memilih kepastian eksak vs kecepatan heuristik.</p>
@@ -1204,7 +1208,7 @@
 
   <details>
   <summary><h3>A. Trade-off makespan vs waktu alir</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Trade-off makespan vs waktu alir</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Kombinasi KPI $(C_{\max}, \bar{F})$ pada multimesin — diterapkan dalam konteks pembobotan linear memerlukan normalisasi satuan yang jelas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengamati perbedaan prioritas antara selesai secepat mungkin seluruh batch vs rata-rata pesanan cepat selesai.</p>
@@ -1226,7 +1230,7 @@
 
   <details>
   <summary><h3>B. Meminimalkan idle time mesin akhir</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Meminimalkan idle time mesin akhir</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Identitas $I_m = C_{\max} - L_m$ — diterapkan dalam konteks hanya berlaku untuk mesin terakhir ($m_m$) jika tanpa <em>blocking</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengonfirmasi kesetaraan matematis antara minimasi $C_{\max}$ dan minimasi total <em>idle</em> $M_m$.</p>
@@ -1248,7 +1252,7 @@
 
   <details>
   <summary><h3>C. Memantau keterlambatan (<em>tardiness</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Memantau keterlambatan (<em>tardiness</em>)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Hitung $T_j = \max(0, C_{m,j} - d_j)$ dan $\sum T_j$ — diterapkan dalam konteks menjaga keseimbangan antara efisiensi internal dan sla pelanggan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menambahkan kolom tenggat $d_j$ pada tabel evaluasi jadwal multimesin.</p>
@@ -1270,7 +1274,7 @@
 
   <details>
   <summary><h3>D. Indeks utilisasi seluruh lini</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Indeks utilisasi seluruh lini</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $\bar{U} = \frac{\sum L_i}{m \cdot C_{\max}}$ — diterapkan dalam konteks menggabungkan pandangan lintas stasiun dalam satu persentase ringkas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung rata-rata utilisasi di seluruh $m$ mesin untuk laporan manajemen.</p>
@@ -1292,7 +1296,7 @@
 
   <details>
   <summary><h3>E. Matriks keputusan multi-metrik</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Matriks keputusan multi-metrik</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Format kompak 4–5 kolom tanpa rumus rumit — diterapkan dalam konteks format baku penyajian hasil penjadwalan profesional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menggabungkan $C_{\max}, I_m, \bar{U},$ dan $\bar{F}$ dalam satu tabel evaluasi akhir.</p>
@@ -1303,7 +1307,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\text{Keputusan} = \text{bandingkan baris (FCFS, Palmer, CDS, NEH)}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pilih jadwal yang memangkas makespan terbesar sekaligus menjaga <em>total tardiness</em> tetap di bawah batas kontrak. <strong>Latihan:</strong> Lengkapi satu kolom evaluasi <em>tardiness</em> pada studi kasus Bab 18.</p>
+  <p><strong>Contoh terhitung:</strong> Perbandingan ringkas kasus utama: FCFS ($C_{\max}=41, I_4=16, ar{U}=59{,}1\%$), Palmer ($40, 15, 60{,}6\%$), CDS ($40, 15, 60{,}6\%$), dan NEH ($38, 13, 63{,}8\%$). <strong>Latihan:</strong> Lengkapi satu kolom evaluasi <em>tardiness</em> pada studi kasus Bab 18.</p>
   <h4>Batas Cakupan</h4>
   <p>Format baku penyajian hasil penjadwalan profesional.</p>
   <h4>Keterkaitan</h4>
@@ -1320,18 +1324,18 @@
 
   <details>
   <summary><h3>A. Gagasan indeks Gupta (1971)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Gagasan indeks Gupta (1971)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $s_j = \frac{e_j}{\min_{k=1..m-1} (p_{j,k} + p_{j,k+1})}$ dengan $e_j = +1$ jika $p_{j,1} \lt p_{j,m}$ dan $-1$ sebaliknya — diterapkan dalam konteks kompleksitas identik dengan palmer: sangat cepat $o(nm + n \log n)$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami variasi indeks kemiringan yang menggantikan bobot linear Palmer.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus $s_j = \frac{e_j}{\min_{k=1..m-1} (p_{j,k} + p_{j,k+1})}$ dengan $e_j = +1$ jika $p_{j,1} \lt p_{j,m}$ dan $-1$ sebaliknya. Rujukan bab: [S6] Gupta (1971) & Dannenbring (1977).</p>
+  <p>Rumus $s_j = \frac{e_j}{\min_{k=1..m-1} (p_{j,k} + p_{j,k+1})}$ dengan $e_j = +1$ jika $p_{j,1} \lt p_{j,m}$ dan $-1$ sebaliknya. Rujukan bab: [S7] Gupta (1971), [S8] Dannenbring (1977).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gupta menekankan pasangan mesin berurutan paling ringan (<em>minimum adjacent pair</em>) untuk memperbaiki kelemahan bobot nol Palmer.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>$s_j = \frac{\text{sgn}(p_{j,m} - p_{j,1})}{\min_{k} (p_{j,k} + p_{j,k+1})}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pekerjaan yang membesar dari $M_1$ ke $M_m$ ($e_j=+1$) dengan pasangan mesin bersebelahan kecil mendapat nilai positif besar sehingga diletakkan di awal. <strong>Latihan:</strong> Sebutkan satu perbedaan utama antara filosofi bobot Palmer dan Gupta.</p>
+  <p><strong>Contoh terhitung:</strong> Untuk <code>J2(2,6,3,7)</code>: karena $p_1=2 \lt p_4=7$, $e_2=+1$; pasangan bersebelahan adalah $(8, 9, 10)$ dengan minimum 8, sehingga skor Gupta $s_2 = +1/8 = +0{,}125$. <strong>Latihan:</strong> Sebutkan satu perbedaan utama antara filosofi bobot Palmer dan Gupta.</p>
   <h4>Batas Cakupan</h4>
   <p>Kompleksitas identik dengan Palmer: sangat cepat $O(nm + n \log n)$.</p>
   <h4>Keterkaitan</h4>
@@ -1342,12 +1346,12 @@
 
   <details>
   <summary><h3>B. Metode Rapid Access Dannenbring (1977)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Metode Rapid Access Dannenbring (1977)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Bobot linear terbalik untuk mesin maya 1 dan bobot linear menaik untuk mesin maya 2, lalu jalankan Johnson — diterapkan dalam konteks opsi cepat sebelum beralih ke cds penuh atau neh.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenal gagasan menggabungkan kekuatan CDS dan Palmer dalam satu instans 2 mesin maya.</p>
   <h4>Poin bahasan</h4>
-  <p>Bobot linear terbalik untuk mesin maya 1 dan bobot linear menaik untuk mesin maya 2, lalu jalankan Johnson. Rujukan bab: [S6] Gupta (1971) & Dannenbring (1977).</p>
+  <p>Bobot linear terbalik untuk mesin maya 1 dan bobot linear menaik untuk mesin maya 2, lalu jalankan Johnson. Rujukan bab: [S7] Gupta (1971), [S8] Dannenbring (1977).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Dannenbring (RA) menghindari keharusan menyelesaikan $m-1$ masalah seperti CDS dengan memadatkan seluruh bobot ke satu pasangan mesin maya saja.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1364,18 +1368,18 @@
 
   <details>
   <summary><h3>C. Uji banding keluarga heuristik</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Uji banding keluarga heuristik</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Urutan waktu lahir dan kecenderungan performa pada PFSP klasik — diterapkan dalam konteks menjaga fokus pada algoritma utama yang relevan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan posisi historis Palmer, Gupta, CDS, Dannenbring, dan NEH.</p>
   <h4>Poin bahasan</h4>
-  <p>Urutan waktu lahir dan kecenderungan performa pada PFSP klasik. Rujukan bab: [S6] Gupta (1971) & Dannenbring (1977).</p>
+  <p>Urutan waktu lahir dan kecenderungan performa pada PFSP klasik. Rujukan bab: [S7] Gupta (1971), [S8] Dannenbring (1977).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pemahaman evolusi membantu pembaca memilih algoritma tepat tanpa terjebak mengimplementasikan metode kuno yang kalah efisien.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>$\text{Johnson (1954)} \to \text{Palmer (1965)} \to \text{CDS (1970)} \to \text{NEH (1983)}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Untuk kebanyakan proyek akademik dan industri masa kini, kombinasi <strong>CDS + NEH + Insertion</strong> sudah cukup mencakup kualitas tertinggi di kelas konstruktif. <strong>Latihan:</strong> Tuliskan dua kalimat alasan mengapa NEH masih menjadi benchmark utama hingga 40 tahun kemudian.</p>
+  <p><strong>Contoh terhitung:</strong> Pada kasus 4 mesin utama, Palmer menurunkan makespan dari 41 ke 40 (hemat 2,4%), CDS mencapai 40 (2,4%), sedangkan NEH langsung mencapai optimum eksak 38 (hemat 7,3% vs FCFS). <strong>Latihan:</strong> Tuliskan dua kalimat alasan mengapa NEH masih menjadi benchmark utama hingga 40 tahun kemudian.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjaga fokus pada algoritma utama yang relevan.</p>
   <h4>Keterkaitan</h4>
@@ -1386,12 +1390,12 @@
 
   <details>
   <summary><h3>D. Menghindari bias dataset kecil</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menghindari bias dataset kecil</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pengaruh variansi distribusi dan rasio $n/m$ — diterapkan dalam konteks prinsip dasar eksperimen komputasi yang dapat direproduksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami mengapa algoritma yang menang di 5 pekerjaan bisa kalah di 50 pekerjaan.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengaruh variansi distribusi dan rasio $n/m$. Rujukan bab: [S6] Gupta (1971) & Dannenbring (1977).</p>
+  <p>Pengaruh variansi distribusi dan rasio $n/m$. Rujukan bab: [S7] Gupta (1971), [S8] Dannenbring (1977).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Keunggulan heuristik sangat dipengaruhi oleh ukuran $n$, jumlah mesin $m$, dan sebaran durasi operasi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1408,12 +1412,12 @@
 
   <details>
   <summary><h3>E. Ringkasan tabel referensi cepat</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Ringkasan tabel referensi cepat</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Peta satu baris per algoritma: ide utama, kecepatan, kualitas — diterapkan dalam konteks menutup pembahasan variasi heuristik konstruktif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyatukan rumus inti Palmer, Gupta, CDS, RA, dan NEH dalam satu panduan ringkas.</p>
   <h4>Poin bahasan</h4>
-  <p>Peta satu baris per algoritma: ide utama, kecepatan, kualitas. Rujukan bab: [S6] Gupta (1971) & Dannenbring (1977).</p>
+  <p>Peta satu baris per algoritma: ide utama, kecepatan, kualitas. Rujukan bab: [S7] Gupta (1971), [S8] Dannenbring (1977).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Panduan ringkas ini memudahkan pengambilan keputusan teknis di lapangan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1436,7 +1440,7 @@
 
   <details>
   <summary><h3>A. Blocking flow shop multimesin</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Blocking flow shop multimesin</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Mesin $i$ baru bebas ketika pekerjaan selesai di mesin $i$ <strong>dan</strong> mesin $i+1$ kosong — diterapkan dalam konteks umum di industri manufaktur berat dan jalur konveyor tanpa meja transit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memperbarui persamaan waktu lepas saat ruang penyangga di antara seluruh $m$ mesin nol.</p>
@@ -1458,7 +1462,7 @@
 
   <details>
   <summary><h3>B. No-wait flow shop multimesin</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>No-wait flow shop multimesin</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Penggeseran start $S_{1,k}$ mundur sebesar selisih maksimum antar-mesin — diterapkan dalam konteks berlaku pada proses sensitif waktu/suhu seperti baja, keramik, atau pengalengan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung waktu mulai di $M_1$ agar pekerjaan meluncur tanpa jeda dari $M_1$ sampai $M_m$.</p>
@@ -1480,7 +1484,7 @@
 
   <details>
   <summary><h3>C. Setup bergantung urutan (SDST)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Setup bergantung urutan (SDST)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Rumus $S_{i,k} = \max(C_{i-1,k}, C_{i,k-1} + s_{i,[k-1],[k]})$ — diterapkan dalam konteks kasus sdst sangat umum di percetakan, cat, kimia, dan farmasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memasukkan matriks waktu ganti cetakan $s_{i,a,b}$ ke dalam rumus waktu selesai.</p>
@@ -1502,7 +1506,7 @@
 
   <details>
   <summary><h3>D. Waktu istirahat dan pergantian shift</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Waktu istirahat dan pergantian shift</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Memetakan waktu produksi kontinu ke jam kalender (mis. 08.00–12.00, 13.00–17.00) — diterapkan dalam konteks mencegah salah janji tanggal pengiriman akibat melupakan jam istirahat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyesuaikan waktu mulai-selesai terhadap kalender kerja pabrik nyata.</p>
@@ -1524,7 +1528,7 @@
 
   <details>
   <summary><h3>E. Daftar periksa adaptasi kendala</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Daftar periksa adaptasi kendala</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Tanya 4 hal: ada buffer? boleh tunggu? ada setup ganti? ada libur shift? — diterapkan dalam konteks menjembatani teori buku teks dengan realitas pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih modifikasi evaluator <code>eval_fm</code> yang sesuai sebelum menjalankan heuristik.</p>
@@ -1535,7 +1539,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\text{Evaluator salah} \implies \text{jadwal optimal palsu}.$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> NEH dengan evaluator SDST otomatis akan menyusun urutan yang meminimalkan gabungan makespan <em>dan</em> waktu ganti cetakan! <strong>Latihan:</strong> Sebutkan modifikasi yang paling penting untuk pabrik pengolahan susu.</p>
+  <p><strong>Contoh terhitung:</strong> Jika <code>J1->J2</code> memicu <em>setup</em> tambahan 3 jam di $M_1$, evaluator SDST langsung menaikkan waktu mulai <code>J2</code> dari $t=5$ ke $t=8$ sehingga urutan berbiaya ganti kecil otomatis dipilih. <strong>Latihan:</strong> Sebutkan modifikasi yang paling penting untuk pabrik pengolahan susu.</p>
   <h4>Batas Cakupan</h4>
   <p>Menjembatani teori buku teks dengan realitas pabrik.</p>
   <h4>Keterkaitan</h4>
@@ -1552,7 +1556,7 @@
 
   <details>
   <summary><h3>A. Pengertian hybrid flow shop (HFS)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Pengertian hybrid flow shop (HFS)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Contoh: 1 mesin potong $\to$ 2 mesin oven paralel $\to$ 1 mesin packing — diterapkan dalam konteks pengantar konseptual; optimasi hfs penuh berada di luar fokus pfsp murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali lini produksi di mana tahap <em>bottleneck</em> memiliki 2 atau lebih mesin paralel.</p>
@@ -1574,7 +1578,7 @@
 
   <details>
   <summary><h3>B. Aturan penugasan mesin paling cepat bebas</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Aturan penugasan mesin paling cepat bebas</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pekerjaan diberikan ke mesin di tahap $i$ yang memiliki waktu selesai terdahulu paling awal — diterapkan dalam konteks standar praktis dalam evaluasi heuristik hfs sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami aturan <em>First Available Machine</em> (FAM) saat menempatkan pekerjaan di tahap paralel.</p>
@@ -1596,7 +1600,7 @@
 
   <details>
   <summary><h3>C. Menyeimbangkan jalur (line balancing)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menyeimbangkan jalur (line balancing)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Bandingkan penurunan makespan terhadap biaya sewa/depresiasi mesin baru — diterapkan dalam konteks menyambungkan pemodelan jadwal dengan analisis investasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengukur apakah penambahan satu mesin paralel benar-benar sebanding dengan biayanya.</p>
@@ -1618,7 +1622,7 @@
 
   <details>
   <summary><h3>D. Menangani <em>bottleneck</em> tunggal tanpa beli mesin</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menangani <em>bottleneck</em> tunggal tanpa beli mesin</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Fokus jam lembur pada mesin dengan $L_i$ terbesar — diterapkan dalam konteks prinsip <em>theory of constraints</em> (goldratt) dalam bentuk kuantitatif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi alternatif operasional seperti lembur selektif hanya pada mesin <em>bottleneck</em>.</p>
@@ -1640,7 +1644,7 @@
 
   <details>
   <summary><h3>E. Transisi dari PFSP ke penjadwalan umum</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Transisi dari PFSP ke penjadwalan umum</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Perbedaan rute: PFSP seragam, <em>Job Shop</em> unik per pekerjaan, <em>Open Shop</em> bebas urutan mesin — diterapkan dalam konteks menjaga kejernihan ruang lingkup keilmuan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami posisi PFSP terhadap <em>Job Shop</em> ($J_m$) dan <em>Open Shop</em> ($O_m$).</p>
@@ -1668,7 +1672,7 @@
 
   <details>
   <summary><h3>A. Pemicu penjadwalan ulang (<em>rescheduling</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Pemicu penjadwalan ulang (<em>rescheduling</em>)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Pemicu: <em>breakdown</em> mesin $\gt 30$ menit, pesanan darurat, atau bahan baku terlambat — diterapkan dalam konteks praktik terbaik manajemen perubahan di lantai produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menetapkan ambang batas jelas kapan jadwal aktif wajib dihitung ulang.</p>
@@ -1690,7 +1694,7 @@
 
   <details>
   <summary><h3>B. Menangani sisa pekerjaan aktif</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menangani sisa pekerjaan aktif</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Perbarui waktu bebas awal tiap mesin $(t_1^0, \dots, t_m^0)$ lalu jalankan ulang NEH/CDS — diterapkan dalam konteks mendukung pelaksanaan <em>rolling horizon</em> berkelanjutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengunci pekerjaan yang sudah berjalan dan hanya mengurutkan ulang pekerjaan yang belum masuk $M_1$.</p>
@@ -1712,7 +1716,7 @@
 
   <details>
   <summary><h3>C. Mengukur kestabilan urutan</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Mengukur kestabilan urutan</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Deviasi perpindahan posisi rata-rata per pekerjaan — diterapkan dalam konteks memperkenalkan konsep <em>schedule stability</em> di samping <em>makespan</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung seberapa banyak posisi pekerjaan berubah antara jadwal lama dan jadwal baru.</p>
@@ -1734,7 +1738,7 @@
 
   <details>
   <summary><h3>D. Menyisipkan satu pesanan darurat (<em>rush order</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menyisipkan satu pesanan darurat (<em>rush order</em>)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Coba seluruh posisi penyisipan $1..|U|+1$ bagi pesanan darurat tersebut — diterapkan dalam konteks salah satu aplikasi paling berguna dari algoritma neh di pekerjaan sehari-hari.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menemukan posisi sisip terbaik untuk pesanan baru menggunakan logika penyisipan NEH.</p>
@@ -1756,7 +1760,7 @@
 
   <details>
   <summary><h3>E. Evaluasi pasca-shift (<em>plan vs actual</em>)</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Evaluasi pasca-shift (<em>plan vs actual</em>)</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Catat selisih aktual minus rencana; perbarui rata-rata durasi operasi — diterapkan dalam konteks menutup siklus perencanaan–eksekusi–evaluasi (pdca).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan waktu selesai rencana terhadap waktu aktual untuk memperbaiki taksiran $p_{j,i}$.</p>
@@ -1767,7 +1771,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>$\text{Bias taksiran} = \frac{1}{n} \sum (p_{j,i}^{\text{aktual}} - p_{j,i}^{\text{rencana}}).$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Bila proses $M_3$ ternyata rata-rata 15% lebih lambat dari catatan lama, perbarui matriks $P$ minggu depan agar tidak memicu penumpukan WIP berulang. <strong>Latihan:</strong> Sebutkan satu alasan manusiawi mengapa waktu aktual di lapangan sering lebih lama dari waktu ideal.</p>
+  <p><strong>Contoh terhitung:</strong> Bila rencana $M_3$ untuk 5 pekerjaan adalah $[6,3,5,4,7]$ (rata-rata 5,0 jam) dan aktualnya $[7,3{,}5,6,4{,}5,7{,}75]$ (rata-rata 5,75 jam), bias taksirannya $+0{,}75$ jam/pekerjaan (+15%). <strong>Latihan:</strong> Sebutkan satu alasan manusiawi mengapa waktu aktual di lapangan sering lebih lama dari waktu ideal.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup siklus perencanaan–eksekusi–evaluasi (PDCA).</p>
   <h4>Keterkaitan</h4>
@@ -1784,16 +1788,16 @@
 
   <details>
   <summary><h3>A. Fungsi evaluator <code>eval_fm</code></h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Fungsi evaluator <code>eval_fm</code></strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Gunakan larik <code>fin = [0]*m</code> untuk melacak waktu bebas tiap mesin — diterapkan dalam konteks hanya memakai python standar tanpa pustaka eksternal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menulis fungsi evaluasi makespan yang mendukung sembarang $n$ dan $m$.</p>
   <h4>Poin bahasan</h4>
-  <p>Gunakan larik <code>fin = [0]*m</code> untuk melacak waktu bebas tiap mesin. Rujukan bab: [S1], [S2], [S6] Taillard (1990).</p>
+  <p>Gunakan larik <code>fin = [0]*m</code> untuk melacak waktu bebas tiap mesin. Rujukan bab: [S1], [S2], [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Larik 1D <code>fin</code> cukup menyimpan waktu selesai terakhir di tiap mesin sehingga memori sangat hemat dan cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{fin}[i] = \max(\text{fin}[i], \text{fin}[i-1]) + p_{j,i}.$</p>
+  <p><code>fin[i] = max(fin[i], fin[i-1]) + p[j][i]</code></p>
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh terhitung:</strong> Untuk $m=4$ dan urutan FCFS, <code>eval_fm(jobs_m4, seq_fcfs)</code> mengembalikan $C_{\max}=41$ jam secara instan. <strong>Latihan:</strong> Tambahkan argumen opsional <code>init_free</code> untuk mendukung penjadwalan ulang di Bab 15.</p>
   <h4>Batas Cakupan</h4>
@@ -1806,16 +1810,16 @@
 
   <details>
   <summary><h3>B. Modul Palmer dan CDS</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Modul Palmer dan CDS</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Panggil kembali fungsi <code>johnson2</code> dari Buku 27 sebagai subrutin CDS — diterapkan dalam konteks cepat, ringkas, dan mudah dipelihara.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengimplementasikan kedua algoritma klasik hanya dalam beberapa baris Python bersih.</p>
   <h4>Poin bahasan</h4>
-  <p>Panggil kembali fungsi <code>johnson2</code> dari Buku 27 sebagai subrutin CDS. Rujukan bab: [S1], [S2], [S6] Taillard (1990).</p>
+  <p>Panggil kembali fungsi <code>johnson2</code> dari Buku 27 sebagai subrutin CDS. Rujukan bab: [S1], [S2], [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Modularisasi memungkinkan kode Buku 27 dipakai ulang langsung oleh Buku 28 tanpa duplikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{for } k \text{ in range}(1, M):\; \text{virt} = (\sum p[:k], \sum p[M-k:]).$</p>
+  <p><code>for k in range(1, M): virt = (sum(p[:k]), sum(p[M-k:]))</code></p>
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh terhitung:</strong> Hasil uji otomatis Python: Palmer = 40 jam, CDS terbaik = 40 jam (tahap $z=1$). <strong>Latihan:</strong> Tambahkan pencatatan waktu eksekusi (<code>time.perf_counter()</code>) pada kedua fungsi.</p>
   <h4>Batas Cakupan</h4>
@@ -1828,16 +1832,16 @@
 
   <details>
   <summary><h3>C. Modul NEH dan Insertion</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Modul NEH dan Insertion</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Urutkan total <code>sum(ps)</code> menurun $\to$ sisip <code>trial = seq[:pos] + [nxt] + seq[pos:]</code> — diterapkan dalam konteks untuk $n \gt 200$, terapkan percepatan matriks kepala–ekor taillard.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menulis loop penyisipan bertahap NEH beserta fungsi perbaikan lokal <em>insertion</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Urutkan total <code>sum(ps)</code> menurun $\to$ sisip <code>trial = seq[:pos] + [nxt] + seq[pos:]</code>. Rujukan bab: [S1], [S2], [S6] Taillard (1990).</p>
+  <p>Urutkan total <code>sum(ps)</code> menurun $\to$ sisip <code>trial = seq[:pos] + [nxt] + seq[pos:]</code>. Rujukan bab: [S1], [S2], [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kode NEH yang bersih mudah ditambah <em>tie-breaker</em> maupun pembatasan waktu lari.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{best} = \min(\text{eval\_fm}(trial) \text{ for } pos \text{ in range}(len(seq)+1)).$</p>
+  <p><code>best = min(eval_fm(trial) for pos in range(len(seq)+1))</code></p>
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh terhitung:</strong> Fungsi <code>neh</code> pada kasus utama menghasilkan <code>J2-J5-J4-J3-J1</code> dengan makespan 38 jam dalam kurang dari 1 ms. <strong>Latihan:</strong> Ubah fungsi agar mengembalikan urutan semua <em>tie</em> yang sama-sama optimal.</p>
   <h4>Batas Cakupan</h4>
@@ -1850,12 +1854,12 @@
 
   <details>
   <summary><h3>D. Validasi otomatis terhadap batas bawah</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Validasi otomatis terhadap batas bawah</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Cek <code>assert cmax >= lb_global</code> dan <code>assert len(seq) == len(jobs)</code> — diterapkan dalam konteks standar disiplin penjaminan mutu skrip analitik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memasang <code>assert</code> pengaman agar tidak ada hasil kode melanggar fisika atau $LB$.</p>
   <h4>Poin bahasan</h4>
-  <p>Cek <code>assert cmax >= lb_global</code> dan <code>assert len(seq) == len(jobs)</code>. Rujukan bab: [S1], [S2], [S6] Taillard (1990).</p>
+  <p>Cek <code>assert cmax >= lb_global</code> dan <code>assert len(seq) == len(jobs)</code>. Rujukan bab: [S1], [S2], [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengujian invariants otomatis menangkap <em>bug</em> indeks seketika sebelum angka masuk ke laporan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1872,12 +1876,12 @@
 
   <details>
   <summary><h3>E. Ekspor tabel ke CSV/Sheets</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Ekspor tabel ke CSV/Sheets</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Kolom ekspor: Urutan, Job, S1, C1, ..., Sm, Cm — diterapkan dalam konteks menuntaskan rantai kerja dari matematika hingga operasional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyimpan jadwal akhir lengkap dengan jam mulai dan selesai ke format lembar kerja.</p>
   <h4>Poin bahasan</h4>
-  <p>Kolom ekspor: Urutan, Job, S1, C1, ..., Sm, Cm. Rujukan bab: [S1], [S2], [S6] Taillard (1990).</p>
+  <p>Kolom ekspor: Urutan, Job, S1, C1, ..., Sm, Cm. Rujukan bab: [S1], [S2], [S9] Taillard (1990).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Ekspor otomatis menghubungkan perhitungan optimasi Python dengan papan kerja operator di Google Sheets atau Excel.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1900,7 +1904,7 @@
 
   <details>
   <summary><h3>A. Ringkasan eksekutif penghematan</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Ringkasan eksekutif penghematan</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Satu paragraf pembuka + satu tabel 4 kolom tanpa jargon kompleks — diterapkan dalam konteks berfokus pada dampak nyata tanpa memamerkan kerumitan matematika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menonjolkan penghematan jam, persen, dan pengurangan waktu menganggur dibanding metode lama.</p>
@@ -1922,7 +1926,7 @@
 
   <details>
   <summary><h3>B. Menyajikan kartu kerja operator</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menyajikan kartu kerja operator</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Urutan pekerjaan + jam target mulai/selesai per mesin — diterapkan dalam konteks meminimalkan salah paham saat pergantian shift.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuat lembar jadwal berurutan per stasiun $M_1..M_m$ yang siap ditempel di lantai produksi.</p>
@@ -1944,7 +1948,7 @@
 
   <details>
   <summary><h3>C. Menyampaikan risiko dan asumsi</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menyampaikan risiko dan asumsi</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Ketersediaan bahan di awal, kestabilan durasi, dan ketiadaan kerusakan besar — diterapkan dalam konteks bagian wajib pada laporan profesional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mencatat tiga asumsi utama yang wajib dijaga selama eksekusi jadwal.</p>
@@ -1966,7 +1970,7 @@
 
   <details>
   <summary><h3>D. Menjelaskan batas bawah $LB$ ke manajemen</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Menjelaskan batas bawah $LB$ ke manajemen</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Perbandingan jelas antara optimum teoretis ($LB$) dan target yang diminta — diterapkan dalam konteks menghindari revisi jadwal sia-sia yang tidak mungkin berhasil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memakai $LB$ sebagai argumen objektif ketika target selesai melampaui kapasitas fisik.</p>
@@ -1988,7 +1992,7 @@
 
   <details>
   <summary><h3>E. Ringkasan tuntas Cabang 04</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Ringkasan tuntas Cabang 04</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Buku 26 (PD umum) $\to$ Buku 27 ($F2$ eksak Johnson) $\to$ Buku 28 ($F_m$ heuristik) — diterapkan dalam konteks mengakhiri rangkaian metodologi sebelum studi kasus akhir bab 18.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menutup seluruh perjalanan belajar dari pemrograman dinamis hingga penjadwalan multimesin.</p>
@@ -2016,7 +2020,7 @@
 
   <details>
   <summary><h3>A. Data mentah dan batas bawah</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Data mentah dan batas bawah</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Data terverifikasi Python; total beban per mesin dan per pekerjaan — diterapkan dalam konteks semua nilai angka pada bab ini disinkronkan langsung dari skrip python.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memaparkan matriks waktu proses 4 mesin × 5 pekerjaan serta perhitungan beban dan $LB$.</p>
@@ -2038,7 +2042,7 @@
 
   <details>
   <summary><h3>B. Hasil Palmer dan CDS</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Hasil Palmer dan CDS</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Palmer 1 urutan; CDS 3 kandidat ($z=1,2,3$) dengan evaluasi mesin asli — diterapkan dalam konteks menjaga keterlacakan setiap kandidat cds.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merangkum skor kemiringan Palmer serta ketiga tahap mesin maya CDS.</p>
@@ -2060,7 +2064,7 @@
 
   <details>
   <summary><h3>C. Hasil NEH dan validasi eksak</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Hasil NEH dan validasi eksak</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Total evaluasi NEH hanya 14 jadwal parsial dibanding 120 permutasi penuh — diterapkan dalam konteks memperlihatkan keandalan neh hanya dengan sebagian kecil waktu hitung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjalankan penyisipan bertahap NEH lalu membandingkannya dengan optimum eksak dari 120 permutasi.</p>
@@ -2082,7 +2086,7 @@
 
   <details>
   <summary><h3>D. Tabel rekap perbandingan akhir</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Tabel rekap perbandingan akhir</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Metrik: urutan, $C_{\max}$, selisih ke optimum, <em>gap</em> ke $LB$ — diterapkan dalam konteks disajikan dalam format laporan siap pakai.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menampilkan seluruh hasil FCFS, Palmer, CDS, NEH, Eksak, dan $LB$ dalam satu perbandingan rapi.</p>
@@ -2104,7 +2108,7 @@
 
   <details>
   <summary><h3>E. Jadwal rilis lantai produksi</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Jadwal rilis lantai produksi</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Daftar terverifikasi dari <code>tl_neh</code> — diterapkan dalam konteks seluruh waktu mulai-selesai terverifikasi otomatis python.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerjemahkan urutan NEH menjadi tabel waktu mulai–selesai lengkap untuk ke-4 mesin.</p>
@@ -2126,7 +2130,7 @@
 
   <details>
   <summary><h3>F. Daftar periksa akhir dan penutup</h3></summary>
-  <p><strong>Catatan:</strong> Panduan audit subbab <strong>Daftar periksa akhir dan penutup</strong> — verifikasi urutan mesin, beban kerja, dan batas bawah sebelum eksekusi.</p>
+  <p><strong>Catatan:</strong> Fokus inti: Cek 4 hal: asumsi, akurasi kode, evaluasi $LB$, dan rencana <em>rescheduling</em> — diterapkan dalam konteks penutup seluruh seri cabang 04 matematika terapan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menutup Buku 28 sekaligus meresmikan selesainya seluruh Cabang 04.</p>
@@ -2135,7 +2139,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan selesainya Buku 28, seluruh cakupan Cabang 04 (<em>Jaringan, Proyek, dan Pemrograman Dinamis</em>) dari Buku 23 hingga 28 telah tuntas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$\text{Buku 26 + Buku 27 + Buku 28} \implies \text{Cabang 04 Tuntas 100\%}.$</p>
+  <p>$\text{Buku 23–25 (Jaringan &amp; Proyek) + Buku 26–28 (PD &amp; Penjadwalan)} \implies \text{Cabang 04 Tuntas 100\%}.$</p>
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh terhitung:</strong> Ringkasan terverifikasi Python Buku 28: FCFS=41, Palmer=40, CDS=40, NEH=38, Eksak=38, dan $LB=38$. <strong>Latihan:</strong> Simpan skrip <code>eval_fm</code>, <code>palmer</code>, <code>cds</code>, dan <code>neh</code> sebagai pustaka kerja Anda untuk kasus penjadwalan berikutnya.</p>
   <h4>Batas Cakupan</h4>
