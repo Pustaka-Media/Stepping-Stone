@@ -769,7 +769,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambil komposisi (60, 40) dan (30, 40), hitung persentase manualnya terlebih dulu, lalu cocokkan dengan nilai pertidaksamaan linearnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: syarat <em>0,4x<sub>1</sub> &minus; 0,6x<sub>2</sub> &ge; 0</em> memberi 0 (lulus) pada (60, 40) dan &minus;12 (gagal) pada (30, 40), persis sama dengan syarat &ge; 60%. Latihan: audit kendala <em>&minus;0,1x<sub>1</sub> + 0,2x<sub>2</sub> &ge; 0</em> di titik (50, 50) dan (80, 20).</p>
+  <p>Contoh: batas bahan pengikat maksimal 35% <em>x<sub>2</sub> &le; 0,35(x<sub>1</sub> + x<sub>2</sub>)</em> menghasilkan <em>&minus;0,35x<sub>1</sub> + 0,65x<sub>2</sub> &le; 0</em>; di (70, 30) memberi &minus;5 (lulus, 30%) dan di (50, 50) memberi +15 (gagal, 50%). Latihan: audit kendala <em>&minus;0,1x<sub>1</sub> + 0,2x<sub>2</sub> &ge; 0</em> di titik (50, 50) dan (80, 20).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis sensitivitas harga bahan.</p>
   <h4>Keterkaitan</h4>
@@ -1312,7 +1312,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji titik (0, 0) terlebih dahulu untuk model maksimisasi murni <em>&le;</em>; bila ada kendala <em>&ge;</em> atau <em>=</em>, pilih titik positif realistis dari cerita.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pabrik roti (30, 30), tepung = 39 &le; 40 kg (sisa 1 kg) dan oven = 150 &le; 150 menit (penuh), sehingga model terbukti layak. Latihan: uji titik (40, 20) pada model bengkel Bab 8.</p>
+  <p>Contoh: pada model katering <em>x<sub>1</sub> + x<sub>2</sub> &le; 100</em> dan <em>2x<sub>1</sub> + x<sub>2</sub> &le; 140</em>, titik uji (40, 50) memberi total 90 &le; 100 (sisa 10) dan waktu 130 &le; 140 (sisa 10), sehingga model terbukti layak. Latihan: uji titik (40, 20) pada model bengkel Bab 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembuktian ketidaklayakan umum tanpa titik uji dilakukan melalui metode grafis (Buku 16) atau Fase I Simpleks (Buku 17).</p>
   <h4>Keterkaitan</h4>
@@ -2003,7 +2003,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung rasio margin per unit sumber daya yang mengikat untuk masing-masing produk, lalu taksir berapa unit ekstra bisa dihasilkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada oven pabrik roti, roti memberi 8.000/2 = Rp4.000/menit dan kue 12.000/3 = Rp4.000/menit; menambah 30 menit oven dapat menaikkan laba sekitar Rp120.000 (hingga batas tepung tercapai). Latihan: hitung rasio efisiensi jam bubut dan frais pada bengkel Bab 8.</p>
+  <p>Contoh: pada oven pabrik roti, roti memberi 8.000/2 = Rp4.000/menit dan kue 12.000/3 = Rp4.000/menit; taksiran lokal kasar dari rasio Rp4.000/menit untuk tambahan 30 menit oven memang Rp120.000 bila tepung diabaikan, tetapi karena kendala tepung <em>0,5x<sub>1</sub> + 0,8x<sub>2</sub> &le; 40</em> segera aktif, kenaikan laba maksimum nyata hanya Rp40.000 (dari Rp600.000 menjadi Rp640.000 di titik (80, 0)). Latihan: hitung rasio efisiensi jam bubut dan frais pada bengkel Bab 8.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan perhitungan <em>allowable increase</em> sensitivitas simpleks.</p>
   <h4>Keterkaitan</h4>
@@ -2206,7 +2206,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan format satu halaman penuh: kiri untuk model aljabar, kanan untuk tabel matriks, satuan, dan hasil titik uji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik (40, 20) lolos K1 dan K2 pada model bengkel, sedangkan (50, 20) melanggar K1 (120 &gt; 100). Latihan: lengkapi paket satu halaman untuk model percetakan brosur dan poster.</p>
+  <p>Contoh: pada model percetakan <em>x<sub>1</sub> + 2x<sub>2</sub> &le; 120</em> (kertas) dan <em>3x<sub>1</sub> + x<sub>2</sub> &le; 150</em> (cetak), titik (30, 40) lolos kedua kendala (110 &le; 120; 130 &le; 150), sedangkan (50, 40) melanggar kertas (130 &gt; 120). Latihan: lengkapi paket satu halaman untuk model percetakan brosur dan poster.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum meminta pencarian titik pojok optimum.</p>
   <h4>Keterkaitan</h4>
@@ -2370,6 +2370,6 @@
 <ol>
 <li>Hillier, F. S., &amp; Lieberman, G. J. (2001). <em>Introduction to Operations Research</em> (ed. ke-7). McGraw-Hill. <a href="https://abdulkadir.blog.uma.ac.id/wp-content/uploads/sites/621/2020/01/Introduction-to-Operations-Research-Hillier-Lieberman.pdf">PDF</a></li>
 <li>Taha, H. A. (2007). <em>Operations Research: An Introduction</em> (ed. ke-8). Pearson Prentice Hall. <a href="https://lalt.fecfau.unicamp.br/projects/wp-content/uploads/2020/livros/Pesquisa%20Operacional/Hamdy_A_Taha_2007_EN_Operations_Research_An_Introduction_8th_Ed.pdf">PDF</a></li>
-<li>Winston, W. L. (2004). <em>Operations Research: Applications and Algorithms</em> (ed. ke-4). Brooks/Cole. <a href="https://user.engineering.uiowa.edu/~dbricker/OR_Sample_HW/HW_F98.PDF">PDF</a></li>
-<li>Vanderbei, R. J. (2001). <em>Linear Programming: Foundations and Extensions</em> (ed. ke-2). Kluwer Academic Publishers. <a href="https://faculty.kfupm.edu.sa/coe/tarek/coe549/LectureSlides/Linear%20Programming.pdf">PDF</a></li>
+<li>Winston, W. L. (2004). <em>Operations Research: Applications and Algorithms</em> (ed. ke-4). Brooks/Cole (Cengage Learning).</li>
+<li>Vanderbei, R. J. (2001). <em>Linear Programming: Foundations and Extensions</em> (ed. ke-2). Kluwer Academic Publishers.</li>
 </ol>
