@@ -320,7 +320,7 @@
   <p>B_t / L = (1 - v^{n-t}) / (1 - v^n); bandingkan nilai pada t = n/2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pinjaman 20 tahun: bila i=5%, saldo di tahun ke-10 masih 62,0%; bila i=10%, saldo di tahun ke-10 masih 72,2%; bila i=15%, saldo di tahun ke-10 masih 79,5%. Latihan: hitung rasio B_2/L pada contoh 5 tahun 8%.</p>
+  <p>Pada pinjaman 20 tahun: bila i=5%, saldo di tahun ke-10 masih 62,0%; bila i=10%, saldo di tahun ke-10 masih 72,2%; bila i=15%, saldo di tahun ke-10 masih 80,2%. Latihan: hitung rasio B_2/L pada contoh 5 tahun 8%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis bentuk kurva diskret; tidak membahas model diferensial kontinu penuh.</p>
@@ -1013,7 +1013,7 @@
   <p>n' = -ln(1 - i_baru * B_k / R) / ln(1 + i_baru).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari contoh Bab 6A, B_2 = Rp64.545.057,45 dan R_12 = Rp25.045.645,46. Jika bunga naik ke 10% tetapi R tetap dipertahankan, cek syarat: i_baru * B_2 = Rp6.454.505,75 < R_12. Hasil n' = 3,149 tahun (bertambah sekitar 0,15 tahun). Latihan: uji apa yang terjadi bila bunga melompat ke 40%.</p>
+  <p>Dari contoh Bab 6A, B_2 = Rp64.545.057,45 dan R_12 = Rp25.045.645,46. Jika bunga naik ke 10% tetapi R tetap dipertahankan, cek syarat: i_baru * B_2 = Rp6.454.505,75 < R_12. Hasil n' = 3,127 tahun (bertambah sekitar 0,13 tahun). Latihan: uji apa yang terjadi bila bunga melompat ke 40%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembulatan tenor ke pembayaran drop/balloon mengikuti Buku 06 Bab 7.</p>
@@ -1377,7 +1377,7 @@
   <p>Recast: R_baru = (B_k - E)/a_{n-k}|i. Pangkas tenor: n' = -ln(1 - i(B_k-E)/R)/ln(1+i).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada L=Rp100.000.000,00, 8%, 5 thn: B_2 = Rp64.545.057,45. Setor ekstra E=Rp20.000.000,00 sehingga B_2'=Rp44.545.057,45. Opsi recast: R_baru = Rp17.284.975,18/thn (hemat bunga total Rp3.282.010,84). Opsi pangkas tenor: n' = 2,17 thn. Latihan: hitung total bunga opsi pangkas tenor.</p>
+  <p>Pada L=Rp100.000.000,00, 8%, 5 thn: B_2 = Rp64.545.057,45. Setor ekstra E=Rp20.000.000,00 sehingga B_2'=Rp44.545.057,45. Opsi recast: R_baru = Rp17.284.975,18/thn (hemat bunga total Rp3.282.010,84). Opsi pangkas tenor: n' = 1,994 thn. Latihan: hitung total bunga opsi pangkas tenor.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan bank mengizinkan recast tanpa biaya administrasi.</p>
