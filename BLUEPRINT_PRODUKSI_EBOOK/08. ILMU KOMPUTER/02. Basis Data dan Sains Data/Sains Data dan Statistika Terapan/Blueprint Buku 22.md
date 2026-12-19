@@ -2,7 +2,7 @@
 
 <p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Sains Data dan Statistika Terapan</code> &rsaquo; <code>Blueprint Buku 22.md</code>.</p>
 <p><strong>Batas Cakupan:</strong> EDA (pandas: DataFrame, groupby, merge; NumPy: array, broadcasting; Matplotlib/seaborn); aplikasi (data cleaning, analisis, visualisasi); aplikasi di industri (data analyst). TIDAK membahas statistik inferensial (dibahas di Buku 19)</p>
-<p><strong>Target Pembaca &amp; Prasyarat:</strong> Analis data pemula hingga menengah, mahasiswa sains data, business analyst, dan praktisi Python yang telah memahami sintaks dasar pemrograman Python serta statistika deskriptif elementer.</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Analis data pemula hingga menengah, mahasiswa sains data, business analyst, dan praktisi Python yang telah memahami sintaks dasar pemrograman Python serta statistika deskriptif elementer. Contoh API mengacu pada pandas 2.2+, NumPy 1.26+/2.x, Matplotlib 3.8+, dan seaborn 0.13+.</p>
 
 <h2>Daftar Bab Buku 22</h2>
 
@@ -14,10 +14,10 @@
   <details>
   <summary><h3>A. Mengapa eksplorasi data mendahului pemodelan</h3></summary>
 
-  <p><strong>Brief:</strong> Mengapa eksplorasi data mendahului pemodelan — Membedakan tujuan EDA untuk menemukan pola, anomali, dan cacat skema dari tahap uji hipotesis atau pelatihan model.</p>
+  <p><strong>Brief:</strong> Subbab 1A membahas mengapa eksplorasi data mendahului pemodelan dengan cakupan inti siklus eda tukey.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 1A: Membedakan tujuan EDA untuk menemukan pola, anomali, dan cacat skema dari tahap uji hipotesis atau pelatihan model.</p>
+  <p>Setelah menyelesaikan 1A, pembaca mampu membedakan tujuan EDA untuk menemukan pola, anomali, dan cacat skema dari tahap uji hipotesis atau pelatihan model.</p>
 
   <h4>Poin bahasan</h4>
   <p>Siklus EDA Tukey, inspeksi struktur awal, deteksi nilai ekstrem, perumusan pertanyaan bisnis, dan validasi asumsi data mentah.</p>
@@ -40,16 +40,16 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung melatih model prediksi tanpa memeriksa duplikasi, satuan mata uang, atau transaksi retur.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Ekosistem pustaka: NumPy, pandas, Matplotlib, dan seaborn</h3></summary>
 
-  <p><strong>Brief:</strong> Ekosistem pustaka: NumPy, pandas, Matplotlib, dan seaborn — Memetakan tanggung jawab teknis masing-masing pustaka dan bagaimana objek datanya saling terhubung.</p>
+  <p><strong>Brief:</strong> Subbab 1B membahas ekosistem pustaka: numpy, pandas, matplotlib, dan seaborn dengan cakupan inti ndarray homogen di numpy.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 1B: Memetakan tanggung jawab teknis masing-masing pustaka dan bagaimana objek datanya saling terhubung.</p>
+  <p>Setelah menyelesaikan 1B, pembaca mampu memetakan tanggung jawab teknis masing-masing pustaka dan bagaimana objek datanya saling terhubung.</p>
 
   <h4>Poin bahasan</h4>
   <p>ndarray homogen di NumPy, Series dan DataFrame berlabel di pandas, Figure-Axes di Matplotlib, serta antarmuka statistik tingkat tinggi di seaborn.</p>
@@ -72,16 +72,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai perulangan Python murni untuk agregasi numerik besar padahal tersedia operasi vektorisasi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Lingkungan kerja notebook, skrip, dan keterulangan hasil</h3></summary>
 
-  <p><strong>Brief:</strong> Lingkungan kerja notebook, skrip, dan keterulangan hasil — Menata lingkungan virtual, penguncian versi pustaka, dan pemisahan sel eksplorasi dari skrip produksi.</p>
+  <p><strong>Brief:</strong> Subbab 1C membahas lingkungan kerja notebook, skrip, dan keterulangan hasil dengan cakupan inti manajemen environment conda/venv.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 1C: Menata lingkungan virtual, penguncian versi pustaka, dan pemisahan sel eksplorasi dari skrip produksi.</p>
+  <p>Setelah menyelesaikan 1C, pembaca mampu menata lingkungan virtual, penguncian versi pustaka, dan pemisahan sel eksplorasi dari skrip produksi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Manajemen environment conda/venv, struktur folder proyek (data/raw, data/clean, notebooks), seed acak, dan pencatatan versi paket.</p>
@@ -104,16 +104,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengedit berkas CSV mentah secara manual di aplikasi spreadsheet sehingga perubahan tidak terlacak.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Anatomi pertanyaan analitik yang tajam</h3></summary>
 
-  <p><strong>Brief:</strong> Anatomi pertanyaan analitik yang tajam — Mengubah keluhan bisnis yang kabur menjadi pertanyaan terukur yang dapat dijawab dengan tabel dan grafik.</p>
+  <p><strong>Brief:</strong> Subbab 1D membahas anatomi pertanyaan analitik yang tajam dengan cakupan inti operasionalisasi metrik.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 1D: Mengubah keluhan bisnis yang kabur menjadi pertanyaan terukur yang dapat dijawab dengan tabel dan grafik.</p>
+  <p>Setelah menyelesaikan 1D, pembaca mampu mengubah keluhan bisnis yang kabur menjadi pertanyaan terukur yang dapat dijawab dengan tabel dan grafik.</p>
 
   <h4>Poin bahasan</h4>
   <p>Operasionalisasi metrik, pembagian segmen, penentuan jendela waktu, pembanding baseline, dan pembedaan fakta dari hipotesis.</p>
@@ -136,16 +136,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menumpuk puluhan grafik otomatis tanpa mengaitkannya dengan satu keputusan bisnis yang jelas.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>E. Prinsip data rapi (tidy data) untuk analisis cepat</h3></summary>
 
-  <p><strong>Brief:</strong> Prinsip data rapi (tidy data) untuk analisis cepat — Menilai apakah bentuk tabel memenuhi aturan satu variabel per kolom, satu observasi per baris, dan satu nilai per sel.</p>
+  <p><strong>Brief:</strong> Subbab 1E membahas prinsip data rapi (tidy data) untuk analisis cepat dengan cakupan inti format panjang (long) vs lebar (wide).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 1E: Menilai apakah bentuk tabel memenuhi aturan satu variabel per kolom, satu observasi per baris, dan satu nilai per sel.</p>
+  <p>Setelah menyelesaikan 1E, pembaca mampu menilai apakah bentuk tabel memenuhi aturan satu variabel per kolom, satu observasi per baris, dan satu nilai per sel.</p>
 
   <h4>Poin bahasan</h4>
   <p>Format panjang (long) vs lebar (wide), header yang memuat nilai kategori, kolom gabungan yang perlu dipecah, dan kesiapan tabel untuk seaborn.</p>
@@ -168,7 +168,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menjaga tabel laporan lebar berisi subtotal di tengah baris sehingga merusak perhitungan rata-rata otomatis.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
 </details>
@@ -181,10 +181,10 @@
   <details>
   <summary><h3>A. Struktur ndarray: dimensi, shape, size, dan strides</h3></summary>
 
-  <p><strong>Brief:</strong> Struktur ndarray: dimensi, shape, size, dan strides — Membaca metadata fisik sebuah array multidimensi untuk memahami bagaimana indeks dipetakan ke blok memori.</p>
+  <p><strong>Brief:</strong> Subbab 2A membahas struktur ndarray: dimensi, shape, size, dan strides dengan cakupan inti perbedaan ndim.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 2A: Membaca metadata fisik sebuah array multidimensi untuk memahami bagaimana indeks dipetakan ke blok memori.</p>
+  <p>Setelah menyelesaikan 2A, pembaca mampu membaca metadata fisik sebuah array multidimensi untuk memahami bagaimana indeks dipetakan ke blok memori.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan ndim, shape, size, itemsize, nbytes, serta konsep strides dalam tata letak baris-utama (C-order) dan kolom-utama (F-order).</p>
@@ -207,16 +207,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan transpose selalu menyalin data dan tidak sadar perubahan pada view ikut mengubah array asal.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Pembuatan array terstruktur dan pemilihan dtype</h3></summary>
 
-  <p><strong>Brief:</strong> Pembuatan array terstruktur dan pemilihan dtype — Memilih fungsi konstruksi yang tepat serta tipe numerik yang efisien tanpa kehilangan presisi.</p>
+  <p><strong>Brief:</strong> Subbab 2B membahas pembuatan array terstruktur dan pemilihan dtype dengan cakupan inti np.array.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 2B: Memilih fungsi konstruksi yang tepat serta tipe numerik yang efisien tanpa kehilangan presisi.</p>
+  <p>Setelah menyelesaikan 2B, pembaca mampu memilih fungsi konstruksi yang tepat serta tipe numerik yang efisien tanpa kehilangan presisi.</p>
 
   <h4>Poin bahasan</h4>
   <p>np.array, np.zeros, np.ones, np.arange, np.linspace, np.full, keluarga int8–int64, uint, float32 vs float64, dan bool.</p>
@@ -239,16 +239,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai np.arange dengan langkah pecahan (mis. 0.1) lalu terkejut karena titik akhir ikut masuk atau meleset akibat pembulatan biner.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Overflow bilangan bulat, presisi titik mengambang, dan nilai khusus</h3></summary>
 
-  <p><strong>Brief:</strong> Overflow bilangan bulat, presisi titik mengambang, dan nilai khusus — Mendeteksi kesalahan diam-diam akibat overflow integer, galat pembulatan float, serta kemunculan NaN dan inf.</p>
+  <p><strong>Brief:</strong> Subbab 2C membahas overflow bilangan bulat, presisi titik mengambang, dan nilai khusus dengan cakupan inti wrap-around overflow integer.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 2C: Mendeteksi kesalahan diam-diam akibat overflow integer, galat pembulatan float, serta kemunculan NaN dan inf.</p>
+  <p>Setelah menyelesaikan 2C, pembaca mampu mendeteksi kesalahan diam-diam akibat overflow integer, galat pembulatan float, serta kemunculan NaN dan inf.</p>
 
   <h4>Poin bahasan</h4>
   <p>Wrap-around overflow integer, representasi IEEE-754, np.isclose, np.allclose, np.nan, np.inf, dan perbedaan NaN != NaN.</p>
@@ -260,7 +260,7 @@
   <p>Periksa kesehatan numerik matriks sebelum agregasi menggunakan np.isfinite(arr).all(), np.isnan(arr).sum(), dan hindari perbandingan kesetaraan langsung == pada float.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada uint8, operasi np.uint8(250) + np.uint8(10) menghasilkan 4 akibat wrap-around modulo 256. Di sisi lain, 0.1 + 0.2 menghasilkan 0.30000000000000004 pada float64. Latihan: Tulis aturan pengecekan toleransi untuk memverifikasi total bobot portofolio sama dengan 1,0.</p>
+  <p>Contoh: Pada uint8, operasi array np.array([250], dtype=np.uint8) + np.array([10], dtype=np.uint8) menghasilkan array([4], dtype=uint8) akibat wrap-around modulo 256 (pada NumPy 2.x, operasi skalar langsung juga dapat memicu RuntimeWarning overflow). Di sisi lain, 0.1 + 0.2 menghasilkan 0.30000000000000004 pada float64. Latihan: Tulis aturan pengecekan toleransi untuk memverifikasi total bobot portofolio sama dengan 1,0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan detail bit-level mantissa dan eksponen IEEE-754.</p>
@@ -271,16 +271,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai operator == np.nan yang selalu mengembalikan False sehingga nilai hilang gagal terhitung.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Konversi tipe (casting) dan dampak penyalinan memori</h3></summary>
 
-  <p><strong>Brief:</strong> Konversi tipe (casting) dan dampak penyalinan memori — Melakukan konversi tipe data secara aman sambil memahami kapan astype() membuat salinan baru.</p>
+  <p><strong>Brief:</strong> Subbab 2D membahas konversi tipe (casting) dan dampak penyalinan memori dengan cakupan inti astype().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 2D: Melakukan konversi tipe data secara aman sambil memahami kapan astype() membuat salinan baru.</p>
+  <p>Setelah menyelesaikan 2D, pembaca mampu melakukan konversi tipe data secara aman sambil memahami kapan astype() membuat salinan baru.</p>
 
   <h4>Poin bahasan</h4>
   <p>astype(), promosi tipe otomatis (upcasting), truncating saat float ke int, dan aturan unsafe vs safe casting.</p>
@@ -303,16 +303,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengubah kolom float yang memuat NaN langsung ke int sehingga memunculkan galat nilai tak valid.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Pembangkit bilangan acak modern (Generator API)</h3></summary>
 
-  <p><strong>Brief:</strong> Pembangkit bilangan acak modern (Generator API) — Membangkitkan data sintetis, sampel acak, dan simulasi sederhana menggunakan np.random.default_rng().</p>
+  <p><strong>Brief:</strong> Subbab 2E membahas pembangkit bilangan acak modern (generator api) dengan cakupan inti generator vs fungsi warisan np.random.seed.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 2E: Membangkitkan data sintetis, sampel acak, dan simulasi sederhana menggunakan np.random.default_rng().</p>
+  <p>Setelah menyelesaikan 2E, pembaca mampu membangkitkan data sintetis, sampel acak, dan simulasi sederhana menggunakan np.random.default_rng().</p>
 
   <h4>Poin bahasan</h4>
   <p>Generator vs fungsi warisan np.random.seed, distribusi uniform, normal, choice (replace=True/False), dan permutation.</p>
@@ -335,7 +335,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan fungsi warisan np.random.seed global di dalam modul yang dipanggil bersamaan sehingga hasil sulit direproduksi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
 </details>
@@ -348,10 +348,10 @@
   <details>
   <summary><h3>A. Pengindeksan dasar dan slicing pada array 1D dan 2D</h3></summary>
 
-  <p><strong>Brief:</strong> Pengindeksan dasar dan slicing pada array 1D dan 2D — Mengambil elemen tunggal, baris, kolom, dan blok submatriks dengan sintaks start:stop:step.</p>
+  <p><strong>Brief:</strong> Subbab 3A membahas pengindeksan dasar dan slicing pada array 1d dan 2d dengan cakupan inti indeks berbasis nol.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 3A: Mengambil elemen tunggal, baris, kolom, dan blok submatriks dengan sintaks start:stop:step.</p>
+  <p>Setelah menyelesaikan 3A, pembaca mampu mengambil elemen tunggal, baris, kolom, dan blok submatriks dengan sintaks start:stop:step.</p>
 
   <h4>Poin bahasan</h4>
   <p>Indeks berbasis nol, indeks negatif dari belakang, aturan interval setengah terbuka [start, stop), dan pemilihan sumbu [baris, kolom].</p>
@@ -374,16 +374,16 @@
   <h4>Kesalahan umum</h4>
   <p>Lupa bahwa batas stop tidak disertakan sehingga irisan 0:3 hanya mengembalikan 3 elemen, bukan 4.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Perbedaan view vs copy dan risiko mutasi tersembunyi</h3></summary>
 
-  <p><strong>Brief:</strong> Perbedaan view vs copy dan risiko mutasi tersembunyi — Mengidentifikasi apakah suatu operasi pengindeksan berbagi memori dengan array asal atau membuat salinan independen.</p>
+  <p><strong>Brief:</strong> Subbab 3B membahas perbedaan view vs copy dan risiko mutasi tersembunyi dengan cakupan inti slicing dasar menghasilkan view.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 3B: Mengidentifikasi apakah suatu operasi pengindeksan berbagi memori dengan array asal atau membuat salinan independen.</p>
+  <p>Setelah menyelesaikan 3B, pembaca mampu mengidentifikasi apakah suatu operasi pengindeksan berbagi memori dengan array asal atau membuat salinan independen.</p>
 
   <h4>Poin bahasan</h4>
   <p>Slicing dasar menghasilkan view, boolean dan fancy indexing menghasilkan copy, atribut .base, dan np.shares_memory().</p>
@@ -406,16 +406,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengubah irisan sementara untuk pengujian nilai ekstrem dan tanpa sadar mengotori dataset utama.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Boolean masking dan kombinasi kondisi majemuk</h3></summary>
 
-  <p><strong>Brief:</strong> Boolean masking dan kombinasi kondisi majemuk — Menyaring array dengan ekspresi logika bervektor menggunakan operator bitwise &amp; | ~.</p>
+  <p><strong>Brief:</strong> Subbab 3C membahas boolean masking dan kombinasi kondisi majemuk dengan cakupan inti mask boolean berdimensi sama.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 3C: Menyaring array dengan ekspresi logika bervektor menggunakan operator bitwise &amp; | ~.</p>
+  <p>Setelah menyelesaikan 3C, pembaca mampu menyaring array dengan ekspresi logika bervektor menggunakan operator bitwise &amp; | ~.</p>
 
   <h4>Poin bahasan</h4>
   <p>Mask boolean berdimensi sama, prioritas operator Python vs bitwise, dan larangan memakai kata kunci and/or/not pada array.</p>
@@ -438,16 +438,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menulis kondisi tanpa tanda kurung sehingga Python mengevaluasi bitwise sebelum operator perbandingan.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Fancy indexing dengan daftar indeks integer</h3></summary>
 
-  <p><strong>Brief:</strong> Fancy indexing dengan daftar indeks integer — Mengambil dan mengurutkan ulang elemen tidak berurutan menggunakan array posisi integer.</p>
+  <p><strong>Brief:</strong> Subbab 3D membahas fancy indexing dengan daftar indeks integer dengan cakupan inti indeks daftar 1d.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 3D: Mengambil dan mengurutkan ulang elemen tidak berurutan menggunakan array posisi integer.</p>
+  <p>Setelah menyelesaikan 3D, pembaca mampu mengambil dan mengurutkan ulang elemen tidak berurutan menggunakan array posisi integer.</p>
 
   <h4>Poin bahasan</h4>
   <p>Indeks daftar 1D, pasangan indeks baris-kolom pada 2D, pengurutan hasil argsort(), dan sifat hasil yang selalu berupa copy.</p>
@@ -470,16 +470,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan mat[[0, 2], [1, 3]] mengembalikan 4 elemen submatriks padahal hanya mengembalikan 2 elemen diagonal.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Fungsi pemilihan kondisional: np.where dan np.select</h3></summary>
 
-  <p><strong>Brief:</strong> Fungsi pemilihan kondisional: np.where dan np.select — Membuat kolom atau array label baru berdasarkan satu atau banyak syarat tanpa perulangan if-else.</p>
+  <p><strong>Brief:</strong> Subbab 3E membahas fungsi pemilihan kondisional: np.where dan np.select dengan cakupan inti np.where(kondisi.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 3E: Membuat kolom atau array label baru berdasarkan satu atau banyak syarat tanpa perulangan if-else.</p>
+  <p>Setelah menyelesaikan 3E, pembaca mampu membuat kolom atau array label baru berdasarkan satu atau banyak syarat tanpa perulangan if-else.</p>
 
   <h4>Poin bahasan</h4>
   <p>np.where(kondisi, nilai_benar, nilai_salah), np.select(daftar_kondisi, daftar_pilihan, default), dan pencarian indeks np.nonzero.</p>
@@ -502,7 +502,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menumpuk np.where bersarang hingga lima lapis sehingga sulit diaudit dibanding np.select.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
 </details>
@@ -515,10 +515,10 @@
   <details>
   <summary><h3>A. Universal functions (ufuncs) dan eliminasi loop Python</h3></summary>
 
-  <p><strong>Brief:</strong> Universal functions (ufuncs) dan eliminasi loop Python — Mengganti perulangan for berbasis Python dengan fungsi terkompilasi elemen-demi-elemen.</p>
+  <p><strong>Brief:</strong> Subbab 4A membahas universal functions (ufuncs) dan eliminasi loop python dengan cakupan inti ufunc unary (np.log.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 4A: Mengganti perulangan for berbasis Python dengan fungsi terkompilasi elemen-demi-elemen.</p>
+  <p>Setelah menyelesaikan 4A, pembaca mampu mengganti perulangan for berbasis Python dengan fungsi terkompilasi elemen-demi-elemen.</p>
 
   <h4>Poin bahasan</h4>
   <p>Ufunc unary (np.log, np.exp, np.sqrt, np.abs) dan binary (np.add, np.maximum), serta overhead tipe dinamis di loop Python.</p>
@@ -541,16 +541,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai np.vectorize dengan harapan mendapat kecepatan C, padahal ia hanya pembungkus loop Python.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Tiga aturan broadcasting dan kompatibilitas shape</h3></summary>
 
-  <p><strong>Brief:</strong> Tiga aturan broadcasting dan kompatibilitas shape — Memprediksi apakah dua array berdimensi berbeda dapat dioperasikan bersama tanpa menyalin data.</p>
+  <p><strong>Brief:</strong> Subbab 4B membahas tiga aturan broadcasting dan kompatibilitas shape dengan cakupan inti penyelarasan dimensi dari kanan ke kiri.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 4B: Memprediksi apakah dua array berdimensi berbeda dapat dioperasikan bersama tanpa menyalin data.</p>
+  <p>Setelah menyelesaikan 4B, pembaca mampu memprediksi apakah dua array berdimensi berbeda dapat dioperasikan bersama tanpa menyalin data.</p>
 
   <h4>Poin bahasan</h4>
   <p>Penyelarasan dimensi dari kanan ke kiri, penyisipan dimensi berukuran 1 di depan, dan syarat kesamaan atau salah satu bernilai 1.</p>
@@ -573,16 +573,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menulis pengurangan matriks (N, N) - vektor (N,) dan mengira pengurangan dilakukan per baris padahal disiarkan per kolom.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Agregasi berbasis sumbu (axis=0 vs axis=1)</h3></summary>
 
-  <p><strong>Brief:</strong> Agregasi berbasis sumbu (axis=0 vs axis=1) — Menghindari kebingungan arah penyusutan array saat memanggil sum, mean, std, min, dan max.</p>
+  <p><strong>Brief:</strong> Subbab 4C membahas agregasi berbasis sumbu (axis=0 vs axis=1) dengan cakupan inti prinsip 'sumbu yang disebutkan adalah sumbu yang diciutkan'.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 4C: Menghindari kebingungan arah penyusutan array saat memanggil sum, mean, std, min, dan max.</p>
+  <p>Setelah menyelesaikan 4C, pembaca mampu menghindari kebingungan arah penyusutan array saat memanggil sum, mean, std, min, dan max.</p>
 
   <h4>Poin bahasan</h4>
   <p>Prinsip 'sumbu yang disebutkan adalah sumbu yang diciutkan', parameter keepdims=True, serta argmin/argmax.</p>
@@ -605,16 +605,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menghitung rata-rata baris tetapi menulis axis=0 karena keliru mengira 0 selalu berarti sepanjang baris.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Mengubah bentuk array: reshape, ravel, flatten, dan stack</h3></summary>
 
-  <p><strong>Brief:</strong> Mengubah bentuk array: reshape, ravel, flatten, dan stack — Menata ulang tata letak dimensi serta menggabungkan beberapa array secara vertikal atau horizontal.</p>
+  <p><strong>Brief:</strong> Subbab 4D membahas mengubah bentuk array: reshape, ravel, flatten, dan stack dengan cakupan inti reshape dengan dimensi -1 otomatis.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 4D: Menata ulang tata letak dimensi serta menggabungkan beberapa array secara vertikal atau horizontal.</p>
+  <p>Setelah menyelesaikan 4D, pembaca mampu menata ulang tata letak dimensi serta menggabungkan beberapa array secara vertikal atau horizontal.</p>
 
   <h4>Poin bahasan</h4>
   <p>reshape dengan dimensi -1 otomatis, perbedaan ravel() (umumnya view) vs flatten() (selalu copy), concatenate, vstack, hstack.</p>
@@ -637,16 +637,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira np.concatenate dua array 1D secara otomatis membuat matriks 2D padahal harus menggunakan np.vstack atau np.column_stack.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Penanganan NaN dalam agregasi dan fungsi nan-safe</h3></summary>
 
-  <p><strong>Brief:</strong> Penanganan NaN dalam agregasi dan fungsi nan-safe — Menghitung ringkasan numerik dengan benar ketika sebagian elemen array bernilai hilang.</p>
+  <p><strong>Brief:</strong> Subbab 4E membahas penanganan nan dalam agregasi dan fungsi nan-safe dengan cakupan inti perbedaan np.mean vs np.nanmean.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 4E: Menghitung ringkasan numerik dengan benar ketika sebagian elemen array bernilai hilang.</p>
+  <p>Setelah menyelesaikan 4E, pembaca mampu menghitung ringkasan numerik dengan benar ketika sebagian elemen array bernilai hilang.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan np.mean vs np.nanmean, np.nansum, np.nanstd, np.nanmedian, dan risiko rata-rata saat seluruh irisan berisi NaN.</p>
@@ -669,7 +669,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengganti semua NaN dengan nol secara membabi buta sehingga mendistorsi rata-rata suhu atau penghasilan ke bawah.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -682,10 +682,10 @@
   <details>
   <summary><h3>A. Series: vektor berlabel dan penyelarasan indeks otomatis</h3></summary>
 
-  <p><strong>Brief:</strong> Series: vektor berlabel dan penyelarasan indeks otomatis — Memahami Series sebagai gabungan nilai NumPy dan Index eksplisit beserta implikasi penyelarasan label.</p>
+  <p><strong>Brief:</strong> Subbab 5A membahas series: vektor berlabel dan penyelarasan indeks otomatis dengan cakupan inti atribut .values/.to_numpy().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 5A: Memahami Series sebagai gabungan nilai NumPy dan Index eksplisit beserta implikasi penyelarasan label.</p>
+  <p>Setelah menyelesaikan 5A, pembaca mampu memahami Series sebagai gabungan nilai NumPy dan Index eksplisit beserta implikasi penyelarasan label.</p>
 
   <h4>Poin bahasan</h4>
   <p>Atribut .values/.to_numpy(), .index, .name, pengaksesan berdasarkan label, dan hasil NaN ketika dua Series dijumlahkan dengan indeks berbeda.</p>
@@ -708,16 +708,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan penjumlahan dua Series berurutan posisi seperti NumPy sehingga menghasilkan banyak NaN tak terduga.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. DataFrame: konstruksi tabel dan inspeksi awal</h3></summary>
 
-  <p><strong>Brief:</strong> DataFrame: konstruksi tabel dan inspeksi awal — Membangun DataFrame dari kamus, daftar, atau array serta melakukan pemeriksaan struktur awal secara disiplin.</p>
+  <p><strong>Brief:</strong> Subbab 5B membahas dataframe: konstruksi tabel dan inspeksi awal dengan cakupan inti df.head().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 5B: Membangun DataFrame dari kamus, daftar, atau array serta melakukan pemeriksaan struktur awal secara disiplin.</p>
+  <p>Setelah menyelesaikan 5B, pembaca mampu membangun DataFrame dari kamus, daftar, atau array serta melakukan pemeriksaan struktur awal secara disiplin.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.head(), df.tail(), df.sample(), df.shape, df.columns, df.info(), dan df.describe(include='all').</p>
@@ -740,16 +740,16 @@
   <h4>Kesalahan umum</h4>
   <p>Hanya memanggil df.head(5) dan langsung menyimpulkan tidak ada data kosong atau anomali tipe di baris bawah.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Objek Index, sifat immutable, dan duplikasi label</h3></summary>
 
-  <p><strong>Brief:</strong> Objek Index, sifat immutable, dan duplikasi label — Mengatur indeks baris dan kolom dengan aman serta memahami dampak label duplikat.</p>
+  <p><strong>Brief:</strong> Subbab 5C membahas objek index, sifat immutable, dan duplikasi label dengan cakupan inti set_index().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 5C: Mengatur indeks baris dan kolom dengan aman serta memahami dampak label duplikat.</p>
+  <p>Setelah menyelesaikan 5C, pembaca mampu mengatur indeks baris dan kolom dengan aman serta memahami dampak label duplikat.</p>
 
   <h4>Poin bahasan</h4>
   <p>set_index(), reset_index(drop=...), is_unique, duplikasi indeks, dan alasan Index tidak dapat dimutasi per elemen.</p>
@@ -772,16 +772,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membiarkan indeks lama ikut menjadi kolom 'index' atau 'Unnamed: 0' saat menyimpan berkas berulang kali.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Memilih kolom, mengganti nama, dan menyusun ulang skema</h3></summary>
 
-  <p><strong>Brief:</strong> Memilih kolom, mengganti nama, dan menyusun ulang skema — Merapikan nama kolom agar konsisten, bebas spasi aneh, dan mudah diakses dalam kode.</p>
+  <p><strong>Brief:</strong> Subbab 5D membahas memilih kolom, mengganti nama, dan menyusun ulang skema dengan cakupan inti df['kol'] vs df[['k1'.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 5D: Merapikan nama kolom agar konsisten, bebas spasi aneh, dan mudah diakses dalam kode.</p>
+  <p>Setelah menyelesaikan 5D, pembaca mampu merapikan nama kolom agar konsisten, bebas spasi aneh, dan mudah diakses dalam kode.</p>
 
   <h4>Poin bahasan</h4>
   <p>df['kol'] vs df[['k1','k2']], df.rename(columns=...), pembersihan string kolom, df.drop(columns=...), dan df.reindex().</p>
@@ -804,16 +804,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengakses nama kolom dengan notasi titik (df.count) sehingga bentrok dengan nama metode bawaan DataFrame.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Ringkasan cepat: value_counts, nunique, dan describe</h3></summary>
 
-  <p><strong>Brief:</strong> Ringkasan cepat: value_counts, nunique, dan describe — Menggali profil awal kolom kategorikal dan numerik dengan satu baris ekspresi pandas.</p>
+  <p><strong>Brief:</strong> Subbab 5E membahas ringkasan cepat: value_counts, nunique, dan describe dengan cakupan inti value_counts(normalize=true.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 5E: Menggali profil awal kolom kategorikal dan numerik dengan satu baris ekspresi pandas.</p>
+  <p>Setelah menyelesaikan 5E, pembaca mampu menggali profil awal kolom kategorikal dan numerik dengan satu baris ekspresi pandas.</p>
 
   <h4>Poin bahasan</h4>
   <p>value_counts(normalize=True, dropna=False), nunique(), mode(), serta argumen percentiles pada describe().</p>
@@ -836,7 +836,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan value_counts() bawaan tanpa dropna=False sehingga 30% data hilang luput dari perhatian analis.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -849,10 +849,10 @@
   <details>
   <summary><h3>A. Membaca CSV berantakan secara akurat</h3></summary>
 
-  <p><strong>Brief:</strong> Membaca CSV berantakan secara akurat — Mengatasi masalah umum berkas teks seperti pemisah titik koma, encoding non-UTF-8, dan format desimal lokal.</p>
+  <p><strong>Brief:</strong> Subbab 6A membahas membaca csv berantakan secara akurat dengan cakupan inti sep.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 6A: Mengatasi masalah umum berkas teks seperti pemisah titik koma, encoding non-UTF-8, dan format desimal lokal.</p>
+  <p>Setelah menyelesaikan 6A, pembaca mampu mengatasi masalah umum berkas teks seperti pemisah titik koma, encoding non-UTF-8, dan format desimal lokal.</p>
 
   <h4>Poin bahasan</h4>
   <p>sep, encoding ('utf-8', 'latin-1'), decimal, thousands, na_values, usecols, dtype, dan parse_dates.</p>
@@ -875,16 +875,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membiarkan pandas menebak tipe kolom ID berangka nol di depan sehingga merusak kunci join pada Bab 11.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Excel multi-sheet dan JSON bersarang</h3></summary>
 
-  <p><strong>Brief:</strong> Excel multi-sheet dan JSON bersarang — Mengimpor buku kerja spreadsheet multi-lembar serta meratakan struktur JSON bertingkat menjadi tabel.</p>
+  <p><strong>Brief:</strong> Subbab 6B membahas excel multi-sheet dan json bersarang dengan cakupan inti read_excel(sheet_name=...).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 6B: Mengimpor buku kerja spreadsheet multi-lembar serta meratakan struktur JSON bertingkat menjadi tabel.</p>
+  <p>Setelah menyelesaikan 6B, pembaca mampu mengimpor buku kerja spreadsheet multi-lembar serta meratakan struktur JSON bertingkat menjadi tabel.</p>
 
   <h4>Poin bahasan</h4>
   <p>read_excel(sheet_name=...), skiprows, pd.json_normalize(), dan penanganan catatan kaki di akhir lembar spreadsheet.</p>
@@ -907,16 +907,16 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung membaca sheet pertama Excel tanpa memeriksa apakah header sebenarnya berada di baris ke-4.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Format kolumnar Parquet dibanding CSV untuk kinerja EDA</h3></summary>
 
-  <p><strong>Brief:</strong> Format kolumnar Parquet dibanding CSV untuk kinerja EDA — Memilih format penyimpanan perantara yang menjaga tipe data sekaligus mempercepat waktu muat.</p>
+  <p><strong>Brief:</strong> Subbab 6C membahas format kolumnar parquet dibanding csv untuk kinerja eda dengan cakupan inti perbandingan csv (teks polos.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 6C: Memilih format penyimpanan perantara yang menjaga tipe data sekaligus mempercepat waktu muat.</p>
+  <p>Setelah menyelesaikan 6C, pembaca mampu memilih format penyimpanan perantara yang menjaga tipe data sekaligus mempercepat waktu muat.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbandingan CSV (teks polos, tanpa skema) vs Parquet (biner kolumnar, kompresi Snappy/Zstd, skema melekat), dan parameter index=False.</p>
@@ -939,16 +939,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menyimpan CSV tanpa index=False sehingga setiap pembacaan ulang memunculkan kolom tambahan 'Unnamed: 0'.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Membaca berkas besar dengan chunksize dan usecols</h3></summary>
 
-  <p><strong>Brief:</strong> Membaca berkas besar dengan chunksize dan usecols — Menghindari kehabisan memori RAM saat mengeksplorasi berkas yang melampaui kapasitas mesin lokal.</p>
+  <p><strong>Brief:</strong> Subbab 6D membahas membaca berkas besar dengan chunksize dan usecols dengan cakupan inti parameter chunksize untuk iterasi bertahap.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 6D: Menghindari kehabisan memori RAM saat mengeksplorasi berkas yang melampaui kapasitas mesin lokal.</p>
+  <p>Setelah menyelesaikan 6D, pembaca mampu menghindari kehabisan memori RAM saat mengeksplorasi berkas yang melampaui kapasitas mesin lokal.</p>
 
   <h4>Poin bahasan</h4>
   <p>Parameter chunksize untuk iterasi bertahap, penyaringan kolom lebih awal melalui usecols, dan pola agregasi inkremental.</p>
@@ -971,16 +971,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membaca seluruh berkas 5 GB ke RAM sekaligus lalu mengalami crash kernel notebook.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Penghematan memori lewat downcasting dan tipe category</h3></summary>
 
-  <p><strong>Brief:</strong> Penghematan memori lewat downcasting dan tipe category — Mengukur dan memangkas pemakaian memori DataFrame tanpa mengubah makna analisis.</p>
+  <p><strong>Brief:</strong> Subbab 6E membahas penghematan memori lewat downcasting dan tipe category dengan cakupan inti df.memory_usage(deep=true).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 6E: Mengukur dan memangkas pemakaian memori DataFrame tanpa mengubah makna analisis.</p>
+  <p>Setelah menyelesaikan 6E, pembaca mampu mengukur dan memangkas pemakaian memori DataFrame tanpa mengubah makna analisis.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.memory_usage(deep=True), konversi string berulang menjadi dtype 'category', serta pd.to_numeric(..., downcast=...).</p>
@@ -1003,7 +1003,7 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai df.memory_usage() tanpa deep=True sehingga mengabaikan beban memori sebenarnya dari string Python di kolom object.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -1016,10 +1016,10 @@
   <details>
   <summary><h3>A. Seleksi eksplisit dengan .loc dan .iloc</h3></summary>
 
-  <p><strong>Brief:</strong> Seleksi eksplisit dengan .loc dan .iloc — Membedakan akses berbasis label inklusif (.loc) dari akses berbasis posisi integer eksklusif (.iloc).</p>
+  <p><strong>Brief:</strong> Subbab 7A membahas seleksi eksplisit dengan .loc dan .iloc dengan cakupan inti aturan batas akhir inklusif pada .loc['a':'c'] vs eksklusif pada .iloc[0:3].</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 7A: Membedakan akses berbasis label inklusif (.loc) dari akses berbasis posisi integer eksklusif (.iloc).</p>
+  <p>Setelah menyelesaikan 7A, pembaca mampu membedakan akses berbasis label inklusif (.loc) dari akses berbasis posisi integer eksklusif (.iloc).</p>
 
   <h4>Poin bahasan</h4>
   <p>Aturan batas akhir inklusif pada .loc['a':'c'] vs eksklusif pada .iloc[0:3], serta larangan mencampur label dan integer di satu indeks.</p>
@@ -1042,16 +1042,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai df.loc[0:5] dengan asumsi mengembalikan 5 baris padahal .loc bersifat inklusif sehingga mengembalikan 6 baris.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Pemfilteran majemuk: isin, between, dan query</h3></summary>
 
-  <p><strong>Brief:</strong> Pemfilteran majemuk: isin, between, dan query — Menulis syarat seleksi baris yang ringkas, mudah dibaca, dan tahan galat untuk banyak kondisi sekaligus.</p>
+  <p><strong>Brief:</strong> Subbab 7B membahas pemfilteran majemuk: isin, between, dan query dengan cakupan inti operasi &amp; | ~.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 7B: Menulis syarat seleksi baris yang ringkas, mudah dibaca, dan tahan galat untuk banyak kondisi sekaligus.</p>
+  <p>Setelah menyelesaikan 7B, pembaca mampu menulis syarat seleksi baris yang ringkas, mudah dibaca, dan tahan galat untuk banyak kondisi sekaligus.</p>
 
   <h4>Poin bahasan</h4>
   <p>Operasi &amp; | ~, .isin(daftar), .between(bawah, atas, inclusive='both'), dan sintaks ekspresi df.query().</p>
@@ -1074,16 +1074,16 @@
   <h4>Kesalahan umum</h4>
   <p>Lupa memberi tanda kurung pada setiap syarat ketika menggabungkan &amp; dan | dalam filter pandas.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Menghindari SettingWithCopyWarning dan chained assignment</h3></summary>
 
-  <p><strong>Brief:</strong> Menghindari SettingWithCopyWarning dan chained assignment — Memahami mengapa pengubahan berantai df[mask]['kol'] = x gagal atau memicu peringatan di pandas.</p>
+  <p><strong>Brief:</strong> Subbab 7C membahas menghindari settingwithcopywarning dan chained assignment dengan cakupan inti chained indexing vs satu langkah .loc[mask.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 7C: Memahami mengapa pengubahan berantai df[mask]['kol'] = x gagal atau memicu peringatan di pandas.</p>
+  <p>Setelah menyelesaikan 7C, pembaca mampu memahami mengapa pengubahan berantai df[mask]['kol'] = x gagal atau memicu peringatan di pandas.</p>
 
   <h4>Poin bahasan</h4>
   <p>Chained indexing vs satu langkah .loc[mask, 'kol'] = x, salinan eksplisit .copy(), dan gambaran singkat perilaku Copy-on-Write (CoW).</p>
@@ -1106,16 +1106,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mematikan peringatan SettingWithCopyWarning dengan pd.options.mode.chained_assignment = None tanpa memperbaiki kodenya.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Pengurutan data dan pemeringkatan: sort_values dan rank</h3></summary>
 
-  <p><strong>Brief:</strong> Pengurutan data dan pemeringkatan: sort_values dan rank — Mengurutkan tabel berdasarkan banyak kolom serta memberi peringkat yang benar saat terjadi nilai kembar (ties).</p>
+  <p><strong>Brief:</strong> Subbab 7D membahas pengurutan data dan pemeringkatan: sort_values dan rank dengan cakupan inti sort_values(by.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 7D: Mengurutkan tabel berdasarkan banyak kolom serta memberi peringkat yang benar saat terjadi nilai kembar (ties).</p>
+  <p>Setelah menyelesaikan 7D, pembaca mampu mengurutkan tabel berdasarkan banyak kolom serta memberi peringkat yang benar saat terjadi nilai kembar (ties).</p>
 
   <h4>Poin bahasan</h4>
   <p>sort_values(by, ascending, na_position), nlargest/nsmallest, dan metode rank ('average', 'min', 'dense', 'first').</p>
@@ -1138,16 +1138,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membandingkan baris teratas tanpa menyadari posisi nilai NaN default di bagian bawah atau urutan tie yang acak.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Pembuatan kolom baru yang rapi dengan assign dan pipe</h3></summary>
 
-  <p><strong>Brief:</strong> Pembuatan kolom baru yang rapi dengan assign dan pipe — Menyusun alur transformasi tabel berantai (method chaining) yang mudah dibaca dari atas ke bawah.</p>
+  <p><strong>Brief:</strong> Subbab 7E membahas pembuatan kolom baru yang rapi dengan assign dan pipe dengan cakupan inti df.assign(kolom_baru=lambda d: ...).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 7E: Menyusun alur transformasi tabel berantai (method chaining) yang mudah dibaca dari atas ke bawah.</p>
+  <p>Setelah menyelesaikan 7E, pembaca mampu menyusun alur transformasi tabel berantai (method chaining) yang mudah dibaca dari atas ke bawah.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.assign(kolom_baru=lambda d: ...), df.pipe(fungsi, argumen), dan keuntungan tidak mencemari namespace dengan variabel sementara df1, df2, df3.</p>
@@ -1170,7 +1170,7 @@
   <h4>Kesalahan umum</h4>
   <p>Membuat rantai terlalu panjang (20+ baris) tanpa komentar singkat atau pemeriksaan jumlah baris di titik kritis.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
 </details>
@@ -1183,10 +1183,10 @@
   <details>
   <summary><h3>A. Ukuran pemusatan: mean, median, dan trimmed mean</h3></summary>
 
-  <p><strong>Brief:</strong> Ukuran pemusatan: mean, median, dan trimmed mean — Memilih ukuran pusat yang mewakili data berdasarkan bentuk distribusi dan keberadaan nilai ekstrem.</p>
+  <p><strong>Brief:</strong> Subbab 8A membahas ukuran pemusatan: mean, median, dan trimmed mean dengan cakupan inti sensitivitas mean terhadap outlier.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 8A: Memilih ukuran pusat yang mewakili data berdasarkan bentuk distribusi dan keberadaan nilai ekstrem.</p>
+  <p>Setelah menyelesaikan 8A, pembaca mampu memilih ukuran pusat yang mewakili data berdasarkan bentuk distribusi dan keberadaan nilai ekstrem.</p>
 
   <h4>Poin bahasan</h4>
   <p>Sensitivitas mean terhadap outlier, ketangguhan median, perbandingan mean vs median untuk mendeteksi skew, dan rata-rata terpangkas (trimmed mean).</p>
@@ -1209,16 +1209,16 @@
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hanya rata-rata pendapatan atau waktu pengiriman tanpa median sehingga memberi gambaran menyesatkan kepada manajemen.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Ukuran penyebaran: range, IQR, variansi, dan simpangan baku</h3></summary>
 
-  <p><strong>Brief:</strong> Ukuran penyebaran: range, IQR, variansi, dan simpangan baku — Mengukur seberapa jauh data menyebar di sekitar titik pusat menggunakan metrik klasik maupun tahan outlier.</p>
+  <p><strong>Brief:</strong> Subbab 8B membahas ukuran penyebaran: range, iqr, variansi, dan simpangan baku dengan cakupan inti rentang (max-min).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 8B: Mengukur seberapa jauh data menyebar di sekitar titik pusat menggunakan metrik klasik maupun tahan outlier.</p>
+  <p>Setelah menyelesaikan 8B, pembaca mampu mengukur seberapa jauh data menyebar di sekitar titik pusat menggunakan metrik klasik maupun tahan outlier.</p>
 
   <h4>Poin bahasan</h4>
   <p>Rentang (max-min), kuartil Q1/Q3, IQR = Q3 - Q1, simpangan baku sampel (ddof=1 di pandas vs ddof=0 di NumPy), dan koefisien variasi CV.</p>
@@ -1241,16 +1241,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mencampur hasil np.std dan pd.Series.std dalam satu tabel perbandingan tanpa menyamakan parameter ddof.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Kemencengan (skewness), kurtosis, dan bentuk distribusi</h3></summary>
 
-  <p><strong>Brief:</strong> Kemencengan (skewness), kurtosis, dan bentuk distribusi — Mendeteksi ketidaksimetrian dan ketebalan ekor distribusi secara numerik sebelum memilih transformasi.</p>
+  <p><strong>Brief:</strong> Subbab 8C membahas kemencengan (skewness), kurtosis, dan bentuk distribusi dengan cakupan inti df.skew().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 8C: Mendeteksi ketidaksimetrian dan ketebalan ekor distribusi secara numerik sebelum memilih transformasi.</p>
+  <p>Setelah menyelesaikan 8C, pembaca mampu mendeteksi ketidaksimetrian dan ketebalan ekor distribusi secara numerik sebelum memilih transformasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.skew(), df.kurt(), ekor kanan/kiri, serta transformasi log1p dan akar kuadrat untuk meredam kemencengan positif.</p>
@@ -1273,16 +1273,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan distribusi berbentuk lonceng normal hanya karena nilai skewness mendekati nol padahal datanya bermodus dua.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>D. Korelasi Pearson, Spearman, dan jebakan hubungan nonlinier</h3></summary>
 
-  <p><strong>Brief:</strong> Korelasi Pearson, Spearman, dan jebakan hubungan nonlinier — Mengukur arah dan kekuatan asosiasi dua variabel numerik sekaligus mewaspadai hubungan melengkung dan kausalitas palsu.</p>
+  <p><strong>Brief:</strong> Subbab 8D membahas korelasi pearson, spearman, dan jebakan hubungan nonlinier dengan cakupan inti df.corr(method='pearson').</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 8D: Mengukur arah dan kekuatan asosiasi dua variabel numerik sekaligus mewaspadai hubungan melengkung dan kausalitas palsu.</p>
+  <p>Setelah menyelesaikan 8D, pembaca mampu mengukur arah dan kekuatan asosiasi dua variabel numerik sekaligus mewaspadai hubungan melengkung dan kausalitas palsu.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.corr(method='pearson'), method='spearman', korelasi nol pada pola kuadratik, dan prinsip korelasi bukan kausalitas.</p>
@@ -1305,16 +1305,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menghapus atau memilih variabel hanya dari nilai Pearson tanpa memvisualisasikan scatter plot (sindrom kuartet Anscombe).</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>E. Kuantil, persentil, dan tabel silang frekuensi (crosstab)</h3></summary>
 
-  <p><strong>Brief:</strong> Kuantil, persentil, dan tabel silang frekuensi (crosstab) — Meringkas posisi relatif observasi dan hubungan awal antar dua variabel kategorikal.</p>
+  <p><strong>Brief:</strong> Subbab 8E membahas kuantil, persentil, dan tabel silang frekuensi (crosstab) dengan cakupan inti df.quantile([0.05.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 8E: Meringkas posisi relatif observasi dan hubungan awal antar dua variabel kategorikal.</p>
+  <p>Setelah menyelesaikan 8E, pembaca mampu meringkas posisi relatif observasi dan hubungan awal antar dua variabel kategorikal.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.quantile([0.05, 0.25, 0.5, 0.75, 0.95]), pd.crosstab(a, b, normalize='index'), dan perbandingan proporsi antar segmen.</p>
@@ -1337,7 +1337,7 @@
   <h4>Kesalahan umum</h4>
   <p>Membandingkan jumlah mentah dua segmen yang berukuran sangat berbeda lalu keliru menyimpulkan segmen lebih besar punya tingkat konversi lebih baik.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -1350,10 +1350,10 @@
   <details>
   <summary><h3>A. Mendiagnosis pola dan mekanisme nilai hilang</h3></summary>
 
-  <p><strong>Brief:</strong> Mendiagnosis pola dan mekanisme nilai hilang — Mengukur proporsi data kosong per kolom dan per baris sebelum memilih strategi penanganan.</p>
+  <p><strong>Brief:</strong> Subbab 9A membahas mendiagnosis pola dan mekanisme nilai hilang dengan cakupan inti df.isna().mean().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 9A: Mengukur proporsi data kosong per kolom dan per baris sebelum memilih strategi penanganan.</p>
+  <p>Setelah menyelesaikan 9A, pembaca mampu mengukur proporsi data kosong per kolom dan per baris sebelum memilih strategi penanganan.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.isna().mean(), nilai hilang tersamar ('-', 'N/A', 0, -1), serta konsep ringkas MCAR, MAR, dan MNAR.</p>
@@ -1376,16 +1376,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua sel kosong adalah kesalahan input acak dan langsung memanggil df.dropna() pada seluruh tabel.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Strategi penghapusan vs imputasi nilai kosong</h3></summary>
 
-  <p><strong>Brief:</strong> Strategi penghapusan vs imputasi nilai kosong — Memilih antara menghapus baris/kolom, mengisi konstanta, mean/median, atau nilai berbasis grup.</p>
+  <p><strong>Brief:</strong> Subbab 9B membahas strategi penghapusan vs imputasi nilai kosong dengan cakupan inti df.dropna(subset=...).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 9B: Memilih antara menghapus baris/kolom, mengisi konstanta, mean/median, atau nilai berbasis grup.</p>
+  <p>Setelah menyelesaikan 9B, pembaca mampu memilih antara menghapus baris/kolom, mengisi konstanta, mean/median, atau nilai berbasis grup.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.dropna(subset=...), df.fillna(), imputasi median per kelompok (groupby transform), serta penambahan kolom indikator is_missing.</p>
@@ -1408,16 +1408,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai ffill() pada tabel pelanggan yang tidak diurutkan berdasarkan waktu sehingga menyalin kota satu pelanggan ke pelanggan lain.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Mendeteksi dan menghapus baris duplikat</h3></summary>
 
-  <p><strong>Brief:</strong> Mendeteksi dan menghapus baris duplikat — Membedakan duplikat persis (exact) dari duplikat parsial berdasarkan kunci bisnis.</p>
+  <p><strong>Brief:</strong> Subbab 9C membahas mendeteksi dan menghapus baris duplikat dengan cakupan inti df.duplicated(subset=.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 9C: Membedakan duplikat persis (exact) dari duplikat parsial berdasarkan kunci bisnis.</p>
+  <p>Setelah menyelesaikan 9C, pembaca mampu membedakan duplikat persis (exact) dari duplikat parsial berdasarkan kunci bisnis.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.duplicated(subset=..., keep='first'|'last'|False) dan df.drop_duplicates().</p>
@@ -1440,16 +1440,16 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung memanggil df.drop_duplicates() tanpa subset dan tanpa memeriksa mengapa duplikat tersebut muncul.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Deteksi outlier: metode IQR, z-score, dan validasi domain</h3></summary>
 
-  <p><strong>Brief:</strong> Deteksi outlier: metode IQR, z-score, dan validasi domain — Menemukan nilai ekstrem secara statistik lalu memverifikasi apakah ia kesalahan input atau fenomena nyata.</p>
+  <p><strong>Brief:</strong> Subbab 9D membahas deteksi outlier: metode iqr, z-score, dan validasi domain dengan cakupan inti pagar tukey [q1 - 1.5*iqr.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 9D: Menemukan nilai ekstrem secara statistik lalu memverifikasi apakah ia kesalahan input atau fenomena nyata.</p>
+  <p>Setelah menyelesaikan 9D, pembaca mampu menemukan nilai ekstrem secara statistik lalu memverifikasi apakah ia kesalahan input atau fenomena nyata.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pagar Tukey [Q1 - 1.5*IQR, Q3 + 1.5*IQR], batas z-score |z| &gt; 3, dan perbedaan outlier kesalahan sensor vs transaksi VIP asli.</p>
@@ -1472,16 +1472,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menghapus otomatis semua baris di luar 1.5*IQR sehingga membuang transaksi pelanggan terbesar yang paling bernilai.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Normalisasi nilai kategorikal, typo, dan pemetaan ulang</h3></summary>
 
-  <p><strong>Brief:</strong> Normalisasi nilai kategorikal, typo, dan pemetaan ulang — Menyeragamkan variasi penulisan label yang sebenarnya merujuk ke kategori yang sama.</p>
+  <p><strong>Brief:</strong> Subbab 9E membahas normalisasi nilai kategorikal, typo, dan pemetaan ulang dengan cakupan inti spasi ganda.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 9E: Menyeragamkan variasi penulisan label yang sebenarnya merujuk ke kategori yang sama.</p>
+  <p>Setelah menyelesaikan 9E, pembaca mampu menyeragamkan variasi penulisan label yang sebenarnya merujuk ke kategori yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <p>Spasi ganda, huruf besar/kecil, df.replace(), df.map(), dan penggabungan kategori langka ke 'Lainnya'.</p>
@@ -1504,7 +1504,7 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung menggambar diagram batang sebelum membersihkan variasi kapitalisasi kategori.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -1517,10 +1517,10 @@
   <details>
   <summary><h3>A. Pembersihan string bervektor dengan aksesor .str</h3></summary>
 
-  <p><strong>Brief:</strong> Pembersihan string bervektor dengan aksesor .str — Menyeragamkan teks di ratusan ribu baris secara efisien tanpa menulis perulangan Python.</p>
+  <p><strong>Brief:</strong> Subbab 10A membahas pembersihan string bervektor dengan aksesor .str dengan cakupan inti .str.strip().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 10A: Menyeragamkan teks di ratusan ribu baris secara efisien tanpa menulis perulangan Python.</p>
+  <p>Setelah menyelesaikan 10A, pembaca mampu menyeragamkan teks di ratusan ribu baris secara efisien tanpa menulis perulangan Python.</p>
 
   <h4>Poin bahasan</h4>
   <p>.str.strip(), .str.lower(), .str.title(), .str.replace(), .str.split(expand=True), dan penanganan aman terhadap NaN.</p>
@@ -1543,16 +1543,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan .str.contains() tanpa parameter na=False sehingga memunculkan galat saat memfilter baris yang memiliki nilai kosong.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Ekstraksi pola menggunakan ekspresi reguler (regex) praktis</h3></summary>
 
-  <p><strong>Brief:</strong> Ekstraksi pola menggunakan ekspresi reguler (regex) praktis — Mengambil kode pos, domain email, atau kode SKU dari kolom teks tidak terstruktur.</p>
+  <p><strong>Brief:</strong> Subbab 10B membahas ekstraksi pola menggunakan ekspresi reguler (regex) praktis dengan cakupan inti .str.extract(pola).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 10B: Mengambil kode pos, domain email, atau kode SKU dari kolom teks tidak terstruktur.</p>
+  <p>Setelah menyelesaikan 10B, pembaca mampu mengambil kode pos, domain email, atau kode SKU dari kolom teks tidak terstruktur.</p>
 
   <h4>Poin bahasan</h4>
   <p>.str.extract(pola), .str.findall(), .str.contains(), karakter kelas \d, \w, +, ?, dan parameter raw string r'...'.</p>
@@ -1575,16 +1575,16 @@
   <h4>Kesalahan umum</h4>
   <p>Lupa memakai awalan raw string r'' sehingga backslash \d ditafsirkan sebagai escape karakter Python.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Diskritisasi dan binning: pd.cut vs pd.qcut</h3></summary>
 
-  <p><strong>Brief:</strong> Diskritisasi dan binning: pd.cut vs pd.qcut — Mengubah variabel kontinu seperti umur atau nilai belanja menjadi kelompok interval yang mudah dibaca.</p>
+  <p><strong>Brief:</strong> Subbab 10C membahas diskritisasi dan binning: pd.cut vs pd.qcut dengan cakupan inti pd.cut (lebar interval tetap / batas manual) vs pd.qcut (jumlah observasi seimbang per kuantil).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 10C: Mengubah variabel kontinu seperti umur atau nilai belanja menjadi kelompok interval yang mudah dibaca.</p>
+  <p>Setelah menyelesaikan 10C, pembaca mampu mengubah variabel kontinu seperti umur atau nilai belanja menjadi kelompok interval yang mudah dibaca.</p>
 
   <h4>Poin bahasan</h4>
   <p>pd.cut (lebar interval tetap / batas manual) vs pd.qcut (jumlah observasi seimbang per kuantil), serta label berurutan.</p>
@@ -1607,16 +1607,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menyalahartikan hasil pd.qcut sebagai interval rupiah yang sama lebarnya padahal lebar tiap kuantil berbeda jauh.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Variabel indikator dan encoding cepat untuk EDA</h3></summary>
 
-  <p><strong>Brief:</strong> Variabel indikator dan encoding cepat untuk EDA — Mengubah kolom kategori menjadi kolom biner 0/1 guna memeriksa korelasi atau proporsi kejadian.</p>
+  <p><strong>Brief:</strong> Subbab 10D membahas variabel indikator dan encoding cepat untuk eda dengan cakupan inti pd.get_dummies(drop_first=.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 10D: Mengubah kolom kategori menjadi kolom biner 0/1 guna memeriksa korelasi atau proporsi kejadian.</p>
+  <p>Setelah menyelesaikan 10D, pembaca mampu mengubah kolom kategori menjadi kolom biner 0/1 guna memeriksa korelasi atau proporsi kejadian.</p>
 
   <h4>Poin bahasan</h4>
   <p>pd.get_dummies(drop_first=..., dtype=int), pemetaan biner, dan risiko ledakan dimensi pada kategori berkardinalitas tinggi.</p>
@@ -1639,16 +1639,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menjalankan get_dummies pada kolom ID pelanggan sehingga menghasilkan puluhan ribu kolom dan menghabiskan RAM.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya</h3></summary>
 
-  <p><strong>Brief:</strong> Pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya — Menentukan kapan transformasi berbasis fungsi Python diperlukan dan kapan harus diganti operasi bervektor.</p>
+  <p><strong>Brief:</strong> Subbab 10E membahas pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya dengan cakupan inti perbedaan series.map.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 10E: Menentukan kapan transformasi berbasis fungsi Python diperlukan dan kapan harus diganti operasi bervektor.</p>
+  <p>Setelah menyelesaikan 10E, pembaca mampu menentukan kapan transformasi berbasis fungsi Python diperlukan dan kapan harus diganti operasi bervektor.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan Series.map, DataFrame.apply(axis=0/1), biaya loop interpreter per baris, dan alternatif np.where / .str.</p>
@@ -1671,7 +1671,7 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai apply(lambda x: x['a'] + x['b'], axis=1) untuk penjumlahan dua kolom sederhana.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://jakevdp.github.io/PythonDataScienceHandbook/">Python Data Science Handbook (Jake VanderPlas)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://jakevdp.github.io/PythonDataScienceHandbook/">Python Data Science Handbook (Jake VanderPlas)</a></p>
   </details>
 
 </details>
@@ -1684,10 +1684,10 @@
   <details>
   <summary><h3>A. Pola split-apply-combine dengan groupby dan named aggregation</h3></summary>
 
-  <p><strong>Brief:</strong> Pola split-apply-combine dengan groupby dan named aggregation — Meringkas data menurut satu atau beberapa dimensi kategori menggunakan sintaks agregasi bernama yang jelas.</p>
+  <p><strong>Brief:</strong> Subbab 11A membahas pola split-apply-combine dengan groupby dan named aggregation dengan cakupan inti df.groupby(.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 11A: Meringkas data menurut satu atau beberapa dimensi kategori menggunakan sintaks agregasi bernama yang jelas.</p>
+  <p>Setelah menyelesaikan 11A, pembaca mampu meringkas data menurut satu atau beberapa dimensi kategori menggunakan sintaks agregasi bernama yang jelas.</p>
 
   <h4>Poin bahasan</h4>
   <p>df.groupby(..., observed=True), .agg(nama_baru=('kolom', 'fungsi')), dan perbedaan as_index=True vs False.</p>
@@ -1710,16 +1710,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan kolom yang tidak dikelompokkan dalam ringkasan lalu lupa bahwa nilai NaN dikecualikan secara diam-diam oleh groupby().</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Transformasi per kelompok dengan transform() vs agg()</h3></summary>
 
-  <p><strong>Brief:</strong> Transformasi per kelompok dengan transform() vs agg() — Menempelkan hasil perhitungan tingkat kelompok kembali ke setiap baris asli tanpa menyusutkan jumlah baris.</p>
+  <p><strong>Brief:</strong> Subbab 11B membahas transformasi per kelompok dengan transform() vs agg() dengan cakupan inti perbedaan bentuk keluaran agg (1 baris per grup) vs transform (n baris persis seperti tabel asal).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 11B: Menempelkan hasil perhitungan tingkat kelompok kembali ke setiap baris asli tanpa menyusutkan jumlah baris.</p>
+  <p>Setelah menyelesaikan 11B, pembaca mampu menempelkan hasil perhitungan tingkat kelompok kembali ke setiap baris asli tanpa menyusutkan jumlah baris.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan bentuk keluaran agg (1 baris per grup) vs transform (N baris persis seperti tabel asal), serta kegunaannya untuk pangsa dan imputasi.</p>
@@ -1742,16 +1742,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengembalikan nilai skalar hasil agg() langsung ke kolom DataFrame asal sehingga menghasilkan mayoritas NaN.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Menyaring kelompok secara utuh dengan groupby().filter()</h3></summary>
 
-  <p><strong>Brief:</strong> Menyaring kelompok secara utuh dengan groupby().filter() — Membuang seluruh kelompok yang tidak memenuhi syarat ukuran sampel atau ambang aktivitas.</p>
+  <p><strong>Brief:</strong> Subbab 11C membahas menyaring kelompok secara utuh dengan groupby().filter() dengan cakupan inti predikat boolean per grup.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 11C: Membuang seluruh kelompok yang tidak memenuhi syarat ukuran sampel atau ambang aktivitas.</p>
+  <p>Setelah menyelesaikan 11C, pembaca mampu membuang seluruh kelompok yang tidak memenuhi syarat ukuran sampel atau ambang aktivitas.</p>
 
   <h4>Poin bahasan</h4>
   <p>Predikat boolean per grup, pengembalian DataFrame asli untuk grup yang lolos, dan penentuan ukuran sampel minimum.</p>
@@ -1774,16 +1774,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menyaring baris secara individu alih-alih kelompok ketika tujuan analisis adalah mengecualikan kelompok bervolume rendah.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Menggabungkan tabel relasional dengan pd.merge()</h3></summary>
 
-  <p><strong>Brief:</strong> Menggabungkan tabel relasional dengan pd.merge() — Memadukan dua tabel berdasarkan kunci bersama sambil mengontrol jenis join dan mencegah ledakan baris.</p>
+  <p><strong>Brief:</strong> Subbab 11D membahas menggabungkan tabel relasional dengan pd.merge() dengan cakupan inti how='inner'|'left'|'right'|'outer'.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 11D: Memadukan dua tabel berdasarkan kunci bersama sambil mengontrol jenis join dan mencegah ledakan baris.</p>
+  <p>Setelah menyelesaikan 11D, pembaca mampu memadukan dua tabel berdasarkan kunci bersama sambil mengontrol jenis join dan mencegah ledakan baris.</p>
 
   <h4>Poin bahasan</h4>
   <p>how='inner'|'left'|'right'|'outer', argumen on vs left_on/right_on, indicator=True, suffixes, dan parameter validate.</p>
@@ -1806,16 +1806,16 @@
   <h4>Kesalahan umum</h4>
   <p>Melakukan merge tanpa memeriksa apakah kunci memiliki tipe data identik (mis. int vs str) atau spasi tersembunyi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Menumpuk dan menyelaraskan tabel dengan pd.concat()</h3></summary>
 
-  <p><strong>Brief:</strong> Menumpuk dan menyelaraskan tabel dengan pd.concat() — Menggabungkan banyak berkas bulanan yang berskema sama secara vertikal maupun menyandingkan tabel secara horizontal.</p>
+  <p><strong>Brief:</strong> Subbab 11E membahas menumpuk dan menyelaraskan tabel dengan pd.concat() dengan cakupan inti axis=0 (vertikal) vs axis=1 (horizontal).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 11E: Menggabungkan banyak berkas bulanan yang berskema sama secara vertikal maupun menyandingkan tabel secara horizontal.</p>
+  <p>Setelah menyelesaikan 11E, pembaca mampu menggabungkan banyak berkas bulanan yang berskema sama secara vertikal maupun menyandingkan tabel secara horizontal.</p>
 
   <h4>Poin bahasan</h4>
   <p>axis=0 (vertikal) vs axis=1 (horizontal), ignore_index=True, join='outer'|'inner', dan argumen keys untuk penanda asal berkas.</p>
@@ -1838,16 +1838,16 @@
   <h4>Kesalahan umum</h4>
   <p>Lupa menyertakan ignore_index=True sehingga indeks 0, 1, 2 muncul 12 kali dan mengacaukan operasi .loc.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kehilangan baris dan rekonsiliasi pasca-merge</h3></summary>
 
-  <p><strong>Brief:</strong> Memeriksa kehilangan baris dan rekonsiliasi pasca-merge — Membangun kebiasaan audit wajib setelah setiap penggabungan tabel untuk menjaga keakuratan angka bisnis.</p>
+  <p><strong>Brief:</strong> Subbab 11F membahas memeriksa kehilangan baris dan rekonsiliasi pasca-merge dengan cakupan inti pengecekan baris tidak cocok (_merge == 'left_only').</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 11F: Membangun kebiasaan audit wajib setelah setiap penggabungan tabel untuk menjaga keakuratan angka bisnis.</p>
+  <p>Setelah menyelesaikan 11F, pembaca mampu membangun kebiasaan audit wajib setelah setiap penggabungan tabel untuk menjaga keakuratan angka bisnis.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pengecekan baris tidak cocok (_merge == 'left_only'), rekonsiliasi total uang sebelum-sesudah merge, dan pelaporan tingkat kecocokan kunci.</p>
@@ -1870,7 +1870,7 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung menyajikan laporan dari hasil inner merge tanpa sadar telah membuang 15% transaksi yang ID pelanggannya belum terdaftar.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -1883,10 +1883,10 @@
   <details>
   <summary><h3>A. Mengubah bentuk tabel: pivot, pivot_table, dan melt</h3></summary>
 
-  <p><strong>Brief:</strong> Mengubah bentuk tabel: pivot, pivot_table, dan melt — Berpindah secara mulus antara format lebar (laporan baca manusia) dan format panjang (siap plot dan agregasi).</p>
+  <p><strong>Brief:</strong> Subbab 12A membahas mengubah bentuk tabel: pivot, pivot_table, dan melt dengan cakupan inti perbedaan pivot (wajib pasangan indeks-kolom unik) vs pivot_table (mendukung agregasi aggfunc).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 12A: Berpindah secara mulus antara format lebar (laporan baca manusia) dan format panjang (siap plot dan agregasi).</p>
+  <p>Setelah menyelesaikan 12A, pembaca mampu berpindah secara mulus antara format lebar (laporan baca manusia) dan format panjang (siap plot dan agregasi).</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbedaan pivot (wajib pasangan indeks-kolom unik) vs pivot_table (mendukung agregasi aggfunc), serta pd.melt() untuk memutar balik ke format rapi.</p>
@@ -1909,16 +1909,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan hasil pivot_table yang berisi banyak NaN tanpa mengisi 0 ketika memang tidak ada transaksi pada kombinasi tersebut.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. MultiIndex hierarkis, stack, dan unstack</h3></summary>
 
-  <p><strong>Brief:</strong> MultiIndex hierarkis, stack, dan unstack — Membaca, mengakses, dan meratakan tabel dengan indeks baris atau kolom bertingkat dua atau lebih.</p>
+  <p><strong>Brief:</strong> Subbab 12B membahas multiindex hierarkis, stack, dan unstack dengan cakupan inti atribut levels.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 12B: Membaca, mengakses, dan meratakan tabel dengan indeks baris atau kolom bertingkat dua atau lebih.</p>
+  <p>Setelah menyelesaikan 12B, pembaca mampu membaca, mengakses, dan meratakan tabel dengan indeks baris atau kolom bertingkat dua atau lebih.</p>
 
   <h4>Poin bahasan</h4>
   <p>Atribut levels, akses .loc[(lvl1, lvl2)], swaplevel(), stack(), unstack(), dan meratakan kolom hasil groupby ganda.</p>
@@ -1941,16 +1941,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membiarkan kolom MultiIndex ganda tanpa meratakannya sehingga sintaks plot df['omzet'] gagal menemukan kolom.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Parsing tanggal, DatetimeIndex, dan ekstraksi komponen waktu (.dt)</h3></summary>
 
-  <p><strong>Brief:</strong> Parsing tanggal, DatetimeIndex, dan ekstraksi komponen waktu (.dt) — Mengubah kolom teks tanggal menjadi tipe datetime64 yang sah beserta manajemen zona waktu dasar.</p>
+  <p><strong>Brief:</strong> Subbab 12C membahas parsing tanggal, datetimeindex, dan ekstraksi komponen waktu (.dt) dengan cakupan inti pd.to_datetime(format=.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 12C: Mengubah kolom teks tanggal menjadi tipe datetime64 yang sah beserta manajemen zona waktu dasar.</p>
+  <p>Setelah menyelesaikan 12C, pembaca mampu mengubah kolom teks tanggal menjadi tipe datetime64 yang sah beserta manajemen zona waktu dasar.</p>
 
   <h4>Poin bahasan</h4>
   <p>pd.to_datetime(format=..., errors='coerce'), aksesor .dt (year, month, day_name, quarter, is_weekend), dan tz_localize/tz_convert.</p>
@@ -1973,16 +1973,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membiarkan kolom tanggal bertipe object string sehingga pengurutan menempatkan '10/01/2026' di depan '2/01/2026'.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change)</h3></summary>
 
-  <p><strong>Brief:</strong> Resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change) — Mengubah granulitas waktu harian menjadi mingguan atau bulanan serta mengukur laju perubahan antar periode.</p>
+  <p><strong>Brief:</strong> Subbab 12D membahas resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change) dengan cakupan inti resample('me').</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 12D: Mengubah granulitas waktu harian menjadi mingguan atau bulanan serta mengukur laju perubahan antar periode.</p>
+  <p>Setelah menyelesaikan 12D, pembaca mampu mengubah granulitas waktu harian menjadi mingguan atau bulanan serta mengukur laju perubahan antar periode.</p>
 
   <h4>Poin bahasan</h4>
   <p>resample('ME'), resample('W-MON'), offset alias modern, diff(), shift(k), dan pct_change().</p>
@@ -2005,16 +2005,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memanggil pct_change() pada data yang masih terurut terbalik (terbaru di atas) sehingga arah pertumbuhan berbalik tanda.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Jendela bergerak (rolling) dan akumulasi (expanding, ewm)</h3></summary>
 
-  <p><strong>Brief:</strong> Jendela bergerak (rolling) dan akumulasi (expanding, ewm) — Meratakan derau harian memakai rata-rata bergerak dan menghitung metrik kumulatif sepanjang waktu.</p>
+  <p><strong>Brief:</strong> Subbab 12E membahas jendela bergerak (rolling) dan akumulasi (expanding, ewm) dengan cakupan inti rolling(window=7.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 12E: Meratakan derau harian memakai rata-rata bergerak dan menghitung metrik kumulatif sepanjang waktu.</p>
+  <p>Setelah menyelesaikan 12E, pembaca mampu meratakan derau harian memakai rata-rata bergerak dan menghitung metrik kumulatif sepanjang waktu.</p>
 
   <h4>Poin bahasan</h4>
   <p>rolling(window=7, min_periods=1), expanding().sum(), serta pemahaman awal rata-rata tertimbang eksponensial ewm().</p>
@@ -2037,7 +2037,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menghitung rolling(7) pada data yang memiliki hari kosong (missing date) sehingga jendela 7 baris sebenarnya mencakup 12 hari kalender.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -2050,10 +2050,10 @@
   <details>
   <summary><h3>A. Pengukuran waktu eksekusi dan identifikasi bottleneck</h3></summary>
 
-  <p><strong>Brief:</strong> Pengukuran waktu eksekusi dan identifikasi bottleneck — Mengukur durasi setiap tahap transformasi secara objektif sebelum mengoptimalkan kode.</p>
+  <p><strong>Brief:</strong> Subbab 13A membahas pengukuran waktu eksekusi dan identifikasi bottleneck dengan cakupan inti time.perf_counter().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 13A: Mengukur durasi setiap tahap transformasi secara objektif sebelum mengoptimalkan kode.</p>
+  <p>Setelah menyelesaikan 13A, pembaca mampu mengukur durasi setiap tahap transformasi secara objektif sebelum mengoptimalkan kode.</p>
 
   <h4>Poin bahasan</h4>
   <p>time.perf_counter(), %timeit di notebook, memisahkan waktu I/O baca berkas dari waktu komputasi RAM.</p>
@@ -2065,7 +2065,7 @@
   <p>Catat durasi baca berkas, pembersihan, agregasi, dan plotting dalam detik agar dampak optimasi terlihat terukur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengganti pembacaan CSV 180 MB (4,8 detik) menjadi Parquet (0,35 detik) memangkas waktu I/O lebih dari 13 kali lipat. Latihan: Mengapa %timeit lebih akurat daripada satu kali pengukuran time.perf_counter() untuk operasi mikrodetik?</p>
+  <p>Contoh: Di luar efisiensi I/O (lihat Bab 6C), profiling komputasi pada 500.000 baris menunjukkan perhitungan margin lewat df.apply(axis=1) memakan 6,4 detik sedangkan operasi kolom vektorisasi hanya 4 milidetik (lebih dari 1.500x lebih cepat). Latihan: Mengapa %timeit lebih akurat daripada satu kali pengukuran time.perf_counter() untuk operasi mikrodetik?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Profiling tingkat instruksi C atau flamegraph sistem tidak dibahas.</p>
@@ -2076,16 +2076,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menghabiskan waktu mengoptimalkan baris kode yang hanya menyumbang 1% dari total durasi eksekusi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Strategi vektorisasi lanjutan dan eval() pada pandas</h3></summary>
 
-  <p><strong>Brief:</strong> Strategi vektorisasi lanjutan dan eval() pada pandas — Mempercepat perhitungan aritmatika besar menggunakan kolom NumPy dan ekspresi pd.eval().</p>
+  <p><strong>Brief:</strong> Subbab 13B membahas strategi vektorisasi lanjutan dan eval() pada pandas dengan cakupan inti akses .to_numpy() untuk perhitungan padat.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 13B: Mempercepat perhitungan aritmatika besar menggunakan kolom NumPy dan ekspresi pd.eval().</p>
+  <p>Setelah menyelesaikan 13B, pembaca mampu mempercepat perhitungan aritmatika besar menggunakan kolom NumPy dan ekspresi pd.eval().</p>
 
   <h4>Poin bahasan</h4>
   <p>Akses .to_numpy() untuk perhitungan padat, pd.eval() untuk mengurangi alokasi array perantara, dan hindari iterrows().</p>
@@ -2108,16 +2108,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mempertahankan loop iterrows() dari prototipe awal pada dataset produksi yang ukurannya naik seratus kali lipat.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Penulisan assertion dan pemeriksaan kualitas data otomatis</h3></summary>
 
-  <p><strong>Brief:</strong> Penulisan assertion dan pemeriksaan kualitas data otomatis — Membangun gerbang validasi sederhana di dalam skrip EDA agar cacat data terdeteksi lebih awal.</p>
+  <p><strong>Brief:</strong> Subbab 13C membahas penulisan assertion dan pemeriksaan kualitas data otomatis dengan cakupan inti pernyataan assert untuk rentang nilai.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 13C: Membangun gerbang validasi sederhana di dalam skrip EDA agar cacat data terdeteksi lebih awal.</p>
+  <p>Setelah menyelesaikan 13C, pembaca mampu membangun gerbang validasi sederhana di dalam skrip EDA agar cacat data terdeteksi lebih awal.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pernyataan assert untuk rentang nilai, keunikan kunci primer, proporsi null maksimal, dan skema kolom wajib.</p>
@@ -2140,16 +2140,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan inspeksi visual manual semata sehingga perubahan skema pada pembaruan data bulanan lolos tak terdeteksi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Strategi manajemen memori dan pencegahan salinan berlebihan</h3></summary>
 
-  <p><strong>Brief:</strong> Strategi manajemen memori dan pencegahan salinan berlebihan — Menekan pemakaian RAM puncak selama rantai transformasi agar notebook tetap responsif.</p>
+  <p><strong>Brief:</strong> Subbab 13D membahas strategi manajemen memori dan pencegahan salinan berlebihan dengan cakupan inti membuang kolom tak terpakai lebih awal.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 13D: Menekan pemakaian RAM puncak selama rantai transformasi agar notebook tetap responsif.</p>
+  <p>Setelah menyelesaikan 13D, pembaca mampu menekan pemakaian RAM puncak selama rantai transformasi agar notebook tetap responsif.</p>
 
   <h4>Poin bahasan</h4>
   <p>Membuang kolom tak terpakai lebih awal, menghapus objek antara (del), gc.collect(), dan efek downcast.</p>
@@ -2161,7 +2161,7 @@
   <p>Baca hanya kolom relevan via usecols, ubah kolom teks berulang ke category, lalu simpan hasil antara ke Parquet sebelum langkah berat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada dataset 2 juta baris dengan 40 kolom, memilih 10 kolom analisis dan mengubah 3 kolom kategori menurunkan RAM dari 1,4 GB menjadi sekitar 180 MB. Latihan: Urutkan dampak penghematan memori antara usecols, category, dan downcast float64 ke float32.</p>
+  <p>Contoh: Setelah optimasi tipe awal di Bab 6E, saat menggabungkan dua tabel 1 juta baris melalui merge() diikuti sort_values(), puncak RAM dapat melonjak 2,5x lipat bila tabel perantara tetap ditahan di variabel terpisah. Menghapus salinan lama dengan del dan memanggil gc.collect() menjaga pemakaian puncak tetap terkendali. Latihan: Jelaskan mengapa merangkai transformasi via pipe() mengurangi risiko penumpukan objek DataFrame perantara dibanding membuat df1..df5.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Manajemen memori terdistribusi lintas node berada di luar cakupan buku.</p>
@@ -2172,16 +2172,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menyimpan salinan df_temp1 sampai df_temp10 tetap hidup di memori notebook sambil mengeluhkan laptop lambat.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Mengetahui kapan harus beralih dari pandas ke alat lain</h3></summary>
 
-  <p><strong>Brief:</strong> Mengetahui kapan harus beralih dari pandas ke alat lain — Mengenali batas praktis pandas lokal agar analis tahu kapan SQL, DuckDB, Polars, atau Spark lebih sesuai.</p>
+  <p><strong>Brief:</strong> Subbab 13E membahas mengetahui kapan harus beralih dari pandas ke alat lain dengan cakupan inti heuristik rasio ukuran berkas terhadap ram (aturan 3x–5x).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 13E: Mengenali batas praktis pandas lokal agar analis tahu kapan SQL, DuckDB, Polars, atau Spark lebih sesuai.</p>
+  <p>Setelah menyelesaikan 13E, pembaca mampu mengenali batas praktis pandas lokal agar analis tahu kapan SQL, DuckDB, Polars, atau Spark lebih sesuai.</p>
 
   <h4>Poin bahasan</h4>
   <p>Heuristik rasio ukuran berkas terhadap RAM (aturan 3x–5x), kebutuhan pemrosesan berjuta-juta baris per menit, dan keunggulan SQL untuk filter awal.</p>
@@ -2204,7 +2204,7 @@
   <h4>Kesalahan umum</h4>
   <p>Memaksakan pandas memuat data puluhan gigabyte secara lokal padahal sumber aslinya sudah berada di server SQL.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
 </details>
@@ -2217,10 +2217,10 @@
   <details>
   <summary><h3>A. Arsitektur Figure, Axes, dan keunggulan antarmuka OOP</h3></summary>
 
-  <p><strong>Brief:</strong> Arsitektur Figure, Axes, dan keunggulan antarmuka OOP — Membedakan antarmuka negara pyplot (plt.plot) dari antarmuka berorientasi objek (fig, ax = plt.subplots()).</p>
+  <p><strong>Brief:</strong> Subbab 14A membahas arsitektur figure, axes, dan keunggulan antarmuka oop dengan cakupan inti hierarki figure (kanvas).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 14A: Membedakan antarmuka negara pyplot (plt.plot) dari antarmuka berorientasi objek (fig, ax = plt.subplots()).</p>
+  <p>Setelah menyelesaikan 14A, pembaca mampu membedakan antarmuka negara pyplot (plt.plot) dari antarmuka berorientasi objek (fig, ax = plt.subplots()).</p>
 
   <h4>Poin bahasan</h4>
   <p>Hierarki Figure (kanvas), Axes (area plot tunggal), Axis (sumbu x/y), Artists, dan penataan banyak panel.</p>
@@ -2243,16 +2243,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mencampur panggilan plt.* dan ax.* secara acak sehingga perubahan label jatuh pada panel yang keliru.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Grafik garis, batang, dan batang horizontal untuk perbandingan</h3></summary>
 
-  <p><strong>Brief:</strong> Grafik garis, batang, dan batang horizontal untuk perbandingan — Memilih dan menyusun grafik dasar guna menampilkan tren waktu dan peringkat kategori secara jujur.</p>
+  <p><strong>Brief:</strong> Subbab 14B membahas grafik garis, batang, dan batang horizontal untuk perbandingan dengan cakupan inti ax.plot() untuk deret waktu.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 14B: Memilih dan menyusun grafik dasar guna menampilkan tren waktu dan peringkat kategori secara jujur.</p>
+  <p>Setelah menyelesaikan 14B, pembaca mampu memilih dan menyusun grafik dasar guna menampilkan tren waktu dan peringkat kategori secara jujur.</p>
 
   <h4>Poin bahasan</h4>
   <p>ax.plot() untuk deret waktu, ax.bar() vs ax.barh() untuk kategori berlabel panjang, serta kewajiban sumbu y mulai dari nol pada diagram batang.</p>
@@ -2264,7 +2264,7 @@
   <p>Gunakan barh() terurut untuk kategori lebih dari 5 item agar teks terbaca horizontal tanpa diputar miring; tambahkan label nilai bila jumlah batang ringkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Membandingkan omzet 6 cabang dari Rp92 juta hingga Rp105 juta dengan sumbu y dimulai dari Rp90 juta membuat perbedaan 14% tampak seolah 300% lebih besar. Memulai dari 0 menjaga kejujuran skala. Latihan: Kapan grafik garis boleh tidak dimulai dari nol?</p>
+  <p>Contoh: Membandingkan omzet 6 cabang dari Rp92 juta hingga Rp105 juta dengan sumbu y dimulai dari Rp90 juta membuat perbedaan 14,1% (Rp105 juta vs Rp92 juta) tampak 7,5 kali lipat (650% lebih tinggi) karena tinggi batang di atas Rp90 juta adalah 15 vs 2. Memulai dari 0 menjaga kejujuran skala. Latihan: Kapan grafik garis boleh tidak dimulai dari nol?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dashboard interaktif web dibahas di Buku 24–26.</p>
@@ -2275,16 +2275,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai diagram lingkaran (pie chart) untuk membandingkan 10 kategori yang nilainya hampir sama.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Histogram dan scatter plot untuk melihat sebaran serta hubungan</h3></summary>
 
-  <p><strong>Brief:</strong> Histogram dan scatter plot untuk melihat sebaran serta hubungan — Mengungkap bentuk distribusi satu variabel dan pola pasangan dua variabel numerik.</p>
+  <p><strong>Brief:</strong> Subbab 14C membahas histogram dan scatter plot untuk melihat sebaran serta hubungan dengan cakupan inti ax.hist(bins=...).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 14C: Mengungkap bentuk distribusi satu variabel dan pola pasangan dua variabel numerik.</p>
+  <p>Setelah menyelesaikan 14C, pembaca mampu mengungkap bentuk distribusi satu variabel dan pola pasangan dua variabel numerik.</p>
 
   <h4>Poin bahasan</h4>
   <p>ax.hist(bins=...), pemilihan jumlah bin, ax.scatter(alpha=..., s=...), dan penanganan overplotting pada ribuan titik.</p>
@@ -2307,16 +2307,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan histogram yang terlalu sedikit binnya (mis. bins=4) sebagai distribusi seragam.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>D. Kustomisasi warna, tipografi, anotasi, dan skala log</h3></summary>
 
-  <p><strong>Brief:</strong> Kustomisasi warna, tipografi, anotasi, dan skala log — Meningkatkan kejelasan pesan grafik lewat hirarki visual, penandaan titik penting, dan format angka lokal.</p>
+  <p><strong>Brief:</strong> Subbab 14D membahas kustomisasi warna, tipografi, anotasi, dan skala log dengan cakupan inti anotasi ax.annotate().</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 14D: Meningkatkan kejelasan pesan grafik lewat hirarki visual, penandaan titik penting, dan format angka lokal.</p>
+  <p>Setelah menyelesaikan 14D, pembaca mampu meningkatkan kejelasan pesan grafik lewat hirarki visual, penandaan titik penting, dan format angka lokal.</p>
 
   <h4>Poin bahasan</h4>
   <p>Anotasi ax.annotate(), ax.axvline()/axhline() untuk garis referensi, FuncFormatter untuk satuan Rupiah/persen, dan set_yscale('log').</p>
@@ -2339,16 +2339,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memenuhi grafik dengan warna pelangi mencolok, garis kisi tebal, dan legenda yang menutupi titik data.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Menyimpan grafik tajam untuk laporan dan presentasi</h3></summary>
 
-  <p><strong>Brief:</strong> Menyimpan grafik tajam untuk laporan dan presentasi — Mengekspor gambar dengan resolusi, rasio aspek, dan margin rapi tanpa terpotong.</p>
+  <p><strong>Brief:</strong> Subbab 14E membahas menyimpan grafik tajam untuk laporan dan presentasi dengan cakupan inti fig.savefig(path.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 14E: Mengekspor gambar dengan resolusi, rasio aspek, dan margin rapi tanpa terpotong.</p>
+  <p>Setelah menyelesaikan 14E, pembaca mampu mengekspor gambar dengan resolusi, rasio aspek, dan margin rapi tanpa terpotong.</p>
 
   <h4>Poin bahasan</h4>
   <p>fig.savefig(path, dpi=300, bbox_inches='tight'), perbedaan raster PNG vs vektor SVG/PDF, dan ukuran kanvas proporsional.</p>
@@ -2371,7 +2371,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengambil tangkapan layar grafik kecil di notebook sehingga tulisan sumbu tampak buram saat diperbesar.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a></p>
   </details>
 
 </details>
@@ -2384,10 +2384,10 @@
   <details>
   <summary><h3>A. Filosofi data rapi dan antarmuka axes-level vs figure-level</h3></summary>
 
-  <p><strong>Brief:</strong> Filosofi data rapi dan antarmuka axes-level vs figure-level — Memahami perbedaan fungsi axes-level (histplot, boxplot) dari fungsi figure-level (displot, relplot, catplot).</p>
+  <p><strong>Brief:</strong> Subbab 15A membahas filosofi data rapi dan antarmuka axes-level vs figure-level dengan cakupan inti pemetaan x.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 15A: Memahami perbedaan fungsi axes-level (histplot, boxplot) dari fungsi figure-level (displot, relplot, catplot).</p>
+  <p>Setelah menyelesaikan 15A, pembaca mampu memahami perbedaan fungsi axes-level (histplot, boxplot) dari fungsi figure-level (displot, relplot, catplot).</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemetaan x, y, hue, style, size ke nama kolom DataFrame; kembalian objek Axes vs FacetGrid.</p>
@@ -2410,16 +2410,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengirim tabel format lebar hasil pivot mentah ke fungsi relplot/catplot sehingga sulit memetakan kategori hue.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot</h3></summary>
 
-  <p><strong>Brief:</strong> Membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot — Memilih representasi distribusi yang tepat untuk melihat pemusatan, sebaran, ekor, dan multimodality.</p>
+  <p><strong>Brief:</strong> Subbab 15B membahas membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot dengan cakupan inti perbandingan kekuatan boxplot (ringkas kuartil/outlier.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 15B: Memilih representasi distribusi yang tepat untuk melihat pemusatan, sebaran, ekor, dan multimodality.</p>
+  <p>Setelah menyelesaikan 15B, pembaca mampu memilih representasi distribusi yang tepat untuk melihat pemusatan, sebaran, ekor, dan multimodality.</p>
 
   <h4>Poin bahasan</h4>
   <p>Perbandingan kekuatan boxplot (ringkas kuartil/outlier, menyembunyikan dua puncak) vs violinplot (menampakkan kepadatan) vs histplot/ecdfplot.</p>
@@ -2442,16 +2442,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan barplot rata-rata untuk membandingkan distribusi miring tanpa memperlihatkan sebaran atau jumlah observasi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a>; <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a>; <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Hubungan multivariat: scatterplot, regplot, dan pairplot</h3></summary>
 
-  <p><strong>Brief:</strong> Hubungan multivariat: scatterplot, regplot, dan pairplot — Mengeksplorasi hubungan antar beberapa variabel numerik secara serentak.</p>
+  <p><strong>Brief:</strong> Subbab 15C membahas hubungan multivariat: scatterplot, regplot, dan pairplot dengan cakupan inti sns.scatterplot dengan hue/style/size.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 15C: Mengeksplorasi hubungan antar beberapa variabel numerik secara serentak.</p>
+  <p>Setelah menyelesaikan 15C, pembaca mampu mengeksplorasi hubungan antar beberapa variabel numerik secara serentak.</p>
 
   <h4>Poin bahasan</h4>
   <p>sns.scatterplot dengan hue/style/size, sns.regplot/lmplot untuk garis tren linear cepat, dan sns.pairplot(corner=True).</p>
@@ -2474,16 +2474,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menjalankan pairplot pada 20 kolom sekaligus sehingga menghasilkan 400 grafik mikroskopis tak terbaca.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>D. Matriks korelasi dan heatmap yang bersih</h3></summary>
 
-  <p><strong>Brief:</strong> Matriks korelasi dan heatmap yang bersih — Menyajikan pola asosiasi dan tabel silang 2D dalam format warna yang mudah dipindai.</p>
+  <p><strong>Brief:</strong> Subbab 15D membahas matriks korelasi dan heatmap yang bersih dengan cakupan inti sns.heatmap(corr.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 15D: Menyajikan pola asosiasi dan tabel silang 2D dalam format warna yang mudah dipindai.</p>
+  <p>Setelah menyelesaikan 15D, pembaca mampu menyajikan pola asosiasi dan tabel silang 2D dalam format warna yang mudah dipindai.</p>
 
   <h4>Poin bahasan</h4>
   <p>sns.heatmap(corr, annot=True, fmt='.2f', cmap='coolwarm', center=0, mask=triu), dan pemilihan palet diverging vs sequential.</p>
@@ -2506,16 +2506,16 @@
   <h4>Kesalahan umum</h4>
   <p>Lupa menetapkan center=0 pada palet diverging sehingga korelasi +0,1 tampak berwarna netral dan mendistorsi interpretasi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a>; <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a>; <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Kisi multi-panel (FacetGrid) untuk perbandingan antar segmen</h3></summary>
 
-  <p><strong>Brief:</strong> Kisi multi-panel (FacetGrid) untuk perbandingan antar segmen — Memecah satu pertanyaan visual menjadi beberapa sub-grafik berskala sumbu seragam menurut kategori.</p>
+  <p><strong>Brief:</strong> Subbab 15E membahas kisi multi-panel (facetgrid) untuk perbandingan antar segmen dengan cakupan inti facetgrid.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 15E: Memecah satu pertanyaan visual menjadi beberapa sub-grafik berskala sumbu seragam menurut kategori.</p>
+  <p>Setelah menyelesaikan 15E, pembaca mampu memecah satu pertanyaan visual menjadi beberapa sub-grafik berskala sumbu seragam menurut kategori.</p>
 
   <h4>Poin bahasan</h4>
   <p>FacetGrid, relplot/catplot dengan parameter col, row, col_wrap, serta penyelarasan skala sumbu sharex/sharey.</p>
@@ -2538,7 +2538,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mematikan penyelarasan sumbu y tanpa catatan jelas sehingga pembaca mengira volume panel kecil setara panel besar.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
 </details>
@@ -2551,10 +2551,10 @@
   <details>
   <summary><h3>A. Audit univariat menyeluruh untuk numerik dan kategorikal</h3></summary>
 
-  <p><strong>Brief:</strong> Audit univariat menyeluruh untuk numerik dan kategorikal — Memeriksa distribusi, kelengkapan, dan kejanggalan setiap kolom tunggal sebelum mengaitkan antar kolom.</p>
+  <p><strong>Brief:</strong> Subbab 16A membahas audit univariat menyeluruh untuk numerik dan kategorikal dengan cakupan inti profil otomatis per kolom: tipe data.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 16A: Memeriksa distribusi, kelengkapan, dan kejanggalan setiap kolom tunggal sebelum mengaitkan antar kolom.</p>
+  <p>Setelah menyelesaikan 16A, pembaca mampu memeriksa distribusi, kelengkapan, dan kejanggalan setiap kolom tunggal sebelum mengaitkan antar kolom.</p>
 
   <h4>Poin bahasan</h4>
   <p>Profil otomatis per kolom: tipe data, % null, kardinalitas, min/Q1/median/Q3/max, mean/std, dan frekuensi kategori teratas.</p>
@@ -2577,16 +2577,16 @@
   <h4>Kesalahan umum</h4>
   <p>Melompati audit univariat dan langsung membuat heatmap korelasi dari data yang masih memuat kode -999.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Analisis bivariat dan perbandingan antar segmen</h3></summary>
 
-  <p><strong>Brief:</strong> Analisis bivariat dan perbandingan antar segmen — Menguji hubungan antara variabel target dengan fitur kategorikal maupun numerik secara seimbang.</p>
+  <p><strong>Brief:</strong> Subbab 16B membahas analisis bivariat dan perbandingan antar segmen dengan cakupan inti pasangan numerik-numerik (scatter + pearson/spearman).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 16B: Menguji hubungan antara variabel target dengan fitur kategorikal maupun numerik secara seimbang.</p>
+  <p>Setelah menyelesaikan 16B, pembaca mampu menguji hubungan antara variabel target dengan fitur kategorikal maupun numerik secara seimbang.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pasangan numerik-numerik (scatter + Pearson/Spearman), numerik-kategorikal (boxplot + median/IQR), kategorikal-kategorikal (crosstab % baris).</p>
@@ -2609,16 +2609,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menarik kesimpulan dari grup berisi n=4 yang kebetulan memiliki tingkat kegagalan 50%.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>C. Mewaspadai paradoks Simpson dan variabel perancu</h3></summary>
 
-  <p><strong>Brief:</strong> Mewaspadai paradoks Simpson dan variabel perancu — Mendeteksi situasi ketika tren agregat berbalik arah setelah data dipecah menurut sub-kelompok.</p>
+  <p><strong>Brief:</strong> Subbab 16C membahas mewaspadai paradoks simpson dan variabel perancu dengan cakupan inti agregasi tidak seimbang.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 16C: Mendeteksi situasi ketika tren agregat berbalik arah setelah data dipecah menurut sub-kelompok.</p>
+  <p>Setelah menyelesaikan 16C, pembaca mampu mendeteksi situasi ketika tren agregat berbalik arah setelah data dipecah menurut sub-kelompok.</p>
 
   <h4>Poin bahasan</h4>
   <p>Agregasi tidak seimbang, variabel pengacau (confounder), dan cara memeriksanya lewat crosstab serta FacetGrid.</p>
@@ -2641,16 +2641,16 @@
   <h4>Kesalahan umum</h4>
   <p>Melaporkan angka rata-rata gabungan tanpa memeriksa pergeseran bauran segmen.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>D. Analisis kohort retensi dasar dengan pandas</h3></summary>
 
-  <p><strong>Brief:</strong> Analisis kohort retensi dasar dengan pandas — Mengukur berapa persen kelompok pengguna baru yang kembali bertransaksi pada bulan-bulan berikutnya.</p>
+  <p><strong>Brief:</strong> Subbab 16D membahas analisis kohort retensi dasar dengan pandas dengan cakupan inti penentuan bulan akuisisi (cohort_month).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 16D: Mengukur berapa persen kelompok pengguna baru yang kembali bertransaksi pada bulan-bulan berikutnya.</p>
+  <p>Setelah menyelesaikan 16D, pembaca mampu mengukur berapa persen kelompok pengguna baru yang kembali bertransaksi pada bulan-bulan berikutnya.</p>
 
   <h4>Poin bahasan</h4>
   <p>Penentuan bulan akuisisi (cohort_month), indeks umur kohort (cohort_index), pivot_table nunique pengguna, dan heatmap persentase.</p>
@@ -2673,16 +2673,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membagi seluruh kolom retensi dengan total pengguna semua bulan alih-alih ukuran awal masing-masing kohort.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat temuan, batasan data, dan hipotesis tindak lanjut</h3></summary>
 
-  <p><strong>Brief:</strong> Mencatat temuan, batasan data, dan hipotesis tindak lanjut — Memisahkan fakta yang terbukti di data dari dugaan sebab-akibat yang masih memerlukan eksperimen lanjutan.</p>
+  <p><strong>Brief:</strong> Subbab 16E membahas mencatat temuan, batasan data, dan hipotesis tindak lanjut dengan cakupan inti struktur log temuan: fakta + bukti angka + grafik pendukung + kemungkinan bias + rekomendasi validasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 16E: Memisahkan fakta yang terbukti di data dari dugaan sebab-akibat yang masih memerlukan eksperimen lanjutan.</p>
+  <p>Setelah menyelesaikan 16E, pembaca mampu memisahkan fakta yang terbukti di data dari dugaan sebab-akibat yang masih memerlukan eksperimen lanjutan.</p>
 
   <h4>Poin bahasan</h4>
   <p>Struktur log temuan: Fakta + Bukti Angka + Grafik Pendukung + Kemungkinan Bias + Rekomendasi Validasi.</p>
@@ -2705,7 +2705,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyajikan dugaan kausal sebagai kepastian bisnis tanpa catatan batasan sampel.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -2718,10 +2718,10 @@
   <details>
   <summary><h3>A. Studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel</h3></summary>
 
-  <p><strong>Brief:</strong> Studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel — Menyatukan tabel pesanan, item transaksi, pelanggan, dan produk ke satu tabel analitik bersih.</p>
+  <p><strong>Brief:</strong> Subbab 17A membahas studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel dengan cakupan inti pemeriksaan skema 4 tabel.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 17A: Menyatukan tabel pesanan, item transaksi, pelanggan, dan produk ke satu tabel analitik bersih.</p>
+  <p>Setelah menyelesaikan 17A, pembaca mampu menyatukan tabel pesanan, item transaksi, pelanggan, dan produk ke satu tabel analitik bersih.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pemeriksaan skema 4 tabel, pembersihan duplikasi/retur, validasi tipe tanggal, dan rekonsiliasi omzet pasca-merge.</p>
@@ -2744,16 +2744,16 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung menggabungkan empat tabel besar lalu membersihkan duplikat setelahnya sehingga omzet melambung ganda.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Studi kasus 1: segmentasi RFM pelanggan menggunakan pandas</h3></summary>
 
-  <p><strong>Brief:</strong> Studi kasus 1: segmentasi RFM pelanggan menggunakan pandas — Mengelompokkan pelanggan berdasarkan kebaruan (Recency), frekuensi (Frequency), dan nilai belanja (Monetary).</p>
+  <p><strong>Brief:</strong> Subbab 17B membahas studi kasus 1: segmentasi rfm pelanggan menggunakan pandas dengan cakupan inti perhitungan r.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 17B: Mengelompokkan pelanggan berdasarkan kebaruan (Recency), frekuensi (Frequency), dan nilai belanja (Monetary).</p>
+  <p>Setelah menyelesaikan 17B, pembaca mampu mengelompokkan pelanggan berdasarkan kebaruan (Recency), frekuensi (Frequency), dan nilai belanja (Monetary).</p>
 
   <h4>Poin bahasan</h4>
   <p>Perhitungan R, F, M via groupby, pemberian skor kuartil via qcut, dan pemetaan label segmen bisnis.</p>
@@ -2776,16 +2776,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tanggal komputer hari ini (today) untuk menghitung Recency pada dataset historis tahun lalu.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>C. Studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi</h3></summary>
 
-  <p><strong>Brief:</strong> Studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi — Mengevaluasi tren omzet bulanan, kontribusi Pareto 80/20 produk, serta performa tiap kanal pemasaran.</p>
+  <p><strong>Brief:</strong> Subbab 17C membahas studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi dengan cakupan inti resampling bulanan.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 17C: Mengevaluasi tren omzet bulanan, kontribusi Pareto 80/20 produk, serta performa tiap kanal pemasaran.</p>
+  <p>Setelah menyelesaikan 17C, pembaca mampu mengevaluasi tren omzet bulanan, kontribusi Pareto 80/20 produk, serta performa tiap kanal pemasaran.</p>
 
   <h4>Poin bahasan</h4>
   <p>Resampling bulanan, persentase kontribusi kumulatif (cumsum), identifikasi kategori penyumbang margin, dan perbandingan AOV per kanal.</p>
@@ -2808,16 +2808,16 @@
   <h4>Kesalahan umum</h4>
   <p>Membandingkan omzet total antar bulan tanpa menormalisasi jumlah hari kalender (Februari vs Januari).</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>D. Studi kasus 2: EDA operasional layanan dan waktu respons (SLA)</h3></summary>
 
-  <p><strong>Brief:</strong> Studi kasus 2: EDA operasional layanan dan waktu respons (SLA) — Menganalisis tiket dukungan pelanggan, waktu tunggu, serta persentase pelanggaran target layanan.</p>
+  <p><strong>Brief:</strong> Subbab 17D membahas studi kasus 2: eda operasional layanan dan waktu respons (sla) dengan cakupan inti distribusi miring waktu penyelesaian.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 17D: Menganalisis tiket dukungan pelanggan, waktu tunggu, serta persentase pelanggaran target layanan.</p>
+  <p>Setelah menyelesaikan 17D, pembaca mampu menganalisis tiket dukungan pelanggan, waktu tunggu, serta persentase pelanggaran target layanan.</p>
 
   <h4>Poin bahasan</h4>
   <p>Distribusi miring waktu penyelesaian, persentil ke-50/90/95, identifikasi jam sibuk (heatmap hari x jam), dan perbandingan antar tim.</p>
@@ -2840,16 +2840,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menilai performa tim layanan hanya dari rata-rata durasi sehingga menutupi ekor keluhan panjang.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>E. Refleksi kualitas keputusan dan penentuan metrik pantauan lanjut</h3></summary>
 
-  <p><strong>Brief:</strong> Refleksi kualitas keputusan dan penentuan metrik pantauan lanjut — Menerjemahkan temuan dua studi kasus menjadi metrik pantauan berkala dan eksperimen verifikasi.</p>
+  <p><strong>Brief:</strong> Subbab 17E membahas refleksi kualitas keputusan dan penentuan metrik pantauan lanjut dengan cakupan inti membedakan metrik laporan sesaat dari kpi pantauan.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 17E: Menerjemahkan temuan dua studi kasus menjadi metrik pantauan berkala dan eksperimen verifikasi.</p>
+  <p>Setelah menyelesaikan 17E, pembaca mampu menerjemahkan temuan dua studi kasus menjadi metrik pantauan berkala dan eksperimen verifikasi.</p>
 
   <h4>Poin bahasan</h4>
   <p>Membedakan metrik laporan sesaat dari KPI pantauan, penentuan ambang peringatan, dan pencatatan asumsi dataset.</p>
@@ -2872,7 +2872,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyajikan daftar 15 grafik tanpa menyimpulkan satu tindakan prioritas yang paling berdampak.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
 </details>
@@ -2885,10 +2885,10 @@
   <details>
   <summary><h3>A. Merapikan notebook eksplorasi menjadi laporan yang terbaca</h3></summary>
 
-  <p><strong>Brief:</strong> Merapikan notebook eksplorasi menjadi laporan yang terbaca — Menyusun urutan narasi dari konteks bisnis, temuan utama, hingga lampiran teknis agar mudah dipahami pembaca nonteknis.</p>
+  <p><strong>Brief:</strong> Subbab 18A membahas merapikan notebook eksplorasi menjadi laporan yang terbaca dengan cakupan inti pola piramida terbalik.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 18A: Menyusun urutan narasi dari konteks bisnis, temuan utama, hingga lampiran teknis agar mudah dipahami pembaca nonteknis.</p>
+  <p>Setelah menyelesaikan 18A, pembaca mampu menyusun urutan narasi dari konteks bisnis, temuan utama, hingga lampiran teknis agar mudah dipahami pembaca nonteknis.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pola piramida terbalik, penghapusan sel gagal atau output panjang, pemisahan kode utilitas ke file .py, dan penggunaan judul deskriptif.</p>
@@ -2911,16 +2911,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengirim notebook berantakan sepanjang 80 sel berisi traceback error dan kode coba-coba kepada manajer.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>B. Prinsip desain grafik yang jujur dan tahan salah tafsir</h3></summary>
 
-  <p><strong>Brief:</strong> Prinsip desain grafik yang jujur dan tahan salah tafsir — Mengaudit visualisasi akhir dari distorsi skala, dekorasi berlebihan, dan ambiguitas label.</p>
+  <p><strong>Brief:</strong> Subbab 18B membahas prinsip desain grafik yang jujur dan tahan salah tafsir dengan cakupan inti daftar periksa kejujuran visual: sumbu nol pada batang.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 18B: Mengaudit visualisasi akhir dari distorsi skala, dekorasi berlebihan, dan ambiguitas label.</p>
+  <p>Setelah menyelesaikan 18B, pembaca mampu mengaudit visualisasi akhir dari distorsi skala, dekorasi berlebihan, dan ambiguitas label.</p>
 
   <h4>Poin bahasan</h4>
   <p>Daftar periksa kejujuran visual: sumbu nol pada batang, satuan jelas, periode waktu tercantum, ukuran sampel (n), dan warna konsisten.</p>
@@ -2943,16 +2943,16 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai dua sumbu y dengan skala berbeda untuk memaksa dua garis yang tidak berkaitan tampak seolah berkorelasi kuat.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/users/index.html">Panduan Pengguna Resmi Matplotlib (User Guide)</a>; <a href="https://seaborn.pydata.org/tutorial.html">Tutorial Resmi seaborn</a></p>
   </details>
 
   <details>
   <summary><h3>C. Daftar periksa etika data, privasi, dan dokumentasi asumsi</h3></summary>
 
-  <p><strong>Brief:</strong> Daftar periksa etika data, privasi, dan dokumentasi asumsi — Memastikan praktik EDA menghormati kerahasiaan data pribadi dan transparansi keterbatasan sampel.</p>
+  <p><strong>Brief:</strong> Subbab 18C membahas daftar periksa etika data, privasi, dan dokumentasi asumsi dengan cakupan inti anonimisasi id/nama/email sebelum berbagi grafik atau sampel csv.</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 18C: Memastikan praktik EDA menghormati kerahasiaan data pribadi dan transparansi keterbatasan sampel.</p>
+  <p>Setelah menyelesaikan 18C, pembaca mampu memastikan praktik EDA menghormati kerahasiaan data pribadi dan transparansi keterbatasan sampel.</p>
 
   <h4>Poin bahasan</h4>
   <p>Anonimisasi ID/nama/email sebelum berbagi grafik atau sampel CSV, kepatuhan izin penggunaan data, dan pencatatan jejak filter.</p>
@@ -2975,16 +2975,16 @@
   <h4>Kesalahan umum</h4>
   <p>Mengunggah berkas CSV pelanggan asli lengkap dengan nomor kontak ke repositori Git publik.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>D. Glosarium cepat pola kode pandas dan NumPy paling sering dipakai</h3></summary>
 
-  <p><strong>Brief:</strong> Glosarium cepat pola kode pandas dan NumPy paling sering dipakai — Merangkum perintah esensial menjadi lembar referensi satu halaman untuk mempercepat pekerjaan harian.</p>
+  <p><strong>Brief:</strong> Subbab 18D membahas glosarium cepat pola kode pandas dan numpy paling sering dipakai dengan cakupan inti pola seleksi (.loc/.iloc/query).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 18D: Merangkum perintah esensial menjadi lembar referensi satu halaman untuk mempercepat pekerjaan harian.</p>
+  <p>Setelah menyelesaikan 18D, pembaca mampu merangkum perintah esensial menjadi lembar referensi satu halaman untuk mempercepat pekerjaan harian.</p>
 
   <h4>Poin bahasan</h4>
   <p>Pola seleksi (.loc/.iloc/query), pembersihan (isna/fillna/drop_duplicates), agregasi (groupby.agg/transform), reshape (merge/pivot_table/melt), dan plot.</p>
@@ -3007,16 +3007,16 @@
   <h4>Kesalahan umum</h4>
   <p>Menyalin kode dari forum tanpa memahami efek default seperti inplace, dropna, atau ddof.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
   <details>
   <summary><h3>E. Jembatan belajar ke probabilitas, visualisasi BI, dan pemodelan</h3></summary>
 
-  <p><strong>Brief:</strong> Jembatan belajar ke probabilitas, visualisasi BI, dan pemodelan — Memetakan rute pengembangan keterampilan pembaca setelah menuntaskan fondasi eksplorasi data.</p>
+  <p><strong>Brief:</strong> Subbab 18E membahas jembatan belajar ke probabilitas, visualisasi bi, dan pemodelan dengan cakupan inti kaitan eda menuju penalaran probabilitas/bayes (buku 23).</p>
 
   <h4>Tujuan</h4>
-  <p>Hasil belajar 18E: Memetakan rute pengembangan keterampilan pembaca setelah menuntaskan fondasi eksplorasi data.</p>
+  <p>Setelah menyelesaikan 18E, pembaca mampu memetakan rute pengembangan keterampilan pembaca setelah menuntaskan fondasi eksplorasi data.</p>
 
   <h4>Poin bahasan</h4>
   <p>Kaitan EDA menuju penalaran probabilitas/Bayes (Buku 23), visualisasi bisnis/BI (Buku 24–26), serta regresi/eksperimen (Buku 20–21).</p>
@@ -3039,7 +3039,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menganggap selesai belajar sains data hanya setelah menguasai sintaks library tanpa melatih penalaran statistik.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/user_guide/index.html">Panduan Pengguna Resmi pandas (User Guide)</a>; <a href="https://numpy.org/doc/stable/user/index.html">Panduan Pengguna Resmi NumPy (User Guide)</a></p>
   </details>
 
 </details>
