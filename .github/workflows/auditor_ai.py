@@ -1,6 +1,5 @@
 import json
 import os
-import random
 import re
 import subprocess
 import sys
@@ -113,21 +112,42 @@ def collect_api_keys() -> list[tuple[str, str]]:
             if 1 <= idx <= 74 and idx not in numbered:
                 numbered[idx] = (f"GEMINI_API_KEY_{idx:02d}", val)
 
-    keys: list[tuple[str, str]] = [numbered[idx] for idx in sorted(numbered)]
+    keys: list[tuple[str, str]] = []
+    seen_values: set[str] = set()
+    dup_count = 0
+    for idx in sorted(numbered):
+        name, val = numbered[idx]
+        if val in seen_values:
+            dup_count += 1
+            continue
+        seen_values.add(val)
+        keys.append((name, val))
 
     fallback = secrets_map.get("GEMINI_API_KEY", "").strip()
-    if fallback and all(v != fallback for _, v in keys):
-        keys.append(("GEMINI_API_KEY", fallback))
+    if fallback:
+        if fallback in seen_values:
+            dup_count += 1
+        else:
+            seen_values.add(fallback)
+            keys.append(("GEMINI_API_KEY", fallback))
+
+    if dup_count:
+        print(f"[INFO] Deduplikasi key: {dup_count} secret bernilai duplikat dilewati.", file=sys.stderr)
 
     if not keys:
         return []
 
-    run_id = os.environ.get("GITHUB_RUN_ID", "")
     run_num = int(os.environ.get("GITHUB_RUN_NUMBER", "1") or 1)
     run_attempt = int(os.environ.get("GITHUB_RUN_ATTEMPT", "1") or 1)
-    shuffled = list(keys)
-    random.Random(f"{run_id}-{run_num}-{run_attempt}-{time.time_ns()}").shuffle(shuffled)
-    return shuffled
+    # Rotasi deterministik round-robin berbasis GITHUB_RUN_NUMBER agar sesi paralel
+    # mulai dari slot key berbeda tanpa saling tabrakan; retry juga bergeser maju.
+    start_idx = (run_num - 1 + (run_attempt - 1) * 7) % len(keys)
+    rotated = keys[start_idx:] + keys[:start_idx]
+    print(
+        f"[INFO] Slot round-robin: run #{run_num} (attempt {run_attempt}) -> "
+        f"indeks {start_idx + 1}/{len(keys)} ({rotated[0][0]})"
+    )
+    return rotated
 
 
 def model_capability_score(model_id: str) -> tuple[int, int, int, int]:
@@ -264,11 +284,18 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
     """
     last_err = ""
     key_cooldown_until: dict[str, float] = {}
+    # Blacklist kuota harian (RPD / PerDay) per-(model_id, key_name):
+    # tidak di-reset pada pass ke-2, namun key tetap boleh dipakai di model lain.
+    daily_exhausted: set[tuple[str, str]] = set()
     skip_models: set[str] = set()
 
     for pass_idx, pass_models in enumerate((models, MODEL_PRIORITY)):
         if pass_idx == 1:
-            print("[INFO] Menunggu 10 detik agar kuota TPM/RPM per-menit pulih sebelum percobaan ulang...", file=sys.stderr)
+            print(
+                f"[INFO] Menunggu 10 detik agar kuota TPM/RPM per-menit pulih sebelum pass ke-2 "
+                f"({len(daily_exhausted)} pasangan model/key tetap di-blacklist RPD)...",
+                file=sys.stderr,
+            )
             time.sleep(10.0)
             key_cooldown_until.clear()
 
@@ -281,6 +308,8 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
             model_zero_quota_count = 0
 
             for key_name, api_key in keys:
+                if (model_id, key_name) in daily_exhausted:
+                    continue
                 now = time.time()
                 if now < key_cooldown_until.get(key_name, 0.0):
                     continue
@@ -319,7 +348,7 @@ def call_gemini(prompt: str, keys: list[tuple[str, str]], models: list[str]) -> 
                             else:
                                 low_err = err_body.lower()
                                 if "perday" in low_err or "requestsperday" in low_err:
-                                    key_cooldown_until[key_name] = time.time() + 3600.0
+                                    daily_exhausted.add((model_id, key_name))
                                 else:
                                     m_delay = re.search(r'"retryDelay"\s*:\s*"(\d+)s"', err_body)
                                     delay_sec = min(float(m_delay.group(1)) if m_delay else 15.0, 25.0)
