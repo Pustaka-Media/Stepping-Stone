@@ -2,4411 +2,2472 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> metode khusus persamaan orde satu — substitusi, persamaan eksak, Bernoulli, Riccati, dan Clairaut — beserta solusi singularnya; teori keberadaan serta keunikan menjadi milik Buku 02, pengantar formulasi serta model dasar menjadi milik cabang Calculus Buku 35, metode numerik penyelesaiannya menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Bidang:</strong> 01. MATEMATIKA | <strong>Cabang:</strong> 09. Persamaan Diferensial | <strong>Rumpun:</strong> 01. Teori Keberadaan dan Metode Lanjutan Orde Satu | <strong>Berkas:</strong> Blueprint Buku 01.md</p>
+
+<p><strong>Batas Cakupan:</strong> metode khusus persamaan diferensial orde satu (substitusi homogen, persamaan eksak, faktor integrasi satu peubah dan umum, Bernoulli, Riccati, Clairaut, Lagrange/d'Alembert, solusi singular, koefisien hampir-homogen, serta lintasan ortogonal); teori keberadaan serta keunikan menjadi milik Buku 02, pengantar formulasi serta model dasar menjadi milik cabang Calculus Buku 35, dan metode numerik penyelesaiannya menjadi milik cabang Ilmu Komputer [S1][S2][S3].</p>
 
 <details>
-<summary><h2>Bab 1: Substitusi untuk persamaan homogen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui mengganti nisbah peubah; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan substitusi untuk persamaan homogen sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Substitusi untuk Persamaan Homogen</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membedah persamaan diferensial orde satu homogen berderajat nol melalui substitusi rasio $v = y/x$ hingga tereduksi menjadi persamaan terpisah [S1][S2].</p>
   <details>
-  <summary><h3>A. Mengganti nisbah peubah</h3></summary>
-
+  <summary><h3>A. Fungsi homogen berderajat $n$ dan uji skala</h3></summary>
+  <p><strong>Catatan:</strong> Menilai keseragaman derajat tiap suku sebelum memilih substitusi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengganti nisbah peubah secara tepat dalam rangkaian substitusi untuk persamaan homogen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengganti nisbah peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menguji apakah $f(tx, ty) = t^n f(x, y)$ dan menentukan derajat homogenitasnya [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengganti nisbah peubah dalam substitusi untuk persamaan homogen</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi $f(tx, ty) = t^n f(x, y)$</li>
+    <li>Kasus penting $n=0$ untuk $y' = F(y/x)$</li>
+    <li>Uji rasio $M(x,y)$ dan $N(x,y)$ berderajat sama</li>
+    <li>Contoh fungsi tak homogen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengganti nisbah peubah, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — mengganti nisbah peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi untuk persamaan homogen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fungsi $f(x,y)$ disebut homogen berderajat $n$ bila $f(tx,ty) = t^n f(x,y)$ untuk setiap $t > 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengganti nisbah peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengganti nisbah peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ganti $x \to tx$ dan $y \to ty$, faktorkan pangkat $t$, lalu periksa apakah seluruh suku memiliki pangkat $t$ identik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang substitusi untuk persamaan homogen yang memuat mengganti nisbah peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada mengganti nisbah peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengganti nisbah peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengganti nisbah peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $M(x,y)=x^2+y^2$ dan $N(x,y)=xy$, keduanya berderajat $n=2$ sehingga $y' = -(x^2+y^2)/(xy)$ homogen berderajat $0$. Latihan: uji $f(x,y)=x^3+2xy^2+1$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi untuk persamaan homogen. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema keberadaan serta keunikan Picard-Lindelöf menjadi milik Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengganti nisbah peubah meletakkan bekal bagi seluruh rangkaian substitusi untuk persamaan homogen. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi landasan bagi Bab 1B dan Bab 10 (reduksi ke homogen) [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengganti nisbah peubah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira istilah <em>homogen</em> di orde satu sama artinya dengan ruas kanan nol pada persamaan linear [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Substitusi baku $v = y/x$ dan bentuk terpisah</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah $y' = F(y/x)$ menjadi persamaan variabel terpisah dalam $(x, v)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian substitusi untuk persamaan homogen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menurunkan $x\,dv/dx = F(v) - v$ dan mengintegralkannya [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam substitusi untuk persamaan homogen</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Substitusi $y = vx$</li>
+    <li>Aturan hasil kali $y' = v + x\,dv/dx$</li>
+    <li>Pemisahan $dv/(F(v)-v) = dx/x$</li>
+    <li>Substitusi balik $v = y/x$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di substitusi untuk persamaan homogen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dengan $y = vx$ ($x \ne 0$), persamaan $y' = F(y/x)$ berubah menjadi $x \frac{dv}{dx} = F(v) - v$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ganti $y$ dan $y'$, pisahkan $v$ ke kiri dan $x$ ke kanan, integralkan kedua sisi, lalu kembalikan $v = y/x$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y' = (x^2+y^2)/(xy) = v^{-1} + v$, substitusi memberi $x\,dv/dx = 1/v \Rightarrow v\,dv = dx/x \Rightarrow \frac{1}{2}v^2 = \ln|x| + C$, sehingga $y^2 = 2x^2(\ln|x|+C)$. Latihan: selesaikan $y' = (y-x)/(y+x)$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini substitusi untuk persamaan homogen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengganti nisbah peubah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis numerik arah medan tidak dibahas di sini melainkan di cabang Ilmu Komputer [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengganti nisbah peubah" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Dipakai kembali pada Bab 1C–F dan Bab 17 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam substitusi untuk persamaan homogen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menambahkan suku $v$ saat menurunkan $y = vx$ sehingga menulis $y' = x\,dv/dx$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Solusi hilang saat membagi $F(v) - v = 0$</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga solusi garis lurus $y = v_0 x$ yang bisa lenyap saat pemisahan variabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian substitusi untuk persamaan homogen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mencari seluruh akar $F(v_0) - v_0 = 0$ dan mengujinya sebagai solusi [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam substitusi untuk persamaan homogen</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Akar $v_0$ dari $F(v) - v = 0$</li>
+    <li>Solusi garis lurus $y = v_0 x$</li>
+    <li>Pemeriksaan apakah termasuk keluarga umum</li>
+    <li>Syarat domain $x \ne 0$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi untuk persamaan homogen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap akar riil $v_0$ dari $F(v) - v = 0$ menghasilkan solusi konstan $v(x)=v_0$, yakni $y = v_0 x$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sebelum membagi dengan $F(v)-v$, catat seluruh akarnya dan uji langsung ke persamaan diferensial awal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y' = (y/x) + (y/x)^2 - 1$, $F(v)-v = v^2 - 1 = 0$ memberi dua solusi garis $y = x$ dan $y = -x$. Latihan: cek apakah $y=x$ memenuhi persamaan [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi untuk persamaan homogen. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Amplop solusi singular umum dibahas penuh pada Bab 9 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi kelengkapan solusi Bab 15 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam substitusi untuk persamaan homogen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi dengan $F(v)-v$ tanpa mencatat akar-akar yang membuat penyebut nol [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Alternatif substitusi $u = x/y$ saat aljabar lebih ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Memilih $x = uy$ ketika fungsi memuat $x/y$ di argumen transenden.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian substitusi untuk persamaan homogen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memutuskan kapan $x=uy$ lebih sederhana dari $y=vx$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam substitusi untuk persamaan homogen</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bentuk $dx/dy = G(x/y)$</li>
+    <li>Turunan $dx/dy = u + y\,du/dy$</li>
+    <li>Pemisahan $du/(G(u)-u) = dy/y$</li>
+    <li>Pengembalian $u = x/y$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam substitusi untuk persamaan homogen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk $dx/dy = G(x/y)$ ($y \ne 0$), substitusi $x = uy$ memberi $y \frac{du}{dy} = G(u) - u$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah $dx/dy$ lebih sederhana daripada $dy/dx$; jika ya, gunakan $x=uy$ dan kembalikan ke $x/y$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi untuk persamaan homogen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(x + y e^{x/y})\,dy - y\,dx = 0$, tulis $dx/dy = x/y + e^{x/y} = u + e^u$, memberi $y\,du/dy = e^u \Rightarrow -e^{-u} = \ln|y| + C$, yakni $e^{-x/y} + \ln|y| = C_1$. Latihan: selesaikan $x\,dy - (y + xe^{y/x})\,dx = 0$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam substitusi untuk persamaan homogen. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas integral tak elementer non-standar [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan substitusi untuk persamaan homogen dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pelengkap langsung Bab 1B [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memaksa memakai $y=vx$ pada argumen $e^{x/y}$ hingga muncul integral rumit [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
+  <summary><h3>E. Koordinat polar untuk persamaan homogen tertentu</h3></summary>
+  <p><strong>Catatan:</strong> Trik substitusi $x = r\cos\theta, y = r\sin\theta$ pada ekspresi $x^2+y^2$ dan $x\,dy - y\,dx$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian substitusi untuk persamaan homogen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memilih substitusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memakai $x\,dy - y\,dx = r^2 d\theta$ dan $x\,dx + y\,dy = r\,dr$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memilih substitusi dalam substitusi untuk persamaan homogen</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Identitas $x\,dx + y\,dy = r\,dr$</li>
+    <li>Identitas $x\,dy - y\,dx = r^2 d\theta$</li>
+    <li>Bentuk spiral logaritmik</li>
+    <li>Pengembalian ke $(x,y)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memilih substitusi dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (latihan memilih substitusi) diurai lebih dulu, sebab kekeliruan pada substitusi untuk persamaan homogen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam koordinat polar, $x^2+y^2 = r^2$, $x\,dx+y\,dy = r\,dr$, dan $x\,dy-y\,dx = r^2 d\theta$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memilih substitusi bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memilih substitusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kelompokkan suku menjadi kombinasi $x\,dx+y\,dy$ dan $x\,dy-y\,dx$, ubah ke $(r,\theta)$, lalu integralkan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi untuk persamaan homogen diambil kasus yang memuat latihan memilih substitusi, lalu latihan memilih substitusi dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memilih substitusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memilih substitusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(x-y)\,dx + (x+y)\,dy = 0$, susun $(x\,dx+y\,dy) + (x\,dy-y\,dx) = 0 \Rightarrow r\,dr + r^2 d\theta = 0 \Rightarrow dr/r = -d\theta$, menghasilkan $r = C e^{-\theta}$. Latihan: selesaikan $(x+y)\,dx + (y-x)\,dy = 0$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam substitusi untuk persamaan homogen. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemodelan lintasan gaya sentral penuh berada di Fisika [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan substitusi untuk persamaan homogen dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dipakai kembali pada Bab 18 (keluarga kurva polar) [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan memilih substitusi, kekeliruan khas pembaca adalah tertukar antara latihan memilih substitusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis $x\,dy - y\,dx = r\,d\theta$ (kurang pangkat dua pada $r$) [S2].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>F. Masalah nilai awal (IVP) dan batas interval solusi</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan konstanta $C$ dan domain terluas memuat $x_0$ tanpa singularitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian substitusi untuk persamaan homogen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keeksakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $C$ dan menyebutkan interval validitas solusi homogen [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam substitusi untuk persamaan homogen</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Substitusi $(x_0, y_0)$ ke solusi implisit</li>
+    <li>Pengecekan $x \ne 0$ di titik awal</li>
+    <li>Pemilihan cabang akar tanda $\pm$</li>
+    <li>Uji turunan balik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa keeksakan dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa keeksakan) diurai lebih dulu, sebab kekeliruan pada substitusi untuk persamaan homogen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Interval validitas adalah selang terbuka terluas memuat $x_0$ tempat solusi terdiferensialkan tanpa membagi nol [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa keeksakan bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa keeksakan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Masukkan $(x_0, y_0)$ ke hasil integrasi untuk mengunci $C$, lalu periksa batas $x=0$ atau $F(v)=v$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi substitusi untuk persamaan homogen diambil kasus yang memuat memeriksa keeksakan, lalu memeriksa keeksakan dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa keeksakan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa keeksakan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari solusi Bab 1B $y^2 = 2x^2(\ln|x|+C)$ dengan $y(1) = -2$: didapat $4 = 2C \Rightarrow C=2$, maka $y = -x\sqrt{2(\ln x + 2)}$ valid pada $x > e^{-2}$. Latihan: ulangi bila $y(-1)=2$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini substitusi untuk persamaan homogen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema perpanjangan maksimal formal dibahas di Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih substitusi" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal substitusi untuk persamaan homogen untuk dipakai pada bab berikutnya, "Persamaan eksak". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan substitusi untuk persamaan homogen dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 1 menuju persamaan eksak Bab 2 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa keeksakan, kekeliruan khas pembaca adalah tertukar antara memeriksa keeksakan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis $y = \pm x\sqrt{\dots}$ tanpa memilih tanda negatif sesuai $y(1)=-2$ [S1].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Persamaan eksak</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui syarat turunan silang; Mencari fungsi potensial; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan eksak sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Persamaan Eksak</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas diferensial total $d\psi = M\,dx + N\,dy = 0$, syarat uji eksak, serta konstruksi fungsi potensial $\psi(x,y) = C$ [S1].</p>
   <details>
-  <summary><h3>A. Syarat turunan silang</h3></summary>
-
+  <summary><h3>A. Diferensial total dan syarat perlu-cukup keeksakan</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan uji $M_y = N_x$ pada daerah terhubung sederhana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat turunan silang secara tepat dalam rangkaian persamaan eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok syarat turunan silang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memeriksa keeksakan persamaan $M(x,y)\,dx + N(x,y)\,dy = 0$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok syarat turunan silang dalam persamaan eksak</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Diferensial total $d\psi = \psi_x dx + \psi_y dy$</li>
+    <li>Teorema Clairaut $\psi_{xy} = \psi_{yx}$</li>
+    <li>Syarat domain terhubung sederhana</li>
+    <li>Kasus gagal $M_y \ne N_x$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: syarat turunan silang dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (syarat turunan silang) diurai lebih dulu, sebab kekeliruan pada persamaan eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada daerah persegi panjang $R$ dengan $M, N, M_y, N_x$ kontinu, persamaan $M\,dx + N\,dy = 0$ eksak jika dan hanya jika $\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada syarat turunan silang bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal syarat turunan silang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $\partial M/\partial y$ dan $\partial N/\partial x$ secara terpisah; jika identik pada domain $R$, lanjutkan ke pencarian potensial $\psi$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan eksak diambil kasus yang memuat syarat turunan silang, lalu syarat turunan silang dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data syarat turunan silang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga syarat turunan silang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(2xy + 3)\,dx + (x^2 - 1)\,dy = 0$: $M_y = 2x$ dan $N_x = 2x$ (eksak!). Sebaliknya, $(x+y)\,dx + x^2 dy = 0$ memberi $M_y=1 \ne 2x=N_x$ (tidak eksak). Latihan: uji $(e^y + 2x)\,dx + (xe^y - 4y)\,dy = 0$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan eksak. Ruang subbab berikutnya ("Mencari fungsi potensial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Domain berlubang (bukan terhubung sederhana) seperti $\frac{-y\,dx+x\,dy}{x^2+y^2}$ hanya eksak lokal [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, syarat turunan silang meletakkan bekal bagi seluruh rangkaian persamaan eksak. Ke depan, hasilnya diteruskan ke "Mencari fungsi potensial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan eksak dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat langsung Bab 3 dan Bab 4 (faktor integrasi) [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar uji menjadi $M_x = N_y$ sehingga salah menilai persamaan eksak [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Mencari fungsi potensial</h3></summary>
-
+  <summary><h3>B. Mencari fungsi potensial $\psi(x,y)$ lewat integrasi bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Langkah baku mengintegralkan $M$ terhadap $x$ lalu menurunkan terhadap $y$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari fungsi potensial secara tepat dalam rangkaian persamaan eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencari fungsi potensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menentukan $\psi(x,y) = C$ lengkap dengan fungsi sisa $h(y)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencari fungsi potensial dalam persamaan eksak</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>$\psi(x,y) = \int M(x,y)\,dx + h(y)$</li>
+    <li>Turunkan terhadap $y$ dan samakan dengan $N$</li>
+    <li>Pembatalan seluruh suku yang memuat $x$</li>
+    <li>Penulisan solusi implisit $\psi(x,y) = C$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencari fungsi potensial, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — mencari fungsi potensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan eksak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $\psi_x = M$ dan $\psi_y = N$, maka $\psi(x,y) = \int M\,dx + h(y)$ dengan $h'(y) = N - \frac{\partial}{\partial y}\int M\,dx$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencari fungsi potensial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencari fungsi potensial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Integralkan $M$ terhadap $x$ (tahan $y$ konstan), turunkan hasilnya terhadap $y$, cocokkan dengan $N$ untuk mencari $h'(y)$, lalu integralkan $h'(y)$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan eksak yang memuat mencari fungsi potensial: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada mencari fungsi potensial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencari fungsi potensial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencari fungsi potensial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari $(2xy+3)\,dx + (x^2-1)\,dy = 0$: $\psi = x^2y + 3x + h(y)$; $\psi_y = x^2 + h'(y) = x^2 - 1 \Rightarrow h'(y)=-1 \Rightarrow h(y)=-y$. Solusi: $x^2y + 3x - y = C$. Latihan: cari potensial $(e^y+2x)\,dx + (xe^y-4y)\,dy = 0$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan eksak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Syarat turunan silang") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas integral garis medan vektor 3D (Kalkulus Vektor) [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat turunan silang" sebagai bekal masuk; tanpa bekal itu, mencari fungsi potensial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai penuh di Bab 13 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan konstanta fungsi $h(y)$ dan hanya menulis $+ C$ saat mengintegralkan $M$ terhadap $x$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Metode pengelompokan pasangan diferensial eksak</h3></summary>
+  <p><strong>Catatan:</strong> Cara cepat mengenali pola $d(xy), d(x/y), d(x^2+y^2)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persamaan eksak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan persamaan eksak sederhana dalam satu baris [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam persamaan eksak</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>$x\,dy + y\,dx = d(xy)$</li>
+    <li>$(y\,dx - x\,dy)/y^2 = d(x/y)$</li>
+    <li>$2x\,dx + 2y\,dy = d(x^2+y^2)$</li>
+    <li>Kelebihan untuk pemeriksaan cepat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada persamaan eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengelompokan menyusun ulang $M\,dx + N\,dy$ menjadi jumlah diferensial elementer $\sum d\phi_j = 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pasangkan suku silang yang simetris, tulis dalam bentuk $d(\cdots)$, lalu integralkan serempak [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan eksak yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $(y + 2x)\,dx + (x - 3y^2)\,dy = 0$: kelompokkan $(y\,dx + x\,dy) + 2x\,dx - 3y^2 dy = 0 \Rightarrow d(xy + x^2 - y^3) = 0 \Rightarrow xy + x^2 - y^3 = C$. Latihan: kelompokkan $(y\cos x + 2)\,dx + \sin x\,dy = 0$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan eksak. Ruang subbab sebelumnya ("Mencari fungsi potensial") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk ekspresi panjang, gunakan metode sistematis Bab 2B [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari fungsi potensial" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempercepat perhitungan Bab 4 (faktor integrasi umum) [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda ketika menulis $d(x/y)$ sebagai $(x\,dy - y\,dx)/y^2$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Verifikasi solusi implisit melalui penurunan implisit</h3></summary>
+  <p><strong>Catatan:</strong> Bukti satu baris bahwa $\psi(x,y)=C$ benar-benar menyelesaikan persamaan asal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan eksak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa ulang ketepatan solusi implisit tanpa mengulang integrasi [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persamaan eksak</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hitung $\psi_x\,dx + \psi_y\,dy = 0$</li>
+    <li>Cocokkan kembali terhadap $M$ dan $N$</li>
+    <li>Deteksi suku $x$ atau $y$ yang tertinggal</li>
+    <li>Uji syarat awal $(x_0, y_0)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada persamaan eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Solusi $\psi(x,y) = C$ terverifikasi bila $\partial\psi/\partial x = M$ dan $\partial\psi/\partial y = N$ (hingga faktor tak nol sama) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Turunkan $\psi(x,y)$ secara parsial terhadap $x$ dan $y$; jika satu saja tidak cocok, periksa ulang perhitungan $h'(y)$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $\psi = x^2y + 3x - y$: $\psi_x = 2xy+3 = M$ dan $\psi_y = x^2-1 = N$ (lulus tepat!). Latihan: verifikasi solusi Bab 2C [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan eksak. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan pembuktian domain validitas [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Disiplin audit untuk Bab 13 dan Bab 15 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis konstanta $C$ di sisi kiri dan membiarkan turunan konstanta tidak menjadi nol [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>E. Masalah nilai awal dan solusi eksplisit bila memungkinkan</h3></summary>
+  <p><strong>Catatan:</strong> Mengisolasi $y(x)$ dari $\psi(x,y)=C$ saat aljabar memungkinkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian persamaan eksak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keeksakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menentukan $C$ dan menyatakan $y$ eksplisit bila kuadratik atau linear [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam persamaan eksak</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Substitusi $(x_0, y_0)$ ke $\psi(x,y)=C$</li>
+    <li>Penarikan rumus kuadratik untuk $y(x)$</li>
+    <li>Pemilihan cabang tanda yang memuat $y_0$</li>
+    <li>Peringatan titik di mana $N(x_0, y_0) = 0$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keeksakan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa keeksakan) diurai lebih dulu, sebab kekeliruan pada persamaan eksak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Berdasarkan Teorema Fungsi Implisit, $\psi(x,y)=C$ mendefinisikan fungsi lokal $y(x)$ dekat $(x_0, y_0)$ bila $N(x_0, y_0) \ne 0$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keeksakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keeksakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusikan $(x_0, y_0)$ ke $\psi$ untuk mengunci $C$, lalu periksa apakah $y$ dapat diisolasi secara aljabar [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan eksak yang memuat memeriksa keeksakan: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa keeksakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keeksakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keeksakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari $xy + x^2 - y^3 = C$ dengan $(1,1)$: $C = 1+1-1 = 1$. Di titik ini $N(1,1) = x - 3y^2 = -2 \ne 0$, sehingga kurva lokal $y(x)$ terjamin halus. Latihan: cari $y(x)$ eksplisit pada $y^2 + 2xy + x = 4$ melalui $(1,1)$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan eksak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema Fungsi Implisit umum berada pada Kalkulus Lanjut [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan eksak untuk dipakai pada bab berikutnya, "Faktor integrasi satu peubah". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 2 menuju faktor integrasi Bab 3 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa $N(x_0, y_0) = 0$ yang menghasilkan garis singgung vertikal [S3].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Faktor integrasi satu peubah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui bergantung x saja; Bergantung y saja; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan faktor integrasi satu peubah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Faktor Integrasi Satu Peubah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengubah persamaan tak eksak menjadi eksak melalui faktor integrasi $\mu(x)$ atau $\mu(y)$ [S1].</p>
   <details>
-  <summary><h3>A. Bergantung x saja</h3></summary>
-
+  <summary><h3>A. Konsep faktor integrasi $\mu(x,y)$ dan syarat keeksakan baru</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan seluruh persamaan dengan $\mu \ne 0$ agar $(\mu M)_y = (\mu N)_x$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu bergantung x saja secara tepat dalam rangkaian faktor integrasi satu peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bergantung x saja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan persamaan parsial bagi faktor integrasi $\mu$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bergantung x saja dalam faktor integrasi satu peubah</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Persamaan baru $\mu M\,dx + \mu N\,dy = 0$</li>
+    <li>Ekspansi $(\mu M)_y = (\mu N)_x$</li>
+    <li>Penyederhanaan $M\mu_y - N\mu_x = (N_x - M_y)\mu$</li>
+    <li>Kewaspadaan terhadap akar $\mu = 0$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bergantung x saja sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — bergantung x saja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor integrasi satu peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Faktor integrasi $\mu(x,y)$ memenuhi $M \mu_y - N \mu_x = (N_x - M_y)\mu$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bergantung x saja diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bergantung x saja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji syarat khusus apakah $\mu$ bergantung hanya pada $x$ atau hanya pada $y$ sebelum mencoba bentuk umum [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bergantung x saja dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada bergantung x saja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bergantung x saja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bergantung x saja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $M=3xy+y^2, N=x^2+xy$: $M_y - N_x = (3x+2y)-(2x+y) = x+y \ne 0$ (tak eksak), sehingga perlu dicari $\mu$ [S1]. Latihan: hitung $M_y - N_x$ untuk $(y^2+2x)\,dx + xy\,dy = 0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor integrasi satu peubah. Ruang subbab berikutnya ("Bergantung y saja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bentuk faktor integrasi dua peubah dibahas pada Bab 4 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bergantung x saja meletakkan bekal bagi seluruh rangkaian faktor integrasi satu peubah. Ke depan, hasilnya diteruskan ke "Bergantung y saja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bergantung x saja sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bergantung y saja</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu bergantung y saja secara tepat dalam rangkaian faktor integrasi satu peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bergantung y saja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bergantung y saja dalam faktor integrasi satu peubah</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bergantung y saja dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (bergantung y saja) diurai lebih dulu, sebab kekeliruan pada faktor integrasi satu peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bergantung y saja bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bergantung y saja dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor integrasi satu peubah diambil kasus yang memuat bergantung y saja, lalu bergantung y saja dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bergantung y saja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bergantung y saja harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor integrasi satu peubah. Ruang subbab sebelumnya ("Bergantung x saja") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bergantung x saja" sebagai bekal masuk; tanpa bekal itu, bergantung y saja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan faktor integrasi satu peubah dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian faktor integrasi satu peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam faktor integrasi satu peubah</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor integrasi satu peubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor integrasi satu peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bergantung y saja") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bergantung y saja" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Dasar langsung Bab 3B–E [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor integrasi satu peubah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan tanda minus ketika mengurangkan $N_x - M_y$ vs $M_y - N_x$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Syarat dan rumus faktor integrasi $\mu(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Kasus saat $(M_y - N_x)/N$ hanya berupa fungsi dari $x$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian faktor integrasi satu peubah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $\mu(x) = \exp\left(\int \frac{M_y - N_x}{N}\,dx\right)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam faktor integrasi satu peubah</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat $p(x) = (M_y - N_x)/N$ bebas $y$</li>
+    <li>Rumus $\mu(x) = \exp(\int p(x)\,dx)$</li>
+    <li>Tidak perlu menambahkan $+C$ pada integral</li>
+    <li>Uji ulang keeksakan sesudah dikali $\mu(x)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor integrasi satu peubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $p(x) = \frac{M_y - N_x}{N}$ hanya bergantung pada $x$, maka $\mu(x) = \exp\left(\int p(x)\,dx\right)$ adalah faktor integrasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $(M_y - N_x)/N$, pastikan seluruh variabel $y$ lenyap, integralkan terhadap $x$, lalu ambil eksponensialnya [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $(3xy+y^2)\,dx + (x^2+xy)\,dy = 0$: $(M_y-N_x)/N = (x+y)/(x(x+y)) = 1/x$, sehingga $\mu(x) = e^{\ln x} = x$. Setelah dikali $x$: $(3x^2y+xy^2)\,dx + (x^3+x^2y)\,dy = 0$ eksak dengan solusi $x^3y + \frac{1}{2}x^2y^2 = C$. Latihan: cari $\mu(x)$ bagi $(2x+y^2)\,dx + xy\,dy = 0$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor integrasi satu peubah. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konstanta pengali sembarang pada $\mu$ tidak mengubah solusi [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Memperluas faktor integrasi persamaan linear $y'+py=q$ [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor integrasi satu peubah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah membagi $(M_y - N_x)$ dengan $M$ alih-alih $N$ ketika mencari $\mu(x)$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Syarat dan rumus faktor integrasi $\mu(y)$</h3></summary>
+  <p><strong>Catatan:</strong> Kasus simetris saat $(N_x - M_y)/M$ hanya berupa fungsi dari $y$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian faktor integrasi satu peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $\mu(y) = \exp\left(\int \frac{N_x - M_y}{M}\,dy\right)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam faktor integrasi satu peubah</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat $q(y) = (N_x - M_y)/M$ bebas $x$</li>
+    <li>Rumus $\mu(y) = \exp(\int q(y)\,dy)$</li>
+    <li>Perhatikan urutan tanda pembilang $N_x - M_y$</li>
+    <li>Pengujian ulang keeksakan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor integrasi satu peubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $q(y) = \frac{N_x - M_y}{M}$ hanya bergantung pada $y$, maka $\mu(y) = \exp\left(\int q(y)\,dy\right)$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bila uji $\mu(x)$ gagal (masih memuat $y$), balik menjadi $(N_x - M_y)/M$ dan periksa apakah seluruh $x$ lenyap [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y\,dx + (2x - ye^y)\,dy = 0$: $(N_x - M_y)/M = (2-1)/y = 1/y$, sehingga $\mu(y) = y$. Persamaan menjadi $y^2\,dx + (2xy - y^2 e^y)\,dy = 0$ yang eksak dengan solusi $xy^2 - (y^2-2y+2)e^y = C$. Latihan: cari $\mu(y)$ bagi $(2xy+y)\,dx + (x^2+2x+y)\,dy = 0$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini faktor integrasi satu peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila kedua uji gagal, beralih ke Bab 4 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor integrasi satu peubah untuk dipakai pada bab berikutnya, "Faktor integrasi umum". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Pasangan simetris Bab 3B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pembilang $M_y - N_x$ untuk $\mu(y)$ sehingga memperoleh pangkat terbalik $1/\mu(y)$ [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Kaitan dengan faktor integrasi persamaan linear orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa $\mu(x) = e^{\int p(x)\,dx}$ untuk $y'+p(x)y=q(x)$ adalah kasus khusus Bab 3B.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatukan dua metode orde satu ke dalam satu kerangka eksak [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tulis ulang $(p(x)y - q(x))\,dx + 1\,dy = 0$</li>
+    <li>$M_y = p(x)$ dan $N_x = 0$</li>
+    <li>$(M_y - N_x)/N = p(x)$</li>
+    <li>Konsistensi kedua rumus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $M=p(x)y-q(x)$ dan $N=1$, berlaku $\frac{M_y - N_x}{N} = p(x)$ sehingga $\mu(x) = e^{\int p(x)\,dx}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi rumus linear klasik sebagai akibat langsung dari uji keeksakan Bab 3B [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $y' + 2y = 4x$: tulis $(2y-4x)\,dx + dy = 0$; $p(x)=(2-0)/1=2$, maka $\mu(x)=e^{2x}$ dan persamaan menjadi eksak $d(ye^{2x}) = 4xe^{2x}\,dx$. Latihan: terapkan pada $y' + (1/x)y = x^2$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Latihan lengkap persamaan linear dasar ada di Calculus Buku 35 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penyatuan konseptual dalam cabang Persamaan Diferensial [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap faktor integrasi persamaan linear berbeda konsep dari Bab 3B [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Solusi ekstra atau hilang saat mengalikan dengan $\mu$</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa titik-titik tempat $\mu = 0$ atau $\mu$ tak terdefinisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji secara terpisah garis $\mu = 0$ terhadap persamaan awal [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kemungkinan munculnya solusi asing saat $\mu=0$</li>
+    <li>Kehilangan garis akibat domain $\mu$ tak terdefinisi</li>
+    <li>Uji substitusi langsung ke persamaan awal</li>
+    <li>Catatan batas domain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengalikan dengan $\mu(x,y)$ mempertahankan kesetaraan hanya pada daerah di mana $\mu$ berhingga dan $\mu \ne 0$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat himpunan nol dan singularitas $\mu$, lalu substitusikan garis-garis itu langsung ke PD awal [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 3C dengan $\mu(y) = y$, cek $y=0$ pada $y\,dx + (2x-ye^y)\,dy = 0$: terpenuhi ($0=0$), sehingga $y=0$ tetap solusi sah! Latihan: cek $x=0$ pada contoh Bab 3B [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis singularitas lanjut dibahas pada Bab 9 dan Buku 02 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 menuju Bab 4 (faktor integrasi umum) [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus solusi $y=0$ tanpa memeriksa apakah memenuhi persamaan awal [S2].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Faktor integrasi umum</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui mencari secara dugaan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan faktor integrasi umum sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Faktor Integrasi Umum</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas faktor integrasi ke fungsi gabungan seperti $\mu(x+y)$, $\mu(xy)$, $\mu(x^2+y^2)$, dan bentuk monom $x^a y^b$ [S2].</p>
   <details>
-  <summary><h3>A. Mencari secara dugaan</h3></summary>
-
+  <summary><h3>A. Faktor integrasi berbentuk fungsi $\mu(z)$ dengan $z = z(x,y)$</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan syarat satu peubah untuk gabungan $z(x,y)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari secara dugaan secara tepat dalam rangkaian faktor integrasi umum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencari secara dugaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan $\frac{1}{\mu}\frac{d\mu}{dz} = \frac{M_y - N_x}{N z_x - M z_y}$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencari secara dugaan dalam faktor integrasi umum</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Aturan rantai $\mu_x = \mu'(z)z_x$, $\mu_y = \mu'(z)z_y$</li>
+    <li>Substitusi ke $M\mu_y - N\mu_x = (N_x - M_y)\mu$</li>
+    <li>Syarat ruas kanan hanya fungsi $z$</li>
+    <li>Integrasi eksponensial</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencari secara dugaan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — mencari secara dugaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor integrasi umum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $r(z) = \frac{M_y - N_x}{N z_x - M z_y}$ hanya bergantung pada $z(x,y)$, maka $\mu(z) = \exp(\int r(z)\,dz)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencari secara dugaan diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencari secara dugaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih kandidat $z$ alami dari tampilan persamaan (seperti $xy$, $x+y$, atau $x^2+y^2$), hitung $r(z)$, dan cek apakah tersisa $z$ saja [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencari secara dugaan dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada mencari secara dugaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencari secara dugaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencari secara dugaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $z = xy$: $z_x = y, z_y = x$, sehingga uji menjadi $\frac{M_y - N_x}{Ny - Mx}$. Untuk $z = x+y$: $z_x=1, z_y=1$, menjadi $\frac{M_y - N_x}{N - M}$. Latihan: turunkan syarat untuk $z = x^2 + y^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor integrasi umum. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak ada algoritma tunggal untuk menebak $z$ pada PD acak [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencari secara dugaan meletakkan bekal bagi seluruh rangkaian faktor integrasi umum. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencari secara dugaan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian faktor integrasi umum. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam faktor integrasi umum</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor integrasi umum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor integrasi umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencari secara dugaan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari secara dugaan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian faktor integrasi umum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam faktor integrasi umum</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada faktor integrasi umum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor integrasi umum. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian faktor integrasi umum. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor integrasi umum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam faktor integrasi umum</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada faktor integrasi umum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor integrasi umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian faktor integrasi umum. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memilih substitusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih substitusi dalam faktor integrasi umum</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memilih substitusi dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (latihan memilih substitusi) diurai lebih dulu, sebab kekeliruan pada faktor integrasi umum umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memilih substitusi bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memilih substitusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor integrasi umum diambil kasus yang memuat latihan memilih substitusi, lalu latihan memilih substitusi dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memilih substitusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memilih substitusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor integrasi umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan faktor integrasi umum dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa keeksakan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian faktor integrasi umum. Pada akhir subbab, pembaca sanggup membedakan memeriksa keeksakan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor integrasi umum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keeksakan dalam faktor integrasi umum</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keeksakan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keeksakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor integrasi umum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keeksakan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keeksakan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keeksakan dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada memeriksa keeksakan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keeksakan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keeksakan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor integrasi umum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih substitusi" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor integrasi umum untuk dipakai pada bab berikutnya, "Persamaan Bernoulli". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keeksakan sebagai bahan mentahnya.</p>
-
+  <p>Memperluas Bab 3B–C secara langsung [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa keeksakan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor integrasi umum. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah tanda di penyebut ($Mz_y - Nz_x$) sehingga menghasilkan $1/\mu(z)$ [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>B. Penerapan faktor integrasi $\mu(xy)$ dan $\mu(x+y)$</h3></summary>
+  <p><strong>Catatan:</strong> Dua bentuk paling sering dijumpai pada persamaan simetris.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan persamaan dengan $\mu(xy)$ atau $\mu(x+y)$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk $y f(xy)\,dx + x g(xy)\,dy = 0$</li>
+    <li>Evaluasi $r(z)$ untuk $z=xy$</li>
+    <li>Bentuk bergantung $x+y$</li>
+    <li>Uji keeksakan ulang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $z = x+y$, syaratnya $\frac{M_y-N_x}{N-M} = r(x+y)$; pada $z = xy$, syaratnya $\frac{M_y-N_x}{Ny-Mx} = r(xy)$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan $z$, sederhanakan rasio sampai tinggal $z$, hitung $\mu(z)$, lalu selesaikan eksaknya [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $(y + xy^2)\,dx + (x - x^2y)\,dy = 0$ (coba $z=xy$): $M_y-N_x = 1+2xy - (1-2xy) = 4xy$, $Ny-Mx = -2x^2y^2 = -2z^2$, sehingga $r(z) = -2/z$ dan $\mu = (xy)^{-2}$. Latihan: selesaikan persamaan eksak hasilnya [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus non-integrabel di luar bahasan [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih Bab 4A dalam praktik [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menguji ulang apakah $M_y^{\text{baru}} = N_x^{\text{baru}}$ setelah dikalikan $\mu(z)$ [S2].</p>
+  </details>
+  <details>
+  <summary><h3>C. Faktor integrasi monom $\mu(x,y) = x^a y^b$</h3></summary>
+  <p><strong>Catatan:</strong> Mencari pasangan eksponen $(a, b)$ dengan menyamakan koefisien suku sejenis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan $(a, b)$ lewat sistem linear $2\times 2$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi $\mu = x^a y^b$</li>
+    <li>Bentuk $(x^a y^b M)_y = (x^a y^b N)_x$</li>
+    <li>Penyamaan koefisien tiap monom</li>
+    <li>Solusi SPL untuk $(a,b)$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengalikan persamaan polinomial dengan $\mu = x^a y^b$ menghasilkan syarat $(x^a y^b M)_y = (x^a y^b N)_x$ berupa identitas polinomial dalam $(a,b)$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kedua turunan parsial, cocokkan pangkat $(x,y)$ seletak, lalu selesaikan SPL $2\times 2$ untuk $a$ dan $b$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $(3y + 4xy^2)\,dx + (2x + 3x^2y)\,dy = 0$: mengalikan $x^a y^b$ dan menyamakan koefisien memberi $3(b+1)=2(a+1)$ dan $4(b+2)=3(a+2)$, menghasilkan $a=2, b=1$, jadi $\mu = x^2 y$. Solusi: $x^3 y^2 + x^4 y^3 = C$. Latihan: cek ulang keeksakan [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya efektif untuk persamaan berbentuk jumlah suku-suku pangkat (monom) [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Trik klasik kuat pada Bab 13 dan Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan konstanta $(a+1)$ terbalik di sisi $x$ dan $y$ [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Faktor integrasi bagi persamaan homogen $M\,dx + N\,dy = 0$</h3></summary>
+  <p><strong>Catatan:</strong> Rumus langsung $\mu(x,y) = \frac{1}{xM + yN}$ ketika $xM + yN \ne 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai $\mu = 1/(xM+yN)$ tanpa mencari substitusi $v=y/x$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teorema Euler untuk fungsi homogen $xM_x+yM_y = nM$</li>
+    <li>Bukti $(M/(xM+yN))_y = (N/(xM+yN))_x$</li>
+    <li>Kasus $xM + yN = 0$ (langsung $y = Cx$)</li>
+    <li>Perbandingan cepat vs Bab 1</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $M$ dan $N$ homogen berderajat sama dan $xM + yN \ne 0$, maka $\mu(x,y) = \frac{1}{xM + yN}$ adalah faktor integrasi [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $xM+yN$; jika tak nol, bagi persamaan dengannya lalu integralkan sebagai persamaan eksak [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $(x^2 + y^2)\,dx - xy\,dy = 0$: $xM + yN = x^3 + xy^2 - xy^2 = x^3$, sehingga $\mu = 1/x^3$ mengubah persamaan menjadi $(1/x + y^2/x^3)\,dx - (y/x^2)\,dy = 0$, eksak dengan solusi $\ln|x| - \frac{y^2}{2x^2} = C$. Latihan: cocokkan dengan metode Bab 1B [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bila $xM+yN \equiv 0$, maka $M\,dx+N\,dy=0$ langsung memberi $y\,dx-x\,dy=0 \Rightarrow y=Cx$ [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 1 dan Bab 2–3 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $\mu=1/(xM+yN)$ ketika derajat homogen $M$ dan $N$ tidak sama [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Ketidakunikan faktor integrasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa satu persamaan diferensial dapat memiliki tak hingga banyak faktor integrasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membentuk faktor integrasi baru $\tilde{\mu} = \mu \cdot g(\psi)$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jika $\mu$ faktor integrasi dan $\psi=C$ solusi, maka $\mu g(\psi)$ juga faktor integrasi</li>
+    <li>Bukti satu baris memakai $d(\psi)=0$</li>
+    <li>Pilihan paling sederhana bagi hitungan</li>
+    <li>Alasan dua mahasiswa bisa mendapat $\mu$ berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sembarang fungsi terdiferensialkan $g$ tak nol, $\tilde{\mu} = \mu(x,y)\,g(\psi(x,y))$ juga merupakan faktor integrasi [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cukup temukan satu faktor integrasi paling sederhana agar integrasi potensial cepat selesai [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $y\,dx - x\,dy = 0$, empat faktor integrasi sah sekaligus ialah $1/x^2$, $1/y^2$, $1/(xy)$, dan $1/(x^2+y^2)$, semuanya menghasilkan $y/x = C$. Latihan: verifikasi $1/(x^2+y^2)$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pencarian faktor integrasi umum melalui simetri Lie dibahas pada cabang lanjutan [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 menuju Bernoulli Bab 5 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira satu jawaban faktor integrasi salah hanya karena berbeda dari buku kunci [S2].</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Persamaan Bernoulli</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui mengganti peubah berpangkat; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan Bernoulli sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengulas persamaan non-linear $y' + P(x)y = Q(x)y^n$ yang dapat dilinearkan tepat melalui substitusi $v = y^{1-n}$ [S1].</p>
   <details>
-  <summary><h3>A. Mengganti peubah berpangkat</h3></summary>
-
+  <summary><h3>A. Bentuk baku Bernoulli dan identifikasi eksponen $n$</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali pola non-linear $y^n$ di ruas kanan beserta kasus khusus $n=0$ dan $n=1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengganti peubah berpangkat secara tepat dalam rangkaian persamaan Bernoulli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengganti peubah berpangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilah $P(x), Q(x),$ dan eksponen riil $n$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengganti peubah berpangkat dalam persamaan Bernoulli</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bentuk $y' + P(x)y = Q(x)y^n$</li>
+    <li>Kasus $n=0$ (linear biasa)</li>
+    <li>Kasus $n=1$ (terpisah)</li>
+    <li>Boleh untuk $n$ pecahan maupun negatif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengganti peubah berpangkat dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (mengganti peubah berpangkat) diurai lebih dulu, sebab kekeliruan pada persamaan Bernoulli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Persamaan Bernoulli berbentuk $y' + P(x)y = Q(x)y^n$ dengan $n \in \mathbb{R}$, $n \ne 0, 1$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengganti peubah berpangkat bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengganti peubah berpangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Normalisasi koefisien $y'$ menjadi $1$, kelompokkan suku linear $y$ di kiri, lalu baca pangkat $n$ pada $y^n$ di kanan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan Bernoulli diambil kasus yang memuat mengganti peubah berpangkat, lalu mengganti peubah berpangkat dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengganti peubah berpangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengganti peubah berpangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $xy' + y = x^2 y^2$, bagi dengan $x$ menjadi $y' + \frac{1}{x}y = xy^2$, sehingga $P=1/x, Q=x, n=2$. Latihan: tentukan $P, Q, n$ untuk $y' - 2y = e^x \sqrt{y}$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan Bernoulli. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jika ada suku $Q(x)$ bebas $y$ tambahan, bentuk berubah menjadi Riccati (Bab 6) [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengganti peubah berpangkat meletakkan bekal bagi seluruh rangkaian persamaan Bernoulli. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan Bernoulli dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Landasan Bab 5B–E dan Bab 12 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengganti peubah berpangkat, kekeliruan khas pembaca adalah tertukar antara mengganti peubah berpangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah tanda saat membaca $n$ pada $y' + y = 1/y^2$ (sebenarnya $n=-2$, bukan $n=2$) [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Linearisasi via substitusi $v = y^{1-n}$</h3></summary>
+  <p><strong>Catatan:</strong> Membagi seluruh persamaan dengan $y^n$ lalu memakai aturan rantai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persamaan Bernoulli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menurunkan persamaan linear $v' + (1-n)P(x)v = (1-n)Q(x)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam persamaan Bernoulli</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bagi kedua ruas dengan $y^n$</li>
+    <li>Substitusi $v = y^{1-n}$</li>
+    <li>Turunan $v' = (1-n)y^{-n} y'$</li>
+    <li>Persamaan linear baru dalam $v$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Bernoulli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Substitusi $v = y^{1-n}$ mereduksi Bernoulli menjadi linear orde satu: $v' + (1-n)P(x)v = (1-n)Q(x)$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung $1-n$, kalikan ke $P(x)$ dan $Q(x)$, selesaikan PD linear untuk $v(x)$, lalu kembalikan ke $y = v^{1/(1-n)}$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan Bernoulli yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari $y' + \frac{1}{x}y = xy^2$ ($n=2 \Rightarrow 1-n=-1$, $v=y^{-1}$): didapat $v' - \frac{1}{x}v = -x$. Faktor integrasi $\mu=1/x$ memberi $(v/x)' = -1 \Rightarrow v = -x^2 + Cx$, sehingga $y = \frac{1}{Cx - x^2}$. Latihan: selesaikan $y' - 2y = e^x \sqrt{y}$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Bernoulli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengganti peubah berpangkat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji solusi $y=0$ untuk $n>0$ dibahas di Bab 5D [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengganti peubah berpangkat" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 3D dengan metode Bernoulli [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengalikan faktor $(1-n)$ ke ruas kanan $Q(x)$ atau ke $P(x)$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Contoh Bernoulli sebagai model pertumbuhan logistik</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan aplikasi klasik $dP/dt = rP(1 - P/K)$ ($n=2$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan Bernoulli. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan Bernoulli.</p>
-
+  <p>Pembaca mampu menurunkan solusi tertutup logistik memakai substitusi Bernoulli [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persamaan Bernoulli</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bentuk $P' - rP = -(r/K)P^2$</li>
+    <li>Substitusi $v = P^{-1}$</li>
+    <li>Solusi $P(t) = \frac{K}{1 + C e^{-rt}}$</li>
+    <li>Batas asimptotik $P(t) \to K$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Bernoulli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Model logistik $P' = rP - \frac{r}{K}P^2$ adalah persamaan Bernoulli dengan $n=2$ dan solusi $P(t) = \frac{K}{1 + \left(\frac{K}{P_0}-1\right)e^{-rt}}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan $v = 1/P$ hingga menjadi linear $v' + rv = r/K$, selesaikan, lalu balikkan lagi ke $P$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan $K=1.000, r=0{,}5, P_0=200$: $(K/P_0 - 1) = 4$, sehingga $P(t) = \frac{1.000}{1+4e^{-0{,}5t}}$; di $t=0$ tepat $200$ dan saat $t \to \infty$ menuju $1.000$. Latihan: cari $t$ saat $P(t)=500$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Bernoulli. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis bifurkasi dan pemanenan logistik dibahas di Buku 02 / cabang Sistem Nonlinier [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Kaitan penting menuju pemodelan populasi [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Bernoulli. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah tanda pada eksponen $e^{+rt}$ sehingga populasi tidak menuju daya dukung $K$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Penanganan solusi trivial $y \equiv 0$ dan domain $y$</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kehilangan $y=0$ saat membagi dengan $y^n$ ($n>0$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian persamaan Bernoulli. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan Bernoulli.</p>
-
+  <p>Pembaca mampu memverifikasi kapan $y \equiv 0$ merupakan solusi dan kapan terlarang ($n<0$) [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam persamaan Bernoulli</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Saat $n>0$: $y \equiv 0$ selalu solusi trivial</li>
+    <li>Saat $n<0$: $y=0$ membuat $y^n$ tak terdefinisi</li>
+    <li>Batas singularitas pada $v(x)=0$ jika $n>1$</li>
+    <li>Pencatatan interval validitas IVP</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Bernoulli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk $n>0$, $y \equiv 0$ selalu merupakan solusi persamaan Bernoulli yang hilang saat pembagian oleh $y^n$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji syarat $n>0$ dan catat $y \equiv 0$ secara eksplisit; untuk IVP dengan $y_0=0$ dan $n \ge 1$, solusi uniknya ialah $y \equiv 0$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan Bernoulli yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y' + y = xy^2$ ($n=2$), $y(0)=0$ tidak bisa disubstitusikan ke $v=1/y$, namun langsung memberi solusi unik $y(x) \equiv 0$. Latihan: cek kasus $n=1/2$ dengan $y(0)=0$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan Bernoulli. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ketidakunikan saat $0 < n < 1$ dibahas penuh di Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menopang kelengkapan solusi Bab 15 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memaksakan substitusi $v=1/y$ saat syarat awal $y(0)=0$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>E. Generalisasi pola Bernoulli $f'(y)y' + P(x)f(y) = Q(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali bentuk mirip Bernoulli dengan $e^y, \ln y,$ atau $\sin y$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian persamaan Bernoulli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keeksakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan substitusi $v = f(y)$ untuk melinearkan persamaan [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam persamaan Bernoulli</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengenalan $f'(y)y' = dv/dx$</li>
+    <li>Contoh $v = e^y$ dan $v = \ln y$</li>
+    <li>Langkah linearisasi identik Bernoulli</li>
+    <li>Substitusi balik fungsi invers</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa keeksakan dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa keeksakan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Bernoulli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika suatu persamaan berbentuk $f'(y)y' + P(x)f(y) = Q(x)$, substitusi $v = f(y)$ langsung menghasilkan $v' + P(x)v = Q(x)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa keeksakan bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa keeksakan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Amati apakah koefisien di depan $y'$ tepat berupa turunan dari fungsi $y$ pada suku kedua [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan Bernoulli diambil kasus yang memuat memeriksa keeksakan, lalu memeriksa keeksakan dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa keeksakan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa keeksakan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $\cos(y)\,y' + \sin(y) = e^x$: tetapkan $v = \sin(y) \Rightarrow v' + v = e^x \Rightarrow v = \frac{1}{2}e^x + Ce^{-x}$, sehingga $\sin(y) = \frac{1}{2}e^x + Ce^{-x}$. Latihan: selesaikan $y'/y + 2\ln y = 4$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Bernoulli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Reduksi ke Riccati dibahas pada Bab 6 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan Bernoulli untuk dipakai pada bab berikutnya, "Persamaan Riccati". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan Bernoulli dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan keluwesan substitusi Bab 17 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa keeksakan, kekeliruan khas pembaca adalah tertukar antara memeriksa keeksakan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mencocokkan apakah turunan $f(y)$ benar-benar sama dengan faktor di depan $y'$ [S2].</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Persamaan Riccati</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui solusi khusus yang diketahui; Transformasi ke linier; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan Riccati sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengulas persamaan kuadratik non-linear $y' = P(x) + Q(x)y + R(x)y^2$ dan reduksinya menjadi Bernoulli saat satu solusi khusus diketahui [S2].</p>
   <details>
-  <summary><h3>A. Solusi khusus yang diketahui</h3></summary>
-
+  <summary><h3>A. Struktur baku Riccati dan keterkaitannya dengan Bernoulli</h3></summary>
+  <p><strong>Catatan:</strong> Memahami mengapa suku bebas $P(x)$ membuat Riccati tak terpecahkan oleh $v=y^{-1}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi khusus yang diketahui secara tepat dalam rangkaian persamaan Riccati. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solusi khusus yang diketahui dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali koefisien $P(x), Q(x), R(x)$ dalam bentuk baku [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok solusi khusus yang diketahui dalam persamaan Riccati</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bentuk $y' = P(x) + Q(x)y + R(x)y^2$</li>
+    <li>Kasus $P=0$ turun menjadi Bernoulli ($n=2$)</li>
+    <li>Kasus $R=0$ turun menjadi linear</li>
+    <li>Ketidaktersediaan rumus elementer umum</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solusi khusus yang diketahui dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — solusi khusus yang diketahui — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Riccati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Persamaan Riccati berbentuk $y' = P(x) + Q(x)y + R(x)y^2$ dengan $R(x) \not\equiv 0$ dan $P(x) \not\equiv 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solusi khusus yang diketahui bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solusi khusus yang diketahui dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Identifikasi ketiga fungsi koefisien $P, Q, R$ lalu periksa apakah ada solusi khusus sederhana $y_1(x)$ (konstan, $ax$, atau $x^k$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan Riccati diambil kasus yang memuat solusi khusus yang diketahui, lalu solusi khusus yang diketahui dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solusi khusus yang diketahui dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solusi khusus yang diketahui harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = 1 - x^2 + 2xy - y^2$: $P=1-x^2, Q=2x, R=-1$. Menguji $y_1(x) = x$ memberi $1 = 1-x^2+2x^2-x^2$ (cocok!). Latihan: cek apakah $y_1 = 1/x$ memenuhi $y' = -y^2 + 2/x^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Riccati. Ruang subbab berikutnya ("Transformasi ke linier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Transformasi Riccati ke ODE linear orde dua ($y = -u'/(Ru)$) disinggung ringkas pada Bab 6D [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solusi khusus yang diketahui meletakkan bekal bagi seluruh rangkaian persamaan Riccati. Ke depan, hasilnya diteruskan ke "Transformasi ke linier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan Riccati dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pengembangan langsung Bab 5 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada solusi khusus yang diketahui, kekeliruan khas pembaca adalah tertukar antara solusi khusus yang diketahui dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencoba menyelesaikan Riccati dengan substitusi $v=y^{-1}$ tanpa mengetahui satu solusi khusus lebih dulu [S2].</p>
   </details>
-
   <details>
-  <summary><h3>B. Transformasi ke linier</h3></summary>
-
+  <summary><h3>B. Reduksi Riccati ke Bernoulli via $y = y_1 + u$</h3></summary>
+  <p><strong>Catatan:</strong> Menggeser variabel menggunakan satu solusi khusus $y_1(x)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi ke linier secara tepat dalam rangkaian persamaan Riccati. Pada akhir subbab, pembaca sanggup membedakan transformasi ke linier dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan Riccati.</p>
-
+  <p>Pembaca mampu menurunkan persamaan Bernoulli $u' = (Q+2Ry_1)u + Ru^2$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok transformasi ke linier dalam persamaan Riccati</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Substitusi $y = y_1 + u$</li>
+    <li>Pembatalan suku bebas $y_1' = P + Qy_1 + Ry_1^2$</li>
+    <li>Bentuk Bernoulli $u' - (Q+2Ry_1)u = Ru^2$</li>
+    <li>Solusi umum $y = y_1 + 1/v$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transformasi ke linier sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — transformasi ke linier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Riccati. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $y_1(x)$ satu solusi khusus Riccati, substitusi $y = y_1 + 1/v$ langsung memberi persamaan linear $v' + (Q + 2Ry_1)v = -R$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transformasi ke linier diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi transformasi ke linier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi $y_1$ terlebih dulu, hitung koefisien $Q+2Ry_1$ dan $-R$, selesaikan linear untuk $v$, lalu tulis $y = y_1 + 1/v$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi ke linier dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada transformasi ke linier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transformasi ke linier yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transformasi ke linier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari Bab 6A ($y_1=x, Q=2x, R=-1$): $Q+2Ry_1 = 2x - 2x = 0$, sehingga $v' = 1 \Rightarrow v = x + C$. Solusi umum: $y = x + \frac{1}{x+C}$. Latihan: selesaikan $y' = 2/x^2 - y^2$ dengan $y_1=1/x$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Riccati dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Solusi khusus yang diketahui") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan lupa menguji apakah $y_1$ sendiri termasuk sebagai limit $C \to \infty$ [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Solusi khusus yang diketahui" sebagai bekal masuk; tanpa bekal itu, transformasi ke linier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi ke linier sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung Bab 5B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada transformasi ke linier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Riccati. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa suku ganda $2Ry_1 u$ saat menjabarkan $R(y_1+u)^2$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Mencari solusi khusus sederhana dengan tebakan terarah</h3></summary>
+  <p><strong>Catatan:</strong> Teknik menguji $y_1 = c$, $y_1 = ax+b$, atau $y_1 = a/x$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persamaan Riccati. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan Riccati.</p>
-
+  <p>Pembaca mampu menemukan satu solusi khusus untuk Riccati berkoefisien polinomial/rasional [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam persamaan Riccati</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Uji konstanta $y_1 = c$ (bila $P,Q,R$ konstan)</li>
+    <li>Uji linear $y_1 = ax + b$</li>
+    <li>Uji pangkat $y_1 = a x^k$</li>
+    <li>Verifikasi identik untuk semua $x$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada persamaan Riccati umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kandidat $y_1(x)$ sah bila substitusi ke $y_1' - P - Qy_1 - Ry_1^2$ bernilai nol identik di seluruh domain [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Seimbangkan pangkat tertinggi $x$ antara $P(x)$ dan $R(x)y^2$ untuk menebak derajat $y_1(x)$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y' = -x^2 + y^2 + 1$: keseimbangan $x^2$ dan $y^2$ menyarankan $y_1 = \pm x$; uji $y_1 = x$ memberi $1 = -x^2 + x^2 + 1$ (berhasil!). Latihan: cari solusi khusus $y' = y^2 - 4$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan Riccati. Ruang subbab sebelumnya ("Transformasi ke linier") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak semua Riccati memiliki solusi khusus elementer [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Transformasi ke linier" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Keterampilan praktis Bab 12 (latihan Riccati) [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Riccati. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memilih nilai $y_1$ yang hanya memenuhi di satu titik $x$ bukan identitas fungsi [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Hubungan Riccati dengan ODE linear orde dua</h3></summary>
+  <p><strong>Catatan:</strong> Substitusi logaritmik $y = -\frac{u'}{R u}$ menghilangkan suku kuadratik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan Riccati. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengubah Riccati menjadi persamaan linear orde dua $u'' + \cdots = 0$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persamaan Riccati</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Substitusi $y = -u'/(Ru)$</li>
+    <li>Pembatalan suku $(u')^2$</li>
+    <li>Contoh Riccati koefisien konstan</li>
+    <li>Jembatan ke cabang Orde Tinggi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Riccati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Substitusi $y = -\frac{u'}{Ru}$ memetakan Riccati menjadi ODE linear orde dua $R u'' - (R' + QR) u' + P R^2 u = 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan substitusi ini bila solusi khusus $y_1$ sulit ditebak tetapi persamaan orde dua yang dihasilkan mudah diselesaikan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan Riccati diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = 1 - y^2$ ($P=1, Q=0, R=-1$), gunakan $y = u'/u$: didapat $u'' - u = 0 \Rightarrow u = C_1 e^x + C_2 e^{-x}$, sehingga $y = \frac{C_1 e^x - C_2 e^{-x}}{C_1 e^x + C_2 e^{-x}}$. Latihan: terapkan pada $y' = -1 - y^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Riccati dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penyelesaian umum ODE linear orde dua ada di Rumpun 02 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan Riccati dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Koneksi penting antar-rumpun [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah tanda saat menurunkan $y = -u'/(Ru)$ dengan aturan hasil bagi [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Rasio silang (<em>cross-ratio</em>) empat solusi Riccati</h3></summary>
+  <p><strong>Catatan:</strong> Sifat geometris klasik bahwa rasio silang empat solusi berbeda selalu konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian persamaan Riccati. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membangun solusi umum Riccati apabila tiga solusi khusus diketahui [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam persamaan Riccati</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi rasio silang $(y-y_1)(y_2-y_3)/[(y-y_3)(y_2-y_1)] = C$</li>
+    <li>Penerapan aljabar tanpa satu pun integrasi</li>
+    <li>Contoh verifikasi dengan tiga solusi</li>
+    <li>Kelebihan teoretis</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Riccati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $y_1, y_2, y_3$ tiga solusi berbeda Riccati, maka solusi umum memenuhi $\frac{(y-y_1)(y_2-y_3)}{(y-y_3)(y_2-y_1)} = C$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Substitusikan ketiga solusi khusus ke rumus rasio silang lalu isolasi $y$ secara aljabar [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan Riccati diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $y' = y^2 - 1$ dengan $y_1=1, y_2=-1, y_3=\tanh x$, rasio silang langsung memberi keluarga solusi umum tanpa integrasi ulang. Latihan: verifikasi bahwa $y_1, y_2$ tercapai saat $C=0$ dan $C\to\infty$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Riccati. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian geometri projektif di luar cakupan [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan Riccati untuk dipakai pada bab berikutnya, "Persamaan Clairaut". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan Riccati dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 6 menuju Clairaut Bab 7 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar urutan indeks $y_1, y_2, y_3$ secara tidak konsisten di pembilang dan penyebut [S2].</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Persamaan Clairaut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui bentuk umum; Solusi umum garis lurus; Solusi singular; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan Clairaut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas persamaan implisit $y = x y' + f(y')$ yang melahirkan keluarga garis lurus beserta amplop singularnya [S2].</p>
   <details>
-  <summary><h3>A. Bentuk umum</h3></summary>
-
+  <summary><h3>A. Bentuk baku Clairaut dan penurunan terhadap $x$</h3></summary>
+  <p><strong>Catatan:</strong> Memakai $p = y'$ dan menurunkan terhadap $x$ agar muncul faktor $p'(x + f'(p)) = 0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk umum secara tepat dalam rangkaian persamaan Clairaut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bentuk umum — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menurunkan dua cabang solusi persamaan Clairaut [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk umum dalam persamaan Clairaut</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Notasi $p = y'$</li>
+    <li>Bentuk $y = xp + f(p)$</li>
+    <li>Turunan menghasilkan $(x + f'(p))\frac{dp}{dx} = 0$</li>
+    <li>Pemisahan cabang umum vs singular</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk umum sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (bentuk umum) diurai lebih dulu, sebab kekeliruan pada persamaan Clairaut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dengan $p=y'$, turunan terhadap $x$ dari $y = xp + f(p)$ selalu terfaktorisasi menjadi $(x + f'(p))\frac{dp}{dx} = 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk umum diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bentuk umum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Turunkan kedua ruas terhadap $x$, coret $p$ di kedua sisi, lalu pecahkan kedua faktor menjadi nol secara terpisah [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk umum dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada bentuk umum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk umum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk umum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y = xy' + (y')^2$ ($f(p)=p^2$), diperoleh $(x + 2p)p' = 0$. Cabang 1: $p'=0 \Rightarrow p=C$. Cabang 2: $x+2p=0 \Rightarrow p=-x/2$. Latihan: turunkan kedua faktor bagi $y = xy' - e^{y'}$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan Clairaut. Ruang subbab berikutnya ("Solusi umum garis lurus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi geometris penuh titik cusp dibahas di Bab 9 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk umum meletakkan bekal bagi seluruh rangkaian persamaan Clairaut. Ke depan, hasilnya diteruskan ke "Solusi umum garis lurus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk umum sebagai bahan mentahnya.</p>
-
+  <p>Dasar langsung bagi Lagrange Bab 8 dan singular Bab 9 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bentuk umum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Clairaut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan faktor $x + f'(p) = 0$ sehingga kehilangan solusi amplop singular [S2].</p>
   </details>
-
   <details>
-  <summary><h3>B. Solusi umum garis lurus</h3></summary>
-
+  <summary><h3>B. Keluarga solusi umum garis lurus $y = Cx + f(C)$</h3></summary>
+  <p><strong>Catatan:</strong> Cabang pertama $p'=0$ menghasilkan garis lurus cukup dengan mengganti $y'$ menjadi $C$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi umum garis lurus secara tepat dalam rangkaian persamaan Clairaut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solusi umum garis lurus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menuliskan keluarga garis solusi umum secara instan [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok solusi umum garis lurus dalam persamaan Clairaut</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Substitusi langsung $p = C$</li>
+    <li>Interpretasi keluarga satu-parameter garis</li>
+    <li>Syarat melalui satu titik $(x_0, y_0)$</li>
+    <li>Jumlah garis melalui satu titik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solusi umum garis lurus, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — solusi umum garis lurus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Clairaut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keluarga solusi umum persamaan Clairaut $y = xp + f(p)$ selalu berupa keluarga garis lurus $y = Cx + f(C)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solusi umum garis lurus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solusi umum garis lurus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ganti setiap kemunculan $y'$ dengan konstanta sebarang $C$ lalu periksa kembali ke PD asal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan Clairaut yang memuat solusi umum garis lurus: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada solusi umum garis lurus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solusi umum garis lurus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solusi umum garis lurus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $y = xy' + (y')^2$, keluarga umumnya ialah $y = Cx + C^2$. Melalui titik $(0, 4)$ didapat $C = \pm 2$, sehingga dua garis $y = 2x + 4$ dan $y = -2x + 4$ keduanya solusi! Latihan: cari garis melalui $(2, 0)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Clairaut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk umum") dan subbab berikutnya ("Solusi singular") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ketidakunikan solusi di titik singgung dirujuk ke Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk umum" sebagai bekal masuk; tanpa bekal itu, solusi umum garis lurus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Solusi singular", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menopang konstruksi amplop Bab 7C [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada solusi umum garis lurus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira melalui satu titik $(x_0, y_0)$ hanya boleh ada satu garis solusi [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Solusi singular</h3></summary>
-
+  <summary><h3>C. Solusi singular (amplop) dalam bentuk parametrik dan kartesius</h3></summary>
+  <p><strong>Catatan:</strong> Cabang kedua $x = -f'(p)$ membentuk kurva yang menyinggung setiap garis solusi umum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solusi singular secara tepat dalam rangkaian persamaan Clairaut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai solusi singular — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengeliminasi $p$ untuk memperoleh persamaan amplop [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok solusi singular dalam persamaan Clairaut</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bentuk parametrik $x = -f'(p)$, $y = f(p) - p f'(p)$</li>
+    <li>Eliminasi parameter $p$ bila mungkin</li>
+    <li>Uji singgung terhadap garis $y = Cx + f(C)$</li>
+    <li>Pengecekan non-inklusi di keluarga umum</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solusi singular sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — solusi singular — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Clairaut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Solusi singular parametrik Clairaut ialah $x(p) = -f'(p)$ dan $y(p) = f(p) - p f'(p)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solusi singular diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solusi singular pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Substitusikan $x = -f'(p)$ kembali ke persamaan awal $y = xp + f(p)$, lalu eliminasi $p$ jika aljabarnya memungkinkan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solusi singular dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada solusi singular, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solusi singular yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solusi singular dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $y = xy' + (y')^2$: $x = -2p \Rightarrow p = -x/2$, sehingga $y = -x^2/2 + x^2/4 = -x^2/4$ (parabola terbalik, bukan garis lurus!). Latihan: cari amplop dari $y = xy' + 1/y'$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Clairaut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Solusi umum garis lurus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi titik singgung tingkat tinggi dibahas di Bab 9 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Solusi umum garis lurus" sebagai bekal masuk; tanpa bekal itu, solusi singular kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solusi singular sebagai bahan mentahnya.</p>
-
+  <p>Contoh paling jernih dari amplop Bab 9 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada solusi singular rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Clairaut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mensubstitusi balik $x=-f'(p)$ ke persamaan awal sehingga memperoleh rumus $y(p)$ salah [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Verifikasi geometris sifat amplop</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan setiap garis $y = Cx + f(C)$ menyinggung kurva amplop tepat di satu titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan Clairaut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membuktikan gradien garis sama dengan turunan kurva amplop di titik temu [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persamaan Clairaut</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Titik singgung pada $p = C$</li>
+    <li>Kesamaan nilai $y$ di titik temu</li>
+    <li>Kesamaan gradien $dy/dx = C$</li>
+    <li>Visualisasi keluarga garis membentuk parabola</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada persamaan Clairaut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Di titik $x_0 = -f'(C)$, nilai dan gradien garis umum $y = Cx+f(C)$ tepat sama dengan nilai dan gradien amplop [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi nilai $y$ dan $y'$ kedua kurva di $x_0 = -f'(C)$ lalu cocokkan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y = -x^2/4$ dan garis $y = Cx + C^2$: titik temu di $x=-2C$ sama-sama bernilai $y=-C^2$, dan turunan amplop $y' = -x/2 = C$ tepat sama dengan gradien garis. Latihan: uji untuk $C=1$ dan $C=-2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan Clairaut. Ruang subbab sebelumnya ("Solusi singular") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gambar kurva terkomputerisasi dibuat pada modul grafik terpisah [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Solusi singular" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan secara visual ketidakunikan IVP [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Clairaut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyangka amplop hanya memotong melintang garis-garis keluarga umum [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
+  <summary><h3>E. Persamaan yang dapat direduksi ke bentuk Clairaut</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali substitusi $u = x^2$ atau $v = y^2$ yang mengubah persamaan ke Clairaut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian persamaan Clairaut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memilih substitusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengubah bentuk seperti $y = 2px + f(p)$ atau $(y')^2$ tersamar ke Clairaut [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memilih substitusi dalam persamaan Clairaut</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji substitusi $X = x^2, Y = y^2$</li>
+    <li>Contoh $x y p^2 + (x^2 - y^2)p - xy = 0$</li>
+    <li>Penyelesaian via $Y = X P + g(P)$</li>
+    <li>Substitusi balik ke $(x,y)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilih substitusi, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan memilih substitusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Clairaut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dengan $X = x^2$ dan $Y = y^2$, turunan baru adalah $P = dY/dX = (y/x)(dy/dx) = (y/x)p$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilih substitusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilih substitusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji transformasi kuadrat jika seluruh suku mengandung kombinasi $x^2, y^2,$ dan $xy\,y'$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan Clairaut yang memuat latihan memilih substitusi: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada latihan memilih substitusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilih substitusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilih substitusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y^2 = 2xyy' + (y')^2$? Perhatikan yang klasik $y^2 - 2xy p = p^2$: substitusikan $Y=y^2, X=x^2$ hanya bila struktur simetris $p'$; contoh baku $y = x y' + \sqrt{1+(y')^2}$ langsung Clairaut dengan amplop lingkaran $x^2+y^2=1$. Latihan: cek amplop $x^2+y^2=1$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Clairaut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus lebih umum masuk ke Lagrange Bab 8 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 7 menuju Lagrange Bab 8 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memilih substitusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung menganggap $y = 2xy' + (y')^2$ sebagai Clairaut padahal koefisien $x y'$ bukan $1$ [S2].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa keeksakan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian persamaan Clairaut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa keeksakan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keeksakan dalam persamaan Clairaut</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keeksakan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keeksakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Clairaut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keeksakan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keeksakan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keeksakan dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa keeksakan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keeksakan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keeksakan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Clairaut. Ruang subbab sebelumnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih substitusi" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan Clairaut untuk dipakai pada bab berikutnya, "Persamaan Lagrange". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keeksakan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa keeksakan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan Clairaut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Persamaan Lagrange</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui bentuk umum; Diferensiasi terhadap peubah bebas; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan Lagrange sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Persamaan Lagrange (d'Alembert)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas Clairaut ke bentuk $y = x g(p) + f(p)$ dengan $g(p) \not\equiv p$ sehingga muncul persamaan linear dalam $x(p)$ [S2].</p>
   <details>
-  <summary><h3>A. Bentuk umum</h3></summary>
-
+  <summary><h3>A. Bentuk baku Lagrange $y = x g(p) + f(p)$</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan Lagrange dari Clairaut melalui koefisien $g(p) \ne p$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk umum secara tepat dalam rangkaian persamaan Lagrange. Pada akhir subbab, pembaca sanggup membedakan bentuk umum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan Lagrange.</p>
-
+  <p>Pembaca mampu mengenali $g(p)$ dan $f(p)$ serta menurunkan syarat $g(p) \ne p$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk umum dalam persamaan Lagrange</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Notasi $p = y'$</li>
+    <li>Bentuk $y = xg(p) + f(p)$</li>
+    <li>Kasus $g(p)=p$ kembali ke Clairaut</li>
+    <li>Pengaruh $g(p) - p$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk umum, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — bentuk umum — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Lagrange. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan Lagrange (d'Alembert) berbentuk $y = x g(p) + f(p)$ dengan $g(p) \not\equiv p$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk umum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk umum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Isolasi $y$ di ruas kiri, tulis $y'$ sebagai $p$, lalu pisahkan bagian yang mengalikan $x$ sebagai $g(p)$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan Lagrange yang memuat bentuk umum: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada bentuk umum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk umum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk umum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y = 2xy' + (y')^2$: $g(p) = 2p \ne p$ dan $f(p) = p^2$ (Lagrange, bukan Clairaut!). Latihan: identifikasi $g(p)$ dan $f(p)$ pada $y = x(p^2+1) + p$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Lagrange. Ruang subbab berikutnya ("Diferensiasi terhadap peubah bebas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Persamaan tak linear implisit $F(x,y,p)=0$ umum disinggung pada Bab 9 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk umum meletakkan bekal bagi seluruh rangkaian persamaan Lagrange. Ke depan, hasilnya diteruskan ke "Diferensiasi terhadap peubah bebas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Perluasan langsung Bab 7A [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan $y=2xy'+(y')^2$ dengan mengganti $y'$ langsung menjadi $C$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>B. Diferensiasi terhadap peubah bebas</h3></summary>
-
+  <summary><h3>B. Reduksi ke persamaan linear orde satu bagi $x(p)$</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan terhadap $x$ lalu membalik $dp/dx$ menjadi $dx/dp$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diferensiasi terhadap peubah bebas secara tepat dalam rangkaian persamaan Lagrange. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diferensiasi terhadap peubah bebas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan $\frac{dx}{dp} + \frac{g'(p)}{g(p)-p} x = \frac{f'(p)}{p - g(p)}$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok diferensiasi terhadap peubah bebas dalam persamaan Lagrange</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Turunan: $p = g(p) + [xg'(p) + f'(p)]dp/dx$</li>
+    <li>Balik menjadi linear dalam $x(p)$</li>
+    <li>Faktor integrasi $\mu(p)$</li>
+    <li>Solusi parametrik $(x(p), y(p))$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diferensiasi terhadap peubah bebas sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — diferensiasi terhadap peubah bebas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Lagrange. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Menurunkan $y = xg(p)+f(p)$ terhadap $x$ dan membalik $dx/dp$ menghasilkan PD linear $\frac{dx}{dp} + \frac{g'(p)}{g(p)-p}x = \frac{f'(p)}{p-g(p)}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diferensiasi terhadap peubah bebas diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diferensiasi terhadap peubah bebas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selesaikan PD linear untuk $x(p)$ memakai faktor integrasi $\mu(p)$, lalu substitusikan kembali ke $y(p) = x(p)g(p)+f(p)$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diferensiasi terhadap peubah bebas dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada diferensiasi terhadap peubah bebas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diferensiasi terhadap peubah bebas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diferensiasi terhadap peubah bebas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y = 2xp + p^2$ ($g=2p, f=p^2$): didapat $dx/dp + (2/p)x = -2$. Faktor $\mu(p)=p^2$ memberi $(xp^2)' = -2p^2 \Rightarrow x(p) = -\frac{2}{3}p + \frac{C}{p^2}$. Latihan: tuliskan $y(p)$ lengkapnya [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Lagrange dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk umum") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Eliminasi $p$ tidak selalu mungkin dilakukan secara elementer [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk umum" sebagai bekal masuk; tanpa bekal itu, diferensiasi terhadap peubah bebas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diferensiasi terhadap peubah bebas sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan kembali Bab 3D dalam peubah $p$ [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda saat memindahkan $p - g(p)$ ke penyebut [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Menemukan solusi garis lurus khusus dari $g(p) = p$</h3></summary>
+  <p><strong>Catatan:</strong> Akar-akar $p_0$ dari $g(p_0) = p_0$ yang hilang saat membagi $(p - g(p))$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persamaan Lagrange. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menemukan seluruh solusi garis $y = p_0 x + f(p_0)$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam persamaan Lagrange</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Selesaikan $g(p) - p = 0$</li>
+    <li>Substitusi $p = p_0$ ke PD awal</li>
+    <li>Uji apakah termasuk di solusi parametrik</li>
+    <li>Beda dengan solusi singular Clairaut</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan Lagrange. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap akar riil $p_0$ dari $g(p) = p$ menghasilkan solusi garis lurus $y = p_0 x + f(p_0)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selesaikan $g(p)=p$ sebelum membagi dengan $p - g(p)$ lalu uji langsung ke PD awal [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persamaan Lagrange diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y = 2xp + p^2$: akar $2p = p$ ialah $p_0 = 0$, memberi solusi $y = 0$. Latihan: cari solusi garis dari $y = xp^2 + p$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan Lagrange dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Diferensiasi terhadap peubah bebas") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak selalu menjadi amplop kurva seperti di Clairaut [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diferensiasi terhadap peubah bebas" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan persamaan Lagrange dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi kelengkapan solusi Bab 15 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan solusi $y=0$ akibat pembagian oleh $p$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Membaca dan memeriksa solusi parametrik $(x(p), y(p))$</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi $dy/dx = (dy/dp)/(dx/dp) = p$ untuk menguji jawaban.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan Lagrange. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan kebenaran solusi parametrik tanpa eliminasi $p$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persamaan Lagrange</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hitung $dx/dp$ dan $dy/dp$</li>
+    <li>Buktikan rasio $(dy/dp)/(dx/dp) = p$</li>
+    <li>Uji titik $(x(p_0), y(p_0))$ ke PD awal</li>
+    <li>Interpretasi kurva parametrik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan Lagrange, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan $(x(p), y(p))$ sah apabila $y'(x) = \frac{dy/dp}{dx/dp} = p$ untuk setiap $p$ dengan $dx/dp \ne 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Turunkan $x(p)$ dan $y(p)$ terhadap $p$, lalu bagi keduanya untuk memastikan hasilnya tepat $p$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $x = -2p/3 + C/p^2$ dan $y = 2xp + p^2 = -p^2/3 + 2C/p$: $dx/dp = -2/3 - 2C/p^3$ dan $dy/dp = -2p/3 - 2C/p^2 = p(dx/dp)$ (terbukti!). Latihan: cek titik $C=0$ ($y = -3x^2/4$) [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Lagrange. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menggambar kurva parametrik dilakukan pada alat plot grafik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Uji kendali mutu bagi Bab 8B [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan $(x(p), y(p))$ tanpa menguji rasio $(dy/dp)/(dx/dp)$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>E. Perbandingan praktis Clairaut vs Lagrange</h3></summary>
+  <p><strong>Catatan:</strong> Tabel pembeda cepat sebelum memilih metode penyelesaian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian persamaan Lagrange. Pada akhir subbab, pembaca sanggup membedakan memeriksa keeksakan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan Lagrange.</p>
-
+  <p>Pembaca mampu memilah kedua persamaan dan memprediksi bentuk solusi umumnya [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam persamaan Lagrange</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Clairaut: $g(p)=p$, solusi umum garis + amplop</li>
+    <li>Lagrange: $g(p)\ne p$, solusi parametrik + garis khusus</li>
+    <li>Waktu hitung relatif</li>
+    <li>Penggunaan di Bab 16</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keeksakan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa keeksakan) diurai lebih dulu, sebab kekeliruan pada persamaan Lagrange umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kunci pemilah adalah nilai selisih $g(p) - p$: identik nol berarti Clairaut, selain itu Lagrange [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keeksakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keeksakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selalu cek $g(p) - p$ terlebih dulu agar tidak membuang langkah integrasi yang tak perlu [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan Lagrange yang memuat memeriksa keeksakan: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa keeksakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keeksakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keeksakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan $y=xp+p^3$ (Clairaut, langsung $y=Cx+C^3$) vs $y=-xp+p^3$ (Lagrange, perlu PD linear dalam $x(p)$). Latihan: klasifikasikan tiga persamaan bentuk $y = x\phi(p)+\psi(p)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan Lagrange. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 8 menuju solusi singular umum Bab 9 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan Lagrange untuk dipakai pada bab berikutnya, "Solusi singular". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sintesis Bab 7–8 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur rumus parametrik Clairaut ke dalam persamaan Lagrange [S2].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Solusi singular</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui selubung keluarga solusi; Membedakan dengan solusi umum; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan solusi singular sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Solusi Singular</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas amplop keluarga kurva satu-parameter, metode $c$-diskriminan, dan metode $p$-diskriminan [S2].</p>
   <details>
-  <summary><h3>A. Selubung keluarga solusi</h3></summary>
-
+  <summary><h3>A. Pengertian solusi umum, khusus, dan singular</h3></summary>
+  <p><strong>Catatan:</strong> Tiga kategori solusi persamaan diferensial orde satu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selubung keluarga solusi secara tepat dalam rangkaian solusi singular. Pada akhir subbab, pembaca sanggup membedakan selubung keluarga solusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam solusi singular.</p>
-
+  <p>Pembaca mampu membedakan solusi singular dari solusi khusus biasa [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selubung keluarga solusi dalam solusi singular</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Solusi umum: memuat konstanta $C$</li>
+    <li>Solusi khusus: diperoleh dengan memilih nilai $C$</li>
+    <li>Solusi singular: tak diperoleh dari nilai $C$ mana pun</li>
+    <li>Konteks amplop geometris</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti selubung keluarga solusi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (selubung keluarga solusi) diurai lebih dulu, sebab kekeliruan pada solusi singular umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Solusi singular adalah solusi PD yang tidak dapat diperoleh dari solusi umum $\Phi(x,y,C)=0$ untuk nilai konstanta $C$ mana pun (termasuk $\pm\infty$) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur selubung keluarga solusi diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi selubung keluarga solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa apakah kandidat solusi bisa dihasilkan dengan menyetel $C$ tetap atau mengambil limit $C \to \pm\infty$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus selubung keluarga solusi dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada selubung keluarga solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data selubung keluarga solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang selubung keluarga solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y = xy' + (y')^2$, parabola $y = -x^2/4$ bukan garis lurus sehingga mustahil diperoleh dari keluarga garis $y = Cx + C^2$. Latihan: cek apakah $y=0$ pada $y'=y^2$ merupakan solusi singular atau khusus [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam solusi singular. Ruang subbab berikutnya ("Membedakan dengan solusi umum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi titik ekstrem (<em>tac-locus, cusp-locus</em>) dirujuk singkat pada Bab 9D [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, selubung keluarga solusi meletakkan bekal bagi seluruh rangkaian solusi singular. Ke depan, hasilnya diteruskan ke "Membedakan dengan solusi umum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil selubung keluarga solusi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membedakan dengan solusi umum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membedakan dengan solusi umum secara tepat dalam rangkaian solusi singular. Pada akhir subbab, pembaca sanggup membedakan membedakan dengan solusi umum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam solusi singular.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membedakan dengan solusi umum dalam solusi singular</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membedakan dengan solusi umum dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — membedakan dengan solusi umum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di solusi singular, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membedakan dengan solusi umum bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membedakan dengan solusi umum dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi solusi singular diambil kasus yang memuat membedakan dengan solusi umum, lalu membedakan dengan solusi umum dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membedakan dengan solusi umum dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membedakan dengan solusi umum harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini solusi singular dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selubung keluarga solusi") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selubung keluarga solusi" sebagai bekal masuk; tanpa bekal itu, membedakan dengan solusi umum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan solusi singular dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengangkat hasil Bab 7C ke teori umum [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada membedakan dengan solusi umum, kekeliruan khas pembaca adalah tertukar antara membedakan dengan solusi umum dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyebut setiap solusi yang hilang saat membagi nol sebagai singular padahal sering kali hanya solusi khusus [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Metode $c$-diskriminan dari keluarga kurva $\Phi(x,y,C)=0$</h3></summary>
+  <p><strong>Catatan:</strong> Mengeliminasi $C$ dari $\Phi=0$ dan $\partial\Phi/\partial C = 0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian solusi singular. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mencari kandidat amplop dari solusi umum [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam solusi singular</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Persamaan $\Phi(x,y,C) = 0$</li>
+    <li>Turunan parsial $\partial\Phi/\partial C = 0$</li>
+    <li>Eliminasi $C$ menghasilkan $c$-diskriminan</li>
+    <li>Wajib uji kembali ke PD awal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam solusi singular. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lokus $c$-diskriminan diperoleh dengan mengeliminasi $C$ dari sistem $\Phi(x,y,C) = 0$ dan $\frac{\partial \Phi}{\partial C} = 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Turunkan solusi umum terhadap $C$, pecahkan $C$ dalam $(x,y)$, substitusikan kembali, lalu uji ke PD awal [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi solusi singular diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $\Phi = y - Cx - C^2 = 0$: $\Phi_C = -x - 2C = 0 \Rightarrow C = -x/2$, sehingga diperoleh $y + x^2/2 - x^2/4 = 0 \Rightarrow y = -x^2/4$. Uji ke PD awal: cocok! Latihan: cari $c$-diskriminan $(x-C)^2 + y^2 = 1$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam solusi singular. Ruang subbab sebelumnya ("Membedakan dengan solusi umum") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lokus $c$-diskriminan juga dapat memuat lokus simpul/cusp bukan amplop [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membedakan dengan solusi umum" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan solusi singular dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dipakai bersama $p$-diskriminan Bab 9C [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung menyatakan hasil eliminasi $C$ sebagai solusi singular tanpa mengujinya ke PD awal [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Metode $p$-diskriminan langsung dari $F(x,y,p)=0$</h3></summary>
+  <p><strong>Catatan:</strong> Mengeliminasi $p$ dari $F=0$ dan $\partial F/\partial p = 0$ tanpa mencari solusi umum dulu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian solusi singular. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menemukan kandidat solusi singular langsung dari PD aslinya [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam solusi singular</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Persamaan $F(x,y,p) = 0$</li>
+    <li>Turunan parsial $\partial F/\partial p = 0$</li>
+    <li>Eliminasi $p$ menghasilkan $p$-diskriminan</li>
+    <li>Wajib uji substitusi balik ke PD</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di solusi singular, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Lokus $p$-diskriminan diperoleh dengan mengeliminasi $p$ dari $F(x,y,p)=0$ dan $\frac{\partial F}{\partial p} = 0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis $F(x,y,p)=0$, cari akar $F_p = 0$ untuk $p$, substitusikan ke $F=0$, lalu cek apakah benar solusi PD [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $F = p^2 + xp - y = 0$: $F_p = 2p + x = 0 \Rightarrow p = -x/2$, menghasilkan $x^2/4 - x^2/2 - y = 0 \Rightarrow y = -x^2/4$. Latihan: cari $p$-diskriminan $y = px + p^3$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini solusi singular dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dapat menghasilkan <em>tac-locus</em> yang bukan solusi [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Alat verifikasi cepat sebelum menyelesaikan PD implisit [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan langkah uji balik sehingga memasukkan lokus bukan solusi [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Membedakan amplop asli dari lokus ekstraneous</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal <em>cusp-locus</em>, <em>node-locus</em>, dan <em>tac-locus</em> secara ringkas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian solusi singular. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyaring lokus palsu hasil diskriminan dengan satu uji substitusi [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam solusi singular</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Amplop muncul di kedua diskriminan dan memenuhi PD</li>
+    <li>Lokus cusp/node tidak memenuhi PD</li>
+    <li>Lokus singgung (<em>tac-locus</em>) tidak memenuhi PD</li>
+    <li>Aturan emas: uji substitusi ke PD</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam solusi singular. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kurva kandidat dari $c$- atau $p$-diskriminan merupakan solusi singular hanya bila memenuhi $F(x, y, y') = 0$ identik dan tidak termuat pada keluarga umum [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $y'(x)$ dari kurva kandidat lalu masukkan $(x, y, y')$ ke PD awal; tolak segera bila tidak menghasilkan $0=0$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada keluarga kubik $y = (x-C)^3$, $c$-diskriminan memberi $y=0$ (uji ke $y' = 3y^{2/3}$: sah!), namun pada keluarga parabola tertentu garis cusp dapat gagal saat diuji balik. Latihan: uji kandidat $(x-C)^2 - y^3 = 0$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam solusi singular. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori singularitas manifold penuh di luar Buku 01 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal solusi singular untuk dipakai pada bab berikutnya, "Persamaan dengan koefisien berbentuk khusus". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menjaga ketelitian Bab 15 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh faktor dalam $p$-diskriminan otomatis merupakan solusi singular [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Implikasi solusi singular pada ketidakunikan masalah nilai awal</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa dua solusi berbeda dapat melewati satu titik pada amplop.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan hubungan solusi singular dengan kegagalan syarat Lipschitz [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik pada amplop memiliki gradien $F_p = 0$</li>
+    <li>Kegagalan syarat $\partial f/\partial y$ terbatas</li>
+    <li>Contoh dua solusi melalui $(0,0)$</li>
+    <li>Jembatan ke Buku 02</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di sepanjang amplop berlaku $F_p = 0$, sehingga turunan $\partial f/\partial y$ biasanya tak terbatas dan syarat keunikan Lipschitz gagal [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan secara eksplisit dua solusi berbeda yang sama-sama memenuhi $(x_0, y_0)$ pada amplop [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $y' = 2\sqrt{|y|}$ dengan $y(0)=0$: baik $y \equiv 0$ (amplop/singular) maupun $y = x^2$ (untuk $x \ge 0$) memenuhi IVP tersebut. Latihan: sebutkan dua solusi pada $y = xy' + (y')^2$ melalui $(2, -1)$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti lengkap Teorema Picard-Lindelöf berada di Buku 02 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan memberi jembatan resmi ke Buku 02 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan IVP orde satu selalu memiliki solusi tunggal di semua titik [S3].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Persamaan dengan koefisien berbentuk khusus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui contoh bentuk tereduksi; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan dengan koefisien berbentuk khusus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Persamaan dengan Koefisien Berbentuk Khusus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas reduksi persamaan hampir-homogen $y' = F\left(\frac{ax+by+c}{dx+ey+f}\right)$ melalui translasi atau substitusi linear [S2].</p>
   <details>
-  <summary><h3>A. Contoh bentuk tereduksi</h3></summary>
-
+  <summary><h3>A. Kasus garis berpotongan ($ae - bd \ne 0$)</h3></summary>
+  <p><strong>Catatan:</strong> Translasi titik potong $(h, k)$ ke titik asal baru $(X, Y)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bentuk tereduksi secara tepat dalam rangkaian persamaan dengan koefisien berbentuk khusus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh bentuk tereduksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghilangkan konstanta $c$ dan $f$ agar persamaan menjadi homogen [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh bentuk tereduksi dalam persamaan dengan koefisien berbentuk khusus</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sistem $ah + bk + c = 0$, $dh + ek + f = 0$</li>
+    <li>Uji determinan $ae - bd \ne 0$</li>
+    <li>Pergeseran $x = X + h, y = Y + k$</li>
+    <li>Penyelesaian memakai Bab 1</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh bentuk tereduksi, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — contoh bentuk tereduksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan dengan koefisien berbentuk khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $ae - bd \ne 0$, translasi $x = X + h, y = Y + k$ dengan $(h,k)$ titik potong kedua garis mengubah persamaan menjadi homogen murni $\frac{dY}{dX} = F\left(\frac{aX+bY}{dX+eY}\right)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh bentuk tereduksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh bentuk tereduksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selesaikan SPL $2\times 2$ untuk $(h,k)$, ganti $(x,y)$ dengan $(X,Y)$, selesaikan sebagai homogen Bab 1, lalu kembalikan $X=x-h, Y=y-k$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan dengan koefisien berbentuk khusus yang memuat contoh bentuk tereduksi: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada contoh bentuk tereduksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh bentuk tereduksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh bentuk tereduksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y' = (x+y-3)/(x-y-1)$: $h+k=3, h-k=1 \Rightarrow (h,k)=(2,1)$. Menjadi $dY/dX = (X+Y)/(X-Y)$ yang homogen! Latihan: selesaikan hingga kembali ke $(x,y)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan dengan koefisien berbentuk khusus. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila $ae - bd = 0$, gunakan kasus garis sejajar Bab 10B [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh bentuk tereduksi meletakkan bekal bagi seluruh rangkaian persamaan dengan koefisien berbentuk khusus. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperluas langsung Bab 1 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh bentuk tereduksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah tanda ketika mengembalikan $X = x - h$ menjadi $X = x + h$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Kasus garis sejajar ($ae - bd = 0$)</h3></summary>
+  <p><strong>Catatan:</strong> Substitusi linear $u = ax + by$ langsung memisahkan variabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan dengan koefisien berbentuk khusus. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan dengan koefisien berbentuk khusus.</p>
-
+  <p>Pembaca mampu mereduksi kasus sejajar menjadi persamaan terpisah tanpa translasi [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persamaan dengan koefisien berbentuk khusus</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rasio $d/a = e/b = m$</li>
+    <li>Substitusi $u = ax + by$</li>
+    <li>Turunan $u' = a + b y'$</li>
+    <li>Pemisahan variabel $(u, x)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan dengan koefisien berbentuk khusus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $dx+ey = m(ax+by)$, substitusi $u = ax+by$ memberi $\frac{du}{dx} = a + b F\left(\frac{u+c}{mu+f}\right)$ yang terpisah [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tarik keluar faktor $m$, terapkan $u = ax+by$, pisahkan variabel, lalu kembalikan $u$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan dengan koefisien berbentuk khusus yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y' = (x+y+1)/(2x+2y-1)$: tetapkan $u=x+y$, maka $u'-1 = (u+1)/(2u-1) \Rightarrow u' = 3u/(2u-1)$, terpisah! Latihan: integralkan hingga selesai [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan dengan koefisien berbentuk khusus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh bentuk tereduksi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku bila $b = 0$ (sudah terpisah sejak awal) [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bentuk tereduksi" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pelengkap langsung Bab 10A [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tetap memaksa mencari titik potong SPL saat determinan nol [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Persamaan isobarik (bobot pangkat berbeda bagi $x$ dan $y$)</h3></summary>
+  <p><strong>Catatan:</strong> Substitusi $y = v x^m$ ketika skala $x \to tx, y \to t^m y$ menjaga derajat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian persamaan dengan koefisien berbentuk khusus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mencari bobot $m$ sehingga persamaan tereduksi ke terpisah [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam persamaan dengan koefisien berbentuk khusus</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji skala $x \to tx, y \to t^m y$</li>
+    <li>Bobot $y' \to t^{m-1} y'$</li>
+    <li>Penyetaraan derajat semua suku</li>
+    <li>Substitusi $y = v x^m$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan dengan koefisien berbentuk khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan disebut isobarik berbobot $m$ bila penugasan $y = v x^m$ menghasilkan persamaan terpisah dalam $(x, v)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung pangkat $t$ pada tiap suku saat $x \to tx, y \to t^m y, dy \to t^m dy$, lalu pecahkan $m$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y' = (y^2 + x)/x^2$: coba $y = v x^m$; derajat suku $y' \sim m-1$, $y^2/x^2 \sim 2m-2$, $x/x^2 \sim -1$. Samakan $m-1 = -1$ memberi $m=0$; uji $y' = (y^2+x^{-2})$ cocok dengan $m=-1$ ($y=v/x$). Latihan: uji $m$ pada $y' = (2xy + 1)/x^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan dengan koefisien berbentuk khusus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode simetri Lie penuh berada di mata kuliah lanjut [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Generalisasi Bab 1B [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan dengan koefisien berbentuk khusus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa pangkat $t^{m-1}$ milik $dy/dx$ saat menyeimbangkan derajat [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Substitusi linear $u = ax + by + c$ pada $y' = f(ax+by+c)$</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah langsung menjadi persamaan otonom terpisah dalam $u$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian persamaan dengan koefisien berbentuk khusus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyelesaikan $y' = f(ax+by+c)$ dalam tiga langkah [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam persamaan dengan koefisien berbentuk khusus</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Substitusi $u = ax+by+c$</li>
+    <li>$du/dx = a + b f(u)$</li>
+    <li>Integrasi $du/(a+bf(u)) = dx$</li>
+    <li>Cek solusi konstan $a+bf(u_0)=0$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan dengan koefisien berbentuk khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Substitusi $u = ax+by+c$ mengubah $y' = f(ax+by+c)$ menjadi persamaan terpisah $u' = a + bf(u)$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Differensialkan $u$, substitusi $y'=f(u)$, pisahkan $u$ dan $x$, lalu catat pula akar $a+bf(u_0)=0$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y' = (x+y+1)^2$: $u=x+y+1 \Rightarrow u' = 1+u^2 \Rightarrow \arctan u = x + C \Rightarrow x+y+1 = \tan(x+C)$. Latihan: selesaikan $y' = \sin(x-y)$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan dengan koefisien berbentuk khusus. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup bentuk tak linear di luar argumen tunggal [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Digunakan di Bab 17 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan dengan koefisien berbentuk khusus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menuliskan $u' = f(u)$ tanpa menambahkan konstanta $a$ atau mengalikan $b$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
+  <summary><h3>E. Uji cepat mengenali kelas reduksi sebelum menghitung</h3></summary>
+  <p><strong>Catatan:</strong> Alur keputusan singkat dari tampilan persamaan ke substitusi tepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian persamaan dengan koefisien berbentuk khusus. Pada akhir subbab, pembaca sanggup membedakan latihan memilih substitusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan dengan koefisien berbentuk khusus.</p>
-
+  <p>Pembaca mampu memilih substitusi paling pendek dalam satu menit [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memilih substitusi dalam persamaan dengan koefisien berbentuk khusus</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Cek rasio linear: hitung $ae-bd$</li>
+    <li>Cek argumen tunggal $f(ax+by+c)$</li>
+    <li>Cek isobarik $y=vx^m$</li>
+    <li>Verifikasi satu turunan balik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memilih substitusi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — latihan memilih substitusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan dengan koefisien berbentuk khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pemilihan substitusi mengikuti urutan usaha terendah: $f(ax+by+c) \to$ sejajar $\to$ berpotongan $\to$ isobarik [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memilih substitusi diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memilih substitusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Coba bentuk paling sederhana terlebih dulu dan hindari aljabar panjang yang tidak perlu [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memilih substitusi dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada latihan memilih substitusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memilih substitusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memilih substitusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y' = \cos(2x+y)$, langsung pilih $u=2x+y$ (bukan translasi titik potong!). Latihan: pilih metode bagi $y'=(2x-y+1)/(4x-2y+3)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persamaan dengan koefisien berbentuk khusus. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 10 menuju kesalahan umum Bab 11 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memilih substitusi sebagai bahan mentahnya.</p>
-
+  <p>Persiapan tabel klasifikasi Bab 16 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memilih substitusi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan dengan koefisien berbentuk khusus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerapkan translasi titik potong pada persamaan yang hanya memuat $f(ax+by+c)$ [S2].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa keeksakan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian persamaan dengan koefisien berbentuk khusus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keeksakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa keeksakan dalam persamaan dengan koefisien berbentuk khusus</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keeksakan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keeksakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan dengan koefisien berbentuk khusus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keeksakan diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keeksakan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keeksakan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa keeksakan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keeksakan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keeksakan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan dengan koefisien berbentuk khusus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih substitusi" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan dengan koefisien berbentuk khusus untuk dipakai pada bab berikutnya, "Kesalahan umum metode khusus". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keeksakan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa keeksakan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan dengan koefisien berbentuk khusus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum metode khusus</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui salah mengenali jenis persamaan; Lupa solusi singular; Salah tanda faktor integrasi; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum metode khusus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum Metode Khusus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas lima kekeliruan paling sering muncul saat menyelesaikan persamaan diferensial orde satu beserta koreksinya [S1].</p>
   <details>
-  <summary><h3>A. Salah mengenali jenis persamaan</h3></summary>
-
+  <summary><h3>A. Salah membedakan eksak, homogen, dan Bernoulli</h3></summary>
+  <p><strong>Catatan:</strong> Gejala memaksakan metode yang tidak memenuhi syarat uji awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah mengenali jenis persamaan secara tepat dalam rangkaian kesalahan umum metode khusus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah mengenali jenis persamaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjalankan tiga uji awal 10 detik sebelum berhitung [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah mengenali jenis persamaan dalam kesalahan umum metode khusus</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji homogen: skala $tx, ty$</li>
+    <li>Uji eksak: $M_y = N_x$</li>
+    <li>Uji Bernoulli: $y'+Py=Qy^n$</li>
+    <li>Tindakan berhenti bila uji gagal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah mengenali jenis persamaan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — salah mengenali jenis persamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum metode khusus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap metode khusus mempunyai syarat perlu eksplisit yang wajib lulus sebelum integrasi dimulai [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah mengenali jenis persamaan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah mengenali jenis persamaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu tulis hasil uji awal satu baris (misal '$M_y=2x=N_x$, lulus eksak') [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah mengenali jenis persamaan dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada salah mengenali jenis persamaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah mengenali jenis persamaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah mengenali jenis persamaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $(x^2+y)\,dx + (x-y^2)\,dy = 0$: bukan homogen (derajat 2 vs 1), melainkan eksak ($M_y=1=N_x$)! Latihan: klasifikasikan $xy' + 2y = x y^3$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum metode khusus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa solusi singular") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tabel lengkap klasifikasi ada di Bab 16 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah mengenali jenis persamaan meletakkan bekal bagi seluruh rangkaian kesalahan umum metode khusus. Ke depan, hasilnya diteruskan ke "Lupa solusi singular", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah mengenali jenis persamaan sebagai bahan mentahnya.</p>
-
+  <p>Rangkuman kritis Bab 1–10 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah mengenali jenis persamaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum metode khusus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung mengintegralkan $M$ terhadap $x$ tanpa mengecek apakah $M_y = N_x$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa solusi singular</h3></summary>
-
+  <summary><h3>B. Lupa menambahkan fungsi sisa $h(y)$ pada persamaan eksak</h3></summary>
+  <p><strong>Catatan:</strong> Menulis $\psi = \int M\,dx + C$ sehingga suku murni $y$ hilang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa solusi singular secara tepat dalam rangkaian kesalahan umum metode khusus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa solusi singular dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memverifikasi keberadaan $h(y)$ lewat penurunan balik $\psi_y = N$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa solusi singular dalam kesalahan umum metode khusus</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konstanta integrasi parsial terhadap $x$ adalah fungsi $h(y)$</li>
+    <li>Pengecekan $\psi_y$ wajib sama dengan $N$</li>
+    <li>Deteksi suku murni $y$ terlewat</li>
+    <li>Koreksi cepat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa solusi singular sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — lupa solusi singular — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum metode khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Integral parsial $\int M(x,y)\,dx$ selalu menyisakan fungsi sebarang $h(y)$ yang hanya ditentukan oleh $\psi_y = N$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa solusi singular diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa solusi singular pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis $+ h(y)$ dengan tegas di setiap baris hingga selesai diturunkan dan dicocokkan terhadap $N$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa solusi singular dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada lupa solusi singular, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa solusi singular yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa solusi singular dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $(2x)\,dx + (3y^2)\,dy = 0$, menulis $\psi = x^2 + C$ kehilangan suku $y^3$ dari $h(y)$. Latihan: cek solusi $\psi=x^2+y^3=C$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum metode khusus. Ruang subbab sebelumnya ("Salah mengenali jenis persamaan") dan subbab berikutnya ("Salah tanda faktor integrasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sama untuk kasus terbalik $\int N\,dy + g(x)$ [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah mengenali jenis persamaan" sebagai bekal masuk; tanpa bekal itu, lupa solusi singular kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tanda faktor integrasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa solusi singular sebagai bahan mentahnya.</p>
-
+  <p>Pengingat Bab 2B [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus $y^3$ karena dianggap bukan bagian dari integral terhadap $x$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tanda faktor integrasi</h3></summary>
-
+  <summary><h3>C. Kehilangan solusi trivial atau solusi garis saat membagi</h3></summary>
+  <p><strong>Catatan:</strong> Pembagian oleh $y^n$, $F(v)-v$, atau $p-g(p)$ tanpa mencatat akar nolnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda faktor integrasi secara tepat dalam rangkaian kesalahan umum metode khusus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah tanda faktor integrasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun daftar kandidat solusi hilang sebelum membagi [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tanda faktor integrasi dalam kesalahan umum metode khusus</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Catat akar penyebut $= 0$</li>
+    <li>Uji langsung tiap akar ke PD awal</li>
+    <li>Gabungkan ke laporan akhir</li>
+    <li>Cek kasus IVP</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tanda faktor integrasi, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — salah tanda faktor integrasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum metode khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Operasi pembagian $A/B$ hanya sah pada himpunan $B \ne 0$; setiap cabang $B = 0$ wajib diuji terpisah [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah tanda faktor integrasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah tanda faktor integrasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Beri kotak kecil berlabel <code>Cek nol:</code> tepat di sebelah setiap langkah pemisahan variabel [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum metode khusus yang memuat salah tanda faktor integrasi: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada salah tanda faktor integrasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah tanda faktor integrasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah tanda faktor integrasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada Bernoulli $y' = y^2$ ($y(0)=0$), pembagian $y^2$ menghilangkan solusi unik $y \equiv 0$. Latihan: cari solusi hilang pada $y' = (y-1)(y+2)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum metode khusus. Ruang subbab sebelumnya ("Lupa solusi singular") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kelengkapan teoretis dibahas di Bab 15 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa solusi singular" sebagai bekal masuk; tanpa bekal itu, salah tanda faktor integrasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Merangkum Bab 1C, 3E, 5D, dan 8C [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pembagian oleh ekspresi variabel aman untuk semua nilai $x$ dan $y$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Salah tanda dan lupa faktor $(1-n)$ pada Bernoulli/Riccati</h3></summary>
+  <p><strong>Catatan:</strong> Kekeliruan aljabar khas saat mengubah $v = y^{1-n}$ atau $y = y_1 + 1/v$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum metode khusus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa ulang tanda $v'$ sebelum mengintegralkan PD linear [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum metode khusus</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bernoulli: $v' + (1-n)Pv = (1-n)Q$</li>
+    <li>Riccati: $v' + (Q+2Ry_1)v = -R$</li>
+    <li>Uji satu titik turunan balik</li>
+    <li>Pencegahan salah balik pangkat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum metode khusus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tanda negatif dari $(1-n)$ saat $n>1$ membalik tanda koefisien $P$ sekaligus $Q$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis aturan rantai $v' = (1-n)y^{-n}y'$ di baris tersendiri sebelum mengganti $y'$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum metode khusus yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y' + 3y = xy^2$ ($n=2$), menulis $v' + 3v = -x$ keliru; benar adalah $v' - 3v = -x$. Latihan: cek tanda pada Riccati $y' = 1 + y^2$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum metode khusus. Ruang subbab sebelumnya ("Salah tanda faktor integrasi") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas galat aritmetika simbolik komputer [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda faktor integrasi" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pengingat langsung Bab 5B dan 6B [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengalikan $(1-n)$ ke ruas kanan $Q(x)$ dan lupa ke $P(x)$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>E. Lupa mengembalikan peubah substitusi ke $(x, y)$</h3></summary>
+  <p><strong>Catatan:</strong> Berhenti pada jawaban dalam $(x, v)$ atau $(X, Y)$ tanpa substitusi balik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian kesalahan umum metode khusus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa keeksakan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan cek akhir variabel sesuai pertanyaan awal [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam kesalahan umum metode khusus</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Homogen: $v = y/x$</li>
+    <li>Bernoulli: $y = v^{1/(1-n)}$</li>
+    <li>Translasi: $X = x-h, Y = y-k$</li>
+    <li>Uji titik awal $(x_0, y_0)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keeksakan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa keeksakan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum metode khusus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jawaban akhir PD dalam $(x,y)$ tidak boleh lagi memuat variabel bantu ($v, u, X, Y$) kecuali parameter parametrik $p$ yang dinyatakan jelas [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keeksakan diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keeksakan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lingkari variabel asli yang diminta di soal dan cocokkan dengan ekspresi akhir [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keeksakan dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada memeriksa keeksakan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keeksakan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keeksakan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $v = -x^2 + Cx$ pada Bab 5B ($v=y^{-1}$), wajib ditulis $y = 1/(Cx - x^2)$. Latihan: kembalikan $Y^2 = C X$ dengan $(h,k)=(2,1)$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum metode khusus. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 11 menuju latihan Bab 12–13 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum metode khusus untuk dipakai pada bab berikutnya, "Latihan Bernoulli dan Riccati". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keeksakan sebagai bahan mentahnya.</p>
-
+  <p>Disiplin akhir sebelum masuk ke latihan [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan syarat awal $(x_0, y_0)$ langsung ke $v(x)$ tanpa mengonversi $y_0$ menjadi $v_0$ [S1].</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Latihan Bernoulli dan Riccati</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui soal Bernoulli; Soal Riccati; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan Bernoulli dan Riccati sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyajikan lima paket latihan berjenjang untuk mengasah kefasihan substitusi Bernoulli dan Riccati [S1][S2].</p>
   <details>
-  <summary><h3>A. Soal Bernoulli</h3></summary>
-
+  <summary><h3>A. Latihan Bernoulli dengan eksponen positif bulat ($n=2, 3$)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembagian $y^n$ dan penentuan $v = y^{-1}$ atau $y^{-2}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal Bernoulli secara tepat dalam rangkaian latihan Bernoulli dan Riccati. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal Bernoulli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan dua persamaan Bernoulli klasik sampai solusi eksplisit [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal Bernoulli dalam latihan Bernoulli dan Riccati</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kasus $n=2$: $v=y^{-1}$</li>
+    <li>Kasus $n=3$: $v=y^{-2}$</li>
+    <li>Cek solusi trivial $y \equiv 0$</li>
+    <li>Substitusi balik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal Bernoulli dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — soal Bernoulli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Bernoulli dan Riccati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada $n=2, 3$, $v' + (1-n)Pv = (1-n)Q$ menghasilkan persamaan linear standar [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal Bernoulli bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal Bernoulli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tentukan $P, Q, n$, konversi ke linear $v$, selesaikan, lalu balikkan ke $y$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Bernoulli dan Riccati diambil kasus yang memuat soal Bernoulli, lalu soal Bernoulli dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal Bernoulli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal Bernoulli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' + y = y^3$ ($n=3, v=y^{-2}$): $v' - 2v = -2 \Rightarrow v = 1 + Ce^{2x} \Rightarrow y = \pm (1+Ce^{2x})^{-1/2}$. Latihan: selesaikan $xy' + y = y^2 \ln x$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Bernoulli dan Riccati dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal Riccati") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus $n$ pecahan ada di subbab B [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal Bernoulli meletakkan bekal bagi seluruh rangkaian latihan Bernoulli dan Riccati. Ke depan, hasilnya diteruskan ke "Soal Riccati", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan Bernoulli dan Riccati dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 5B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan cabang $\pm$ saat mengambil akar kuadrat dari $v = y^{-2}$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal Riccati</h3></summary>
-
+  <summary><h3>B. Latihan Bernoulli dengan eksponen pecahan dan negatif</h3></summary>
+  <p><strong>Catatan:</strong> Kasus $n = 1/2$ dan $n = -1$ yang sering muncul pada model fisik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal Riccati secara tepat dalam rangkaian latihan Bernoulli dan Riccati. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal Riccati tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $1-n$ dengan tepat untuk pecahan dan negatif [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal Riccati dalam latihan Bernoulli dan Riccati</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kasus $n=1/2$: $v = \sqrt{y}$</li>
+    <li>Kasus $n=-1$: $v = y^2$</li>
+    <li>Periksa domain $y > 0$ untuk $n=1/2$</li>
+    <li>Verifikasi titik awal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal Riccati, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — soal Riccati — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Bernoulli dan Riccati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk $n=-1$, $1-n = 2$ dan $v = y^2$ memberi $v' + 2Pv = 2Q$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal Riccati.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal Riccati, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hati-hati dengan tanda $1-(-1)=2$ dan pembatasan $y \ge 0$ saat ada $\sqrt{y}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Bernoulli dan Riccati yang memuat soal Riccati: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada soal Riccati baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal Riccati diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal Riccati, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y' + \frac{1}{x}y = \frac{1}{y}$ ($n=-1, v=y^2$): $v' + \frac{2}{x}v = 2 \Rightarrow (x^2 v)' = 2x^2 \Rightarrow y^2 = \frac{2}{3}x + \frac{C}{x^2}$. Latihan: selesaikan $y' + y = xy^{1/2}$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Bernoulli dan Riccati dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal Bernoulli") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ketidakunikan $y(0)=0$ untuk $n=1/2$ masuk ke Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal Bernoulli" sebagai bekal masuk; tanpa bekal itu, soal Riccati kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Latihan Bab 5A–D [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $y=0$ adalah solusi untuk $n=-1$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan Riccati dengan solusi khusus diberikan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada reduksi bersih $y = y_1 + 1/v$ ke linear orde satu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan Bernoulli dan Riccati. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Bernoulli dan Riccati.</p>
-
+  <p>Pembaca mampu menyelesaikan dua soal Riccati hingga solusi umum tertutup [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan Bernoulli dan Riccati</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji kebenaran $y_1$ terlebih dulu</li>
+    <li>Hitung $Q + 2Ry_1$</li>
+    <li>Selesaikan PD linear $v$</li>
+    <li>Tulis $y = y_1 + 1/v$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Bernoulli dan Riccati, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Persamaan linear hasil reduksi ialah $v' + (Q + 2Ry_1)v = -R$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis $P, Q, R, y_1$ di satu baris sebelum menghitung koefisien persamaan $v$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Bernoulli dan Riccati diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = y^2 - 2xy + x^2 + 1$ ($y_1 = x$): $Q=-2x, R=1 \Rightarrow Q+2Ry_1 = 0$, sehingga $v' = -1 \Rightarrow v = C-x$, memberi $y = x + \frac{1}{C-x}$. Latihan: selesaikan $y' = \frac{1}{x^2} + \frac{y}{x} - y^2$ dengan $y_1 = 1/x$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan Bernoulli dan Riccati. Ruang subbab sebelumnya ("Soal Riccati") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pencarian $y_1$ mandiri dilatih di Bab 12D [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal Riccati" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan Bernoulli dan Riccati dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 6B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan kembali $y_1$ ke $1/v$ di akhir jawaban [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan menebak solusi khusus Riccati sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mencari $y_1$ berbentuk konstanta, linear, atau $a/x$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan Bernoulli dan Riccati. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Bernoulli dan Riccati.</p>
-
+  <p>Pembaca mampu menemukan $y_1$ dan menuntaskan solusinya [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan Bernoulli dan Riccati</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tebakan $y_1 = c$</li>
+    <li>Tebakan $y_1 = ax+b$</li>
+    <li>Tebakan $y_1 = a/x$</li>
+    <li>Penyelesaian penuh</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Bernoulli dan Riccati. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kandidat $y_1$ harus menyamakan koefisien seluruh pangkat $x$ di kedua ruas [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Coba bentuk paling sederhana terlebih dulu, uji substitusi, baru jalankan Bab 12C [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Bernoulli dan Riccati diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = 2x^2 - y^2 + 1$: uji $y_1 = ax$ memberi $a = 2x^2 - a^2 x^2 + 1 \Rightarrow a = \sqrt{2}$ tidak cocok dengan $1$; ganti contoh $y' = x^2 - y^2 + 1$ memberi $y_1 = x$. Latihan: cari $y_1$ konstan untuk $y' = y^2 - 3y + 2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan Bernoulli dan Riccati. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Riccati Bessel yang tak ber-solusi elementer di luar Bab 12 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan Bernoulli dan Riccati dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 6C [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti memeriksa sesudah hanya menyamakan suku berpangkat tertinggi [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Latihan masalah nilai awal Bernoulli dan Riccati</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan $C$ dan interval validitas terbuka maksimal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan Bernoulli dan Riccati. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengunci $C$ dan mengidentifikasi asimtot vertikal solusi [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan Bernoulli dan Riccati</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Substitusi $(x_0, y_0)$</li>
+    <li>Deteksi titik penyebut nol</li>
+    <li>Interval terbuka memuat $x_0$</li>
+    <li>Verifikasi turunan di $x_0$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Bernoulli dan Riccati. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Interval validitas maksimum terbatas pada titik tempat penyebut solusi meledak ($\to \pm\infty$) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cari nilai $x$ yang membuat penyebut $y$ nol lalu pilih selang terbuka yang memuat $x_0$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Bernoulli dan Riccati diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y = x + \frac{1}{2-x}$ dengan $y(0) = 0{,}5$: penyebut nol di $x=2$, sehingga interval validitas memuat $0$ ialah $(-\infty, 2)$. Latihan: cari interval untuk $y = \frac{1}{1-x}$ dengan $y(2)=-1$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Bernoulli dan Riccati dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema ledakan waktu terbatas penuh dibahas di Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Bernoulli dan Riccati untuk dipakai pada bab berikutnya, "Latihan eksak dan faktor integrasi". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan Bernoulli dan Riccati dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 12 menuju Bab 13 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan domain $(-\infty, \infty)$ meski penyebut menjadi nol di $x=2$ [S1].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan eksak dan faktor integrasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui soal sudah eksak; Soal perlu faktor; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan eksak dan faktor integrasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan Eksak dan Faktor Integrasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih uji keeksakan, konstruksi potensial $\psi$, serta pencarian $\mu(x)$, $\mu(y)$, dan $\mu = x^a y^b$ [S1][S2].</p>
   <details>
-  <summary><h3>A. Soal sudah eksak</h3></summary>
-
+  <summary><h3>A. Latihan uji eksak dan pencarian fungsi potensial</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan dua persamaan eksak dengan metode integrasi bertahap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sudah eksak secara tepat dalam rangkaian latihan eksak dan faktor integrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal sudah eksak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $\psi(x,y) = C$ dan memverifikasi $\psi_x=M, \psi_y=N$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sudah eksak dalam latihan eksak dan faktor integrasi</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji $M_y = N_x$</li>
+    <li>Integrasi $\int M\,dx + h(y)$</li>
+    <li>Cari $h'(y)$ dari $N$</li>
+    <li>Verifikasi balik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal sudah eksak dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — soal sudah eksak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan eksak dan faktor integrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fungsi potensial tepat bila $\psi_x = M$ dan $\psi_y = N$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal sudah eksak bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal sudah eksak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selalu jalankan uji eksak lebih dulu lalu verifikasi turunan parsial akhir [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan eksak dan faktor integrasi diambil kasus yang memuat soal sudah eksak, lalu soal sudah eksak dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal sudah eksak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal sudah eksak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(3x^2 + 2y^2)\,dx + (4xy - 1)\,dy = 0$: $M_y=4y=N_x$; didapat $\psi = x^3 + 2xy^2 - y = C$. Latihan: selesaikan $(y\cos xy + 2x)\,dx + (x\cos xy + 1)\,dy = 0$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan eksak dan faktor integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal perlu faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak melibatkan medan 3D [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sudah eksak meletakkan bekal bagi seluruh rangkaian latihan eksak dan faktor integrasi. Ke depan, hasilnya diteruskan ke "Soal perlu faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan eksak dan faktor integrasi dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal perlu faktor</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal perlu faktor secara tepat dalam rangkaian latihan eksak dan faktor integrasi. Pada akhir subbab, pembaca sanggup membedakan soal perlu faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan eksak dan faktor integrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal perlu faktor dalam latihan eksak dan faktor integrasi</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal perlu faktor dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — soal perlu faktor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan eksak dan faktor integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal perlu faktor bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal perlu faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan eksak dan faktor integrasi diambil kasus yang memuat soal perlu faktor, lalu soal perlu faktor dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal perlu faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal perlu faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan eksak dan faktor integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal sudah eksak") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sudah eksak" sebagai bekal masuk; tanpa bekal itu, soal perlu faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan eksak dan faktor integrasi dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 2A–B [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal perlu faktor, kekeliruan khas pembaca adalah tertukar antara soal perlu faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah menurunkan $\sin(xy)$ terhadap $y$ sehingga lupa faktor $x$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>B. Latihan faktor integrasi $\mu(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan $\mu(x)$ dari $(M_y - N_x)/N$ lalu menuntaskan solusi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan eksak dan faktor integrasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan keeksakan sesudah dikali $\mu(x)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan eksak dan faktor integrasi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hitung $(M_y-N_x)/N$</li>
+    <li>Integralkan untuk $\mu(x)$</li>
+    <li>Kalikan ke PD</li>
+    <li>Cari $\psi(x,y)=C$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan eksak dan faktor integrasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rumus baku: $\mu(x) = \exp\left(\int \frac{M_y - N_x}{N}\,dx\right)$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan seluruh variabel $y$ hilang pada rasio sebelum mengintegralkan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan eksak dan faktor integrasi diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(x^2+y^2+x)\,dx + xy\,dy = 0$: $(M_y-N_x)/N = (2y-y)/(xy) = 1/x \Rightarrow \mu(x)=x$. Hasil: $\frac{x^4}{4} + \frac{x^2 y^2}{2} + \frac{x^3}{3} = C$. Latihan: cek $x=0$ sebagai solusi [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan eksak dan faktor integrasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal perlu faktor") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bentuk $\mu(y)$ dilatih pada subbab C [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal perlu faktor" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan eksak dan faktor integrasi dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 3B [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengalikan faktor $\mu(x)$ pada suku ketiga $+x\,dx$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>C. Latihan faktor integrasi $\mu(y)$</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan $(N_x - M_y)/M$ ketika uji $\mu(x)$ gagal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan eksak dan faktor integrasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan tanda dan penyebut $\mu(y)$ dengan tepat [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan eksak dan faktor integrasi</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji $\mu(x)$ gagal dulu</li>
+    <li>Hitung $(N_x-M_y)/M$</li>
+    <li>Cari $\mu(y)$</li>
+    <li>Selesaikan eksaknya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan eksak dan faktor integrasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rumus baku: $\mu(y) = \exp\left(\int \frac{N_x - M_y}{M}\,dy\right)$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalikan seluruh persamaan dengan $\mu(y)$ lalu cek ulang $M_y = N_x$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan eksak dan faktor integrasi diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y\,dx + (x^2 y - x)\,dy = 0$: $(N_x-M_y)/M = (2xy - 1 - 1)/y$ gagal; coba $\mu(x,y) = x^{-2}$ di subbab D atau balik $M,N$ untuk uji lain: pada $(y^2)\,dx + (xy - 1)\,dy = 0$, $(N_x-M_y)/M = (y-2y)/y^2 = -1/y \Rightarrow \mu(y)=1/y$. Hasil: $xy - \ln|y| = C$. Latihan: uji $y=0$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan eksak dan faktor integrasi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pola gabungan $x^a y^b$ ada di subbab D [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan eksak dan faktor integrasi dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian latihan eksak dan faktor integrasi. Pada akhir subbab, pembaca sanggup membedakan latihan memilih substitusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan eksak dan faktor integrasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memilih substitusi dalam latihan eksak dan faktor integrasi</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memilih substitusi dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan memilih substitusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan eksak dan faktor integrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memilih substitusi bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memilih substitusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan eksak dan faktor integrasi diambil kasus yang memuat latihan memilih substitusi, lalu latihan memilih substitusi dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memilih substitusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memilih substitusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan eksak dan faktor integrasi. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan eksak dan faktor integrasi dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 3C [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan memilih substitusi, kekeliruan khas pembaca adalah tertukar antara latihan memilih substitusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis $\mu(y)=e^{\int (1/y)dy}=y$ padahal tanda minus menghasilkan $1/y$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>D. Latihan faktor integrasi monom $\mu = x^a y^b$</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan pasangan $(a,b)$ lewat penyamaan koefisien.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian latihan eksak dan faktor integrasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa keeksakan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan eksak dan faktor integrasi.</p>
-
+  <p>Pembaca mampu memecahkan SPL $2\times 2$ untuk $(a,b)$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam latihan eksak dan faktor integrasi</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kalikan $x^a y^b$ ke PD</li>
+    <li>Bandingkan $(x^ay^bM)_y$ dan $(x^ay^bN)_x$</li>
+    <li>Selesaikan $(a,b)$</li>
+    <li>Cari potensial</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa keeksakan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa keeksakan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan eksak dan faktor integrasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Koefisien setiap suku $x^p y^q$ wajib identik di kedua sisi syarat keeksakan [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa keeksakan diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa keeksakan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun satu persamaan linear untuk tiap kelompok monom sejenis [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa keeksakan dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada memeriksa keeksakan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa keeksakan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa keeksakan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y(1+xy)\,dx + x(1-xy)\,dy = 0$: uji $x^a y^b$ atau $z=xy$ memberi $\mu = 1/(xy)^2$ ($a=-2, b=-2$). Hasil: $-1/(xy) + \ln|x/y| = C$. Latihan: verifikasi keeksakan sesudah dikali $x^{-2}y^{-2}$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan eksak dan faktor integrasi. Ruang subbab sebelumnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk suku-suku aljabar berpangkat [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih substitusi" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan eksak dan faktor integrasi untuk dipakai pada bab berikutnya, "Soal cerita lintasan ortogonal". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa keeksakan sebagai bahan mentahnya.</p>
-
+  <p>Latihan Bab 4C [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa keeksakan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan eksak dan faktor integrasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah menjumlahkan eksponen $y^{b+1}$ saat diturunkan menjadi $(b+1)y^b$ [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Latihan pengelompokan cepat dan verifikasi IVP</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan pola $d(xy), d(x/y)$ untuk mengunci $C$ dari $(x_0, y_0)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih jalan tercepat dan mengaudit jawabannya [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola $d(xy), d(x/y), d(\ln(x/y))$</li>
+    <li>Substitusi $(x_0, y_0)$</li>
+    <li>Cek garis singularitas</li>
+    <li>Turunan implisit verifikasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi balik turunan implisit menjamin solusi bebas galat tanda [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelompokkan dulu suku simetris sebelum mengambil jalur integrasi panjang [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $(y + 2xy^2)\,dx + (x + 2x^2y)\,dy = 0$: langsung terlihat $d(xy) + 2xy\,d(xy) = 0 \Rightarrow xy + x^2 y^2 = C$. Untuk $(1,1)$, $C=2$. Latihan: verifikasi dengan $M_y=N_x$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 13 menuju lintasan ortogonal Bab 14 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Latihan Bab 2C–E [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terburu-buru memakai rumus $\mu(x)$ pada persamaan yang sejak awal sudah eksak [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita lintasan ortogonal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui membaca keluarga kurva; Menyusun persamaan; Menyelesaikan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita lintasan ortogonal sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Lintasan Ortogonal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan persamaan diferensial orde satu pada pencarian keluarga kurva yang memotong tegak lurus keluarga kurva asal [S2].</p>
   <details>
-  <summary><h3>A. Membaca keluarga kurva</h3></summary>
-
+  <summary><h3>A. Eliminasi parameter $C$ dari keluarga kurva awal</h3></summary>
+  <p><strong>Catatan:</strong> Langkah pertama sebelum membalik kemiringan: hapus $C$ dari sistem $F=0, F'=0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca keluarga kurva secara tepat dalam rangkaian soal cerita lintasan ortogonal. Pada akhir subbab, pembaca sanggup membedakan membaca keluarga kurva dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita lintasan ortogonal.</p>
-
+  <p>Pembaca mampu memperoleh PD orde satu bagi keluarga kurva awal [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca keluarga kurva dalam soal cerita lintasan ortogonal</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Turunkan $F(x,y,C)=0$ secara implisit terhadap $x$</li>
+    <li>Eliminasi $C$ menggunakan persamaan awal</li>
+    <li>Tulis sebagai $y' = f(x,y)$</li>
+    <li>Cek nilai di satu titik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca keluarga kurva sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (membaca keluarga kurva) diurai lebih dulu, sebab kekeliruan pada soal cerita lintasan ortogonal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>PD keluarga kurva diperoleh dengan mengeliminasi konstanta $C$ dari $F(x,y,C)=0$ dan $\frac{d}{dx}F(x,y,C)=0$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca keluarga kurva diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca keluarga kurva pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan langsung membalik gradien sebelum konstanta $C$ benar-benar lenyap [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca keluarga kurva dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada membaca keluarga kurva, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca keluarga kurva yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca keluarga kurva dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk keluarga parabola $y = Cx^2$: $y' = 2Cx$, eliminasi $C = y/x^2$ memberi $y' = 2y/x$. Latihan: cari PD bagi keluarga lingkaran $x^2+y^2 = C^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita lintasan ortogonal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun persamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus keluarga dua parameter menghasilkan ODE orde dua [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca keluarga kurva meletakkan bekal bagi seluruh rangkaian soal cerita lintasan ortogonal. Ke depan, hasilnya diteruskan ke "Menyusun persamaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca keluarga kurva sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun persamaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun persamaan secara tepat dalam rangkaian soal cerita lintasan ortogonal. Pada akhir subbab, pembaca sanggup membedakan menyusun persamaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita lintasan ortogonal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun persamaan dalam soal cerita lintasan ortogonal</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun persamaan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyusun persamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita lintasan ortogonal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun persamaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun persamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita lintasan ortogonal yang memuat menyusun persamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada menyusun persamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun persamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun persamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita lintasan ortogonal. Ruang subbab sebelumnya ("Membaca keluarga kurva") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca keluarga kurva" sebagai bekal masuk; tanpa bekal itu, menyusun persamaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Fondasi Bab 14B–E dan Bab 18 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun persamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membalik kemiringan $y' = 2Cx$ menjadi $-1/(2Cx)$ tanpa mengeliminasi $C$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
+  <summary><h3>B. Syarat tegak lurus $y'_{\perp} = -1/f(x,y)$</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun PD bagi lintasan ortogonal dengan kebalikan negatif gradien.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian soal cerita lintasan ortogonal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyelesaikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membentuk dan menyelesaikan PD lintasan ortogonal [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyelesaikan dalam soal cerita lintasan ortogonal</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perkalian dua gradien $= -1$</li>
+    <li>Ganti $y'$ menjadi $-1/y'$ (atau $f \to -1/f$)</li>
+    <li>Selesaikan PD baru (terpisah/eksak/homogen)</li>
+    <li>Interpretasi bentuk kurva</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita lintasan ortogonal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Lintasan ortogonal bagi keluarga $y' = f(x,y)$ memenuhi $y' = -\frac{1}{f(x,y)}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Balikkan pecahan ruas kanan dan ganti tandanya, lalu pilih metode orde satu yang tepat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita lintasan ortogonal diambil kasus yang memuat menyelesaikan, lalu menyelesaikan dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari Bab 14A ($y' = 2y/x$): lintasan ortogonal memenuhi $y' = -x/(2y) \Rightarrow 2y\,dy = -x\,dx \Rightarrow \frac{1}{2}x^2 + y^2 = K$ (keluarga elips!). Latihan: cari ortogonal bagi $x^2 + y^2 = C^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita lintasan ortogonal. Ruang subbab sebelumnya ("Menyusun persamaan") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lintasan isogonal (sudut $\alpha \ne 90^\circ$) hanya disinggung singkat di Bab 18 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun persamaan" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita lintasan ortogonal dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi geometris utama orde satu [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan, kekeliruan khas pembaca adalah tertukar antara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa menambahkan tanda minus saat membalik gradien [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>C. Lintasan ortogonal dalam koordinat polar</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan syarat $r\,d\theta/dr = -1/(r\,d\theta/dr)$ menjadi $(dr/d\theta)_{\perp} = -r^2 (d\theta/dr)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita lintasan ortogonal. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita lintasan ortogonal.</p>
-
+  <p>Pembaca mampu mencari ortogonal bagi kardioida $r = C(1+\cos\theta)$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita lintasan ortogonal</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus sudut $\tan\psi = r/(dr/d\theta)$</li>
+    <li>Syarat tegak lurus $\cot\psi_{\perp} = -\tan\psi$</li>
+    <li>Ganti $dr/d\theta$ dengan $-r^2/(dr/d\theta)$</li>
+    <li>Substitusi kembali</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita lintasan ortogonal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam koordinat polar, keluarga ortogonal diperoleh dengan mengganti $\frac{dr}{d\theta}$ menjadi $-r^2 \frac{d\theta}{dr}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Eliminasi $C$ terlebih dulu di $(r,\theta)$, ganti $dr/d\theta \to -r^2/(dr/d\theta)$, lalu selesaikan PD terpisah [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $r = C(1-\cos\theta)$: $dr/d\theta = C\sin\theta = r\sin\theta/(1-\cos\theta)$; ortogonalnya $dr/d\theta = -r(1-\cos\theta)/\sin\theta$ yang menghasilkan $r = K(1+\cos\theta)$ (swadual!). Latihan: cari ortogonal $r = C\cos\theta$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita lintasan ortogonal. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemetaan konformal kompleks dibahas di Analisis Kompleks [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 1E ke Bab 18 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai aturan Kartesius $-1/(dr/d\theta)$ pada koordinat polar tanpa faktor $r^2$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>D. Keluarga swadual (<em>self-orthogonal</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Keluarga kurva yang lintasan ortogonalnya berbentuk keluarga serupa itu sendiri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian soal cerita lintasan ortogonal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa keeksakan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membuktikan parabola kofokal $y^2 = 4C(x+C)$ bersifat swadual [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam soal cerita lintasan ortogonal</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian swadual</li>
+    <li>Uji kesamaan bentuk PD asal dan PD ortogonal</li>
+    <li>Contoh parabola kofokal</li>
+    <li>Kaitan dengan medan listrik-ekipotensial</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa keeksakan, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keeksakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita lintasan ortogonal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu keluarga disebut swadual bila PD ortogonalnya ekuivalen dengan PD keluarga asalnya [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa keeksakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa keeksakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan bentuk eksplisit $F(x,y,y')=0$ sebelum dan sesudah substitusi $y' \to -1/y'$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita lintasan ortogonal yang memuat memeriksa keeksakan: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada memeriksa keeksakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa keeksakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa keeksakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada parabola kofokal $y^2 = 4C(x+C)$: eliminasi $C$ memberi $y = 2xy' + y(y')^2$. Mengganti $y' \to -1/y'$ memberi $y = -2x/y' + y/(y')^2 \Rightarrow y(y')^2 + 2xy' = y$ (persis sama!). Latihan: uji $xy=C$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita lintasan ortogonal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sebagai contoh verifikasi elegan [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita lintasan ortogonal untuk dipakai pada bab berikutnya, "Menaksir kelengkapan solusi". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Diteruskan pada Bab 18 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kurva yang tampak mirip selalu swadual tanpa memeriksa PD-nya [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Aplikasi fisik: garis arus dan garis ekipotensial</h3></summary>
+  <p><strong>Catatan:</strong> Kaitan langsung dengan perpindahan panas 2D dan elektrostatika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menafsirkan keluarga solusi sebagai isoterm dan aliran kalor [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Isoterm ($T = C$) vs arah aliran kalor</li>
+    <li>Ekipotensial ($V = C$) vs garis medan listrik</li>
+    <li>Tafsir gradien $\nabla\psi$ tegak lurus kurva level</li>
+    <li>Uji satu titik potong</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Vektor gradien $\nabla \psi = (\psi_x, \psi_y)$ selalu tegak lurus terhadap kurva level $\psi(x,y) = C$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan salah satu keluarga dari pengukuran/rumus fisik lalu cari pasangan ortogonalnya lewat Bab 14B [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika garis ekipotensial berupa lingkaran konsentris $x^2+y^2 = C^2$, garis medan listriknya adalah sinar radial $y = Kx$. Latihan: tafsirkan keluarga hiperbola $xy=C$ dan ortogonalnya $x^2-y^2=K$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persamaan Laplace penuh berada pada cabang PDP (Rumpun 08) [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 menuju kelengkapan solusi Bab 15 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar garis medan listrik memotong miring garis ekipotensial [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir kelengkapan solusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kelengkapan solusi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Menaksir Kelengkapan Solusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaudit apakah solusi yang diperoleh sudah memuat keluarga umum, solusi hilang, dan solusi singular secara utuh [S2][S3].</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Definisi himpunan solusi lengkap orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Kumpulan seluruh solusi umum, khusus yang hilang, dan singular.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir kelengkapan solusi. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kelengkapan solusi.</p>
-
+  <p>Pembaca mampu menyusun laporan solusi lengkap tanpa celah [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir kelengkapan solusi</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Keluarga satu-parameter $C$</li>
+    <li>Solusi batas $C \to \pm\infty$</li>
+    <li>Solusi yang hilang saat pembagian</li>
+    <li>Solusi singular (amplop)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kelengkapan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Himpunan solusi lengkap memuat seluruh fungsi terdiferensialkan $y(x)$ yang memenuhi PD pada suatu interval terbuka [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gabungkan ketiga sumber: (1) solusi umum, (2) akar pembagi nol, dan (3) kandidat diskriminan yang lulus uji PD [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelengkapan solusi diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y = xy' + (y')^2$: solusi lengkap terdiri atas keluarga garis $y = Cx + C^2$ ditambah amplop singular $y = -x^2/4$. Latihan: susun solusi lengkap untuk $y' = y(1-y)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kelengkapan solusi. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema keberadaan formal berada di Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir kelengkapan solusi. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir kelengkapan solusi dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyatukan Bab 1C, 3E, 5D, 8C, dan 9 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Berhenti menulis sesudah menemukan ekspresi dengan huruf $C$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Mengecek solusi konstan (ekuilibrium) pada persamaan otonom</h3></summary>
+  <p><strong>Catatan:</strong> Mencari semua $y = y_0$ yang membuat $f(y_0) = 0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir kelengkapan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa kestabilan kualitatif sederhana titik ekuilibrium [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir kelengkapan solusi</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Persamaan $y' = f(y)$</li>
+    <li>Titik setimbang $f(y_0) = 0$</li>
+    <li>Tanda $f(y)$ di atas dan bawah $y_0$</li>
+    <li>Pemisah daerah naik/turun</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kelengkapan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai $y_0$ merupakan solusi ekuilibrium dari $y' = f(y)$ bila $f(y_0) = 0$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gambar garis fase satu dimensi bertanda $+$ atau $-$ di antara akar-akar $f(y)$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelengkapan solusi diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = y(2-y)$: ekuilibrium di $y=0$ (tak stabil) dan $y=2$ (stabil). Solusi $y \equiv 0$ dan $y \equiv 2$ wajib dicantumkan. Latihan: gambar garis fase $y' = y^2 - 4$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kelengkapan solusi. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi bifurkasi lanjut berada di Rumpun 06 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir kelengkapan solusi dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir kelengkapan solusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir kelengkapan solusi</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kelengkapan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelengkapan solusi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kelengkapan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir kelengkapan solusi dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir kelengkapan solusi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kelengkapan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir kelengkapan solusi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir kelengkapan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelengkapan solusi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kelengkapan solusi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir kelengkapan solusi dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penghubung kuat ke Hirsch-Smale-Devaney [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mencatat $y=2$ sebagai solusi karena terbuang saat membagi $(2-y)$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
+  <summary><h3>C. Uji silang batas $C \to \pm\infty$ pada keluarga solusi</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui apakah garis 'hilang' sebenarnya adalah limit $C \to \infty$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian menaksir kelengkapan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memilih substitusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menulis ulang solusi dalam parameter $c_1, c_2$ agar batas ikut tercakup [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memilih substitusi dalam menaksir kelengkapan solusi</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Contoh $y = 1/(x+C)$ dan $y=0$</li>
+    <li>Bentuk homogen $c_1 \Phi_1 + c_2 \Phi_2 = 0$</li>
+    <li>Identifikasi solusi tercapai di limit</li>
+    <li>Pembeda dari solusi singular</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilih substitusi, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (latihan memilih substitusi) diurai lebih dulu, sebab kekeliruan pada menaksir kelengkapan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Solusi $y^*$ yang muncul sebagai $\lim_{C \to \pm\infty} y(x; C)$ merupakan bagian dari keluarga solusi, bukan solusi singular [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilih substitusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilih substitusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ganti $C = 1/k$ lalu evaluasi $k = 0$ untuk melihat solusi limitnya [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kelengkapan solusi yang memuat latihan memilih substitusi: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada latihan memilih substitusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilih substitusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilih substitusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y = \frac{C e^x}{1 + C e^x}$, ganti $C = 1/k$ menjadi $y = \frac{e^x}{k + e^x}$; di $k=0$ muncul solusi $y \equiv 1$ (jadi $y \equiv 1$ sebenarnya anggota batas keluarga!). Latihan: cek $y = \frac{1}{C-x}$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kelengkapan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Topologi ruang projektif parameter di luar buku ini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir kelengkapan solusi untuk dipakai pada bab berikutnya, "Tabel jenis persamaan orde satu". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperjelas Bab 9A [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melabeli $y=1$ sebagai solusi singular pada model logistik [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Verifikasi satu titik uji untuk mencegah solusi palsu</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan kembali setiap solusi khusus dan amplop ke PD awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyaring kandidat ekstraneous secara cepat [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung $y'$ kandidat</li>
+    <li>Substitusi $(x, y, y')$ ke kedua ruas PD</li>
+    <li>Cek interval $x$ yang memenuhi</li>
+    <li>Tolak kandidat gagal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suatu fungsi diterima dalam daftar solusi hanya bila menghasilkan identitas $0=0$ pada seluruh interval validnya [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu tampilkan satu baris substitusi untuk tiap solusi khusus/singular [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menguji $y = x$ pada $y = xy' + (y')^2$: ruas kiri $x$, ruas kanan $x(1) + 1 = x+1$ (gagal! bukan solusi). Latihan: uji $y = -x^2/4$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian numerik dijalankan pada perangkat lunak terpisah [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penjaga mutu Bab 11C [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan $x=0$ ke $y = x\ln x$ tanpa memperhatikan domain $x > 0$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa kelengkapan jawaban orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Empat langkah audit akhir sebelum menyerahkan jawaban.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkum status solusi umum, hilang, singular, dan interval validitas [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tulis solusi umum (eksplisit/implisit)</li>
+    <li>Tulis solusi dari pembagi nol</li>
+    <li>Tulis solusi singular yang lolos uji</li>
+    <li>Sebutkan interval validitas IVP</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jawaban dinyatakan lengkap bila keempat komponen di atas telah diuji dan dilaporkan [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Centang keempat baris secara berurutan pada tiap soal ujian atau kajian [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $y' = y^2$ dengan $y(1)=1$: solusi umum $y=1/(C-x)$, batas $y=0$, singular tidak ada, IVP $y=1/(2-x)$ pada $(-\infty, 2)$. Latihan: susun audit lengkap untuk $y=xy'+(y')^2$ dengan $y(0)=1$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 15 menuju tabel klasifikasi Bab 16 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis Bab 1–14 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $y=1/(2-x)$ tanpa menyatakan batas $x < 2$ [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Tabel jenis persamaan orde satu</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui kolom bentuk; Kolom metode; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel jenis persamaan orde satu sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Tabel Jenis Persamaan Orde Satu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun peta keputusan dan tabel rujukan cepat untuk mengenali sembilan kelas persamaan orde satu [S1][S2].</p>
   <details>
-  <summary><h3>A. Kolom bentuk</h3></summary>
-
+  <summary><h3>A. Tabel ciri visual terpisah, linear, dan eksak</h3></summary>
+  <p><strong>Catatan:</strong> Tiga kelas utama pertama beserta uji identifikasi dan rumusnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bentuk secara tepat dalam rangkaian tabel jenis persamaan orde satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali ketiga kelas dalam sekali pandang [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom bentuk dalam tabel jenis persamaan orde satu</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Terpisah: $y' = g(x)h(y)$</li>
+    <li>Linear: $y' + P(x)y = Q(x)$</li>
+    <li>Eksak: $M_y = N_x$</li>
+    <li>Rumus kunci tiap kelas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom bentuk, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — kolom bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis persamaan orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tiga kelas fundamental orde satu mencakup terpisah, linear, dan eksak [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa apakah variabel mudah dipisah, lalu uji linearitas $y$, lalu uji $M_y = N_x$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis persamaan orde satu yang memuat kolom bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada kolom bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari $y' = (x^2+1)/y$: langsung terpisah. Dari $y' + 3xy = x$: linear. Dari $(2xy)\,dx + (x^2+1)\,dy = 0$: eksak. Latihan: klasifikasikan tiga contoh acak [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jenis persamaan orde satu. Ruang subbab berikutnya ("Kolom metode") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rincian metode terpisah dasar ada di Calculus Buku 35 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom bentuk meletakkan bekal bagi seluruh rangkaian tabel jenis persamaan orde satu. Ke depan, hasilnya diteruskan ke "Kolom metode", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Referensi cepat Bab 17 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom bentuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencari faktor integrasi untuk persamaan yang sejak awal sudah terpisah [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom metode</h3></summary>
-
+  <summary><h3>B. Tabel ciri homogen, hampir-homogen, dan isobarik</h3></summary>
+  <p><strong>Catatan:</strong> Kelas substitusi rasio dan translasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom metode secara tepat dalam rangkaian tabel jenis persamaan orde satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom metode tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih antara $v=y/x$, $u=x/y$, translasi, dan $u=ax+by$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom metode dalam tabel jenis persamaan orde satu</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Homogen: $y'=F(y/x)$</li>
+    <li>Sejajar: $ae-bd=0 \Rightarrow u=ax+by$</li>
+    <li>Berpotongan: $ae-bd\ne 0 \Rightarrow (h,k)$</li>
+    <li>Isobarik: $y=vx^m$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom metode sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — kolom metode — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel jenis persamaan orde satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keempat kelas ini mengubah bentuk rasio menjadi persamaan terpisah [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom metode diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom metode pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji keseragaman derajat dan determinan $ae-bd$ untuk memilih baris tabel [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom metode dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada kolom metode, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom metode yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom metode dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $y'=(x-y+2)/(x+y-4)$, determinan $1(1)-(-1)(1)=2\ne 0$ mengarah ke translasi titik potong $(1,3)$. Latihan: pilih baris tabel untuk $y'=(2x+2y)/(x+y+1)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis persamaan orde satu. Ruang subbab sebelumnya ("Kolom bentuk") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas persamaan diferensial parsial [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bentuk" sebagai bekal masuk; tanpa bekal itu, kolom metode kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom metode sebagai bahan mentahnya.</p>
-
+  <p>Rangkuman Bab 1 dan Bab 10 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom metode rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel jenis persamaan orde satu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah memilih $y=vx$ untuk persamaan yang memuat konstanta bebas $+2$ dan $-4$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Tabel ciri Bernoulli dan Riccati</h3></summary>
+  <p><strong>Catatan:</strong> Dua kelas non-linear kuadratik/berpangkat beserta substitusinya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel jenis persamaan orde satu. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jenis persamaan orde satu.</p>
-
+  <p>Pembaca mampu segera membedakan Bernoulli dari Riccati lewat ada tidaknya suku $P(x)$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel jenis persamaan orde satu</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bernoulli: tanpa suku bebas $y$</li>
+    <li>Riccati: ada suku bebas $P(x)$ dan $R(x)y^2$</li>
+    <li>Substitusi $v=y^{1-n}$ vs $y=y_1+1/v$</li>
+    <li>Jalur orde dua $y=-u'/(Ru)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel jenis persamaan orde satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keberadaan suku bebas $P(x)$ bersama $R(x)y^2$ memisahkan Riccati dari Bernoulli [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Susun dalam $y'$ di kiri lalu cek apakah ada tiga suku ($P$, $Qy$, $Ry^2$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis persamaan orde satu yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan $y' + xy = y^2$ (Bernoulli) vs $y' + xy = y^2 + 1$ (Riccati). Latihan: klasifikasikan $y' = (y+1)^2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis persamaan orde satu. Ruang subbab sebelumnya ("Kolom metode") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus $(y+1)^2$ justru lebih cepat diselesaikan sebagai terpisah! [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom metode" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel jenis persamaan orde satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel jenis persamaan orde satu</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel jenis persamaan orde satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel jenis persamaan orde satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memilih substitusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Rangkuman Bab 5–6 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel jenis persamaan orde satu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan bahwa $y' = (y+1)^2$ dapat dipisah langsung tanpa Riccati [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memilih substitusi</h3></summary>
-
+  <summary><h3>D. Tabel ciri Clairaut dan Lagrange</h3></summary>
+  <p><strong>Catatan:</strong> Dua kelas implisit dalam $p = y'$ beserta struktur solusinya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memilih substitusi secara tepat dalam rangkaian tabel jenis persamaan orde satu. Pada akhir subbab, pembaca sanggup membedakan latihan memilih substitusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jenis persamaan orde satu.</p>
-
+  <p>Pembaca mampu memilah Clairaut dan Lagrange dari nilai $g(p)-p$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memilih substitusi dalam tabel jenis persamaan orde satu</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Clairaut: $y = xp + f(p)$</li>
+    <li>Lagrange: $y = xg(p) + f(p)$, $g(p)\ne p$</li>
+    <li>Keluarga garis vs parametrik</li>
+    <li>Cek amplop singular</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memilih substitusi, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — latihan memilih substitusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis persamaan orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bila $y$ linear terhadap $x$, nilai $g(p)$ langsung menentukan Clairaut atau Lagrange [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memilih substitusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memilih substitusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cek apakah koefisien $x$ tepat sama dengan $p$ atau fungsi lain dari $p$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis persamaan orde satu yang memuat latihan memilih substitusi: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada latihan memilih substitusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memilih substitusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memilih substitusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Persamaan $y = xy' - \ln(y')$ adalah Clairaut; $y = 3xy' - \ln(y')$ adalah Lagrange. Latihan: sebutkan bentuk solusi umum keduanya [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis persamaan orde satu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>PD implisit umum non-linear dalam $x$ dan $y$ di luar tabel [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memilih substitusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Rangkuman Bab 7–9 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memilih substitusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencoba mengisolasi $y'$ memakai rumus kuadratik sebelum mengecek apakah bentuknya Clairaut [S2].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>E. Diagram alir keputusan (<em>triase</em>) cepat satu halaman</h3></summary>
+  <p><strong>Catatan:</strong> Urutan pemeriksaan paling hemat waktu dari terpisah sampai faktor integrasi umum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian tabel jenis persamaan orde satu. Pada akhir subbab, pembaca sanggup membedakan memeriksa keeksakan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jenis persamaan orde satu.</p>
-
+  <p>Pembaca mampu mengikuti 6 langkah triase untuk memilih metode tepat pada soal gabungan [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam tabel jenis persamaan orde satu</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>1. Terpisah / $f(ax+by+c)$</li>
+    <li>2. Linear / Bernoulli</li>
+    <li>3. Eksak / $\mu(x), \mu(y)$</li>
+    <li>4. Homogen / hampir-homogen</li>
+    <li>5. Clairaut / Lagrange</li>
+    <li>6. Riccati / $\mu(x,y)$ umum</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa keeksakan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa keeksakan) diurai lebih dulu, sebab kekeliruan pada tabel jenis persamaan orde satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Alur triase mengurutkan uji dari biaya hitung paling rendah ke paling tinggi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa keeksakan bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa keeksakan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan alur ini sebagai kebiasaan pembuka setiap soal Bab 17 [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel jenis persamaan orde satu diambil kasus yang memuat memeriksa keeksakan, lalu memeriksa keeksakan dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa keeksakan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa keeksakan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = (x+y)^2$, langkah 1 langsung menyelesaikannya tanpa menyentuh Riccati. Latihan: jalankan triase pada tiga soal acak dari Bab 1–10 [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis persamaan orde satu. Ruang subbab sebelumnya ("Latihan memilih substitusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 16 menuju gabungan Bab 17 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memilih substitusi" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel jenis persamaan orde satu untuk dipakai pada bab berikutnya, "Gabungan metode khusus". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel jenis persamaan orde satu dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alat bantu utama seluruh buku [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa keeksakan, kekeliruan khas pembaca adalah tertukar antara memeriksa keeksakan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung melompat ke langkah 6 sebelum menguji langkah 1–3 [S1].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan metode khusus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui membaca soal; Mengenali jenis; Menyelesaikan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan metode khusus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Gabungan Metode Khusus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih soal multi-tahap yang menggabungkan dua substitusi berturut-turut untuk mencapai solusi eksak [S2].</p>
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Gabungan translasi hampir-homogen dan faktor integrasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan PD rasional dengan memindah $(h,k)$ lalu memakai $\mu=1/(XM+YN)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan metode khusus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menuntaskan dua jalur berbeda dan mencocokkan hasilnya [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan metode khusus</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Translasi $(h,k)$ ke $(X,Y)$</li>
+    <li>Uji homogen derajat sama</li>
+    <li>Pakai $\mu = 1/(XM+YN)$ atau $V=Y/X$</li>
+    <li>Substitusi balik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca soal dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (membaca soal) diurai lebih dulu, sebab kekeliruan pada gabungan metode khusus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menggabungkan translasi Bab 10A dengan faktor integrasi homogen Bab 4D sering kali lebih cepat dari substitusi $V=Y/X$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca soal bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan translasi terlebih dulu, lalu pilih jalur terpendek (Bab 1 atau Bab 4D) [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan metode khusus diambil kasus yang memuat membaca soal, lalu membaca soal dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(x+y-2)\,dx + (x-y)\,dy = 0$: sudah eksak ($M_y=1=N_x$)! Sebaliknya $(2x+y-3)\,dx + (x-y)\,dy = 0$ pun eksak. Untuk $(x+y-2)\,dx + (2x-y-1)\,dy = 0$ (tak eksak), translasi $(1,1)$ lalu pakai $\mu = 1/(XM+YN)$. Latihan: selesaikan hingga kembali ke $(x,y)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan metode khusus. Ruang subbab berikutnya ("Mengenali jenis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu cek keeksakan lebih dulu agar tak melakukan translasi percuma [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan metode khusus. Ke depan, hasilnya diteruskan ke "Mengenali jenis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gabungan metode khusus dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengenali jenis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengenali jenis secara tepat dalam rangkaian gabungan metode khusus. Pada akhir subbab, pembaca sanggup membedakan mengenali jenis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan metode khusus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengenali jenis dalam gabungan metode khusus</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengenali jenis sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (mengenali jenis) diurai lebih dulu, sebab kekeliruan pada gabungan metode khusus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengenali jenis diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengenali jenis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengenali jenis dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada mengenali jenis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengenali jenis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengenali jenis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan metode khusus. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, mengenali jenis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengenali jenis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian gabungan metode khusus. Pada akhir subbab, pembaca sanggup membedakan menyelesaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan metode khusus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam gabungan metode khusus</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (menyelesaikan) diurai lebih dulu, sebab kekeliruan pada gabungan metode khusus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan metode khusus diambil kasus yang memuat menyelesaikan, lalu menyelesaikan dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan metode khusus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengenali jenis") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengenali jenis" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gabungan metode khusus dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memadukan Bab 4D dan Bab 10A [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan, kekeliruan khas pembaca adalah tertukar antara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengembalikan $(X,Y)$ menjadi $(x-h, y-k)$ di akhir [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>B. Gabungan substitusi fungsi $v=f(y)$ dan Bernoulli</h3></summary>
+  <p><strong>Catatan:</strong> Menangani persamaan berbentuk $f'(y)y' + P(x)f(y) = Q(x)[f(y)]^n$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan metode khusus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merantai dua substitusi menjadi persamaan linear [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan metode khusus</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Substitusi pertama $v = f(y)$</li>
+    <li>Identifikasi Bernoulli dalam $v$</li>
+    <li>Substitusi kedua $w = v^{1-n}$</li>
+    <li>Kembalikan bertahap $w \to v \to y$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada gabungan metode khusus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rantai substitusi $v=f(y)$ diikuti $w=v^{1-n}$ melinearkan seluruh kelas Bernoulli umum [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis setiap pergantian variabel secara jelas agar tidak tertukar saat substitusi balik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $\sec^2(y)\,y' + \tan(y) = x\tan^2(y)$: misal $v=\tan y$ memberi $v'+v=xv^2$ (Bernoulli $n=2$), lalu $w=v^{-1}$ memberi $w'-w=-x$. Latihan: selesaikan sampai $\tan y$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan metode khusus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Memeriksa keeksakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila tidak ada solusi elementer, gunakan metode numerik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keeksakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <p>Memadukan Bab 5B dan Bab 5E [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua substitusi sekaligus di kepala hingga salah tanda pangkat [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa keeksakan</h3></summary>
-
+  <summary><h3>C. Gabungan Riccati dan reduksi ke orde dua</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan efisiensi $y=y_1+1/v$ vs $y=-u'/(Ru)$ pada satu soal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keeksakan secara tepat dalam rangkaian gabungan metode khusus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa keeksakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih jalur lebih cepat ketika $y_1$ tidak terlihat jelas [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keeksakan dalam gabungan metode khusus</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jalur 1: cari $y_1$ lalu $v$ linear</li>
+    <li>Jalur 2: $y=-u'/(Ru)$ ke orde dua</li>
+    <li>Kecocokan solusi akhir</li>
+    <li>Perbandingan langkah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa keeksakan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa keeksakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan metode khusus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kedua jalur selalu menghasilkan keluarga satu-parameter yang ekuivalen secara aljabar [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa keeksakan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa keeksakan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Coba cari $y_1$ sederhana selama 1 menit; bila buntu, beralih ke transformasi $y=-u'/(Ru)$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan metode khusus diambil kasus yang memuat memeriksa keeksakan, lalu memeriksa keeksakan dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa keeksakan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa keeksakan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $y' = 4 - y^2$: $y_1 = 2$ memberi $v' + 4v = 1 \Rightarrow y = 2 + \frac{4}{1+Ce^{4x}}$, identik dengan hasil $u'' - 4u = 0$. Latihan: cocokkan kedua konstanta $C$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan metode khusus. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas metode deret Frobenius (Rumpun 03) [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa keeksakan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan metode khusus untuk dipakai pada bab berikutnya, "Kajian kasus keluarga kurva dan ortogonalnya". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gabungan metode khusus dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memadukan Bab 6B dan Bab 6D [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menurunkan aturan hasil bagi pada $y = -u'/(Ru)$ [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Gabungan faktor integrasi dan uji kelengkapan solusi</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan PD non-eksak lalu memeriksa semua cabang solusi yang hilang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan $\mu=0$ tidak menyembunyikan solusi sah [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cari $\mu$ lalu integralkan $\psi=C$</li>
+    <li>Kumpulkan semua garis $\mu=0$</li>
+    <li>Uji substitusi ke PD awal</li>
+    <li>Tulis himpunan solusi lengkap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perkalian dengan $\mu(x,y)$ dapat menambah atau menyembunyikan cabang solusi pada lokus $\mu=0$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan checklist Bab 15E setelah setiap penyelesaian memakai faktor integrasi [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $y\,dx + (2x-ye^y)\,dy = 0$ ($\mu=y$), cek $y=0$: memenuhi PD awal sehingga wajib dilaporkan bersama keluarga umum. Latihan: audit satu soal Bab 13B [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pembahasan solusi lemah (<em>weak solutions</em>) [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan Bab 3–4 dan Bab 15 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil $\psi=C$ tanpa pernah mengecek titik tempat $\mu$ bernilai nol [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemilihan satu metode terbaik dari dua opsi sah</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan jumlah langkah antara dua metode pada soal yang sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai efisiensi aljabar antar-metode orde satu [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Soal bisa diselesaikan sebagai homogen maupun eksak</li>
+    <li>Bandingkan jumlah integral</li>
+    <li>Bandingkan kemudahan isolasi $y$</li>
+    <li>Uji kesetaraan kedua hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan homogen yang sekaligus eksak diselesaikan paling cepat memakai pengelompokan eksak Bab 2C [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih metode yang memberi paling sedikit integrasi pecahan parsial [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $(2x+y)\,dx + (x+2y)\,dy = 0$: baik homogen maupun eksak sah, tetapi eksak langsung memberi $x^2+xy+y^2=C$ dalam satu baris. Latihan: bandingkan dua metode pada $(x+y)\,dx + x\,dy = 0$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 17 menuju kajian kasus akhir Bab 18 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis Bab 1–16 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan metode paling panjang hanya karena terbiasa dengannya [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus keluarga kurva dan ortogonalnya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Metode Khusus dan Solusi Eksak Persamaan Orde Satu" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui membaca data; Menyusun; Menyelesaikan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus keluarga kurva dan ortogonalnya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Keluarga Kurva dan Ortogonalnya</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menyatukan berbagai metode khusus (eksak, homogen, polar, Clairaut, faktor integrasi) pada kajian lengkap keluarga kurva dan lintasan ortogonalnya [S2].</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Kasus keluarga elips dan hiperbola sepusat</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan lintasan ortogonal dari $\frac{x^2}{a^2} + \frac{y^2}{b^2} = C$ atau keluarga $y = Cx^k$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus keluarga kurva dan ortogonalnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menurunkan dan memverifikasi keluarga kurva pangkat ortogonal [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus keluarga kurva dan ortogonalnya</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Eliminasi $C$ dari $y = Cx^k$</li>
+    <li>PD ortogonal $y' = -x/(ky)$</li>
+    <li>Solusi keluarga elips $x^2 + k y^2 = K$</li>
+    <li>Uji tegak lurus di satu titik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus keluarga kurva dan ortogonalnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Lintasan ortogonal keluarga kurva pangkat $y = Cx^k$ ($k > 0$) adalah keluarga elips $x^2 + k y^2 = K$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Eliminasi $C$, balik gradien $-1/y'$, integralkan sebagai terpisah, lalu uji dot product gradien di satu titik temu [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus keluarga kurva dan ortogonalnya yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $k=3$ ($y=Cx^3$), didapat $y' = 3y/x \Rightarrow y'_{\perp} = -x/(3y) \Rightarrow x^2 + 3y^2 = K$. Di $(1,1)$ ($C=1, K=4$), gradien $3$ dan $-1/3$ berproduk $-1$. Latihan: cek kasus $k=-1$ ($xy=C$) [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus keluarga kurva dan ortogonalnya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemodelan elips orbital benda langit ada di Fisika [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus keluarga kurva dan ortogonalnya. Ke depan, hasilnya diteruskan ke "Menyusun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan penuh Bab 14A–B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menuliskan $k x^2 + y^2 = K$ (posisi $k$ tertukar) [S2].</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun</h3></summary>
-
+  <summary><h3>B. Kasus keluarga lingkaran melalui titik asal dan bersinggungan</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan PD homogen/eksak yang muncul dari ortogonal lingkaran $(x-C)^2+y^2=C^2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun secara tepat dalam rangkaian kajian kasus keluarga kurva dan ortogonalnya. Pada akhir subbab, pembaca sanggup membedakan menyusun dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus keluarga kurva dan ortogonalnya.</p>
-
+  <p>Pembaca mampu menemukan ortogonal berbentuk lingkaran $x^2+(y-K)^2=K^2$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun dalam kajian kasus keluarga kurva dan ortogonalnya</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Eliminasi $C$ dari $x^2+y^2 = 2Cx$</li>
+    <li>PD asal $y' = (y^2-x^2)/(2xy)$</li>
+    <li>PD ortogonal $y' = 2xy/(x^2-y^2)$ (homogen!)</li>
+    <li>Solusi via $\mu=1/y^2$ atau $v=y/x$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (menyusun) diurai lebih dulu, sebab kekeliruan pada kajian kasus keluarga kurva dan ortogonalnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keluarga lingkaran menyinggung sumbu-$y$ di $(0,0)$ memiliki lintasan ortogonal berupa lingkaran menyinggung sumbu-$x$ di $(0,0)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selesaikan PD ortogonal homogen memakai Bab 1B atau faktor integrasi Bab 3C ($\mu = 1/y^2$) [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada menyusun, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $2xy\,dx + (y^2-x^2)\,dy = 0$ (ortogonal): $\mu(y) = 1/y^2$ memberi $\frac{2x}{y}\,dx + (1 - \frac{x^2}{y^2})\,dy = 0 \Rightarrow \frac{x^2}{y} + y = 2K \Rightarrow x^2 + (y-K)^2 = K^2$. Latihan: uji tegak lurus di $(1,1)$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus keluarga kurva dan ortogonalnya. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Transformasi inversi kompleks dibahas di cabang lanjutan [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun sebagai bahan mentahnya.</p>
-
+  <p>Mengintegrasikan Bab 1, Bab 3C, dan Bab 14 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus keluarga kurva dan ortogonalnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan bahwa $x=0$ atau $y=0$ adalah garis batas saat $C \to \infty$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
+  <summary><h3>C. Kasus keluarga kardioida polar dan sifat swadual</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan lintasan ortogonal penuh dalam koordinat polar $(r,\theta)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian kajian kasus keluarga kurva dan ortogonalnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyelesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan kardioida $r=C(1+\cos\theta)$ dan $r=K(1-\cos\theta)$ saling ortogonal [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyelesaikan dalam kajian kasus keluarga kurva dan ortogonalnya</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Eliminasi $C$ di $(r,\theta)$</li>
+    <li>Ganti $dr/d\theta \to -r^2/(dr/d\theta)$</li>
+    <li>Integrasi trigonometri $\tan(\theta/2)$</li>
+    <li>Verifikasi di $\theta = \pi/2$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyelesaikan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyelesaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus keluarga kurva dan ortogonalnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keluarga $r = C(1+\cos\theta)$ memiliki lintasan ortogonal $r = K(1-\cos\theta)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyelesaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyelesaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan identitas $1+\cos\theta = 2\cos^2(\theta/2)$ untuk mengintegralkan tanpa kerumitan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus keluarga kurva dan ortogonalnya yang memuat menyelesaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada menyelesaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyelesaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyelesaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Di $\theta=\pi/2$, kedua kurva berpotongan pada sudut $90^\circ$ ($\tan\psi_1 = -1, \tan\psi_2 = +1$). Latihan: selesaikan ortogonal dari $r = C\sin\theta$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus keluarga kurva dan ortogonalnya. Ruang subbab sebelumnya ("Menyusun") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas visualisasi animasi polar [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan Bab 1E dan Bab 14C [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyelesaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah tanda pada integral $\int \frac{1-\cos\theta}{\sin\theta}\,d\theta$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Kasus garis singgung amplop Clairaut dan trajektorinya</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lintasan ortogonal dari keluarga garis singgung parabola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus keluarga kurva dan ortogonalnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghubungkan amplop singular Clairaut dengan geometri trajektori [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus keluarga kurva dan ortogonalnya</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Keluarga garis $y = Cx + C^2$ (Clairaut)</li>
+    <li>Bandingkan dengan ortogonal $y' = -1/C$</li>
+    <li>Amplop parabola $y = -x^2/4$</li>
+    <li>Interpretasi sudut potong</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus keluarga kurva dan ortogonalnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dari $y = Cx + f(C)$, lintasan ortogonal memenuhi keluarga kurva sejajar yang memotong amplop secara tegak lurus [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis $C$ dalam $(x,y)$ dari $y=Cx+C^2$ (atau gunakan parameter $C$), balik gradien ke $-1/C$, lalu integralkan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dalam parameter $p=-1/C$, kurva ortogonal memotong garis $y=Cx+C^2$ tepat $90^\circ$ dan berakhir tegak lurus pada parabola amplop $y=-x^2/4$. Latihan: cari ortogonal bagi keluarga garis $y=Cx$ (lingkaran!) [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus keluarga kurva dan ortogonalnya. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis geometri diferensial lanjut di luar buku ini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan Bab 7, Bab 9, dan Bab 14 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan keluarga ortogonal langsung dengan amplop singularnya [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Daftar periksa akhir metode khusus orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Tujuh uji mutu penutup Buku 01 sebelum beralih ke teori keberadaan Buku 02.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus keluarga kurva dan ortogonalnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengaudit seluruh proses klasifikasi, penyelesaian, dan verifikasi PD orde satu [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus keluarga kurva dan ortogonalnya</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Cek 1–2: klasifikasi triase tepat dan syarat awal terpenuhi</li>
+    <li>Cek 3–4: aljabar substitusi dan tanda eksponen/faktor integrasi benar</li>
+    <li>Cek 5–6: substitusi balik ke $(x,y)$ dan cek akar pembagi nol</li>
+    <li>Cek 7: verifikasi turunan balik dan batas interval validitas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus keluarga kurva dan ortogonalnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Solusi PD orde satu lulus audit bila memenuhi persamaan awal secara identik pada interval validnya dan seluruh solusi khusus/singular telah diuji [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Centang ketujuh butir secara berurutan pada tiap pengerjaan mandiri [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada kasus Bab 18B: (1) homogen/eksak; (2) $\mu=1/y^2$ lolos $M_y=N_x$; (3) integrasi benar; (4) kembali ke $(x,y)$; (5) cek $y=0$; (6) cocok di $(1,1)$; (7) interval valid dicatat. Latihan: audit Bab 18A dengan 7 cek ini [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus keluarga kurva dan ortogonalnya. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Buku 01; teori keberadaan serta keunikan dilanjutkan pada Buku 02 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Sintesis seluruh Bab 1–18 Buku 01 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan solusi akhir tanpa melakukan satu kali pun verifikasi turunan implisit [S1].</p>
   </details>
-
 </details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+
+<ul>
+  <li><strong>[S1]</strong> Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (ed. ke-11). John Wiley &amp; Sons. ISBN: 978-1-119-44376-6. (Rujukan utama untuk persamaan eksak, faktor integrasi, substitusi homogen, persamaan Bernoulli, dan analisis interval validitas IVP.)</li>
+  <li><strong>[S2]</strong> Tenenbaum, M., &amp; Pollard, H. (1985). <em>Ordinary Differential Equations: An Elementary Textbook for Students of Mathematics, Engineering, and the Sciences</em>. Dover Publications. ISBN: 978-0-486-64940-5. (Rujukan utama untuk faktor integrasi umum, Riccati, Clairaut, Lagrange, solusi singular/amplop, reduksi hampir-homogen, dan lintasan ortogonal.)</li>
+  <li><strong>[S3]</strong> Hirsch, M. W., Smale, S., &amp; Devaney, R. L. (2013). <em>Differential Equations, Dynamical Systems, and an Introduction to Chaos</em> (ed. ke-3). Academic Press. ISBN: 978-0-12-382010-5. (Rujukan konteks geometris solusi ekuilibrium, ketidakunikan pada amplop, serta batas menuju teori keberadaan Buku 02.)</li>
+</ul>
