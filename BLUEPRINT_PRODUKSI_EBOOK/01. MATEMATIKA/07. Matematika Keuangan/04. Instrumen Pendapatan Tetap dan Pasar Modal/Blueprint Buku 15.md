@@ -43,7 +43,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $C=(g/m)F$, $i=r/m$, faktor anuitas $a_{\overline{n}|i}=[1-(1+i)^{-n}]/i$, dan $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$. Premium awal $=B_0-F$ bila $B_0&gt;F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Obligasi $F=Rp100.000.000$, $g=8\%$, $r=6\%$, $n=1$ tahun ($m=1$). $C=Rp8.000.000$, $B_0=(Rp8.000.000+Rp100.000.000)/1{,}06=Rp101.886.792,45$, premium $= Rp1.886.792,45$.</li><li><strong>Latihan 1:</strong> $F=Rp60.000.000$, $g=8\%$, $r=6\%$, $n=1$. <strong>Kunci:</strong> $B_0=Rp61.132.075,47$; premium $Rp1.132.075,47$.</li><li><strong>Latihan 2:</strong> $F=Rp120.000.000$, $g=8\%$, $r=6\%$, $n=1$. <strong>Kunci:</strong> $B_0=Rp122.264.150,94$; premium $Rp2.264.150,94$.</li></ul>
+<ul><li><strong>Contoh:</strong> Obligasi $F=Rp100.000.000$, $g=8\%$, $r=6\%$, $n=1$ tahun ($m=1$). $C=Rp8.000.000$, $B_0=(Rp8.000.000+Rp100.000.000)/1{,}06=Rp101.886.792{,}45$, premium $= Rp1.886.792{,}45$.</li><li><strong>Latihan 1:</strong> $F=Rp60.000.000$, $g=8\%$, $r=6\%$, $n=1$. <strong>Kunci:</strong> $B_0=Rp61.132.075{,}47$; premium $Rp1.132.075{,}47$.</li><li><strong>Latihan 2:</strong> $F=Rp120.000.000$, $g=8\%$, $r=6\%$, $n=1$. <strong>Kunci:</strong> $B_0=Rp122.264.150{,}94$; premium $Rp2.264.150{,}94$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Konsep awal premium obligasi; akumulasi diskon dibahas di Bab 2.</p>
 <h4>Keterkaitan</h4>
@@ -63,7 +63,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk $t=1,\dots,n$: hitung $I_t=iB_{t-1}$, $P_t=C-I_t$, dan $B_t=B_{t-1}-P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=9\%$, $r=7\%$, $n=2$. $B_0=Rp103.616.036,34$. Tahun 1: $I_1=Rp7.253.122,54$, $P_1=Rp1.746.877,46$, $B_1=Rp101.869.158,88$. Tahun 2: $I_2=Rp7.130.841,12$, $P_2=Rp1.869.158,88$, $B_2=Rp100.000.000,00$.</li><li><strong>Latihan:</strong> Verifikasi jumlah amortisasi $P_1+P_2$. <strong>Kunci:</strong> $Rp3.616.036,34$, tepat sama dengan premium awal $B_0-F=Rp3.616.036,34$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=9\%$, $r=7\%$, $n=2$. $B_0=Rp103.616.036{,}34$. Tahun 1: $I_1=Rp7.253.122{,}54$, $P_1=Rp1.746.877{,}46$, $B_1=Rp101.869.158{,}88$. Tahun 2: $I_2=Rp7.130.841{,}12$, $P_2=Rp1.869.158{,}88$, $B_2=Rp100.000.000{,}00$.</li><li><strong>Latihan:</strong> Verifikasi jumlah amortisasi $P_1+P_2$. <strong>Kunci:</strong> $Rp3.616.036{,}34$, tepat sama dengan premium awal $B_0-F=Rp3.616.036{,}34$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Contoh premium 2 periode; format tabel penuh dibahas di Bab 6.</p>
 <h4>Keterkaitan</h4>
@@ -83,7 +83,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji dua syarat: (1) $\sum_{t=1}^n P_t = B_0 - F$ (toleransi pembulatan maksimal Rp1), dan (2) $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp150.000.000$, $g=10\%$, $r=8\%$, $n=2$. $B_0=Rp155.349.794,24$, premium awal $Rp5.349.794,24$. Tahun 1: $I_1=Rp12.427.983,54$, $P_1=Rp2.572.016,46$. Tahun 2: $I_2=Rp12.222.222,22$, $P_2=Rp2.777.777,78$. Jumlah $P_1+P_2=Rp5.349.794,24$ (selisih Rp0,00).</li><li><strong>Latihan:</strong> Cek apakah $P_2/P_1 = 1+i$. <strong>Kunci:</strong> $1,080000 = 1{,}080000$ (terverifikasi).</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp150.000.000$, $g=10\%$, $r=8\%$, $n=2$. $B_0=Rp155.349.794{,}24$, premium awal $Rp5.349.794{,}24$. Tahun 1: $I_1=Rp12.427.983{,}54$, $P_1=Rp2.572.016{,}46$. Tahun 2: $I_2=Rp12.222.222{,}22$, $P_2=Rp2.777.777{,}78$. Jumlah $P_1+P_2=Rp5.349.794{,}24$ (selisih Rp0,00).</li><li><strong>Latihan:</strong> Cek apakah $P_2/P_1 = 1+i$. <strong>Kunci:</strong> $1{,}080000 = 1{,}080000$ (terverifikasi).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Verifikasi rekonsiliasi premium; perbandingan dengan garis lurus di Bab 9.</p>
 <h4>Keterkaitan</h4>
@@ -103,7 +103,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan total kas diterima $nC+F$ terhadap total bunga efektif $\sum I_t = nC - (B_0-F)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp200.000.000$, $g=8\%$, $r=6\%$, $n=3$. $B_0=Rp210.692.047,80$, premium awal $Rp10.692.047,80$. Total kupon $3\times Rp16.000.000=Rp48.000.000$. Total bunga efektif $= Rp37.307.952,20$.</li><li><strong>Latihan:</strong> Hitung selisih total kupon dengan total bunga efektif. <strong>Kunci:</strong> $Rp10.692.047,80$, tepat sama dengan premium awal.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp200.000.000$, $g=8\%$, $r=6\%$, $n=3$. $B_0=Rp210.692.047{,}80$, premium awal $Rp10.692.047{,}80$. Total kupon $3\times Rp16.000.000=Rp48.000.000$. Total bunga efektif $= Rp37.307.952{,}20$.</li><li><strong>Latihan:</strong> Hitung selisih total kupon dengan total bunga efektif. <strong>Kunci:</strong> $Rp10.692.047{,}80$, tepat sama dengan premium awal.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Interpretasi ekonomi amortisasi premium; dampak laporan laba rugi dibahas di Bab 8.</p>
 <h4>Keterkaitan</h4>
@@ -123,7 +123,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Terapkan relasi rekursif $B_t = B_{t-1}(1+i) - C$ untuk memverifikasi langkah pengurangan $B_{t-1}-P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp80.000.000$, $g=11\%$, $r=9\%$, $n=2$. $B_0=Rp82.814.577,90$. Periode 1: $B_1=Rp82.814.577,90(1{,}09)-Rp8.800.000=Rp81.467.889,91$. Periode 2: $B_2=Rp80.000.000,00$.</li><li><strong>Latihan:</strong> Hitung $P_1$ dan $P_2$ dari contoh tersebut. <strong>Kunci:</strong> $P_1=Rp1.346.687,99$ dan $P_2=Rp1.467.889,91$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp80.000.000$, $g=11\%$, $r=9\%$, $n=2$. $B_0=Rp82.814.577{,}90$. Periode 1: $B_1=Rp82.814.577{,}90(1{,}09)-Rp8.800.000=Rp81.467.889{,}91$. Periode 2: $B_2=Rp80.000.000{,}00$.</li><li><strong>Latihan:</strong> Hitung $P_1$ dan $P_2$ dari contoh tersebut. <strong>Kunci:</strong> $P_1=Rp1.346.687{,}99$ dan $P_2=Rp1.467.889{,}91$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan rekursif dasar untuk premium; kasus gabungan ada di Bab 17.</p>
 <h4>Keterkaitan</h4>
@@ -143,7 +143,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan cek tanda: $\text{jika } B_{t-1} &gt; F \implies B_t &lt; B_{t-1}$ dan $B_t \ge F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp120.000.000$, $g=10\%$, $r=7\%$, $n=3$. $B_0=Rp129.447.537,76 &gt; F$. Urutan nilai tercatat: $B_0=Rp129.447.537,76 \to B_1=Rp126.508.865,40 \to B_2=Rp123.364.485,98 \to B_3=Rp120.000.000,00$.</li><li><strong>Latihan:</strong> Tentukan apakah $I_2 &lt; I_1$ pada obligasi tersebut. <strong>Kunci:</strong> Ya, $I_1=Rp9.061.327,64$ turun menjadi $I_2=Rp8.855.620,58$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp120.000.000$, $g=10\%$, $r=7\%$, $n=3$. $B_0=Rp129.447.537{,}76 &gt; F$. Urutan nilai tercatat: $B_0=Rp129.447.537{,}76 \to B_1=Rp126.508.865{,}40 \to B_2=Rp123.364.485{,}98 \to B_3=Rp120.000.000{,}00$.</li><li><strong>Latihan:</strong> Tentukan apakah $I_2 &lt; I_1$ pada obligasi tersebut. <strong>Kunci:</strong> Ya, $I_1=Rp9.061.327{,}64$ turun menjadi $I_2=Rp8.855.620{,}58$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Validasi arah premium; kebalikannya untuk diskon dibahas di Bab 2.</p>
 <h4>Keterkaitan</h4>
@@ -168,7 +168,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$. Bila $B_0 &lt; F$, diskon awal $= F - B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=6\%$, $r=8\%$, $n=1$. $B_0=Rp106.000.000/1{,}08=Rp98.148.148,15$. Diskon awal $= Rp1.851.851,85$.</li><li><strong>Latihan:</strong> Jelaskan mengapa investor masih memperoleh imbal hasil 8% meski kupon hanya 6%. <strong>Kunci:</strong> Total imbalan $= Rp6.000.000 + Rp1.851.851,85 = Rp7.851.851,85$, yang setara dengan $8\%\times Rp98.148.148,15$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=6\%$, $r=8\%$, $n=1$. $B_0=Rp106.000.000/1{,}08=Rp98.148.148{,}15$. Diskon awal $= Rp1.851.851{,}85$.</li><li><strong>Latihan:</strong> Jelaskan mengapa investor masih memperoleh imbal hasil 8% meski kupon hanya 6%. <strong>Kunci:</strong> Total imbalan $= Rp6.000.000 + Rp1.851.851{,}85 = Rp7.851.851{,}85$, yang setara dengan $8\%\times Rp98.148.148{,}15$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Konsep dasar diskon obligasi; tabel diskon multi-periode lengkap berada di Bab 7.</p>
 <h4>Keterkaitan</h4>
@@ -188,7 +188,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk $t=1,\dots,n$: $I_t=iB_{t-1}$, $D_t=I_t-C$, dan $B_t=B_{t-1}+D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp120.000.000$, $g=5\%$, $r=7\%$, $n=2$. $B_0=Rp115.660.756,40$. Tahun 1: $I_1=Rp8.096.252,95$, $D_1=Rp2.096.252,95$, $B_1=Rp117.757.009,35$. Tahun 2: $I_2=Rp8.242.990,65$, $D_2=Rp2.242.990,65$, $B_2=Rp120.000.000,00$.</li><li><strong>Latihan:</strong> Verifikasi $D_1+D_2$ terhadap diskon awal $F-B_0$. <strong>Kunci:</strong> $Rp4.339.243,60 = Rp4.339.243,60$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp120.000.000$, $g=5\%$, $r=7\%$, $n=2$. $B_0=Rp115.660.756{,}40$. Tahun 1: $I_1=Rp8.096.252{,}95$, $D_1=Rp2.096.252{,}95$, $B_1=Rp117.757.009{,}35$. Tahun 2: $I_2=Rp8.242.990{,}65$, $D_2=Rp2.242.990{,}65$, $B_2=Rp120.000.000{,}00$.</li><li><strong>Latihan:</strong> Verifikasi $D_1+D_2$ terhadap diskon awal $F-B_0$. <strong>Kunci:</strong> $Rp4.339.243{,}60 = Rp4.339.243{,}60$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Contoh dasar akumulasi diskon 2 periode.</p>
 <h4>Keterkaitan</h4>
@@ -208,7 +208,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji: (1) $\sum_{t=1}^n D_t = F - B_0$, (2) $D_{t+1}/D_t = 1+i$, dan (3) $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp160.000.000$, $g=6\%$, $r=9\%$, $n=2$. $B_0=Rp151.556.266,31$, diskon awal $Rp8.443.733,69$. $D_1=Rp4.040.063,97$, $D_2=Rp4.403.669,72$. Rasio $D_2/D_1 = 1,090000 = 1{,}090000$.</li><li><strong>Latihan:</strong> Hitung selisih $\sum D_t - (F-B_0)$. <strong>Kunci:</strong> Rp0,00 (seimbang).</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp160.000.000$, $g=6\%$, $r=9\%$, $n=2$. $B_0=Rp151.556.266{,}31$, diskon awal $Rp8.443.733{,}69$. $D_1=Rp4.040.063{,}97$, $D_2=Rp4.403.669{,}72$. Rasio $D_2/D_1 = 1{,}090000 = 1{,}090000$.</li><li><strong>Latihan:</strong> Hitung selisih $\sum D_t - (F-B_0)$. <strong>Kunci:</strong> Rp0,00 (seimbang).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan aritmetika diskon obligasi.</p>
 <h4>Keterkaitan</h4>
@@ -228,7 +228,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Identitas total: $\sum_{t=1}^n I_t = nC + (F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp180.000.000$, $g=7\%$, $r=9\%$, $n=3$. $B_0=Rp170.887.339,20$, diskon awal $Rp9.112.660,80$. Total kupon $Rp37.800.000$; total bunga efektif $Rp46.912.660,80$.</li><li><strong>Latihan:</strong> Pastikan $\sum I_t - 3C = F - B_0$. <strong>Kunci:</strong> $Rp9.112.660,80 = Rp9.112.660,80$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp180.000.000$, $g=7\%$, $r=9\%$, $n=3$. $B_0=Rp170.887.339{,}20$, diskon awal $Rp9.112.660{,}80$. Total kupon $Rp37.800.000$; total bunga efektif $Rp46.912.660{,}80$.</li><li><strong>Latihan:</strong> Pastikan $\sum I_t - 3C = F - B_0$. <strong>Kunci:</strong> $Rp9.112.660{,}80 = Rp9.112.660{,}80$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kesimpulan ekonomi diskon obligasi.</p>
 <h4>Keterkaitan</h4>
@@ -248,7 +248,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat arah diskon: $B_0 &lt; B_1 &lt; \dots &lt; B_n = F$ dengan $I_t &gt; C$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp90.000.000$, $g=4\%$, $r=6\%$, $n=3$. Urutan saldo: $B_0=Rp85.188.578,49 \to B_1=Rp86.699.893,20 \to B_2=Rp88.301.886,79 \to B_3=Rp90.000.000,00$.</li><li><strong>Latihan:</strong> Hitung sisa diskon $F-B_1$ dan $F-B_2$. <strong>Kunci:</strong> $Rp3.300.106,80$ dan $Rp1.698.113,21$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp90.000.000$, $g=4\%$, $r=6\%$, $n=3$. Urutan saldo: $B_0=Rp85.188.578{,}49 \to B_1=Rp86.699.893{,}20 \to B_2=Rp88.301.886{,}79 \to B_3=Rp90.000.000{,}00$.</li><li><strong>Latihan:</strong> Hitung sisa diskon $F-B_1$ dan $F-B_2$. <strong>Kunci:</strong> $Rp3.300.106{,}80$ dan $Rp1.698.113{,}21$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan arah saldo diskon.</p>
 <h4>Keterkaitan</h4>
@@ -273,7 +273,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk premium: $P_t^{\mathrm{GL}} = (B_0 - F)/n$ dan $I_t^{\mathrm{GL}} = C - P_t^{\mathrm{GL}}$. Untuk diskon: $D_t^{\mathrm{GL}} = (F - B_0)/n$ dan $I_t^{\mathrm{GL}} = C + D_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=10\%$, $r=8\%$, $n=4$. $B_0=Rp106.624.253,68$, premium $Rp6.624.253,68$. $P_t^{\mathrm{GL}} = Rp6.624.253,68/4 = Rp1.656.063,42$ per tahun; bunga dilaporkan tetap $Rp8.343.936,58$.</li><li><strong>Latihan:</strong> Hitung $B_2$ dengan garis lurus. <strong>Kunci:</strong> $B_2 = Rp106.624.253,68 - 2(Rp1.656.063,42) = Rp103.312.126,84$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=10\%$, $r=8\%$, $n=4$. $B_0=Rp106.624.253{,}68$, premium $Rp6.624.253{,}68$. $P_t^{\mathrm{GL}} = Rp6.624.253{,}68/4 = Rp1.656.063{,}42$ per tahun; bunga dilaporkan tetap $Rp8.343.936{,}58$.</li><li><strong>Latihan:</strong> Hitung $B_2$ dengan garis lurus. <strong>Kunci:</strong> $B_2 = Rp106.624.253{,}68 - 2(Rp1.656.063{,}42) = Rp103.312.126{,}84$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Metode garis lurus dasar; metode bunga efektif dibahas di Bab 4.</p>
 <h4>Keterkaitan</h4>
@@ -293,7 +293,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah: (1) Hitung $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$, (2) $P_t^{\mathrm{GL}} = (B_0-F)/n$, (3) susun $B_t = B_0 - t\cdot P_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Latihan 1:</strong> $F=Rp140.000.000$, $g=10\%$ ($C=Rp14.000.000$), $r=8\%$, $n=2$. $a_{\overline{2}|0{,}08}=1,78326475$, $(1{,}08)^{-2}=0,85733882$. Maka $B_0 = Rp24.965.706,45 + Rp120.027.434,84 = Rp144.993.141,29$. Premium $= Rp4.993.141,29$; amortisasi garis lurus $P_t^{\mathrm{GL}} = Rp2.496.570,64$; $B_1 = Rp142.496.570,64$; $B_2 = Rp140.000.000,00$.</li><li><strong>Latihan 2:</strong> $F=Rp140.000.000$, $g=10\%$, $r=8\%$, $n=3$. $a_{\overline{3}|0{,}08}=2,57709699$, $(1{,}08)^{-3}=0,79383224$. Maka $B_0 = Rp36.079.357,82 + Rp111.136.513,74 = Rp147.215.871,56$. Premium $= Rp7.215.871,56$; $P_t^{\mathrm{GL}} = Rp2.405.290,52$; $B_1 = Rp144.810.581,04$; $B_2 = Rp142.405.290,52$; $B_3 = Rp140.000.000,00$.</li></ul>
+<ul><li><strong>Latihan 1:</strong> $F=Rp140.000.000$, $g=10\%$ ($C=Rp14.000.000$), $r=8\%$, $n=2$. $a_{\overline{2}|0{,}08}=1{,}78326475$, $(1{,}08)^{-2}=0{,}85733882$. Maka $B_0 = Rp24.965.706{,}45 + Rp120.027.434{,}84 = Rp144.993.141{,}29$. Premium $= Rp4.993.141{,}29$; amortisasi garis lurus $P_t^{\mathrm{GL}} = Rp2.496.570{,}64$; $B_1 = Rp142.496.570{,}64$; $B_2 = Rp140.000.000{,}00$.</li><li><strong>Latihan 2:</strong> $F=Rp140.000.000$, $g=10\%$, $r=8\%$, $n=3$. $a_{\overline{3}|0{,}08}=2{,}57709699$, $(1{,}08)^{-3}=0{,}79383224$. Maka $B_0 = Rp36.079.357{,}82 + Rp111.136.513{,}74 = Rp147.215.871{,}56$. Premium $= Rp7.215.871{,}56$; $P_t^{\mathrm{GL}} = Rp2.405.290{,}52$; $B_1 = Rp144.810.581{,}04$; $B_2 = Rp142.405.290{,}52$; $B_3 = Rp140.000.000{,}00$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Contoh garis lurus premium; contoh diskon ada di Subbab C.</p>
 <h4>Keterkaitan</h4>
@@ -313,7 +313,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji saldo diskon: $n\cdot D_t^{\mathrm{GL}} = F - B_0$ dan $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp150.000.000$, $g=6\%$, $r=8\%$, $n=3$. $B_0=Rp142.268.709,04$, diskon $Rp7.731.290,96$. $D_t^{\mathrm{GL}}=Rp2.577.096,99$, bunga dilaporkan $Rp11.577.096,99$. Saldo: $B_1=Rp144.845.806,03$, $B_2=Rp147.422.903,01$, $B_3=Rp150.000.000,00$.</li><li><strong>Latihan:</strong> Hitung tingkat bunga tersirat $I_1^{\mathrm{GL}}/B_0$ dan $I_3^{\mathrm{GL}}/B_2$. <strong>Kunci:</strong> $8,137\%$ lalu turun menjadi $7,853\%$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp150.000.000$, $g=6\%$, $r=8\%$, $n=3$. $B_0=Rp142.268.709{,}04$, diskon $Rp7.731.290{,}96$. $D_t^{\mathrm{GL}}=Rp2.577.096{,}99$, bunga dilaporkan $Rp11.577.096{,}99$. Saldo: $B_1=Rp144.845.806{,}03$, $B_2=Rp147.422.903{,}01$, $B_3=Rp150.000.000{,}00$.</li><li><strong>Latihan:</strong> Hitung tingkat bunga tersirat $I_1^{\mathrm{GL}}/B_0$ dan $I_3^{\mathrm{GL}}/B_2$. <strong>Kunci:</strong> $8{,}137\%$ lalu turun menjadi $7{,}853\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan aritmetika garis lurus untuk diskon.</p>
 <h4>Keterkaitan</h4>
@@ -333,7 +333,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan selisih materialitas $|P_t^{\mathrm{GL}} - P_t|$ terhadap total beban bunga periode.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Untuk $F=Rp200.000.000$, $g=9\%$, $r=7\%$, $n=4$: $B_0=Rp213.548.845,03$, $P_t^{\mathrm{GL}}=Rp3.387.211,26$, sedangkan bunga efektif tahun 1 menghasilkan $P_1=Rp3.051.580,85$.</li><li><strong>Latihan:</strong> Hitung selisih amortisasi tahun 1 kedua metode. <strong>Kunci:</strong> $Rp335.630,41$ (garis lurus lebih besar di tahun pertama).</li></ul>
+<ul><li><strong>Contoh:</strong> Untuk $F=Rp200.000.000$, $g=9\%$, $r=7\%$, $n=4$: $B_0=Rp213.548.845{,}03$, $P_t^{\mathrm{GL}}=Rp3.387.211{,}26$, sedangkan bunga efektif tahun 1 menghasilkan $P_1=Rp3.051.580{,}85$.</li><li><strong>Latihan:</strong> Hitung selisih amortisasi tahun 1 kedua metode. <strong>Kunci:</strong> $Rp335.630{,}41$ (garis lurus lebih besar di tahun pertama).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Evaluasi kualitatif garis lurus; perbandingan penuh disajikan di Bab 9.</p>
 <h4>Keterkaitan</h4>
@@ -353,7 +353,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jurnal penerbit (diskon): Debit Beban Bunga $I_t^{\mathrm{GL}}$; Kredit Kas $C$ dan Kredit Utang Obligasi $D_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp120.000.000$, $g=8\%$, $r=10\%$, $n=2$. $B_0=Rp115.834.710,74$, $D_t^{\mathrm{GL}}=Rp2.082.644,63$. Jurnal penerbit tahun 1: Debit Beban Bunga $Rp11.682.644,63$; Kredit Kas $Rp9.600.000$; Kredit Utang Obligasi (Diskon) $Rp2.082.644,63$.</li><li><strong>Latihan:</strong> Tulis nilai tercatat utang obligasi setelah jurnal tahun 1. <strong>Kunci:</strong> $Rp117.917.355,37$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp120.000.000$, $g=8\%$, $r=10\%$, $n=2$. $B_0=Rp115.834.710{,}74$, $D_t^{\mathrm{GL}}=Rp2.082.644{,}63$. Jurnal penerbit tahun 1: Debit Beban Bunga $Rp11.682.644{,}63$; Kredit Kas $Rp9.600.000$; Kredit Utang Obligasi (Diskon) $Rp2.082.644{,}63$.</li><li><strong>Latihan:</strong> Tulis nilai tercatat utang obligasi setelah jurnal tahun 1. <strong>Kunci:</strong> $Rp117.917.355{,}37$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pencatatan jurnal garis lurus; kajian laporan keuangan penuh ada di Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -378,7 +378,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus inti: $I_t = i B_{t-1}$; jika $C&gt;I_t$ maka $P_t=C-I_t, B_t=B_{t-1}-P_t$; jika $I_t&gt;C$ maka $D_t=I_t-C, B_t=B_{t-1}+D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=10\%$, $r=8\%$, $n=3$. $B_0=Rp105.154.193,97$. Tahun 1: $I_1=0{,}08(Rp105.154.193,97)=Rp8.412.335,52$, $P_1=Rp1.587.664,48$. Tahun 2: $I_2=Rp8.285.322,36$, $P_2=Rp1.714.677,64$.</li><li><strong>Latihan:</strong> Hitung rasio $I_1/B_0$ dan $I_2/B_1$. <strong>Kunci:</strong> Keduanya tepat $8,00\%$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=10\%$, $r=8\%$, $n=3$. $B_0=Rp105.154.193{,}97$. Tahun 1: $I_1=0{,}08(Rp105.154.193{,}97)=Rp8.412.335{,}52$, $P_1=Rp1.587.664{,}48$. Tahun 2: $I_2=Rp8.285.322{,}36$, $P_2=Rp1.714.677{,}64$.</li><li><strong>Latihan:</strong> Hitung rasio $I_1/B_0$ dan $I_2/B_1$. <strong>Kunci:</strong> Keduanya tepat $8{,}00\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Prinsip dasar bunga efektif; aplikasi semesteran di Subbab C.</p>
 <h4>Keterkaitan</h4>
@@ -398,7 +398,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $B_t = B_{t-1}(1+i) - C$ sebagai cek silang terhadap $B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp200.000.000$, $g=6\%$, $r=8\%$, $n=3$. $B_0=Rp189.691.612,05$. Tahun 1: $I_1=Rp15.175.328,96, D_1=Rp3.175.328,96, B_1=Rp192.866.941,02$. Tahun 2: $I_2=Rp15.429.355,28, D_2=Rp3.429.355,28, B_2=Rp196.296.296,30$. Tahun 3: $I_3=Rp15.703.703,70, D_3=Rp3.703.703,70, B_3=Rp200.000.000,00$.</li><li><strong>Latihan:</strong> Jumlahkan $D_1+D_2+D_3$. <strong>Kunci:</strong> $Rp10.308.387,95 = F-B_0$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp200.000.000$, $g=6\%$, $r=8\%$, $n=3$. $B_0=Rp189.691.612{,}05$. Tahun 1: $I_1=Rp15.175.328{,}96, D_1=Rp3.175.328{,}96, B_1=Rp192.866.941{,}02$. Tahun 2: $I_2=Rp15.429.355{,}28, D_2=Rp3.429.355{,}28, B_2=Rp196.296.296{,}30$. Tahun 3: $I_3=Rp15.703.703{,}70, D_3=Rp3.703.703{,}70, B_3=Rp200.000.000{,}00$.</li><li><strong>Latihan:</strong> Jumlahkan $D_1+D_2+D_3$. <strong>Kunci:</strong> $Rp10.308.387{,}95 = F-B_0$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Obligasi diskon kupon tahunan.</p>
 <h4>Keterkaitan</h4>
@@ -418,7 +418,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk tenor 2 tahun semesteran: $n=4$, $C=(g/2)F$, dan $i=r/2$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp150.000.000$, $g=9\%$, $r=7\%$, 2 tahun semesteran ($m=2, n=4, C=Rp6.750.000, i=3{,}5\%$). $B_0=Rp155.509.618,81$. Semester 1: $I_1=Rp5.442.836,66, P_1=Rp1.307.163,34, B_1=Rp154.202.455,47$. Semester 4: $B_4=Rp150.000.000,00$.</li><li><strong>Latihan:</strong> Verifikasi rasio $P_2/P_1$. <strong>Kunci:</strong> $1,035000 = 1+0{,}035$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp150.000.000$, $g=9\%$, $r=7\%$, 2 tahun semesteran ($m=2, n=4, C=Rp6.750.000, i=3{,}5\%$). $B_0=Rp155.509.618{,}81$. Semester 1: $I_1=Rp5.442.836{,}66, P_1=Rp1.307.163{,}34, B_1=Rp154.202.455{,}47$. Semester 4: $B_4=Rp150.000.000{,}00$.</li><li><strong>Latihan:</strong> Verifikasi rasio $P_2/P_1$. <strong>Kunci:</strong> $1{,}035000 = 1+0{,}035$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Penyesuaian frekuensi semesteran ($m=2$).</p>
 <h4>Keterkaitan</h4>
@@ -438,7 +438,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus tertutup: $P_t = P_1(1+i)^{t-1}$ dan $D_t = D_1(1+i)^{t-1}$, atau $P_t = (g-r)/m\cdot F(1+i)^{-(n-t+1)}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=5\%$, $r=8\%$, $n=3$. $D_1=Rp2.381.496,72$. Langsung hitung $D_3 = D_1(1{,}08)^2 = Rp2.777.777,78$, tepat sama dengan jadwal (Rp2.777.777,78).</li><li><strong>Latihan:</strong> Gunakan rumus tertutup untuk $D_2$. <strong>Kunci:</strong> $Rp2.572.016,46$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=5\%$, $r=8\%$, $n=3$. $D_1=Rp2.381.496{,}72$. Langsung hitung $D_3 = D_1(1{,}08)^2 = Rp2.777.777{,}78$, tepat sama dengan jadwal (Rp2.777.777,78).</li><li><strong>Latihan:</strong> Gunakan rumus tertutup untuk $D_2$. <strong>Kunci:</strong> $Rp2.572.016{,}46$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Rumus tertutup barisan geometri amortisasi.</p>
 <h4>Keterkaitan</h4>
@@ -458,7 +458,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Cek prospektif pada $t=1$: $B_1 = (C+F)/(1+i)$ bila sisa tenor $n-t=1$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp180.000.000$, $g=11\%$, $r=8\%$, $n=2$. $B_0=Rp189.629.629,63$. Prospektif $B_1 = (Rp19.800.000+Rp180.000.000)/1{,}08 = Rp185.000.000,00$.</li><li><strong>Latihan:</strong> Cocokkan dengan $B_0 - P_1$. <strong>Kunci:</strong> $I_1=Rp15.170.370,37, P_1=Rp4.629.629,63, B_1=Rp185.000.000,00$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp180.000.000$, $g=11\%$, $r=8\%$, $n=2$. $B_0=Rp189.629.629{,}63$. Prospektif $B_1 = (Rp19.800.000+Rp180.000.000)/1{,}08 = Rp185.000.000{,}00$.</li><li><strong>Latihan:</strong> Cocokkan dengan $B_0 - P_1$. <strong>Kunci:</strong> $I_1=Rp15.170.370{,}37, P_1=Rp4.629.629{,}63, B_1=Rp185.000.000{,}00$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Validasi prospektif dan retrospektif dasar; diperluas di Bab 5.</p>
 <h4>Keterkaitan</h4>
@@ -478,7 +478,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Invarian: $\mathrm{sgn}(B_t - F) = \mathrm{sgn}(g - r)$ untuk semua $0 \le t &lt; n$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp220.000.000$, $g=7\%$, $r=9\%$, $n=2$. Karena $g&lt;r$, maka $B_0=Rp212.259.910,78 &lt; B_1=Rp215.963.302,75 &lt; B_2=Rp220.000.000$.</li><li><strong>Latihan:</strong> Tentukan tanda $I_2 - C$. <strong>Kunci:</strong> Positif, sebesar $D_2=Rp4.036.697,25$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp220.000.000$, $g=7\%$, $r=9\%$, $n=2$. Karena $g&lt;r$, maka $B_0=Rp212.259.910{,}78 &lt; B_1=Rp215.963.302{,}75 &lt; B_2=Rp220.000.000$.</li><li><strong>Latihan:</strong> Tentukan tanda $I_2 - C$. <strong>Kunci:</strong> Positif, sebesar $D_2=Rp4.036.697{,}25$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Invarian tanda metode bunga efektif.</p>
 <h4>Keterkaitan</h4>
@@ -503,7 +503,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t = C\cdot a_{\overline{n-t}|i} + F(1+i)^{-(n-t)}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp250.000.000$, $g=9\%$, $r=7\%$, $n=4$. Hitung langsung $B_2$: sisa 2 tahun, $B_2 = Rp22.500.000\cdot a_{\overline{2}|0{,}07} + Rp250.000.000(1{,}07)^{-2} = Rp259.040.090,84$.</li><li><strong>Latihan:</strong> Hitung $B_3$ langsung. <strong>Kunci:</strong> $(Rp22.500.000+Rp250.000.000)/1{,}07 = Rp254.672.897,20$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp250.000.000$, $g=9\%$, $r=7\%$, $n=4$. Hitung langsung $B_2$: sisa 2 tahun, $B_2 = Rp22.500.000\cdot a_{\overline{2}|0{,}07} + Rp250.000.000(1{,}07)^{-2} = Rp259.040.090{,}84$.</li><li><strong>Latihan:</strong> Hitung $B_3$ langsung. <strong>Kunci:</strong> $(Rp22.500.000+Rp250.000.000)/1{,}07 = Rp254.672.897{,}20$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Nilai tercatat tepat pada tanggal kupon; harga kotor antar-tanggal kupon berada di Buku 14.</p>
 <h4>Keterkaitan</h4>
@@ -523,7 +523,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t^{\mathrm{retro}} = B_0(1+i)^t - C\cdot s_{\overline{t}|i}$, dengan $s_{\overline{t}|i} = [(1+i)^t-1]/i$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp160.000.000$, $g=6\%$, $r=8\%$, $n=4$. $B_0=Rp149.401.194,11$. Pada $t=2$, $B_2^{\mathrm{retro}} = Rp149.401.194,11(1{,}08)^2 - Rp9.600.000(2{,}08) = Rp154.293.552,81$.</li><li><strong>Latihan:</strong> Cek $B_2$ secara prospektif. <strong>Kunci:</strong> $Rp154.293.552,81$ (identik).</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp160.000.000$, $g=6\%$, $r=8\%$, $n=4$. $B_0=Rp149.401.194{,}11$. Pada $t=2$, $B_2^{\mathrm{retro}} = Rp149.401.194{,}11(1{,}08)^2 - Rp9.600.000(2{,}08) = Rp154.293.552{,}81$.</li><li><strong>Latihan:</strong> Cek $B_2$ secara prospektif. <strong>Kunci:</strong> $Rp154.293.552{,}81$ (identik).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Rekonsiliasi retrospektif dan prospektif.</p>
 <h4>Keterkaitan</h4>
@@ -543,7 +543,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t - F = (C - iF)\cdot a_{\overline{n-t}|i}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=8\%$, $r=6\%$, $n=5$. Selisih kupon $C-iF=Rp2.000.000$. Pada $t=2$ (sisa 3 tahun), $B_2-F = Rp2.000.000\cdot a_{\overline{3}|0{,}06} = Rp5.346.023,90$, sehingga $B_2=Rp105.346.023,90$.</li><li><strong>Latihan:</strong> Tentukan $B_4-F$. <strong>Kunci:</strong> $Rp1.886.792,45$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp100.000.000$, $g=8\%$, $r=6\%$, $n=5$. Selisih kupon $C-iF=Rp2.000.000$. Pada $t=2$ (sisa 3 tahun), $B_2-F = Rp2.000.000\cdot a_{\overline{3}|0{,}06} = Rp5.346.023{,}90$, sehingga $B_2=Rp105.346.023{,}90$.</li><li><strong>Latihan:</strong> Tentukan $B_4-F$. <strong>Kunci:</strong> $Rp1.886.792{,}45$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Bentuk premium/diskon tersisa untuk evaluasi cepat.</p>
 <h4>Keterkaitan</h4>
@@ -563,7 +563,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Neraca (diskon): Utang Obligasi Nominal $F$ dikurangi Diskon Belum Diamortisasi $(F-B_t)$ = Nilai Tercatat $B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp300.000.000$, $g=7\%$, $r=9\%$, $n=3$. Pada akhir tahun 1, $B_1=Rp289.445.332,88$, sehingga Diskon Belum Diamortisasi $= Rp10.554.667,12$.</li><li><strong>Latihan:</strong> Sajikan nilai tercatat bersih akhir tahun 2. <strong>Kunci:</strong> $Rp294.495.412,84$ (sisa diskon $Rp5.504.587,16$).</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp300.000.000$, $g=7\%$, $r=9\%$, $n=3$. Pada akhir tahun 1, $B_1=Rp289.445.332{,}88$, sehingga Diskon Belum Diamortisasi $= Rp10.554.667{,}12$.</li><li><strong>Latihan:</strong> Sajikan nilai tercatat bersih akhir tahun 2. <strong>Kunci:</strong> $Rp294.495.412{,}84$ (sisa diskon $Rp5.504.587{,}16$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Penyajian neraca sederhana; soal cerita lengkap di Bab 14.</p>
 <h4>Keterkaitan</h4>
@@ -583,7 +583,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Interval wajar: $\min(B_0, F) \le B_t \le \max(B_0, F)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $F=Rp180.000.000$, $g=10\%$, $r=8\%$, $n=3$. $B_0=Rp189.277.549,15$. Seluruh nilai tercatat wajib berada pada rentang $[Rp180.000.000, Rp189.277.549,15]$. Terbukti $B_1=Rp186.419.753,09$ dan $B_2=Rp183.333.333,33$ berada di dalam interval.</li><li><strong>Latihan:</strong> Jika laporan menunjukkan $B_1=Rp190.000.000$, apakah valid? <strong>Kunci:</strong> Tidak valid karena melampaui $B_0$.</li></ul>
+<ul><li><strong>Contoh:</strong> $F=Rp180.000.000$, $g=10\%$, $r=8\%$, $n=3$. $B_0=Rp189.277.549{,}15$. Seluruh nilai tercatat wajib berada pada rentang $[Rp180.000.000, Rp189.277.549{,}15]$. Terbukti $B_1=Rp186.419.753{,}09$ dan $B_2=Rp183.333.333{,}33$ berada di dalam interval.</li><li><strong>Latihan:</strong> Jika laporan menunjukkan $B_1=Rp190.000.000$, apakah valid? <strong>Kunci:</strong> Tidak valid karena melampaui $B_0$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Validasi rentang nilai tercatat.</p>
 <h4>Keterkaitan</h4>
@@ -608,7 +608,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Struktur baris $t \ge 1$: $(t,\; C,\; I_t = iB_{t-1},\; P_t = C - I_t,\; B_t = B_{t-1} - P_t)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Untuk obligasi 4 tahun, baris tabel berjumlah 5 baris ($t=0,1,2,3,4$). Kupon tetap sebesar $C=(g/m)F$ pada kolom kedua dari $t=1$ sampai $t=4$.</li><li><strong>Latihan:</strong> Berapa baris yang dibutuhkan untuk obligasi 3 tahun dengan kupon semesteran? <strong>Kunci:</strong> $1 + (3\times 2) = 7$ baris ($t=0$ hingga $t=6$).</li></ul>
+<ul><li><strong>Contoh:</strong> Untuk obligasi 4 tahun, baris tabel berjumlah 5 baris ($t=0{,}1,2{,}3,4$). Kupon tetap sebesar $C=(g/m)F$ pada kolom kedua dari $t=1$ sampai $t=4$.</li><li><strong>Latihan:</strong> Berapa baris yang dibutuhkan untuk obligasi 3 tahun dengan kupon semesteran? <strong>Kunci:</strong> $1 + (3\times 2) = 7$ baris ($t=0$ hingga $t=6$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Struktur kolom tabel premium; tabel diskon dibahas di Bab 7.</p>
 <h4>Keterkaitan</h4>
@@ -648,7 +648,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$ dan rekursi eksak tanpa pembulatan dini.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp100.000.000, g=10\%, r=8\%, n=4$):</strong> $B_0=Rp106.624.253,68$. t=1: I=Rp8.529.940,29, P=Rp1.470.059,71, B=Rp105.154.193,97; t=2: I=Rp8.412.335,52, P=Rp1.587.664,48, B=Rp103.566.529,49; t=3: I=Rp8.285.322,36, P=Rp1.714.677,64, B=Rp101.851.851,85; t=4: I=Rp8.148.148,15, P=Rp1.851.851,85, B=Rp100.000.000,00.</li><li><strong>Latihan 1 ($F=Rp100.000.000, g=10\%, r=8\%, n=2$):</strong> $a_{\overline{2}|0{,}08}=1,783264746$, $(1{,}08)^{-2}=0,857338820$. <strong>Kunci:</strong> $B_0=Rp17.832.647,46+Rp85.733.882,03=Rp103.566.529,49$; tahun 1: $I_1=Rp8.285.322,36$, $P_1=Rp1.714.677,64$, $B_1=Rp101.851.851,85$; tahun 2: $I_2=Rp8.148.148,15$, $P_2=Rp1.851.851,85$, $B_2=Rp100.000.000,00$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp100.000.000, g=10\%, r=8\%, n=4$):</strong> $B_0=Rp106.624.253{,}68$. t=1: I=Rp8.529.940,29, P=Rp1.470.059,71, B=Rp105.154.193,97; t=2: I=Rp8.412.335,52, P=Rp1.587.664,48, B=Rp103.566.529,49; t=3: I=Rp8.285.322,36, P=Rp1.714.677,64, B=Rp101.851.851,85; t=4: I=Rp8.148.148,15, P=Rp1.851.851,85, B=Rp100.000.000,00.</li><li><strong>Latihan 1 ($F=Rp100.000.000, g=10\%, r=8\%, n=2$):</strong> $a_{\overline{2}|0{,}08}=1{,}783264746$, $(1{,}08)^{-2}=0{,}857338820$. <strong>Kunci:</strong> $B_0=Rp17.832.647{,}46+Rp85.733.882{,}03=Rp103.566.529{,}49$; tahun 1: $I_1=Rp8.285.322{,}36$, $P_1=Rp1.714.677{,}64$, $B_1=Rp101.851.851{,}85$; tahun 2: $I_2=Rp8.148.148{,}15$, $P_2=Rp1.851.851{,}85$, $B_2=Rp100.000.000{,}00$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Tabel amortisasi premium penuh.</p>
 <h4>Keterkaitan</h4>
@@ -668,7 +668,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kontrol vertikal: $B_0 - \sum_{t=1}^n P_t = F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp150.000.000, g=9\%, r=6\%, n=3$):</strong> $B_0=Rp162.028.553,77$, $\sum C=Rp40.500.000$, $\sum I_t=Rp28.471.446,23$, $\sum P_t=Rp12.028.553,77$. Cek: $B_0-F=Rp12.028.553,77$ (selisih Rp0,00).</li><li><strong>Latihan:</strong> Bila total kolom $P_t$ selisih Rp500.000 dari $B_0-F$, di mana letak kesalahannya? <strong>Kunci:</strong> Pada salah satu perkalian $I_t=iB_{t-1}$ atau pengurangan $B_{t-1}-P_t$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp150.000.000, g=9\%, r=6\%, n=3$):</strong> $B_0=Rp162.028.553{,}77$, $\sum C=Rp40.500.000$, $\sum I_t=Rp28.471.446{,}23$, $\sum P_t=Rp12.028.553{,}77$. Cek: $B_0-F=Rp12.028.553{,}77$ (selisih Rp0,00).</li><li><strong>Latihan:</strong> Bila total kolom $P_t$ selisih Rp500.000 dari $B_0-F$, di mana letak kesalahannya? <strong>Kunci:</strong> Pada salah satu perkalian $I_t=iB_{t-1}$ atau pengurangan $B_{t-1}-P_t$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit vertikal dan horizontal tabel premium.</p>
 <h4>Keterkaitan</h4>
@@ -688,7 +688,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Saldo laporan akhir tahun $t$: Laba Rugi $= I_t$, Arus Kas $= C$, Neraca $= B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Dari tabel Subbab C ($F=Rp100.000.000, g=10\%, r=8\%, n=4$), akhir tahun 2 melaporkan bunga $Rp8.412.335,52$, kas kupon $Rp10.000.000$, dan nilai tercatat $Rp103.566.529,49$.</li><li><strong>Latihan:</strong> Sebutkan sisa premium belum diamortisasi pada akhir tahun 2. <strong>Kunci:</strong> $B_2 - F = Rp3.566.529,49$.</li></ul>
+<ul><li><strong>Contoh:</strong> Dari tabel Subbab C ($F=Rp100.000.000, g=10\%, r=8\%, n=4$), akhir tahun 2 melaporkan bunga $Rp8.412.335{,}52$, kas kupon $Rp10.000.000$, dan nilai tercatat $Rp103.566.529{,}49$.</li><li><strong>Latihan:</strong> Sebutkan sisa premium belum diamortisasi pada akhir tahun 2. <strong>Kunci:</strong> $B_2 - F = Rp3.566.529{,}49$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pemetaan tabel premium ke laporan keuangan.</p>
 <h4>Keterkaitan</h4>
@@ -713,7 +713,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat wajib diskon: $g &lt; r \implies I_t &gt; C,\; D_t = I_t - C &gt; 0,\; B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp100.000.000, g=7\%, r=9\%, n=4$):</strong> Karena $7\% &lt; 9\%$, harga $B_0=Rp93.520.560,25 &lt; F$ dengan diskon awal $Rp6.479.439,75$.</li><li><strong>Latihan:</strong> Tentukan apakah $g=6\%, r=8\%$ menghasilkan tabel diskon atau premium. <strong>Kunci:</strong> Tabel diskon karena $g &lt; r$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp100.000.000, g=7\%, r=9\%, n=4$):</strong> Karena $7\% &lt; 9\%$, harga $B_0=Rp93.520.560{,}25 &lt; F$ dengan diskon awal $Rp6.479.439{,}75$.</li><li><strong>Latihan:</strong> Tentukan apakah $g=6\%, r=8\%$ menghasilkan tabel diskon atau premium. <strong>Kunci:</strong> Tabel diskon karena $g &lt; r$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Struktur khusus tabel akumulasi diskon.</p>
 <h4>Keterkaitan</h4>
@@ -733,7 +733,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Urutan hitung diskon: $I_t = iB_{t-1} \to D_t = I_t - C \to B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp120.000.000, g=6\%, r=8\%, n=4$):</strong> $B_0=Rp112.050.895,58$. Baris $t=1$: $I_1=Rp8.964.071,65$, $D_1=Rp1.764.071,65$, $B_1=Rp113.814.967,23$.</li><li><strong>Latihan:</strong> Hitung baris $t=2$. <strong>Kunci:</strong> $I_2=Rp9.105.197,38$, $D_2=Rp1.905.197,38$, $B_2=Rp115.720.164,61$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp120.000.000, g=6\%, r=8\%, n=4$):</strong> $B_0=Rp112.050.895{,}58$. Baris $t=1$: $I_1=Rp8.964.071{,}65$, $D_1=Rp1.764.071{,}65$, $B_1=Rp113.814.967{,}23$.</li><li><strong>Latihan:</strong> Hitung baris $t=2$. <strong>Kunci:</strong> $I_2=Rp9.105.197{,}38$, $D_2=Rp1.905.197{,}38$, $B_2=Rp115.720.164{,}61$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Urutan kolom penyesuaian diskon.</p>
 <h4>Keterkaitan</h4>
@@ -753,7 +753,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $B_0 = C\cdot a_{\overline{4}|0{,}09} + F(1{,}09)^{-4}$ lalu akumulasikan $D_t$ tiap tahun.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh Lengkap ($F=Rp100.000.000, g=7\%, r=9\%, n=4$):</strong> $B_0=Rp93.520.560,25$. t=1: C=Rp7.000.000, I=Rp8.416.850,42, D=Rp1.416.850,42, B=Rp94.937.410,67; t=2: C=Rp7.000.000, I=Rp8.544.366,96, D=Rp1.544.366,96, B=Rp96.481.777,63; t=3: C=Rp7.000.000, I=Rp8.683.359,99, D=Rp1.683.359,99, B=Rp98.165.137,61; t=4: C=Rp7.000.000, I=Rp8.834.862,39, D=Rp1.834.862,39, B=Rp100.000.000,00.</li><li><strong>Latihan ($F=Rp150.000.000, g=7\%, r=9\%, n=4$):</strong> Susun baris 1–4. <strong>Kunci:</strong> $B_0=Rp140.280.840,37$; t=1: D=Rp2.125.275,63, B=Rp142.406.116,00; t=2: D=Rp2.316.550,44, B=Rp144.722.666,44; t=3: D=Rp2.525.039,98, B=Rp147.247.706,42; t=4: D=Rp2.752.293,58, B=Rp150.000.000,00.</li></ul>
+<ul><li><strong>Contoh Lengkap ($F=Rp100.000.000, g=7\%, r=9\%, n=4$):</strong> $B_0=Rp93.520.560{,}25$. t=1: C=Rp7.000.000, I=Rp8.416.850,42, D=Rp1.416.850,42, B=Rp94.937.410,67; t=2: C=Rp7.000.000, I=Rp8.544.366,96, D=Rp1.544.366,96, B=Rp96.481.777,63; t=3: C=Rp7.000.000, I=Rp8.683.359,99, D=Rp1.683.359,99, B=Rp98.165.137,61; t=4: C=Rp7.000.000, I=Rp8.834.862,39, D=Rp1.834.862,39, B=Rp100.000.000,00.</li><li><strong>Latihan ($F=Rp150.000.000, g=7\%, r=9\%, n=4$):</strong> Susun baris 1–4. <strong>Kunci:</strong> $B_0=Rp140.280.840{,}37$; t=1: D=Rp2.125.275,63, B=Rp142.406.116,00; t=2: D=Rp2.316.550,44, B=Rp144.722.666,44; t=3: D=Rp2.525.039,98, B=Rp147.247.706,42; t=4: D=Rp2.752.293,58, B=Rp150.000.000,00.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Tabel akumulasi diskon penuh 4 periode.</p>
 <h4>Keterkaitan</h4>
@@ -773,7 +773,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji diskon: $B_0 + \sum_{t=1}^n D_t = F$ dan $\sum I_t = \sum C + (F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=5\%, r=8\%, n=3$):</strong> $B_0=Rp184.537.418,08$, diskon awal $Rp15.462.581,92$. $\sum C=Rp30.000.000$, $\sum I_t=Rp45.462.581,92$, $\sum D_t=Rp15.462.581,92$. Selisih Rp0,00.</li><li><strong>Latihan:</strong> Cek rasio $D_3/D_2$. <strong>Kunci:</strong> $1,080000 = 1{,}080000$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=5\%, r=8\%, n=3$):</strong> $B_0=Rp184.537.418{,}08$, diskon awal $Rp15.462.581{,}92$. $\sum C=Rp30.000.000$, $\sum I_t=Rp45.462.581{,}92$, $\sum D_t=Rp15.462.581{,}92$. Selisih Rp0,00.</li><li><strong>Latihan:</strong> Cek rasio $D_3/D_2$. <strong>Kunci:</strong> $1{,}080000 = 1{,}080000$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit aritmetika tabel akumulasi diskon.</p>
 <h4>Keterkaitan</h4>
@@ -793,7 +793,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$U_0 = F - B_0$, lalu $U_t = U_{t-1} - D_t$ dan $B_t = F - U_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp100.000.000, g=6\%, r=9\%, n=3$):</strong> $B_0=Rp92.406.116,00, U_0=Rp7.593.884,00$. t=1: D=Rp2.316.550,44, U=Rp5.277.333,56, B=Rp94.722.666,44; t=2: D=Rp2.525.039,98, U=Rp2.752.293,58, B=Rp97.247.706,42; t=3: D=Rp2.752.293,58, U=Rp0,00, B=Rp100.000.000,00.</li><li><strong>Latihan:</strong> Pastikan $U_2 = D_3$. <strong>Kunci:</strong> $Rp2.752.293,58 = Rp2.752.293,58$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp100.000.000, g=6\%, r=9\%, n=3$):</strong> $B_0=Rp92.406.116{,}00, U_0=Rp7.593.884{,}00$. t=1: D=Rp2.316.550,44, U=Rp5.277.333,56, B=Rp94.722.666,44; t=2: D=Rp2.525.039,98, U=Rp2.752.293,58, B=Rp97.247.706,42; t=3: D=Rp2.752.293,58, U=Rp0,00, B=Rp100.000.000,00.</li><li><strong>Latihan:</strong> Pastikan $U_2 = D_3$. <strong>Kunci:</strong> $Rp2.752.293{,}58 = Rp2.752.293{,}58$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pelacakan sisa diskon (unamortized discount).</p>
 <h4>Keterkaitan</h4>
@@ -813,7 +813,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Semesteran ($m=2$): $n = 2\times\text{tahun}$, $B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp250.000.000, g=7\%, r=10\%, 2$ tahun semesteran, $n=4, i=5\%$):</strong> $B_0=Rp236.702.685,61$. Sem 1: D=Rp3.085.134,28, B=Rp239.787.819,89; Sem 2: D=Rp3.239.390,99, B=Rp243.027.210,88; Sem 3: D=Rp3.401.360,54, B=Rp246.428.571,43; Sem 4: D=Rp3.571.428,57, B=Rp250.000.000,00.</li><li><strong>Latihan:</strong> Cek $D_4/D_1$. <strong>Kunci:</strong> $1,157625 = (1{,}05)^3$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp250.000.000, g=7\%, r=10\%, 2$ tahun semesteran, $n=4, i=5\%$):</strong> $B_0=Rp236.702.685{,}61$. Sem 1: D=Rp3.085.134,28, B=Rp239.787.819,89; Sem 2: D=Rp3.239.390,99, B=Rp243.027.210,88; Sem 3: D=Rp3.401.360,54, B=Rp246.428.571,43; Sem 4: D=Rp3.571.428,57, B=Rp250.000.000,00.</li><li><strong>Latihan:</strong> Cek $D_4/D_1$. <strong>Kunci:</strong> $1{,}157625 = (1{,}05)^3$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Validasi tabel diskon kupon semesteran.</p>
 <h4>Keterkaitan</h4>
@@ -828,7 +828,7 @@
 <p><strong>Catatan:</strong> Bab ini menyajikan perhitungan berantai eksak dari Subbab A hingga E dengan harga awal eksak Rp225.420.723,14 dan membahas dampak laba serta arus kas.</p>
 
 <details><summary><h3>A. Contoh kasus</h3></summary>
-<p><strong>Brief:</strong> Mengukur pengaruh amortisasi diskon terhadap beban bunga penerbit dari harga terbit $B_0 = Rp225.420.723,14$.</p>
+<p><strong>Brief:</strong> Mengukur pengaruh amortisasi diskon terhadap beban bunga penerbit dari harga terbit $B_0 = Rp225.420.723{,}14$.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung harga terbit yang akurat dan mengukur tambahan beban bunga non-kas.</p>
 <h4>Poin bahasan</h4>
@@ -838,7 +838,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$; laba sebelum pajak berkurang sebesar $I_t = C + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp240.000.000, g=10\%, r=12\%, n=4$):</strong> $C=Rp24.000.000, a_{\overline{4}|0{,}12}=3,03734935, (1{,}12)^{-4}=0,63551808$. $B_0 = Rp72.896.384,32 + Rp152.524.338,82 = Rp225.420.723,14$ (diskon awal $Rp14.579.276,86$). Tahun 1: $I_1=Rp27.050.486,78$, $D_1=Rp3.050.486,78$, $B_1=Rp228.471.209,91$.</li><li><strong>Latihan:</strong> Hitung berapa persen beban bunga tahun 1 lebih tinggi daripada kas kupon. <strong>Kunci:</strong> $12,71\%$ lebih tinggi.</li></ul>
+<ul><li><strong>Contoh ($F=Rp240.000.000, g=10\%, r=12\%, n=4$):</strong> $C=Rp24.000.000, a_{\overline{4}|0{,}12}=3{,}03734935, (1{,}12)^{-4}=0{,}63551808$. $B_0 = Rp72.896.384{,}32 + Rp152.524.338{,}82 = Rp225.420.723{,}14$ (diskon awal $Rp14.579.276{,}86$). Tahun 1: $I_1=Rp27.050.486{,}78$, $D_1=Rp3.050.486{,}78$, $B_1=Rp228.471.209{,}91$.</li><li><strong>Latihan:</strong> Hitung berapa persen beban bunga tahun 1 lebih tinggi daripada kas kupon. <strong>Kunci:</strong> $12{,}71\%$ lebih tinggi.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Dampak beban bunga obligasi diskon (penerbit).</p>
 <h4>Keterkaitan</h4>
@@ -858,7 +858,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kontrol laba rugi 4 tahun: $\sum_{t=1}^4 I_t = 4C + (F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> t=1: I=Rp27.050.486,78, D=Rp3.050.486,78, B=Rp228.471.209,91; t=2: I=Rp27.416.545,19, D=Rp3.416.545,19, B=Rp231.887.755,10; t=3: I=Rp27.826.530,61, D=Rp3.826.530,61, B=Rp235.714.285,71; t=4: I=Rp28.285.714,29, D=Rp4.285.714,29, B=Rp240.000.000,00. Total $\sum I_t = Rp110.579.276,86$ dan total kupon $Rp96.000.000$.</li><li><strong>Latihan:</strong> Verifikasi $\sum I_t - 4C = F - B_0$. <strong>Kunci:</strong> $Rp14.579.276,86 = Rp14.579.276,86$.</li></ul>
+<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> t=1: I=Rp27.050.486,78, D=Rp3.050.486,78, B=Rp228.471.209,91; t=2: I=Rp27.416.545,19, D=Rp3.416.545,19, B=Rp231.887.755,10; t=3: I=Rp27.826.530,61, D=Rp3.826.530,61, B=Rp235.714.285,71; t=4: I=Rp28.285.714,29, D=Rp4.285.714,29, B=Rp240.000.000,00. Total $\sum I_t = Rp110.579.276{,}86$ dan total kupon $Rp96.000.000$.</li><li><strong>Latihan:</strong> Verifikasi $\sum I_t - 4C = F - B_0$. <strong>Kunci:</strong> $Rp14.579.276{,}86 = Rp14.579.276{,}86$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Rekonsiliasi total dampak laba rugi.</p>
 <h4>Keterkaitan</h4>
@@ -878,7 +878,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dampak laba bersih (sebelum pajak) relatif terhadap kas kupon: $\Delta\text{Laba penerbit} = -(I_t - C)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh Pembanding Premium ($F=Rp240.000.000, g=12\%, r=10\%, n=4$):</strong> $B_0=Rp255.215.354,14$. Tahun 1: kas kupon $Rp28.800.000$, beban bunga efektif $Rp25.521.535,41$, penghematan beban $Rp3.278.464,59$.</li><li><strong>Latihan:</strong> Bandingkan tren $I_t$ tahun 1–4 pada diskon vs premium. <strong>Kunci:</strong> Naik pada diskon ($Rp27.050.486,78 \to Rp28.285.714,29$); turun pada premium ($Rp25.521.535,41 \to Rp24.436.363,64$).</li></ul>
+<ul><li><strong>Contoh Pembanding Premium ($F=Rp240.000.000, g=12\%, r=10\%, n=4$):</strong> $B_0=Rp255.215.354{,}14$. Tahun 1: kas kupon $Rp28.800.000$, beban bunga efektif $Rp25.521.535{,}41$, penghematan beban $Rp3.278.464{,}59$.</li><li><strong>Latihan:</strong> Bandingkan tren $I_t$ tahun 1–4 pada diskon vs premium. <strong>Kunci:</strong> Naik pada diskon ($Rp27.050.486{,}78 \to Rp28.285.714{,}29$); turun pada premium ($Rp25.521.535{,}41 \to Rp24.436.363{,}64$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan pola dampak laba rugi.</p>
 <h4>Keterkaitan</h4>
@@ -898,7 +898,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Arus kas operasi (penerbit, diskon) $= \text{Laba sebelum bunga} - I_t + D_t = \text{Laba sebelum bunga} - C$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Tahun 1 kasus Subbab A: Debit Beban Bunga $Rp27.050.486,78$; Kredit Kas $Rp24.000.000$; Kredit Utang Obligasi $Rp3.050.486,78$. Penyesuaian arus kas operasi: $+Rp3.050.486,78$.</li><li><strong>Latihan:</strong> Tulis penyesuaian arus kas operasi tahun 4. <strong>Kunci:</strong> $+Rp4.285.714,29$.</li></ul>
+<ul><li><strong>Contoh:</strong> Tahun 1 kasus Subbab A: Debit Beban Bunga $Rp27.050.486{,}78$; Kredit Kas $Rp24.000.000$; Kredit Utang Obligasi $Rp3.050.486{,}78$. Penyesuaian arus kas operasi: $+Rp3.050.486{,}78$.</li><li><strong>Latihan:</strong> Tulis penyesuaian arus kas operasi tahun 4. <strong>Kunci:</strong> $+Rp4.285.714{,}29$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Jurnal dan rekonsiliasi arus kas.</p>
 <h4>Keterkaitan</h4>
@@ -918,7 +918,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Selisih beban tahun $t$: $\Delta I_t = I_t^{\mathrm{eff}} - I_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> Garis lurus $D_t^{\mathrm{GL}}=Rp3.644.819,22$, $I_t^{\mathrm{GL}}=Rp27.644.819,22$. Tahun 1: efektif $Rp27.050.486,78$ lebih rendah $Rp594.332,44$. Tahun 4: efektif $Rp28.285.714,29$ lebih tinggi $Rp640.895,07$.</li><li><strong>Latihan:</strong> Pastikan $\sum (I_t^{\mathrm{eff}} - I_t^{\mathrm{GL}}) = 0$. <strong>Kunci:</strong> Rp0,00 (perbedaan hanya soal waktu pengakuan).</li></ul>
+<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> Garis lurus $D_t^{\mathrm{GL}}=Rp3.644.819{,}22$, $I_t^{\mathrm{GL}}=Rp27.644.819{,}22$. Tahun 1: efektif $Rp27.050.486{,}78$ lebih rendah $Rp594.332{,}44$. Tahun 4: efektif $Rp28.285.714{,}29$ lebih tinggi $Rp640.895{,}07$.</li><li><strong>Latihan:</strong> Pastikan $\sum (I_t^{\mathrm{eff}} - I_t^{\mathrm{GL}}) = 0$. <strong>Kunci:</strong> Rp0,00 (perbedaan hanya soal waktu pengakuan).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Selisih waktu pengakuan laba antar-metode.</p>
 <h4>Keterkaitan</h4>
@@ -943,7 +943,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan $(I_t^{\mathrm{eff}}, P_t^{\mathrm{eff}}, B_t^{\mathrm{eff}})$ dengan $(I_t^{\mathrm{GL}}, P_t^{\mathrm{GL}}, B_t^{\mathrm{GL}})$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp300.000.000, g=12\%, r=10\%, n=4$):</strong> $B_0=Rp319.019.192,68$, $P_t^{\mathrm{GL}}=Rp4.754.798,17$. t=1: P_eff=Rp4.098.080,73 vs P_GL=Rp4.754.798,17; t=2: P_eff=Rp4.507.888,81 vs P_GL=Rp4.754.798,17; t=3: P_eff=Rp4.958.677,69 vs P_GL=Rp4.754.798,17; t=4: P_eff=Rp5.454.545,45 vs P_GL=Rp4.754.798,17.</li><li><strong>Latihan:</strong> Pada tahun berapa $P_t^{\mathrm{eff}}$ melampaui $P_t^{\mathrm{GL}}$? <strong>Kunci:</strong> Tahun 3 ($Rp4.958.677,69 &gt; Rp4.754.798,17$).</li></ul>
+<ul><li><strong>Contoh ($F=Rp300.000.000, g=12\%, r=10\%, n=4$):</strong> $B_0=Rp319.019.192{,}68$, $P_t^{\mathrm{GL}}=Rp4.754.798{,}17$. t=1: P_eff=Rp4.098.080,73 vs P_GL=Rp4.754.798,17; t=2: P_eff=Rp4.507.888,81 vs P_GL=Rp4.754.798,17; t=3: P_eff=Rp4.958.677,69 vs P_GL=Rp4.754.798,17; t=4: P_eff=Rp5.454.545,45 vs P_GL=Rp4.754.798,17.</li><li><strong>Latihan:</strong> Pada tahun berapa $P_t^{\mathrm{eff}}$ melampaui $P_t^{\mathrm{GL}}$? <strong>Kunci:</strong> Tahun 3 ($Rp4.958.677{,}69 &gt; Rp4.754.798{,}17$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan berdampingan obligasi premium.</p>
 <h4>Keterkaitan</h4>
@@ -963,7 +963,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta B_t = B_t^{\mathrm{eff}} - B_t^{\mathrm{GL}}$ dengan $\Delta B_0 = \Delta B_n = 0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> t=1: ΔB=Rp656.717,44; t=2: ΔB=Rp903.626,80; t=3: ΔB=Rp699.747,29; t=4: ΔB=Rp0,00.</li><li><strong>Latihan:</strong> Kapan selisih $\Delta B_t$ mencapai nilai terbesar? <strong>Kunci:</strong> Pada akhir tahun 2 ($Rp903.626,80$).</li></ul>
+<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> t=1: ΔB=Rp656.717,44; t=2: ΔB=Rp903.626,80; t=3: ΔB=Rp699.747,29; t=4: ΔB=Rp0,00.</li><li><strong>Latihan:</strong> Kapan selisih $\Delta B_t$ mencapai nilai terbesar? <strong>Kunci:</strong> Pada akhir tahun 2 ($Rp903.626{,}80$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Analisis deviasi saldo tercatat antar-metode.</p>
 <h4>Keterkaitan</h4>
@@ -983,7 +983,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji imbal hasil tersirat: $y_t = I_t / B_{t-1}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Kasus Subbab A):</strong> Efektif selalu tepat $10,00\%$. Garis lurus: $y_1=9,794\%$ dan naik menjadi $y_4=10,253\%$.</li><li><strong>Latihan:</strong> Sebutkan alasan utama mengapa investor institusi menolak garis lurus untuk tenor 10 tahun. <strong>Kunci:</strong> Karena tingkat imbal hasil tersirat melenceng jauh dari YTM sesungguhnya.</li></ul>
+<ul><li><strong>Contoh (Kasus Subbab A):</strong> Efektif selalu tepat $10{,}00\%$. Garis lurus: $y_1=9{,}794\%$ dan naik menjadi $y_4=10{,}253\%$.</li><li><strong>Latihan:</strong> Sebutkan alasan utama mengapa investor institusi menolak garis lurus untuk tenor 10 tahun. <strong>Kunci:</strong> Karena tingkat imbal hasil tersirat melenceng jauh dari YTM sesungguhnya.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Evaluasi metodologi akuntansi keuangan.</p>
 <h4>Keterkaitan</h4>
@@ -1003,7 +1003,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Identitas obligasi premium: $C = I_t + P_t$ dengan $I_t = iB_{t-1}$, sehingga $I_t = C - P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Investor, Kasus Subbab A, Tahun 1):</strong> Metode bunga efektif: Debit Kas $Rp36.000.000$; Kredit Investasi Obligasi $Rp4.098.080,73$; Kredit Pendapatan Bunga $Rp31.901.919,27$. Cek keseimbangan: $Rp4.098.080,73 + Rp31.901.919,27 = Rp36.000.000$.</li><li><strong>Latihan:</strong> Tulis jurnal metode garis lurus tahun 1 untuk investor yang sama. <strong>Kunci:</strong> Debit Kas $Rp36.000.000$; Kredit Investasi Obligasi $Rp4.754.798,17$; Kredit Pendapatan Bunga $Rp31.245.201,83$.</li></ul>
+<ul><li><strong>Contoh (Investor, Kasus Subbab A, Tahun 1):</strong> Metode bunga efektif: Debit Kas $Rp36.000.000$; Kredit Investasi Obligasi $Rp4.098.080{,}73$; Kredit Pendapatan Bunga $Rp31.901.919{,}27$. Cek keseimbangan: $Rp4.098.080{,}73 + Rp31.901.919{,}27 = Rp36.000.000$.</li><li><strong>Latihan:</strong> Tulis jurnal metode garis lurus tahun 1 untuk investor yang sama. <strong>Kunci:</strong> Debit Kas $Rp36.000.000$; Kredit Investasi Obligasi $Rp4.754.798{,}17$; Kredit Pendapatan Bunga $Rp31.245.201{,}83$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Jurnal pembanding kedua metode untuk obligasi premium.</p>
 <h4>Keterkaitan</h4>
@@ -1023,7 +1023,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji selisih diskon: $B_t^{\mathrm{eff}} - B_t^{\mathrm{GL}} &lt; 0$ untuk $0 &lt; t &lt; n$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=8\%, r=10\%, n=4$):</strong> $B_0=Rp187.320.538,21$, $D_t^{\mathrm{GL}}=Rp3.169.865,45$. Akhir tahun 2: $B_2^{\mathrm{eff}}=Rp193.057.851,24$ vs $B_2^{\mathrm{GL}}=Rp193.660.269,11$.</li><li><strong>Latihan:</strong> Hitung selisih nilai tercatat akhir tahun 2. <strong>Kunci:</strong> $-Rp602.417,87$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=8\%, r=10\%, n=4$):</strong> $B_0=Rp187.320.538{,}21$, $D_t^{\mathrm{GL}}=Rp3.169.865{,}45$. Akhir tahun 2: $B_2^{\mathrm{eff}}=Rp193.057.851{,}24$ vs $B_2^{\mathrm{GL}}=Rp193.660.269{,}11$.</li><li><strong>Latihan:</strong> Hitung selisih nilai tercatat akhir tahun 2. <strong>Kunci:</strong> $-Rp602.417{,}87$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan perbandingan dua metode sisi diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1048,7 +1048,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Pajak kas tahun $t$: $T_t = \tau_f C$. Pajak diskonto saat jatuh tempo: $T_{\mathrm{disk}} = \tau_f (F - B_0)$. Total pajak $= \tau_f (nC + F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=8\%, r=10\%, n=3$):</strong> $B_0=Rp190.052.592,04$, diskon awal $Rp9.947.407,96$. PPh final kupon per tahun $=10\% \times Rp16.000.000=Rp1.600.000$. PPh final atas diskonto saat jatuh tempo $=10\% \times Rp9.947.407,96=Rp994.740,80$.</li><li><strong>Latihan:</strong> Hitung total kas bersih setelah pajak selama 3 tahun (kupon + pelunasan par). <strong>Kunci:</strong> Total kotor $Rp248.000.000$ dikurangi total pajak $Rp5.794.740,80 = Rp242.205.259,20$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=8\%, r=10\%, n=3$):</strong> $B_0=Rp190.052.592{,}04$, diskon awal $Rp9.947.407{,}96$. PPh final kupon per tahun $=10\% \times Rp16.000.000=Rp1.600.000$. PPh final atas diskonto saat jatuh tempo $=10\% \times Rp9.947.407{,}96=Rp994.740{,}80$.</li><li><strong>Latihan:</strong> Hitung total kas bersih setelah pajak selama 3 tahun (kupon + pelunasan par). <strong>Kunci:</strong> Total kotor $Rp248.000.000$ dikurangi total pajak $Rp5.794.740{,}80 = Rp242.205.259{,}20$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Ilustrasi PPh final obligasi domestik (PP No. 91 Tahun 2021); bukan nasihat pajak individu.</p>
 <h4>Keterkaitan</h4>
@@ -1068,7 +1068,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Kupon bersih setelah pajak $= C(1-\tau_f)$. Bandingkan total pajak premium $\tau_f nC$ dengan $\tau_f \sum I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=10\%, r=8\%, n=3$):</strong> $B_0=Rp210.308.387,95$, premium $Rp10.308.387,95$. Pajak kupon per tahun $=10\%\times Rp20.000.000=Rp2.000.000$. Total pajak kupon 3 tahun $= Rp6.000.000$, sedangkan $10\%$ dari total bunga efektif hanya $Rp4.969.161,21$.</li><li><strong>Latihan:</strong> Hitung selisih kelebihan basis pajak akibat premium tidak dikurangkan. <strong>Kunci:</strong> $Rp1.030.838,79$ (tepat $10\%$ dari premium awal).</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=10\%, r=8\%, n=3$):</strong> $B_0=Rp210.308.387{,}95$, premium $Rp10.308.387{,}95$. Pajak kupon per tahun $=10\%\times Rp20.000.000=Rp2.000.000$. Total pajak kupon 3 tahun $= Rp6.000.000$, sedangkan $10\%$ dari total bunga efektif hanya $Rp4.969.161{,}21$.</li><li><strong>Latihan:</strong> Hitung selisih kelebihan basis pajak akibat premium tidak dikurangkan. <strong>Kunci:</strong> $Rp1.030.838{,}79$ (tepat $10\%$ dari premium awal).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Dampak asimetri pajak final terhadap obligasi premium.</p>
 <h4>Keterkaitan</h4>
@@ -1088,7 +1088,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Perbedaan temporer periode $t$: $\Delta_t = I_t - C = D_t$. Efek pajak tangguhan $= \tau_b \cdot D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp300.000.000, g=7\%, r=9\%, n=4$):</strong> $B_0=Rp280.561.680,74$. Tahun 1: $I_1=Rp25.250.551,27$, $C=Rp21.000.000$, $D_1=Rp4.250.551,27$. Jika fiskus hanya mengakui $C$ di tahun 1, perbedaan temporer $Rp4.250.551,27$ menimbulkan aset pajak tangguhan $22\% \times Rp4.250.551,27 = Rp935.121,28$.</li><li><strong>Latihan:</strong> Hitung total pajak tangguhan yang berbalik saat jatuh tempo (akumulasi $D_1..D_4$). <strong>Kunci:</strong> $22\% \times Rp19.438.319,26 = Rp4.276.430,24$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp300.000.000, g=7\%, r=9\%, n=4$):</strong> $B_0=Rp280.561.680{,}74$. Tahun 1: $I_1=Rp25.250.551{,}27$, $C=Rp21.000.000$, $D_1=Rp4.250.551{,}27$. Jika fiskus hanya mengakui $C$ di tahun 1, perbedaan temporer $Rp4.250.551{,}27$ menimbulkan aset pajak tangguhan $22\% \times Rp4.250.551{,}27 = Rp935.121{,}28$.</li><li><strong>Latihan:</strong> Hitung total pajak tangguhan yang berbalik saat jatuh tempo (akumulasi $D_1..D_4$). <strong>Kunci:</strong> $22\% \times Rp19.438.319{,}26 = Rp4.276.430{,}24$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Model rekonsiliasi fiskal konseptual; perlakuan pajak aktual mengikuti ketentuan DJP dan status penerbit.</p>
 <h4>Keterkaitan</h4>
@@ -1108,7 +1108,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Keseimbangan jurnal: $C(1-\tau_f) + \tau_f C = P_t + I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp150.000.000, g=9\%, r=7\%, n=2$):</strong> $B_0=Rp155.424.054,50$. Tahun 1: Kas diterima $Rp12.150.000$, Beban PPh Final $Rp1.350.000$, Kredit Investasi $Rp2.620.316,18$, Kredit Pendapatan Bunga $Rp10.879.683,82$.</li><li><strong>Latihan:</strong> Verifikasi jumlah sisi Debit dan Kredit. <strong>Kunci:</strong> Keduanya tepat $Rp13.500.000$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp150.000.000, g=9\%, r=7\%, n=2$):</strong> $B_0=Rp155.424.054{,}50$. Tahun 1: Kas diterima $Rp12.150.000$, Beban PPh Final $Rp1.350.000$, Kredit Investasi $Rp2.620.316{,}18$, Kredit Pendapatan Bunga $Rp10.879.683{,}82$.</li><li><strong>Latihan:</strong> Verifikasi jumlah sisi Debit dan Kredit. <strong>Kunci:</strong> Keduanya tepat $Rp13.500.000$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pencatatan akuntansi investor domestik.</p>
 <h4>Keterkaitan</h4>
@@ -1128,7 +1128,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Arus kas setelah pajak tahun $t$: $CF_t^{\mathrm{at}} = C(1-\tau_f)$; namun saldo neraca tetap $B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp250.000.000, g=6\%, r=9\%, n=3$):</strong> $B_0=Rp231.015.290,01$. Tahun 1: kupon kotor $Rp15.000.000$, PPh final $Rp1.500.000$, kas bersih $Rp13.500.000$, namun $B_1$ tetap naik menjadi $Rp236.806.666,11$.</li><li><strong>Latihan:</strong> Hitung PPh final diskonto saat tahun ke-3. <strong>Kunci:</strong> $10\% \times Rp18.984.709,99 = Rp1.898.471,00$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp250.000.000, g=6\%, r=9\%, n=3$):</strong> $B_0=Rp231.015.290{,}01$. Tahun 1: kupon kotor $Rp15.000.000$, PPh final $Rp1.500.000$, kas bersih $Rp13.500.000$, namun $B_1$ tetap naik menjadi $Rp236.806.666{,}11$.</li><li><strong>Latihan:</strong> Hitung PPh final diskonto saat tahun ke-3. <strong>Kunci:</strong> $10\% \times Rp18.984.709{,}99 = Rp1.898.471{,}00$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pemisahan saldo neraca obligasi dari beban pajak.</p>
 <h4>Keterkaitan</h4>
@@ -1148,7 +1148,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Arus kas pajak tahun $t$: $T_t = \tau_f C$ ($t=1..n-1$), dan $T_n = \tau_f(C + \max(0, F-B_0))$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp400.000.000, g=8\%, r=10\%, n=2$):</strong> $B_0=Rp386.115.702,48$. Tahun 1 pajak hanya $Rp3.200.000$. Tahun 2 pajak $= Rp3.200.000 + Rp1.388.429,75 = Rp4.588.429,75$.</li><li><strong>Latihan:</strong> Berapa porsi pajak yang tertunda ke akhir tahun ke-2? <strong>Kunci:</strong> $Rp1.388.429,75$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp400.000.000, g=8\%, r=10\%, n=2$):</strong> $B_0=Rp386.115.702{,}48$. Tahun 1 pajak hanya $Rp3.200.000$. Tahun 2 pajak $= Rp3.200.000 + Rp1.388.429{,}75 = Rp4.588.429{,}75$.</li><li><strong>Latihan:</strong> Berapa porsi pajak yang tertunda ke akhir tahun ke-2? <strong>Kunci:</strong> $Rp1.388.429{,}75$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Analisis penundaan waktu pembayaran pajak pada obligasi diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1173,7 +1173,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji cepat: $|B_1 - F| &lt; |B_0 - F|$. Bila gagal, arah tanda pasti terbalik.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh Salah vs Benar ($F=Rp100.000.000, g=10\%, r=8\%, n=2$):</strong> $B_0=Rp103.566.529,49, I_1=Rp8.285.322,36, P_1=Rp1.714.677,64$. Salah: $B_1=B_0+P_1=Rp105.281.207,13$ (menjauh dari par). Benar: $B_1=B_0-P_1=Rp101.851.851,85$.</li><li><strong>Latihan:</strong> Hitung selisih kesalahan saldo tahun 1. <strong>Kunci:</strong> $2P_1 = Rp3.429.355,28$.</li></ul>
+<ul><li><strong>Contoh Salah vs Benar ($F=Rp100.000.000, g=10\%, r=8\%, n=2$):</strong> $B_0=Rp103.566.529{,}49, I_1=Rp8.285.322{,}36, P_1=Rp1.714.677{,}64$. Salah: $B_1=B_0+P_1=Rp105.281.207{,}13$ (menjauh dari par). Benar: $B_1=B_0-P_1=Rp101.851.851{,}85$.</li><li><strong>Latihan:</strong> Hitung selisih kesalahan saldo tahun 1. <strong>Kunci:</strong> $2P_1 = Rp3.429.355{,}28$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Koreksi tanda arah amortisasi.</p>
 <h4>Keterkaitan</h4>
@@ -1193,7 +1193,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa: $I_1 / B_0 = r/m$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp160.000.000, g=9\%, r=7\%, m=2, n=4$):</strong> $B_0=Rp165.876.926,73$. Benar ($i=3{,}5\%$): $I_1=Rp5.805.692,44$. Salah (pakai $r=7\%$): $I_1^{\mathrm{salah}}=Rp11.611.384,87$ (dua kali lipat terlalu besar).</li><li><strong>Latihan:</strong> Hitung dampak salah memakai $i=g/2=4{,}5\%$ pada $I_1$. <strong>Kunci:</strong> $I_1$ menjadi $Rp7.464.461,70$ (melenceng $Rp1.658.769,27$).</li></ul>
+<ul><li><strong>Contoh ($F=Rp160.000.000, g=9\%, r=7\%, m=2, n=4$):</strong> $B_0=Rp165.876.926{,}73$. Benar ($i=3{,}5\%$): $I_1=Rp5.805.692{,}44$. Salah (pakai $r=7\%$): $I_1^{\mathrm{salah}}=Rp11.611.384{,}87$ (dua kali lipat terlalu besar).</li><li><strong>Latihan:</strong> Hitung dampak salah memakai $i=g/2=4{,}5\%$ pada $I_1$. <strong>Kunci:</strong> $I_1$ menjadi $Rp7.464.461{,}70$ (melenceng $Rp1.658.769{,}27$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kesalahan suku bunga efektif.</p>
 <h4>Keterkaitan</h4>
@@ -1213,7 +1213,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prorata linier akuntansi: $I_{\mathrm{akrual}} = \alpha\cdot I_t$, $D_{\mathrm{akrual}} = \alpha\cdot D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=6\%, r=8\%, n=3$, diterbitkan 1 Juli):</strong> $B_0=Rp189.691.612,05, I_1=Rp15.175.328,96, D_1=Rp3.175.328,96$. Pada 31 Des ($\alpha=0{,}5$), beban bunga akrual $= Rp7.587.664,48$ dan akumulasi diskon $= Rp1.587.664,48$.</li><li><strong>Latihan:</strong> Berapa sisa amortisasi yang dicatat 1 Jan–30 Jun tahun berikutnya? <strong>Kunci:</strong> $Rp1.587.664,48$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=6\%, r=8\%, n=3$, diterbitkan 1 Juli):</strong> $B_0=Rp189.691.612{,}05, I_1=Rp15.175.328{,}96, D_1=Rp3.175.328{,}96$. Pada 31 Des ($\alpha=0{,}5$), beban bunga akrual $= Rp7.587.664{,}48$ dan akumulasi diskon $= Rp1.587.664{,}48$.</li><li><strong>Latihan:</strong> Berapa sisa amortisasi yang dicatat 1 Jan–30 Jun tahun berikutnya? <strong>Kunci:</strong> $Rp1.587.664{,}48$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Prorata akrual antar-tanggal kupon.</p>
 <h4>Keterkaitan</h4>
@@ -1253,7 +1253,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tiga syarat sah: (1) $\mathrm{sgn}(B_0-F)=\mathrm{sgn}(g-r)$, (2) $\sum \mathrm{adj}_t = |B_0-F|$, (3) $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Uji 3 syarat pada Bab 11.A: $g=10\%&gt;r=8\% \Rightarrow B_0=Rp103.566.529,49&gt;F$; $P_1+P_2=Rp3.566.529,49=B_0-F$; $B_2=Rp100.000.000,00=F$. Lulus.</li><li><strong>Latihan:</strong> Jika syarat 1 gagal pada soal diskon, apa langkah pertama? <strong>Kunci:</strong> Periksa apakah $g$ dan $r$ tertukar saat menghitung $B_0$.</li></ul>
+<ul><li><strong>Contoh:</strong> Uji 3 syarat pada Bab 11.A: $g=10\%&gt;r=8\% \Rightarrow B_0=Rp103.566.529{,}49&gt;F$; $P_1+P_2=Rp3.566.529{,}49=B_0-F$; $B_2=Rp100.000.000{,}00=F$. Lulus.</li><li><strong>Latihan:</strong> Jika syarat 1 gagal pada soal diskon, apa langkah pertama? <strong>Kunci:</strong> Periksa apakah $g$ dan $r$ tertukar saat menghitung $B_0$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kontrol mutu akhir tabel.</p>
 <h4>Keterkaitan</h4>
@@ -1268,7 +1268,7 @@
 <p><strong>Catatan:</strong> Bab ini menyajikan paket latihan premium lengkap dengan perhitungan presisi penuh pada Subbab A hingga E.</p>
 
 <details><summary><h3>A. Soal garis lurus</h3></summary>
-<p><strong>Brief:</strong> Latihan amortisasi premium metode garis lurus dari harga terbit $B_0 = Rp225.420.723,14$.</p>
+<p><strong>Brief:</strong> Latihan amortisasi premium metode garis lurus dari harga terbit $B_0 = Rp341.678.152{,}04$ ($F = Rp320.000.000$, $g = 9\%$, $r = 7\%$, $n = 4$).</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung harga awal, premium, dan amortisasi garis lurus secara akurat.</p>
 <h4>Poin bahasan</h4>
@@ -1278,7 +1278,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$ dan $P_t^{\mathrm{GL}} = (B_0-F)/n$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp320.000.000, g=9\%, r=7\%, n=4$):</strong> $C=Rp28.800.000, a_{\overline{4}|0{,}07}=3,387211256, (1{,}07)^{-4}=0,762895212$. $B_0=Rp97.551.684,19+Rp244.126.467,86=Rp341.678.152,04$, premium $Rp21.678.152,04$, $P_t^{\mathrm{GL}}=Rp5.419.538,01$, bunga tetap $Rp23.380.461,99$.</li><li><strong>Latihan:</strong> Hitung $B_3^{\mathrm{GL}}$. <strong>Kunci:</strong> $Rp325.419.538,01$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp320.000.000, g=9\%, r=7\%, n=4$):</strong> $C=Rp28.800.000, a_{\overline{4}|0{,}07}=3{,}387211256, (1{,}07)^{-4}=0{,}762895212$. $B_0=Rp97.551.684{,}19+Rp244.126.467{,}86=Rp341.678.152{,}04$, premium $Rp21.678.152{,}04$, $P_t^{\mathrm{GL}}=Rp5.419.538{,}01$, bunga tetap $Rp23.380.461{,}99$.</li><li><strong>Latihan:</strong> Hitung $B_3^{\mathrm{GL}}$. <strong>Kunci:</strong> $Rp325.419.538{,}01$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan garis lurus premium.</p>
 <h4>Keterkaitan</h4>
@@ -1298,7 +1298,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_t=iB_{t-1}$, $P_t=C-I_t$, $B_t=B_{t-1}-P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp280.000.000, g=11\%, r=9\%, n=3$):</strong> $B_0=Rp294.175.250,13$. t=1: I=Rp26.475.772,51, P=Rp4.324.227,49, B=Rp289.851.022,64; t=2: I=Rp26.086.592,04, P=Rp4.713.407,96, B=Rp285.137.614,68; t=3: I=Rp25.662.385,32, P=Rp5.137.614,68, B=Rp280.000.000,00.</li><li><strong>Latihan:</strong> Cek total $\sum P_t$. <strong>Kunci:</strong> $Rp14.175.250,13 = B_0 - F$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp280.000.000, g=11\%, r=9\%, n=3$):</strong> $B_0=Rp294.175.250{,}13$. t=1: I=Rp26.475.772,51, P=Rp4.324.227,49, B=Rp289.851.022,64; t=2: I=Rp26.086.592,04, P=Rp4.713.407,96, B=Rp285.137.614,68; t=3: I=Rp25.662.385,32, P=Rp5.137.614,68, B=Rp280.000.000,00.</li><li><strong>Latihan:</strong> Cek total $\sum P_t$. <strong>Kunci:</strong> $Rp14.175.250{,}13 = B_0 - F$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan bunga efektif premium.</p>
 <h4>Keterkaitan</h4>
@@ -1318,7 +1318,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika $g&lt;r \Rightarrow$ diskon ($D_t=I_t-C$); jika $g&gt;r \Rightarrow$ premium ($P_t=C-I_t$).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Diskon, $F=Rp320.000.000, g=9\%, r=11\%, n=2$):</strong> $a_{\overline{2}|0{,}11}=1,712523, (1{,}11)^{-2}=0,811622$. $B_0=Rp309.039.850,66$ (diskon $Rp10.960.149,34$); $D_1=Rp5.194.383,57, D_2=Rp5.765.765,77$.</li><li><strong>Latihan 1 (Premium, $F=Rp310.000.000, g=9\%, r=7\%, n=2$):</strong> $a_{\overline{2}|0{,}07}=1,808018, (1{,}07)^{-2}=0,873439$. <strong>Kunci:</strong> $B_0=Rp321.209.712,64$ (premium $Rp11.209.712,64$); $P_1=Rp5.415.320,12, P_2=Rp5.794.392,52$.</li></ul>
+<ul><li><strong>Contoh (Diskon, $F=Rp320.000.000, g=9\%, r=11\%, n=2$):</strong> $a_{\overline{2}|0{,}11}=1{,}712523, (1{,}11)^{-2}=0{,}811622$. $B_0=Rp309.039.850{,}66$ (diskon $Rp10.960.149{,}34$); $D_1=Rp5.194.383{,}57, D_2=Rp5.765.765{,}77$.</li><li><strong>Latihan 1 (Premium, $F=Rp310.000.000, g=9\%, r=7\%, n=2$):</strong> $a_{\overline{2}|0{,}07}=1{,}808018, (1{,}07)^{-2}=0{,}873439$. <strong>Kunci:</strong> $B_0=Rp321.209.712{,}64$ (premium $Rp11.209.712{,}64$); $P_1=Rp5.415.320{,}12, P_2=Rp5.794.392{,}52$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Soal campuran identifikasi premium vs diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1338,7 +1338,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Semesteran ($m=2$): $I_t=(r/2)B_{t-1}$, $P_t=(g/2)F - I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp150.000.000, g=10\%, r=8\%, 2$ tahun semesteran):</strong> $B_0=Rp155.444.842,84$. Sem 1: I=Rp6.217.793,71, P=Rp1.282.206,29, B=Rp154.162.636,55; Sem 2: I=Rp6.166.505,46, P=Rp1.333.494,54, B=Rp152.829.142,01; Sem 3: I=Rp6.113.165,68, P=Rp1.386.834,32, B=Rp151.442.307,69; Sem 4: I=Rp6.057.692,31, P=Rp1.442.307,69, B=Rp150.000.000,00.</li><li><strong>Latihan:</strong> Hitung total bunga efektif tahun pertama (Sem 1 + Sem 2). <strong>Kunci:</strong> $Rp12.384.299,18$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp150.000.000, g=10\%, r=8\%, 2$ tahun semesteran):</strong> $B_0=Rp155.444.842{,}84$. Sem 1: I=Rp6.217.793,71, P=Rp1.282.206,29, B=Rp154.162.636,55; Sem 2: I=Rp6.166.505,46, P=Rp1.333.494,54, B=Rp152.829.142,01; Sem 3: I=Rp6.113.165,68, P=Rp1.386.834,32, B=Rp151.442.307,69; Sem 4: I=Rp6.057.692,31, P=Rp1.442.307,69, B=Rp150.000.000,00.</li><li><strong>Latihan:</strong> Hitung total bunga efektif tahun pertama (Sem 1 + Sem 2). <strong>Kunci:</strong> $Rp12.384.299{,}18$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan terstruktur kupon semesteran.</p>
 <h4>Keterkaitan</h4>
@@ -1358,7 +1358,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ringkasan akhir: $\sum I_t = nC - (B_0 - F)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp400.000.000, g=8{,}5\%, r=6{,}5\%, n=3$):</strong> $B_0=Rp421.187.804,09$, total kupon $Rp102.000.000$, total bunga efektif $Rp80.812.195,91$, total $P_t=Rp21.187.804,09$.</li><li><strong>Latihan:</strong> Tulis nilai tercatat akhir tahun 2. <strong>Kunci:</strong> $Rp407.511.737,09$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp400.000.000, g=8{,}5\%, r=6{,}5\%, n=3$):</strong> $B_0=Rp421.187.804{,}09$, total kupon $Rp102.000.000$, total bunga efektif $Rp80.812.195{,}91$, total $P_t=Rp21.187.804{,}09$.</li><li><strong>Latihan:</strong> Tulis nilai tercatat akhir tahun 2. <strong>Kunci:</strong> $Rp407.511.737{,}09$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Ringkasan hasil latihan premium.</p>
 <h4>Keterkaitan</h4>
@@ -1373,7 +1373,7 @@
 <p><strong>Catatan:</strong> Bab ini menyajikan seluruh angka berantai eksak untuk kasus Rp250 juta menjadi B0 = Rp241.083.676,27 serta menseragamkan syarat diskon r > g > 0.</p>
 
 <details><summary><h3>A. Soal garis lurus</h3></summary>
-<p><strong>Brief:</strong> Latihan amortisasi diskon metode garis lurus (koreksi eksak harga $B_0$ dan syarat $r&gt;g&gt;0$).</p>
+<p><strong>Brief:</strong> Latihan amortisasi diskon metode garis lurus pada syarat obligasi diskon $r&gt;g&gt;0$ dengan $B_0 = Rp241.083.676{,}27$.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memastikan syarat diskon $r &gt; g &gt; 0$ dan menghitung harga awal secara tepat.</p>
 <h4>Poin bahasan</h4>
@@ -1383,7 +1383,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat diskon: $r &gt; g &gt; 0 \implies B_0 &lt; F$ dan $D_t^{\mathrm{GL}} = (F-B_0)/n$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Latihan 2 ($F=Rp250.000.000, g=6\%, r=8\%, n=2$):</strong> $C=Rp15.000.000, a_{\overline{2}|0{,}08}=1,783265, (1{,}08)^{-2}=0,857339$. <strong>Kunci:</strong> $B_0=Rp26.748.971,19+Rp214.334.705,08=Rp241.083.676,27$ (diskon $Rp8.916.323,73$); $D_t^{\mathrm{GL}}=Rp4.458.161,87$; bunga dilaporkan $Rp19.458.161,87$.</li><li><strong>Latihan Tambahan:</strong> Cek $B_1^{\mathrm{GL}}$ dan $B_2^{\mathrm{GL}}$. <strong>Kunci:</strong> $Rp245.541.838,13$ dan $Rp250.000.000,00$.</li></ul>
+<ul><li><strong>Latihan 2 ($F=Rp250.000.000, g=6\%, r=8\%, n=2$):</strong> $C=Rp15.000.000, a_{\overline{2}|0{,}08}=1{,}783265, (1{,}08)^{-2}=0{,}857339$. <strong>Kunci:</strong> $B_0=Rp26.748.971{,}19+Rp214.334.705{,}08=Rp241.083.676{,}27$ (diskon $Rp8.916.323{,}73$); $D_t^{\mathrm{GL}}=Rp4.458.161{,}87$; bunga dilaporkan $Rp19.458.161{,}87$.</li><li><strong>Latihan Tambahan:</strong> Cek $B_1^{\mathrm{GL}}$ dan $B_2^{\mathrm{GL}}$. <strong>Kunci:</strong> $Rp245.541.838{,}13$ dan $Rp250.000.000{,}00$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan garis lurus diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1395,7 +1395,7 @@
 <details><summary><h3>B. Soal bunga efektif</h3></summary>
 <p><strong>Brief:</strong> Menyelesaikan kasus $F=Rp250.000.000, g=6\%, r=8\%, n=2$ dengan metode bunga efektif.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menghitung $I_t, D_t, B_t$ efektif dari harga awal yang sudah dikoreksi.</p>
+<p>Pembaca mampu menghitung $I_t, D_t, B_t$ efektif dari harga awal obligasi diskon.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Gunakan $B_0$ eksak dari Subbab A.</li><li>Hitung bunga efektif tahun 1 dan tahun 2.</li></ul>
 <h4>Definisi &amp; notasi</h4>
@@ -1403,7 +1403,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_t = iB_{t-1}$, $D_t = I_t - C$, $B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $B_0=Rp241.083.676,27$. Tahun 1: $I_1=Rp19.286.694,10, D_1=Rp4.286.694,10, B_1=Rp245.370.370,37$. Tahun 2: $I_2=Rp19.629.629,63, D_2=Rp4.629.629,63, B_2=Rp250.000.000,00$.</li><li><strong>Latihan:</strong> Verifikasi rasio $D_2/D_1$. <strong>Kunci:</strong> $1,080000 = 1{,}080000$.</li></ul>
+<ul><li><strong>Contoh:</strong> $B_0=Rp241.083.676{,}27$. Tahun 1: $I_1=Rp19.286.694{,}10, D_1=Rp4.286.694{,}10, B_1=Rp245.370.370{,}37$. Tahun 2: $I_2=Rp19.629.629{,}63, D_2=Rp4.629.629{,}63, B_2=Rp250.000.000{,}00$.</li><li><strong>Latihan:</strong> Verifikasi rasio $D_2/D_1$. <strong>Kunci:</strong> $1{,}080000 = 1{,}080000$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan bunga efektif diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1417,13 +1417,13 @@
 <h4>Tujuan</h4>
 <p>Pembaca mampu menyelesaikan jadwal diskon 3 tahun dan memvalidasi totalnya.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Hitung $B_0$ lalu rekursi $t=1,2,3$.</li><li>Verifikasi selisih total bunga efektif minus total kupon.</li></ul>
+<ul><li>Hitung $B_0$ lalu rekursi $t=1{,}2,3$.</li><li>Verifikasi selisih total bunga efektif minus total kupon.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Variabel relevan pada soal campuran: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji akhir: $\sum_{t=1}^3 I_t - 3C = F - B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp180.000.000, g=5\%, r=8\%, n=3$):</strong> $B_0=Rp166.083.676,27$. t=1: I=Rp13.286.694,10, D=Rp4.286.694,10, B=Rp170.370.370,37; t=2: I=Rp13.629.629,63, D=Rp4.629.629,63, B=Rp175.000.000,00; t=3: I=Rp14.000.000,00, D=Rp5.000.000,00, B=Rp180.000.000,00.</li><li><strong>Latihan:</strong> Berapa sisa diskon akhir tahun 1? <strong>Kunci:</strong> $Rp9.629.629,63$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp180.000.000, g=5\%, r=8\%, n=3$):</strong> $B_0=Rp166.083.676{,}27$. t=1: I=Rp13.286.694,10, D=Rp4.286.694,10, B=Rp170.370.370,37; t=2: I=Rp13.629.629,63, D=Rp4.629.629,63, B=Rp175.000.000,00; t=3: I=Rp14.000.000,00, D=Rp5.000.000,00, B=Rp180.000.000,00.</li><li><strong>Latihan:</strong> Berapa sisa diskon akhir tahun 1? <strong>Kunci:</strong> $Rp9.629.629{,}63$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan diskon tiga periode.</p>
 <h4>Keterkaitan</h4>
@@ -1443,7 +1443,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta I_t = I_t^{\mathrm{eff}} - I_t^{\mathrm{GL}}$, dengan $\sum \Delta I_t = 0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Tahun 1: efektif $Rp19.286.694,10$ vs GL $Rp19.458.161,87$ (selisih $-Rp171.467,76$). Tahun 2: efektif $Rp19.629.629,63$ vs GL $Rp19.458.161,87$ (selisih $Rp171.467,76$).</li><li><strong>Latihan:</strong> Berapa jumlah kedua selisih tersebut? <strong>Kunci:</strong> Rp0,00.</li></ul>
+<ul><li><strong>Contoh:</strong> Tahun 1: efektif $Rp19.286.694{,}10$ vs GL $Rp19.458.161{,}87$ (selisih $-Rp171.467{,}76$). Tahun 2: efektif $Rp19.629.629{,}63$ vs GL $Rp19.458.161{,}87$ (selisih $Rp171.467{,}76$).</li><li><strong>Latihan:</strong> Berapa jumlah kedua selisih tersebut? <strong>Kunci:</strong> Rp0,00.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pembahasan selisih dua metode pada diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1463,7 +1463,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_1 = (C + F) / (1 + i)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> $B_1 = (Rp15.000.000 + Rp250.000.000) / 1{,}08 = Rp245.370.370,37$, cocok sempurna dengan Subbab B.</li><li><strong>Latihan:</strong> Hitung $D_2 = I_2 - C$ menggunakan $B_1$. <strong>Kunci:</strong> $Rp4.629.629,63$.</li></ul>
+<ul><li><strong>Contoh:</strong> $B_1 = (Rp15.000.000 + Rp250.000.000) / 1{,}08 = Rp245.370.370{,}37$, cocok sempurna dengan Subbab B.</li><li><strong>Latihan:</strong> Hitung $D_2 = I_2 - C$ menggunakan $B_1$. <strong>Kunci:</strong> $Rp4.629.629{,}63$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Validasi prospektif nilai tercatat diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1483,7 +1483,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Semesteran ($m=2$): $B_0 &lt; B_1 &lt; B_2 &lt; B_3 &lt; B_4 = F$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp300.000.000, g=7\%, r=9\%, 2$ tahun semesteran, $n=4, i=4{,}5\%$):</strong> $B_0=Rp289.237.422,91$. Sem 1: D=Rp2.515.684,03, B=Rp291.753.106,94; Sem 2: D=Rp2.628.889,81, B=Rp294.381.996,75; Sem 3: D=Rp2.747.189,85, B=Rp297.129.186,60; Sem 4: D=Rp2.870.813,40, B=Rp300.000.000,00.</li><li><strong>Latihan:</strong> Cek total $\sum D_t$ terhadap $F-B_0$. <strong>Kunci:</strong> $Rp10.762.577,09 = Rp10.762.577,09$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp300.000.000, g=7\%, r=9\%, 2$ tahun semesteran, $n=4, i=4{,}5\%$):</strong> $B_0=Rp289.237.422{,}91$. Sem 1: D=Rp2.515.684,03, B=Rp291.753.106,94; Sem 2: D=Rp2.628.889,81, B=Rp294.381.996,75; Sem 3: D=Rp2.747.189,85, B=Rp297.129.186,60; Sem 4: D=Rp2.870.813,40, B=Rp300.000.000,00.</li><li><strong>Latihan:</strong> Cek total $\sum D_t$ terhadap $F-B_0$. <strong>Kunci:</strong> $Rp10.762.577{,}09 = Rp10.762.577{,}09$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Uji arah diskon semesteran.</p>
 <h4>Keterkaitan</h4>
@@ -1508,7 +1508,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Nilai tercatat di laporan posisi keuangan = $B_t = F - U_t$ (diskon) atau $F + U_t$ (premium).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> CALK PT Nusantara menyebut obligasi nominal $Rp500.000.000$, kupon 8% tahunan, tenor 4 tahun, diterbitkan dengan YTM 10% (harga terbit $Rp468.301.345,54$).</li><li><strong>Latihan:</strong> Tentukan apakah PT Nusantara mencatat agio (premium) atau disagio (diskon). <strong>Kunci:</strong> Disagio (diskon) sebesar $Rp31.698.654,46$.</li></ul>
+<ul><li><strong>Contoh:</strong> CALK PT Nusantara menyebut obligasi nominal $Rp500.000.000$, kupon 8% tahunan, tenor 4 tahun, diterbitkan dengan YTM 10% (harga terbit $Rp468.301.345{,}54$).</li><li><strong>Latihan:</strong> Tentukan apakah PT Nusantara mencatat agio (premium) atau disagio (diskon). <strong>Kunci:</strong> Disagio (diskon) sebesar $Rp31.698.654{,}46$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pembacaan data laporan keuangan PSAK 71 (IAI).</p>
 <h4>Keterkaitan</h4>
@@ -1528,7 +1528,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rekonstruksi tahun 1–2: $I_t=iB_{t-1}$, $D_t=I_t-C$, $B_t=B_{t-1}+D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Melanjutkan PT Nusantara):</strong> Tahun 1: beban bunga $Rp46.830.134,55$, kas kupon $Rp40.000.000$, amortisasi diskon $Rp6.830.134,55$, $B_1=Rp475.131.480,09$. Tahun 2: beban bunga $Rp47.513.148,01$, $B_2=Rp482.644.628,10$.</li><li><strong>Latihan:</strong> Hitung sisa disagio belum diamortisasi pada akhir tahun 2. <strong>Kunci:</strong> $Rp17.355.371,90$.</li></ul>
+<ul><li><strong>Contoh (Melanjutkan PT Nusantara):</strong> Tahun 1: beban bunga $Rp46.830.134{,}55$, kas kupon $Rp40.000.000$, amortisasi diskon $Rp6.830.134{,}55$, $B_1=Rp475.131.480{,}09$. Tahun 2: beban bunga $Rp47.513.148{,}01$, $B_2=Rp482.644.628{,}10$.</li><li><strong>Latihan:</strong> Hitung sisa disagio belum diamortisasi pada akhir tahun 2. <strong>Kunci:</strong> $Rp17.355.371{,}90$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Rekonstruksi angka laporan keuangan.</p>
 <h4>Keterkaitan</h4>
@@ -1548,7 +1548,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\mathrm{ICR} = \mathrm{EBIT} / I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Bila EBIT PT Nusantara tahun 1 sebesar $Rp120.000.000$, maka ICR efektif $= 2,56\times$, sedangkan jika salah memakai kupon kas tampak $3,00\times$.</li><li><strong>Latihan:</strong> Bagaimana tren ICR pada tahun 2–4 jika EBIT tetap konstan? <strong>Kunci:</strong> Menurun perlahan karena $I_t$ terus naik seiring naiknya $B_{t-1}$.</li></ul>
+<ul><li><strong>Contoh:</strong> Bila EBIT PT Nusantara tahun 1 sebesar $Rp120.000.000$, maka ICR efektif $= 2{,}56\times$, sedangkan jika salah memakai kupon kas tampak $3{,}00\times$.</li><li><strong>Latihan:</strong> Bagaimana tren ICR pada tahun 2–4 jika EBIT tetap konstan? <strong>Kunci:</strong> Menurun perlahan karena $I_t$ terus naik seiring naiknya $B_{t-1}$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Analisis rasio kredit dasar.</p>
 <h4>Keterkaitan</h4>
@@ -1568,7 +1568,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aset bersih akhir periode $t$: $B_t = B_{t-1} - P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp500.000.000, g=10\%, r=8\%, n=4$):</strong> $B_0=Rp533.121.268,40$. Akhir tahun 1: pendapatan bunga $Rp42.649.701,47$, $P_1=Rp7.350.298,53$, nilai tercatat aset $B_1=Rp525.770.969,87$.</li><li><strong>Latihan:</strong> Berapa selisih kas kupon diterima terhadap pendapatan bunga tahun 1? <strong>Kunci:</strong> $Rp7.350.298,53$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp500.000.000, g=10\%, r=8\%, n=4$):</strong> $B_0=Rp533.121.268{,}40$. Akhir tahun 1: pendapatan bunga $Rp42.649.701{,}47$, $P_1=Rp7.350.298{,}53$, nilai tercatat aset $B_1=Rp525.770.969{,}87$.</li><li><strong>Latihan:</strong> Berapa selisih kas kupon diterima terhadap pendapatan bunga tahun 1? <strong>Kunci:</strong> $Rp7.350.298{,}53$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Sudut pandang aset investor PSAK 71 (IAI).</p>
 <h4>Keterkaitan</h4>
@@ -1588,7 +1588,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t - B_{t-1} = I_t - C$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (PT Nusantara, Tahun 3):</strong> $B_2=Rp482.644.628,10$, $I_3=Rp48.264.462,81$, $C=Rp40.000.000$. Cek: $B_3 - B_2 = I_3 - C = Rp8.264.462,81$.</li><li><strong>Latihan:</strong> Tanda apa yang diharapkan dari $B_t - B_{t-1}$ pada obligasi premium? <strong>Kunci:</strong> Negatif (sebesar $-P_t$).</li></ul>
+<ul><li><strong>Contoh (PT Nusantara, Tahun 3):</strong> $B_2=Rp482.644.628{,}10$, $I_3=Rp48.264.462{,}81$, $C=Rp40.000.000$. Cek: $B_3 - B_2 = I_3 - C = Rp8.264.462{,}81$.</li><li><strong>Latihan:</strong> Tanda apa yang diharapkan dari $B_t - B_{t-1}$ pada obligasi premium? <strong>Kunci:</strong> Negatif (sebesar $-P_t$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Rekonsiliasi saldo laporan posisi keuangan.</p>
 <h4>Keterkaitan</h4>
@@ -1613,11 +1613,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Taksiran linier: $\hat{B}_t = B_0 + (t/n)(F - B_0)$; eksak: $B_t = C\cdot a_{\overline{n-t}|i} + F(1+i)^{-(n-t)}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Faktor Eksak, $F=Rp380.000.000, g=12\%, r=10\%, n=3$):</strong> $a_{\overline{3}|0{,}10}=2,486851991, (1{,}10)^{-3}=0,751314801$. $B_0=Rp113.400.450,79+Rp285.499.624,34=Rp398.900.075,13$. Taksiran linier $B_1\approx Rp392.600.050,09$; nilai eksak $B_1=Rp393.190.082,64$.</li><li><strong>Latihan:</strong> Hitung galat taksiran linier terhadap eksak pada $t=1$. <strong>Kunci:</strong> $-Rp590.032,56$.</li></ul>
+<ul><li><strong>Contoh (Faktor Eksak, $F=Rp380.000.000, g=12\%, r=10\%, n=3$):</strong> $a_{\overline{3}|0{,}10}=2{,}486851991, (1{,}10)^{-3}=0{,}751314801$. $B_0=Rp113.400.450{,}79+Rp285.499.624{,}34=Rp398.900.075{,}13$. Taksiran linier $B_1\approx Rp392.600.050{,}09$; nilai eksak $B_1=Rp393.190.082{,}64$.</li><li><strong>Latihan:</strong> Hitung galat taksiran linier terhadap eksak pada $t=1$. <strong>Kunci:</strong> $-Rp590.032{,}56$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Taksiran cepat nilai tercatat obligasi.</p>
 <h4>Keterkaitan</h4>
-<p>Sumber: Kellison (2009), Bab 7.2.</p>
+<p>Melanjutkan penerapan nilai tercatat dari Bab 14 dan menjadi dasar pemeriksaan kewajaran tanda di Subbab B; Sumber: Kellison (2009), Bab 7.2.</p>
 <h4>Kesalahan umum</h4>
 <p>Menggunakan faktor anuitas yang salah digit sehingga hasil perkalian meleset jutaan rupiah.</p>
 </details>
@@ -1633,7 +1633,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan tanda diskon: $B_1 = B_0 + D_1 &gt; B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Terkoreksi Tanda, $F=Rp370.000.000, g=8\%, r=10\%, n=3$):</strong> $B_0=Rp351.597.295,27$. Tahun 1: $I_1=Rp35.159.729,53, D_1=Rp5.559.729,53$. Karena obligasi diskon, saldo <strong>bertambah</strong>: $B_1 = Rp351.597.295,27 + Rp5.559.729,53 = Rp357.157.024,79$.</li><li><strong>Latihan:</strong> Pastikan $B_1 &lt; F$ dan $B_1 &gt; B_0$. <strong>Kunci:</strong> $Rp351.597.295,27 &lt; Rp357.157.024,79 &lt; Rp370.000.000$ (wajar).</li></ul>
+<ul><li><strong>Contoh ($F=Rp370.000.000, g=8\%, r=10\%, n=3$):</strong> $B_0=Rp351.597.295{,}27$. Tahun 1: $I_1=Rp35.159.729{,}53, D_1=Rp5.559.729{,}53$. Karena obligasi diskon, saldo <strong>bertambah</strong>: $B_1 = Rp351.597.295{,}27 + Rp5.559.729{,}53 = Rp357.157.024{,}79$.</li><li><strong>Latihan:</strong> Pastikan $B_1 &lt; F$ dan $B_1 &gt; B_0$. <strong>Kunci:</strong> $Rp351.597.295{,}27 &lt; Rp357.157.024{,}79 &lt; Rp370.000.000$ (wajar).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan kewajaran arah dan tanda.</p>
 <h4>Keterkaitan</h4>
@@ -1653,7 +1653,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Diskon: $\hat{B}_t^{\mathrm{lin}} &gt; B_t^{\mathrm{eff}}$; Premium: $\hat{B}_t^{\mathrm{lin}} &lt; B_t^{\mathrm{eff}}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=6\%, r=8\%, n=5$):</strong> $B_0=Rp184.029.159,85$. Pada $t=2$: taksiran linier $Rp190.417.495,91$, eksak $Rp189.691.612,05$ (linier lebih tinggi $Rp725.883,86$).</li><li><strong>Latihan:</strong> Di titik mana taksiran linier tepat sama dengan eksak? <strong>Kunci:</strong> Di $t=0$ dan $t=n$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=6\%, r=8\%, n=5$):</strong> $B_0=Rp184.029.159{,}85$. Pada $t=2$: taksiran linier $Rp190.417.495{,}91$, eksak $Rp189.691.612{,}05$ (linier lebih tinggi $Rp725.883{,}86$).</li><li><strong>Latihan:</strong> Di titik mana taksiran linier tepat sama dengan eksak? <strong>Kunci:</strong> Di $t=0$ dan $t=n$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Arah bias taksiran linier.</p>
 <h4>Keterkaitan</h4>
@@ -1673,7 +1673,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Aproksimasi cepat: $B_t \approx F + (C - iF)\cdot (n-t)/(1+0{,}5(n-t)i)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp150.000.000, g=10\%, r=8\%, n=5$):</strong> $C-iF=Rp3.000.000$. Di $t=2$ ($k=3$), aproksimasi $Rp158.035.714,29$ vs eksak $Rp157.731.290,96$.</li><li><strong>Latihan:</strong> Hitung selisih antara aproksimasi dan nilai eksak. <strong>Kunci:</strong> Hanya $Rp304.423,32$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp150.000.000, g=10\%, r=8\%, n=5$):</strong> $C-iF=Rp3.000.000$. Di $t=2$ ($k=3$), aproksimasi $Rp158.035.714{,}29$ vs eksak $Rp157.731.290{,}96$.</li><li><strong>Latihan:</strong> Hitung selisih antara aproksimasi dan nilai eksak. <strong>Kunci:</strong> Hanya $Rp304.423{,}32$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Taksiran cepat berbasis rumus Makeham.</p>
 <h4>Keterkaitan</h4>
@@ -1693,7 +1693,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan $\hat{B}_2^{\mathrm{lin}}$ dan $B_2 = C\cdot a_{\overline{2}|i} + F(1+i)^{-2}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp250.000.000, g=7\%, r=9\%, n=4$):</strong> $B_0=Rp233.801.400,61$. Taksiran linier $B_2 = Rp241.900.700,31$; nilai eksak $B_2 = Rp241.204.444,07$.</li><li><strong>Latihan:</strong> Verifikasi apakah taksiran linier melebih-lebihkan saldo diskon. <strong>Kunci:</strong> Ya, lebih tinggi $Rp696.256,24$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp250.000.000, g=7\%, r=9\%, n=4$):</strong> $B_0=Rp233.801.400{,}61$. Taksiran linier $B_2 = Rp241.900.700{,}31$; nilai eksak $B_2 = Rp241.204.444{,}07$.</li><li><strong>Latihan:</strong> Verifikasi apakah taksiran linier melebih-lebihkan saldo diskon. <strong>Kunci:</strong> Ya, lebih tinggi $Rp696.256{,}24$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan gabungan taksiran dan verifikasi.</p>
 <h4>Keterkaitan</h4>
@@ -1718,7 +1718,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\mathrm{CY} = C / B_0$, sedangkan $r = I_1 / B_0 = (C - P_1) / B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp100.000.000, g=10\%, r=8\%, n=3$):</strong> $B_0=Rp105.154.193,97$. $\mathrm{CY}=9,510\%$; dikurangi $P_1/B_0=1,510\%$ menghasilkan tepat $8,000\%$ (= YTM 8%).</li><li><strong>Latihan:</strong> Hitung tingkat kupon vs CY vs YTM. <strong>Kunci:</strong> $g=10\% &gt; \mathrm{CY}=9,51\% &gt; r=8\%$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp100.000.000, g=10\%, r=8\%, n=3$):</strong> $B_0=Rp105.154.193{,}97$. $\mathrm{CY}=9{,}510\%$; dikurangi $P_1/B_0=1{,}510\%$ menghasilkan tepat $8{,}000\%$ (= YTM 8%).</li><li><strong>Latihan:</strong> Hitung tingkat kupon vs CY vs YTM. <strong>Kunci:</strong> $g=10\% &gt; \mathrm{CY}=9{,}51\% &gt; r=8\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kaitan amortisasi premium dengan <em>current yield</em> dan YTM; teori YTM lengkap berada di Buku 16.</p>
 <h4>Keterkaitan</h4>
@@ -1738,7 +1738,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$r = (C + D_1) / B_0 = \mathrm{CY} + D_1 / B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp100.000.000, g=6\%, r=8\%, n=3$):</strong> $B_0=Rp94.845.806,03$. $\mathrm{CY}=6,326\%$; ditambah $D_1/B_0=1,674\%$ menghasilkan tepat $8,000\%$.</li><li><strong>Latihan:</strong> Urutkan $g$, CY, dan $r$ untuk obligasi diskon. <strong>Kunci:</strong> $g &lt; \mathrm{CY} &lt; r$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp100.000.000, g=6\%, r=8\%, n=3$):</strong> $B_0=Rp94.845.806{,}03$. $\mathrm{CY}=6{,}326\%$; ditambah $D_1/B_0=1{,}674\%$ menghasilkan tepat $8{,}000\%$.</li><li><strong>Latihan:</strong> Urutkan $g$, CY, dan $r$ untuk obligasi diskon. <strong>Kunci:</strong> $g &lt; \mathrm{CY} &lt; r$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Dekomposisi imbal hasil obligasi diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1758,7 +1758,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\text{Laba/(Rugi) Penjualan} = P_{\mathrm{jual}} - B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=9\%, r_{\mathrm{awal}}=7\%, n=4$):</strong> Akhir tahun 2, $B_2=Rp207.232.072,67$. Bila dijual saat YTM pasar naik ke 8%, harga jual $= Rp203.566.529,49$. Rugi penjualan $= -Rp3.665.543,18$.</li><li><strong>Latihan:</strong> Berapa rugi yang akan muncul jika salah membandingkan dengan $B_0=Rp213.548.845,03$? <strong>Kunci:</strong> Kesalahan sebesar amortisasi terakumulasi $B_0-B_2=Rp6.316.772,36$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=9\%, r_{\mathrm{awal}}=7\%, n=4$):</strong> Akhir tahun 2, $B_2=Rp207.232.072{,}67$. Bila dijual saat YTM pasar naik ke 8%, harga jual $= Rp203.566.529{,}49$. Rugi penjualan $= -Rp3.665.543{,}18$.</li><li><strong>Latihan:</strong> Berapa rugi yang akan muncul jika salah membandingkan dengan $B_0=Rp213.548.845{,}03$? <strong>Kunci:</strong> Kesalahan sebesar amortisasi terakumulasi $B_0-B_2=Rp6.316.772{,}36$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pelepasan obligasi sebelum jatuh tempo.</p>
 <h4>Keterkaitan</h4>
@@ -1778,7 +1778,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jurnal investor: Debit Kas $P_{\mathrm{jual}}$; Kredit Investasi Obligasi $B_t$; Kredit Keuntungan Penjualan $P_{\mathrm{jual}}-B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh ($F=Rp200.000.000, g=7\%, r_{\mathrm{awal}}=9\%, n=4$):</strong> Akhir tahun 2, $B_2=Rp192.963.555,26$. Saat YTM pasar turun ke 8%, harga jual $= Rp196.433.470,51$. Keuntungan penjualan $= Rp3.469.915,25$.</li><li><strong>Latihan:</strong> Tulis jumlah sisi kredit jurnal. <strong>Kunci:</strong> $Rp192.963.555,26 + Rp3.469.915,25 = Rp196.433.470,51$.</li></ul>
+<ul><li><strong>Contoh ($F=Rp200.000.000, g=7\%, r_{\mathrm{awal}}=9\%, n=4$):</strong> Akhir tahun 2, $B_2=Rp192.963.555{,}26$. Saat YTM pasar turun ke 8%, harga jual $= Rp196.433.470{,}51$. Keuntungan penjualan $= Rp3.469.915{,}25$.</li><li><strong>Latihan:</strong> Tulis jumlah sisi kredit jurnal. <strong>Kunci:</strong> $Rp192.963.555{,}26 + Rp3.469.915{,}25 = Rp196.433.470{,}51$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Jurnal pelepasan obligasi diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1798,7 +1798,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Laba/rugi pelunasan saat jatuh tempo $= F - B_n = 0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Pada obligasi Bab 16.A ($B_3=Rp100.000.000,00$), pelunasan $Rp100.000.000$ menutup investasi tanpa laba atau rugi.</li><li><strong>Latihan:</strong> Bagaimana jika obligasi ditarik dini (<em>callable</em>) pada harga 102% dari par sebelum jatuh tempo? <strong>Kunci:</strong> Timbul laba/rugi pelunasan sebesar $1{,}02F - B_t$.</li></ul>
+<ul><li><strong>Contoh:</strong> Pada obligasi Bab 16.A ($B_3=Rp100.000.000{,}00$), pelunasan $Rp100.000.000$ menutup investasi tanpa laba atau rugi.</li><li><strong>Latihan:</strong> Bagaimana jika obligasi ditarik dini (<em>callable</em>) pada harga 102% dari par sebelum jatuh tempo? <strong>Kunci:</strong> Timbul laba/rugi pelunasan sebesar $1{,}02F - B_t$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pelunasan normal saat jatuh tempo.</p>
 <h4>Keterkaitan</h4>
@@ -1818,7 +1818,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji hubungan: $r_{\mathrm{pasar}} &gt; r_{\mathrm{awal}} \implies P_{\mathrm{jual}} &lt; B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Pada Bab 16.C, $r_{\mathrm{pasar}}=8\% &gt; r_{\mathrm{awal}}=7\%$, terbukti harga jual $Rp203.566.529,49 &lt; B_2=Rp207.232.072,67$.</li><li><strong>Latihan:</strong> Pada Bab 16.D, $r_{\mathrm{pasar}}=8\% &lt; r_{\mathrm{awal}}=9\%$. Bandingkan $P_{\mathrm{jual}}$ terhadap $B_2$. <strong>Kunci:</strong> Lebih tinggi ($Rp196.433.470,51 &gt; Rp192.963.555,26$).</li></ul>
+<ul><li><strong>Contoh:</strong> Pada Bab 16.C, $r_{\mathrm{pasar}}=8\% &gt; r_{\mathrm{awal}}=7\%$, terbukti harga jual $Rp203.566.529{,}49 &lt; B_2=Rp207.232.072{,}67$.</li><li><strong>Latihan:</strong> Pada Bab 16.D, $r_{\mathrm{pasar}}=8\% &lt; r_{\mathrm{awal}}=9\%$. Bandingkan $P_{\mathrm{jual}}$ terhadap $B_2$. <strong>Kunci:</strong> Lebih tinggi ($Rp196.433.470{,}51 &gt; Rp192.963.555{,}26$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Hubungan arah imbal hasil pasar terhadap laba/rugi jual.</p>
 <h4>Keterkaitan</h4>
@@ -1843,7 +1843,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t^{\mathrm{port}} = B_t^A + B_t^B$ dan $I_t^{\mathrm{port}} = I_t^A + I_t^B$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Seri A ($F=Rp300.000.000, g=10\%, r=8\%, n=3$) memiliki $B_0^A=Rp315.462.581,92$. Seri B ($F=Rp300.000.000, g=6\%, r=8\%, n=3$) memiliki $B_0^B=Rp284.537.418,08$.</li><li><strong>Latihan:</strong> Berapa total nilai tercatat awal portofolio? <strong>Kunci:</strong> $B_0^{\mathrm{port}} = Rp600.000.000,00$ (tepat sama dengan total nilai par Rp600 juta karena saling meniadakan).</li></ul>
+<ul><li><strong>Contoh:</strong> Seri A ($F=Rp300.000.000, g=10\%, r=8\%, n=3$) memiliki $B_0^A=Rp315.462.581{,}92$. Seri B ($F=Rp300.000.000, g=6\%, r=8\%, n=3$) memiliki $B_0^B=Rp284.537.418{,}08$.</li><li><strong>Latihan:</strong> Berapa total nilai tercatat awal portofolio? <strong>Kunci:</strong> $B_0^{\mathrm{port}} = Rp600.000.000{,}00$ (tepat sama dengan total nilai par Rp600 juta karena saling meniadakan).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Penggabungan portofolio dua obligasi.</p>
 <h4>Keterkaitan</h4>
@@ -1863,7 +1863,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta B_t^{\mathrm{port}} = D_t^B - P_t^A$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> Tahun 1: $P_1^A=Rp4.762.993,45$, $D_1^B=Rp4.762.993,45$, sehingga $\Delta B_1^{\mathrm{port}} = Rp0,00$.</li><li><strong>Latihan:</strong> Hitung total bunga efektif portofolio tahun 1. <strong>Kunci:</strong> $I_1^A+I_1^B = Rp48.000.000,00$ (= 8% × Rp600 juta).</li></ul>
+<ul><li><strong>Contoh (Melanjutkan Subbab A):</strong> Tahun 1: $P_1^A=Rp4.762.993{,}45$, $D_1^B=Rp4.762.993{,}45$, sehingga $\Delta B_1^{\mathrm{port}} = Rp0{,}00$.</li><li><strong>Latihan:</strong> Hitung total bunga efektif portofolio tahun 1. <strong>Kunci:</strong> $I_1^A+I_1^B = Rp48.000.000{,}00$ (= 8% × Rp600 juta).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Perhitungan bersih gabungan premium dan diskon.</p>
 <h4>Keterkaitan</h4>
@@ -1883,7 +1883,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_0^{\mathrm{port}} + \sum (D_t^B - P_t^A) = F^A + F^B$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Total $P^A = Rp15.462.581,92$ dan total $D^B = Rp15.462.581,92$. Selisih bersih $= Rp0,00$. Saldo akhir $B_3^{\mathrm{port}} = Rp600.000.000,00$.</li><li><strong>Latihan:</strong> Mengapa selisih bersih persis nol? <strong>Kunci:</strong> Karena kupon kedua seri simetris terhadap 8% ($10\%$ dan $6\%$) dengan par dan tenor sama.</li></ul>
+<ul><li><strong>Contoh:</strong> Total $P^A = Rp15.462.581{,}92$ dan total $D^B = Rp15.462.581{,}92$. Selisih bersih $= Rp0{,}00$. Saldo akhir $B_3^{\mathrm{port}} = Rp600.000.000{,}00$.</li><li><strong>Latihan:</strong> Mengapa selisih bersih persis nol? <strong>Kunci:</strong> Karena kupon kedua seri simetris terhadap 8% ($10\%$ dan $6\%$) dengan par dan tenor sama.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit keseimbangan portofolio.</p>
 <h4>Keterkaitan</h4>
@@ -1903,7 +1903,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk bobot $w_A, w_B$: $B_0^{\mathrm{port}} = w_A B_0^A + w_B B_0^B$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Contoh:</strong> Jika nominal Seri A digandakan menjadi Rp600 juta (premium $Rp30.925.163,85$) sementara Seri B tetap Rp300 juta (diskon $Rp15.462.581,92$), maka portofolio bersih bernilai premium $Rp15.462.581,92$.</li><li><strong>Latihan:</strong> Ke mana arah $B_t^{\mathrm{port}}$ seiring waktu? <strong>Kunci:</strong> Turun perlahan menuju total par Rp900 juta.</li></ul>
+<ul><li><strong>Contoh:</strong> Jika nominal Seri A digandakan menjadi Rp600 juta (premium $Rp30.925.163{,}85$) sementara Seri B tetap Rp300 juta (diskon $Rp15.462.581{,}92$), maka portofolio bersih bernilai premium $Rp15.462.581{,}92$.</li><li><strong>Latihan:</strong> Ke mana arah $B_t^{\mathrm{port}}$ seiring waktu? <strong>Kunci:</strong> Turun perlahan menuju total par Rp900 juta.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Portofolio asimetris.</p>
 <h4>Keterkaitan</h4>
@@ -1948,7 +1948,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Parameter semesteran: $n=6, C=Rp42.500.000, i=0{,}05$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Data Awal:</strong> $a_{\overline{6}|0{,}05}=5,07569207, (1{,}05)^{-6}=0,74621540$. Harga terbit $B_0=Rp961.932.309,50$; diskon awal $Rp38.067.690,50$.</li><li><strong>Latihan:</strong> Tentukan total kas kupon yang dibayar perusahaan selama 3 tahun. <strong>Kunci:</strong> $6 \times Rp42.500.000 = Rp255.000.000$.</li></ul>
+<ul><li><strong>Data Awal:</strong> $a_{\overline{6}|0{,}05}=5{,}07569207, (1{,}05)^{-6}=0{,}74621540$. Harga terbit $B_0=Rp961.932.309{,}50$; diskon awal $Rp38.067.690{,}50$.</li><li><strong>Latihan:</strong> Tentukan total kas kupon yang dibayar perusahaan selama 3 tahun. <strong>Kunci:</strong> $6 \times Rp42.500.000 = Rp255.000.000$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kajian kasus penerbitan obligasi korporasi terpadu.</p>
 <h4>Keterkaitan</h4>
@@ -1968,7 +1968,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jadwal 6 semester: $B_t = B_{t-1} + (0{,}05 B_{t-1} - C)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Jadwal Eksak (Sem 1–6):</strong> Sem 1: I=Rp48.096.615,47, D=Rp5.596.615,47, B=Rp967.528.924,97; Sem 2: I=Rp48.376.446,25, D=Rp5.876.446,25, B=Rp973.405.371,22; Sem 3: I=Rp48.670.268,56, D=Rp6.170.268,56, B=Rp979.575.639,78; Sem 4: I=Rp48.978.781,99, D=Rp6.478.781,99, B=Rp986.054.421,77; Sem 5: I=Rp49.302.721,09, D=Rp6.802.721,09, B=Rp992.857.142,86; Sem 6: I=Rp49.642.857,14, D=Rp7.142.857,14, B=Rp1.000.000.000,00.</li><li><strong>Latihan:</strong> Cek total akumulasi diskon $\sum D_t$. <strong>Kunci:</strong> $Rp38.067.690,50 = Rp38.067.690,50$.</li></ul>
+<ul><li><strong>Jadwal Eksak (Sem 1–6):</strong> Sem 1: I=Rp48.096.615,47, D=Rp5.596.615,47, B=Rp967.528.924,97; Sem 2: I=Rp48.376.446,25, D=Rp5.876.446,25, B=Rp973.405.371,22; Sem 3: I=Rp48.670.268,56, D=Rp6.170.268,56, B=Rp979.575.639,78; Sem 4: I=Rp48.978.781,99, D=Rp6.478.781,99, B=Rp986.054.421,77; Sem 5: I=Rp49.302.721,09, D=Rp6.802.721,09, B=Rp992.857.142,86; Sem 6: I=Rp49.642.857,14, D=Rp7.142.857,14, B=Rp1.000.000.000,00.</li><li><strong>Latihan:</strong> Cek total akumulasi diskon $\sum D_t$. <strong>Kunci:</strong> $Rp38.067.690{,}50 = Rp38.067.690{,}50$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Jadwal bunga efektif 6 semester.</p>
 <h4>Keterkaitan</h4>
@@ -1988,7 +1988,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_{\mathrm{Thn}\,k} = I_{2k-1} + I_{2k}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Ringkasan Tahunan:</strong> Thn 1: $I=Rp96.473.061,72$ (vs GL $Rp97.689.230,17$); Thn 2: $I=Rp97.649.050,55$ (vs GL $Rp97.689.230,17$); Thn 3: $I=Rp98.945.578,23$ (vs GL $Rp97.689.230,17$).</li><li><strong>Latihan:</strong> Berapa total beban bunga 3 tahun kedua metode? <strong>Kunci:</strong> Keduanya tepat $Rp293.067.690,50$.</li></ul>
+<ul><li><strong>Ringkasan Tahunan:</strong> Thn 1: $I=Rp96.473.061{,}72$ (vs GL $Rp97.689.230{,}17$); Thn 2: $I=Rp97.649.050{,}55$ (vs GL $Rp97.689.230{,}17$); Thn 3: $I=Rp98.945.578{,}23$ (vs GL $Rp97.689.230{,}17$).</li><li><strong>Latihan:</strong> Berapa total beban bunga 3 tahun kedua metode? <strong>Kunci:</strong> Keduanya tepat $Rp293.067.690{,}50$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Agregasi tahunan dan perbandingan metode.</p>
 <h4>Keterkaitan</h4>
@@ -2008,7 +2008,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Sisa diskon akhir Thn 1 $= F - B_2$. Pajak tangguhan $= 0{,}22 \times (D_1 + D_2)$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Petikan Akhir Tahun 1:</strong> Nilai tercatat utang obligasi $B_2=Rp973.405.371,22$ (nominal $Rp1.000.000.000$ dikurangi sisa disagio $Rp26.594.628,78$). Beban bunga $Rp96.473.061,72$. Simulasi perbedaan temporer $Rp11.473.061,72$ (efek pajak tangguhan 22%: $Rp2.524.073,58$).</li><li><strong>Latihan:</strong> Sebutkan arus kas keluar bunga tahun 1. <strong>Kunci:</strong> $Rp85.000.000$.</li></ul>
+<ul><li><strong>Petikan Akhir Tahun 1:</strong> Nilai tercatat utang obligasi $B_2=Rp973.405.371{,}22$ (nominal $Rp1.000.000.000$ dikurangi sisa disagio $Rp26.594.628{,}78$). Beban bunga $Rp96.473.061{,}72$. Simulasi perbedaan temporer $Rp11.473.061{,}72$ (efek pajak tangguhan 22%: $Rp2.524.073{,}58$).</li><li><strong>Latihan:</strong> Sebutkan arus kas keluar bunga tahun 1. <strong>Kunci:</strong> $Rp85.000.000$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Penyajian laporan keuangan akhir tahun pertama.</p>
 <h4>Keterkaitan</h4>
@@ -2028,7 +2028,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Total saldo akhir akun Diskon Utang Obligasi setelah semester 6 $= 0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li><strong>Jurnal Kunci:</strong> (1) Penerbitan: Debit Kas $Rp961.932.309,50$, Debit Diskon Utang $Rp38.067.690,50$; Kredit Utang Obligasi $Rp1.000.000.000$. (2) Sem 1: Debit Beban Bunga $Rp48.096.615,47$; Kredit Kas $Rp42.500.000$, Kredit Diskon Utang $Rp5.596.615,47$. (3) Pelunasan Sem 6: Debit Utang Obligasi $Rp1.000.000.000$; Kredit Kas $Rp1.000.000.000$.</li><li><strong>Latihan:</strong> Berapa saldo akhir Utang Obligasi setelah jurnal pelunasan? <strong>Kunci:</strong> Rp0,00.</li></ul>
+<ul><li><strong>Jurnal Kunci:</strong> (1) Penerbitan: Debit Kas $Rp961.932.309{,}50$, Debit Diskon Utang $Rp38.067.690{,}50$; Kredit Utang Obligasi $Rp1.000.000.000$. (2) Sem 1: Debit Beban Bunga $Rp48.096.615{,}47$; Kredit Kas $Rp42.500.000$, Kredit Diskon Utang $Rp5.596.615{,}47$. (3) Pelunasan Sem 6: Debit Utang Obligasi $Rp1.000.000.000$; Kredit Kas $Rp1.000.000.000$.</li><li><strong>Latihan:</strong> Berapa saldo akhir Utang Obligasi setelah jurnal pelunasan? <strong>Kunci:</strong> Rp0,00.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Siklus jurnal penuh buku 15; berlanjut ke ukuran imbal hasil lengkap di Buku 16.</p>
 <h4>Keterkaitan</h4>
