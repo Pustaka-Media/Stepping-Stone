@@ -2,4418 +2,1285 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku 02 siklus empat fase — deskripsi masalah, rumusan matematika, penyelesaian, interpretasi; klasifikasi model menjadi milik Buku 01, pemodelan berbasis kalkulus satu hingga multivariabel menjadi milik cabang Calculus Buku 40, perumusan serta pemodelan masalah diskret menjadi milik cabang Matematika Diskrit Buku 35.</p>
+<p><strong>Batas Cakupan:</strong> Buku 02 siklus empat fase — deskripsi masalah, rumusan matematika, penyelesaian, interpretasi, validasi, dan revisi iteratif; klasifikasi model menjadi milik Buku 01, proporsionalitas dan kesamaan bentuk menjadi milik Buku 03, pemodelan berbasis kalkulus satu hingga multivariabel menjadi milik cabang Calculus Buku 40, perumusan serta pemodelan masalah diskret menjadi milik cabang Matematika Diskrit Buku 35.</p>
 
 <details>
 <summary><h2>Bab 1: Langkah pertama merumuskan masalah</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui pertanyaan yang ingin dijawab; Menetapkan batas sistem; Contoh kasus parkir; Menuliskan tujuan terukur. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan langkah pertama merumuskan masalah sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara mengubah situasi nyata menjadi deskripsi masalah yang jelas, terukur, dan siap memasuki siklus pemodelan. Cakupannya meliputi identifikasi masalah, batasan, indikator keberhasilan, dan lembar deskripsi masalah; pembahasan klasifikasi jenis model serta teknik matematika lanjutan berada di luar bab ini.</p>
   <details>
-  <summary><h3>A. Pertanyaan yang ingin dijawab</h3></summary>
-
+  <summary><h3>A. Mengidentifikasi masalah nyata dan pertanyaan keputusan inti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menuntun pembaca membedakan konteks suatu persoalan dari keputusan yang perlu diambil. Fokusnya ialah merumuskan pertanyaan inti yang dapat dijawab dengan bantuan model, bukan langsung memilih bentuk model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan yang ingin dijawab secara tepat dalam rangkaian langkah pertama merumuskan masalah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pertanyaan yang ingin dijawab tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan yang ingin dijawab dalam langkah pertama merumuskan masalah</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pertanyaan yang ingin dijawab sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (pertanyaan yang ingin dijawab) diurai lebih dulu, sebab kekeliruan pada langkah pertama merumuskan masalah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pertanyaan yang ingin dijawab diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pertanyaan yang ingin dijawab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pertanyaan yang ingin dijawab dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada pertanyaan yang ingin dijawab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pertanyaan yang ingin dijawab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pertanyaan yang ingin dijawab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah pertama merumuskan masalah. Ruang subbab berikutnya ("Menetapkan batas sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pertanyaan yang ingin dijawab meletakkan bekal bagi seluruh rangkaian langkah pertama merumuskan masalah. Ke depan, hasilnya diteruskan ke "Menetapkan batas sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pertanyaan yang ingin dijawab sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan siapa yang menghadapi masalah, keputusan apa yang perlu dibuat, dan informasi apa yang dibutuhkan agar keputusan tersebut dapat dipertanggungjawabkan.</p>
+  <h4>Poin bahasan</h4><p>Uraikan konteks, pihak terkait, keputusan yang tertunda, akibat jika keputusan tidak dibuat, serta waktu keputusan dibutuhkan. Bedakan permintaan awal—misalnya “perbaiki antrean”—dari pertanyaan yang dapat ditindaklanjuti, seperti “berapa petugas yang perlu dijadwalkan pada jam sibuk?”</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Masalah nyata</em> adalah situasi yang dianggap perlu diperbaiki atau dipahami oleh pihak terkait. <em>Pertanyaan keputusan inti</em> menyatakan pilihan yang harus dibuat beserta tujuan dan konteksnya. Notasi sederhana: <em>D</em> untuk keputusan, <em>T</em> untuk tenggat keputusan, dan <em>K</em> untuk kriteria yang dipertimbangkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun kalimat dengan pola: “Siapa perlu memutuskan apa, untuk mencapai tujuan apa, dalam konteks dan tenggat kapan?” Periksa apakah jawabannya dapat memengaruhi tindakan nyata dan apakah tersedia data atau cara memperoleh informasi yang diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah klinik menerima rata-rata 48 pasien antara pukul 08.00 dan 10.00, sedangkan waktu tunggu rata-rata tercatat 42 menit. Pertanyaan keputusan intinya dapat dirumuskan: “Berapa petugas pendaftaran yang perlu dijadwalkan pada pukul 08.00–10.00 agar waktu tunggu rata-rata turun menjadi paling lama 25 menit?” Latihan: sebuah kantin melayani 180 transaksi selama istirahat 30 menit dengan antrean rata-rata 12 orang; tuliskan satu pertanyaan keputusan inti yang menyebutkan tindakan, tujuan terukur, dan periode waktunya.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menentukan jenis model yang harus dipakai atau membuktikan bahwa suatu pilihan merupakan keputusan terbaik. Fokusnya berhenti pada kejelasan konteks dan pertanyaan yang akan dibawa ke tahap perumusan matematika.</p>
+  <h4>Keterkaitan</h4><p>Pertanyaan keputusan inti menjadi masukan bagi identifikasi gejala dan akar persoalan pada Subbab B. Kejelasannya juga membantu menjaga agar model, penyelesaian, dan interpretasi berikutnya tetap relevan dengan kebutuhan pihak terkait (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menjadikan solusi yang sudah diasumsikan—misalnya “beli mesin baru”—sebagai rumusan masalah. Hindari pula tujuan kabur seperti “meningkatkan pelayanan” tanpa menyebut hasil yang diinginkan atau siapa yang memerlukannya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menetapkan batas sistem</h3></summary>
-
+  <summary><h3>B. Membedakan gejala masalah dari akar persoalan sistemik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan hal yang terlihat dari mekanisme yang mungkin menyebabkannya. Penelusuran akar persoalan diperlakukan sebagai penyelidikan berbasis bukti, bukan sebagai klaim sebab-akibat yang langsung dianggap benar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menetapkan batas sistem secara tepat dalam rangkaian langkah pertama merumuskan masalah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menetapkan batas sistem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menetapkan batas sistem dalam langkah pertama merumuskan masalah</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menetapkan batas sistem sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — menetapkan batas sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah pertama merumuskan masalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menetapkan batas sistem diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menetapkan batas sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menetapkan batas sistem dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada menetapkan batas sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menetapkan batas sistem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menetapkan batas sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah pertama merumuskan masalah. Ruang subbab sebelumnya ("Pertanyaan yang ingin dijawab") dan subbab berikutnya ("Contoh kasus parkir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan yang ingin dijawab" sebagai bekal masuk; tanpa bekal itu, menetapkan batas sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus parkir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menetapkan batas sistem sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mencatat gejala, mengajukan beberapa dugaan penyebab, dan menentukan bukti yang diperlukan sebelum menyimpulkan penyebab sistemik.</p>
+  <h4>Poin bahasan</h4><p>Gejala adalah hasil yang teramati, seperti keterlambatan atau penumpukan antrean. Akar persoalan adalah kondisi atau mekanisme yang berkontribusi terhadap gejala tersebut. Pertimbangkan proses, kapasitas, jadwal, variasi permintaan, dan ketergantungan antarbagian; bedakan dugaan dari temuan yang sudah didukung data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan <em>G</em> untuk gejala, <em>P</em> untuk penyebab yang diduga, dan <em>E</em> untuk bukti yang tersedia. Pernyataan “P berkontribusi terhadap G” adalah hipotesis yang perlu diuji; keterkaitan dua hal saja belum cukup untuk membuktikan hubungan sebab-akibat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat gejala beserta waktu, tempat, dan frekuensinya; susun beberapa hipotesis penyebab; kemudian cocokkan setiap hipotesis dengan bukti yang dapat dikumpulkan. Bandingkan kondisi ketika gejala muncul dan tidak muncul, periksa kemungkinan penjelasan alternatif, lalu revisi rumusan masalah bila bukti tidak mendukung dugaan awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di sebuah gudang, 18 dari 60 pesanan terlambat dalam satu minggu. Pengamatan awal menunjukkan 12 keterlambatan terjadi pada hari ketika barang datang setelah pukul 14.00. Kedatangan barang yang terlambat merupakan dugaan penyebab yang layak diperiksa, tetapi belum membuktikan bahwa penyebab itu menjelaskan semua keterlambatan. Latihan: dari 40 keluhan pelanggan, 16 berkaitan dengan waktu respons dan 10 terjadi pada akhir pekan; tuliskan satu gejala, dua hipotesis penyebab, serta satu bukti tambahan untuk membedakannya.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan metode eksperimen atau analisis kausal secara mendalam. Penjelasan sebab tetap dinyatakan sebagai dugaan sampai didukung data dan pemeriksaan yang memadai.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan gejala dan penyebab mencegah pertanyaan keputusan hanya menargetkan tanda yang tampak, sementara mekanisme penting terabaikan. Hasil penyelidikan ini memperjelas variabel dan asumsi yang kelak perlu dipertimbangkan saat masalah dirumuskan secara matematis (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut gejala sebagai akar penyebab, atau menyimpulkan sebab hanya karena dua kejadian muncul bersamaan. Hindari mengunci rumusan pada satu hipotesis sebelum memeriksa bukti dan kemungkinan penjelasan lain.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus parkir</h3></summary>
-
+  <summary><h3>C. Menyusun rumusan masalah terukur dalam bahasa non-matematika</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun pernyataan masalah yang dapat dipahami pihak terkait tanpa simbol matematika. Rumusan harus memuat keadaan saat ini, hasil yang dituju, cakupan, dan ukuran yang dapat diamati.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus parkir secara tepat dalam rangkaian langkah pertama merumuskan masalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus parkir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus parkir dalam langkah pertama merumuskan masalah</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus parkir, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh kasus parkir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah pertama merumuskan masalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus parkir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus parkir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah pertama merumuskan masalah yang memuat contoh kasus parkir: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh kasus parkir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus parkir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus parkir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam langkah pertama merumuskan masalah. Ruang subbab sebelumnya ("Menetapkan batas sistem") dan subbab berikutnya ("Menuliskan tujuan terukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menetapkan batas sistem" sebagai bekal masuk; tanpa bekal itu, contoh kasus parkir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan tujuan terukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah keluhan umum menjadi pernyataan masalah yang spesifik dan terukur, tanpa mendahului proses dengan rumus atau teknik penyelesaian.</p>
+  <h4>Poin bahasan</h4><p>Rumusan yang baik menyebutkan siapa atau proses yang terdampak, kondisi yang diamati, lokasi atau periode, ukuran kondisi saat ini, serta perubahan yang diinginkan. Istilah seperti “cepat”, “efisien”, atau “cukup baik” perlu diterjemahkan menjadi ukuran yang dapat diperiksa.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Rumusan masalah terukur</em> adalah pernyataan non-matematika yang menjelaskan kesenjangan antara kondisi kini dan kondisi yang diharapkan dengan ukuran serta batas pengamatan yang jelas. Rumusan ini belum menetapkan persamaan, algoritme, ataupun nilai keputusan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pola: “Pada [proses atau tempat] selama [periode], [ukuran kondisi kini] berada pada [nilai atau rentang], sedangkan pihak terkait menginginkan [target] tanpa melanggar [batas penting].” Pastikan setiap nilai memiliki satuan, periode pengukuran, dan sumber data yang dapat diperiksa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rumusan awal “pengiriman sering lambat” dapat diperjelas menjadi: “Pada rute A selama April, 22 dari 100 pengiriman tiba lebih dari 24 jam setelah pesanan diterima; pengelola menginginkan sekurang-kurangnya 90 dari 100 pengiriman tiba dalam 24 jam pada bulan berikutnya.” Latihan: sebuah layanan daring memiliki 36 keluhan dari 600 transaksi pada bulan Mei dan menargetkan paling banyak 24 keluhan per 600 transaksi; tuliskan rumusan masalah non-matematika yang menyebutkan proses, periode, kondisi kini, dan target.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengubah pernyataan menjadi persamaan atau menetapkan bagaimana target harus dicapai. Penyusunan variabel, asumsi, dan hubungan matematis dilakukan pada tahap rumusan matematika dalam siklus pemodelan.</p>
+  <h4>Keterkaitan</h4><p>Rumusan terukur menjadi jembatan antara deskripsi masalah dan rumusan matematika. Bahasa yang disepakati pada tahap ini memudahkan pemeriksaan apakah hasil model benar-benar menjawab kebutuhan semula (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Hindari target tanpa satuan atau periode, seperti “kurangi keterlambatan secara signifikan”. Jangan pula memasukkan solusi tertentu ke dalam pernyataan masalah sehingga pilihan lain tertutup sebelum dibandingkan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan tujuan terukur</h3></summary>
-
+  <summary><h3>D. Mengenali batasan operasional, waktu, dan sumber daya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membantu mencatat batas nyata yang membatasi tindakan atau pengumpulan informasi. Batasan dijelaskan secara eksplisit agar kelak dapat dipertimbangkan, bukan diabaikan atau disamarkan sebagai preferensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan tujuan terukur secara tepat dalam rangkaian langkah pertama merumuskan masalah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menuliskan tujuan terukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan tujuan terukur dalam langkah pertama merumuskan masalah</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan tujuan terukur, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menuliskan tujuan terukur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah pertama merumuskan masalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan tujuan terukur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan tujuan terukur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah pertama merumuskan masalah yang memuat menuliskan tujuan terukur: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada menuliskan tujuan terukur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan tujuan terukur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan tujuan terukur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah pertama merumuskan masalah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus parkir") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus parkir" sebagai bekal masuk; tanpa bekal itu, menuliskan tujuan terukur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi kendala operasional, tenggat, anggaran, tenaga, data, dan aturan yang relevan terhadap keputusan.</p>
+  <h4>Poin bahasan</h4><p>Periksa batas kapasitas, jam kerja, ruang, ketersediaan bahan, anggaran, akses data, tenggat, serta ketentuan keselamatan atau kebijakan. Bedakan batas wajib dari preferensi, dan catat pihak yang menetapkan setiap batas berikut cara memverifikasinya.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Batasan</em> adalah kondisi yang wajib dipenuhi atau kenyataan yang membatasi pilihan. Batasan operasional berkaitan dengan proses dan kapasitas; batasan waktu berkaitan dengan periode atau tenggat; batasan sumber daya berkaitan dengan tenaga, biaya, bahan, dan data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat daftar batasan dengan empat unsur: pernyataan, kategori, sumber atau pemilik ketentuan, dan bukti pemeriksaan. Nyatakan besaran secara jelas, misalnya kapasitas maksimum 240 unit per hari atau anggaran tidak melebihi Rp12.000.000. Tandai informasi yang belum diketahui sebagai hal yang perlu dikonfirmasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah unit pengemasan harus menyiapkan 500 paket dalam lima hari kerja. Kapasitasnya 120 paket per hari, tersedia empat pekerja, dan anggaran lembur dibatasi Rp1.500.000. Informasi ini menunjukkan batas keluaran rutin lima hari sebesar 600 paket, tetapi anggaran lembur dan jadwal pekerja tetap perlu diperiksa sebelum keputusan dibuat. Latihan: sebuah tim harus memeriksa 360 berkas dalam enam hari, dengan kapasitas 50 berkas per hari dan tiga petugas; tuliskan batas operasional, batas waktu, dan satu sumber daya yang perlu diverifikasi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini mengidentifikasi dan mendokumentasikan batasan, bukan menyelesaikan optimasi alokasi sumber daya. Batasan yang belum pasti harus dikonfirmasi sebelum diterjemahkan menjadi syarat formal pada model.</p>
+  <h4>Keterkaitan</h4><p>Batasan yang tercatat membatasi keputusan yang layak dan menentukan data apa yang perlu dikumpulkan. Daftar ini menjadi masukan penting bagi rumusan matematika serta pemeriksaan apakah hasil penyelesaian dapat diterapkan dalam operasi (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menganggap semua batasan sebagai fakta tanpa memeriksa sumbernya, atau melupakan batas waktu pengumpulan data. Hindari pula mencampur batas wajib dengan sasaran yang masih dapat dinegosiasikan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Menetapkan indikator keberhasilan dan ukuran kinerja model</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan cara menilai apakah tujuan praktis tercapai dan apakah model memberikan gambaran yang cukup berguna. Indikator harus sesuai dengan keputusan, dapat diukur, dan tidak menimbulkan kesan bahwa satu angka mewakili seluruh mutu sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian langkah pertama merumuskan masalah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menjalani satu putaran siklus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam langkah pertama merumuskan masalah</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menjalani satu putaran siklus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — latihan menjalani satu putaran siklus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam langkah pertama merumuskan masalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menjalani satu putaran siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menjalani satu putaran siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah pertama merumuskan masalah yang memuat latihan menjalani satu putaran siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada latihan menjalani satu putaran siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menjalani satu putaran siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menjalani satu putaran siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah pertama merumuskan masalah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan tujuan terukur") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan tujuan terukur" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menjalani satu putaran siklus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memilih indikator keberhasilan untuk hasil nyata dan ukuran kinerja untuk menilai ketepatan atau kegunaan model terhadap data yang relevan.</p>
+  <h4>Poin bahasan</h4><p>Bedakan indikator hasil keputusan—misalnya waktu tunggu atau jumlah kesalahan—dari ukuran kinerja model, seperti selisih antara prediksi dan pengamatan. Tentukan satuan, sumber data, periode, nilai dasar, target, serta pihak yang menilai. Jika ada beberapa tujuan, nyatakan kemungkinan pertukarannya secara terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Indikator keberhasilan</em> adalah ukuran untuk menilai perubahan hasil nyata. <em>Ukuran kinerja model</em> adalah ukuran untuk membandingkan keluaran model dengan pengamatan atau kebutuhan keputusan. Untuk data pengamatan <em>yᵢ</em> dan prediksi <em>ŷᵢ</em>, galat bertanda dapat ditulis <em>eᵢ = yᵢ − ŷᵢ</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan indikator hasil, cara menghitungnya, nilai dasar, target, dan periode evaluasi. Untuk membandingkan prediksi dengan pengamatan, galat absolut rata-rata dapat dihitung sebagai <em>MAE = (Σ|yᵢ − ŷᵢ|)/n</em>, dengan <em>n</em> sebagai jumlah pengamatan. Pilih ukuran yang sesuai dengan tujuan; periksa pula apakah data evaluasi mewakili kondisi penggunaan model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model memperkirakan waktu tunggu empat pasien sebesar 18, 22, 25, dan 30 menit; pengamatan aktualnya 20, 20, 28, dan 28 menit. Galat absolutnya 2, 2, 3, dan 2 menit, sehingga MAE = (2 + 2 + 3 + 2)/4 = 2,25 menit. Indikator keberhasilan layanan dapat ditetapkan terpisah, misalnya waktu tunggu rata-rata tidak lebih dari 25 menit. Latihan: prediksi penjualan selama tiga hari adalah 40, 45, dan 50 unit, sedangkan pengamatan aktualnya 44, 43, dan 54 unit; hitung MAE dan usulkan satu indikator hasil operasional.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan ukuran dasar untuk menyepakati evaluasi, bukan memberikan teori pemilihan metrik secara menyeluruh atau menjamin model akan bekerja di semua kondisi. Penilaian akhir tetap mempertimbangkan konteks, mutu data, dan konsekuensi keputusan.</p>
+  <h4>Keterkaitan</h4><p>Indikator yang disepakati membantu membandingkan hasil penyelesaian dengan tujuan awal pada tahap interpretasi dan validasi. Jika ukuran kinerja tidak memadai atau hasil nyata meleset dari target, siklus pemodelan perlu meninjau asumsi dan rumusan masalah (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan kecocokan model dengan keberhasilan keputusan: prediksi yang dekat belum tentu menghasilkan tindakan yang bermanfaat. Hindari memilih ukuran tanpa memperhatikan satuan, konteks, atau dampak kesalahan bagi pihak terkait.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>F. Menyusun lembar deskripsi masalah satu halaman sebagai kontrak kerja</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum kesepakatan awal dalam lembar ringkas yang dapat diperiksa oleh tim dan pihak terkait. Lembar tersebut menjadi kontrak kerja konseptual yang dapat direvisi ketika bukti atau kebutuhan berubah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian langkah pertama merumuskan masalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam langkah pertama merumuskan masalah</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan langkah, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di langkah pertama merumuskan masalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang langkah pertama merumuskan masalah yang memuat memeriksa urutan langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa urutan langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini langkah pertama merumuskan masalah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menjalani satu putaran siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal langkah pertama merumuskan masalah untuk dipakai pada bab berikutnya, "Menentukan peubah dan parameter". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun satu halaman deskripsi masalah yang menyatukan konteks, pertanyaan keputusan, ukuran, batasan, indikator, data, dan pihak yang bertanggung jawab.</p>
+  <h4>Poin bahasan</h4><p>Lembar memuat nama masalah, pemilik keputusan, pihak terdampak, uraian kondisi kini, pertanyaan keputusan inti, target, batas operasional dan sumber daya, indikator keberhasilan, sumber serta periode data, asumsi yang belum teruji, dan jadwal peninjauan. Sertakan ruang persetujuan dan catatan perubahan agar kesepakatan dapat dilacak.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Lembar deskripsi masalah</em> adalah ringkasan kerja bersama yang menyatakan masalah apa yang akan ditangani, untuk siapa, dengan ukuran dan batas apa, serta bagaimana hasilnya dinilai. Sebagai kontrak kerja konseptual, lembar ini menyamakan pemahaman tetapi tidak menggantikan kontrak hukum atau kebijakan organisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun lembar dalam blok ringkas: konteks dan pemilik; kondisi kini dan bukti; pertanyaan keputusan; target serta indikator; batasan; kebutuhan data; asumsi dan hal yang belum diketahui; penanggung jawab dan tanggal tinjau. Minta pihak terkait memeriksa istilah, angka, sumber data, dan target sebelum pekerjaan pemodelan dimulai. Catat setiap revisi beserta alasan dan tanggalnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas: “Pemilik: koordinator layanan. Masalah: waktu tunggu rata-rata 32 menit pada pukul 12.00–14.00 selama minggu 1–2 Juni, berdasarkan 80 catatan. Keputusan: menentukan penjadwalan petugas untuk pekan berikutnya. Target: rata-rata paling lama 22 menit. Batas: paling banyak tiga petugas bertugas bersamaan dan anggaran tambahan Rp800.000. Tinjau hasil setelah lima hari.” Latihan: gunakan kasus pengiriman dengan 22 keterlambatan dari 100 pesanan dan target paling banyak 10 keterlambatan dari 100 pesanan; buat isi lembar satu halaman yang memuat pemilik keputusan, periode, batasan yang perlu dikonfirmasi, sumber data, dan jadwal evaluasi.</p>
+  <h4>Batas Cakupan</h4><p>Lembar ini menetapkan kesepakatan awal, bukan menetapkan seluruh spesifikasi matematis atau menggantikan penilaian profesional. Isi dokumen harus diperbarui jika data, tujuan, batasan, atau konteks operasional berubah.</p>
+  <h4>Keterkaitan</h4><p>Lembar deskripsi masalah menjadi titik awal yang terdokumentasi bagi empat fase siklus: deskripsi masalah, rumusan matematika, penyelesaian, serta interpretasi, validasi, dan revisi iteratif. Dokumentasi tujuan dan asumsi memudahkan tim menilai apakah hasil tetap menjawab kebutuhan semula (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membuat lembar terlalu umum, memuat angka tanpa sumber, atau menganggap persetujuan awal sebagai bukti bahwa asumsi sudah benar. Hindari pula memperlakukan dokumen sebagai sesuatu yang tidak boleh direvisi ketika temuan baru muncul.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Menentukan peubah dan parameter</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membedakan peubah dan parameter; Contoh model harga; Satuan tiap peubah; Memeriksa kelengkapan daftar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan peubah dan parameter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Menentukan peubah dan parameter dengan tepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengenali dan mencatat peubah serta parameter agar rumusan matematika mewakili masalah nyata secara jelas. Cakupan dibatasi pada pemilihan besaran, satuan, rentang, dan inventaris; klasifikasi jenis model dan teknik matematika lanjutan dibahas di buku lain dalam seri ini.</p>
   <details>
-  <summary><h3>A. Membedakan peubah dan parameter</h3></summary>
-
+  <summary><h3>A. Membedakan peubah keputusan, peubah keadaan, input, dan output</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan peran besaran dalam model berdasarkan fungsi dan kendali yang dimiliki pemodel. Pembedaan ini membantu menjelaskan apa yang dapat dipilih, apa yang berubah, dan apa yang diamati.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membedakan peubah dan parameter secara tepat dalam rangkaian menentukan peubah dan parameter. Pada akhir subbab, pembaca sanggup membedakan membedakan peubah dari parameter dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan peubah dan parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membedakan peubah dalam menentukan peubah dan parameter</li>
-    <li>Pokok parameter pada subbab ini</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membedakan peubah dan parameter dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (membedakan peubah; parameter) diurai lebih dulu, sebab kekeliruan pada menentukan peubah dan parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membedakan peubah dan parameter bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membedakan peubah dan parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan peubah dan parameter diambil kasus yang memuat membedakan peubah, lalu membedakan peubah dan parameter dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membedakan peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membedakan peubah dan parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan peubah dan parameter. Ruang subbab berikutnya ("Contoh model harga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membedakan peubah dan parameter meletakkan bekal bagi seluruh rangkaian menentukan peubah dan parameter. Ke depan, hasilnya diteruskan ke "Contoh model harga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menentukan peubah dan parameter dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan peran setiap besaran dalam suatu masalah dan menghindari penggunaan satu simbol untuk besaran yang berbeda.</p>
+  <h4>Poin bahasan</h4><p>Peubah keputusan merupakan besaran yang dapat dipilih atau dikendalikan; peubah keadaan menggambarkan kondisi sistem; input adalah pengaruh yang masuk ke sistem, baik terkendali maupun tidak; output adalah besaran yang diamati atau dihitung sebagai hasil. Satu besaran dapat berperan berbeda dalam model berbeda, sehingga perannya harus ditentukan berdasarkan tujuan pemodelan (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan <em>u</em> untuk peubah keputusan, <em>x</em> untuk keadaan, <em>r</em> untuk input luar, dan <em>y</em> untuk output. Notasi tersebut merupakan pilihan, bukan aturan universal; definisi simbol harus dinyatakan sebelum digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan hubungan umum sebagai <em>x</em><sub>t+1</sub> = <em>f</em>(<em>x</em><sub>t</sub>, <em>u</em><sub>t</sub>, <em>r</em><sub>t</sub>) dan <em>y</em><sub>t</sub> = <em>g</em>(<em>x</em><sub>t</sub>, <em>u</em><sub>t</sub>, <em>r</em><sub>t</sub>). Prosedurnya: tentukan tujuan, identifikasi besaran yang dapat dikendalikan, catat kondisi sistem, bedakan pengaruh luar, lalu nyatakan hasil yang ingin diamati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki berisi 100 L air. Operator memilih laju aliran masuk 8 L/menit, sedangkan aliran keluar tetap 3 L/menit. Volume air <em>x</em> adalah keadaan, laju masuk <em>u</em> adalah keputusan, laju keluar adalah input atau kondisi luar yang ditetapkan, dan volume setelah 5 menit adalah output yang dihitung: 100 + (8 − 3) × 5 = 125 L. Latihan terarah: jika laju masuk diubah menjadi 6 L/menit dan laju keluar tetap 3 L/menit, hitung volume setelah 4 menit dan tandai peran setiap besaran.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas klasifikasi model berdasarkan bentuk atau bidang penerapannya, yang menjadi cakupan Buku 01. Hubungan matematis yang diberikan hanya ilustrasi peran besaran, bukan pembahasan model dinamis secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan peran besaran menjadi dasar untuk merumuskan hubungan matematika pada fase berikutnya dalam siklus pemodelan. Hasil identifikasi juga menjadi bahan tabel inventaris pada Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut semua besaran sebagai peubah keputusan, padahal sebagian tidak dapat dikendalikan. Kesalahan lain adalah menganggap input selalu tetap atau menyamakan output terukur dengan keadaan internal sistem.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh model harga</h3></summary>
-
+  <summary><h3>B. Mengidentifikasi parameter tetap, tetapan fisik, dan konstanta empiris</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan perbedaan parameter model, tetapan fisik, dan konstanta empiris. Fokusnya adalah mencatat asal-usul dan status nilai agar asumsi model dapat ditinjau kembali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh model harga secara tepat dalam rangkaian menentukan peubah dan parameter. Pada akhir subbab, pembaca sanggup membedakan contoh model harga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan peubah dan parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh model harga dalam menentukan peubah dan parameter</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh model harga, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (contoh model harga) diurai lebih dulu, sebab kekeliruan pada menentukan peubah dan parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh model harga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh model harga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan peubah dan parameter yang memuat contoh model harga: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh model harga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh model harga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh model harga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan peubah dan parameter. Ruang subbab sebelumnya ("Membedakan peubah dan parameter") dan subbab berikutnya ("Satuan tiap peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membedakan peubah dan parameter" sebagai bekal masuk; tanpa bekal itu, contoh model harga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Satuan tiap peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh model harga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan besaran yang dianggap tetap dalam suatu analisis serta membedakan nilai yang berasal dari hukum fisika, data, atau pilihan pemodelan.</p>
+  <h4>Poin bahasan</h4><p>Parameter adalah nilai yang menetapkan karakteristik model untuk konteks tertentu. Tetapan fisik, seperti percepatan gravitasi lokal yang didekati dengan 9,81 m/s², berasal dari besaran fisik yang terukur dan dapat bergantung pada konteks; konstanta empiris diperoleh melalui pengamatan atau pencocokan data. Parameter disebut tetap hanya dalam lingkup analisis yang dinyatakan (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan <em>p</em> atau <em>θ</em> untuk parameter, <em>g</em> untuk percepatan gravitasi, dan <em>k</em> untuk konstanta empiris. Cantumkan nilai, satuan, sumber, serta kondisi berlakunya setiap parameter.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk jarak jatuh bebas dengan kecepatan awal nol, <em>d</em> = ½<em>g</em><em>t</em>². Tetapkan konteks, tentukan parameter yang dianggap tetap, telusuri sumber nilainya, lalu periksa dimensi dan kisaran nilainya sebelum menghitung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika <em>g</em> = 9,81 m/s² dan waktu jatuh <em>t</em> = 2,0 s, maka <em>d</em> = ½ × 9,81 × (2,0)² = 19,62 m, dengan asumsi hambatan udara diabaikan. Latihan terarah: gunakan <em>g</em> = 9,81 m/s² untuk menghitung jarak jatuh selama 1,5 s dan tuliskan satu asumsi yang membuat <em>g</em> diperlakukan tetap.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas metode estimasi parameter secara statistik secara mendalam. Nilai tetapan fisik yang digunakan hanya contoh; penerapan nyata perlu mempertimbangkan lokasi, kondisi, dan ketelitian pengukuran.</p>
+  <h4>Keterkaitan</h4><p>Parameter yang telah dikenali akan masuk ke rumusan matematika dan membantu menentukan batas validitas hasil. Sumber nilai dan asumsi tetapnya perlu dicatat dalam inventaris pada Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap parameter selalu universal dan tidak berubah dalam semua konteks. Kesalahan lainnya adalah mencampuradukkan konstanta empiris dengan tetapan fisik tanpa mencatat cara nilai tersebut diperoleh.</p>
   </details>
-
   <details>
-  <summary><h3>C. Satuan tiap peubah</h3></summary>
-
+  <summary><h3>C. Memilih satuan konsisten dan rentang nilai yang masuk akal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemilihan satuan yang seragam dan pemeriksaan rentang nilai berdasarkan konteks masalah. Penekanannya adalah mencegah kesalahan konversi dan mendeteksi hasil yang tidak masuk akal sebelum interpretasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan tiap peubah secara tepat dalam rangkaian menentukan peubah dan parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satuan tiap peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok satuan tiap peubah dalam menentukan peubah dan parameter</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: satuan tiap peubah dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (satuan tiap peubah) diurai lebih dulu, sebab kekeliruan pada menentukan peubah dan parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada satuan tiap peubah bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal satuan tiap peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan peubah dan parameter diambil kasus yang memuat satuan tiap peubah, lalu satuan tiap peubah dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data satuan tiap peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga satuan tiap peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan peubah dan parameter. Ruang subbab sebelumnya ("Contoh model harga") dan subbab berikutnya ("Memeriksa kelengkapan daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh model harga" sebagai bekal masuk; tanpa bekal itu, satuan tiap peubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelengkapan daftar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menentukan peubah dan parameter dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada satuan tiap peubah, kekeliruan khas pembaca adalah tertukar antara satuan tiap peubah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan satuan setiap besaran, mengonversi nilai secara konsisten, dan menetapkan rentang yang sesuai dengan kondisi nyata.</p>
+  <h4>Poin bahasan</h4><p>Satuan harus konsisten dalam setiap operasi matematika; rentang nilai perlu ditentukan dari kondisi fisik, batas operasional, atau data yang tersedia. Pemeriksaan dimensi dapat menunjukkan ketidakcocokan satuan, sedangkan pemeriksaan rentang dapat menandai nilai yang memerlukan peninjauan (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dimensi menyatakan jenis besaran, sedangkan satuan menyatakan skala pengukurannya. Contohnya, panjang dapat ditulis dalam meter dan waktu dalam sekon; rentang peubah dapat dinyatakan sebagai 0 ≤ <em>t</em> ≤ 60 s.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan analisis satuan pada kedua sisi persamaan. Sebelum menghitung, pilih sistem satuan, ubah seluruh data ke sistem tersebut, tuliskan rentang yang dapat diterima, lalu periksa kembali satuan dan batas hasil. Konversi yang berguna ialah 1 km = 1.000 m dan 1 jam = 3.600 s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kendaraan menempuh 12 km dalam 20 menit. Kecepatan rata-ratanya adalah 12.000 m ÷ 1.200 s = 10 m/s, setara dengan 36 km/jam. Latihan terarah: kendaraan menempuh 7,2 km dalam 12 menit; ubah waktu ke sekon, hitung kecepatan dalam m/s, dan nyatakan satu rentang kecepatan yang masuk akal untuk perjalanan tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengulas analisis ketidakpastian pengukuran secara lengkap. Pembahasan juga tidak mencakup kesamaan bentuk dan proporsionalitas, yang merupakan cakupan Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Satuan dan rentang yang tepat membuat rumusan matematika lebih mudah diperiksa serta membantu menilai apakah hasil penyelesaian dapat diterima. Rentang dan satuan menjadi kolom penting dalam inventaris peubah.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mencampur kilometer dengan meter tanpa konversi dan memasukkan menit ke dalam rumus yang mengharuskan sekon. Rentang yang ditulis tanpa alasan kontekstual juga dapat menyesatkan pemeriksaan hasil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa kelengkapan daftar</h3></summary>
-
+  <summary><h3>D. Menyaring peubah utama dari faktor sekunder yang dapat diabaikan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberikan cara praktis untuk memilih faktor yang perlu dimasukkan ke dalam model awal. Pengabaian faktor harus dinyatakan sebagai asumsi dan ditinjau kembali jika hasil model tidak sesuai dengan pengamatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelengkapan daftar secara tepat dalam rangkaian menentukan peubah dan parameter. Pada akhir subbab, pembaca sanggup membedakan memeriksa kelengkapan daftar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan peubah dan parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelengkapan daftar dalam menentukan peubah dan parameter</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kelengkapan daftar sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kelengkapan daftar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan peubah dan parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kelengkapan daftar diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kelengkapan daftar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kelengkapan daftar dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa kelengkapan daftar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kelengkapan daftar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kelengkapan daftar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan peubah dan parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Satuan tiap peubah") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan tiap peubah" sebagai bekal masuk; tanpa bekal itu, memeriksa kelengkapan daftar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kelengkapan daftar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan faktor yang penting bagi tujuan analisis dari faktor sekunder yang dapat disederhanakan untuk sementara.</p>
+  <h4>Poin bahasan</h4><p>Relevansi suatu peubah bergantung pada pertanyaan yang hendak dijawab, skala masalah, dan ketelitian yang diperlukan. Faktor yang diabaikan harus memiliki alasan, misalnya pengaruhnya kecil pada rentang yang dikaji atau datanya tidak tersedia; penyederhanaan merupakan keputusan yang perlu diuji, bukan fakta yang berlaku universal (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Peubah utama adalah besaran yang pengaruhnya perlu diwakili untuk menjawab pertanyaan model. Faktor sekunder yang diabaikan dicatat sebagai asumsi, misalnya “hambatan udara diabaikan”, bukan disamarkan sebagai besaran yang bernilai nol secara terukur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun daftar faktor, hubungkan setiap faktor dengan tujuan, nilai kemungkinan dampaknya, dan periksa ketersediaan data. Bangun model awal dengan faktor yang paling relevan; kemudian bandingkan hasilnya dengan data atau perkiraan acuan dan revisi asumsi jika selisihnya tidak dapat diterima.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk memperkirakan biaya perjalanan 100 km, anggap konsumsi bahan bakar 8 L per 100 km dan harga bahan bakar Rp15.000 per liter. Biaya dasar adalah 8 × Rp15.000 = Rp120.000; biaya parkir Rp10.000 dapat ditambahkan jika tujuan mencakup seluruh biaya perjalanan, tetapi diabaikan jika yang dicari hanya biaya bahan bakar. Latihan terarah: untuk perjalanan 150 km dengan konsumsi 6 L per 100 km dan harga Rp14.000 per liter, hitung biaya bahan bakar serta sebutkan satu faktor yang perlu dimasukkan bila tujuan diperluas menjadi total biaya perjalanan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menyediakan metode formal untuk mengukur sensitivitas atau memilih struktur model optimal. Pemodelan diskret lanjutan termasuk cakupan Matematika Diskrit Buku 35, sedangkan kalkulus multivariabel dibahas di cabang Calculus Buku 40.</p>
+  <h4>Keterkaitan</h4><p>Penyaringan faktor menetapkan batas model sebelum hubungan matematis dirumuskan. Asumsi yang dibuat perlu dicatat agar dapat diuji saat interpretasi dan validasi dalam siklus pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengabaikan faktor hanya karena datanya sulit diperoleh, tanpa memeriksa dampaknya terhadap tujuan. Kesalahan lain adalah menyajikan hasil model sederhana seolah-olah berlaku untuk seluruh kondisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>E. Membuat tabel inventaris peubah dan parameter yang terstruktur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyatukan hasil identifikasi peubah dan parameter dalam catatan yang mudah ditelusuri. Inventaris berfungsi sebagai penghubung antara deskripsi masalah, rumusan matematika, dan pemeriksaan hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian menentukan peubah dan parameter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam menentukan peubah dan parameter</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa urutan langkah sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (memeriksa urutan langkah) diurai lebih dulu, sebab kekeliruan pada menentukan peubah dan parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa urutan langkah diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa urutan langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa urutan langkah dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada memeriksa urutan langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa urutan langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa urutan langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan peubah dan parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kelengkapan daftar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kelengkapan daftar" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan peubah dan parameter untuk dipakai pada bab berikutnya, "Menyusun asumsi awal". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa urutan langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa urutan langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan peubah dan parameter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun inventaris yang mencatat simbol, definisi, peran, satuan, rentang, nilai, dan sumber atau asumsi untuk setiap besaran penting.</p>
+  <h4>Poin bahasan</h4><p>Tabel inventaris mengurangi ambiguitas simbol dan memudahkan revisi ketika asumsi berubah. Catatan sebaiknya membedakan nilai yang diukur, dipilih, ditetapkan, atau dihitung, serta menunjukkan keterkaitannya dengan tujuan model (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kolom minimum yang disarankan ialah nama besaran, simbol, definisi, peran, satuan, rentang atau nilai, sumber atau asumsi, dan status pengukuran. Gunakan simbol secara konsisten dalam tabel, persamaan, dan uraian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat satu baris untuk setiap besaran; tuliskan definisi yang dapat diuji, tetapkan satuan, nyatakan rentang atau nilai, lalu catat sumber dan asumsi. Periksa agar simbol tidak berulang dengan arti berbeda dan setiap simbol dalam persamaan tercantum pada inventaris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk perjalanan 60 km dengan konsumsi 7 L per 100 km dan harga Rp14.000 per liter, inventaris ringkasnya: jarak <em>d</em>, input, 60 km, diketahui; konsumsi <em>c</em>, parameter, 7 L/100 km, asumsi tetap; harga <em>p</em>, parameter, Rp14.000/L, diketahui; biaya <em>B</em>, output, rupiah, dihitung. Hasilnya <em>B</em> = (<em>d</em>/100)<em>c</em><em>p</em> = 4,2 × Rp14.000 = Rp58.800. Latihan terarah: buat inventaris untuk jarak 80 km, konsumsi 6,5 L per 100 km, dan harga Rp15.000 per liter, lalu hitung biaya bahan bakarnya.</p>
+  <h4>Batas Cakupan</h4><p>Inventaris tidak menggantikan penjelasan struktur model atau bukti bahwa asumsi sesuai dengan kenyataan. Bab ini membatasi diri pada pencatatan besaran, bukan klasifikasi jenis model yang dibahas dalam Buku 01.</p>
+  <h4>Keterkaitan</h4><p>Inventaris menjadi rujukan saat menyusun persamaan, menyelesaikan model, menafsirkan hasil, dan memvalidasi kesesuaiannya. Jika validasi menunjukkan kekurangan, tabel dapat diperbarui sebagai bagian dari revisi iteratif.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencantumkan simbol tanpa definisi atau satuan, serta tidak membedakan nilai terukur dari asumsi. Inventaris juga menjadi tidak berguna jika tidak diperbarui setelah peubah, rentang, atau parameter model direvisi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Menyusun asumsi awal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui asumsi penyederhana; Asumsi yang harus diuji; Contoh asumsi lalu lintas; Mencatat alasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun asumsi awal sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Menyusun Asumsi Awal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara memilih, mencatat, dan menilai asumsi awal agar masalah nyata dapat dirumuskan sebagai model yang dapat diselesaikan. Cakupannya terbatas pada asumsi dalam siklus pemodelan; bab ini tidak mengklasifikasikan jenis model ataupun membahas teknik matematika lanjutan.</p>
   <details>
-  <summary><h3>A. Asumsi penyederhana</h3></summary>
-
+  <summary><h3>A. Merumuskan asumsi penyederhanaan agar masalah dapat ditangani</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara menyederhanakan situasi nyata tanpa menghilangkan tujuan utama analisis. Asumsi harus dinyatakan secara eksplisit agar dapat diperiksa dan direvisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asumsi penyederhana secara tepat dalam rangkaian menyusun asumsi awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai asumsi penyederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok asumsi penyederhana dalam menyusun asumsi awal</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah asumsi penyederhana, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (asumsi penyederhana) diurai lebih dulu, sebab kekeliruan pada menyusun asumsi awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks asumsi penyederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada asumsi penyederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun asumsi awal yang memuat asumsi penyederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada asumsi penyederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada asumsi penyederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada asumsi penyederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun asumsi awal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Asumsi yang harus diuji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, asumsi penyederhana meletakkan bekal bagi seluruh rangkaian menyusun asumsi awal. Ke depan, hasilnya diteruskan ke "Asumsi yang harus diuji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca mengubah rincian masalah yang terlalu rumit menjadi sejumlah asumsi terarah yang memungkinkan perumusan matematika, penyelesaian, dan pemeriksaan hasil.</p>
+  <h4>Poin bahasan</h4><p>Mulailah dengan menentukan pertanyaan yang hendak dijawab dan besaran yang relevan. Sederhanakan hanya rincian yang tidak banyak memengaruhi jawaban untuk tujuan tersebut; bedakan fakta yang diketahui, perkiraan, dan asumsi. Asumsi bukan fakta baru, melainkan pilihan kerja yang perlu diuji terhadap konteks masalah (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Asumsi penyederhanaan adalah pernyataan sementara yang mengabaikan sebagian kerumitan agar masalah dapat ditangani. Nyatakan asumsi sebagai kalimat yang dapat diperiksa, misalnya “waktu perjalanan setiap hari dianggap 30 menit”; gunakan \(x\) untuk besaran yang belum diketahui dan \(\hat{x}\) untuk nilai perkiraan jika diperlukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun pertanyaan, tetapkan besaran yang diperlukan, catat kondisi nyata yang diketahui, lalu pilih asumsi minimum yang memungkinkan hubungan matematika dibentuk. Untuk setiap asumsi, tanyakan apakah penghapusannya mengubah pertanyaan, data yang diperlukan, atau hasil yang dicari. Catat dasar pemilihan dan cara memeriksanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kelas beranggotakan 24 siswa merencanakan perjalanan sejauh 18 km. Untuk memperkirakan waktu tiba, tim mengasumsikan kecepatan rata-rata bus 36 km/jam dan mengabaikan waktu berhenti. Perkiraan waktu perjalanan adalah \(18/36=0{,}5\) jam atau 30 menit. Latihan: jika satu kali berhenti diperkirakan menambah 8 menit, hitung waktu total dan tuliskan asumsi mana yang perlu direvisi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pemilihan asumsi untuk membangun model awal, bukan pembuktian bahwa asumsi benar dalam semua keadaan. Penetapan asumsi juga tidak menggantikan pengumpulan data yang relevan.</p>
+  <h4>Keterkaitan</h4><p>Asumsi yang telah dirumuskan menjadi dasar bagi rumusan matematika pada fase berikutnya. Hasil penyelesaian dan interpretasinya kemudian dapat digunakan untuk memvalidasi atau merevisi asumsi dalam siklus iteratif (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyajikan asumsi seolah-olah fakta, membuat penyederhanaan tanpa mengaitkannya dengan tujuan, atau mengabaikan kondisi yang berpotensi mengubah hasil. Hindari pula menumpuk asumsi yang tidak diperlukan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Asumsi yang harus diuji</h3></summary>
-
+  <summary><h3>B. Asumsi keseragaman, kestabilan lingkungan, dan kontinuitas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengulas tiga asumsi praktis yang kerap digunakan untuk merumuskan masalah: kondisi seragam, lingkungan yang stabil, dan perubahan yang kontinu. Ketiganya perlu dinilai berdasarkan konteks dan rentang waktu yang ditelaah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan asumsi yang harus diuji secara tepat dalam rangkaian menyusun asumsi awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai asumsi yang harus diuji — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok asumsi yang harus diuji dalam menyusun asumsi awal</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah asumsi yang harus diuji, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (asumsi yang harus diuji) diurai lebih dulu, sebab kekeliruan pada menyusun asumsi awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks asumsi yang harus diuji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada asumsi yang harus diuji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun asumsi awal yang memuat asumsi yang harus diuji: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada asumsi yang harus diuji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada asumsi yang harus diuji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada asumsi yang harus diuji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun asumsi awal. Ruang subbab sebelumnya ("Asumsi penyederhana") dan subbab berikutnya ("Contoh asumsi lalu lintas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Asumsi penyederhana" sebagai bekal masuk; tanpa bekal itu, asumsi yang harus diuji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh asumsi lalu lintas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca mengenali kapan keseragaman, kestabilan, atau kontinuitas merupakan pendekatan yang berguna, serta kapan asumsi tersebut dapat menimbulkan kekeliruan.</p>
+  <h4>Poin bahasan</h4><p>Keseragaman menganggap nilai atau kondisi sama di seluruh bagian yang dianalisis; kestabilan menganggap kondisi lingkungan tidak berubah secara berarti selama pengamatan; kontinuitas menganggap perubahan berlangsung tanpa lompatan pada skala yang relevan. Asumsi ini merupakan pilihan pemodelan, bukan sifat yang otomatis berlaku pada setiap situasi (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Keseragaman dapat dinyatakan dengan nilai tetap \(r_i=r\) untuk setiap lokasi \(i\). Kestabilan dapat dinyatakan dengan parameter lingkungan \(e(t)\approx e_0\) selama selang waktu yang diamati. Kontinuitas berarti perubahan besaran dapat direpresentasikan tanpa lonjakan pada skala analisis; simbol \(t\) menyatakan waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan skala ruang dan waktu terlebih dahulu. Bandingkan variasi yang diamati dengan toleransi yang relevan bagi tujuan; jika variasinya kecil, pendekatan seragam atau stabil dapat dipertimbangkan. Gunakan representasi kontinu hanya jika resolusi data dan pertanyaan mendukungnya. Catat kondisi ketika asumsi tidak lagi layak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki berisi 120 liter air dan menerima aliran 6 liter per menit selama 10 menit. Dengan asumsi laju aliran stabil dan pencampuran merata, volume akhir diperkirakan \(120+(6\times10)=180\) liter. Latihan: jika laju aliran turun menjadi 4 liter per menit setelah 5 menit, hitung volume akhir dan jelaskan asumsi kestabilan yang tidak lagi sesuai.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan asumsi sebagai alat perumusan, bukan membahas teori kontinu secara mendalam atau metode pemodelan diskret lanjutan. Pembahasan dibatasi pada penilaian kesesuaian asumsi terhadap skala masalah.</p>
+  <h4>Keterkaitan</h4><p>Asumsi ini memengaruhi bentuk hubungan matematika yang disusun dan cara data ditafsirkan. Perbedaan antara prediksi dan pengamatan dapat menjadi alasan untuk menguji ulang kestabilan, keseragaman, atau kontinuitas pada iterasi berikutnya (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi menganggap laju tetap hanya karena data yang tersedia sedikit, menyamakan variasi kecil dengan variasi yang tidak ada, dan memakai model kontinu ketika perubahan nyata terjadi dalam langkah-langkah yang penting bagi tujuan analisis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh asumsi lalu lintas</h3></summary>
-
+  <summary><h3>C. Mencatat alasan pembenaran dan risiko tiap asumsi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan pencatatan alasan, bukti pendukung, dan konsekuensi yang mungkin muncul dari setiap asumsi. Catatan tersebut memungkinkan pembaca lain menilai batas keandalan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh asumsi lalu lintas secara tepat dalam rangkaian menyusun asumsi awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh asumsi lalu lintas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh asumsi lalu lintas dalam menyusun asumsi awal</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh asumsi lalu lintas sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh asumsi lalu lintas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun asumsi awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh asumsi lalu lintas diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh asumsi lalu lintas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh asumsi lalu lintas dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada contoh asumsi lalu lintas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh asumsi lalu lintas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh asumsi lalu lintas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun asumsi awal. Ruang subbab sebelumnya ("Asumsi yang harus diuji") dan subbab berikutnya ("Mencatat alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Asumsi yang harus diuji" sebagai bekal masuk; tanpa bekal itu, contoh asumsi lalu lintas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh asumsi lalu lintas sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan cara yang transparan untuk menjelaskan mengapa asumsi dipakai, apa dasar pemilihannya, dan risiko apa yang perlu dipantau ketika hasil model digunakan.</p>
+  <h4>Poin bahasan</h4><p>Untuk setiap asumsi, tuliskan pernyataannya, alasan pembenaran, sumber informasi atau pengamatan, rentang berlakunya, serta risiko bila asumsi meleset. Pembenaran dapat berasal dari data, pengetahuan konteks, atau kebutuhan penyederhanaan, tetapi tingkat kepastiannya perlu dibedakan secara jelas (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Risiko asumsi adalah kemungkinan bahwa ketidaktepatan asumsi mengubah hasil atau kesimpulan secara berarti. Tabel pencatatan dapat memakai kolom \(A\) untuk asumsi, \(J\) untuk justifikasi, \(R\) untuk risiko, dan \(P\) untuk cara pemeriksaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat setiap asumsi dalam satu baris; tambahkan alasan dan bukti yang tersedia, lalu identifikasi akibat jika asumsi tidak terpenuhi. Tetapkan pemeriksaan yang sepadan, seperti membandingkan dengan data tambahan atau meminta konfirmasi pihak terkait. Jangan memberi kesan kepastian lebih tinggi daripada bukti yang mendukungnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk memperkirakan jumlah botol air bagi 30 peserta selama acara 2 jam, panitia mengasumsikan konsumsi 0,5 liter per peserta. Perkiraannya \(30\times0{,}5=15\) liter; alasannya adalah catatan konsumsi acara serupa, sedangkan risikonya ialah cuaca panas meningkatkan kebutuhan. Latihan: buat satu entri asumsi untuk 20 peserta dengan konsumsi 0,6 liter per orang, sertakan alasan, risiko, dan satu cara pemeriksaan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini mengajarkan dokumentasi dan penilaian kualitatif atas asumsi. Penilaian risiko yang formal atau teknik analisis ketidakpastian tingkat lanjut berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Catatan asumsi mendukung komunikasi hasil dan memudahkan penelusuran keputusan ketika model divalidasi. Jika bukti baru bertentangan dengan justifikasi awal, asumsi dapat diperbaiki dalam proses revisi iteratif (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah mencatat asumsi tanpa alasan, menyebut sumber yang tidak benar-benar mendukungnya, atau menuliskan risiko secara terlalu umum sehingga tidak dapat ditindaklanjuti.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat alasan</h3></summary>
-
+  <summary><h3>D. Menandai asumsi kritis yang paling sensitif terhadap perubahan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas cara menemukan asumsi yang perubahan kecilnya berpotensi mengubah hasil secara berarti. Penandaan kritis membantu menentukan asumsi mana yang perlu diperiksa lebih dahulu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat alasan secara tepat dalam rangkaian menyusun asumsi awal. Pada akhir subbab, pembaca sanggup membedakan mencatat alasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun asumsi awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat alasan dalam menyusun asumsi awal</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat alasan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (mencatat alasan) diurai lebih dulu, sebab kekeliruan pada menyusun asumsi awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat alasan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat alasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat alasan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada mencatat alasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat alasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat alasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun asumsi awal. Ruang subbab sebelumnya ("Contoh asumsi lalu lintas") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh asumsi lalu lintas" sebagai bekal masuk; tanpa bekal itu, mencatat alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat alasan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengarahkan perhatian pada asumsi yang paling menentukan keluaran model, sehingga validasi dan pengumpulan informasi dapat diprioritaskan secara wajar.</p>
+  <h4>Poin bahasan</h4><p>Asumsi kritis adalah asumsi yang bila diubah dapat menggeser hasil atau keputusan secara berarti. Perbandingan beberapa nilai yang masuk akal dapat menunjukkan sensitivitas tanpa mengharuskan analisis formal yang rumit. Hubungan antara asumsi, keluaran, dan keputusan perlu ditafsirkan sesuai tujuan model (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan keluaran model \(y\) bergantung pada asumsi atau masukan \(x\). Perubahan keluaran antara dua skenario dapat dicatat sebagai \(\Delta y=y_2-y_1\), sementara perubahan masukan adalah \(\Delta x=x_2-x_1\). Sebutan “kritis” bersifat kontekstual: perubahan dinilai berarti jika memengaruhi keputusan yang hendak dibuat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftarkan asumsi yang paling tidak pasti atau paling dekat kaitannya dengan keluaran. Tetapkan nilai dasar, lalu hitung ulang keluaran menggunakan nilai alternatif yang masih masuk akal. Bandingkan hasilnya dan tandai asumsi dengan perubahan keluaran terbesar atau yang mengubah keputusan. Catat rentang nilai yang diuji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Biaya perjalanan 12 km diperkirakan dengan tarif kendaraan Rp2.000 per kilometer, sehingga biaya dasar Rp24.000. Jika tarif sebenarnya Rp1.800 atau Rp2.300 per kilometer, perkiraan biaya menjadi Rp21.600 atau Rp27.600. Latihan: hitung perubahan biaya terhadap nilai dasar pada kedua skenario dan tentukan apakah asumsi tarif perlu diverifikasi sebelum anggaran ditetapkan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menggunakan perbandingan skenario sederhana untuk menandai sensitivitas. Pembahasan tidak mencakup kalkulus multivariabel atau metode optimasi untuk banyak parameter.</p>
+  <h4>Keterkaitan</h4><p>Asumsi kritis menjadi prioritas dalam validasi, baik dengan membandingkan prediksi terhadap pengamatan maupun dengan memperoleh data tambahan. Temuan validasi dapat mengarahkan revisi rumusan matematika atau asumsi yang digunakan (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut suatu asumsi kritis hanya karena tampak penting; tunjukkan dampaknya melalui perbandingan yang relevan. Kesalahan lainnya ialah menguji perubahan yang tidak masuk akal atau mengabaikan dampak perubahan terhadap keputusan akhir.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Daftar asumsi terbuka yang siap dilonggarkan pada iterasi berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan cara menyimpan asumsi yang masih sementara beserta rencana untuk mengujinya atau melonggarkannya. Daftar terbuka menjaga model tetap dapat diperbaiki ketika data atau kebutuhan baru muncul.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menyusun asumsi awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menyusun asumsi awal</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun asumsi awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun asumsi awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat alasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun asumsi awal untuk dipakai pada bab berikutnya, "Membangun hubungan antarpuebah". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca mengelola asumsi yang belum terverifikasi dan menyiapkan langkah revisi yang dapat dilakukan setelah hasil awal ditafsirkan atau divalidasi.</p>
+  <h4>Poin bahasan</h4><p>Daftar asumsi terbuka dapat memuat pernyataan asumsi, tingkat keyakinan, bukti yang masih diperlukan, risiko, prioritas, dan tindakan berikutnya. Pelonggaran asumsi berarti mengganti penyederhanaan dengan uraian yang lebih sesuai data atau konteks, bukan sekadar menambah kerumitan. Proses pemodelan bersifat iteratif: hasil dan validasi dapat memicu revisi (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Asumsi terbuka adalah asumsi yang digunakan sementara tetapi masih memerlukan pemeriksaan. Gunakan status sederhana seperti “belum diuji”, “perlu data”, atau “siap direvisi”, serta beri penanda \(A_1,A_2,\ldots\) untuk merujuk pada asumsi tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelah penyelesaian awal, bandingkan hasil dengan tujuan dan bukti yang tersedia. Catat asumsi yang paling diragukan atau paling berpengaruh, tentukan informasi yang diperlukan untuk mengujinya, lalu tetapkan kondisi pemicu revisi. Ubah satu asumsi pada satu waktu jika memungkinkan agar dampaknya mudah ditelusuri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kios memperkirakan penjualan 40 gelas minuman per hari selama 5 hari, sehingga jumlah yang diperkirakan 200 gelas. Asumsi bahwa penjualan harian tetap dapat dicatat sebagai terbuka; catatan harian aktual 32, 38, 45, 41, dan 44 gelas berjumlah 200, tetapi menunjukkan variasi. Latihan: tentukan apakah asumsi penjualan tetap perlu dilonggarkan dan tuliskan satu data tambahan yang akan membantu revisi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pengelolaan dan revisi asumsi dalam siklus pemodelan. Pengembangan model diskret lanjutan dan teknik khusus untuk menangani variasi data tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Daftar asumsi terbuka menghubungkan hasil penyelesaian dan interpretasi dengan validasi serta revisi berikutnya. Dengan catatan ini, perubahan model dapat ditelusuri dari alasan awal hingga bukti yang mendorong pembaruan (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membiarkan asumsi sementara terlupakan, merevisi banyak asumsi sekaligus tanpa mencatat dampaknya, atau mengubah asumsi hanya agar hasil sesuai harapan. Revisi harus merespons bukti, tujuan, atau batas penggunaan model.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Membangun hubungan antarpuebah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui hubungan neraca; Hubungan laju; Contoh dua hubungan; Memeriksa konsistensi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membangun hubungan antarpuebah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Membangun Hubungan Antarpeubah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengubah mekanisme dan informasi masalah menjadi hubungan matematika, lalu merakitnya sebagai model awal yang dapat diperiksa. Pembahasan dibatasi pada hubungan antarpeubah dalam siklus pemodelan; klasifikasi jenis model, proporsionalitas dan kesamaan bentuk, kalkulus multivariabel, serta pemodelan diskret lanjutan tidak dibahas di sini.</p>
   <details>
-  <summary><h3>A. Hubungan neraca</h3></summary>
-
+  <summary><h3>A. Menerjemahkan pernyataan verbal dan mekanisme menjadi persamaan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini berfokus pada penerjemahan kalimat dan mekanisme yang dijelaskan dalam masalah menjadi persamaan yang menyatakan hubungan antarpeubah. Persamaan harus mencerminkan asumsi yang dinyatakan, bukan sekadar menyesuaikan angka yang tersedia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan neraca secara tepat dalam rangkaian membangun hubungan antarpuebah. Pada akhir subbab, pembaca sanggup membedakan hubungan neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membangun hubungan antarpuebah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hubungan neraca dalam membangun hubungan antarpuebah</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan neraca dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — hubungan neraca — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membangun hubungan antarpuebah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan neraca bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan neraca dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membangun hubungan antarpuebah diambil kasus yang memuat hubungan neraca, lalu hubungan neraca dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan neraca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan neraca harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membangun hubungan antarpuebah. Ruang subbab berikutnya ("Hubungan laju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan neraca meletakkan bekal bagi seluruh rangkaian membangun hubungan antarpuebah. Ke depan, hasilnya diteruskan ke "Hubungan laju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan membangun hubungan antarpuebah dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi peubah, parameter, dan mekanisme dalam uraian verbal, kemudian menuliskan hubungan matematis yang dapat digunakan untuk menjawab pertanyaan masalah.</p>
+  <h4>Poin bahasan</h4><p>Bedakan peubah yang nilainya dapat berubah dari parameter yang dianggap tetap; tentukan satuan dan rentang waktu yang relevan; uraikan mekanisme menjadi hubungan seperti penambahan tetap, laju tetap, atau ketergantungan pada peubah lain; serta nyatakan asumsi yang membuat persamaan berlaku. Penentuan bentuk hubungan harus dapat ditelusuri kembali ke deskripsi masalah (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>t</em> menyatakan waktu dalam jam, <em>N(t)</em> jumlah barang pada waktu <em>t</em>, <em>N₀</em> jumlah awal, dan <em>r</em> laju perubahan dalam barang per jam. Notasi <em>ΔN</em> menyatakan perubahan jumlah selama selang waktu tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika jumlah bertambah dengan laju tetap <em>r</em>, hubungan selama waktu <em>t</em> dapat ditulis <em>N(t) = N₀ + rt</em>. Prosedurnya: tentukan besaran yang ditanyakan, tulis mekanisme verbal, tetapkan asumsi—misalnya laju tetap—lalu susun persamaan dan periksa apakah setiap suku memiliki makna serta satuan yang sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah toko memiliki 120 botol air dan menerima kiriman 18 botol setiap jam. Dengan asumsi tidak ada penjualan selama pengamatan, jumlah botol setelah 5 jam adalah <em>N(5) = 120 + 18 × 5 = 210</em> botol. Latihan terarah: jika persediaan awal 75 botol bertambah 12 botol per jam, tuliskan persamaan jumlah botol setelah <em>t</em> jam dan hitung jumlahnya setelah 4 jam (Giordano et al., 2014).</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan penerjemahan mekanisme sederhana menjadi persamaan, tetapi tidak menetapkan klasifikasi formal jenis model atau mengembangkan hukum proporsionalitas dan kesamaan bentuk.</p>
+  <h4>Keterkaitan</h4><p>Persamaan yang diperoleh menjadi bahan untuk menyusun neraca pada Subbab B dan merakit model formal pada Subbab E. Asumsi yang digunakan perlu dibawa ke tahap interpretasi dan validasi dalam siklus pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencampurkan satuan, menganggap suatu laju tetap tanpa menyatakannya sebagai asumsi, atau menuliskan persamaan yang tidak menjelaskan mekanisme dalam uraian. Hindari pula menyamakan parameter dengan peubah yang nilainya berubah selama proses.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan laju</h3></summary>
-
+  <summary><h3>B. Menggunakan hukum kekekalan, neraca massa/biaya, dan hubungan sebab-akibat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengembangkan neraca sederhana untuk menautkan jumlah masuk, jumlah keluar, dan perubahan yang tersimpan. Neraca menjadi cara terstruktur untuk menyatakan hubungan sebab-akibat tanpa mengasumsikan bahwa setiap perubahan dapat diabaikan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan laju secara tepat dalam rangkaian membangun hubungan antarpuebah. Pada akhir subbab, pembaca sanggup membedakan hubungan laju dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membangun hubungan antarpuebah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hubungan laju dalam membangun hubungan antarpuebah</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan laju sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — hubungan laju — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membangun hubungan antarpuebah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan laju diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan laju pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan laju dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada hubungan laju, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan laju yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan laju dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membangun hubungan antarpuebah. Ruang subbab sebelumnya ("Hubungan neraca") dan subbab berikutnya ("Contoh dua hubungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan neraca" sebagai bekal masuk; tanpa bekal itu, hubungan laju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua hubungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan laju sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan laju rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membangun hubungan antarpuebah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun persamaan perubahan berdasarkan prinsip bahwa besaran yang tersimpan berubah akibat masukan dan keluaran, serta menerapkan pola neraca pada massa atau biaya.</p>
+  <h4>Poin bahasan</h4><p>Kenali batas sistem; tentukan masukan, keluaran, dan simpanan; tetapkan periode pengamatan; serta bedakan besaran total dari laju. Prinsip neraca umum dapat dinyatakan sebagai perubahan simpanan = total masukan − total keluaran, dengan sumber dan penggunaan didefinisikan secara konsisten (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>S</em> adalah simpanan dalam kilogram, <em>I</em> massa masuk dalam kilogram per jam, dan <em>O</em> massa keluar dalam kilogram per jam. Untuk selang waktu <em>Δt</em> jam, jumlah yang masuk dan keluar masing-masing adalah <em>IΔt</em> dan <em>OΔt</em>, jika lajunya tetap sepanjang selang tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca selang waktu sederhana ialah <em>S<sub>akhir</sub> = S<sub>awal</sub> + IΔt − OΔt</em>. Untuk biaya, bentuk serupa dapat digunakan: saldo akhir = saldo awal + penerimaan − pengeluaran. Tetapkan batas sistem dan tanda setiap arus terlebih dahulu; kemudian masukkan nilai beserta satuannya dan periksa apakah arah perubahan masuk akal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki berisi 50 kg bahan. Selama 3 jam, bahan masuk dengan laju 8 kg/jam dan keluar dengan laju 5 kg/jam. Maka <em>S<sub>akhir</sub> = 50 + 8 × 3 − 5 × 3 = 59</em> kg. Latihan terarah: suatu dana memiliki saldo Rp200.000, menerima Rp75.000, dan mengeluarkan Rp48.000; tuliskan neraca saldonya dan hitung saldo akhir (Bender, 1991).</p>
+  <h4>Batas Cakupan</h4><p>Contoh dibatasi pada neraca dengan laju konstan atau nilai total yang diketahui. Neraca dinamis yang membutuhkan persamaan diferensial, rincian proses kimia, atau model ekonomi khusus berada di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4><p>Neraca menyediakan persamaan dasar yang dapat digabungkan dengan hubungan lain menjadi sistem pada Subbab E. Diagram pada Subbab C dapat membantu memperjelas batas sistem serta arah masukan dan keluaran.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi memasukkan arus keluar dengan tanda positif, menggunakan laju seolah-olah merupakan jumlah total, dan mengabaikan lama pengamatan. Pastikan semua arus merujuk pada batas sistem dan periode waktu yang sama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh dua hubungan</h3></summary>
-
+  <summary><h3>C. Menyusun diagram blok atau grafik pengaruh antarpeubah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan diagram sebagai alat untuk memperlihatkan peubah, masukan, keluaran, dan arah pengaruh sebelum persamaan dirangkai. Diagram membantu menata struktur model, tetapi tidak menggantikan definisi matematis hubungan yang digunakan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua hubungan secara tepat dalam rangkaian membangun hubungan antarpuebah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua hubungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua hubungan dalam membangun hubungan antarpuebah</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua hubungan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh dua hubungan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membangun hubungan antarpuebah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua hubungan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua hubungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membangun hubungan antarpuebah diambil kasus yang memuat contoh dua hubungan, lalu contoh dua hubungan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua hubungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua hubungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membangun hubungan antarpuebah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Hubungan laju") dan subbab berikutnya ("Memeriksa konsistensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan laju" sebagai bekal masuk; tanpa bekal itu, contoh dua hubungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa konsistensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan membangun hubungan antarpuebah dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua hubungan, kekeliruan khas pembaca adalah tertukar antara contoh dua hubungan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan hubungan antarpeubah secara visual agar jalur sebab-akibat, batas sistem, dan hubungan yang belum dirumuskan dapat diperiksa secara sistematis.</p>
+  <h4>Poin bahasan</h4><p>Gunakan kotak untuk komponen atau simpanan, panah untuk aliran atau arah pengaruh, dan label untuk nama peubah serta satuan. Bedakan diagram blok proses dari grafik pengaruh: diagram blok menekankan bagian dan aliran proses, sedangkan grafik pengaruh menekankan peubah serta arah pengaruhnya. Diagram yang baik perlu memiliki arti simbol yang dijelaskan dan dapat diterjemahkan menjadi hubungan kuantitatif (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>R</em> adalah curah hujan dalam mm/hari, <em>A</em> luas lahan dalam m², dan <em>V</em> volume air yang tertampung dalam m³. Dalam grafik pengaruh, panah <em>R → V</em> menyatakan bahwa perubahan curah hujan dapat memengaruhi volume tertampung; panah itu sendiri belum menetapkan bentuk atau besar pengaruh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menetapkan batas sistem dan memilih peubah yang relevan. Gambar simpul untuk setiap peubah atau komponen, tambahkan panah sesuai mekanisme, beri label arah aliran dan satuan, lalu periksa apakah setiap panah memiliki penjelasan. Jika diasumsikan hujan merata dan seluruh air tertampung selama satu hari, volume hujan dapat ditulis <em>V = (R/1000)A</em>, karena 1 mm = 0,001 m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lahan seluas 200 m², curah hujan 15 mm dalam sehari menghasilkan volume hujan <em>V = (15/1000) × 200 = 3</em> m³ sebelum memperhitungkan limpasan atau penyerapan. Diagram sederhananya memuat <em>R → V</em> dan <em>A → V</em>. Latihan terarah: gambarkan hubungan antara jumlah pekerja, jam kerja per pekerja, dan total jam kerja untuk 6 pekerja yang bekerja 7 jam masing-masing; tuliskan pula persamaan total jam kerjanya (Meerschaert, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Diagram dibahas sebagai alat bantu konseptual dan komunikasi. Analisis jaringan diskret lanjutan atau metode komputasi untuk sistem besar tidak termasuk cakupan subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Diagram membantu meninjau asumsi mekanisme pada Subbab A dan struktur neraca pada Subbab B. Hubungan yang sudah diperiksa secara visual dapat ditulis sebagai persamaan dan kendala dalam model formal.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan setiap panah sebagai hubungan sebab-akibat yang telah terbukti; panah hanya mencatat asumsi atau mekanisme yang diajukan. Kesalahan lain ialah tidak memberi label satuan, menghilangkan batas sistem, atau memasukkan peubah yang tidak berhubungan dengan pertanyaan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa konsistensi</h3></summary>
-
+  <summary><h3>D. Memeriksa konsistensi tanda, satuan, dan kelayakan ekstrem persamaan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemeriksaan awal terhadap persamaan melalui makna tanda, kesesuaian satuan, dan perilaku pada nilai ekstrem sederhana. Pemeriksaan tersebut dapat mengungkap kesalahan formulasi, tetapi tidak dengan sendirinya membuktikan bahwa model sesuai dengan kenyataan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa konsistensi secara tepat dalam rangkaian membangun hubungan antarpuebah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa konsistensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa konsistensi dalam membangun hubungan antarpuebah</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa konsistensi dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — memeriksa konsistensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membangun hubungan antarpuebah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa konsistensi bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa konsistensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membangun hubungan antarpuebah diambil kasus yang memuat memeriksa konsistensi, lalu memeriksa konsistensi dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa konsistensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa konsistensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membangun hubungan antarpuebah. Ruang subbab sebelumnya ("Contoh dua hubungan") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua hubungan" sebagai bekal masuk; tanpa bekal itu, memeriksa konsistensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan membangun hubungan antarpuebah dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah persamaan yang dibangun konsisten secara aljabar dan fisik sebelum digunakan untuk menghitung atau ditafsirkan.</p>
+  <h4>Poin bahasan</h4><p>Periksa arti tanda positif dan negatif, pastikan satuan semua suku yang dijumlahkan cocok, dan uji persamaan pada kondisi awal, masukan nol, atau nilai batas yang masuk akal. Pemeriksaan dimensi dan perilaku batas merupakan alat penting untuk menemukan kekeliruan dalam model matematika (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis satuan membandingkan dimensi besaran pada kedua ruas persamaan. Misalnya, jika <em>m</em> diukur dalam kilogram, <em>v</em> dalam meter per detik, dan <em>t</em> dalam detik, maka satuan <em>m + vt</em> tidak konsisten karena kilogram tidak dapat dijumlahkan dengan meter.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk suatu persamaan, periksa secara berurutan: apakah tanda setiap kontribusi sesuai mekanisme; apakah semua suku dalam penjumlahan memiliki satuan sejenis; apakah satuan kedua ruas cocok; dan apakah hasil untuk kondisi khusus tetap masuk akal. Pada neraca <em>S<sub>akhir</sub> = S<sub>awal</sub> + IΔt − OΔt</em>, suku <em>IΔt</em> dan <em>OΔt</em> sama-sama memiliki satuan massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika <em>S<sub>awal</sub> = 40</em> kg, <em>I = 6</em> kg/jam, <em>O = 9</em> kg/jam, dan <em>Δt = 2</em> jam, model memberi <em>S<sub>akhir</sub> = 40 + 12 − 18 = 34</em> kg. Tanda keluaran mengurangi simpanan dan semua suku bersatuan kilogram. Latihan terarah: periksa konsistensi satuan persamaan <em>d = 12 m + (3 m/s)(4 s)</em> dan hitung nilai <em>d</em> (Giordano et al., 2014).</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan di sini bersifat dasar dan tidak mencakup analisis ketidakpastian, pembuktian matematis, atau validasi empiris yang memerlukan data dan rancangan pengujian tersendiri.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan ini dilakukan setelah hubungan disusun dan sebelum model dirakit atau digunakan lebih lanjut. Temuan yang tidak konsisten dapat mengharuskan revisi asumsi, diagram, atau persamaan dalam siklus pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap satuan yang cocok sudah membuktikan model benar, mengabaikan nilai negatif yang tidak mungkin untuk besaran tertentu, atau menguji hanya satu kondisi. Pemeriksaan perlu diperlakukan sebagai penyaring awal, bukan pengganti validasi terhadap data dan konteks.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Merakit sistem persamaan atau kendala menjadi model formal pertama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum hubungan yang telah diidentifikasi menjadi model formal awal yang memuat persamaan, parameter, asumsi, dan kendala. Model tersebut merupakan rancangan yang dapat diselesaikan, ditafsirkan, divalidasi, dan direvisi, bukan representasi final yang dianggap berlaku tanpa batas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian membangun hubungan antarpuebah. Pada akhir subbab, pembaca sanggup membedakan latihan menjalani satu putaran siklus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membangun hubungan antarpuebah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam membangun hubungan antarpuebah</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menjalani satu putaran siklus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (latihan menjalani satu putaran siklus) diurai lebih dulu, sebab kekeliruan pada membangun hubungan antarpuebah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menjalani satu putaran siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menjalani satu putaran siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membangun hubungan antarpuebah yang memuat latihan menjalani satu putaran siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada latihan menjalani satu putaran siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menjalani satu putaran siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menjalani satu putaran siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membangun hubungan antarpuebah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa konsistensi") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa konsistensi" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan beberapa hubungan antarpeubah secara konsisten sehingga pertanyaan masalah dapat diterjemahkan menjadi persoalan matematika yang jelas.</p>
+  <h4>Poin bahasan</h4><p>Nyatakan peubah yang dicari, tetapkan parameter dan nilai awal, tulis persamaan yang menghubungkan peubah, sertakan kendala yang relevan, lalu periksa apakah jumlah informasi cukup untuk menyelesaikan pertanyaan. Model perlu menyatakan asumsi dan batas penerapannya agar hasil dapat ditafsirkan secara tepat (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem persamaan adalah kumpulan persamaan yang harus dipenuhi secara bersamaan. Kendala adalah syarat tambahan yang membatasi nilai peubah, misalnya <em>x ≥ 0</em> untuk jumlah barang. Parameter dianggap diketahui dalam penyelesaian model awal, sedangkan peubah tak diketahui ditentukan dari persamaan dan kendala.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun daftar peubah dan parameter, tulis persamaan dari mekanisme atau neraca, tambahkan kondisi awal dan kendala, lalu pastikan seluruh hubungan menggunakan definisi serta satuan yang konsisten. Setelah model ditulis, selesaikan sesuai tujuan masalah; kemudian tafsirkan hasil dalam konteks dan tinjau apakah asumsi perlu direvisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah acara menjual 30 tiket dewasa seharga Rp20.000 dan 20 tiket anak seharga Rp10.000. Jika <em>a</em> menyatakan jumlah tiket dewasa dan <em>c</em> jumlah tiket anak, model penerimaan adalah <em>R = 20.000a + 10.000c</em>, dengan kendala <em>a = 30</em> dan <em>c = 20</em>. Maka <em>R = Rp800.000</em>. Latihan terarah: sebuah tempat parkir menerima Rp5.000 per sepeda motor dan Rp10.000 per mobil; jika ada 12 sepeda motor dan 8 mobil, tuliskan model penerimaan serta hitung totalnya (Bender, 1991).</p>
+  <h4>Batas Cakupan</h4><p>Fokusnya adalah perakitan model formal pertama dari hubungan yang sederhana dan kendala yang dinyatakan langsung. Pembahasan tidak mencakup algoritma optimasi, klasifikasi jenis model, atau teknik penyelesaian lanjutan untuk model diskret.</p>
+  <h4>Keterkaitan</h4><p>Model formal menyatukan hasil penerjemahan verbal, neraca, diagram, dan pemeriksaan konsistensi dari Subbab A–D. Setelah model terbentuk, siklus berlanjut ke penyelesaian, interpretasi, validasi, dan revisi apabila hasil atau asumsi tidak memadai.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah memasukkan hubungan yang tidak didukung deskripsi masalah, melupakan kendala, atau menganggap penyelesaian aljabar otomatis menjawab pertanyaan nyata. Catat asumsi, periksa konsistensi, dan tafsirkan jawaban sesuai satuan serta batas model.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian membangun hubungan antarpuebah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam membangun hubungan antarpuebah</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan langkah dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — memeriksa urutan langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membangun hubungan antarpuebah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan langkah bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membangun hubungan antarpuebah diambil kasus yang memuat memeriksa urutan langkah, lalu memeriksa urutan langkah dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membangun hubungan antarpuebah. Ruang subbab sebelumnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menjalani satu putaran siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membangun hubungan antarpuebah untuk dipakai pada bab berikutnya, "Menyelesaikan model". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan membangun hubungan antarpuebah dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa urutan langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa urutan langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Menyelesaikan model</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui memilih cara penyelesaian; Contoh penyelesaian tangan; Memeriksa satuan hasil; Mencatat langkah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyelesaikan model sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Menyelesaikan Model dengan Tepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara memilih dan menjalankan strategi penyelesaian untuk model yang telah dirumuskan, lalu memeriksa hasilnya terhadap domain serta kendala praktis. Cakupan terbatas pada penyelesaian dan dokumentasi langkah kerja dalam siklus pemodelan; klasifikasi jenis model, proporsionalitas dan kesamaan bentuk, kalkulus multivariabel, serta pemodelan diskret lanjutan dibahas di buku lain.</p>
   <details>
-  <summary><h3>A. Memilih cara penyelesaian</h3></summary>
-
+  <summary><h3>A. Menyiapkan strategi penyelesaian sesuai jenis persamaan hasil perumusan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membantu memilih prosedur berdasarkan bentuk persamaan yang muncul dari perumusan, tanpa membahas klasifikasi jenis model secara menyeluruh. Strategi dipilih dengan mempertimbangkan variabel yang dicari, data yang tersedia, serta ketelitian yang diperlukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih cara penyelesaian secara tepat dalam rangkaian menyelesaikan model. Pada akhir subbab, pembaca sanggup membedakan memilih cara penyelesaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih cara penyelesaian dalam menyelesaikan model</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih cara penyelesaian sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memilih cara penyelesaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyelesaikan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih cara penyelesaian diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih cara penyelesaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih cara penyelesaian dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memilih cara penyelesaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih cara penyelesaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih cara penyelesaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyelesaikan model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh penyelesaian tangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih cara penyelesaian meletakkan bekal bagi seluruh rangkaian menyelesaikan model. Ke depan, hasilnya diteruskan ke "Contoh penyelesaian tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih cara penyelesaian sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih cara penyelesaian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyelesaikan model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan urutan kerja yang sesuai sebelum melakukan perhitungan, sehingga penyelesaian model efisien, dapat diperiksa, dan tetap sejalan dengan pertanyaan nyata yang hendak dijawab.</p>
+  <h4>Poin bahasan</h4><p>Kenali bentuk persamaan dan besaran yang belum diketahui; tentukan apakah penyelesaian dapat diperoleh secara aljabar, memerlukan pendekatan numerik, atau memerlukan analisis perubahan terhadap waktu. Periksa satuan, data, asumsi, serta bentuk jawaban yang dibutuhkan, misalnya satu nilai, titik potong, atau fungsi waktu (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan model adalah hubungan matematis yang mewakili aspek tertentu dari masalah. Variabel tak diketahui dilambangkan, misalnya, dengan <em>x</em>; parameter yang dianggap tetap dengan <em>a</em>; dan fungsi waktu dengan <em>y(t)</em>. Solusi numerik adalah nilai hampiran yang memenuhi persamaan hingga toleransi yang ditentukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: (1) tulis kembali persamaan dan satuannya; (2) nyatakan besaran yang dicari; (3) pilih manipulasi aljabar bila persamaan dapat diisolasi secara langsung; (4) pilih prosedur numerik bila bentuknya tidak mudah diselesaikan secara tertutup; (5) tetapkan tingkat ketelitian; dan (6) simpan asumsi serta alasan pemilihan metode. Jangan memilih metode hanya karena mudah dihitung jika metode itu tidak menjawab pertanyaan model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model biaya sebuah layanan adalah <em>C(n) = 120 + 8n</em>, dengan <em>C</em> dalam ribuan rupiah dan <em>n</em> jumlah unit. Untuk anggaran 200 ribu rupiah, rumuskan strategi: cari <em>n</em> dari <em>200 = 120 + 8n</em>, lalu selesaikan secara aljabar. Latihan terarah: jika anggaran menjadi 240 ribu rupiah, tuliskan persamaan yang harus diselesaikan dan tentukan metode yang sesuai.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya memilih strategi penyelesaian berdasarkan persamaan yang telah dirumuskan. Pengelompokan dan klasifikasi jenis model dibahas dalam Buku 01, sedangkan model diskret lanjutan berada di Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Pemilihan strategi menghubungkan rumusan matematika dengan pelaksanaan perhitungan. Hasilnya menjadi masukan untuk pemeriksaan domain dan kendala praktis pada Subbab D, serta untuk validasi dan revisi iteratif dalam siklus pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mulai menghitung sebelum memastikan variabel yang dicari, mengabaikan satuan, memilih prosedur yang tidak sesuai dengan bentuk persamaan, atau menganggap hasil hampiran sebagai nilai eksak tanpa mencatat toleransinya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh penyelesaian tangan</h3></summary>
-
+  <summary><h3>B. Melaksanakan penurunan aljabar atau kalkulus langkah demi langkah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara menurunkan hasil aljabar atau menggunakan kalkulus satu variabel secara tertib dan dapat diperiksa. Pembahasan kalkulus multivariabel tidak termasuk cakupan buku ini.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh penyelesaian tangan secara tepat dalam rangkaian menyelesaikan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh penyelesaian tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh penyelesaian tangan dalam menyelesaikan model</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh penyelesaian tangan dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (contoh penyelesaian tangan) diurai lebih dulu, sebab kekeliruan pada menyelesaikan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh penyelesaian tangan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh penyelesaian tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan model diambil kasus yang memuat contoh penyelesaian tangan, lalu contoh penyelesaian tangan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh penyelesaian tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh penyelesaian tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan model. Ruang subbab sebelumnya ("Memilih cara penyelesaian") dan subbab berikutnya ("Memeriksa satuan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih cara penyelesaian" sebagai bekal masuk; tanpa bekal itu, contoh penyelesaian tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyelesaikan model dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh penyelesaian tangan, kekeliruan khas pembaca adalah tertukar antara contoh penyelesaian tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Melaksanakan manipulasi persamaan dengan langkah yang sah, menyatakan alasan setiap perubahan, dan mempertahankan makna variabel serta satuan sepanjang perhitungan.</p>
+  <h4>Poin bahasan</h4><p>Uraikan operasi aljabar secara berurutan, gunakan turunan untuk menemukan laju perubahan atau kandidat optimum satu variabel, dan substitusikan kembali hasil ke persamaan awal. Setiap operasi harus diterapkan secara konsisten pada kedua ruas persamaan (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Turunan <em>f′(x)</em> menyatakan laju perubahan sesaat fungsi <em>f</em> terhadap <em>x</em>. Titik stasioner adalah nilai <em>x</em> yang memenuhi <em>f′(x) = 0</em> atau ketika turunan tidak terdefinisi, sepanjang nilai itu berada dalam domain yang relevan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk persamaan <em>ax + b = c</em>, kurangi <em>b</em> dari kedua ruas, lalu bagi kedua ruas dengan <em>a</em> jika <em>a ≠ 0</em>. Untuk mencari kandidat optimum fungsi satu variabel, tentukan domain, hitung <em>f′(x)</em>, selesaikan <em>f′(x) = 0</em>, lalu periksa kandidat terhadap batas domain dan nilai fungsi. Substitusi hasil akhir ke persamaan asal sebagai pemeriksaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika <em>3x + 5 = 20</em>, kurangi 5 pada kedua ruas sehingga <em>3x = 15</em>, lalu bagi 3 dan peroleh <em>x = 5</em>. Pemeriksaan memberi <em>3(5) + 5 = 20</em>. Latihan terarah: selesaikan <em>4x − 7 = 17</em> dengan menuliskan setiap operasi pada kedua ruas, lalu periksa hasilnya.</p>
+  <h4>Batas Cakupan</h4><p>Kalkulus yang digunakan dibatasi pada fungsi satu variabel dan langkah dasar untuk laju perubahan atau kandidat optimum. Kalkulus multivariabel termasuk cabang Calculus Buku 40.</p>
+  <h4>Keterkaitan</h4><p>Penurunan yang runtut menghasilkan nilai atau hubungan yang dapat ditafsirkan pada konteks masalah. Langkah-langkahnya juga menyediakan jejak untuk audit ulang dan untuk menemukan bagian yang perlu direvisi jika hasil tidak sesuai data.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi melakukan operasi hanya pada satu ruas, membagi dengan ekspresi yang mungkin bernilai nol tanpa memeriksanya, menghilangkan satuan, serta menyebut titik stasioner sebagai optimum tanpa memeriksa domain dan nilai fungsi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa satuan hasil</h3></summary>
-
+  <summary><h3>C. Menghitung solusi titik potong, titik optimum, atau trajektori waktu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mempraktikkan perhitungan tiga bentuk keluaran yang lazim: titik potong, kandidat optimum, dan perubahan besaran terhadap waktu. Contoh dibatasi pada persamaan dasar dan fungsi satu variabel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan hasil secara tepat dalam rangkaian menyelesaikan model. Pada akhir subbab, pembaca sanggup membedakan memeriksa satuan hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa satuan hasil dalam menyelesaikan model</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa satuan hasil, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa satuan hasil) diurai lebih dulu, sebab kekeliruan pada menyelesaikan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa satuan hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa satuan hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyelesaikan model yang memuat memeriksa satuan hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada memeriksa satuan hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa satuan hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa satuan hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan model. Ruang subbab sebelumnya ("Contoh penyelesaian tangan") dan subbab berikutnya ("Mencatat langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh penyelesaian tangan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa satuan hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghasilkan solusi yang menjawab pertanyaan model, memilih bentuk hitungan yang tepat, dan menyajikan hasil dengan ketelitian serta satuan yang sesuai.</p>
+  <h4>Poin bahasan</h4><p>Titik potong diperoleh dengan menyamakan dua hubungan; titik optimum dicari dengan memeriksa kandidat dan batas domain; trajektori waktu dihitung dengan mengevaluasi fungsi pada waktu yang diminta. Hasil hitung tetap perlu ditafsirkan dan dibandingkan dengan kondisi nyata (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik potong dua grafik adalah pasangan nilai yang memenuhi kedua persamaan. Titik optimum adalah titik maksimum atau minimum pada domain yang ditetapkan. Trajektori <em>y(t)</em> menyatakan nilai besaran <em>y</em> sebagai fungsi waktu <em>t</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua fungsi <em>f(x)</em> dan <em>g(x)</em>, cari titik potong dengan menyelesaikan <em>f(x) = g(x)</em>. Untuk optimum fungsi terdiferensialkan satu variabel, cari kandidat dari <em>f′(x) = 0</em>, lalu bandingkan nilai fungsi pada kandidat dan batas domain. Untuk trajektori, masukkan nilai waktu ke dalam <em>y(t)</em> dan catat satuannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua biaya, dalam ribuan rupiah, diberikan oleh <em>C₁(n) = 20 + 5n</em> dan <em>C₂(n) = 50 + 2n</em>. Titik potong memenuhi <em>20 + 5n = 50 + 2n</em>, sehingga <em>3n = 30</em>, <em>n = 10</em>, dan biaya pada titik itu adalah 70 ribu rupiah. Latihan terarah: tentukan titik potong <em>y = 12 + 3x</em> dan <em>y = 32 + x</em>, lalu hitung nilai <em>y</em> pada titik tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Contoh hanya mencakup penyelesaian aljabar dan fungsi satu variabel pada konteks sederhana. Pembahasan tidak mencakup proporsionalitas atau kesamaan bentuk yang menjadi materi Buku 03, maupun kalkulus multivariabel.</p>
+  <h4>Keterkaitan</h4><p>Solusi kuantitatif menyediakan bahan untuk interpretasi: titik potong dapat menunjukkan kesetaraan dua pilihan, sedangkan nilai optimum atau trajektori dapat menjawab pertanyaan tentang kinerja dan perubahan. Tahap berikutnya ialah memeriksa kelayakan hasil pada konteks masalah.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah berhenti pada nilai variabel tanpa menghitung besaran yang diminta, tidak membandingkan kandidat optimum dengan batas domain, atau melaporkan angka tanpa satuan dan konteks.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat langkah</h3></summary>
-
+  <summary><h3>D. Memeriksa solusi matematis terhadap domain dan kendala praktis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan solusi yang memenuhi persamaan dari solusi yang layak menurut konteks. Pemeriksaan mencakup domain, satuan, batas operasional, dan kewajaran hasil sebelum kesimpulan dibuat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah secara tepat dalam rangkaian menyelesaikan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah dalam menyelesaikan model</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat langkah dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (mencatat langkah) diurai lebih dulu, sebab kekeliruan pada menyelesaikan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat langkah bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan model diambil kasus yang memuat mencatat langkah, lalu mencatat langkah dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan model. Ruang subbab sebelumnya ("Memeriksa satuan hasil") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa satuan hasil" sebagai bekal masuk; tanpa bekal itu, mencatat langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyelesaikan model dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat langkah, kekeliruan khas pembaca adalah tertukar antara mencatat langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan solusi dapat diterima secara matematis dan praktis, serta mengenali kapan model atau asumsi perlu diperbaiki.</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah hasil berada dalam domain fungsi, memenuhi syarat yang digunakan selama manipulasi, dan sesuai dengan batas konteks seperti jumlah benda yang tidak negatif atau waktu pengamatan yang terbatas. Bandingkan pula hasil dengan satuan dan rentang data yang mendasari model (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain adalah himpunan masukan yang diperbolehkan bagi suatu fungsi atau persamaan. Kendala praktis adalah syarat dari konteks nyata, misalnya <em>n ≥ 0</em> untuk jumlah barang atau <em>0 ≤ t ≤ 8</em> untuk rentang waktu pengamatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun daftar pemeriksaan: (1) substitusikan solusi ke persamaan asal; (2) pastikan penyebut tidak nol dan operasi akar atau logaritma sah bila muncul; (3) uji domain; (4) uji kendala praktis; (5) periksa satuan dan pembulatan; dan (6) jelaskan apakah hasil ditolak, diterima, atau memerlukan revisi asumsi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model jumlah pelanggan adalah <em>N(t) = 40 − 5t</em>, dengan <em>t</em> dalam jam dan domain pengamatan <em>0 ≤ t ≤ 8</em>. Pada <em>t = 9</em>, model memberi <em>N(9) = −5</em>, tetapi nilai itu berada di luar domain pengamatan dan jumlah pelanggan negatif tidak bermakna secara praktis. Latihan terarah: periksa apakah prediksi <em>N(6) = 10</em> layak menurut domain dan kendala jumlah pelanggan.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan ini berfokus pada kelayakan solusi model sederhana dan tidak menggantikan validasi empiris menyeluruh. Model diskret lanjutan termasuk Matematika Diskrit Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Hasil pemeriksaan menentukan apakah solusi dapat ditafsirkan, perlu dibatasi pada domain yang lebih sempit, atau menjadi alasan untuk merevisi asumsi dan rumusan. Dengan demikian, pemeriksaan ini menghubungkan penyelesaian dengan validasi serta revisi iteratif dalam siklus pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerima setiap akar persamaan sebagai jawaban, mengabaikan rentang data, menganggap jumlah atau waktu dapat bernilai negatif tanpa alasan, serta membulatkan terlalu dini sehingga solusi tidak lagi memenuhi kendala.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>E. Mencatat langkah kerja perhitungan agar dapat diaudit ulang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menyimpan jejak perhitungan agar orang lain dapat menelusuri asal, metode, dan pemeriksaan hasil. Pencatatan tidak menggantikan penilaian terhadap kesesuaian model dengan masalah nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian menyelesaikan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam menyelesaikan model</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan langkah, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa urutan langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyelesaikan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyelesaikan model yang memuat memeriksa urutan langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa urutan langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan model. Ruang subbab sebelumnya ("Mencatat langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyelesaikan model untuk dipakai pada bab berikutnya, "Menafsirkan hasil". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun catatan yang cukup lengkap untuk mengulang perhitungan, menemukan kesalahan, dan membandingkan hasil apabila data atau asumsi berubah.</p>
+  <h4>Poin bahasan</h4><p>Catat pertanyaan yang dijawab, persamaan dan sumber nilainya, definisi variabel, satuan, asumsi, metode, langkah antara, pembulatan, serta pemeriksaan akhir. Catatan transparan mendukung evaluasi dan komunikasi proses pemodelan (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jejak perhitungan adalah rekaman terstruktur dari masukan hingga hasil akhir, termasuk keputusan metode dan pemeriksaan. Notasi dan satuan harus konsisten, sedangkan nilai yang berasal dari data, asumsi, atau hasil hitung perlu dibedakan dengan jelas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan format catatan: (1) tujuan hitung; (2) data dan satuan; (3) persamaan model; (4) asumsi serta domain; (5) metode yang dipilih; (6) langkah hitung berurutan; (7) hasil dengan satuan dan ketelitian; (8) substitusi atau pemeriksaan; dan (9) catatan keterbatasan atau revisi yang diperlukan. Simpan nilai sebelum pembulatan bila presisi berpengaruh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan ringkas untuk <em>3x + 5 = 20</em>: tujuan mencari <em>x</em>; persamaan dan angka diketahui; operasi kedua ruas: <em>3x + 5 − 5 = 20 − 5</em>, sehingga <em>3x = 15</em>; bagi kedua ruas dengan 3, sehingga <em>x = 5</em>; pemeriksaan: <em>3(5) + 5 = 20</em>; kesimpulan: solusi memenuhi persamaan. Latihan terarah: buat catatan dengan format yang sama untuk <em>2x + 9 = 25</em>, termasuk pemeriksaan substitusi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pencatatan perhitungan manual atau komputasi sederhana, bukan desain perangkat lunak atau sistem pengelolaan data. Fokusnya adalah keterlacakan langkah dalam penyelesaian model.</p>
+  <h4>Keterkaitan</h4><p>Jejak yang dapat diaudit membantu menghubungkan rumusan, penyelesaian, interpretasi, validasi, dan revisi. Jika hasil berubah, pencatatan memudahkan penentuan apakah penyebabnya berasal dari data, asumsi, metode, atau langkah hitung.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi hanya mencatat jawaban akhir, tidak menyertakan satuan atau asumsi, menghilangkan langkah yang mengubah persamaan, dan tidak mencatat pemeriksaan sehingga hasil sulit diverifikasi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Menafsirkan hasil</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui menerjemahkan angka ke bahasa masalah; Contoh tafsiran; Menandai hasil janggal; Menyusun kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menafsirkan hasil sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Menafsirkan hasil dengan tepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengembalikan hasil matematika ke konteks masalah, mengubahnya menjadi rekomendasi yang terukur, dan menyatakan batas keberlakuannya. Cakupan dibatasi pada interpretasi dalam siklus pemodelan, termasuk kehati-hatian terhadap klaim sebab-akibat; bab ini tidak mengembangkan klasifikasi jenis model atau teknik kalkulus multivariabel.</p>
   <details>
-  <summary><h3>A. Menerjemahkan angka ke bahasa masalah</h3></summary>
-
+  <summary><h3>A. Menerjemahkan simbol dan angka solusi kembali ke konteks masalah nyata</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menautkan variabel, satuan, dan hasil perhitungan dengan besaran yang benar-benar diamati dalam masalah. Penafsiran harus mempertahankan makna dan satuan yang ditetapkan saat merumuskan model (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menerjemahkan angka ke bahasa masalah secara tepat dalam rangkaian menafsirkan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menerjemahkan angka ke bahasa masalah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menerjemahkan angka ke bahasa masalah dalam menafsirkan hasil</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menerjemahkan angka ke bahasa masalah sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — menerjemahkan angka ke bahasa masalah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menafsirkan hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menerjemahkan angka ke bahasa masalah diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menerjemahkan angka ke bahasa masalah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menerjemahkan angka ke bahasa masalah dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menerjemahkan angka ke bahasa masalah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menerjemahkan angka ke bahasa masalah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menerjemahkan angka ke bahasa masalah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menafsirkan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menerjemahkan angka ke bahasa masalah meletakkan bekal bagi seluruh rangkaian menafsirkan hasil. Ke depan, hasilnya diteruskan ke "Contoh tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menerjemahkan angka ke bahasa masalah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menerjemahkan angka ke bahasa masalah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menafsirkan hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan arti solusi secara kontekstual, bukan hanya mengulang nilai numeriknya, serta memastikan pembaca memahami besaran yang diperkirakan dan satuannya.</p>
+  <h4>Poin bahasan</h4><p>Nyatakan kembali arti setiap variabel; cantumkan satuan; bedakan nilai masukan, parameter, dan keluaran; serta jelaskan apakah hasil merupakan jumlah, laju, waktu, jarak, atau besaran lain. Periksa apakah nilai solusi masuk akal dalam konteks yang dideskripsikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel adalah lambang bagi besaran yang dapat berubah; parameter adalah nilai yang dianggap tetap untuk perhitungan tertentu. Jika d menyatakan jarak dalam kilometer dan t menyatakan waktu dalam jam, maka v = d/t menyatakan laju dalam kilometer per jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: tuliskan solusi simbolis, substitusikan nilai beserta satuannya, hitung, lalu nyatakan hasil dalam kalimat kontekstual. Periksa konsistensi satuan, misalnya kilometer dibagi jam menghasilkan kilometer per jam, dan jangan memberi hasil lebih banyak angka penting daripada yang didukung data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah kendaraan menempuh 120 km dalam 2 jam, maka v = d/t = 120 km ÷ 2 jam = 60 km/jam. Artinya, laju rata-rata perjalanan tersebut adalah 60 km/jam, bukan bahwa kendaraan selalu bergerak pada laju itu setiap saat. Latihan terarah: sebuah pompa mengalirkan 36 liter air dalam 3 menit; hitung laju rata-ratanya dan tuliskan maknanya beserta satuan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menafsirkan keluaran yang telah diperoleh dan tidak membahas pemilihan kelas model, yang menjadi cakupan Buku 01. Pembahasan juga tidak mengembangkan proporsionalitas dan kesamaan bentuk, yang menjadi cakupan Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Penafsiran menghubungkan fase penyelesaian dengan interpretasi dalam siklus pemodelan. Jika satuan atau arti variabel tidak cocok dengan konteks, hasilnya menjadi alasan untuk meninjau kembali rumusan matematika (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut angka tanpa satuan, menukar arti variabel, atau menyimpulkan bahwa nilai rata-rata berlaku pada setiap saat. Hindari pula memperlakukan hasil model sebagai pengukuran langsung apabila hasil itu sebenarnya merupakan perkiraan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tafsiran</h3></summary>
-
+  <summary><h3>B. Membedakan makna matematis dengan implikasi operasional bagi pengguna</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan pernyataan yang secara langsung didukung oleh perhitungan dari keputusan praktis yang mungkin dibuat pengguna. Pembedaan tersebut mencegah keluaran model dianggap sebagai instruksi otomatis (Bender, 1991).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tafsiran secara tepat dalam rangkaian menafsirkan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tafsiran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tafsiran dalam menafsirkan hasil</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tafsiran sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — contoh tafsiran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menafsirkan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tafsiran diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tafsiran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tafsiran dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh tafsiran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tafsiran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tafsiran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menafsirkan hasil. Ruang subbab sebelumnya ("Menerjemahkan angka ke bahasa masalah") dan subbab berikutnya ("Menandai hasil janggal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menerjemahkan angka ke bahasa masalah" sebagai bekal masuk; tanpa bekal itu, contoh tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai hasil janggal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tafsiran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca memisahkan arti matematis suatu hasil dari konsekuensi operasionalnya, termasuk pertimbangan yang tidak termuat dalam model.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan apa yang dihitung model, siapa yang dapat menggunakan informasi itu, dan faktor praktis apa yang masih perlu diperiksa. Pertimbangan biaya, keselamatan, kapasitas, aturan, dan preferensi pengguna dapat memengaruhi keputusan meskipun tidak muncul dalam persamaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Makna matematis adalah arti suatu keluaran menurut definisi variabel dan hubungan dalam model. Implikasi operasional adalah kemungkinan penggunaan keluaran tersebut untuk merencanakan atau mengambil tindakan dalam situasi nyata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumus tidak dengan sendirinya menentukan tindakan. Untuk menghubungkan keluaran dengan keputusan, nyatakan hasil, sebutkan asumsi yang diperlukan, identifikasi kendala operasional, lalu rumuskan pilihan sebagai rekomendasi bersyarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model persediaan memperkirakan kebutuhan 48 kotak per minggu. Makna matematisnya adalah perkiraan kebutuhan mingguan sebesar 48 kotak berdasarkan masukan dan asumsi model; implikasi operasionalnya dapat berupa menyiapkan stok mendekati 48 kotak, tetapi jadwal pengiriman, ruang gudang, dan stok pengaman tetap perlu dipertimbangkan. Latihan terarah: model memperkirakan 75 penumpang per jam pada halte; tuliskan satu kalimat makna matematis dan satu pertimbangan operasional sebelum menentukan kapasitas layanan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan kebijakan organisasi atau menggantikan penilaian ahli yang relevan. Fokusnya adalah menyatakan dengan jelas jarak antara hasil hitung dan keputusan pengguna.</p>
+  <h4>Keterkaitan</h4><p>Pemisahan ini melengkapi interpretasi dan menjadi penghubung menuju rekomendasi tindakan. Jika pertimbangan operasional menunjukkan bahwa asumsi model tidak sesuai, siklus pemodelan perlu kembali ke deskripsi masalah atau rumusan matematika (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap nilai keluaran sebagai keputusan final, atau mengabaikan kendala pengguna karena tidak tercantum dalam persamaan. Hindari pula menyamakan ketepatan aritmetika dengan kelayakan tindakan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menandai hasil janggal</h3></summary>
-
+  <summary><h3>C. Menyusun rekomendasi tindakan yang konkret dan terukur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara menyampaikan rekomendasi yang ditautkan pada hasil model, dapat dilaksanakan, dan bisa dievaluasi. Rekomendasi harus tetap menyebut kondisi dan asumsi yang mendasarinya (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai hasil janggal secara tepat dalam rangkaian menafsirkan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai hasil janggal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai hasil janggal dalam menafsirkan hasil</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai hasil janggal, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — menandai hasil janggal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menafsirkan hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai hasil janggal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai hasil janggal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan hasil yang memuat menandai hasil janggal: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menandai hasil janggal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai hasil janggal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai hasil janggal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menafsirkan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tafsiran") dan subbab berikutnya ("Menyusun kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tafsiran" sebagai bekal masuk; tanpa bekal itu, menandai hasil janggal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengubah interpretasi hasil menjadi tindakan yang jelas tanpa menyembunyikan ketidakpastian atau keterbatasan model.</p>
+  <h4>Poin bahasan</h4><p>Rekomendasi yang berguna menyebut tindakan, besaran sasaran, jangka waktu, pihak yang bertanggung jawab bila relevan, serta ukuran untuk menilai hasil. Gunakan bahasa bersyarat apabila tindakan hanya layak di bawah asumsi tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Indikator adalah besaran yang dipantau untuk menilai pelaksanaan atau hasil tindakan. Sasaran terukur memiliki nilai dan periode yang jelas, misalnya mengurangi waktu tunggu rata-rata dari 12 menit menjadi paling lama 10 menit dalam empat minggu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun rekomendasi dengan pola: berdasarkan hasil model, lakukan tindakan tertentu pada skala tertentu selama periode tertentu; pantau indikator yang ditetapkan; lalu tinjau hasil terhadap sasaran. Jika perubahan aktual menyimpang dari perkiraan, catat penyebab yang mungkin dan pertimbangkan revisi model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model memperkirakan bahwa 3 petugas dapat melayani 90 pelanggan dalam satu giliran kerja 6 jam, dengan asumsi kedatangan merata. Rekomendasi terukur: uji penjadwalan 3 petugas selama satu minggu dan catat jumlah pelanggan serta waktu tunggu; tinjau kembali jika waktu tunggu rata-rata melebihi 10 menit. Latihan terarah: model memperkirakan kebutuhan 24 kilogram bahan per hari; rumuskan tindakan, periode uji, dan satu indikator untuk memeriksa kecukupan persediaan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada penyampaian rekomendasi dari hasil model, bukan pada optimasi keputusan atau analisis biaya yang lebih luas. Kelayakan rekomendasi tetap bergantung pada batasan nyata yang perlu diperiksa pengguna.</p>
+  <h4>Keterkaitan</h4><p>Rekomendasi menghubungkan interpretasi dengan validasi melalui pemantauan hasil pelaksanaan. Data yang terkumpul dapat digunakan untuk membandingkan keluaran model dengan keadaan nyata dan, bila perlu, memulai revisi iteratif (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memberi anjuran tanpa sasaran, waktu, atau ukuran evaluasi. Hindari pula menyatakan rekomendasi seolah-olah pasti berhasil ketika hasil model bergantung pada asumsi yang belum diuji.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun kesimpulan</h3></summary>
-
+  <summary><h3>D. Menjelaskan kondisi keberlakuan dan sensitivitas kesimpulan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan bahwa kesimpulan model berlaku dalam kondisi tertentu dan dapat berubah ketika masukan atau asumsi berubah. Pemeriksaan sensitivitas membantu menunjukkan bagian kesimpulan yang relatif kuat maupun yang perlu diwaspadai (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kesimpulan secara tepat dalam rangkaian menafsirkan hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kesimpulan dalam menafsirkan hasil</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun kesimpulan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (menyusun kesimpulan) diurai lebih dulu, sebab kekeliruan pada menafsirkan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan hasil yang memuat menyusun kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada menyusun kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menafsirkan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai hasil janggal") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai hasil janggal" sebagai bekal masuk; tanpa bekal itu, menyusun kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun kesimpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan kondisi yang diperlukan agar kesimpulan layak digunakan serta menilai secara sederhana dampak perubahan masukan terhadap keluaran.</p>
+  <h4>Poin bahasan</h4><p>Catat rentang waktu, populasi, lokasi, dan asumsi yang relevan; jelaskan masukan yang paling berpengaruh; dan bandingkan hasil pada beberapa nilai masukan yang masuk akal. Sensitivitas keluaran tidak sama dengan bukti bahwa asumsi tersebut benar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Asumsi adalah kondisi yang diterima untuk membangun atau menggunakan model. Analisis sensitivitas adalah pemeriksaan perubahan keluaran akibat perubahan satu atau lebih masukan, sementara bagian lain ditahan tetap untuk tujuan perbandingan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk keluaran y = f(x), pilih nilai dasar x₀ dan nilai alternatif yang masuk akal, hitung f(x₀) serta f(x₁), lalu laporkan perubahan absolut f(x₁) − f(x₀). Jelaskan rentang masukan dan asumsi yang dipertahankan; jangan menafsirkan uji sederhana ini sebagai ukuran ketidakpastian lengkap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika biaya pengiriman dimodelkan dengan C = 5n + 20 ribu rupiah, dengan n jumlah paket, maka untuk n = 10 diperoleh C = 70 ribu rupiah. Jika jumlah paket naik menjadi 12, C = 80 ribu rupiah, naik 10 ribu rupiah; kesimpulan ini berlaku selama tarif per paket dan biaya tetap tidak berubah. Latihan terarah: gunakan rumus C = 4n + 15 ribu rupiah untuk membandingkan biaya pada n = 8 dan n = 10, lalu sebutkan satu asumsi yang perlu berlaku.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan di sini bersifat sederhana dan tidak menggantikan analisis statistik atau kuantifikasi ketidakpastian yang lebih lanjut. Kalkulus multivariabel berada di cabang Calculus Buku 40, sedangkan pemodelan diskret lanjutan berada dalam cakupan Matematika Diskrit Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Pernyataan kondisi keberlakuan membuat kesimpulan dapat diuji terhadap konteks nyata. Jika pemeriksaan menunjukkan keluaran peka terhadap masukan yang belum diketahui dengan baik, hal itu dapat memandu pengumpulan data tambahan atau revisi model (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyajikan kesimpulan tanpa menyebut rentang berlakunya, atau mengubah beberapa masukan sekaligus lalu menganggap penyebab perubahan keluaran sudah diketahui. Hindari menyatakan hasil pasti ketika hanya satu skenario masukan yang diperiksa.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Menghindari klaim sebab-akibat berlebihan dari keluaran model sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membatasi bahasa kesimpulan agar keluaran model tidak dianggap membuktikan hubungan sebab-akibat yang tidak diuji. Hubungan matematis atau pola pengamatan saja belum cukup untuk menetapkan penyebab (Bender, 1991).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menafsirkan hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menafsirkan hasil</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menafsirkan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menafsirkan hasil. Ruang subbab sebelumnya ("Menyusun kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kesimpulan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menafsirkan hasil untuk dipakai pada bab berikutnya, "Membandingkan dengan kenyataan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan bahasa yang sebanding dengan bukti dan struktur model, terutama ketika model hanya menggambarkan hubungan antara besaran.</p>
+  <h4>Poin bahasan</h4><p>Bedakan hubungan yang dimasukkan ke persamaan, keterkaitan yang terlihat pada data, dan klaim bahwa perubahan satu faktor menyebabkan perubahan faktor lain. Pertimbangkan faktor lain, urutan waktu, mekanisme yang masuk akal, serta rancangan pengumpulan data sebelum membuat klaim kausal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Asosiasi adalah keterkaitan antara dua besaran dalam data atau model. Klaim sebab-akibat menyatakan bahwa perubahan pada satu faktor menghasilkan perubahan pada faktor lain, dengan faktor relevan lainnya dipertimbangkan secara memadai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apa yang sebenarnya dihitung model dan dasar hubungan yang digunakan. Jika dasar kausal tidak tersedia, gunakan frasa seperti “berkaitan dengan”, “model memperkirakan”, atau “dalam asumsi model”, bukan “menyebabkan”. Nyatakan data atau pengujian tambahan yang diperlukan untuk mendukung klaim lebih kuat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model sederhana memperkirakan bahwa penjualan naik 20 unit untuk setiap tambahan 1 jam promosi; hasil perhitungan menunjukkan kenaikan 60 unit untuk tambahan 3 jam. Ini hanya keluaran berdasarkan hubungan yang diasumsikan dan belum membuktikan bahwa promosi menyebabkan seluruh kenaikan, karena misalnya perubahan harga atau musim dapat turut berperan. Latihan terarah: sebuah model menunjukkan bahwa penggunaan pupuk 2 kg lebih banyak berkaitan dengan panen 15 kg lebih besar; tuliskan kesimpulan yang berhati-hati dan satu faktor lain yang perlu diperiksa.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memberi panduan interpretasi, bukan metode lengkap untuk mengidentifikasi sebab-akibat. Penilaian kausal yang kuat memerlukan rancangan dan bukti yang sesuai dengan konteks penelitian.</p>
+  <h4>Keterkaitan</h4><p>Bahasa yang hati-hati menjaga agar interpretasi, rekomendasi, dan validasi tetap sejalan dengan dukungan model. Bukti baru atau ketidaksesuaian dengan kenyataan dapat mengarahkan siklus kembali pada deskripsi masalah, rumusan, atau asumsi (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah korelasi atau asumsi persamaan menjadi pernyataan sebab-akibat, serta mengabaikan faktor lain yang tidak dimodelkan. Hindari pula bahasa yang lebih pasti daripada data dan prosedur yang mendukungnya.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Membandingkan dengan kenyataan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui data pembanding; Selisih yang wajar; Contoh perbandingan; Memutuskan lanjut atau ulang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dengan kenyataan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara menguji keluaran model terhadap pengamatan nyata, menilai penyimpangan, dan menentukan apakah model cukup valid untuk tujuan tertentu. Pembahasan dibatasi pada evaluasi dalam siklus pemodelan; klasifikasi jenis model, proporsionalitas, kalkulus multivariabel, dan pemodelan diskret lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Data pembanding</h3></summary>
-
+  <summary><h3>A. Merancang uji validasi dengan data pengamatan independen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menyisihkan data pengamatan yang tidak digunakan saat menyusun atau menyesuaikan model. Pemisahan tersebut membantu menilai kemampuan model pada keadaan yang belum dipakai dalam proses pembentukan model (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan data pembanding secara tepat dalam rangkaian membandingkan dengan kenyataan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil data pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok data pembanding dalam membandingkan dengan kenyataan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah data pembanding, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — data pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dengan kenyataan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks data pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada data pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan kenyataan yang memuat data pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada data pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada data pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada data pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dengan kenyataan. Ruang subbab berikutnya ("Selisih yang wajar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, data pembanding meletakkan bekal bagi seluruh rangkaian membandingkan dengan kenyataan. Ke depan, hasilnya diteruskan ke "Selisih yang wajar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada data pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Merancang uji validasi yang adil dengan membandingkan prediksi model terhadap data independen, sehingga penilaian tidak hanya mencerminkan kecocokan terhadap data yang digunakan untuk membangun model.</p>
+  <h4>Poin bahasan</h4><p>Tentukan variabel yang diamati, satuan, rentang kondisi, dan waktu pengamatan. Pisahkan data kalibrasi dari data validasi sebelum parameter model disesuaikan; pastikan data validasi mewakili kondisi penggunaan model dan tidak bocor ke proses penyesuaian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data kalibrasi adalah pengamatan yang digunakan untuk menetapkan parameter model. Data validasi independen adalah pengamatan terpisah yang digunakan untuk menguji prediksi. Tuliskan pengamatan ke-i sebagai yᵢ dan prediksi model untuk kondisi yang sama sebagai ŷᵢ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat prosedur pengumpulan data, lalu tetapkan aturan pemisahan sebelum kalibrasi. Untuk setiap pengamatan validasi, masukkan kondisi masukan xᵢ ke model dan hitung ŷᵢ = f(xᵢ; θ), dengan θ parameter yang telah ditetapkan hanya dari data kalibrasi. Bandingkan ŷᵢ dengan yᵢ menggunakan ukuran galat yang sesuai dan periksa apakah kondisi uji mencakup rentang penggunaan yang direncanakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model memprediksi kebutuhan air harian berdasarkan suhu. Data kalibrasi mencakup hari bersuhu 20 °C dengan kebutuhan 12 L, 24 °C dengan 16 L, dan 28 °C dengan 20 L. Sebelum menyesuaikan model, sisihkan pengamatan independen pada 26 °C; jika pengamatan aktualnya 18 L dan model memprediksi 18 L, catat kecocokan pada kondisi uji tersebut. Latihan: rancang pemisahan kalibrasi dan validasi untuk enam pengamatan suhu 18, 20, 22, 24, 26, dan 28 °C, lalu jelaskan alasan pemilihan data validasi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas teknik eksperimen khusus bidang, rancangan pengambilan sampel yang kompleks, atau metode statistik inferensial. Fokusnya adalah pemisahan data dan prosedur perbandingan yang transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil uji independen menjadi masukan untuk penghitungan galat pada Subbab B dan diagnosis penyimpangan pada Subbab D. Validasi merupakan bagian dari siklus yang dapat memicu revisi model, bukan sekadar pemeriksaan akhir (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menggunakan kembali data kalibrasi sebagai satu-satunya bukti validitas, memilih data uji setelah melihat hasil yang menguntungkan, atau membandingkan prediksi dan pengamatan yang berbeda satuan maupun waktunya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Selisih yang wajar</h3></summary>
-
+  <summary><h3>B. Menghitung galat mutlak, galat relatif, dan residu prediksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan ukuran dasar untuk menyatakan selisih antara prediksi dan pengamatan. Perbedaan antara ukuran bertanda dan ukuran besar galat penting agar arah serta besarnya penyimpangan tidak tertukar (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih yang wajar secara tepat dalam rangkaian membandingkan dengan kenyataan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok selisih yang wajar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok selisih yang wajar dalam membandingkan dengan kenyataan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti selisih yang wajar sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (selisih yang wajar) diurai lebih dulu, sebab kekeliruan pada membandingkan dengan kenyataan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur selisih yang wajar diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi selisih yang wajar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus selisih yang wajar dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada selisih yang wajar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data selisih yang wajar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang selisih yang wajar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan kenyataan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Data pembanding") dan subbab berikutnya ("Contoh perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Data pembanding" sebagai bekal masuk; tanpa bekal itu, selisih yang wajar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil selisih yang wajar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada selisih yang wajar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membandingkan dengan kenyataan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dan menafsirkan galat mutlak, galat relatif, serta residu prediksi dengan satuan dan konvensi tanda yang jelas.</p>
+  <h4>Poin bahasan</h4><p>Galat mutlak menyatakan besar selisih dalam satuan variabel. Galat relatif membandingkan besar selisih dengan nilai pengamatan, sedangkan residu mempertahankan tanda agar menunjukkan apakah model terlalu rendah atau terlalu tinggi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pengamatan yᵢ dan prediksi ŷᵢ, residu didefinisikan sebagai eᵢ = yᵢ − ŷᵢ. Galat mutlak adalah |eᵢ|. Jika yᵢ ≠ 0, galat relatif adalah |eᵢ|/|yᵢ|, dan bentuk persentasenya diperoleh dengan mengalikan hasil tersebut dengan 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Samakan satuan prediksi dan pengamatan, hitung residu eᵢ = yᵢ − ŷᵢ, lalu hitung |eᵢ|. Jika pengamatan tidak nol, hitung galat relatif |eᵢ|/|yᵢ|. Laporkan nilai, satuan, dan konvensi tanda; bila pengamatan nol, jangan menghitung galat relatif dengan penyebut tersebut, melainkan laporkan galat mutlak atau gunakan ukuran lain yang sesuai tujuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengamatan konsumsi listrik adalah 50 kWh, sedangkan prediksi model 46 kWh. Residu e = 50 − 46 = 4 kWh, galat mutlaknya 4 kWh, dan galat relatifnya 4/50 = 0,08 atau 8%; residu positif berarti prediksi terlalu rendah menurut konvensi ini. Latihan: untuk pengamatan 80 unit dan prediksi 86 unit, hitung residu, galat mutlak, galat relatif, dan jelaskan arah penyimpangan.</p>
+  <h4>Batas Cakupan</h4><p>Ukuran-ukuran ini tidak dengan sendirinya menyatakan apakah model layak digunakan. Subbab ini juga tidak membahas ukuran agregat atau teori statistik untuk membandingkan kinerja banyak model.</p>
+  <h4>Keterkaitan</h4><p>Perhitungan galat menerjemahkan hasil validasi pada Subbab A menjadi informasi yang dapat ditafsirkan. Besarnya dan pola residu kemudian membantu memeriksa perilaku model pada Subbab C serta menelusuri sumber penyimpangan pada Subbab D (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan residu bertanda dengan galat mutlak, menghilangkan satuan, atau menyatakan galat relatif saat nilai pengamatan nol. Kesalahan lain ialah menafsirkan residu positif sebagai prediksi berlebih padahal konvensi yang digunakan di sini adalah pengamatan dikurangi prediksi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh perbandingan</h3></summary>
-
+  <summary><h3>C. Memeriksa kecocokan arah tren, batas fisik, dan perilaku ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menilai kewajaran model selain melalui selisih numerik pada beberapa titik. Pemeriksaan mencakup arah perubahan, batas yang ditentukan oleh konteks fisik, dan perilaku model di ujung rentang penggunaan (Bender, 1991).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh perbandingan secara tepat dalam rangkaian membandingkan dengan kenyataan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh perbandingan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh perbandingan dalam membandingkan dengan kenyataan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh perbandingan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan kenyataan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh perbandingan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh perbandingan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan kenyataan yang memuat contoh perbandingan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada contoh perbandingan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh perbandingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh perbandingan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dengan kenyataan. Ruang subbab sebelumnya ("Selisih yang wajar") dan subbab berikutnya ("Memutuskan lanjut atau ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih yang wajar" sebagai bekal masuk; tanpa bekal itu, contoh perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan lanjut atau ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa apakah model menghasilkan arah tren dan nilai yang masuk akal secara kontekstual, termasuk ketika masukan mendekati batas rentang yang relevan.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan arah perubahan prediksi dengan arah yang diharapkan dari pengamatan atau pengetahuan konteks. Periksa batas fisik seperti kuantitas yang tidak dapat bernilai negatif, serta uji apakah prediksi tetap masuk akal pada nilai masukan rendah dan tinggi yang masih relevan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tren adalah arah perubahan keluaran ketika masukan berubah. Batas fisik atau batas konteks adalah rentang nilai keluaran yang mungkin menurut keadaan yang dimodelkan. Perilaku ekstrem merujuk pada respons model di dekat ujung rentang penggunaan, bukan pada klaim tentang keadaan di luar cakupan model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun beberapa nilai masukan berurutan x₁ &lt; x₂ &lt; x₃, lalu hitung prediksi f(x₁), f(x₂), dan f(x₃). Periksa apakah urutan atau arah perubahannya sesuai dengan alasan kontekstual; bandingkan setiap prediksi dengan batas yang telah ditetapkan. Catat pelanggaran, rentang masukan tempat pelanggaran terjadi, dan apakah persoalannya berasal dari data, asumsi, atau bentuk model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model memperkirakan sisa air dalam tangki setelah pemakaian: pada 1 jam tersisa 90 L, pada 2 jam 70 L, dan pada 3 jam 50 L. Arah tren menurun sesuai pemakaian, dan semua prediksi tidak negatif; jika model memprediksi −10 L pada jam ke-6, hasil itu melanggar batas fisik untuk volume air. Latihan: periksa prediksi 30 L, 18 L, dan −2 L pada jam ke-4, ke-5, dan ke-6; tentukan titik pertama pelanggaran batas dan usulkan pemeriksaan lanjutan.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan ini tidak membuktikan bahwa model benar untuk semua keadaan dan tidak menggantikan data pengamatan. Perilaku di luar rentang penggunaan tidak boleh ditafsirkan sebagai ramalan yang tervalidasi.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan kewajaran melengkapi ukuran galat pada Subbab B: galat kecil pada data terbatas tidak menjamin tren atau batas model masuk akal. Temuan pelanggaran dapat menjadi petunjuk untuk diagnosis dan revisi pada Subbab D serta penetapan kriteria keputusan pada Subbab E (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi menganggap kecocokan beberapa titik sebagai bukti bahwa seluruh tren benar, menetapkan batas tanpa dasar konteks, dan memperluas kesimpulan ke luar rentang data tanpa pengujian.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memutuskan lanjut atau ulang</h3></summary>
-
+  <summary><h3>D. Mendiagnosis sumber penyimpangan: data, parameter, atau struktur model</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengelompokkan kemungkinan penyebab ketidakcocokan agar revisi model didasarkan pada bukti, bukan perubahan sembarang. Diagnosis dibedakan menjadi masalah data, parameter, dan struktur model (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan lanjut atau ulang secara tepat dalam rangkaian membandingkan dengan kenyataan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memutuskan lanjut atau ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memutuskan lanjut atau ulang dalam membandingkan dengan kenyataan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memutuskan lanjut atau ulang dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memutuskan lanjut atau ulang) diurai lebih dulu, sebab kekeliruan pada membandingkan dengan kenyataan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memutuskan lanjut atau ulang bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memutuskan lanjut atau ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan kenyataan diambil kasus yang memuat memutuskan lanjut atau ulang, lalu memutuskan lanjut atau ulang dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memutuskan lanjut atau ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memutuskan lanjut atau ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan dengan kenyataan. Ruang subbab sebelumnya ("Contoh perbandingan") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh perbandingan" sebagai bekal masuk; tanpa bekal itu, memutuskan lanjut atau ulang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan membandingkan dengan kenyataan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memutuskan lanjut atau ulang, kekeliruan khas pembaca adalah tertukar antara memutuskan lanjut atau ulang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan pola penyimpangan untuk menentukan pemeriksaan lanjutan yang paling relevan sebelum mengubah model atau mengumpulkan data tambahan.</p>
+  <h4>Poin bahasan</h4><p>Masalah data dapat berupa kesalahan ukur, pencatatan, satuan, atau ketidakcocokan kondisi. Masalah parameter terjadi ketika bentuk hubungan masih masuk akal tetapi nilai parameter kurang tepat. Masalah struktur muncul ketika bentuk hubungan atau asumsi model tidak mampu menggambarkan pola penting dalam pengamatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter θ adalah nilai yang ditetapkan dalam rumusan model, sedangkan struktur model adalah bentuk hubungan antara masukan dan keluaran. Residu eᵢ = yᵢ − ŷᵢ yang menunjukkan pola berulang dapat menjadi petunjuk, tetapi tidak dengan sendirinya membuktikan penyebab tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa terlebih dahulu data mentah, satuan, waktu, dan kondisi pengukuran. Jika data konsisten, bandingkan pola residu terhadap masukan; pola penyimpangan yang dapat dikurangi dengan penyesuaian parameter yang beralasan mengarahkan pemeriksaan pada kalibrasi. Jika pola tetap sistematis atau pelanggaran konteks berulang setelah data dan parameter diperiksa, tinjau asumsi serta struktur model. Dokumentasikan bukti dan alasan setiap revisi, lalu uji kembali dengan data independen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam tiga pengamatan, prediksi waktu tempuh adalah 20, 25, dan 30 menit, sedangkan pengamatan adalah 22, 27, dan 32 menit. Residu berturut-turut 2, 2, dan 2 menit menunjukkan selisih searah yang dapat mendorong pemeriksaan kalibrasi, tetapi satuan dan kondisi pencatatan tetap perlu diperiksa lebih dahulu. Latihan: untuk prediksi 10, 15, dan 20 menit serta pengamatan 10, 18, dan 28 menit, hitung residu dan jelaskan apakah polanya lebih mendorong pemeriksaan data, parameter, atau struktur; nyatakan bukti yang masih diperlukan.</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis dari residu bersifat indikatif, bukan pembuktian sebab-akibat. Subbab ini tidak menetapkan prosedur statistik formal untuk memilih struktur model atau mengestimasi parameter.</p>
+  <h4>Keterkaitan</h4><p>Diagnosis menggunakan hasil validasi dan pemeriksaan tren dari Subbab A–C untuk menentukan langkah revisi dalam siklus pemodelan. Setelah revisi, model perlu diuji kembali dan dinilai terhadap ambang tujuan pada Subbab E (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah langsung mengubah struktur model karena satu residu, menyesuaikan parameter untuk menutupi kesalahan data, atau menganggap pola residu sebagai bukti tunggal tanpa memeriksa konteks pengamatan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Menetapkan ambang penerimaan validitas sesuai tujuan keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa validitas harus dinilai berdasarkan tujuan penggunaan dan konsekuensi kesalahan, bukan hanya satu angka galat yang berlaku untuk semua situasi. Ambang penerimaan ditetapkan sebelum hasil akhir ditafsirkan agar keputusan dapat dipertanggungjawabkan (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian membandingkan dengan kenyataan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menjalani satu putaran siklus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam membandingkan dengan kenyataan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menjalani satu putaran siklus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — latihan menjalani satu putaran siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dengan kenyataan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menjalani satu putaran siklus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menjalani satu putaran siklus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan kenyataan yang memuat latihan menjalani satu putaran siklus: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada latihan menjalani satu putaran siklus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menjalani satu putaran siklus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menjalani satu putaran siklus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan kenyataan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memutuskan lanjut atau ulang") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutuskan lanjut atau ulang" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kriteria penerimaan yang operasional untuk memutuskan apakah model cukup memadai bagi keputusan tertentu, perlu direvisi, atau belum layak digunakan.</p>
+  <h4>Poin bahasan</h4><p>Tentukan keluaran yang penting bagi keputusan, toleransi kesalahan dalam satuan yang relevan, rentang kondisi yang harus tercakup, dan konsekuensi prediksi terlalu tinggi atau terlalu rendah. Bedakan batas penerimaan untuk satu pengamatan penting dari ringkasan kinerja keseluruhan, dan nyatakan syarat validitas secara terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang penerimaan adalah batas penyimpangan yang masih dapat ditoleransi untuk tujuan yang dinyatakan. Jika toleransi galat mutlak adalah T, suatu prediksi memenuhi kriteria titik tersebut ketika |yᵢ − ŷᵢ| ≤ T. Nilai T harus ditetapkan berdasarkan kebutuhan keputusan dan satuan keluaran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan keputusan yang akan didukung model dan akibat kesalahan prediksi. Pilih ukuran serta ambang yang sesuai, tentukan rentang kondisi uji dan syarat kewajaran seperti batas fisik, lalu evaluasi semua data validasi terhadap kriteria tersebut. Laporkan apakah kriteria dipenuhi, pada kondisi apa, dan tindakan berikutnya: menerima untuk penggunaan terbatas, merevisi, atau mengumpulkan bukti tambahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model memprediksi kebutuhan bahan untuk pesanan 100 unit. Jika kelebihan atau kekurangan hingga 5 unit dapat ditangani, tetapkan T = 5 unit; prediksi 104 unit berbeda 4 unit dan memenuhi kriteria titik, sedangkan prediksi 107 unit berbeda 7 unit dan tidak memenuhi. Latihan: untuk keputusan yang sama, prediksi pada tiga uji adalah 98, 106, dan 103 unit, sedangkan hasil aktual 100, 100, dan 100 unit; gunakan T = 5 unit untuk menilai tiap uji dan simpulkan tindakan yang layak.</p>
+  <h4>Batas Cakupan</h4><p>Ambang yang diberikan bukan standar universal dan tidak menggantikan pertimbangan risiko, aturan bidang, atau penilaian ahli. Penerimaan untuk satu tujuan tidak otomatis berarti model valid untuk tujuan atau rentang penggunaan lain.</p>
+  <h4>Keterkaitan</h4><p>Ambang penerimaan menyatukan hasil validasi, pengukuran galat, pemeriksaan kewajaran, dan diagnosis penyimpangan dari Subbab A–D. Jika kriteria tidak terpenuhi, siklus berlanjut ke revisi dan pengujian ulang, bukan berhenti pada kesimpulan bahwa model pasti gagal (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Jangan memilih ambang setelah melihat hasil agar model tampak memenuhi syarat, menggunakan toleransi tanpa satuan atau alasan keputusan, atau menyatakan model valid secara umum berdasarkan ambang yang hanya berlaku untuk satu penggunaan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian membandingkan dengan kenyataan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam membandingkan dengan kenyataan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan langkah dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa urutan langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan kenyataan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan langkah bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan kenyataan diambil kasus yang memuat memeriksa urutan langkah, lalu memeriksa urutan langkah dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan kenyataan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menjalani satu putaran siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dengan kenyataan untuk dipakai pada bab berikutnya, "Memperbaiki model". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan membandingkan dengan kenyataan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa urutan langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa urutan langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Memperbaiki model</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui menambah peubah; Mengubah asumsi; Contoh perbaikan; Memeriksa dampak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memperbaiki model sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara merevisi model secara bertahap berdasarkan residu, validasi, dan tujuan penggunaan. Cakupannya terbatas pada keputusan perbaikan dalam siklus pemodelan, bukan klasifikasi jenis model atau teknik matematika lanjutan.</p>
   <details>
-  <summary><h3>A. Menambah peubah</h3></summary>
-
+  <summary><h3>A. Melonggarkan asumsi paling kritis secara bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara mengenali asumsi yang paling memengaruhi kesimpulan dan mengubahnya satu per satu. Perubahan bertahap membantu mengidentifikasi penyebab peningkatan atau penurunan kinerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah peubah secara tepat dalam rangkaian memperbaiki model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menambah peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menambah peubah dalam memperbaiki model</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menambah peubah dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menambah peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memperbaiki model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menambah peubah bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menambah peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memperbaiki model diambil kasus yang memuat menambah peubah, lalu menambah peubah dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menambah peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menambah peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memperbaiki model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mengubah asumsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah peubah meletakkan bekal bagi seluruh rangkaian memperbaiki model. Ke depan, hasilnya diteruskan ke "Mengubah asumsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memperbaiki model dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu memilih asumsi kritis untuk direvisi terlebih dahulu dan menilai dampaknya dengan membandingkan hasil model sebelum dan sesudah perubahan.</p>
+  <h4>Poin bahasan</h4><p>Asumsi kritis dapat dikenali melalui pengaruhnya terhadap prediksi, konsistensi dengan konteks nyata, dan pola residu. Revisi dilakukan satu asumsi pada satu waktu; asumsi lain dipertahankan agar dampak perubahan dapat ditafsirkan dengan jelas (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Asumsi adalah penyederhanaan yang dipakai untuk membangun model. Residunya ditulis eᵢ = yᵢ − ŷᵢ, dengan yᵢ sebagai nilai pengamatan dan ŷᵢ sebagai prediksi. Perubahan asumsi dinilai melalui metrik yang sama pada data validasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung galat awal, misalnya MAE = (1/n)∑|eᵢ|. Pilih asumsi yang paling berpotensi menjelaskan pola galat, ubah hanya asumsi tersebut, hitung ulang prediksi dan MAE, lalu catat apakah perubahan memperbaiki kinerja tanpa melanggar konteks masalah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model menganggap konsumsi air rumah tangga tetap 120 liter per hari untuk setiap rumah. Pada tiga rumah, pengamatan berturut-turut adalah 100, 130, dan 160 liter; prediksi awal menghasilkan MAE sebesar (20 + 10 + 40)/3 = 23,3 liter. Asumsi yang dapat diuji ialah bahwa konsumsi tidak bergantung pada jumlah penghuni. Latihan: gunakan data jumlah penghuni 2, 3, dan 4 orang untuk mengusulkan satu revisi asumsi, lalu tentukan data tambahan yang diperlukan untuk mengujinya.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas klasifikasi model, yang menjadi cakupan Buku 01, atau teknik proporsionalitas dan kesamaan bentuk, yang menjadi cakupan Buku 03. Revisi dibatasi pada pemeriksaan asumsi dalam siklus pemodelan.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menghubungkan deskripsi masalah dengan rumusan matematika dan memanfaatkan hasil validasi untuk menentukan revisi berikutnya. Prinsip pemodelan sebagai proses iteratif juga ditekankan dalam literatur pemodelan matematika (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah beberapa asumsi sekaligus sehingga penyebab perubahan hasil tidak diketahui, atau melonggarkan asumsi hanya agar model cocok dengan data tanpa memeriksa kewajaran konteksnya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mengubah asumsi</h3></summary>
-
+  <summary><h3>B. Menambahkan suku interaksi, kendala baru, atau faktor ketidakpastian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas penambahan unsur model saat struktur awal belum menangkap hubungan atau batas penting dalam masalah. Penambahan harus memiliki alasan substantif dan diuji terhadap data, bukan sekadar memperumit model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah asumsi secara tepat dalam rangkaian memperbaiki model. Pada akhir subbab, pembaca sanggup membedakan mengubah asumsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memperbaiki model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah asumsi dalam memperbaiki model</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah asumsi sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — mengubah asumsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memperbaiki model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah asumsi diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah asumsi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah asumsi dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada mengubah asumsi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah asumsi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah asumsi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memperbaiki model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menambah peubah") dan subbab berikutnya ("Contoh perbaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah peubah" sebagai bekal masuk; tanpa bekal itu, mengubah asumsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh perbaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah asumsi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah asumsi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memperbaiki model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu merumuskan satu unsur tambahan yang relevan, seperti interaksi, kendala, atau faktor ketidakpastian, serta menjelaskan cara menguji manfaatnya.</p>
+  <h4>Poin bahasan</h4><p>Suku interaksi mewakili pengaruh gabungan dua variabel; kendala membatasi solusi agar sesuai kondisi nyata; faktor ketidakpastian mewakili variasi input atau pengukuran. Setiap unsur tambahan perlu memiliki interpretasi dan dukungan konteks (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam ŷ = β₀ + β₁x₁ + β₂x₂ + β₃x₁x₂, suku β₃x₁x₂ adalah interaksi. Kendala dapat ditulis sebagai x ≤ 10. Faktor tak pasti dapat dinyatakan sebagai input x = x̄ ± δ, dengan x̄ nilai acuan dan δ rentang variasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi gejala yang belum dijelaskan, pilih satu unsur tambahan yang berkaitan, rumuskan bentuknya, lalu bandingkan prediksi model lama dan baru pada data validasi dengan metrik yang sama. Periksa pula apakah kendala dipenuhi atau rentang ketidakpastian menghasilkan kesimpulan yang masih dapat diterima.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model penjualan sederhana memprediksi penjualan 50 unit saat promosi tidak aktif dan menambahkan 8 unit saat promosi aktif. Namun, pada suhu 20 °C penjualan saat promosi 58 unit, sedangkan pada 30 °C mencapai 70 unit. Suku interaksi promosi dan suhu dapat diuji karena dampak promosi tampak berbeda menurut suhu. Latihan: tuliskan bentuk model dengan variabel promosi P dan suhu T, lalu nyatakan satu data tambahan yang dibutuhkan untuk menilai suku interaksi.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan ini tidak mengembangkan teori optimasi kendala, analisis probabilistik tingkat lanjut, atau pemodelan diskret lanjutan yang termasuk cakupan Matematika Diskrit Buku 35. Fokusnya adalah alasan dan prosedur dasar untuk menambahkan unsur model.</p>
+  <h4>Keterkaitan</h4><p>Penambahan unsur merupakan revisi rumusan matematika yang harus kembali diuji pada fase penyelesaian dan validasi. Siklus tersebut mencegah struktur model baru diterima hanya karena tampak lebih rinci (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menambahkan banyak suku tanpa alasan, memakai kendala yang tidak berasal dari masalah, atau memperlakukan rentang ketidakpastian seolah-olah merupakan nilai pasti.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh perbaikan</h3></summary>
-
+  <summary><h3>C. Mengalibrasi ulang parameter berdasarkan residu validasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan penggunaan residu validasi untuk menemukan parameter yang perlu disesuaikan. Kalibrasi ulang tetap harus dibedakan dari perubahan struktur model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh perbaikan secara tepat dalam rangkaian memperbaiki model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh perbaikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh perbaikan dalam memperbaiki model</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh perbaikan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh perbaikan) diurai lebih dulu, sebab kekeliruan pada memperbaiki model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh perbaikan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh perbaikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh perbaikan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada contoh perbaikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh perbaikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh perbaikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memperbaiki model. Ruang subbab sebelumnya ("Mengubah asumsi") dan subbab berikutnya ("Memeriksa dampak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah asumsi" sebagai bekal masuk; tanpa bekal itu, contoh perbaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dampak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh perbaikan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menggunakan pola residu untuk menentukan arah penyesuaian parameter dan memeriksa apakah kalibrasi memperbaiki prediksi pada data yang tidak dipakai untuk menyesuaikan model.</p>
+  <h4>Poin bahasan</h4><p>Residu yang terus-menerus positif atau negatif dapat menandakan bias sistematis, sedangkan residu yang berubah mengikuti tingkat input dapat menandakan skala parameter yang kurang tepat. Kalibrasi menyesuaikan nilai parameter, sementara perubahan struktur mengubah bentuk hubungan dalam model (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk model ŷ = a + bx, a adalah intersep dan b adalah kemiringan. Residu validasi eᵢ = yᵢ − ŷᵢ digunakan untuk menilai prediksi. MAE = (1/n)∑|eᵢ| merangkum besar galat tanpa memperhatikan tandanya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung residu setiap titik validasi dan cari pola tanda atau besarannya. Tentukan parameter yang mungkin menjelaskan pola tersebut, sesuaikan nilainya menggunakan data kalibrasi, lalu hitung ulang metrik pada data validasi yang sama. Jangan menggunakan data validasi berulang kali untuk memilih parameter tanpa menyediakan pemeriksaan independen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model ŷ = 5 + 2x diuji pada x = 1, 2, 3 dengan pengamatan y = 8, 11, 14. Prediksi awal 7, 9, 11 menghasilkan residu 1, 2, 3 dan MAE = 2. Pola residu meningkat; jika data kalibrasi menunjukkan kemiringan yang lebih besar, model dapat diuji ulang dengan ŷ = 5 + 3x, yang menghasilkan prediksi 8, 11, 14 pada tiga titik tersebut. Latihan: untuk model ŷ = 4 + 2x dan data x = 1, 2 dengan y = 7, 10, hitung residu dan tentukan apakah pola itu lebih mengarah pada penyesuaian intersep atau kemiringan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan metode estimasi parameter tingkat lanjut atau kalkulus multivariabel, yang menjadi cakupan cabang Calculus Buku 40. Pembahasan terbatas pada penalaran kalibrasi dasar berdasarkan residu.</p>
+  <h4>Keterkaitan</h4><p>Kalibrasi ulang terjadi setelah model menghasilkan prediksi yang dapat dibandingkan dengan data validasi. Hasilnya menjadi masukan untuk revisi iteratif dan interpretasi kesimpulan (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah parameter tanpa memeriksa pola residu, mengukur keberhasilan hanya pada data kalibrasi, atau menganggap kecocokan sempurna pada sedikit titik sebagai bukti bahwa model berlaku umum.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa dampak</h3></summary>
-
+  <summary><h3>D. Membandingkan kinerja versi lama dan versi revisi dengan metrik sama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan perbandingan yang adil antara model lama dan model revisi. Metrik, data evaluasi, dan aturan perhitungan harus konsisten agar perbedaan kinerja dapat ditafsirkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dampak secara tepat dalam rangkaian memperbaiki model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dampak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dampak dalam memperbaiki model</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dampak dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa dampak) diurai lebih dulu, sebab kekeliruan pada memperbaiki model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dampak bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dampak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memperbaiki model diambil kasus yang memuat memeriksa dampak, lalu memeriksa dampak dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dampak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dampak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memperbaiki model. Ruang subbab sebelumnya ("Contoh perbaikan") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh perbaikan" sebagai bekal masuk; tanpa bekal itu, memeriksa dampak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memperbaiki model dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa dampak, kekeliruan khas pembaca adalah tertukar antara memeriksa dampak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu membandingkan dua versi model menggunakan data dan metrik yang sama, kemudian menyimpulkan apakah revisi memberi perbaikan yang bermakna untuk tujuan penggunaan.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan harus mencakup kinerja pada data validasi, arah perubahan galat, dan kesesuaian dengan batas masalah. Metrik yang dipilih harus sesuai dengan arti kesalahan; MAE menyatakan besar galat rata-rata dalam satuan data, sedangkan kesimpulan tetap memerlukan pertimbangan konteks (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>MAE model lama ditulis MAEₗ dan MAE model revisi ditulis MAEᵣ. Perubahan relatif galat dapat dihitung sebagai R = (MAEₗ − MAEᵣ)/MAEₗ × 100%, jika MAEₗ tidak sama dengan nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan himpunan validasi yang sama, hitung prediksi kedua model pada setiap pengamatan, lalu hitung metrik yang sama. Bandingkan nilai agregat dan residu per titik; pertimbangkan pula apakah revisi menambah kompleksitas atau melanggar batas masalah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lima hari, MAE model lama untuk perkiraan kebutuhan listrik adalah 12 kWh, sedangkan MAE model revisi 9 kWh pada data validasi yang sama. Penurunan relatifnya ialah (12 − 9)/12 × 100% = 25%. Latihan: jika model revisi memiliki MAE 10 kWh dan model lama 8 kWh, hitung perubahan relatif dan tuliskan keputusan awal tentang revisi tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan satu metrik yang selalu terbaik dan tidak membahas uji statistik lanjutan untuk perbandingan model. Penekanan diberikan pada konsistensi evaluasi dan interpretasi sesuai konteks.</p>
+  <h4>Keterkaitan</h4><p>Perbandingan kinerja menghubungkan hasil penyelesaian dengan validasi dan menentukan apakah model perlu diterima, ditafsirkan dengan batasan, atau direvisi kembali. Prinsip evaluasi terhadap tujuan pemodelan merupakan bagian penting dari proses pemodelan (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai data validasi berbeda untuk kedua versi, mengganti metrik setelah melihat hasil, atau menyebut model revisi lebih baik hanya berdasarkan satu angka tanpa memeriksa pola residu dan kecocokan konteks.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>E. Menentukan kapan perbaikan tambahan tidak lagi memberi manfaat sepadan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas keputusan menghentikan revisi ketika manfaat tambahan kecil dibandingkan biaya, kerumitan, atau risiko penggunaan. Penghentian tidak berarti model sempurna, melainkan model cukup layak untuk tujuan yang ditetapkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian memperbaiki model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa urutan langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam memperbaiki model</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan langkah, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa urutan langkah) diurai lebih dulu, sebab kekeliruan pada memperbaiki model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memperbaiki model yang memuat memeriksa urutan langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada memeriksa urutan langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memperbaiki model. Ruang subbab sebelumnya ("Memeriksa dampak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dampak" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memperbaiki model untuk dipakai pada bab berikutnya, "Putaran berulang siklus". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (reliabilitas RBD seri AND paralel redundansi dan Weibull beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menetapkan kriteria praktis untuk menghentikan perbaikan dan menyatakan batas penggunaan model secara jujur.</p>
+  <h4>Poin bahasan</h4><p>Manfaat revisi dapat dinilai melalui penurunan galat, kestabilan kesimpulan, dan kesesuaian dengan kebutuhan pengguna. Biaya mencakup waktu, data tambahan, kompleksitas, serta kesulitan menjelaskan model; keputusan berhenti perlu mempertimbangkan semuanya (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbaikan tambahan dianggap kecil jika penurunan metrik berada di bawah ambang praktis yang ditentukan sebelumnya. Jika M lama dan M baru adalah nilai metrik galat, penurunan relatifnya dapat ditulis Δ = (M lama − M baru)/M lama × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan kebutuhan kinerja dan ambang perbaikan yang bermakna sebelum evaluasi. Bandingkan manfaat revisi dengan biaya serta risiko, periksa apakah kesimpulan utama berubah, lalu hentikan revisi jika sasaran penggunaan telah tercapai dan perubahan berikutnya memberi manfaat yang tidak sepadan. Dokumentasikan asumsi, keterbatasan, dan kondisi yang mengharuskan validasi ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model memperkirakan waktu pengiriman dengan MAE awal 20 menit. Revisi pertama menurunkannya menjadi 15 menit, sedangkan revisi kedua hanya menurunkannya menjadi 14,8 menit dan memerlukan pengumpulan data tambahan selama dua minggu. Jika kebutuhan operasional menetapkan MAE paling tinggi 16 menit, revisi pertama sudah memenuhi sasaran. Latihan: model lain turun dari MAE 10 menit menjadi 9,7 menit setelah revisi yang memerlukan biaya 500. Tentukan informasi apa yang perlu diketahui sebelum menyatakan revisi itu sepadan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak memberikan aturan universal untuk menimbang biaya dan manfaat atau membahas tata kelola model pada skala organisasi. Ambang dan keputusan berhenti harus disesuaikan dengan tujuan serta konsekuensi masalah yang dikaji.</p>
+  <h4>Keterkaitan</h4><p>Keputusan berhenti menutup satu putaran revisi, tetapi model dapat dibuka kembali jika konteks, data, atau tujuan berubah. Siklus pemodelan tetap bersifat iteratif dan kesimpulan harus disampaikan bersama batas validitasnya (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah terus menambah kerumitan demi mengejar kecocokan sempurna, menghentikan revisi sebelum sasaran praktis tercapai, atau menyajikan model yang terbatas seolah-olah berlaku untuk semua kondisi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Putaran berulang siklus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui satu putaran penuh; Dua putaran berturut; Contoh kasus air bersih; Kapan berhenti. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan putaran berulang siklus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Putaran Berulang Siklus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara menjalankan siklus pemodelan sebagai proses berulang: dari deskripsi masalah, rumusan matematika, penyelesaian, hingga interpretasi yang mencakup validasi dan revisi. Fokusnya adalah mengelola putaran kerja, perubahan, dan keputusan iterasi; bab ini tidak mengembangkan klasifikasi jenis model atau teknik matematika tingkat lanjut.</p>
   <details>
-  <summary><h3>A. Satu putaran penuh</h3></summary>
-
+  <summary><h3>A. Visualisasi siklus empat fase sebagai proses iteratif tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana hasil interpretasi dan validasi kembali menjadi masukan bagi deskripsi masalah atau rumusan model. Visualisasi menekankan alur yang dapat diulang, bukan urutan sekali jalan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satu putaran penuh secara tepat dalam rangkaian putaran berulang siklus. Pada akhir subbab, pembaca sanggup membedakan satu putaran penuh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam putaran berulang siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok satu putaran penuh dalam putaran berulang siklus</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah satu putaran penuh, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (satu putaran penuh) diurai lebih dulu, sebab kekeliruan pada putaran berulang siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks satu putaran penuh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada satu putaran penuh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang putaran berulang siklus yang memuat satu putaran penuh: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada satu putaran penuh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada satu putaran penuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada satu putaran penuh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini putaran berulang siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Dua putaran berturut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satu putaran penuh meletakkan bekal bagi seluruh rangkaian putaran berulang siklus. Ke depan, hasilnya diteruskan ke "Dua putaran berturut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggambarkan dan menjelaskan siklus empat fase: deskripsi masalah, rumusan matematika, penyelesaian, serta interpretasi yang mencakup validasi dan keputusan revisi.</p>
+  <h4>Poin bahasan</h4><p>Alur dapat divisualisasikan sebagai D → R → S → I, dengan D sebagai deskripsi masalah, R sebagai rumusan matematika, S sebagai penyelesaian, dan I sebagai interpretasi serta validasi. Jika hasil belum memadai, temuan pada I mengarahkan putaran berikutnya kembali ke D atau R; bila asumsi masih sesuai tetapi parameter kurang tepat, revisi dapat berfokus pada R.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan indeks k untuk menandai putaran. M<sub>k</sub> menyatakan model pada putaran ke-k, ŷ<sub>k</sub> prediksi model, y data pengamatan, dan e<sub>k</sub> ukuran galat yang dipilih. Panah balik menunjukkan keputusan revisi berdasarkan perbandingan prediksi dengan bukti dan kebutuhan masalah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk data pengamatan y<sub>i</sub> dan prediksi ŷ<sub>i</sub>, salah satu ukuran galat adalah MAE = (1/n) Σ<sub>i=1</sub><sup>n</sup> |y<sub>i</sub> − ŷ<sub>i</sub>|. Prosedurnya: rumuskan masalah, bangun model, selesaikan, bandingkan hasil dengan data atau kriteria, lalu pilih untuk menerima, merevisi, atau mengulang deskripsi masalah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model waktu tempuh memprediksi 18, 22, dan 26 menit untuk tiga perjalanan, sedangkan pengamatan menunjukkan 20, 21, dan 30 menit. MAE = (2 + 1 + 4)/3 = 2,33 menit; jika batas galat yang ditetapkan adalah 2 menit, hasil belum memenuhi kriteria dan perlu ditinjau. Latihan: hitung MAE jika prediksi untuk tiga perjalanan tersebut adalah 19, 23, dan 28 menit, dengan pengamatan yang sama, lalu tentukan apakah batas 2 menit tercapai.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas alur umpan balik dan ukuran galat sederhana, bukan klasifikasi model atau pemilihan teknik penyelesaian khusus. Bentuk visualisasi dapat berbeda selama hubungan antar fase dan jalur revisinya jelas.</p>
+  <h4>Keterkaitan</h4><p>Kerangka siklus memberi dasar untuk mengelola versi model, menetapkan kriteria berhenti, menangani perubahan kebutuhan, dan mencatat keputusan setiap putaran. Praktik pemodelan menekankan hubungan berulang antara asumsi, hasil, dan evaluasi (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menggambarkan siklus sebagai alur lurus tanpa panah balik, menganggap satu nilai galat mewakili seluruh mutu model, atau merevisi model tanpa mengaitkan perubahan dengan temuan validasi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Dua putaran berturut</h3></summary>
-
+  <summary><h3>B. Mengelola versi model (V1 sederhana menuju V2 dan V3 lebih realistis)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pengembangan model secara bertahap dengan menjaga keterlacakan asumsi dan perubahan. Setiap versi harus menjawab kebutuhan yang jelas, bukan sekadar menambah kerumitan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua putaran berturut secara tepat dalam rangkaian putaran berulang siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua putaran berturut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua putaran berturut dalam putaran berulang siklus</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua putaran berturut dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (dua putaran berturut) diurai lebih dulu, sebab kekeliruan pada putaran berulang siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua putaran berturut bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua putaran berturut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi putaran berulang siklus diambil kasus yang memuat dua putaran berturut, lalu dua putaran berturut dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua putaran berturut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua putaran berturut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam putaran berulang siklus. Ruang subbab sebelumnya ("Satu putaran penuh") dan subbab berikutnya ("Contoh kasus air bersih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satu putaran penuh" sebagai bekal masuk; tanpa bekal itu, dua putaran berturut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus air bersih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan putaran berulang siklus dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada dua putaran berturut, kekeliruan khas pembaca adalah tertukar antara dua putaran berturut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun versi model yang bertahap dan membandingkan manfaat tambahan setiap versi terhadap biaya pengerjaan dan kemudahan interpretasi.</p>
+  <h4>Poin bahasan</h4><p>V1 menjadi acuan sederhana dengan asumsi yang mudah diperiksa. V2 dapat memasukkan satu faktor penting yang diabaikan V1, sedangkan V3 dapat mewakili variasi yang relevan jika data dan kebutuhan mendukungnya. Catat alasan perubahan, asumsi baru, data yang diperlukan, hasil validasi, dan konsekuensi penggunaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>V<sub>j</sub> adalah versi model ke-j. Untuk membandingkan versi pada data yang sama, e<sub>j</sub> dapat menyatakan MAE versi j, sedangkan C<sub>j</sub> menyatakan biaya pengembangan atau penggunaan yang dinyatakan dalam satuan yang disepakati.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan setiap versi dengan data uji yang sama: hitung e<sub>j</sub> = (1/n) Σ |y<sub>i</sub> − ŷ<sub>i,j</sub>|, lalu catat perubahan biaya dan asumsi. Pertahankan versi yang memenuhi kebutuhan; naikkan kompleksitas hanya bila perbaikannya relevan dan dapat dipertanggungjawabkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk memperkirakan jumlah peserta kegiatan, V1 memakai rata-rata tiga pertemuan sebelumnya: 40, 44, dan 46 peserta, sehingga prediksinya 43,3. V2 memperhitungkan pendaftaran awal dan memprediksi 47; pada tiga kegiatan uji dengan jumlah aktual 45, 48, dan 50, prediksi V1 sebesar 43,3 memiliki MAE sekitar 4,47, sedangkan prediksi V2 sebesar 47 memiliki MAE 2,33. Latihan: jika V2 memerlukan 6 jam kerja tambahan dan batas anggaran hanya 4 jam, usulkan keputusan versi yang dapat digunakan serta data atau perubahan yang perlu dipertimbangkan.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada tata kelola versi dan perbandingan sederhana berdasarkan kinerja, asumsi, serta biaya. Subbab ini tidak menetapkan bahwa versi yang lebih rumit selalu lebih baik atau membahas teknik pemodelan tertentu secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Versi model merupakan hasil revisi yang dapat ditelusuri dari putaran sebelumnya. Pencatatan asumsi dan evaluasi membantu memastikan bahwa perubahan model tetap terkait dengan tujuan masalah (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mengganti banyak asumsi sekaligus sehingga penyebab perubahan hasil tidak diketahui, membandingkan versi dengan data uji berbeda, dan menganggap penurunan galat kecil selalu sepadan dengan biaya tambahan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus air bersih</h3></summary>
-
+  <summary><h3>C. Kriteria berhenti iterasi berdasarkan akurasi, waktu, dan biaya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menentukan kapan iterasi cukup untuk kebutuhan yang sedang dihadapi. Keputusan berhenti mempertimbangkan mutu hasil sekaligus sumber daya yang tersedia.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus air bersih secara tepat dalam rangkaian putaran berulang siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus air bersih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus air bersih dalam putaran berulang siklus</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus air bersih sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh kasus air bersih — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam putaran berulang siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus air bersih diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus air bersih pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus air bersih dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada contoh kasus air bersih, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus air bersih yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus air bersih dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini putaran berulang siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua putaran berturut") dan subbab berikutnya ("Kapan berhenti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua putaran berturut" sebagai bekal masuk; tanpa bekal itu, contoh kasus air bersih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kapan berhenti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus air bersih sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan kriteria berhenti yang terukur sebelum iterasi dilakukan dan menerapkannya secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Kriteria dapat mencakup ambang galat yang dapat diterima, tenggat waktu, batas biaya, serta perubahan mutu hasil antarputaran. Kriteria harus sesuai dampak keputusan: perkiraan untuk perencanaan kasar dapat memakai toleransi berbeda dari perkiraan yang memengaruhi keselamatan atau anggaran besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>ε adalah ambang galat yang dapat diterima, T<sub>maks</sub> batas waktu kerja, dan C<sub>maks</sub> batas biaya. Δe<sub>k</sub> = e<sub>k−1</sub> − e<sub>k</sub> menyatakan perbaikan galat dari putaran sebelumnya ke putaran k.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Berhenti atau serahkan model untuk penggunaan terbatas apabila e<sub>k</sub> ≤ ε dan kebutuhan minimum terpenuhi, atau apabila T<sub>maks</sub> maupun C<sub>maks</sub> tercapai tanpa alasan yang disetujui untuk melanjutkan. Tetapkan pula aturan plateau, misalnya berhenti menambah kompleksitas jika Δe<sub>k</sub> &lt; δ pada dua putaran berturut-turut, dengan δ ditentukan sebelum evaluasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tim memiliki batas galat 3 unit, anggaran 10 jam, dan telah menggunakan 8 jam. MAE turun dari 4,2 menjadi 3,4 lalu 2,8; versi terakhir memenuhi batas galat, sehingga tim dapat berhenti jika pemeriksaan asumsi dan kebutuhan penggunaan juga lulus. Latihan: jika putaran berikutnya diperkirakan memerlukan 3 jam untuk menurunkan MAE dari 2,8 menjadi 2,6, tentukan apakah iterasi dapat dilakukan dalam batas waktu yang tersisa dan jelaskan kriteria keputusan yang dipakai.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria berhenti bersifat kontekstual dan perlu disepakati pemangku kepentingan. Angka ambang dalam contoh bukan standar universal, dan batas sumber daya tidak menggantikan kewajiban memeriksa kelayakan penggunaan model.</p>
+  <h4>Keterkaitan</h4><p>Kriteria berhenti menghubungkan hasil validasi dengan keputusan menerima, merevisi, atau membatasi penggunaan model. Penetapan kriteria sebelum evaluasi mengurangi risiko memilih ukuran keberhasilan setelah hasil diketahui (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah terus mengiterasi tanpa manfaat yang berarti, berhenti hanya karena tenggat tiba tanpa menyatakan keterbatasan, atau memakai ukuran akurasi tanpa mempertimbangkan konsekuensi kesalahan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kapan berhenti</h3></summary>
-
+  <summary><h3>D. Mengelola perubahan kebutuhan masalah di tengah siklus pemodelan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas respons terstruktur ketika tujuan, pengguna, batasan, atau data yang tersedia berubah selama pemodelan. Perubahan kebutuhan diperlakukan sebagai masukan untuk menilai kembali kesesuaian model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kapan berhenti secara tepat dalam rangkaian putaran berulang siklus. Pada akhir subbab, pembaca sanggup membedakan kapan berhenti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam putaran berulang siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kapan berhenti dalam putaran berulang siklus</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kapan berhenti sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — kapan berhenti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam putaran berulang siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kapan berhenti diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kapan berhenti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kapan berhenti dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada kapan berhenti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kapan berhenti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kapan berhenti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini putaran berulang siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus air bersih") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus air bersih" sebagai bekal masuk; tanpa bekal itu, kapan berhenti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kapan berhenti sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kapan berhenti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam putaran berulang siklus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mencatat perubahan kebutuhan, menilai dampaknya terhadap asumsi dan hasil, lalu menentukan fase siklus yang perlu diulang.</p>
+  <h4>Poin bahasan</h4><p>Bedakan perubahan tujuan, definisi variabel, populasi yang dikaji, horizon waktu, batasan operasional, dan ketersediaan data. Pastikan sumber perubahan dan pihak yang menyetujuinya tercatat; kemudian periksa apakah model lama masih layak atau perlu kembali ke deskripsi masalah dan rumusan matematika.</p>
+  <h4>Definisi &amp; notasi</h4><p>R adalah catatan kebutuhan yang berlaku, sedangkan ΔR menyatakan perubahan kebutuhan. Dampak ΔR dapat mengubah variabel sasaran, rentang data, asumsi, batasan, atau kriteria validasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: catat kebutuhan lama dan baru; identifikasi variabel serta asumsi terdampak; nilai konsekuensi pada prediksi dan penggunaan; tentukan fase untuk diulang; lalu validasi ulang terhadap kebutuhan terbaru. Jangan membandingkan hasil sebelum dan sesudah perubahan seolah-olah tujuan dan kriteria tetap sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model awal memperkirakan kebutuhan air harian untuk 100 orang dengan asumsi 20 liter per orang, sehingga hasilnya 2.000 liter. Pengguna kemudian meminta perencanaan untuk 120 orang; dengan asumsi yang sama, kebutuhan menjadi 2.400 liter, bertambah 400 liter. Latihan: jika kebutuhan juga berubah menjadi perkiraan untuk 3 hari dan tersedia kapasitas tangki 7.000 liter, hitung kebutuhan total berdasarkan asumsi tersebut dan tentukan bagian deskripsi masalah yang harus diperbarui.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada pengelolaan perubahan kebutuhan dan dampaknya terhadap siklus. Perhitungan contoh mengandaikan kebutuhan per orang tetap, sehingga tidak membahas variasi perilaku atau faktor teknis penyediaan air.</p>
+  <h4>Keterkaitan</h4><p>Perubahan kebutuhan dapat memicu revisi pada versi model, kriteria validasi, maupun keputusan berhenti. Peninjauan asumsi dan konteks penggunaan merupakan bagian penting dari pemodelan yang bertanggung jawab (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi memasukkan kebutuhan baru tanpa memperbarui rumusan masalah, mengubah sasaran tetapi mempertahankan kriteria validasi lama, dan tidak mencatat siapa yang meminta atau menyetujui perubahan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Dokumentasi log iterasi dan pelajaran dari tiap putaran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan isi log yang memungkinkan tim menelusuri keputusan dan hasil setiap putaran. Catatan diarahkan untuk mendukung reproduksi, komunikasi, dan perbaikan langkah berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian putaran berulang siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam putaran berulang siklus</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada putaran berulang siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi putaran berulang siklus diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam putaran berulang siklus. Ruang subbab sebelumnya ("Kapan berhenti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kapan berhenti" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal putaran berulang siklus untuk dipakai pada bab berikutnya, "Menyusun laporan model". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan putaran berulang siklus dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuat log iterasi ringkas yang menghubungkan kebutuhan, perubahan model, hasil validasi, keputusan, dan pelajaran yang diperoleh.</p>
+  <h4>Poin bahasan</h4><p>Log sekurang-kurangnya mencatat tanggal, nomor versi, tujuan putaran, data yang dipakai, asumsi yang diubah, hasil dan ukuran evaluasi, keputusan, penanggung jawab, serta tindak lanjut. Bedakan fakta hasil perhitungan dari penilaian atau usulan tim.</p>
+  <h4>Definisi &amp; notasi</h4><p>L<sub>k</sub> adalah entri log untuk putaran ke-k. Status dapat berupa diterima, direvisi, ditunda, atau dibatasi penggunaannya; setiap status perlu disertai alasan singkat dan rujukan pada kriteria yang dipakai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan format tetap: masalah dan tujuan; versi serta asumsi; data dan hasil; pemeriksaan validasi; keputusan; pelajaran; langkah berikutnya. Catat metrik yang sama untuk perbandingan antarputaran dan beri penanda bila data atau definisi kebutuhan berubah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh entri: Putaran 2, V2, 12 Mei; tujuan memperkirakan peserta; data uji 45, 48, 50; prediksi 47; MAE 2,33; keputusan diterima sementara karena di bawah batas 3; pelajaran: periksa perubahan pola pendaftaran sebelum penggunaan berikutnya. Latihan: buat satu entri log untuk model yang menghasilkan prediksi 32, 35, dan 39 ketika nilai aktualnya 30, 36, dan 40; hitung MAE dan tuliskan keputusan jika ambang galat adalah 2.</p>
+  <h4>Batas Cakupan</h4><p>Log dapat disimpan dalam dokumen, lembar kerja, atau sistem pencatatan tim; yang utama ialah konsistensi dan keterlacakan. Subbab ini tidak menetapkan perangkat lunak atau format dokumentasi wajib.</p>
+  <h4>Keterkaitan</h4><p>Log menyatukan keputusan dari seluruh fase dan membantu tim memahami mengapa model berubah atau iterasi dihentikan. Dokumentasi asumsi, proses, dan hasil mendukung evaluasi ulang serta komunikasi keterbatasan model (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencatat angka tanpa satuan atau sumber data, hanya menyimpan versi terbaru, menghilangkan alasan keputusan, dan menuliskan pelajaran yang terlalu umum untuk ditindaklanjuti.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Menyusun laporan model</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui urutan bagian laporan; Menuliskan asumsi; Menyajikan hasil; Menyertakan keterbatasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun laporan model sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Menyusun laporan model dengan tepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara mengubah hasil siklus pemodelan menjadi laporan yang dapat diperiksa dan digunakan untuk mengambil keputusan. Fokusnya mencakup struktur, penyajian, penyesuaian bahasa, keterlacakan, serta pemeriksaan mutu; bab ini tidak membahas klasifikasi jenis model atau teknik matematika di luar cakupan buku.</p>
   <details>
-  <summary><h3>A. Urutan bagian laporan</h3></summary>
-
+  <summary><h3>A. Struktur baku laporan pemodelan: ringkasan, asumsi, rumus, validasi, rekomendasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan urutan bagian laporan agar pembaca dapat mengikuti masalah, model, hasil, dan implikasinya. Struktur tersebut mendukung komunikasi proses pemodelan tanpa menggantikan proses validasi dan revisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan bagian laporan secara tepat dalam rangkaian menyusun laporan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan bagian laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok urutan bagian laporan dalam menyusun laporan model</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: urutan bagian laporan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (urutan bagian laporan) diurai lebih dulu, sebab kekeliruan pada menyusun laporan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada urutan bagian laporan bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal urutan bagian laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun laporan model diambil kasus yang memuat urutan bagian laporan, lalu urutan bagian laporan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan bagian laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan bagian laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun laporan model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menuliskan asumsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan bagian laporan meletakkan bekal bagi seluruh rangkaian menyusun laporan model. Ke depan, hasilnya diteruskan ke "Menuliskan asumsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyusun laporan model dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun laporan yang memperlihatkan hubungan antara masalah nyata, asumsi, rumusan matematika, penyelesaian, pemeriksaan hasil, dan rekomendasi. Pembaca seharusnya dapat menelusuri alasan di balik kesimpulan, bukan hanya membaca angka akhirnya (Giordano et al., 2014).</p>
+  <h4>Poin bahasan</h4><p>Laporan dapat dimulai dengan ringkasan eksekutif yang menyebutkan masalah, hasil utama, batas ketidakpastian, dan keputusan yang disarankan. Bagian utama kemudian menjelaskan konteks dan tujuan, asumsi, rumus beserta definisi variabel, metode penyelesaian, validasi, keterbatasan, serta rekomendasi yang sebanding dengan bukti.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Asumsi</em> adalah penyederhanaan yang dipakai untuk membangun model; <em>validasi</em> adalah pemeriksaan apakah perilaku atau keluaran model cukup sesuai dengan tujuan dan bukti yang relevan. Gunakan notasi konsisten, misalnya \(C\) untuk biaya total, \(F\) untuk biaya tetap, \(v\) untuk biaya per unit, dan \(q\) untuk jumlah unit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk contoh biaya sederhana, tuliskan \(C(q)=F+vq\), lalu jelaskan satuan dan asal setiap parameter. Susun prosedur laporan sebagai berikut: nyatakan masalah dan tujuan; catat asumsi; tampilkan rumus; uraikan penyelesaian; bandingkan hasil dengan data atau pemeriksaan kewajaran; jelaskan keterbatasan; kemudian berikan rekomendasi bersyarat. Siklus ini perlu terbuka terhadap revisi bila pemeriksaan menunjukkan ketidakcocokan (Bender, 1991).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah usaha memperkirakan biaya produksi dengan \(F=\text{Rp}2.000.000\), \(v=\text{Rp}15.000\) per unit, dan \(q=120\) unit. Model memberi \(C(120)=2.000.000+15.000(120)=\text{Rp}3.800.000\); laporan harus menyebutkan asumsi bahwa biaya per unit tetap pada tingkat produksi tersebut. Latihan: hitung dan tuliskan satu kalimat rekomendasi untuk \(q=150\), dengan asumsi parameter tidak berubah.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada susunan dan keterbacaan laporan, bukan pada klasifikasi model, pembuktian matematika formal, atau penentuan teknik penyelesaian khusus. Rekomendasi tidak boleh menyatakan kepastian yang tidak didukung oleh asumsi dan pemeriksaan model.</p>
+  <h4>Keterkaitan</h4><p>Struktur laporan merangkum fase deskripsi masalah, rumusan matematika, penyelesaian, serta interpretasi, validasi, dan revisi iteratif. Bagian asumsi dan rumus menjadi dasar bagi penyajian visual pada Subbab B, sedangkan hasil pemeriksaan dapat dirujuk dalam lampiran pada Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi menempatkan rekomendasi tanpa menunjukkan hasil yang mendasarinya, menyembunyikan asumsi, dan menyamakan keluaran model dengan fakta yang pasti. Hindari pula menampilkan rumus tanpa menjelaskan variabel, satuan, atau batas penggunaannya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menuliskan asumsi</h3></summary>
-
+  <summary><h3>B. Menyajikan grafik, tabel sensitivitas, dan persamaan secara jernih</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas cara menyajikan hasil kuantitatif agar pola, perubahan parameter, dan keterbatasan mudah dibaca. Grafik dan tabel diperlakukan sebagai alat komunikasi yang harus selaras dengan persamaan serta data sumbernya (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan asumsi secara tepat dalam rangkaian menyusun laporan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menuliskan asumsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan asumsi dalam menyusun laporan model</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuliskan asumsi, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — menuliskan asumsi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun laporan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuliskan asumsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuliskan asumsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun laporan model yang memuat menuliskan asumsi: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada menuliskan asumsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuliskan asumsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuliskan asumsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun laporan model. Ruang subbab sebelumnya ("Urutan bagian laporan") dan subbab berikutnya ("Menyajikan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan bagian laporan" sebagai bekal masuk; tanpa bekal itu, menuliskan asumsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyajikan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca memahami keluaran model dengan representasi yang tepat, berlabel lengkap, dan tidak menyesatkan. Setiap visual perlu menjawab pertanyaan tertentu, seperti bagaimana keluaran berubah saat masukan berubah.</p>
+  <h4>Poin bahasan</h4><p>Grafik perlu memiliki judul informatif, label sumbu, satuan, legenda bila diperlukan, dan keterangan mengenai sumber data. Tabel sensitivitas sebaiknya menampilkan nilai dasar serta perubahan masukan yang diuji; persamaan harus disertai arti simbol, satuan, dan kondisi berlakunya.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Sensitivitas</em> dalam laporan ini berarti perubahan keluaran model akibat perubahan satu atau lebih masukan. Nilai dasar adalah keluaran pada parameter acuan; skenario perubahan adalah keluaran ketika satu masukan digeser sementara masukan lain dipertahankan, kecuali dinyatakan berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk model \(C(q)=F+vq\), hitung nilai dasar \(C_0\), lalu ubah \(v\) atau \(q\) secara terpisah dan catat hasilnya. Sajikan tabel dengan kolom skenario, nilai masukan, keluaran, dan perubahan terhadap nilai dasar; pada grafik, gunakan skala yang proporsional dan jelaskan jika rentang sumbu dipotong. Pemeriksaan ini membantu menilai dampak asumsi terhadap keluaran (Giordano et al., 2014).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan \(F=\text{Rp}2.000.000\), \(v=\text{Rp}15.000\) per unit, dan \(q=120\), biaya dasar adalah Rp3.800.000. Jika \(v\) turun menjadi Rp14.000, biaya menjadi Rp3.680.000; tabel sensitivitas dapat menunjukkan penurunan Rp120.000. Latihan: hitung biaya jika \(q=130\) dan \(F\) serta \(v\) tetap, lalu tentukan label sumbu yang tepat untuk grafik biaya terhadap jumlah unit.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas penyajian dan pemeriksaan perubahan keluaran, bukan analisis sensitivitas lanjutan atau optimasi. Pemilihan grafik harus mengikuti jenis informasi yang hendak dibandingkan dan tidak boleh memberi kesan hubungan yang tidak dihasilkan model.</p>
+  <h4>Keterkaitan</h4><p>Visual yang jernih memperkuat bagian hasil dan validasi dalam struktur laporan pada Subbab A. Nilai yang ditampilkan harus dapat ditelusuri ke rumus, prosedur perhitungan, dan sumber data yang dijelaskan pada Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi grafik tanpa satuan, tabel tanpa nilai dasar, persamaan tanpa definisi variabel, dan pembulatan yang membuat hasil tampak lebih akurat daripada datanya. Hindari pula penggunaan skala sumbu yang mengaburkan atau membesar-besarkan perbedaan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyajikan hasil</h3></summary>
-
+  <summary><h3>C. Menyesuaikan kedalaman bahasa teknis untuk audiens manajerial vs teknis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara mempertahankan ketepatan isi sambil menyesuaikan pilihan istilah, susunan penjelasan, dan tingkat detail. Penyesuaian audiens tidak berarti mengubah hasil atau menyembunyikan ketidakpastian (Bender, 1991).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan hasil secara tepat dalam rangkaian menyusun laporan model. Pada akhir subbab, pembaca sanggup membedakan menyajikan hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun laporan model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyajikan hasil dalam menyusun laporan model</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyajikan hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyajikan hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun laporan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyajikan hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyajikan hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun laporan model diambil kasus yang memuat menyajikan hasil, lalu menyajikan hasil dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyajikan hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyajikan hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun laporan model. Ruang subbab sebelumnya ("Menuliskan asumsi") dan subbab berikutnya ("Menyertakan keterbatasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan asumsi" sebagai bekal masuk; tanpa bekal itu, menyajikan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyertakan keterbatasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyusun laporan model dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyampaikan temuan model agar dapat dipahami oleh pembaca dengan kebutuhan dan latar teknis yang berbeda. Pembaca manajerial memerlukan implikasi dan batas keputusan, sedangkan pembaca teknis memerlukan rincian asumsi, rumus, data, dan prosedur.</p>
+  <h4>Poin bahasan</h4><p>Untuk audiens manajerial, dahulukan pertanyaan yang dijawab model, hasil utama, dampak praktis, risiko, serta rekomendasi bersyarat. Untuk audiens teknis, sertakan definisi variabel, bentuk persamaan, sumber data, langkah perhitungan, pemeriksaan, dan batas berlakunya hasil. Laporan dapat memakai ringkasan utama dan lampiran teknis agar kedua kebutuhan terpenuhi.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Bahasa manajerial</em> mengutamakan makna keputusan dan konsekuensi praktis; <em>bahasa teknis</em> menguraikan representasi matematis dan cara memperoleh hasil. Istilah penting harus dijelaskan sekali dan digunakan konsisten di seluruh laporan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun pesan dalam dua lapis: nyatakan hasil dan implikasinya dengan bahasa langsung, lalu berikan dasar kuantitatif yang dapat diperiksa. Pastikan kedua lapis merujuk pada angka, asumsi, dan rentang ketidakpastian yang sama; jangan menyederhanakan hingga mengubah makna hasil (Meerschaert, 2013).</p>
+  <h4>Contoh &amp; latihan</h4><p>Model memperkirakan biaya 120 unit sebesar Rp3.800.000, dengan biaya tetap Rp2.000.000 dan biaya variabel Rp15.000 per unit. Untuk manajer, tulis: “Anggaran perkiraan untuk 120 unit adalah Rp3.800.000, dengan asumsi biaya per unit tetap.” Untuk pembaca teknis, sertakan \(C(q)=F+vq\) dan substitusi parameternya. Latihan: tulis dua versi penjelasan untuk \(q=150\), masing-masing satu kalimat bagi audiens manajerial dan teknis.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas komunikasi hasil, bukan teknik persuasi atau penyederhanaan yang menghilangkan ketidakpastian. Kedua versi laporan harus setia pada model yang sama dan tidak boleh memberi rekomendasi berbeda tanpa alasan yang dinyatakan.</p>
+  <h4>Keterkaitan</h4><p>Penyesuaian bahasa menentukan bagian mana yang ditampilkan di ringkasan dan bagian mana yang disediakan dalam uraian atau lampiran. Kejelasan grafik pada Subbab B serta keterlacakan pada Subbab D membantu mempertahankan konsistensi bagi semua audiens.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggunakan jargon tanpa penjelasan untuk pembaca umum atau menghapus rincian penting dari laporan teknis. Hindari pula menyatakan hasil sebagai kepastian, mengganti istilah secara tidak konsisten, atau membuat rekomendasi yang lebih kuat daripada dukungan model.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyertakan keterbatasan</h3></summary>
-
+  <summary><h3>D. Menyertakan lampiran perhitungan dan keterlacakan sumber data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas dokumentasi yang memungkinkan pembaca menelusuri asal data dan mengulang langkah perhitungan. Lampiran melengkapi uraian utama, bukan menggantikan penjelasan hasil dan batas model (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyertakan keterbatasan secara tepat dalam rangkaian menyusun laporan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyertakan keterbatasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyertakan keterbatasan dalam menyusun laporan model</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyertakan keterbatasan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (menyertakan keterbatasan) diurai lebih dulu, sebab kekeliruan pada menyusun laporan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyertakan keterbatasan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyertakan keterbatasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyertakan keterbatasan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada menyertakan keterbatasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyertakan keterbatasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyertakan keterbatasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun laporan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyajikan hasil") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyajikan hasil" sebagai bekal masuk; tanpa bekal itu, menyertakan keterbatasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyertakan keterbatasan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan bukti kerja yang cukup untuk memeriksa bagaimana masukan dan asumsi menghasilkan keluaran laporan. Keterlacakan juga memudahkan pembaruan model ketika data atau parameter berubah.</p>
+  <h4>Poin bahasan</h4><p>Catat sumber, tanggal pengambilan, satuan, rentang waktu, dan setiap pengolahan data. Lampiran dapat berisi tabel masukan, substitusi angka ke persamaan, aturan pembulatan, pemeriksaan hasil, serta versi berkas atau kode yang digunakan bila relevan. Pisahkan data yang diamati dari nilai yang diasumsikan atau diperkirakan.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Keterlacakan</em> adalah kemampuan mengikuti asal dan perubahan suatu nilai dari sumber hingga keluaran yang dilaporkan. <em>Lampiran perhitungan</em> adalah bagian pendukung yang memuat langkah atau rincian yang terlalu panjang untuk uraian utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap parameter, dokumentasikan nama, simbol, nilai, satuan, sumber atau dasar penetapan, dan tanggal rujukan. Tampilkan substitusi secara berurutan, simpan presisi yang memadai selama perhitungan, lalu jelaskan aturan pembulatan hasil laporan. Prosedur ini sejalan dengan praktik pemodelan yang menuntut asumsi dan langkah penyelesaian dapat diperiksa (Bender, 1991).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(C(q)=F+vq\), catat \(F=\text{Rp}2.000.000\) sebagai nilai dari catatan biaya bertanggal 1 Maret 2025, \(v=\text{Rp}15.000\) per unit sebagai nilai dari faktur bahan, dan \(q=120\) unit sebagai jumlah produksi rencana. Lampiran menunjukkan \(C(120)=2.000.000+15.000(120)=3.800.000\). Latihan: buat satu baris catatan keterlacakan untuk \(q=150\), termasuk satuan dan sumber atau status nilai tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menetapkan standar sitasi khusus untuk semua bidang atau menjamin bahwa sumber data bebas dari kesalahan. Penulis tetap perlu menjelaskan keterbatasan sumber, data yang tidak tersedia, dan perubahan yang dilakukan terhadap data asli.</p>
+  <h4>Keterkaitan</h4><p>Lampiran mendukung pemeriksaan rumus dan tabel sensitivitas pada Subbab B serta memperkuat transparansi laporan pada Subbab A. Catatan sumber juga membantu tim teknis menyusun revisi ketika masukan atau asumsi perlu diperbarui.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mencantumkan angka tanpa sumber atau satuan, menyamakan data perkiraan dengan hasil pengamatan, dan memberikan hasil akhir tanpa langkah yang dapat diperiksa. Hindari lampiran yang tidak dirujuk dalam laporan utama atau menggunakan angka berbeda dari yang dilaporkan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Daftar periksa mutu laporan sebelum diserahkan kepada pengambil keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberikan pemeriksaan akhir terhadap konsistensi, kelengkapan, keterbacaan, dan kecocokan rekomendasi dengan hasil. Daftar periksa berfungsi sebagai gerbang mutu sebelum laporan digunakan, bukan sebagai pengganti validasi model (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian menyusun laporan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menjalani satu putaran siklus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam menyusun laporan model</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menjalani satu putaran siklus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — latihan menjalani satu putaran siklus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun laporan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menjalani satu putaran siklus bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menjalani satu putaran siklus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun laporan model diambil kasus yang memuat latihan menjalani satu putaran siklus, lalu latihan menjalani satu putaran siklus dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menjalani satu putaran siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menjalani satu putaran siklus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun laporan model. Ruang subbab sebelumnya ("Menyertakan keterbatasan") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyertakan keterbatasan" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyusun laporan model dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menjalani satu putaran siklus, kekeliruan khas pembaca adalah tertukar antara latihan menjalani satu putaran siklus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memastikan laporan cukup jelas dan dapat ditelusuri untuk mendukung keputusan yang dimaksud. Pemeriksaan akhir perlu menemukan kesalahan komunikasi maupun ketidaksesuaian antara data, rumus, hasil, dan rekomendasi.</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah tujuan masalah dinyatakan; asumsi dan batas model terlihat; variabel, satuan, serta persamaan didefinisikan; hasil cocok dengan perhitungan; visual memiliki label; sumber data dapat dilacak; ketidakpastian dan keterbatasan dinyatakan; serta rekomendasi sesuai dengan bukti. Pastikan pula ringkasan dan uraian utama menyampaikan hasil yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Daftar periksa mutu</em> adalah serangkaian pertanyaan konsisten untuk menilai kesiapan laporan sebelum diserahkan. Status “lulus” berarti butir telah diperiksa dan bukti pemeriksaannya tersedia, bukan bahwa model pasti benar untuk semua keadaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tiga status, misalnya “lulus”, “perlu revisi”, dan “tidak relevan”, lalu catat tindakan untuk setiap butir yang perlu diperbaiki. Lakukan pemeriksaan angka secara independen atau hitung ulang, telusuri contoh masukan ke keluaran, dan pastikan perubahan hasil akibat revisi tercermin di semua bagian laporan. Validasi dan revisi merupakan bagian dari siklus pemodelan, bukan sekadar penyuntingan akhir (Giordano et al., 2014).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada model biaya untuk 120 unit, pemeriksa memastikan \(2.000.000+15.000(120)=3.800.000\), satuan keluaran adalah rupiah, dan asumsi biaya variabel tetap dijelaskan. Jika ringkasan mencantumkan Rp3.700.000, butir konsistensi hasil berstatus “perlu revisi” sampai angka diperbaiki atau perhitungannya dijelaskan. Latihan: gunakan daftar periksa pada skenario 150 unit dan tandai tiga butir yang perlu diverifikasi sebelum rekomendasi diserahkan.</p>
+  <h4>Batas Cakupan</h4><p>Daftar periksa ini tidak menjamin keputusan akan berhasil atau model berlaku di luar konteks dan rentang data yang diperiksa. Pemeriksaan harus disesuaikan dengan risiko, tujuan laporan, dan persyaratan organisasi tanpa menghapus kewajiban menyatakan batas cakupan.</p>
+  <h4>Keterkaitan</h4><p>Daftar periksa merangkum tuntutan struktur laporan, penyajian visual, penyesuaian audiens, dan dokumentasi sumber dari Subbab A–D. Temuan pemeriksaan dapat memicu revisi pada deskripsi masalah, rumusan, penyelesaian, atau interpretasi sebelum laporan diserahkan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mencentang butir tanpa memeriksa bukti, hanya memeriksa ejaan tetapi mengabaikan konsistensi angka, dan menganggap persetujuan internal sebagai validasi. Hindari pula menyerahkan laporan ketika ketidakpastian penting atau keterbatasan model belum dinyatakan kepada pengambil keputusan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian menyusun laporan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa urutan langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam menyusun laporan model</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan langkah dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun laporan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan langkah bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun laporan model diambil kasus yang memuat memeriksa urutan langkah, lalu memeriksa urutan langkah dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun laporan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menjalani satu putaran siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun laporan model untuk dipakai pada bab berikutnya, "Kesalahan umum siklus pemodelan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyusun laporan model dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa urutan langkah, kekeliruan khas pembaca adalah tertukar antara memeriksa urutan langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum siklus pemodelan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui melompat ke penyelesaian; Lupa menafsirkan; Mengabaikan pembanding; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum siklus pemodelan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum Siklus Pemodelan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan yang dapat muncul ketika masalah nyata dirumuskan, diselesaikan, ditafsirkan, divalidasi, dan direvisi secara iteratif. Fokusnya adalah mengenali serta mencegah kesalahan dalam siklus tersebut, bukan mengklasifikasikan jenis model atau membahas teknik matematika lanjutan.</p>
   <details>
-  <summary><h3>A. Melompat ke penyelesaian</h3></summary>
-
+  <summary><h3>A. Langsung menulis rumus sebelum pertanyaan masalah jelas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan pentingnya memahami pertanyaan, konteks, dan besaran yang dicari sebelum memilih rumus. Rumus yang benar secara matematis tetap dapat menjawab pertanyaan yang keliru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melompat ke penyelesaian secara tepat dalam rangkaian kesalahan umum siklus pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melompat ke penyelesaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melompat ke penyelesaian dalam kesalahan umum siklus pemodelan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: melompat ke penyelesaian dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (melompat ke penyelesaian) diurai lebih dulu, sebab kekeliruan pada kesalahan umum siklus pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada melompat ke penyelesaian bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal melompat ke penyelesaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum siklus pemodelan diambil kasus yang memuat melompat ke penyelesaian, lalu melompat ke penyelesaian dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data melompat ke penyelesaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga melompat ke penyelesaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum siklus pemodelan. Ruang subbab berikutnya ("Lupa menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melompat ke penyelesaian meletakkan bekal bagi seluruh rangkaian kesalahan umum siklus pemodelan. Ke depan, hasilnya diteruskan ke "Lupa menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum siklus pemodelan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada melompat ke penyelesaian, kekeliruan khas pembaca adalah tertukar antara melompat ke penyelesaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membiasakan pembaca memulai pemodelan dengan merumuskan tujuan masalah, menentukan besaran yang diketahui dan dicari, serta menetapkan batas situasi yang dikaji sebelum menuliskan hubungan matematika (Giordano et al., 2014).</p>
+  <h4>Poin bahasan</h4><p>Bedakan konteks cerita dari pertanyaan yang harus dijawab; catat data yang tersedia, besaran yang dicari, dan kondisi yang relevan; periksa apakah rumus yang dipilih sesuai dengan hubungan yang dinyatakan masalah.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Besaran diketahui</em> adalah nilai atau informasi yang diberikan; <em>besaran tak diketahui</em> adalah nilai yang perlu ditentukan. Misalkan <em>t</em> menyatakan waktu dalam jam dan <em>d</em> menyatakan jarak dalam kilometer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: tuliskan pertanyaan dalam satu kalimat; identifikasi data dan satuannya; nyatakan hubungan yang masuk akal; baru pilih atau susun persamaan. Jika perjalanan berlangsung dengan kecepatan tetap, hubungan yang relevan ialah <em>d = vt</em>, dengan <em>v</em> sebagai kecepatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sepeda melaju dengan kecepatan tetap 12 km/jam selama 2 jam. Jika pertanyaannya adalah jarak yang ditempuh, gunakan <em>d = vt = 12 × 2 = 24</em> km. Latihan terarah: sebuah perahu bergerak 8 km/jam selama 3 jam; tuliskan besaran yang diketahui, besaran yang dicari, persamaan yang sesuai, dan jarak yang diperoleh.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas penjernihan pertanyaan dan pemilihan hubungan matematika yang sesuai. Klasifikasi jenis model termasuk cakupan Buku 01, sedangkan pembahasan proporsionalitas dan kesamaan bentuk termasuk Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Penentuan pertanyaan yang jelas menjadi awal siklus pemodelan: deskripsi masalah diterjemahkan menjadi rumusan matematika, lalu hasilnya diselesaikan, ditafsirkan, divalidasi, dan bila perlu direvisi (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mengambil angka pertama dari soal lalu memasukkannya ke rumus yang dikenal tanpa memastikan apa yang ditanyakan. Cegah hal ini dengan menulis kalimat sasaran sebelum melakukan perhitungan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa menafsirkan</h3></summary>
-
+  <summary><h3>B. Mengabaikan verifikasi satuan dan kewajaran skala angka hasil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pemeriksaan satuan dan skala sebagai bagian dari pengujian hasil. Perhitungan aritmetika yang benar belum tentu menghasilkan jawaban yang masuk akal dalam konteks nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menafsirkan secara tepat dalam rangkaian kesalahan umum siklus pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa menafsirkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa menafsirkan dalam kesalahan umum siklus pemodelan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa menafsirkan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — lupa menafsirkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum siklus pemodelan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa menafsirkan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa menafsirkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa menafsirkan dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada lupa menafsirkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa menafsirkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa menafsirkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum siklus pemodelan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Melompat ke penyelesaian") dan subbab berikutnya ("Mengabaikan pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melompat ke penyelesaian" sebagai bekal masuk; tanpa bekal itu, lupa menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa menafsirkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca memeriksa konsistensi satuan dalam persamaan dan menilai apakah besar hasil sepadan dengan kondisi masalah (Bender, 1991).</p>
+  <h4>Poin bahasan</h4><p>Pastikan operasi hanya menggabungkan besaran yang sesuai; periksa satuan keluaran; bandingkan hasil dengan perkiraan kasar, rentang yang wajar, atau data acuan yang tersedia.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Analisis satuan</em> adalah pemeriksaan satuan pada besaran dan operasi. Jika jarak <em>d</em> diukur dalam kilometer dan waktu <em>t</em> dalam jam, maka kecepatan <em>v</em> memiliki satuan km/jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk <em>d = vt</em>, satuannya ialah km = (km/jam) × jam. Setelah menghitung, lakukan tiga pemeriksaan: cocokkan satuan hasil dengan besaran yang dicari; perkirakan orde besarnya; bandingkan jawaban dengan batas atau kondisi yang diketahui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mobil menempuh 150 km dalam 3 jam. Kecepatan rata-ratanya <em>v = 150 km ÷ 3 jam = 50 km/jam</em>, yang satuannya sesuai dan skalanya wajar untuk perjalanan tersebut. Latihan terarah: sebuah keran mengalirkan 18 liter air selama 6 menit; hitung laju aliran dalam liter per menit dan periksa satuan hasilnya.</p>
+  <h4>Batas Cakupan</h4><p>Fokusnya adalah konsistensi satuan dan kewajaran angka dalam pemeriksaan model dasar. Subbab ini tidak membahas analisis dimensi lanjutan atau teknik kalkulus multivariabel, yang termasuk cabang Calculus Buku 40.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan satuan dapat dilakukan saat rumusan matematika disusun maupun setelah penyelesaian. Hasil pemeriksaan yang tidak cocok menjadi alasan untuk meninjau kembali data, persamaan, atau asumsi dalam siklus iteratif (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mencampur menit dengan jam tanpa konversi serta menerima angka yang jauh di luar batas masuk akal. Tulis satuan pada setiap langkah agar ketidakcocokan terlihat sebelum hasil ditafsirkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengabaikan pembanding</h3></summary>
-
+  <summary><h3>C. Berhenti setelah solusi matematis tanpa menafsirkan atau memvalidasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan bahwa jawaban matematis perlu diterjemahkan kembali ke konteks masalah dan diperiksa terhadap bukti atau kondisi yang diketahui. Nilai akhir saja belum merupakan kesimpulan pemodelan yang lengkap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan pembanding secara tepat dalam rangkaian kesalahan umum siklus pemodelan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengabaikan pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan pembanding dalam kesalahan umum siklus pemodelan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengabaikan pembanding dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — mengabaikan pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum siklus pemodelan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengabaikan pembanding bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengabaikan pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum siklus pemodelan diambil kasus yang memuat mengabaikan pembanding, lalu mengabaikan pembanding dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengabaikan pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengabaikan pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum siklus pemodelan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa menafsirkan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menafsirkan" sebagai bekal masuk; tanpa bekal itu, mengabaikan pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum siklus pemodelan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengembangkan kebiasaan menjelaskan arti hasil, menilai kecocokannya dengan situasi nyata, dan menentukan apakah model perlu dipertahankan atau direvisi (Meerschaert, 2013).</p>
+  <h4>Poin bahasan</h4><p>Nyatakan hasil beserta satuan dan maknanya; bandingkan dengan data, batas, atau perkiraan yang relevan; bedakan solusi persamaan dari kesimpulan tentang masalah nyata; catat keterbatasan validasi.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Interpretasi</em> mengaitkan keluaran matematika dengan konteks, sedangkan <em>validasi</em> menilai apakah model dan hasil cukup sesuai dengan informasi atau pengamatan yang tersedia. Misalkan <em>y</em> adalah hasil hitung dan <em>yₐ</em> adalah nilai acuan untuk perbandingan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelah memperoleh <em>y</em>, jelaskan apa artinya, lalu bandingkan dengan <em>yₐ</em> bila tersedia. Selisih absolut dapat dihitung sebagai <em>|y − yₐ|</em>; besarnya selisih harus ditafsirkan sesuai ketelitian data dan kebutuhan masalah, bukan dianggap sebagai ukuran universal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perkiraan model menyatakan sebuah tangki berisi 48 liter, sedangkan pengukuran menunjukkan 50 liter. Selisihnya <em>|48 − 50| = 2</em> liter; interpretasinya, perkiraan model berada 2 liter di bawah pengukuran, tetapi kelayakannya bergantung pada toleransi yang ditetapkan. Latihan terarah: model memperkirakan jarak 72 km dan pengukuran menunjukkan 75 km; hitung selisih absolut dan tuliskan satu kalimat interpretasi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas interpretasi dan validasi sederhana dalam siklus pemodelan. Pengembangan metode statistik atau komputasional tingkat lanjut untuk validasi tidak menjadi fokus buku ini.</p>
+  <h4>Keterkaitan</h4><p>Interpretasi dan validasi menghubungkan hasil penyelesaian dengan deskripsi masalah. Jika hasil menyimpang dari konteks atau data, pemodel perlu meninjau rumusan dan asumsi, kemudian menjalankan kembali siklus secara iteratif (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah melaporkan angka tanpa satuan, menganggap solusi persamaan otomatis benar untuk dunia nyata, atau menyebut model valid tanpa pembanding. Nyatakan keterbatasan bukti dan dasar penilaian secara terbuka.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Menyembunyikan asumsi lemah yang memengaruhi kesimpulan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas peran asumsi dalam menyederhanakan masalah sekaligus risiko ketika asumsi yang rapuh tidak dinyatakan. Pembaca diarahkan untuk mengungkap asumsi dan menilai pengaruhnya terhadap kesimpulan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum siklus pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum siklus pemodelan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum siklus pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum siklus pemodelan yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum siklus pemodelan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengabaikan pembanding") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan pembanding" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mendorong pencatatan asumsi secara eksplisit, pemeriksaan kewajarannya, dan pengakuan bahwa perubahan asumsi dapat mengubah hasil atau batas keberlakuan model (Giordano et al., 2014).</p>
+  <h4>Poin bahasan</h4><p>Bedakan data yang diberikan dari asumsi yang ditambahkan; jelaskan alasan asumsi; identifikasi kesimpulan yang bergantung padanya; pertimbangkan apakah perubahan kondisi membuat model tidak lagi sesuai.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Asumsi</em> adalah kondisi yang dianggap berlaku agar masalah dapat dirumuskan atau diselesaikan. Misalkan <em>v</em> adalah kecepatan dan <em>t</em> adalah waktu; penggunaan hubungan <em>d = vt</em> untuk satu perjalanan mengandaikan kecepatan tetap selama interval yang dihitung.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat setiap asumsi dalam bentuk pernyataan yang dapat diperiksa, lalu tanyakan apakah data mendukungnya dan bagian kesimpulan mana yang bergantung padanya. Jika memungkinkan, bandingkan hasil pada asumsi dasar dengan hasil ketika asumsi diubah secara wajar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kendaraan menempuh 120 km selama 2 jam. Dengan asumsi kecepatan tetap, model memberi <em>v = 120 ÷ 2 = 60</em> km/jam; jika kendaraan berhenti selama 30 menit, kecepatan saat bergerak rata-rata menjadi <em>120 ÷ 1,5 = 80</em> km/jam. Latihan terarah: untuk perjalanan 90 km yang memakan 2 jam termasuk istirahat 20 menit, hitung kecepatan rata-rata selama seluruh perjalanan dan selama kendaraan bergerak, lalu nyatakan asumsi yang diperlukan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada asumsi yang memengaruhi perumusan dan interpretasi model dasar. Pembahasan tidak mencakup klasifikasi formal jenis model, yang ditempatkan pada Buku 01.</p>
+  <h4>Keterkaitan</h4><p>Asumsi menghubungkan deskripsi masalah dengan rumusan matematika dan menentukan batas interpretasi hasil. Validasi dapat menunjukkan bahwa asumsi perlu direvisi, sehingga pemodelan kembali ke tahap perumusan (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyajikan asumsi sebagai fakta atau mengabaikan pengaruhnya pada kesimpulan. Tuliskan asumsi dengan jelas dan sertakan batas kondisi ketika kesimpulan masih berlaku.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>E. Terjebak dalam iterasi tanpa batas tanpa kriteria berhenti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa revisi berulang berguna untuk memperbaiki model, tetapi perlu diarahkan oleh tujuan dan kriteria berhenti. Tanpa kriteria tersebut, pemodelan dapat berlanjut tanpa peningkatan yang berarti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian kesalahan umum siklus pemodelan. Pada akhir subbab, pembaca sanggup membedakan memeriksa urutan langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum siklus pemodelan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam kesalahan umum siklus pemodelan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa urutan langkah sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa urutan langkah) diurai lebih dulu, sebab kekeliruan pada kesalahan umum siklus pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa urutan langkah diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa urutan langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa urutan langkah dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa urutan langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa urutan langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa urutan langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum siklus pemodelan. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum siklus pemodelan untuk dipakai pada bab berikutnya, "Latihan merumuskan masalah". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa urutan langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa urutan langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum siklus pemodelan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menetapkan ukuran keberhasilan yang sesuai, membatasi revisi yang tidak produktif, dan mendokumentasikan alasan untuk menghentikan atau melanjutkan iterasi (Bender, 1991).</p>
+  <h4>Poin bahasan</h4><p>Tetapkan kriteria sebelum mengulang perhitungan; pilih toleransi atau syarat kecukupan sesuai kebutuhan; bandingkan perbaikan dengan usaha yang diperlukan; berhenti ketika tujuan tercapai atau keterbatasan data menghalangi perbaikan lebih lanjut.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Kriteria berhenti</em> adalah syarat yang ditetapkan untuk memutuskan bahwa revisi cukup atau tidak lagi bermanfaat. Misalkan <em>e</em> menyatakan selisih antara hasil model dan nilai acuan, serta <em>τ</em> menyatakan toleransi yang telah ditentukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika tersedia nilai acuan, salah satu kriteria sederhana ialah menghentikan revisi saat <em>|y − yₐ| ≤ τ</em>. Tetapkan satuan dan alasan pemilihan <em>τ</em>; jika tidak ada nilai acuan, gunakan kriteria lain yang relevan, misalnya batas waktu, kelengkapan data, atau kebutuhan keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perkiraan awal biaya adalah Rp1.000.000 dan nilai acuan Rp1.080.000. Jika toleransi yang disepakati Rp100.000, selisih Rp80.000 memenuhi kriteria <em>|1.000.000 − 1.080.000| ≤ 100.000</em>, sehingga revisi dapat dihentikan untuk kebutuhan tersebut. Latihan terarah: nilai acuan suatu pengukuran ialah 250 cm, hasil model 238 cm, dan toleransi 10 cm; hitung selisihnya dan putuskan apakah kriteria berhenti terpenuhi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas kriteria praktis untuk mengelola iterasi pada pemodelan dasar. Algoritma iteratif lanjutan dan pemodelan diskret lanjutan berada di luar cakupan; yang terakhir termasuk Matematika Diskrit Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Kriteria berhenti melengkapi siklus yang mencakup deskripsi masalah, rumusan matematika, penyelesaian, interpretasi, validasi, dan revisi iteratif. Keputusan untuk berhenti tetap harus mempertimbangkan tujuan serta keterbatasan model (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah merevisi model hanya karena hasil belum terasa sempurna, atau berhenti tanpa memastikan hasil cukup untuk menjawab pertanyaan. Nyatakan kriteria berhenti terlebih dahulu dan catat apakah kriteria itu terpenuhi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan merumuskan masalah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal gudang; Soal lalu lintas; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan merumuskan masalah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan merumuskan masalah dengan tepat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca mengubah situasi nyata menjadi pertanyaan yang dapat dijawab melalui model, dengan perhatian pada tujuan, peubah, data, dan asumsi. Pembahasan menekankan perumusan dan kaitannya dengan siklus pemodelan; klasifikasi jenis model dan teknik penyelesaian khusus tidak menjadi fokus bab ini.</p>
   <details>
-  <summary><h3>A. Soal gudang</h3></summary>
-
+  <summary><h3>A. Latihan perumusan masalah layanan antrean dan kapasitas loket</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca menyatakan masalah waktu tunggu dan kapasitas layanan secara terukur. Perumusan dibatasi pada penentuan kebutuhan loket berdasarkan data kedatangan dan kemampuan layanan, bukan analisis antrean tingkat lanjut (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal gudang secara tepat dalam rangkaian latihan merumuskan masalah. Pada akhir subbab, pembaca sanggup membedakan soal gudang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan merumuskan masalah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal gudang dalam latihan merumuskan masalah</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal gudang, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — soal gudang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan merumuskan masalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal gudang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal gudang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan merumuskan masalah yang memuat soal gudang: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada soal gudang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal gudang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal gudang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan merumuskan masalah. Ruang subbab berikutnya ("Soal lalu lintas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal gudang meletakkan bekal bagi seluruh rangkaian latihan merumuskan masalah. Ke depan, hasilnya diteruskan ke "Soal lalu lintas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal gudang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan pertanyaan operasional yang jelas, membedakan data yang diketahui dari peubah yang dicari, serta menyebutkan asumsi yang diperlukan sebelum memilih metode penyelesaian.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi rentang waktu pengamatan, jumlah pelanggan yang datang, lama pelayanan rata-rata, kapasitas tiap loket, dan ukuran kinerja yang relevan, seperti waktu tunggu rata-rata atau proporsi pelanggan yang dilayani dalam batas waktu tertentu. Nyatakan pula batas sumber daya, misalnya jumlah loket maksimum.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan λ adalah laju kedatangan dalam pelanggan per jam, μ adalah kapasitas pelayanan satu loket dalam pelanggan per jam, dan c adalah jumlah loket yang dibuka. Tetapkan sasaran kinerja, misalnya W̄ ≤ 10 menit, dengan W̄ menyatakan waktu tunggu rata-rata selama periode yang ditentukan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumuskan pertanyaan sebagai: “Berapa loket yang perlu dibuka selama periode puncak agar sasaran waktu tunggu terpenuhi, dengan data kedatangan dan pelayanan yang tersedia?” Catat satuan dan periode pengukuran, nyatakan asumsi seperti kapasitas pelayanan yang relatif stabil, lalu tentukan data tambahan yang diperlukan sebelum memilih model. Setelah model diselesaikan, hasilnya perlu ditafsirkan dan dibandingkan dengan pengamatan aktual untuk revisi (Giordano et al., 2014).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah loket menerima 48 pelanggan per jam pada jam sibuk; satu petugas melayani rata-rata 20 pelanggan per jam dan tersedia paling banyak 4 loket. Pertanyaan yang tepat ialah berapa loket yang perlu dijadwalkan agar sasaran waktu tunggu rata-rata paling lama 10 menit dapat diuji, bukan langsung menyatakan jawabannya tanpa model. Latihan: untuk kedatangan 36 pelanggan per jam, kapasitas 18 pelanggan per jam per petugas, dan batas 3 loket, tulis pertanyaan pemodelan, daftar peubah dan data, serta dua asumsi yang akan diperiksa.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan rumus distribusi antrean, simulasi peristiwa diskret, atau optimasi jadwal petugas. Pemilihan jumlah loket harus mengikuti model yang sesuai dan data yang memadai.</p>
+  <h4>Keterkaitan</h4><p>Hasil perumusan menjadi masukan bagi fase rumusan matematika dan penyelesaian, lalu ditinjau kembali melalui interpretasi serta validasi terhadap catatan waktu tunggu nyata.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencampur laju kedatangan dengan jumlah pelanggan, mengabaikan satuan waktu, menganggap kapasitas layanan selalu tetap, atau menanyakan “berapa loket yang ideal” tanpa mendefinisikan ukuran ideal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal lalu lintas</h3></summary>
-
+  <summary><h3>B. Latihan perumusan masalah campuran bahan dan efisiensi biaya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penyusunan pertanyaan tentang komposisi bahan yang memenuhi kebutuhan mutu dengan biaya terbatas. Fokusnya adalah mendefinisikan bahan, kebutuhan, dan batasan, bukan membahas teknik optimasi secara mendalam (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lalu lintas secara tepat dalam rangkaian latihan merumuskan masalah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal lalu lintas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lalu lintas dalam latihan merumuskan masalah</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal lalu lintas, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (soal lalu lintas) diurai lebih dulu, sebab kekeliruan pada latihan merumuskan masalah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal lalu lintas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal lalu lintas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan merumuskan masalah yang memuat soal lalu lintas: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada soal lalu lintas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal lalu lintas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal lalu lintas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan merumuskan masalah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal gudang") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal gudang" sebagai bekal masuk; tanpa bekal itu, soal lalu lintas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah persoalan pencampuran menjadi pertanyaan kuantitatif yang menyebutkan jumlah tiap bahan, sasaran kandungan, batas ketersediaan, dan ukuran biaya.</p>
+  <h4>Poin bahasan</h4><p>Tentukan satuan campuran, harga per satuan bahan, kandungan zat yang relevan, jumlah minimum atau maksimum kandungan, serta ketersediaan tiap bahan. Bedakan sasaran mutu yang wajib dipenuhi dari tujuan biaya yang hendak ditekan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan x₁ dan x₂ adalah kilogram bahan 1 dan bahan 2. Jika harga per kilogram masing-masing p₁ dan p₂, biaya total adalah C = p₁x₁ + p₂x₂. Jika kadar zat per kilogram bahan masing-masing a₁ dan a₂, kandungan zat dalam campuran adalah a₁x₁ + a₂x₂.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan pertanyaan: “Berapa kilogram setiap bahan yang perlu dicampur agar total produksi dan kadar zat memenuhi persyaratan dengan biaya serendah mungkin?” Tuliskan batas total produksi, persyaratan kadar, dan ketersediaan sebagai hubungan matematika; pastikan semua satuan konsisten. Catat asumsi bahwa komposisi dan harga bahan diketahui serta pencampuran tidak mengubah kadar zat (Meerschaert, 2013).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bahan A berharga Rp8.000 per kg dan mengandung 2 unit zat per kg; bahan B berharga Rp5.000 per kg dan mengandung 1 unit per kg. Produsen perlu membuat 10 kg campuran dengan sekurang-kurangnya 15 unit zat. Rumusan harus menentukan xA dan xB, menyatakan xA + xB = 10, 2xA + xB ≥ 15, serta tujuan biaya Rp8.000xA + Rp5.000xB. Latihan: bahan C berharga Rp6.000 per kg dengan 3 unit zat per kg dan bahan D berharga Rp4.000 per kg dengan 1 unit per kg; rumuskan kebutuhan 12 kg campuran dengan minimal 24 unit zat dan ketersediaan D paling banyak 8 kg.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pemilihan metode optimasi, sensitivitas harga, atau kesamaan bentuk dan proporsionalitas sebagai topik tersendiri. Perhatian utama adalah ketepatan pertanyaan, peubah, tujuan, serta kendala.</p>
+  <h4>Keterkaitan</h4><p>Rumusan yang lengkap dapat diteruskan ke penyelesaian model, lalu hasil campuran ditafsirkan dalam satuan kilogram dan divalidasi terhadap mutu serta harga aktual.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mencampur kadar dengan jumlah zat, lupa menyatakan batas ketersediaan, memakai satuan harga yang tidak konsisten, dan meminimalkan biaya tanpa memastikan persyaratan produksi terpenuhi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan perumusan masalah alokasi anggaran promosi terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengarahkan pembaca merumuskan keputusan pembagian anggaran promosi ke beberapa saluran berdasarkan sasaran yang terukur. Hubungan antara pengeluaran dan hasil perlu didukung data, bukan diasumsikan pasti (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan merumuskan masalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan merumuskan masalah</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan merumuskan masalah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan merumuskan masalah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal lalu lintas") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lalu lintas" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan merumuskan masalah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan peubah alokasi, batas anggaran, ukuran hasil promosi, dan pertanyaan yang hendak dijawab model.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi saluran promosi, biaya tiap unit pembelian, anggaran maksimum, perkiraan jangkauan atau tanggapan, serta batas minimum atau maksimum untuk tiap saluran. Nyatakan apakah tujuan berupa memaksimalkan jangkauan, tanggapan, atau ukuran lain yang dapat diamati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan x₁ adalah jumlah paket iklan daring dan x₂ jumlah paket iklan radio. Jika biaya paket masing-masing c₁ dan c₂, batas anggaran B ditulis c₁x₁ + c₂x₂ ≤ B. Jika estimasi jangkauan per paket masing-masing r₁ dan r₂, jangkauan terhitung dapat dirumuskan sebagai R = r₁x₁ + r₂x₂, apabila asumsi penjumlahan layak digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis pertanyaan seperti: “Bagaimana membagi anggaran paling banyak B rupiah antara saluran yang tersedia untuk memperoleh jangkauan terestimasi terbesar, dengan tetap memenuhi batas pembelian tiap saluran?” Tentukan periode kampanye, satuan paket, sumber estimasi jangkauan, dan asumsi tentang hubungan biaya dengan hasil. Validasi hasil model dengan data kampanye terdahulu sebelum menjadikannya pedoman (Giordano et al., 2014).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: anggaran kampanye Rp12.000.000; satu paket iklan daring berharga Rp2.000.000 dan diperkirakan menjangkau 5.000 orang, sedangkan satu paket radio berharga Rp3.000.000 dan diperkirakan menjangkau 8.000 orang. Rumusan dapat memakai 2.000.000x₁ + 3.000.000x₂ ≤ 12.000.000 dan R = 5.000x₁ + 8.000x₂, dengan x₁ dan x₂ bilangan bulat tak negatif jika paket tidak dapat dibeli sebagian. Latihan: anggaran Rp10.000.000, paket media sosial berharga Rp1.000.000 dengan estimasi 2.400 tanggapan, dan paket selebaran berharga Rp2.000.000 dengan estimasi 3.000 tanggapan; rumuskan tujuan, kendala, peubah, dan satu batas tambahan yang masuk akal.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menjamin estimasi jangkauan bersifat tepat, tidak membahas atribusi lintas saluran, dan tidak mengembangkan model respons konsumen yang kompleks. Perumusan harus menyebutkan keterbatasan data hasil promosi.</p>
+  <h4>Keterkaitan</h4><p>Model yang telah dirumuskan dapat diselesaikan untuk menghasilkan usulan alokasi, kemudian ditafsirkan sebagai rencana kampanye dan direvisi jika hasil aktual menyimpang.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyamakan jangkauan dengan penjualan, lupa menyatakan batas anggaran, memakai perkiraan tanpa sumber, atau mengabaikan bahwa jumlah paket mungkin harus berupa bilangan bulat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan perumusan masalah penjadwalan pengiriman barang harian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pembaca mengubah kebutuhan pengiriman harian menjadi pertanyaan tentang penugasan kendaraan, kapasitas, dan tenggat. Pembahasan berfokus pada batasan perumusan, bukan algoritma penjadwalan atau optimasi diskret lanjutan (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan merumuskan masalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan merumuskan masalah</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan merumuskan masalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan merumuskan masalah diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan merumuskan masalah. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan merumuskan masalah dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan sasaran penjadwalan harian, mendefinisikan peubah penugasan, dan mencatat kendala operasional yang relevan sebelum menyusun model.</p>
+  <h4>Poin bahasan</h4><p>Catat jumlah barang, tujuan pengiriman, kapasitas kendaraan, waktu kerja, tenggat penerimaan, dan jumlah kendaraan yang tersedia. Tentukan ukuran kinerja, misalnya jumlah pengiriman tepat waktu atau total jarak, serta pastikan sasaran tersebut sesuai prioritas operasional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan xᵢⱼ bernilai 1 jika kendaraan j ditugaskan ke tujuan i dan 0 jika tidak. Misalkan qᵢ adalah jumlah barang untuk tujuan i dan Kⱼ kapasitas kendaraan j. Notasi ini membantu menyatakan penugasan dan kapasitas, tetapi belum menentukan urutan kunjungan atau waktu perjalanan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumuskan pertanyaan: “Bagaimana menugaskan kendaraan yang tersedia untuk mengirim seluruh barang hari ini agar tenggat tujuan dipenuhi tanpa melampaui kapasitas?” Daftarkan setiap tujuan dan kendaraan, nyatakan kendala kapasitas serta ketersediaan, lalu tentukan data waktu tempuh dan jendela penerimaan yang masih perlu dikumpulkan. Tetapkan asumsi mengenai kondisi jalan dan durasi bongkar muat untuk diuji saat validasi (Meerschaert, 2013).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga tujuan memerlukan 12, 9, dan 7 peti; tersedia dua kendaraan berkapasitas masing-masing 20 peti. Pertanyaan perumusan ialah apakah seluruh peti dapat ditugaskan ke kendaraan dengan kapasitas yang tidak terlampaui dan tenggat pukul 16.00 dipenuhi; untuk menguji tenggat, diperlukan pula waktu perjalanan dan waktu layanan. Latihan: tujuan A, B, dan C masing-masing memerlukan 8, 6, dan 5 peti; dua kendaraan berkapasitas 12 peti tersedia, dan tujuan B harus menerima barang sebelum pukul 14.00. Tuliskan peubah, kendala yang dapat dinyatakan dari data tersebut, serta dua data tambahan yang diperlukan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas pencarian rute optimal, algoritma graf, atau model penjadwalan diskret lanjutan. Jika urutan kunjungan menentukan kelayakan jadwal, unsur tersebut harus diserahkan kepada pembahasan yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Sesudah perumusan, model dapat diselesaikan untuk menghasilkan penugasan, ditafsirkan sebagai jadwal kerja, lalu divalidasi terhadap waktu tempuh dan catatan pengiriman harian.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi menganggap kapasitas sebagai jumlah tujuan, mengabaikan waktu bongkar muat, tidak mencatat tenggat, atau menyimpulkan jadwal layak hanya dari total kapasitas tanpa memeriksa waktu perjalanan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Rubrik penilaian kejelasan pertanyaan, peubah, dan asumsi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyediakan rubrik untuk menilai apakah suatu rumusan masalah cukup jelas, terukur, dan dapat ditindaklanjuti. Rubrik menilai mutu perumusan, bukan kecanggihan metode atau kebenaran hasil hitung (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan merumuskan masalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan merumuskan masalah</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada latihan merumuskan masalah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan merumuskan masalah diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan merumuskan masalah. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan merumuskan masalah untuk dipakai pada bab berikutnya, "Latihan menafsirkan hasil". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan merumuskan masalah dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menilai rumusan masalah secara konsisten berdasarkan kejelasan pertanyaan, ketepatan peubah dan data, serta keterbukaan asumsi.</p>
+  <h4>Poin bahasan</h4><p>Gunakan tiga kriteria inti: pertanyaan menyebut tujuan dan konteks; peubah, data, satuan, dan batasan dikenali; asumsi dinyatakan dan dapat diperiksa. Nilai setiap kriteria pada skala 0–2: 0 berarti tidak ada atau keliru, 1 berarti ada tetapi belum lengkap, dan 2 berarti jelas serta konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan P adalah skor kejelasan pertanyaan, V skor peubah dan data, serta A skor asumsi. Skor total S = P + V + A berada pada rentang 0–6. Skor ini adalah alat umpan balik untuk perbaikan rumusan, bukan ukuran universal mutu sebuah model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Baca rumusan, beri nilai 0–2 pada tiap kriteria, lalu tuliskan alasan singkat dan satu revisi prioritas. Interpretasi yang disarankan: 0–2 perlu dirumuskan ulang; 3–4 cukup jelas tetapi masih memiliki kekurangan penting; 5–6 siap diteruskan dengan pemeriksaan data dan kelayakan asumsi. Setelah revisi, ulangi penilaian dan lanjutkan siklus ke penyelesaian, interpretasi, dan validasi (Giordano et al., 2014).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: “Berapa loket yang perlu dibuka pada pukul 12.00–13.00 agar waktu tunggu rata-rata paling lama 10 menit, jika kedatangan diperkirakan 48 pelanggan per jam dan satu petugas melayani 20 pelanggan per jam?” Rumusan ini memperoleh P = 2 karena tujuan, periode, dan sasaran disebutkan; V = 1 karena jumlah loket belum dibatasi dan data variasi belum tersedia; A = 1 karena kestabilan laju belum dinyatakan, sehingga S = 4. Latihan: nilai rumusan “Bagaimana mengirim barang lebih cepat?” dengan rubrik, kemudian revisi menjadi pertanyaan yang mencantumkan jumlah barang, kendaraan, tenggat, serta satu asumsi yang perlu diuji.</p>
+  <h4>Batas Cakupan</h4><p>Rubrik ini tidak menilai apakah data benar secara empiris, apakah model terpilih paling baik, atau apakah kesimpulan kausal dapat ditarik. Penilaian numerik perlu disertai alasan agar tidak memberi kesan presisi yang berlebihan.</p>
+  <h4>Keterkaitan</h4><p>Rubrik menjadi gerbang pemeriksaan sebelum rumusan diteruskan ke penyelesaian. Temuan validasi yang bertentangan dengan asumsi harus mendorong revisi pertanyaan, peubah, atau batasan dalam siklus pemodelan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi skor tinggi hanya karena rumusan memuat banyak simbol, mencampur asumsi dengan fakta terukur, memakai skor total tanpa umpan balik, atau menganggap skor rubrik membuktikan model telah valid.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan menafsirkan hasil</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal angka janggal; Soal satuan salah; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menafsirkan hasil sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan Menafsirkan Hasil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menafsirkan keluaran model sebagai dasar kesimpulan dan keputusan, bukan sebagai jawaban yang otomatis berlaku di dunia nyata. Cakupan dibatasi pada pemeriksaan makna hasil, kepekaan terhadap parameter, dan penyusunan rekomendasi dalam siklus pemodelan yang mencakup deskripsi masalah, rumusan matematika, penyelesaian, interpretasi, validasi, dan revisi.</p>
   <details>
-  <summary><h3>A. Soal angka janggal</h3></summary>
-
+  <summary><h3>A. Menafsirkan titik impas dan rentang sensitivitas harga jual</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas makna titik impas dalam konteks biaya dan pendapatan serta cara menafsirkan dampak perubahan harga jual. Hasil model harus dibaca bersama asumsi tentang biaya, jumlah terjual, dan rentang harga yang masuk akal (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal angka janggal secara tepat dalam rangkaian latihan menafsirkan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal angka janggal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal angka janggal dalam latihan menafsirkan hasil</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal angka janggal sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (soal angka janggal) diurai lebih dulu, sebab kekeliruan pada latihan menafsirkan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal angka janggal diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal angka janggal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal angka janggal dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada soal angka janggal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal angka janggal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal angka janggal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menafsirkan hasil. Ruang subbab berikutnya ("Soal satuan salah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal angka janggal meletakkan bekal bagi seluruh rangkaian latihan menafsirkan hasil. Ke depan, hasilnya diteruskan ke "Soal satuan salah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal angka janggal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal angka janggal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan menafsirkan hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan titik impas secara kontekstual dan menentukan bagaimana perubahan harga jual mengubah jumlah minimum penjualan yang diperlukan untuk menutup biaya.</p>
+  <h4>Poin bahasan</h4><p>Titik impas adalah keadaan ketika pendapatan sama dengan biaya total. Untuk biaya tetap yang diketahui dan margin kontribusi positif, pembaca dapat membandingkan jumlah impas pada beberapa harga, lalu menilai apakah rentang harga tersebut realistis dan relevan bagi keputusan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>F</em> adalah biaya tetap, <em>v</em> biaya variabel per unit, <em>p</em> harga jual per unit, dan <em>q</em> jumlah unit terjual. Pendapatan adalah <em>pq</em>, biaya total adalah <em>F + vq</em>, dan titik impas terjadi ketika keduanya sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari <em>pq = F + vq</em>, diperoleh <em>q = F/(p − v)</em>, dengan syarat <em>p &gt; v</em>. Tetapkan parameter, hitung nilai dasar, ubah <em>p</em> pada rentang yang layak, lalu bandingkan hasil dan periksa apakah perubahan itu masih konsisten dengan asumsi permintaan. Rumus ini tidak menyatakan bahwa jumlah yang dihitung pasti dapat terjual.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah usaha memiliki biaya tetap Rp1.200.000 dan biaya variabel Rp20.000 per unit. Jika harga jual Rp50.000, jumlah impas adalah 40 unit; jika harga turun menjadi Rp40.000, jumlah impas menjadi 60 unit. Artinya, dalam model dengan parameter lain tetap, penurunan harga menaikkan jumlah minimum penjualan. Latihan: hitung jumlah impas jika harga dinaikkan menjadi Rp60.000, lalu nyatakan satu asumsi yang perlu diperiksa sebelum hasil digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penentuan harga optimal, estimasi permintaan pasar, atau klasifikasi jenis model. Hasil titik impas hanya berlaku di bawah struktur biaya dan asumsi yang dinyatakan.</p>
+  <h4>Keterkaitan</h4><p>Penafsiran titik impas menghubungkan rumusan matematika dengan makna operasional, kemudian dapat memicu validasi asumsi penjualan dan revisi model apabila hasil tidak sesuai dengan data atau kondisi lapangan (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menganggap titik impas sebagai target laba, mengabaikan syarat <em>p &gt; v</em>, atau menyimpulkan bahwa perubahan harga hanya memengaruhi impas tanpa mempertimbangkan kemungkinan perubahan jumlah permintaan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal satuan salah</h3></summary>
-
+  <summary><h3>B. Menafsirkan solusi tak bulat pada masalah alokasi kendaraan atau pekerja</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan hasil matematis yang tak bulat dari keputusan nyata yang harus menggunakan satuan kendaraan atau orang utuh. Tafsir dan tindak lanjutnya bergantung pada arti variabel serta batasan masalah (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satuan salah secara tepat dalam rangkaian latihan menafsirkan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal satuan salah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal satuan salah dalam latihan menafsirkan hasil</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal satuan salah dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — soal satuan salah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menafsirkan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal satuan salah bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal satuan salah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menafsirkan hasil diambil kasus yang memuat soal satuan salah, lalu soal satuan salah dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal satuan salah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal satuan salah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menafsirkan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal angka janggal") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal angka janggal" sebagai bekal masuk; tanpa bekal itu, soal satuan salah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan menafsirkan hasil dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa solusi pecahan dapat muncul dan memilih cara menanganinya tanpa mengubah makna kendala secara sembarangan.</p>
+  <h4>Poin bahasan</h4><p>Solusi kontinu dapat memberi nilai pecahan meskipun objek yang dihitung tidak dapat dibagi. Pembulatan langsung bisa melanggar kapasitas atau kebutuhan, sehingga calon solusi bulat perlu diuji kembali terhadap semua kendala dan tujuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>x</em> menyatakan jumlah kendaraan dan <em>y</em> jumlah pekerja. Jika keduanya menghitung unit fisik, syarat operasionalnya adalah <em>x, y ∈ ℤ</em> dan biasanya <em>x, y ≥ 0</em>. Model yang tidak menyertakan syarat bilangan bulat dapat menghasilkan solusi pecahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan model sesuai rumusan awal, periksa arti tiap variabel, lalu uji kandidat bilangan bulat terhadap kendala. Jika pembulatan menghasilkan pelanggaran, revisi rumusan dengan syarat integritas atau bandingkan kandidat layak menggunakan tujuan yang sama. Jangan menyebut hasil pembulatan sebagai solusi optimal tanpa pengujian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model alokasi memberi <em>x = 3,4</em> kendaraan dan kapasitas 12 kotak per kendaraan untuk mengirim 40 kotak. Tiga kendaraan hanya mengangkut 36 kotak, sedangkan empat kendaraan menyediakan kapasitas 48 kotak. Untuk kebutuhan minimal 40 kotak, tiga kendaraan tidak layak; empat kendaraan layak jika kapasitas berlebih dapat diterima. Latihan: jika kebutuhan naik menjadi 49 kotak, tentukan jumlah minimum kendaraan dan jelaskan pemeriksaan yang digunakan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya membahas interpretasi dan pemeriksaan solusi diskret sederhana. Pengembangan metode optimasi diskret lanjutan termasuk cakupan Matematika Diskrit Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Jika solusi pecahan menandakan bahwa asumsi kontinu tidak sesuai dengan objek nyata, tahap rumusan matematika perlu direvisi; hasil yang baru kemudian diselesaikan dan divalidasi kembali sebagai bagian dari siklus iteratif (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membulatkan ke bilangan terdekat tanpa menguji kendala, mencampuradukkan kelayakan dengan optimalitas, atau mengubah satuan variabel tanpa memperbarui batasan yang terkait.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Menafsirkan solusi bernilai negatif atau melampaui kapasitas fisik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengajarkan pembaca untuk menilai apakah nilai keluaran memiliki arti fisik dan apakah solusi memenuhi batas kapasitas. Nilai yang tidak masuk akal dapat menunjukkan asumsi atau kendala yang belum tepat, bukan sekadar kesalahan hitung (Bender, 1991).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menafsirkan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan menafsirkan hasil</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan menafsirkan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menafsirkan hasil diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menafsirkan hasil. Ruang subbab sebelumnya ("Soal satuan salah") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satuan salah" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan menafsirkan hasil dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi solusi yang tidak layak secara fisik serta menentukan bagian model yang perlu diperiksa atau direvisi.</p>
+  <h4>Poin bahasan</h4><p>Variabel seperti jumlah produksi, durasi, dan volume biasanya tidak boleh negatif. Hasil yang melampaui kapasitas juga tidak dapat diterapkan kecuali kapasitas tersebut memang dapat diubah. Pemeriksaan perlu mencakup definisi variabel, satuan, batasan, dan kesesuaian asumsi dengan situasi nyata.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk jumlah produksi <em>q</em>, batas fisik dasar dapat berbentuk <em>0 ≤ q ≤ C</em>, dengan <em>C</em> sebagai kapasitas maksimum. Solusi disebut layak hanya jika memenuhi kendala model dan batas yang relevan di konteks masalah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan setiap hasil dengan batas bawah dan atas. Jika <em>q &lt; 0</em> atau <em>q &gt; C</em>, periksa tanda, satuan, dan persamaan; pastikan pula kendala nonnegativitas dan kapasitas telah dimasukkan. Jika semua perhitungan benar tetapi hasil tetap tidak layak, revisi rumusan atau asumsi, lalu selesaikan ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah model produksi menghasilkan <em>q = 1.080</em> unit per minggu, padahal kapasitas mesin hanya 1.000 unit per minggu. Hasil itu melampaui kapasitas sebesar 80 unit dan tidak dapat dijalankan tanpa perubahan kapasitas atau rencana produksi. Latihan: model lain menghasilkan <em>q = −25</em> unit; sebutkan dua pemeriksaan yang sebaiknya dilakukan sebelum mengubah hasil tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas desain ulang fasilitas atau penentuan kapasitas optimal. Batas fisik harus ditetapkan berdasarkan konteks, bukan dipilih hanya agar hasil model tampak layak.</p>
+  <h4>Keterkaitan</h4><p>Penemuan hasil tak layak menghubungkan interpretasi dengan validasi dan revisi iteratif. Revisi dapat berupa perbaikan definisi variabel, penambahan kendala, atau pembaruan data kapasitas, kemudian harus diuji kembali (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengabaikan tanda negatif, menerima keluaran perangkat lunak tanpa pemeriksaan fisik, atau menambahkan batasan setelah melihat hasil tanpa menjelaskan alasan kontekstualnya.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Menafsirkan ketidakstabilan kesimpulan akibat perubahan kecil parameter</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kepekaan kesimpulan terhadap perubahan kecil pada parameter masukan. Tujuannya bukan memastikan ramalan, melainkan mengenali kapan ketidakpastian parameter dapat mengubah keputusan (Giordano et al., 2014).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menafsirkan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan menafsirkan hasil</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menafsirkan hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menafsirkan hasil yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menafsirkan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan hasil untuk nilai parameter yang berdekatan dan menyatakan batas kepercayaan pada kesimpulan model.</p>
+  <h4>Poin bahasan</h4><p>Kesimpulan dapat tidak stabil apabila sedikit perubahan parameter mengubah kelayakan, pilihan alternatif, atau rekomendasi. Analisis kepekaan memerlukan rentang perubahan yang masuk akal dan penjelasan tentang parameter yang diuji, sementara parameter lain dijaga tetap untuk perbandingan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter adalah nilai masukan yang dianggap tetap dalam satu penyelesaian, seperti biaya atau kapasitas. Kepekaan merujuk pada perubahan keluaran atau kesimpulan ketika parameter itu diubah; perubahan kecil tidak selalu menghasilkan dampak kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih nilai dasar <em>θ₀</em> dan rentang yang beralasan, misalnya <em>θ₀ − δ</em>, <em>θ₀</em>, dan <em>θ₀ + δ</em>. Selesaikan model untuk tiap nilai, catat perubahan keluaran dan keputusan, lalu simpulkan apakah rekomendasi stabil dalam rentang tersebut. Jika keputusan berubah, laporkan batas perubahan yang memicunya dan validasi rentang parameter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keuntungan per unit suatu produk diperkirakan Rp10.000, dengan biaya tetap Rp500.000. Pada keuntungan Rp10.000 per unit, titik impas adalah 50 unit; jika keuntungan turun 2% menjadi Rp9.800, titik impas naik menjadi sekitar 51,02 unit, sehingga perlu sedikitnya 52 unit jika jumlah harus bulat. Latihan: hitung titik impas jika keuntungan per unit naik 2% menjadi Rp10.200 dan bandingkan perubahan jumlah minimum dengan kasus dasar.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini memperkenalkan pengujian skenario sederhana, bukan analisis statistik ketidakpastian atau kalkulus multivariabel. Kajian kalkulus multivariabel berada pada cabang Calculus Buku 40.</p>
+  <h4>Keterkaitan</h4><p>Analisis kepekaan menjadi bagian validasi: apabila kesimpulan sangat mudah berubah, pengumpulan data tambahan atau revisi asumsi dapat lebih penting daripada memperhalus penyelesaian numerik (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah beberapa parameter sekaligus tanpa alasan, menguji rentang yang tidak realistis, atau menyajikan satu keluaran seolah-olah kesimpulannya pasti dan tidak bergantung pada asumsi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Menulis rekomendasi operasional singkat berbasis hasil model</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengubah hasil dan batas model menjadi rekomendasi ringkas yang dapat ditindaklanjuti. Rekomendasi harus membedakan temuan model, asumsi, dan pemeriksaan lapangan yang masih diperlukan (Meerschaert, 2013).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian latihan menafsirkan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menjalani satu putaran siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam latihan menafsirkan hasil</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menjalani satu putaran siklus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (latihan menjalani satu putaran siklus) diurai lebih dulu, sebab kekeliruan pada latihan menafsirkan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menjalani satu putaran siklus bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menjalani satu putaran siklus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menafsirkan hasil diambil kasus yang memuat latihan menjalani satu putaran siklus, lalu latihan menjalani satu putaran siklus dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menjalani satu putaran siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menjalani satu putaran siklus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menafsirkan hasil. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan menafsirkan hasil dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menjalani satu putaran siklus, kekeliruan khas pembaca adalah tertukar antara latihan menjalani satu putaran siklus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun rekomendasi operasional yang menyebut tindakan, dasar kuantitatif, syarat pelaksanaan, dan kebutuhan validasi.</p>
+  <h4>Poin bahasan</h4><p>Rekomendasi yang baik menghubungkan hasil dengan keputusan tanpa menyatakan lebih dari yang didukung model. Sertakan ukuran atau ambang yang relevan, kendala penting, serta tindakan pemantauan atau revisi jika keadaan berubah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rekomendasi operasional adalah usulan tindakan yang dirumuskan dari keluaran model dan disesuaikan dengan kondisi pelaksanaan. Hasil model merupakan konsekuensi rumusan dan asumsi, bukan jaminan bahwa hasil yang sama akan terjadi di lapangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun rekomendasi dengan urutan: nyatakan tindakan; berikan hasil atau ambang yang mendukungnya; sebutkan syarat dan batas kapasitas; lalu nyatakan cara memantau hasil dan kapan model perlu ditinjau ulang. Gunakan bahasa bersyarat jika parameter masih tidak pasti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model distribusi menunjukkan kebutuhan 40 kotak per hari dan kapasitas 12 kotak per kendaraan. Rekomendasi singkatnya: “Siapkan empat kendaraan untuk mengangkut sedikitnya 40 kotak per hari; kapasitas totalnya 48 kotak, sehingga jadwal dan muatan perlu dikonfirmasi sebelum operasi.” Latihan: jika kebutuhan berubah menjadi 49 kotak per hari dengan kapasitas kendaraan tetap 12 kotak, tulis rekomendasi satu atau dua kalimat yang menyebut jumlah kendaraan dan satu hal yang perlu divalidasi.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini berfokus pada penyampaian rekomendasi, bukan penilaian seluruh aspek kebijakan, keselamatan, atau biaya pelaksanaan. Keputusan akhir tetap memerlukan pertimbangan kondisi nyata yang tidak tercakup dalam model.</p>
+  <h4>Keterkaitan</h4><p>Rekomendasi menutup satu putaran siklus pemodelan, tetapi penerapannya menghasilkan data dan pengamatan baru. Temuan tersebut dapat memvalidasi kesimpulan atau mendorong revisi deskripsi masalah, parameter, dan kendala (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan keluaran dengan perintah mutlak, menghilangkan asumsi penentu, memberi rekomendasi tanpa ambang yang dapat diperiksa, atau tidak menyebut kapan keputusan harus dievaluasi ulang.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian latihan menafsirkan hasil. Pada akhir subbab, pembaca sanggup membedakan memeriksa urutan langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menafsirkan hasil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam latihan menafsirkan hasil</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan langkah, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa urutan langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menafsirkan hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menafsirkan hasil yang memuat memeriksa urutan langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa urutan langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menafsirkan hasil. Ruang subbab sebelumnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menjalani satu putaran siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menafsirkan hasil untuk dipakai pada bab berikutnya, "Soal cerita jadwal produksi". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (program linier titik pojok, infeasible-unbounded, simpleks slack-surplus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita jadwal produksi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca kebutuhan; Menyusun model; Menghitung; Menafsirkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jadwal produksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Jadwal Produksi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pemodelan jadwal produksi dua lini melalui deskripsi masalah, perumusan matematika, penyelesaian, interpretasi, dan pemeriksaan ulang ketika kondisi berubah. Pembahasan dibatasi pada model sederhana dengan peubah kontinu; klasifikasi jenis model dan teknik pemodelan lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Membaca kebutuhan</h3></summary>
-
+  <summary><h3>A. Pemetaan masalah jadwal produksi dua lini dan batas jam mesin</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerjemahkan cerita produksi menjadi informasi yang relevan untuk keputusan. Fokusnya adalah mengenali lini, kapasitas waktu, penggunaan sumber daya, dan sasaran perusahaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca kebutuhan secara tepat dalam rangkaian soal cerita jadwal produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca kebutuhan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca kebutuhan dalam soal cerita jadwal produksi</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca kebutuhan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (membaca kebutuhan) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca kebutuhan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca kebutuhan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal produksi yang memuat membaca kebutuhan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada membaca kebutuhan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca kebutuhan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca kebutuhan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jadwal produksi. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca kebutuhan meletakkan bekal bagi seluruh rangkaian soal cerita jadwal produksi. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi komponen masalah sebelum menuliskannya sebagai model matematika, dengan membedakan keputusan produksi, keterbatasan operasional, dan tujuan yang hendak dicapai.</p>
+  <h4>Poin bahasan</h4><p>Sebuah pabrik memproduksi barang standar pada dua lini. Lini 1 dapat beroperasi paling lama 8 jam dan Lini 2 paling lama 6 jam dalam satu giliran. Setiap unit pada masing-masing lini memerlukan satu jam mesin; tiap lini hanya menghasilkan jenis keluaran yang telah ditetapkan. Perusahaan ingin memaksimalkan kontribusi laba, tetapi juga dibatasi persediaan bahan baku dan waktu kerja operator. Pemetaan masalah mencatat satuan waktu, periode jadwal, dan apakah angka kapasitas merupakan batas maksimum.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Kapasitas mesin</em> adalah jumlah jam operasi yang tersedia pada periode penjadwalan. Dalam contoh, <code>H₁ = 8 jam</code> dan <code>H₂ = 6 jam</code>. Simbol <code>x₁</code> dan <code>x₂</code> menyatakan jumlah unit yang diproduksi pada Lini 1 dan Lini 2 selama satu giliran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat tabel data yang mencatat sumber daya, jumlah tersedia, kebutuhan per unit pada tiap lini, serta satuannya. Periksa konsistensi dimensi: jam per unit dikalikan unit harus menghasilkan jam. Untuk kapasitas mesin, bentuk umum batasnya adalah <code>jam per unit × jumlah unit ≤ jam tersedia</code>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika Lini 1 memerlukan 1 jam per unit dan memiliki 8 jam tersedia, maka batas awalnya <code>x₁ ≤ 8</code>. Jika Lini 2 memiliki 6 jam dan waktu prosesnya juga 1 jam per unit, batasnya <code>x₂ ≤ 6</code>. Latihan terarah: andaikan waktu proses Lini 2 berubah menjadi 1,5 jam per unit, tuliskan batas jam mesinnya untuk kapasitas 6 jam.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya memetakan data dan batas jam mesin untuk contoh dua lini. Penjadwalan urutan pekerjaan, waktu persiapan, dan mesin paralel tidak dimodelkan.</p>
+  <h4>Keterkaitan</h4><p>Pemetaan ini menjadi dasar pemilihan peubah dan asumsi pada Subbab B, serta mencegah rumus dibuat tanpa merujuk pada kondisi nyata (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencampur jam tersedia dengan jam per unit, mengabaikan periode jadwal, atau menganggap kapasitas maksimum sebagai target produksi wajib.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun model</h3></summary>
-
+  <summary><h3>B. Identifikasi peubah keputusan, parameter kapasitas, dan asumsi awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan arti peubah keputusan dan parameter yang digunakan dalam model. Asumsi dicatat secara terbuka agar pembaca dapat menilai batas keberlakuan hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian soal cerita jadwal produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun model dalam soal cerita jadwal produksi</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun model, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — menyusun model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal produksi yang memuat menyusun model: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada menyusun model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca kebutuhan") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca kebutuhan" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun representasi ringkas untuk jumlah produksi pada kedua lini dan menetapkan data numerik yang diperlukan untuk perumusan kendala serta fungsi tujuan.</p>
+  <h4>Poin bahasan</h4><p>Gunakan <code>x₁</code> sebagai unit yang diproduksi di Lini 1 dan <code>x₂</code> sebagai unit yang diproduksi di Lini 2. Contoh memakai kontribusi laba masing-masing Rp5 ribu dan Rp6 ribu per unit, persediaan bahan baku 30 kg, serta kebutuhan bahan baku 2 kg per unit di Lini 1 dan 3 kg per unit di Lini 2. Waktu kerja operator tersedia 12 jam; tiap unit pada kedua lini memerlukan satu jam kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p><code>x₁, x₂</code> adalah peubah keputusan dalam unit per giliran; <code>c₁ = 5</code> dan <code>c₂ = 6</code> adalah kontribusi laba dalam ribuan rupiah per unit; <code>b = 30 kg</code> adalah persediaan bahan baku; dan <code>L = 12 jam</code> adalah waktu kerja tersedia. Nilai peubah tidak negatif. Untuk model awal, peubah dianggap kontinu, sehingga hasil dapat berupa pecahan unit dan perlu penyesuaian operasional bila produk hanya dapat dibuat sebagai unit utuh.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis setiap parameter bersama satuan dan sumber datanya, lalu nyatakan asumsi: angka berlaku untuk satu giliran, kontribusi laba tetap pada rentang produksi, penggunaan bahan baku dan waktu kerja per unit konstan, serta tidak ada produk cacat atau waktu henti selain yang dinyatakan. Asumsi tersebut membentuk model awal yang dapat diperbaiki saat validasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menghasilkan 3 unit di Lini 1 dan 4 unit di Lini 2, kebutuhan bahan baku adalah <code>2(3) + 3(4) = 18 kg</code>, sedangkan kebutuhan kerja adalah <code>3 + 4 = 7 jam</code>. Keduanya berada di bawah batas 30 kg dan 12 jam. Latihan terarah: hitung bahan baku dan waktu kerja untuk <code>x₁ = 5</code> dan <code>x₂ = 2</code>, lalu tentukan apakah keduanya memenuhi batas sumber daya.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi ini tidak membahas ketidakpastian permintaan, biaya tetap, ataupun perubahan mutu produk. Angka contoh tidak dimaksudkan sebagai data universal untuk industri tertentu.</p>
+  <h4>Keterkaitan</h4><p>Peubah dan parameter yang telah didefinisikan digunakan langsung untuk merumuskan tujuan dan kendala pada Subbab C. Pencatatan asumsi juga membantu membedakan kesimpulan model dari fakta lapangan (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi tidak menyertakan satuan, memberi satu simbol lebih dari satu arti, dan lupa menyatakan bahwa jumlah produksi tidak boleh negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Perumusan fungsi tujuan dan kendala bahan baku serta waktu kerja</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengubah sasaran laba dan keterbatasan sumber daya menjadi persamaan atau pertidaksamaan. Model disusun agar setiap suku dapat ditelusuri kembali ke data masalah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita jadwal produksi. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jadwal produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita jadwal produksi</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal produksi yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Merumuskan model linear sederhana yang memaksimalkan kontribusi laba dengan memperhatikan batas jam mesin, bahan baku, dan waktu kerja operator.</p>
+  <h4>Poin bahasan</h4><p>Kontribusi total dalam ribuan rupiah adalah penjumlahan kontribusi tiap lini. Kendala mesin berasal dari kapasitas masing-masing lini, kendala bahan baku berasal dari kebutuhan per unit, dan kendala kerja berasal dari total waktu operator. Syarat nonnegativitas memastikan jumlah produksi tidak negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi tujuan adalah besaran yang hendak dimaksimalkan atau diminimalkan. Kendala adalah batas yang harus dipenuhi oleh kombinasi nilai peubah. Dalam contoh, kontribusi dihitung dalam ribuan rupiah, bahan baku dalam kilogram, dan waktu dalam jam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Modelnya adalah memaksimalkan <code>Z = 5x₁ + 6x₂</code>, dengan kendala <code>x₁ ≤ 8</code>, <code>x₂ ≤ 6</code>, <code>2x₁ + 3x₂ ≤ 30</code>, <code>x₁ + x₂ ≤ 12</code>, serta <code>x₁ ≥ 0</code> dan <code>x₂ ≥ 0</code>. Koefisien 5 dan 6 menyatakan ribuan rupiah per unit. Setiap kendala diperiksa melalui satuan dan makna operasionalnya sebelum model diselesaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk kombinasi <code>(x₁, x₂) = (6, 6)</code>, penggunaan bahan baku adalah 30 kg dan waktu kerja 12 jam; kedua batas sumber daya tepat terpenuhi. Nilai tujuan ialah <code>Z = 5(6) + 6(6) = 66</code>, atau Rp66 ribu. Latihan terarah: tuliskan nilai penggunaan mesin tiap lini dan nilai <code>Z</code> untuk <code>(x₁, x₂) = (4, 5)</code>, lalu periksa semua kendala.</p>
+  <h4>Batas Cakupan</h4><p>Model menganggap kontribusi per unit tetap dan tidak memasukkan biaya tetap, batas minimum produksi, atau keputusan bilangan bulat. Pembahasan teknik klasifikasi model dan metode optimasi lanjutan berada di luar cakupan bab.</p>
+  <h4>Keterkaitan</h4><p>Model ini menjadi objek penyelesaian dan interpretasi pada Subbab D. Perumusan yang transparan memungkinkan pemeriksaan ulang ketika hasil terasa tidak sesuai dengan konteks produksi (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menukar koefisien bahan baku dengan koefisien laba, menghilangkan satu kendala kapasitas, atau memakai tanda pertidaksamaan yang berlawanan dengan arti batas maksimum.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menafsirkan</h3></summary>
-
+  <summary><h3>D. Penyelesaian model dan interpretasi jadwal produksi optimal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara memperoleh kombinasi produksi terbaik untuk model contoh dan menerjemahkan hasilnya ke dalam bahasa operasional. Hasil diperlakukan sebagai rekomendasi bersyarat pada data dan asumsi yang telah ditetapkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan secara tepat dalam rangkaian soal cerita jadwal produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menafsirkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan dalam soal cerita jadwal produksi</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menafsirkan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (menafsirkan) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menafsirkan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menafsirkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal produksi diambil kasus yang memuat menafsirkan, lalu menafsirkan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menafsirkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menafsirkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal produksi. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal produksi dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kombinasi produksi yang memaksimalkan kontribusi laba tanpa melanggar kendala, lalu menjelaskan sumber daya yang menjadi batas aktif.</p>
+  <h4>Poin bahasan</h4><p>Wilayah layak terdiri atas semua pasangan <code>(x₁, x₂)</code> yang memenuhi kendala. Untuk contoh dua peubah, kandidat optimum dapat diperiksa pada titik sudut wilayah layak dengan menghitung nilai fungsi tujuan pada tiap titik. Titik <code>(6, 6)</code> memenuhi dua kendala sumber daya secara tepat dan memenuhi kapasitas mesin masing-masing lini.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Wilayah layak</em> adalah himpunan kombinasi peubah yang memenuhi semua kendala. <em>Solusi optimal</em> adalah kombinasi layak dengan nilai fungsi tujuan terbaik. Kendala disebut aktif pada solusi bila kedua sisinya sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa titik sudut yang dibentuk oleh batas kendala, pastikan setiap kandidat memenuhi seluruh pertidaksamaan, lalu hitung <code>Z = 5x₁ + 6x₂</code>. Untuk contoh ini, perpotongan <code>2x₁ + 3x₂ = 30</code> dan <code>x₁ + x₂ = 12</code> menghasilkan <code>x₁ = 6</code> dan <code>x₂ = 6</code>. Pemeriksaan titik sudut layak lainnya menunjukkan nilai tujuan tidak melebihi 66; jadi solusi model adalah memproduksi 6 unit di tiap lini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jadwal <code>(6, 6)</code> memakai 6 dari 8 jam mesin Lini 1, 6 dari 6 jam mesin Lini 2, 30 kg bahan baku, dan 12 jam kerja. Kontribusi laba model sebesar Rp66 ribu per giliran. Latihan terarah: hitung nilai tujuan dan sisa bahan baku untuk jadwal <code>(8, 4)</code>, kemudian tentukan apakah jadwal itu layak.</p>
+  <h4>Batas Cakupan</h4><p>Interpretasi ini berlaku hanya untuk angka contoh dan satu giliran. Nilai optimum bukan jaminan laba aktual karena biaya atau kondisi yang tidak dimasukkan ke model dapat mengubah hasil.</p>
+  <h4>Keterkaitan</h4><p>Hasil solusi menjadi dasar uji sensitivitas pada Subbab E dan perlu dibandingkan dengan operasi nyata sebelum diterapkan. Siklus pemodelan menuntut hasil ditafsirkan, divalidasi, dan direvisi bila asumsi tidak cocok (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum adalah menyebut nilai tujuan sebagai laba bersih ketika yang dimodelkan hanya kontribusi, atau menyampaikan angka produksi tanpa menjelaskan satuan dan periode jadwal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>E. Uji sensitivitas saat permintaan naik atau satu mesin terhenti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguji apakah rekomendasi berubah ketika batas permintaan meningkat atau mesin pada salah satu lini berhenti. Uji ini merupakan pemeriksaan skenario sederhana, bukan analisis statistik ketidakpastian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian soal cerita jadwal produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam soal cerita jadwal produksi</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan langkah, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa urutan langkah) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal produksi yang memuat memeriksa urutan langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa urutan langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jadwal produksi untuk dipakai pada bab berikutnya, "Menaksir kelayakan hasil". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menilai dampak perubahan kondisi operasional terhadap jadwal optimal dan mengidentifikasi kapan model perlu diperbarui dengan data baru.</p>
+  <h4>Poin bahasan</h4><p>Misalkan permintaan awal membatasi produksi paling banyak 6 unit pada tiap lini, sesuai solusi sebelumnya. Jika batas permintaan naik menjadi 8 unit pada Lini 1 dan 7 unit pada Lini 2, kapasitas mesin, bahan baku, dan waktu kerja tetap harus dipenuhi. Jika mesin Lini 2 berhenti, produksi lini itu menjadi nol untuk giliran tersebut; jadwal harus dihitung ulang, bukan sekadar mempertahankan solusi lama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas permintaan <code>dᵢ</code> menyatakan jumlah maksimum yang dapat dijual pada lini <code>i</code>. Skenario sensitivitas mengubah satu atau beberapa parameter, kemudian membandingkan solusi dan nilai tujuan model sebelum serta sesudah perubahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk skenario permintaan naik, ganti batas permintaan dengan <code>x₁ ≤ 8</code> dan <code>x₂ ≤ 7</code>, lalu pertahankan kendala sumber daya lainnya. Solusi tetap <code>(6, 6)</code> karena bahan baku 30 kg dan kerja 12 jam sudah membatasi produksi; nilai tujuan tetap 66. Jika mesin Lini 2 berhenti, tambahkan <code>x₂ = 0</code>. Kendala kerja dan bahan baku kemudian memberi <code>x₁ ≤ 8</code>, sehingga solusi terbaik adalah <code>(8, 0)</code> dengan <code>Z = 40</code>, atau Rp40 ribu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kenaikan permintaan, tambahan permintaan tidak menaikkan produksi optimal dalam contoh karena bahan baku dan waktu kerja telah habis digunakan pada solusi awal. Saat Lini 2 berhenti, produksi Lini 1 sebanyak 8 unit memakai 8 kg bahan baku dan 8 jam kerja, dengan kontribusi Rp40 ribu. Latihan terarah: jika kapasitas kerja naik menjadi 14 jam setelah permintaan meningkat, tentukan apakah solusi <code>(6, 6)</code> berubah dengan tetap mempertahankan kapasitas bahan baku 30 kg.</p>
+  <h4>Batas Cakupan</h4><p>Perubahan mesin dimodelkan sebagai penghentian penuh selama satu giliran, tanpa memperhitungkan lama perbaikan atau biaya darurat. Skenario tidak menggantikan validasi terhadap data permintaan dan kondisi pabrik yang sebenarnya.</p>
+  <h4>Keterkaitan</h4><p>Uji skenario menghubungkan penyelesaian model dengan validasi dan revisi iteratif: perubahan data dapat mengubah kendala aktif dan rekomendasi produksi. Jika hasil skenario tidak sesuai dengan keadaan lapangan, deskripsi masalah dan asumsi perlu diperiksa kembali (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa kenaikan permintaan selalu menaikkan produksi; sumber daya lain dapat tetap menjadi pembatas. Kesalahan lain ialah mengubah kapasitas mesin tanpa memperbarui batas produksi terkait atau lupa menghitung ulang nilai tujuan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Menaksir kelayakan hasil</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membandingkan dengan data lama; Memeriksa kewajaran; Memutuskan lanjut; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kelayakan hasil sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas pemeriksaan kewajaran hasil model melalui estimasi cepat, batas nilai, keseimbangan, sensitivitas lokal, dan penilaian kritis terhadap keluaran komputer. Fokusnya ialah mengenali hasil yang perlu diperiksa atau direvisi, bukan menggantikan pembuktian matematis atau validasi empiris.</p>
   <details>
-  <summary><h3>A. Membandingkan dengan data lama</h3></summary>
-
+  <summary><h3>A. Teknik estimasi cepat (Fermi) untuk uji kewajaran angka hasil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan pendekatan Fermi untuk memperoleh perkiraan kasar ketika data rinci tidak tersedia. Perkiraan tersebut dipakai sebagai pembanding bagi hasil model, bukan sebagai pengganti perhitungan yang lebih teliti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dengan data lama secara tepat dalam rangkaian menaksir kelayakan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan dengan data lama dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dengan data lama dalam menaksir kelayakan hasil</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan dengan data lama sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (membandingkan dengan data lama) diurai lebih dulu, sebab kekeliruan pada menaksir kelayakan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan dengan data lama diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan dengan data lama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan dengan data lama dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada membandingkan dengan data lama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan dengan data lama yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan dengan data lama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kelayakan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan dengan data lama meletakkan bekal bagi seluruh rangkaian menaksir kelayakan hasil. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan dengan data lama sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan dengan data lama rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir kelayakan hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Melatih pembaca menilai apakah orde besaran hasil masuk akal dengan memecah pertanyaan menjadi faktor-faktor sederhana yang dapat diperkirakan.</p>
+  <h4>Poin bahasan</h4><p>Uraikan kuantitas yang dicari sebagai perkalian atau pembagian beberapa perkiraan, gunakan angka pembulatan yang mudah dihitung, dan bandingkan hasil perkiraan dengan hasil model. Estimasi Fermi berguna saat data tidak lengkap, tetapi ketidakpastian tiap asumsi harus dinyatakan (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi Fermi adalah perkiraan orde besaran yang disusun dari asumsi sederhana. Jika kuantitas sasaran Q dapat ditulis sebagai Q ≈ x₁ × x₂ × … × xₙ, setiap xᵢ merupakan faktor yang diperkirakan berdasarkan konteks masalah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan Q sebagai hasil kali faktor yang relevan, bulatkan setiap faktor, hitung perkiraan, lalu bandingkan dengan hasil model melalui rasio R = hasil model ÷ hasil perkiraan. Rasio yang jauh dari 1 bukan bukti otomatis bahwa model salah, tetapi menjadi alasan untuk memeriksa asumsi, satuan, dan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan sebuah sekolah memiliki 800 siswa, dan setiap siswa diperkirakan menggunakan 2 lembar kertas per hari. Pemakaian harian diperkirakan 800 × 2 = 1.600 lembar; hasil model sebesar 160.000 lembar per hari patut diperiksa karena berbeda seratus kali lipat. Latihan terarah: perkirakan jumlah botol air yang dibutuhkan untuk 240 peserta kegiatan jika setiap peserta diperkirakan minum 3 botol, lalu sebutkan satu asumsi yang dapat mengubah hasil.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi ini hanya menghasilkan pembanding kasar dan tidak menetapkan distribusi probabilitas atau tingkat keyakinan statistik. Pembahasan tidak mencakup klasifikasi jenis model.</p>
+  <h4>Keterkaitan</h4><p>Estimasi cepat dapat digunakan setelah model menghasilkan nilai awal, lalu hasilnya dibandingkan dengan batas dan keseimbangan pada subbab berikutnya. Temuan yang tidak wajar dapat memicu revisi rumusan atau asumsi dalam siklus pemodelan (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi menganggap perkiraan kasar sebagai nilai pasti, mengabaikan satuan, serta menyusun faktor yang tidak sesuai dengan konteks. Pembulatan yang terlalu kasar juga dapat menyembunyikan perbedaan penting.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Pemeriksaan batas bawah, batas atas, dan kasus ekstrem nol/tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memeriksa apakah hasil berada dalam rentang yang mungkin berdasarkan makna variabel dan kendala masalah. Kasus nol dan tak hingga digunakan sebagai uji ekstrem untuk menemukan rumusan yang tidak konsisten.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir kelayakan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir kelayakan hasil</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kelayakan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelayakan hasil diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kelayakan hasil. Ruang subbab sebelumnya ("Membandingkan dengan data lama") dan subbab berikutnya ("Memutuskan lanjut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dengan data lama" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan lanjut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir kelayakan hasil dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas yang masuk akal bagi luaran model dan menguji perilaku model saat masukan mencapai nilai ekstrem yang relevan.</p>
+  <h4>Poin bahasan</h4><p>Tetapkan batas bawah dan atas dari kondisi fisik, kapasitas, atau definisi variabel. Uji masukan nol, nilai maksimum yang tersedia, dan perilaku saat suatu masukan membesar tanpa batas; hasil ekstrem dapat menyingkap pembagian dengan nol atau asumsi yang tidak berlaku (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas bawah L dan batas atas U menyatakan rentang kelayakan luaran y, yakni L ≤ y ≤ U. Nilai ekstrem nol berarti masukan x = 0; tak hingga, ditulis x → ∞, adalah cara menelaah kecenderungan model, bukan nilai masukan nyata yang harus dicapai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan kendala berdasarkan konteks, substitusikan nilai minimum dan maksimum yang sah, lalu periksa apakah luaran melanggar L ≤ y ≤ U. Untuk rumus yang memiliki penyebut, pastikan penyebut tidak nol pada domain yang digunakan; untuk x → ∞, periksa apakah luaran tetap terbatas, tumbuh, atau tidak terdefinisi sesuai makna masalah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model persediaan menyatakan stok akhir S = 50 + 20 − d, dengan permintaan d ≥ 0 dan stok tidak boleh negatif. Jika d = 10, model memberi S = 60; jika d = 80, model memberi S = −10, yang melanggar batas bawah nol dan menandakan perlunya aturan bahwa stok akhir tidak dapat negatif. Latihan terarah: untuk y = 4x dengan 0 ≤ x ≤ 12, tentukan batas bawah dan atas y serta nilai y saat x = 0.</p>
+  <h4>Batas Cakupan</h4><p>Uji ekstrem dilakukan hanya pada domain yang relevan dan tidak membuktikan bahwa model benar untuk semua keadaan. Analisis ini bukan pembahasan kalkulus multivariabel atau model diskret lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Batas hasil melengkapi estimasi Fermi dengan kendala yang lebih tegas. Jika hasil melampaui batas, pemodel perlu meninjau kembali rumusan matematika dan mengulang fase penyelesaian serta validasi (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menguji nilai di luar domain, menganggap hasil negatif selalu mustahil tanpa memeriksa definisi variabel, dan menafsirkan x → ∞ sebagai keadaan yang benar-benar dapat dicapai.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memutuskan lanjut</h3></summary>
-
+  <summary><h3>C. Uji keseimbangan energi, biaya, atau jumlah entitas total</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan prinsip keseimbangan untuk memeriksa apakah jumlah yang masuk, keluar, tersimpan, atau berubah konsisten. Contoh diterapkan pada energi, biaya, dan jumlah entitas tanpa mengasumsikan bahwa semua besaran selalu kekal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan lanjut secara tepat dalam rangkaian menaksir kelayakan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memutuskan lanjut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memutuskan lanjut dalam menaksir kelayakan hasil</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memutuskan lanjut dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memutuskan lanjut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kelayakan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memutuskan lanjut bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memutuskan lanjut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelayakan hasil diambil kasus yang memuat memutuskan lanjut, lalu memutuskan lanjut dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memutuskan lanjut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memutuskan lanjut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kelayakan hasil. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, memutuskan lanjut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir kelayakan hasil dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan hasil model mematuhi neraca yang sesuai dengan konteks dan batas sistem yang telah ditetapkan.</p>
+  <h4>Poin bahasan</h4><p>Tentukan batas sistem, identifikasi masukan dan keluaran, serta catat perubahan simpanan. Untuk jumlah entitas atau energi, neraca perlu memperhitungkan sumber, aliran keluar, dan perubahan; untuk biaya, jumlah pengeluaran perlu cocok dengan rincian komponen (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Neraca umum dapat ditulis sebagai perubahan simpanan = masukan − keluaran + sumber bersih. Semua suku harus merujuk pada interval waktu yang sama dan menggunakan satuan yang sepadan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan sistem dan periode pengamatan, jumlahkan semua masukan serta keluaran, hitung perubahan simpanan, lalu bandingkan kedua sisi neraca. Selisih yang tidak dapat dijelaskan dapat berasal dari data yang hilang, satuan yang tercampur, atau proses yang belum dimasukkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki berisi 100 liter air pada awal pengamatan. Selama satu jam, 30 liter masuk dan 20 liter keluar, sehingga volume akhir yang diperkirakan adalah 100 + 30 − 20 = 110 liter. Jika laporan menyatakan volume akhir 140 liter, terdapat selisih 30 liter yang perlu dijelaskan oleh aliran tambahan atau kesalahan pencatatan. Latihan terarah: suatu toko memiliki pendapatan Rp2.000.000 dan pengeluaran Rp1.450.000; hitung perubahan kas bersih dan nyatakan apakah kas bertambah atau berkurang.</p>
+  <h4>Batas Cakupan</h4><p>Neraca ini merupakan pemeriksaan konsistensi berdasarkan batas sistem dan data yang tersedia, bukan jaminan bahwa tiap komponen telah diukur dengan benar. Hukum kekekalan hanya digunakan bila memang sesuai dengan besaran dan sistem yang dibahas.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan keseimbangan dapat membantu melokalisasi penyebab hasil yang melanggar batas atau berbeda dari estimasi cepat. Jika neraca tidak menutup, proses kembali ke deskripsi masalah untuk memastikan batas sistem dan komponen yang dihitung.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mencampur satuan atau periode, menghitung aliran sebagai simpanan, dan menerapkan kekekalan pada besaran yang memiliki sumber atau kehilangan yang belum dicatat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Analisis sensitivitas lokal satu parameter terhadap luaran utama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menilai perubahan luaran utama akibat perubahan kecil pada satu parameter, sementara parameter lain dipertahankan. Analisis dibatasi pada lingkungan lokal di sekitar nilai acuan, bukan perubahan besar atau banyak parameter sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir kelayakan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir kelayakan hasil</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir kelayakan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kelayakan hasil. Ruang subbab sebelumnya ("Memutuskan lanjut") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutuskan lanjut" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir kelayakan hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui apakah kesimpulan model sangat bergantung pada satu parameter yang nilainya tidak pasti atau sulit diukur.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan luaran pada nilai acuan dan nilai yang sedikit lebih tinggi atau rendah. Sensitivitas lokal membantu menentukan parameter mana yang perlu diperiksa lebih teliti, tetapi hasilnya bergantung pada skala dan satuan parameter (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk luaran y = f(p), dengan parameter p, perubahan lokal dapat diperkirakan melalui Δy ≈ f′(p₀)Δp bila fungsi cukup halus di sekitar p₀. Dalam penggunaan numerik, kemiringan lokal dapat diperkirakan dengan [f(p₀ + h) − f(p₀)] ÷ h.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan nilai acuan p₀ dan luaran f(p₀), pilih perubahan kecil h yang masuk akal, hitung f(p₀ + h), lalu bandingkan perubahan luaran Δy dengan perubahan parameter. Ulangi dengan perubahan ke arah sebaliknya bila perlu, dan jelaskan bahwa parameter lain dianggap tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Biaya produksi diperkirakan C(n) = 500 + 12n ribu rupiah, dengan n jumlah barang. Pada n = 40, C = 980 ribu rupiah; jika n naik menjadi 42, C = 1.004 ribu rupiah, sehingga kenaikan dua barang menaikkan biaya 24 ribu rupiah. Latihan terarah: untuk R(x) = 30x rupiah dan x = 25 unit, hitung perubahan R jika x naik satu unit, dengan faktor lain tetap.</p>
+  <h4>Batas Cakupan</h4><p>Analisis ini hanya membahas perubahan lokal satu parameter dan tidak menetapkan hubungan sebab-akibat dari data pengamatan. Turunan digunakan secara sederhana, tanpa memasuki kalkulus multivariabel.</p>
+  <h4>Keterkaitan</h4><p>Hasil sensitivitas dapat mengarahkan pengumpulan data tambahan atau revisi parameter dalam siklus pemodelan. Parameter yang sensitif juga perlu menjadi perhatian saat hasil model dibandingkan dengan kenyataan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mengubah beberapa parameter sekaligus, memakai perubahan yang terlalu besar untuk menafsirkan sensitivitas lokal, dan membandingkan perubahan angka tanpa memperhatikan satuan atau skala.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Menolak hasil perhitungan komputer yang melanggar logika dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menegaskan bahwa keluaran perangkat lunak tetap harus diperiksa terhadap makna variabel, batas masalah, dan hubungan yang telah dirumuskan. Fokusnya pada pemeriksaan dan penelusuran kesalahan, bukan pada teknik pemrograman tertentu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian menaksir kelayakan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menjalani satu putaran siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam menaksir kelayakan hasil</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menjalani satu putaran siklus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (latihan menjalani satu putaran siklus) diurai lebih dulu, sebab kekeliruan pada menaksir kelayakan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menjalani satu putaran siklus bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menjalani satu putaran siklus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kelayakan hasil diambil kasus yang memuat latihan menjalani satu putaran siklus, lalu latihan menjalani satu putaran siklus dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menjalani satu putaran siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menjalani satu putaran siklus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kelayakan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir kelayakan hasil untuk dipakai pada bab berikutnya, "Pemodelan dan pemangku kepentingan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir kelayakan hasil dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menjalani satu putaran siklus, kekeliruan khas pembaca adalah tertukar antara latihan menjalani satu putaran siklus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membantu pembaca menolak sementara hasil komputer yang bertentangan dengan logika dasar dan menelusuri kemungkinan sumber kesalahannya secara teratur.</p>
+  <h4>Poin bahasan</h4><p>Periksa satuan, tanda, rentang nilai, nilai masukan, pembulatan, dan kecocokan hasil dengan persamaan. Keluaran numerik tidak menjadi bukti kelayakan hanya karena dapat dihitung oleh komputer; hasil perlu dibandingkan dengan asumsi dan pemeriksaan independen yang sederhana (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat adalah selisih antara hasil yang dilaporkan dan nilai pembanding yang benar atau diperkirakan. Untuk pemeriksaan sederhana, galat absolut dapat ditulis |y<sub>komputer</sub> − y<sub>acuan</sub>|; acuan dapat berupa hitungan tangan, batas, atau neraca yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan masukan dan satuannya benar, hitung ulang satu kasus kecil secara manual, cek apakah keluaran memenuhi batas serta keseimbangan, lalu bandingkan dengan estimasi kasar. Jika ditemukan pelanggaran, jangan langsung memakai hasil tersebut; telusuri data, rumus, pengaturan, dan interpretasi, kemudian ulangi validasi setelah perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah program menghitung jarak dengan rumus jarak = kecepatan × waktu. Untuk kecepatan 60 km/jam dan waktu 2 jam, hasil yang konsisten adalah 120 km; keluaran 1.200 km tidak sesuai dengan hitungan sederhana dan perlu diperiksa, misalnya kemungkinan faktor 10 atau konversi satuan yang keliru. Latihan terarah: program menghitung saldo awal Rp50.000 ditambah pemasukan Rp10.000 dan dikurangi pengeluaran Rp15.000, tetapi melaporkan Rp65.000; tentukan saldo yang seharusnya dan satu hal yang perlu diperiksa.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas audit kode, keamanan perangkat lunak, atau metode numerik tingkat lanjut. Pemeriksaan logika dasar tidak menggantikan pengujian menyeluruh terhadap program maupun validasi model dengan data nyata.</p>
+  <h4>Keterkaitan</h4><p>Penolakan sementara terhadap hasil yang tidak masuk akal merupakan bagian dari validasi dan dapat memulai putaran revisi. Setelah sumber kesalahan diperbaiki, hasil perlu diuji kembali dengan estimasi, batas, neraca, dan konteks masalah.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerima keluaran karena tampak presisi, mengubah hasil agar sesuai harapan tanpa mencari penyebab, serta mencampur kesalahan komputasi dengan ketidakpastian asumsi model.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Pemodelan dan pemangku kepentingan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui kebutuhan pengguna; Bahasa laporan; Contoh ringkasan eksekutif; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pemodelan dan pemangku kepentingan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Pemodelan dan Pemangku Kepentingan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas cara melibatkan pengguna akhir, pengambil keputusan, dan operator dalam siklus pemodelan, mulai dari merumuskan masalah hingga menggunakan hasil dan memperbaiki model. Cakupan dibatasi pada komunikasi, kesepakatan asumsi, ketidakpastian, dan umpan balik; bab ini tidak mengklasifikasikan jenis model atau membahas teknik matematika lanjutan.</p>
   <details>
-  <summary><h3>A. Kebutuhan pengguna</h3></summary>
-
+  <summary><h3>A. Memetakan kepentingan pengguna akhir, pengambil keputusan, dan operator</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi pihak yang terdampak atau menggunakan model serta kebutuhan informasi masing-masing. Pemetaan tersebut membantu menetapkan tujuan dan batas masalah sebelum merumuskan matematika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kebutuhan pengguna secara tepat dalam rangkaian pemodelan dan pemangku kepentingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kebutuhan pengguna — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kebutuhan pengguna dalam pemodelan dan pemangku kepentingan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kebutuhan pengguna, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — kebutuhan pengguna — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemodelan dan pemangku kepentingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kebutuhan pengguna.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kebutuhan pengguna, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemodelan dan pemangku kepentingan yang memuat kebutuhan pengguna: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada kebutuhan pengguna baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kebutuhan pengguna diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kebutuhan pengguna, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemodelan dan pemangku kepentingan. Ruang subbab berikutnya ("Bahasa laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kebutuhan pengguna meletakkan bekal bagi seluruh rangkaian pemodelan dan pemangku kepentingan. Ke depan, hasilnya diteruskan ke "Bahasa laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun peta pemangku kepentingan yang membedakan pengguna akhir, pengambil keputusan, dan operator, sekaligus mencatat kepentingan, pengaruh, serta informasi yang mereka perlukan.</p>
+  <h4>Poin bahasan</h4><p>Pengguna akhir mengalami dampak keputusan; pengambil keputusan memilih tindakan; operator menjalankan proses dan mengetahui kendala lapangan. Catat kebutuhan, ukuran keberhasilan, kewenangan, potensi konflik, serta cara setiap kelompok akan memakai keluaran model. Pelibatan sejak awal membantu mencegah model menjawab pertanyaan yang tidak relevan bagi pihak terdampak (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemangku kepentingan adalah individu atau kelompok yang memengaruhi, menggunakan, atau terdampak oleh model. Untuk pihak ke-i, catat profil Sᵢ = (peran, kepentingan, pengaruh, kebutuhan informasi). Pengaruh dapat diberi skor ordinal 1–3; skor ini alat pencatatan, bukan ukuran objektif nilai seseorang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat daftar pihak, lakukan wawancara singkat, lalu isi Sᵢ untuk setiap pihak. Susun matriks kebutuhan dengan baris berupa pihak dan kolom berupa keputusan, keluaran model yang dibutuhkan, tenggat, serta kendala. Verifikasi matriks melalui pertemuan bersama dan revisi bila ada kelompok terdampak yang terlewat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah klinik memiliki 40 pasien janji temu per hari. Pasien menginginkan waktu tunggu di bawah 30 menit, pengelola ingin melayani sedikitnya 36 pasien per hari, dan operator pendaftaran menyatakan hanya ada dua petugas selama 8 jam. Latihan: petakan ketiga kelompok tersebut dalam Sᵢ dan tuliskan satu keluaran model yang berguna bagi masing-masing.</p>
+  <h4>Batas Cakupan</h4><p>Pemetaan ini tidak menentukan jenis model yang harus dipakai dan tidak menggantikan konsultasi dengan kelompok terdampak. Klasifikasi jenis model dibahas dalam Buku 01.</p>
+  <h4>Keterkaitan</h4><p>Hasil pemetaan menjadi masukan untuk deskripsi masalah dan spesifikasi pada subbab B. Peta tersebut juga menjadi daftar pihak yang perlu dilibatkan saat interpretasi, validasi, dan revisi iteratif.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap pengambil keputusan mewakili semua pengguna, mengabaikan pengetahuan operator, atau menyamakan banyaknya suara dengan besarnya dampak. Hindari pula mengumpulkan kebutuhan tanpa menjelaskan bagaimana kebutuhan itu akan memengaruhi batas model.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bahasa laporan</h3></summary>
-
+  <summary><h3>B. Menerjemahkan bahasa bisnis atau lapangan menjadi spesifikasi model</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengubah ungkapan kebutuhan yang kualitatif menjadi variabel, ukuran, batas, dan keluaran yang dapat diperiksa. Terjemahan harus tetap mempertahankan maksud pihak yang menyampaikan kebutuhan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bahasa laporan secara tepat dalam rangkaian pemodelan dan pemangku kepentingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bahasa laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bahasa laporan dalam pemodelan dan pemangku kepentingan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bahasa laporan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — bahasa laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemodelan dan pemangku kepentingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bahasa laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bahasa laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemodelan dan pemangku kepentingan yang memuat bahasa laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada bahasa laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bahasa laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bahasa laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemodelan dan pemangku kepentingan. Ruang subbab sebelumnya ("Kebutuhan pengguna") dan subbab berikutnya ("Contoh ringkasan eksekutif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kebutuhan pengguna" sebagai bekal masuk; tanpa bekal itu, bahasa laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh ringkasan eksekutif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghasilkan spesifikasi yang menghubungkan pertanyaan praktis dengan masukan, keluaran, satuan, rentang waktu, kriteria keberhasilan, dan sumber data.</p>
+  <h4>Poin bahasan</h4><p>Ungkapan seperti “layanan cepat” atau “biaya terkendali” perlu diperjelas melalui pertanyaan operasional: cepat bagi siapa, diukur dengan apa, dan selama periode berapa lama? Bedakan kebutuhan, batas operasional, dan preferensi, lalu minta pihak terkait mengonfirmasi hasil terjemahan tersebut. Perumusan masalah yang transparan merupakan bagian penting dari pemodelan terapan (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Spesifikasi model merangkum pertanyaan, variabel, satuan, periode, batas, serta kriteria penilaian. Misalnya, W adalah waktu tunggu dalam menit, N adalah jumlah pasien yang dilayani per hari, dan C adalah biaya operasional dalam rupiah per hari.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: kutip pernyataan asli; ajukan pertanyaan klarifikasi; tentukan variabel dan satuan; tetapkan periode pengamatan; nyatakan batas dan kriteria; lalu minta persetujuan pemangku kepentingan. Contoh kriteria dapat ditulis sebagai W̄ ≤ 30 menit dan N ≥ 36 pasien per hari, dengan definisi W̄ dan cara pengukurannya dinyatakan eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pernyataan “pengiriman harus tepat waktu” diterjemahkan oleh tim menjadi sasaran sedikitnya 90 dari 100 pesanan tiba dalam dua hari kerja. Ukur ketepatan sebagai R = (jumlah pesanan tiba dalam ≤ 2 hari kerja ÷ 100) × 100%; kriteria awalnya R ≥ 90%. Latihan: terjemahkan “biaya pengiriman jangan terlalu mahal” menjadi satu variabel, satuan, periode, dan kriteria yang dapat diuji untuk 50 pesanan.</p>
+  <h4>Batas Cakupan</h4><p>Spesifikasi menetapkan apa yang hendak dinilai, bukan membuktikan bahwa ambang yang dipilih sudah tepat secara sosial atau ekonomi. Pembahasan proporsionalitas dan kesamaan bentuk berada dalam Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Spesifikasi yang disetujui menghubungkan deskripsi masalah dengan rumusan matematika dan penyelesaian. Jika data atau hasil tidak sesuai dengan kebutuhan, spesifikasi dapat ditinjau kembali dalam siklus revisi.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi istilah tanpa definisi, satuan yang tidak konsisten, periode pengukuran yang tidak disebutkan, dan sasaran yang tidak dapat diuji. Jangan mengubah ungkapan lapangan menjadi angka tanpa menjelaskan dasar dan meminta konfirmasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh ringkasan eksekutif</h3></summary>
-
+  <summary><h3>C. Mengelola ketidaksepakatan asumsi antar pemangku kepentingan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyediakan cara mencatat dan menguji perbedaan asumsi tanpa menyembunyikan kepentingan atau memaksakan satu pandangan. Perbedaan yang berpengaruh pada hasil perlu diterjemahkan menjadi skenario yang dapat dibandingkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh ringkasan eksekutif secara tepat dalam rangkaian pemodelan dan pemangku kepentingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh ringkasan eksekutif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh ringkasan eksekutif dalam pemodelan dan pemangku kepentingan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh ringkasan eksekutif sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh ringkasan eksekutif) diurai lebih dulu, sebab kekeliruan pada pemodelan dan pemangku kepentingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh ringkasan eksekutif diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh ringkasan eksekutif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh ringkasan eksekutif dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada contoh ringkasan eksekutif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh ringkasan eksekutif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh ringkasan eksekutif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemodelan dan pemangku kepentingan. Ruang subbab sebelumnya ("Bahasa laporan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bahasa laporan" sebagai bekal masuk; tanpa bekal itu, contoh ringkasan eksekutif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh ringkasan eksekutif sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengelola asumsi yang diperdebatkan secara terstruktur agar dampaknya terhadap keluaran model dapat diperiksa dan keputusan tetap dapat ditelusuri.</p>
+  <h4>Poin bahasan</h4><p>Asumsi dapat menyangkut perilaku, kapasitas, mutu data, atau kondisi operasi. Catat siapa yang mengusulkan asumsi, alasan, bukti, tingkat keyakinan, serta konsekuensi jika asumsi keliru. Pemodelan yang baik menguji konsekuensi asumsi dan menyatakan keterbatasannya, alih-alih memperlakukan asumsi sebagai fakta (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Asumsi adalah pernyataan sementara yang digunakan untuk membangun atau menjalankan model. Skenario j menyatakan satu rangkaian asumsi alternatif; Yⱼ adalah keluaran model pada skenario tersebut. Perbedaan Yⱼ menunjukkan sensitivitas keluaran terhadap asumsi yang diubah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat daftar asumsi dan beri status: disepakati, perlu bukti, atau diperdebatkan. Pilih asumsi penting, tetapkan nilai alternatif yang masuk akal, jalankan model dengan masukan lain tetap sama, lalu bandingkan keluaran. Dokumentasikan hasil perbandingan dan pihak yang menyetujui atau masih berkeberatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua operator memperkirakan waktu pelayanan rata-rata masing-masing 8 dan 10 menit. Untuk 60 pasien dan satu petugas, perkiraan waktu kerja sederhana menjadi 60 × 8 = 480 menit atau 60 × 10 = 600 menit, selisih 120 menit. Latihan: jika klinik beroperasi 8 jam, nyatakan apakah kedua asumsi memungkinkan pelayanan 60 pasien dalam satu giliran dan bukti lapangan apa yang perlu dikumpulkan.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan skenario tidak otomatis menentukan pihak yang benar dan tidak menggantikan proses tata kelola atau negosiasi kebijakan. Pembahasan di sini berfokus pada dampak asumsi terhadap model, bukan pemodelan diskret lanjutan yang termasuk Buku 35.</p>
+  <h4>Keterkaitan</h4><p>Asumsi yang disepakati menjadi bagian dari rumusan matematika dan prosedur penyelesaian. Hasil pengujian skenario membantu interpretasi, validasi, dan penentuan apakah model perlu direvisi.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamarkan asumsi sebagai data, mengubah beberapa asumsi sekaligus sehingga penyebab perubahan tidak jelas, atau mengabaikan pandangan minoritas. Hindari menyebut satu skenario sebagai ramalan pasti bila bukti hanya mendukung perkiraan bersyarat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Menyampaikan ketidakpastian dan risiko model secara jujur</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas cara menjelaskan ketidakpastian data, asumsi, dan keluaran kepada pihak yang akan menggunakan hasil model. Penjelasan harus membedakan hasil perhitungan dari tingkat kepastian yang dapat dipertanggungjawabkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pemodelan dan pemangku kepentingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pemodelan dan pemangku kepentingan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pemodelan dan pemangku kepentingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemodelan dan pemangku kepentingan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemodelan dan pemangku kepentingan. Ruang subbab sebelumnya ("Contoh ringkasan eksekutif") dan subbab berikutnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh ringkasan eksekutif" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menjalani satu putaran siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyampaikan hasil model beserta sumber ketidakpastian, rentang hasil yang masuk akal, dan risiko penggunaan di luar batas yang telah ditetapkan.</p>
+  <h4>Poin bahasan</h4><p>Ketidakpastian dapat berasal dari pengukuran, data yang tidak lengkap, asumsi, atau penyederhanaan model. Risiko muncul ketika keputusan bergantung pada hasil yang tidak kokoh atau model digunakan pada kondisi yang berbeda dari kondisi pengembangan. Pelaporan yang bertanggung jawab menjelaskan batas validitas dan tidak menyajikan angka perkiraan sebagai kepastian (Saltelli et al., 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang hasil adalah interval nilai keluaran yang diperoleh dari variasi masukan atau asumsi yang dinyatakan. Jika keluaran diperkirakan sebagai Y, laporkan misalnya Y ∈ [Y_min, Y_maks] untuk skenario yang diuji; rentang ini bukan otomatis interval kepercayaan statistik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi sumber ketidakpastian; nyatakan rentang masukan yang diuji; hitung keluaran pada skenario batas; lalu jelaskan keputusan apa yang tetap sama dan apa yang berubah. Sertakan tanggal, sumber data, asumsi, batas penggunaan, serta tindakan yang disarankan bila kondisi aktual keluar dari rentang pengujian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model memperkirakan biaya bahan untuk 200 unit dengan biaya per unit antara Rp18.000 dan Rp22.000. Total biaya berada pada rentang 200 × Rp18.000 = Rp3.600.000 hingga 200 × Rp22.000 = Rp4.400.000. Latihan: tulis dua kalimat untuk menjelaskan rentang tersebut kepada pengelola dan sebutkan satu risiko jika harga aktual naik menjadi Rp25.000 per unit.</p>
+  <h4>Batas Cakupan</h4><p>Rentang skenario sederhana tidak menggantikan analisis statistik atau penilaian risiko khusus yang memerlukan metode tersendiri. Bab ini tidak membahas kalkulus multivariabel, yang termasuk cabang Calculus Buku 40.</p>
+  <h4>Keterkaitan</h4><p>Komunikasi ketidakpastian mendukung interpretasi hasil dan membantu pemangku kepentingan menentukan apakah hasil cukup kuat untuk digunakan. Pengamatan setelah penerapan dapat menguji perkiraan dan menjadi dasar revisi model.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah hanya melaporkan satu angka, menyebut rentang skenario sebagai jaminan, atau menghilangkan sumber ketidakpastian. Hindari pula menyembunyikan hasil yang tidak sesuai harapan pemesan model.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menjalani satu putaran siklus</h3></summary>
-
+  <summary><h3>E. Membangun umpan balik untuk penerapan nyata hasil pemodelan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara mengumpulkan bukti setelah hasil model diterapkan dan menggunakannya untuk validasi serta revisi. Umpan balik diarahkan pada kecocokan model dengan kondisi nyata, bukan sekadar penilaian apakah hasil disukai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menjalani satu putaran siklus secara tepat dalam rangkaian pemodelan dan pemangku kepentingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menjalani satu putaran siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menjalani satu putaran siklus dalam pemodelan dan pemangku kepentingan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menjalani satu putaran siklus sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — latihan menjalani satu putaran siklus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemodelan dan pemangku kepentingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menjalani satu putaran siklus diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menjalani satu putaran siklus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menjalani satu putaran siklus dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada latihan menjalani satu putaran siklus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menjalani satu putaran siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menjalani satu putaran siklus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemodelan dan pemangku kepentingan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menjalani satu putaran siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menjalani satu putaran siklus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menjalani satu putaran siklus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemodelan dan pemangku kepentingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun proses pemantauan yang menghubungkan prediksi model, hasil nyata, pengalaman pengguna, dan keputusan untuk mempertahankan atau merevisi model.</p>
+  <h4>Poin bahasan</h4><p>Tetapkan indikator, sumber data, jadwal peninjauan, penanggung jawab, dan ambang yang memicu pemeriksaan. Gabungkan ukuran kuantitatif dengan laporan operator dan pengguna akhir agar perbedaan hasil dapat ditafsirkan dalam konteks. Validasi merupakan proses berulang yang memeriksa kecocokan model untuk tujuan penggunaannya (Pidd, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat sederhana e = y_aktual − y_model adalah selisih antara pengamatan dan keluaran model untuk periode yang sebanding. Umpan balik adalah informasi hasil penerapan yang digunakan untuk menilai interpretasi, asumsi, data, atau struktur model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum penerapan, catat prediksi dan kondisi berlakunya. Setelah penerapan, kumpulkan nilai aktual dan masukan pengguna, hitung e untuk setiap periode, telusuri penyebab selisih, lalu putuskan apakah masalah berasal dari data, asumsi, pelaksanaan, atau batas model. Catat perubahan dan jadwalkan validasi ulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Model memperkirakan 45 pesanan selesai pada hari Senin, sedangkan catatan aktual menunjukkan 39 pesanan. Galatnya e = 39 − 45 = −6 pesanan. Operator melaporkan bahwa satu mesin berhenti selama 2 jam. Latihan: tuliskan data tambahan yang perlu diperiksa dan satu alasan mengapa selisih tersebut belum cukup untuk menyimpulkan bahwa model selalu melebihkan hasil.</p>
+  <h4>Batas Cakupan</h4><p>Umpan balik tidak menjamin bahwa model akan selalu sesuai dengan kondisi mendatang; perubahan lingkungan dapat menuntut penilaian ulang. Prosedur ini berfokus pada siklus pemodelan dan tidak mencakup desain sistem pemantauan otomatis.</p>
+  <h4>Keterkaitan</h4><p>Umpan balik menutup sekaligus memulai kembali siklus: deskripsi masalah dapat diperbarui, rumusan matematika disesuaikan, penyelesaian diulang, lalu hasil diinterpretasikan dan divalidasi kembali.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengumpulkan komentar tanpa indikator yang dapat diperiksa, menyalahkan model sebelum memeriksa pelaksanaan, atau mengubah model tanpa mencatat alasannya. Hindari pula mengabaikan hasil yang bertentangan dengan dugaan awal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa urutan langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian pemodelan dan pemangku kepentingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa urutan langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam pemodelan dan pemangku kepentingan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan langkah, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa urutan langkah) diurai lebih dulu, sebab kekeliruan pada pemodelan dan pemangku kepentingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemodelan dan pemangku kepentingan yang memuat memeriksa urutan langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada memeriksa urutan langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemodelan dan pemangku kepentingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menjalani satu putaran siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menjalani satu putaran siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemodelan dan pemangku kepentingan untuk dipakai pada bab berikutnya, "Gabungan langkah siklus". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa urutan langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan langkah siklus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca kasus pendek; Menjalani siklus; Memeriksa hasil; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan langkah siklus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Gabungan Langkah Siklus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggabungkan deskripsi masalah, rumusan matematika, penyelesaian, serta interpretasi dan validasi dalam latihan yang bergerak melalui satu atau lebih putaran siklus. Pembahasan dibatasi pada penggunaan kerangka umum untuk menata asumsi, data, pemeriksaan hasil, dan revisi; bab ini tidak mengembangkan klasifikasi jenis model atau teknik matematika lanjutan.</p>
   <details>
-  <summary><h3>A. Membaca kasus pendek</h3></summary>
-
+  <summary><h3>A. Latihan terpadu dua putaran siklus untuk masalah transportasi kota</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memandu dua putaran siklus sederhana untuk memperkirakan waktu perjalanan dan meninjau kembali asumsi setelah hasil awal dibandingkan dengan pengamatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca kasus pendek secara tepat dalam rangkaian gabungan langkah siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca kasus pendek dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca kasus pendek dalam gabungan langkah siklus</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca kasus pendek sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — membaca kasus pendek — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan langkah siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca kasus pendek diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca kasus pendek pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca kasus pendek dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada membaca kasus pendek, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca kasus pendek yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca kasus pendek dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan langkah siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menjalani siklus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca kasus pendek meletakkan bekal bagi seluruh rangkaian gabungan langkah siklus. Ke depan, hasilnya diteruskan ke "Menjalani siklus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca kasus pendek sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca kasus pendek rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan langkah siklus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun model perjalanan yang dapat dihitung, memeriksa kecocokannya dengan data sederhana, lalu merevisi asumsi secara transparan. Latihan menekankan bahwa hasil model adalah dasar untuk penalaran dan keputusan, bukan pengganti pengamatan lapangan (Giordano et al., 2014).</p>
+  <h4>Poin bahasan</h4><p>Putaran pertama mencakup deskripsi perjalanan, pemilihan besaran yang relevan, perumusan hubungan waktu dan jarak, serta penghitungan waktu tempuh. Putaran kedua membandingkan perkiraan dengan pengamatan, mengidentifikasi sumber selisih, dan menyesuaikan model tanpa mengubah tujuan masalah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan <em>d</em> adalah jarak dalam kilometer, <em>v</em> adalah kecepatan rata-rata dalam kilometer per jam, dan <em>t</em> adalah waktu dalam menit. Pengamatan pembanding disebut <em>t<sub>obs</sub></em>; selisih bertanda didefinisikan sebagai <em>e = t<sub>obs</sub> − t</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan <em>t = 60d/v</em>. Putaran pertama: tetapkan rute dan asumsi kecepatan, hitung waktu, lalu catat hasil. Putaran kedua: hitung <em>e</em>, telaah apakah kondisi lalu lintas menjelaskan selisih, lalu revisi kecepatan rata-rata jika data mendukung. Periksa satuan, kewajaran nilai, dan apakah asumsi berlaku pada waktu perjalanan yang dikaji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk rute 12 km dengan kecepatan rata-rata awal 24 km/jam, diperoleh <em>t = 60 × 12/24 = 30</em> menit. Jika pengamatan menunjukkan 36 menit, maka <em>e = 6</em> menit; revisi sederhana dengan kecepatan rata-rata 20 km/jam menghasilkan 36 menit. Latihan terarah: untuk rute 15 km, kecepatan awal 30 km/jam, dan pengamatan 40 menit, hitung perkiraan awal, selisih, serta kecepatan revisi yang konsisten dengan pengamatan.</p>
+  <h4>Batas Cakupan</h4><p>Model ini menggunakan kecepatan rata-rata dan tidak menggambarkan perubahan kecepatan pada tiap ruas, jadwal angkutan, atau perilaku jaringan kota secara rinci. Pembahasan tidak mencakup teknik optimasi rute maupun klasifikasi model.</p>
+  <h4>Keterkaitan</h4><p>Latihan ini menerapkan hubungan antara masalah nyata, variabel, perhitungan, dan pemeriksaan hasil sebagai satu siklus berulang. Kerangka tersebut sejalan dengan penekanan pada pemodelan sebagai proses yang menghubungkan asumsi, matematika, dan penilaian terhadap hasil (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencampur kilometer per jam dengan menit tanpa faktor 60, menganggap selisih pasti berarti hitungan aritmetika salah, atau merevisi angka hanya agar cocok tanpa alasan berbasis kondisi dan data.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menjalani siklus</h3></summary>
-
+  <summary><h3>B. Latihan terpadu evaluasi persediaan barang mudah rusak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan catatan persediaan dan penjualan untuk menilai apakah jumlah pemesanan harian perlu ditinjau kembali. Fokusnya adalah menghubungkan perhitungan sederhana dengan batas masa simpan dan pemeriksaan terhadap sisa barang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjalani siklus secara tepat dalam rangkaian gabungan langkah siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjalani siklus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menjalani siklus dalam gabungan langkah siklus</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menjalani siklus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (menjalani siklus) diurai lebih dulu, sebab kekeliruan pada gabungan langkah siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menjalani siklus bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menjalani siklus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan langkah siklus diambil kasus yang memuat menjalani siklus, lalu menjalani siklus dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menjalani siklus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menjalani siklus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan langkah siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca kasus pendek") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca kasus pendek" sebagai bekal masuk; tanpa bekal itu, menjalani siklus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan langkah siklus dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menjalani siklus, kekeliruan khas pembaca adalah tertukar antara menjalani siklus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat merumuskan neraca persediaan dasar, menghitung kebutuhan bersih, dan menilai revisi jumlah pemesanan dengan menggunakan data penjualan serta barang tersisa. Siklus pemodelan membantu menjelaskan asumsi sebelum hasil perhitungan dipakai untuk mengambil keputusan (Bender, 1991).</p>
+  <h4>Poin bahasan</h4><p>Deskripsikan jenis barang, periode pencatatan, jumlah awal, barang masuk, penjualan, dan sisa yang masih layak jual. Rumuskan hubungan antara besaran tersebut, hitung kebutuhan, lalu validasi hasil dengan catatan sisa dan batas masa simpan.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>S</em> adalah stok layak jual pada awal periode, <em>R</em> adalah jumlah barang yang diterima, <em>J</em> adalah jumlah terjual, dan <em>U</em> adalah stok layak jual pada akhir periode. <em>P</em> menyatakan jumlah yang perlu dipesan untuk mencapai sasaran stok akhir <em>T</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Neraca dasar adalah <em>U = S + R − J</em>, dengan syarat semua besaran memakai satuan barang yang sama. Untuk periode berikutnya, kebutuhan bersih dapat dihitung dengan <em>P = max(0, T − U)</em>. Tentukan sasaran berdasarkan data permintaan dan masa simpan, lalu bandingkan perkiraan dengan sisa aktual sebelum merevisi sasaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kios memulai hari dengan 18 roti, menerima 24 roti, dan menjual 31 roti. Neraca memberi <em>U = 18 + 24 − 31 = 11</em>. Jika sasaran stok layak jual untuk pagi berikutnya 25 roti, maka <em>P = 25 − 11 = 14</em> roti. Latihan terarah: gunakan stok awal 20, penerimaan 30, penjualan 37, dan sasaran akhir 22 untuk menghitung sisa serta jumlah pemesanan bersih.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan menganggap pencatatan stok dan penjualan akurat serta tidak memisahkan barang berdasarkan umur simpan. Pembahasan tidak menentukan kebijakan pemesanan optimal atau memodelkan permintaan yang berubah secara probabilistik.</p>
+  <h4>Keterkaitan</h4><p>Contoh ini memperlihatkan bagaimana rumusan matematika diuji melalui catatan nyata, kemudian disesuaikan jika sasaran atau asumsi tidak cocok dengan kondisi barang mudah rusak. Pemeriksaan asumsi dan konsistensi data merupakan bagian penting dari pemodelan terapan (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan barang tercatat dengan barang yang masih layak jual, menghitung stok akhir dengan tanda operasi yang keliru, atau memesan berdasarkan penjualan saja tanpa mempertimbangkan stok tersisa dan masa simpan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Latihan terpadu penentuan tarif parkir dan tingkat keterisian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun perhitungan pendapatan parkir dan menafsirkan tingkat keterisian berdasarkan jumlah kendaraan yang tercatat. Model yang digunakan sengaja sederhana agar proses validasi data dan peninjauan asumsi tetap menjadi fokus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gabungan langkah siklus. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan langkah siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gabungan langkah siklus</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gabungan langkah siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan langkah siklus yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan langkah siklus. Ruang subbab sebelumnya ("Menjalani siklus") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjalani siklus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menghubungkan tarif, jumlah kendaraan, kapasitas, dan pendapatan dalam satu rumusan, kemudian mengevaluasi apakah hasilnya cukup untuk mendukung pembahasan tarif. Interpretasi harus membedakan hasil hitung dari kesimpulan kebijakan yang memerlukan bukti tambahan (Meerschaert, 2013).</p>
+  <h4>Poin bahasan</h4><p>Tetapkan periode dan satuan pengamatan, hitung pendapatan kotor dari tarif dan transaksi, hitung keterisian dari jumlah kendaraan dibanding kapasitas, lalu tinjau representativitas data sebelum membuat kesimpulan.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>r</em> adalah tarif per kendaraan dalam rupiah, <em>n</em> adalah jumlah transaksi pada periode yang diamati, <em>K</em> adalah kapasitas tempat parkir, dan <em>q</em> adalah jumlah kendaraan yang berada di area pada saat pengamatan. <em>R</em> menyatakan pendapatan kotor dan <em>o</em> menyatakan tingkat keterisian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tarif tetap dan satu tarif per transaksi, gunakan <em>R = rn</em>. Tingkat keterisian sesaat adalah <em>o = q/K</em>, atau <em>100q/K%</em>. Pastikan <em>q ≤ K</em>, bedakan jumlah transaksi dari jumlah kendaraan pada satu waktu, dan ulangi pengamatan pada periode yang relevan sebelum merevisi pertimbangan tarif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan tarif Rp5.000, 120 transaksi sehari, kapasitas 80 kendaraan, dan 64 kendaraan pada saat pengamatan, pendapatan kotor harian menurut asumsi tarif tetap adalah Rp600.000 dan keterisian sesaat adalah <em>64/80 = 0,8</em> atau 80%. Latihan terarah: untuk tarif Rp4.000, 150 transaksi, kapasitas 100, dan pengamatan 75 kendaraan, hitung pendapatan kotor dan persentase keterisian, lalu sebutkan satu data tambahan yang diperlukan sebelum mengusulkan perubahan tarif.</p>
+  <h4>Batas Cakupan</h4><p>Model mengabaikan perbedaan lama parkir, jenis kendaraan, diskon, dan biaya operasional. Satu pengamatan keterisian tidak dianggap mewakili kondisi sepanjang hari atau menjadi bukti tunggal untuk menentukan tarif.</p>
+  <h4>Keterkaitan</h4><p>Latihan ini mengikuti siklus dari penentuan batas masalah hingga interpretasi yang mempertimbangkan keterbatasan data. Peninjauan kesesuaian tujuan, asumsi, dan bukti membantu mencegah penggunaan keluaran model secara berlebihan (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghitung keterisian dengan jumlah transaksi, menyatakan rasio sebagai persen tanpa mengalikannya dengan 100%, dan menyimpulkan bahwa tarif harus berubah hanya berdasarkan satu angka keterisian.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Latihan audit silang dokumentasi model rekan sejawat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberi prosedur untuk meninjau dokumentasi model milik rekan dengan memeriksa kesinambungan masalah, variabel, asumsi, perhitungan, dan interpretasi. Audit diarahkan pada keterlacakan dan alasan revisi, bukan pada penilaian jenis model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian gabungan langkah siklus. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan langkah siklus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam gabungan langkah siklus</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan langkah siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan langkah siklus yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan langkah siklus. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa urutan langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta mampu menguji apakah pembaca lain dapat mengikuti cara model dibangun dan memeriksa hasilnya. Dokumentasi yang eksplisit mendukung komunikasi serta evaluasi model secara bertanggung jawab (Giordano et al., 2014).</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah masalah dan batasnya dinyatakan; variabel, satuan, sumber data, serta asumsi didefinisikan; langkah hitung dapat diulang; dan hasil ditafsirkan sesuai bukti. Catat ketidaksesuaian, ajukan pertanyaan klarifikasi, dan sarankan revisi yang dapat diuji.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Audit silang</em> adalah pemeriksaan dokumentasi oleh orang selain penyusunnya. <em>Jejak model</em> berarti rangkaian tertulis dari deskripsi masalah sampai interpretasi dan catatan validasi; <em>temuan</em> adalah ketidakjelasan atau ketidaksesuaian yang disertai alasan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa berurutan: masalah dan batas; definisi variabel dan satuan; asumsi serta sumber data; rumus dan langkah hitung; pemeriksaan hasil; interpretasi dan keterbatasan; serta catatan revisi. Uji satu contoh numerik secara mandiri, lalu tandai setiap langkah dengan status jelas, perlu klarifikasi, atau perlu koreksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dokumentasi rekan menyatakan biaya untuk 3 jam parkir adalah tarif Rp4.000 per jam dikalikan 3, tetapi menulis hasil Rp10.000. Audit menemukan bahwa perhitungan seharusnya Rp12.000 dan meminta penulis memeriksa apakah tarif, durasi, atau hasil yang dicatat keliru. Latihan terarah: audit catatan tarif Rp6.000 per jam selama 2 jam yang melaporkan Rp12.000; tuliskan satu hal yang dapat diverifikasi dan satu pertanyaan tentang asumsi atau satuan.</p>
+  <h4>Batas Cakupan</h4><p>Audit ini menilai kejelasan dan konsistensi dokumentasi, bukan membuktikan bahwa data lapangan bebas kesalahan atau bahwa model berlaku di semua kondisi. Kritik harus menyasar klaim dan langkah yang terdokumentasi, bukan pribadi penyusun.</p>
+  <h4>Keterkaitan</h4><p>Audit silang menguatkan tahap validasi dan revisi dengan membuat alasan perubahan dapat ditelusuri. Dokumentasi asumsi dan langkah perhitungan mendukung evaluasi model oleh penyusun maupun pembaca lain (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah hanya memeriksa hasil akhir tanpa menelusuri satuan dan asumsi, mengubah model tanpa mencatat alasan, serta menyebut suatu hasil salah sebelum memastikan data yang digunakan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa urutan langkah</h3></summary>
-
+  <summary><h3>E. Evaluasi kesiapan beralih dari kerangka umum ke pemodelan khusus</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membantu pembaca menilai apakah rumusan masalah sudah cukup jelas untuk diteruskan ke pembahasan teknik yang lebih khusus. Evaluasi berfokus pada kesiapan tujuan, data, asumsi, dan validasi, bukan mengajarkan teknik lanjutan tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan langkah secara tepat dalam rangkaian gabungan langkah siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa urutan langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan langkah dalam gabungan langkah siklus</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa urutan langkah sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan langkah siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa urutan langkah diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa urutan langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa urutan langkah dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa urutan langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa urutan langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa urutan langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan langkah siklus. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan langkah siklus untuk dipakai pada bab berikutnya, "Kajian kasus pengaturan lampu lalu lintas". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa urutan langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa urutan langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan langkah siklus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membuat keputusan yang beralasan untuk melanjutkan, memperbaiki kerangka umum, atau meminta data tambahan sebelum memakai pendekatan khusus. Keputusan tersebut perlu mempertimbangkan apakah model menjawab pertanyaan dan apakah hasilnya dapat diperiksa (Bender, 1991).</p>
+  <h4>Poin bahasan</h4><p>Tinjau kejelasan pertanyaan, kecukupan batas masalah, definisi besaran dan satuan, kelayakan asumsi, keterlacakan data, kemampuan mengulang perhitungan, serta adanya cara untuk membandingkan hasil dengan pengamatan. Nyatakan kekurangan yang masih menghalangi langkah berikutnya.</p>
+  <h4>Definisi &amp; notasi</h4><p><em>Kesiapan</em> berarti terpenuhinya syarat minimum agar pertanyaan dapat diteruskan secara terarah. <em>Gerbang keputusan</em> adalah pemeriksaan eksplisit yang menghasilkan keputusan lanjut, revisi kerangka, atau kumpulkan data; status ini bukan ukuran mutu universal suatu model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan penilaian tujuh butir: tujuan dinyatakan; batas masalah jelas; variabel dan satuan didefinisikan; asumsi dicatat; sumber data diketahui; langkah dapat diulang; dan pemeriksaan terhadap bukti direncanakan. Beri setiap butir nilai 0 jika belum ada atau 1 jika ada. Gunakan jumlah sebagai pemicu diskusi, bukan jaminan: kekurangan pada tujuan, satuan, atau rencana validasi harus diperbaiki sebelum melanjutkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tim memperoleh 6 dari 7 butir untuk studi penggunaan ruang kelas: tujuan, batas, variabel, asumsi, sumber data, dan langkah hitung terdokumentasi, tetapi belum merencanakan pembandingan hasil dengan pengamatan. Meskipun sebagian besar butir terpenuhi, tim perlu menyusun pemeriksaan tersebut sebelum menyatakan kerangka siap. Latihan terarah: tim lain memenuhi 5 butir, tetapi belum mendefinisikan satuan variabel dan belum memiliki rencana validasi; pilih keputusan lanjut, revisi, atau kumpulkan data, lalu jelaskan alasannya.</p>
+  <h4>Batas Cakupan</h4><p>Gerbang keputusan ini merupakan alat refleksi, bukan sertifikasi dan bukan pengganti keahlian bidang. Pemodelan khusus tetap memerlukan sumber, asumsi, serta prosedur yang sesuai dengan persoalan dan tujuan yang telah ditetapkan.</p>
+  <h4>Keterkaitan</h4><p>Evaluasi kesiapan menutup siklus umum dengan memeriksa hasil dan menentukan apakah revisi masih dibutuhkan atau pertanyaan sudah cukup tertata untuk tahap berikutnya. Pendekatan bertahap menjaga agar pilihan teknik mengikuti kebutuhan masalah, bukan mendahuluinya (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap skor tinggi sebagai bukti bahwa model benar, mengabaikan satu kekurangan kritis karena butir lain terpenuhi, atau beralih ke teknik khusus sebelum tujuan, satuan, dan cara validasi dapat dijelaskan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus pengaturan lampu lalu lintas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Siklus Pemodelan: Dari Masalah Nyata ke Model dan Kesimpulan" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca data; Menyusun model; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pengaturan lampu lalu lintas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Pengaturan Lampu Lalu Lintas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan siklus pemodelan pada persimpangan empat arah, mulai dari deskripsi masalah hingga penyelesaian, interpretasi, validasi, dan revisi. Pembahasan dibatasi pada model awal untuk waktu hijau dan antrean; klasifikasi jenis model, teori proporsionalitas secara umum, serta pemodelan lalu lintas lanjutan dibahas di buku lain.</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Deskripsi persimpangan empat arah, arus kendaraan, dan tujuan keselamatan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan batas sistem, kondisi persimpangan, dan tujuan pengaturan lampu. Fokusnya adalah mengubah situasi nyata menjadi deskripsi yang dapat dirumuskan, bukan mendiagnosis semua penyebab kemacetan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus pengaturan lampu lalu lintas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus pengaturan lampu lalu lintas</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengaturan lampu lalu lintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pengaturan lampu lalu lintas diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengaturan lampu lalu lintas. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus pengaturan lampu lalu lintas. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus pengaturan lampu lalu lintas dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca data, kekeliruan khas pembaca adalah tertukar antara membaca data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menggambarkan persimpangan empat arah dengan informasi yang relevan untuk pemodelan awal, termasuk arus kendaraan, gerakan yang diizinkan, dan pertimbangan keselamatan.</p>
+  <h4>Poin bahasan</h4><p>Anggap sebuah persimpangan memiliki pendekat utara, selatan, timur, dan barat. Untuk model awal, kendaraan dari utara dan selatan mendapat fase hijau yang sama, demikian pula kendaraan dari timur dan barat; gerakan belok yang berkonflik ditunda atau diabaikan dalam penyederhanaan. Tujuannya ialah mengurangi antrean tanpa mengabaikan pemisahan arus yang berpotensi bertabrakan, kebutuhan waktu kuning, dan waktu pengosongan persimpangan. Model sederhana berguna hanya jika batas serta penyederhanaannya dinyatakan terbuka (Giordano et al., 2014).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendekat adalah arah jalan yang menuju persimpangan. Arus kedatangan q dinyatakan dalam kendaraan per jam (kend/jam), sedangkan antrean Q dinyatakan dalam kendaraan. Fase adalah bagian dari siklus ketika kelompok arus tertentu memperoleh hak jalan. Siklus mencakup seluruh fase dan selang peralihan yang berulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat untuk setiap pendekat: volume kendaraan, rentang waktu pengamatan, gerakan yang dilayani, panjang antrean, dan kondisi keselamatan yang diketahui. Kelompokkan pendekat utara–selatan sebagai kelompok 1 dan timur–barat sebagai kelompok 2 hanya jika pengaturan fase tersebut aman serta sesuai kondisi lapangan. Nyatakan tujuan operasional, misalnya membatasi antrean puncak dan mencegah konflik arus; jangan menyamakan tujuan itu dengan jaminan keselamatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pengamatan 15 menit, pendekat utara mencatat 180 kendaraan dan selatan 150 kendaraan; timur mencatat 120 kendaraan dan barat 90 kendaraan. Jika arus dianggap relatif tetap selama jam puncak, perkiraan arus per jam tiap pendekat adalah 720, 600, 480, dan 360 kend/jam. Latihan: gambarkan dua kelompok fase dan tuliskan dua informasi keselamatan yang masih harus diperiksa sebelum pengelompokan diterapkan.</p>
+  <h4>Batas Cakupan</h4><p>Deskripsi ini tidak menetapkan desain sinyal yang siap diterapkan, tidak menganalisis geometri secara rinci, dan tidak menggantikan audit keselamatan atau standar teknis setempat. Penentuan klasifikasi jenis model berada di Buku 01; pembahasan ini hanya menyusun konteks kajian kasus.</p>
+  <h4>Keterkaitan</h4><p>Arus dan tujuan yang telah dideskripsikan menjadi masukan bagi peubah dan asumsi pada subbab B. Penetapan tujuan sejak awal juga membantu menilai apakah hasil numerik pada subbab C benar-benar menjawab masalah (Meerschaert, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencampur kendaraan yang datang dengan kendaraan yang berhasil melewati persimpangan, menganggap semua gerakan tidak berkonflik, atau memakai data singkat tanpa mencatat durasi pengamatan. Hindari pula menyimpulkan bahwa pengurangan antrean otomatis berarti keselamatan meningkat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun model</h3></summary>
-
+  <summary><h3>B. Merumuskan peubah panjang antrean, waktu siklus, dan asumsi kedatangan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerjemahkan deskripsi persimpangan menjadi peubah, satuan, dan asumsi yang eksplisit. Model antrean yang digunakan merupakan pendekatan awal untuk interval waktu tertentu, bukan representasi lengkap perilaku lalu lintas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian kajian kasus pengaturan lampu lalu lintas. Pada akhir subbab, pembaca sanggup membedakan menyusun model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pengaturan lampu lalu lintas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun model dalam kajian kasus pengaturan lampu lalu lintas</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun model sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (menyusun model) diurai lebih dulu, sebab kekeliruan pada kajian kasus pengaturan lampu lalu lintas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun model diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun model dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menyusun model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pengaturan lampu lalu lintas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengaturan lampu lalu lintas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Merumuskan peubah yang diperlukan untuk menghubungkan kedatangan kendaraan, waktu hijau, dan perubahan panjang antrean.</p>
+  <h4>Poin bahasan</h4><p>Gunakan qᵢ untuk laju kedatangan pada kelompok fase i, gᵢ untuk waktu hijau, C untuk waktu siklus, dan Qᵢ untuk panjang antrean. Nyatakan satuan sejak awal agar laju per jam tidak langsung dijumlahkan dengan durasi dalam detik. Untuk perhitungan interval, anggap kedatangan rata-rata stabil dan gunakan laju pelepasan jenuh sᵢ sebagai parameter yang perlu diukur atau diperoleh dari sumber teknis. Asumsi dan batas kegunaan model perlu dinyatakan bersama rumusnya (Bender, 1991).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua kelompok fase, i ∈ {1, 2}. qᵢ adalah laju kedatangan (kend/detik), gᵢ adalah waktu hijau efektif (detik), rᵢ adalah waktu merah efektif (detik), C adalah waktu siklus (detik), dan sᵢ adalah laju pelepasan saat hijau (kend/detik). Qᵢ(t) menyatakan kendaraan yang menunggu pada waktu t. Waktu kuning dan pengosongan perlu dicatat terpisah jika tidak termasuk dalam waktu hijau efektif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi laju dari kend/jam ke kend/detik dengan qᵢ = arus per jam ÷ 3.600. Dalam pendekatan deterministik sederhana, perkiraan pertambahan antrean saat merah adalah ΔQᵢ ≈ qᵢrᵢ, sedangkan jumlah yang berpotensi dilayani saat hijau dibatasi oleh sᵢgᵢ dan kendaraan yang tersedia. Perubahan satu siklus dapat diperkirakan dengan Qᵢ,baru ≈ maks(0, Qᵢ,awal + qᵢC − sᵢgᵢ), dengan catatan rumus ini menyederhanakan variasi kedatangan dan pelepasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kelompok utara–selatan menerima 1.320 kend/jam, maka q₁ = 1.320 ÷ 3.600 ≈ 0,367 kend/detik. Dengan C = 90 detik dan g₁ = 40 detik, waktu tanpa hijau untuk kelompok itu sekitar 50 detik; kedatangan selama selang tersebut diperkirakan 0,367 × 50 ≈ 18,4 kendaraan. Latihan: hitung perkiraan kedatangan saat merah untuk kelompok dengan arus 900 kend/jam, C = 100 detik, dan g = 45 detik.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi laju tetap tidak menangkap platoon kendaraan, perubahan arus dari menit ke menit, kapasitas yang dipengaruhi kendaraan berat, atau antrean yang meluas ke simpang lain. Model juga belum memasukkan pejalan kaki, angkutan umum, dan gerakan belok secara terperinci.</p>
+  <h4>Keterkaitan</h4><p>Peubah dan asumsi ini menyediakan struktur perhitungan untuk pemilihan waktu hijau pada subbab C. Jika data pengamatan kemudian tidak sesuai dengan prediksi, asumsi serta parameter dapat diperiksa dan direvisi melalui proses iteratif (Giordano et al., 2014).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi mencampur kend/jam dengan kend/detik, menganggap waktu siklus sama dengan waktu hijau, dan memakai kapasitas pelepasan tanpa menyebut sumber atau cara pengukurannya. Pastikan pula panjang antrean dibedakan dari jumlah kendaraan yang datang selama satu siklus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Membangun dan menyelesaikan model waktu hijau proporsional tahap awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyelesaikan contoh waktu hijau awal untuk dua kelompok arus dengan siklus yang ditetapkan. Pembagian berbobot permintaan dipakai sebagai aturan praktis ilustratif; teori proporsionalitas umum dan kesamaan bentuk dibahas di Buku 03.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus pengaturan lampu lalu lintas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus pengaturan lampu lalu lintas</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada kajian kasus pengaturan lampu lalu lintas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pengaturan lampu lalu lintas diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pengaturan lampu lalu lintas. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus pengaturan lampu lalu lintas dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan cara memperoleh pembagian waktu hijau awal yang dapat diuji, sambil mempertahankan waktu peralihan dan batas operasional sebagai bagian dari siklus.</p>
+  <h4>Poin bahasan</h4><p>Pilih siklus awal C = 90 detik. Sisihkan total 10 detik untuk selang peralihan, sehingga tersedia G = 80 detik waktu hijau efektif. Sebagai aturan awal, bagi G menurut bobot arus kelompok, dengan asumsi kapasitas pelayanan kedua kelompok kurang lebih sebanding. Aturan ini tidak membuktikan bahwa pembagian tersebut optimal atau aman; hasil tetap harus diperiksa terhadap kondisi lapangan (Federal Highway Administration, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan v₁ dan v₂ adalah arus jam puncak dalam kend/jam untuk kelompok 1 dan 2. G adalah jumlah waktu hijau efektif yang tersedia. g₁ dan g₂ adalah waktu hijau masing-masing kelompok, dengan syarat g₁ + g₂ = G. Semua waktu dinyatakan dalam detik dan nilai akhir dibulatkan agar dapat diuji secara operasional.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung bobot arus p₁ = v₁ ÷ (v₁ + v₂) dan p₂ = v₂ ÷ (v₁ + v₂). Tetapkan g₁ = Gp₁ dan g₂ = Gp₂, lalu periksa bahwa jumlahnya sama dengan G. Setelah pembulatan, periksa batas minimum hijau, kebutuhan pejalan kaki, waktu kuning, dan pengosongan menurut ketentuan yang berlaku. Jika suatu batas tidak terpenuhi, pembagian harus ditinjau ulang, bukan diterapkan secara otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan v₁ = 1.320 kend/jam dan v₂ = 840 kend/jam. Maka p₁ = 1.320 ÷ 2.160 ≈ 0,611 dan p₂ ≈ 0,389. Dengan G = 80 detik, diperoleh g₁ ≈ 48,9 detik dan g₂ ≈ 31,1 detik; pembulatan menjadi 49 dan 31 detik tetap memenuhi jumlah 80 detik. Latihan: jika v₁ = 1.000 kend/jam, v₂ = 1.500 kend/jam, dan G = 72 detik, hitung alokasi awal kedua kelompok dan verifikasi jumlahnya.</p>
+  <h4>Batas Cakupan</h4><p>Aturan ini mengabaikan perbedaan kapasitas jenuh, arus belok, variasi kedatangan, dan kendala keselamatan rinci. Pembahasan ini tidak memberikan sertifikasi pengaturan sinyal dan tidak menggantikan prosedur rekayasa lalu lintas resmi.</p>
+  <h4>Keterkaitan</h4><p>Hasil perhitungan menjadi hipotesis awal yang harus dibandingkan dengan data nyata pada subbab D. Penggunaan aturan berbobot di sini hanya alat penyusunan model kasus; teori proporsionalitas dan kesamaan bentuk dirujuk ke Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Jangan membagi seluruh waktu siklus sebagai waktu hijau apabila ada waktu peralihan. Kesalahan lain ialah menganggap alokasi berbobot arus sebagai nilai optimal, membulatkan tiap fase tanpa memeriksa jumlah akhirnya, atau mengabaikan batas minimum dan kebutuhan keselamatan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Validasi terhadap data arus jam sibuk dan revisi model iterasi kedua</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan prediksi model awal dengan pengamatan jam sibuk dan memperlihatkan satu revisi parameter. Validasi di sini berarti pemeriksaan kecocokan terbatas pada data yang tersedia, bukan bukti bahwa model berlaku untuk semua hari atau kondisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pengaturan lampu lalu lintas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pengaturan lampu lalu lintas</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengaturan lampu lalu lintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengaturan lampu lalu lintas yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengaturan lampu lalu lintas. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menilai apakah alokasi awal menghasilkan pola antrean yang masuk akal dan memperbarui model ketika pengamatan menunjukkan ketidaksesuaian.</p>
+  <h4>Poin bahasan</h4><p>Catat arus masuk, waktu hijau aktual, dan antrean pada beberapa siklus dengan metode pengamatan yang konsisten. Bandingkan perkiraan antrean dengan data terukur, lalu periksa kemungkinan penyebab selisih, seperti laju pelepasan yang keliru, variasi kedatangan, atau arus belok yang tidak tercakup. Validasi dan revisi merupakan bagian dari proses pemodelan, bukan tahap tambahan setelah model dianggap selesai (Meerschaert, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Qobs adalah antrean yang diamati pada akhir periode merah atau pada titik pengamatan yang ditentukan; Qpred adalah antrean hasil model. Galat sederhana didefinisikan sebagai e = Qobs − Qpred, dalam kendaraan. Untuk membandingkan beberapa siklus, gunakan galat rata-rata absolut, yaitu jumlah |e| dibagi banyaknya pengamatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap kelompok dan siklus, hitung Qpred, bandingkan dengan Qobs, lalu rangkum arah serta besar galat. Jika model meremehkan antrean secara konsisten, periksa masukan arus dan kapasitas pelepasan sebelum mengubah waktu hijau. Revisi satu unsur pada satu waktu, hitung ulang, dan uji pada data pengamatan lain agar perubahan tidak sekadar cocok dengan satu titik data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tiga siklus, antrean kelompok 1 yang diamati adalah 24, 27, dan 25 kendaraan, sedangkan model awal memprediksi 18, 20, dan 19 kendaraan. Galat berturut-turut adalah 6, 7, dan 6 kendaraan; rata-rata galat absolutnya 19 ÷ 3 ≈ 6,3 kendaraan. Pengamatan juga menunjukkan bahwa laju pelepasan efektif lebih rendah daripada asumsi awal, yakni sekitar 0,42 kend/detik, bukan 0,50 kend/detik. Iterasi kedua menggunakan nilai terukur 0,42 kend/detik dan menguji ulang alokasi hijau, tanpa menganggap penurunan galat sebagai bukti validitas universal. Latihan: hitung rata-rata galat absolut jika antrean teramati 15, 18, dan 20 kendaraan, sementara prediksi 13, 16, dan 17 kendaraan.</p>
+  <h4>Batas Cakupan</h4><p>Tiga pengamatan siklus hanya memberi bukti awal dan rentan terhadap variasi acak. Revisi harus diuji pada sampel tambahan, waktu yang berbeda, dan kondisi yang relevan; model ini belum menangani ketidakpastian secara statistik atau jaringan persimpangan yang saling memengaruhi.</p>
+  <h4>Keterkaitan</h4><p>Hasil validasi menentukan apakah model dapat digunakan untuk interpretasi kebijakan pada subbab E atau masih memerlukan pengumpulan data tambahan. Siklus deskripsi, perumusan, penyelesaian, interpretasi, validasi, dan revisi berjalan berulang ketika temuan lapangan mengubah asumsi awal (Bender, 1991).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menguji model hanya pada data yang dipakai untuk menyusunnya, mengubah banyak parameter sekaligus, dan menyatakan model valid hanya karena satu prediksi mendekati pengamatan. Catat pula waktu serta lokasi pengukuran antrean agar perbandingan memiliki makna.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Interpretasi kebijakan, keterbatasan model, dan tautan ke Buku 03</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menafsirkan hasil sebagai dukungan bagi keputusan, bukan sebagai perintah otomatis untuk mengubah sinyal. Batas model ditegaskan, lalu hubungan dengan pembahasan proporsionalitas dan kesamaan bentuk di Buku 03 dijelaskan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus pengaturan lampu lalu lintas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus pengaturan lampu lalu lintas</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengaturan lampu lalu lintas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengaturan lampu lalu lintas yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pengaturan lampu lalu lintas. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Fondasi dan Kerangka Pemodelan. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan hasil perhitungan dan validasi dengan pilihan tindakan yang bertanggung jawab, termasuk kapan perlu mengumpulkan data atau melakukan kajian teknis lebih lanjut.</p>
+  <h4>Poin bahasan</h4><p>Jika model iterasi kedua memperkirakan antrean yang lebih dekat dengan pengamatan, hasilnya dapat menjadi dasar untuk uji lapangan terawasi atau studi lanjutan. Namun, keputusan harus mempertimbangkan keselamatan, pejalan kaki, akses kendaraan darurat, koordinasi antarsinyal, dan ketentuan yang berlaku. Model matematis memberi struktur untuk menalar konsekuensi asumsi, bukan menggantikan pertimbangan profesional (Federal Highway Administration, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Interpretasi adalah penjelasan makna hasil dalam konteks masalah nyata. Keterbatasan model adalah kondisi atau proses penting yang tidak diwakili secara memadai. Keputusan bersyarat adalah tindakan yang hanya dipertimbangkan jika bukti, batas keselamatan, dan pemeriksaan teknis pendukung terpenuhi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun keputusan dalam urutan: nyatakan hasil numerik, sebutkan asumsi yang menopangnya, uraikan ketidakpastian, lalu pilih langkah berikutnya yang dapat diuji. Contohnya, jika antrean kelompok 1 tetap lebih panjang daripada kelompok 2 pada pengamatan berulang, evaluasi ulang alokasi hijau dan kapasitas efektif; setelah itu, uji dampak perubahan terhadap seluruh kelompok serta keselamatan. Jangan mengubah pengaturan hanya berdasarkan satu nilai rata-rata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan setelah revisi, antrean rata-rata kelompok 1 turun dari 26 menjadi 21 kendaraan pada lima siklus pengamatan, tetapi antrean kelompok 2 naik dari 14 menjadi 17 kendaraan. Hasil ini menunjukkan pertukaran kinerja, bukan perbaikan seragam; keputusan memerlukan kriteria yang disepakati dan pengamatan tambahan. Latihan: tuliskan satu rekomendasi bersyarat untuk kasus tersebut dan sebutkan dua data tambahan yang dibutuhkan sebelum uji lapangan.</p>
+  <h4>Batas Cakupan</h4><p>Model kasus tidak mencakup optimasi jaringan, analisis keselamatan kuantitatif, simulasi mikroskopis, atau pengendalian adaptif. Klasifikasi model berada di Buku 01, sedangkan pemodelan diskret lanjutan berada di Matematika Diskrit Buku 35. Pembahasan kalkulus multivariabel merupakan bagian cabang Calculus Buku 40.</p>
+  <h4>Keterkaitan</h4><p>Kasus ini memakai pembagian waktu hijau berbobot sebagai pendekatan awal, tetapi tidak mengembangkan teori proporsionalitas atau kesamaan bentuk. Pembaca yang ingin mempelajari konsep tersebut secara umum dapat melanjutkan ke Buku 03; hasil kajian lapangan tetap menjadi konteks untuk menilai penerapannya.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut hasil model sebagai rekomendasi final, mengabaikan dampak terhadap kelompok arus lain, atau menyamakan kecocokan terhadap data terbatas dengan kepastian. Sampaikan rekomendasi beserta syarat, ketidakpastian, dan kebutuhan validasi lanjutan.</p>
   </details>
-
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Bender, E. A. (1978/1991). <em>An Introduction to Mathematical Modeling</em>. New York: Wiley / Dover Publications. (ISBN 978-0-486-41180-4)</li>
+<li>Giordano, F. R., Fox, W. P., Horton, S. B., &amp; Weir, M. D. (2009/2014). <em>A First Course in Mathematical Modeling</em> (Edisi ke-4/ke-5). Belmont, CA: Brooks/Cole, Cengage Learning. (ISBN 978-1-285-05090-4)</li>
+<li>Meerschaert, M. M. (2013). <em>Mathematical Modeling</em> (Edisi ke-4). Waltham, MA: Academic Press / Elsevier.</li>
+<li>Velten, K. (2009). <em>Mathematical Modeling and Simulation: Introduction for Scientists and Engineers</em>. Weinheim: Wiley-VCH.</li>
+</ul>
