@@ -1,6668 +1,1563 @@
 <h1>Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas</h1>
-
 <h2>Daftar Bab Buku 41</h2>
-
-<p><strong>Batas Cakupan:</strong> Fenomena tekuk; beban kritis Euler dan panjang efektif menurut kondisi ujung; koefisien kelangsingan; kolom menengah — rumus parabola Johnson; perbandingan Euler vs Johnson (Rankine–Gordon pengantar); aplikasi pada batang tekan. TIDAK membahas tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik).</p>
-
-<details>
-<summary><h2>Bab 1: Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni; Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni; Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni; Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fenomena Tekuk Batang Tekan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: beban kerja terukur, beban kerja terukur, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni yang memuat fenomena Tekuk Batang Tekan: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Tekuk Batang Tekan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Ke depan, hasilnya diteruskan ke "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fenomena Tekuk Batang Tekan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni diambil kasus yang memuat fenomena Tekuk Batang Tekan, lalu fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fenomena Tekuk Batang Tekan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara fenomena Tekuk Batang Tekan dan perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fenomena Tekuk Batang Tekan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, daerah larangan ekstrapolasi, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni diambil kasus yang memuat fenomena Tekuk Batang Tekan, lalu fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fenomena Tekuk Batang Tekan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Pada akhir subbab, pembaca sanggup membedakan fenomena Tekuk Batang Tekan dari perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: faktor keamanan akibat gagal, margin terhadap beban puncak, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fenomena Tekuk Batang Tekan dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fenomena Tekuk Batang Tekan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Pada akhir subbab, pembaca sanggup membedakan fenomena Tekuk Batang Tekan dari perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni yang memuat fenomena Tekuk Batang Tekan: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Tekuk Batang Tekan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Pada akhir subbab, pembaca sanggup membedakan fenomena Tekuk Batang Tekan dari perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: kapasitas beban dinamis, perkakas pemasangan, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni yang memuat fenomena Tekuk Batang Tekan: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Tekuk Batang Tekan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fenomena Tekuk Batang Tekan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk fenomena Tekuk Batang Tekan</li>
-    <li>Pokok perbedaannya dengan Luluh Tekan Murni pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: pemeriksaan orde besaran, pemeriksaan orde besaran, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — fenomena Tekuk Batang Tekan; perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni diambil kasus yang memuat fenomena Tekuk Batang Tekan, lalu fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fenomena Tekuk Batang Tekan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni untuk dipakai pada bab berikutnya, "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara fenomena Tekuk Batang Tekan dan perbedaannya dengan Luluh Tekan Murni: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Batas Cakupan:</strong> Fenomena tekuk; beban kritis Euler dan panjang efektif menurut kondisi ujung; koefisien kelangsingan; kolom menengah dengan rumus parabola Johnson; perbandingan Euler, Johnson, dan Rankine-Gordon; aplikasi pada batang penghubung, dongkrak ulir, tiang penyangga, dan batang piston hidrolik; imperfeksi awal, beban eksentris rumus Secant, penampang majemuk, bracing tengah, dan kelangsingan batang diagonal rangka mesin. TIDAK membahas tekuk torsional dan tekuk pelat/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik).</p>
+
+<details><summary><h2>Bab 1: Fenomena Tekuk Batang Tekan dan Perbedaannya dengan Luluh Tekan Murni</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membedakan kegagalan stabilitas geometris (tekuk/buckling) dari kegagalan kekuatan material (luluh tekan).</p>
+<details><summary><h3>A. Mengapa Batang Ramping Bengkok Jauh Sebelum Mencapai Batas Luluh</h3></summary>
+<p><strong>Catatan:</strong> Fenomena bifurkasi keseimbangan saat gaya tekan aksial mencapai nilai kritis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan luluh tekan kolom pendek vs tekuk elastis kolom panjang.</p>
+<h4>Poin bahasan</h4><ul><li>Batang pendek gagal karena sigma = P/A >= Sy.</li><li>Batang panjang gagal hilang stabilitas lateral meski sigma << Sy.</li><li>Kegagalan tekuk mendadak dengan deformasi samping besar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tekuk (buckling) = perpindahan lateral mendadak batang tekan akibat ketidakstabilan keseimbangan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kapasitas aktual ditentukan nilai terkecil antara P_luluh = Sy * A dan P_cr = pi^2*E*I / (K*L)^2.</p>
+<h4>Contoh &amp; latihan</h4><p>Penggaris baja tipis 300 mm langsung melengkung jauh sebelum baja luluh. Latihan: sifat material pengendali tekuk elastis? (kunci: modulus E, bukan Sy).</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas tekuk torsional atau pelat/shell mendalam.</p>
+<h4>Keterkaitan</h4><p>Dasar bagi penurunan beban kritis Euler Bab 2.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), 10th ed., Sec. 13.1; Beer et al. (2020), 8th ed., Sec. 10.1.</p>
+</details>
+<details><summary><h3>B. Konsep Keseimbangan Stabil, Netral, dan Tidak Stabil</h3></summary>
+<p><strong>Catatan:</strong> Analogi bola di mangkuk, bidang datar, dan kubah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami arti fisik beban kritis P_cr.</p>
+<h4>Poin bahasan</h4><ul><li>P < P_cr: gangguan samping kembali lurus (stabil).</li><li>P = P_cr: dapat bertahan sedikit melengkung (netral/bifurkasi).</li><li>P > P_cr: gangguan kecil memicu runtuh lateral (tidak stabil).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>P_cr = beban kritis tekuk (N).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan beban kerja P terhadap P_cr untuk menilai rezim stabilitas.</p>
+<h4>Contoh &amp; latihan</h4><p>Kolom terdorong kecil kembali lurus selama P < P_cr; di P = P_cr gaya pemulih bersih hilang. Latihan: status keseimbangan bila P = 1,05 * P_cr? (kunci: tidak stabil).</p>
+<h4>Batas Cakupan</h4><p>Khusus sistem statik konservatif; dinamik di Getaran Mekanik.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Bab 1 ke Bab 2.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); Gere & Goodno (2018), Sec. 11.2.</p>
+</details>
+<details><summary><h3>C. Parameter Kunci Pengendali Stabilitas (E, I, A, L, K)</h3></summary>
+<p><strong>Catatan:</strong> Lima variabel utama pada seluruh persoalan kolom.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Peran jari-jari girasi r = sqrt(I/A) terhadap ketahanan tekuk.</p>
+<h4>Poin bahasan</h4><ul><li>EI menahan pembengkokan.</li><li>KL memperlemah kapasitas sebanding 1/(KL)^2.</li><li>Kolom selalu menekuk ke arah sumbu I_min.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>r = sqrt(I_min / A) (mm); lambda = KL/r = rasio kelangsingan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung I_x dan I_y, pilih I_min.</p>
+<h4>Contoh &amp; latihan</h4><p>Profil WF menekuk memutar terhadap sumbu lemah y-y bila tanpa pengaku. Latihan: hitung r_min persegi 40x80 mm (kunci: 11,55 mm).</p>
+<h4>Batas Cakupan</h4><p>Tekuk torsi-lentur profil tipis terbuka di Bab 20 sekilas.</p>
+<h4>Keterkaitan</h4><p>Dipakai hingga Bab 24.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.2; Baldogan Sac Metal (2026).</p>
+</details>
+<details><summary><h3>D. Klasifikasi Tiga Rezim Kolom: Pendek, Menengah, dan Panjang</h3></summary>
+<p><strong>Catatan:</strong> Hubungan tegangan kritis terhadap kelangsingan KL/r.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih rumus tepat (Luluh, Johnson, atau Euler).</p>
+<h4>Poin bahasan</h4><ul><li>Pendek: luluh tekan murni (sigma_cr ~ Sy).</li><li>Menengah: parabola Johnson.</li><li>Panjang: tekuk elastis Euler.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>KL/r = rasio kelangsingan tak berdimensi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung batas transisi (KL/r)_1 = sqrt(2*pi^2*E / Sy) untuk memisahkan Euler dan Johnson.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy = 250 MPa, E = 200 GPa -> (KL/r)_1 = 125,7. Latihan: rezim kolom tersebut bila KL/r = 160? (kunci: kolom panjang/Euler).</p>
+<h4>Batas Cakupan</h4><p>Batas bergantung jenis material.</p>
+<h4>Keterkaitan</h4><p>Peta jalan Bab 4, 5, 6, dan 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), 11th ed., Sec. 4-11.</p>
+</details>
+<details><summary><h3>E. Contoh Nyata Kegagalan Tekuk dalam Teknik Mesin</h3></summary>
+<p><strong>Catatan:</strong> Komponen mesin harian yang wajib diperiksa terhadap tekuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan teori kolom ke desain mesin aktual.</p>
+<h4>Poin bahasan</h4><ul><li>Batang piston silinder hidrolik.</li><li>Connecting rod mesin bakar.</li><li>Tiang dongkrak ulir dan diagonal truss.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Komponen tekan ramping.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai komponen tekan dengan L/r >= 30 untuk pemeriksaan tekuk.</p>
+<h4>Contoh &amp; latihan</h4><p>Batang piston hidrolik paling rawan tekuk pada langkah penuh (stroke maksimum). Latihan: posisi stroke paling rawan tekuk? (kunci: langkah penuh/terpanjang).</p>
+<h4>Batas Cakupan</h4><p>Diperdalam pada Bab 8 dan Bab 14.</p>
+<h4>Keterkaitan</h4><p>Memotivasi seluruh pembahasan stabilitas.</p>
+<p><strong>Sumber:</strong> Norton (2020), 6th ed., Bab 4.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 2: Beban Kritis Euler dan Asumsi Batang Lurus Sempurna</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui beban Kritis Euler dan Asumsi Batang Lurus Sempurna; Beban Kritis Euler dan Asumsi Batang Lurus Sempurna; Beban Kritis Euler dan Asumsi Batang Lurus Sempurna; Beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Pada akhir subbab, pembaca sanggup membedakan beban Kritis Euler dari asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam beban Kritis Euler dan Asumsi Batang Lurus Sempurna.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk beban Kritis Euler</li>
-    <li>Pokok asumsi Batang Lurus Sempurna pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: syarat diterima atau ditolak, faktor keamanan beban tak pasti, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — beban Kritis Euler; asumsi Batang Lurus Sempurna: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di beban Kritis Euler dan Asumsi Batang Lurus Sempurna, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi beban Kritis Euler dan Asumsi Batang Lurus Sempurna diambil kasus yang memuat beban Kritis Euler, lalu beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data beban Kritis Euler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Ke depan, hasilnya diteruskan ke "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan beban Kritis Euler dan Asumsi Batang Lurus Sempurna dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai beban Kritis Euler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk beban Kritis Euler</li>
-    <li>Pokok asumsi Batang Lurus Sempurna pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: keausan berlebih, umur pakai tersisa, bunyi tidak normal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — beban Kritis Euler; asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di beban Kritis Euler dan Asumsi Batang Lurus Sempurna, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang beban Kritis Euler dan Asumsi Batang Lurus Sempurna yang memuat beban Kritis Euler: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban Kritis Euler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Pada akhir subbab, pembaca sanggup membedakan beban Kritis Euler dari asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam beban Kritis Euler dan Asumsi Batang Lurus Sempurna.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk beban Kritis Euler</li>
-    <li>Pokok asumsi Batang Lurus Sempurna pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ketersediaan suku cadang, perkakas pemasangan, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — beban Kritis Euler; asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di beban Kritis Euler dan Asumsi Batang Lurus Sempurna, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang beban Kritis Euler dan Asumsi Batang Lurus Sempurna yang memuat beban Kritis Euler: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban Kritis Euler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini beban Kritis Euler dan Asumsi Batang Lurus Sempurna hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil beban Kritis Euler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk beban Kritis Euler</li>
-    <li>Pokok asumsi Batang Lurus Sempurna pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: pembanding dua kriteria, pembanding dua kriteria, nama pemeriksa dan tanggal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (beban Kritis Euler; asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang beban Kritis Euler dan Asumsi Batang Lurus Sempurna yang memuat beban Kritis Euler: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban Kritis Euler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini beban Kritis Euler dan Asumsi Batang Lurus Sempurna hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok beban Kritis Euler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk beban Kritis Euler</li>
-    <li>Pokok asumsi Batang Lurus Sempurna pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: tanda tegangan terbalik, koreksi setempat yang sah, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — beban Kritis Euler; asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam beban Kritis Euler dan Asumsi Batang Lurus Sempurna. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang beban Kritis Euler dan Asumsi Batang Lurus Sempurna yang memuat beban Kritis Euler: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beban Kritis Euler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini beban Kritis Euler dan Asumsi Batang Lurus Sempurna hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal beban Kritis Euler dan Asumsi Batang Lurus Sempurna untuk dipakai pada bab berikutnya, "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada beban Kritis Euler dan Asumsi Batang Lurus Sempurna: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 2: Beban Kritis Euler dan Asumsi Batang Lurus Sempurna</h2></summary>
+<p><strong>Catatan:</strong> Penurunan rumus Leonhard Euler (1744) untuk kolom sendi-sendi ideal.</p>
+<details><summary><h3>A. Penurunan Persamaan Diferensial Euler (EI*y&#x27;&#x27; + P*y = 0)</h3></summary>
+<p><strong>Catatan:</strong> Persamaan garis elastik Buku 40 dengan momen sekunder M(x) = -P*y.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan nilai eigen pertama P_cr = pi^2*E*I / L^2.</p>
+<h4>Poin bahasan</h4><ul><li>M(x) = -P*y.</li><li>y(x) = A*sin(kx) + B*cos(kx), k = sqrt(P/EI).</li><li>y(0)=y(L)=0 -> kL = n*pi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>n = 1 (mode tekuk pertama); k = sqrt(P/EI).</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi n = 1: P_cr = pi^2 * E * I / L^2.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja pejal d=30 mm, L=1500 mm, E=200 GPa -> P_cr = 34,88 kN. Latihan: bila L=3000 mm? (kunci: 8,72 kN, turun 4x).</p>
+<h4>Batas Cakupan</h4><p>Mode n=2 butuh 4x beban kecuali ada pengaku tengah.</p>
+<h4>Keterkaitan</h4><p>Memanfaatkan Bab 1 Buku 40.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.2; Gere & Goodno (2018), Sec. 11.3.</p>
+</details>
+<details><summary><h3>B. Tegangan Kritis Euler (sigma_cr = pi^2 * E / (L/r)^2)</h3></summary>
+<p><strong>Catatan:</strong> Substitusi I = A*r^2 untuk memperoleh tegangan tekan rata-rata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan sigma_cr terhadap batas luluh Sy.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_cr = pi^2 * E / (L/r)^2.</li><li>Hiperbola menurun curam saat L/r membesar.</li><li>Independen dari Sy selama sigma_cr <= Sy/2.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>sigma_cr = tegangan kritis Euler (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bila sigma_cr > Sy, rumus Euler TIDAK valid dan wajib beralih ke Johnson.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja E=200 GPa: L/r=150 -> 87,7 MPa; L/r=40 -> 1234 MPa (tidak valid!). Latihan: L/r=180? (kunci: 60,9 MPa).</p>
+<h4>Batas Cakupan</h4><p>Batas atas elastis Euler diambil di sigma_cr <= Sy/2.</p>
+<h4>Keterkaitan</h4><p>Landasan Bab 5 dan 6.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (4-43).</p>
+</details>
+<details><summary><h3>C. Lima Asumsi Ideal di Balik Rumus Euler</h3></summary>
+<p><strong>Catatan:</strong> Syarat ketat akurasi rumus Euler.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengapa kolom nyata selalu gagal di bawah prediksi ideal.</p>
+<h4>Poin bahasan</h4><ul><li>Lurus sempurna.</li><li>Beban konsentris e=0.</li><li>Homogen elastis linear tanpa tegangan sisa.</li><li>Sendi bebas gesekan.</li><li>Tanpa tekuk lokal dinding tipis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kolom ideal Euler vs kolom nyata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan faktor keamanan besar (Bab 16) atau Johnson/Secant.</p>
+<h4>Contoh &amp; latihan</h4><p>Tegangan sisa canai panas memicu luluh awal pada ~0,5–0,7*Sy. Latihan: dua asumsi Euler yang paling sering dilanggar di bengkel? (kunci: kelurusan sempurna dan beban tepat konsentris).</p>
+<h4>Batas Cakupan</h4><p>Imperfeksi diulas di Bab 9 dan 18.</p>
+<h4>Keterkaitan</h4><p>Kewaspadaan sebelum memakai Euler mentah.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); Beer et al. (2020).</p>
+</details>
+<details><summary><h3>D. Pengaruh Modulus Elastisitas E vs Kekuatan Luluh Sy pada Kolom Panjang</h3></summary>
+<p><strong>Catatan:</strong> Mengapa naik grade baja tidak menaikkan P_cr kolom panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari pemborosan biaya material.</p>
+<h4>Poin bahasan</h4><ul><li>P_cr Euler tidak memuat Sy.</li><li>Semua baja memiliki E ~ 200–210 GPa.</li><li>Solusi: perbesar I atau perkecil KL.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Indeks material tekuk panjang: E^(1/2) / rho.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek rezim KL/r sebelum mengganti mutu baja.</p>
+<h4>Contoh &amp; latihan</h4><p>A36 vs AISI 4340 pada KL/r=160 memiliki kapasitas Euler sama! Latihan: dua modifikasi geometri ampuh menaikkan P_cr? (kunci: perbesar I atau perkecil KL).</p>
+<h4>Batas Cakupan</h4><p>Pada kolom pendek/menengah, Sy tetap menentukan.</p>
+<h4>Keterkaitan</h4><p>Membedakan kekuatan vs stabilitas.</p>
+<p><strong>Sumber:</strong> Ashby (2017); Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>E. Arah Tekuk Kritis pada Penampang Asimetris</h3></summary>
+<p><strong>Catatan:</strong> Penampang persegi menekuk terhadap sumbu terkecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan bidang tekuk dari I_x dan I_y.</p>
+<h4>Poin bahasan</h4><ul><li>I_min -> r_min -> KL/r terbesar.</li><li>Kecuali sumbu lemah ditahan lateral.</li><li>Pipa bulat memiliki I_x = I_y.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>I_min = min(I_x, I_y).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan (K_x*L_x)/r_x vs (K_y*L_y)/r_y; ambil yang terbesar.</p>
+<h4>Contoh &amp; latihan</h4><p>Persegi 5x30 mm menekuk di arah tebal 5 mm dengan beban 36x lebih kecil. Latihan: rasio P_cr kedua sumbu persegi 20x60 mm? (kunci: 9x).</p>
+<h4>Batas Cakupan</h4><p>Kanal/siku memiliki sumbu utama miring.</p>
+<h4>Keterkaitan</h4><p>Diperdalam di Bab 10.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 3: Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas; Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas; Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas; Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil panjang Efektif menurut Kondisi Ujung Jepit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk panjang Efektif menurut Kondisi Ujung Jepit</li>
-    <li>Pokok sendi pada subbab ini</li>
-    <li>Pokok dan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: toleransi selisih persen, pembanding dua kriteria, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (panjang Efektif menurut Kondisi Ujung Jepit; sendi; dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas diambil kasus yang memuat panjang Efektif menurut Kondisi Ujung Jepit, lalu panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data panjang Efektif menurut Kondisi Ujung Jepit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Ke depan, hasilnya diteruskan ke "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara panjang Efektif menurut Kondisi Ujung Jepit dan sendi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang Efektif menurut Kondisi Ujung Jepit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk panjang Efektif menurut Kondisi Ujung Jepit</li>
-    <li>Pokok sendi pada subbab ini</li>
-    <li>Pokok dan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: baris tabel bergeser, daftar periksa satu halaman, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — panjang Efektif menurut Kondisi Ujung Jepit; sendi; dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas diambil kasus yang memuat panjang Efektif menurut Kondisi Ujung Jepit, lalu panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data panjang Efektif menurut Kondisi Ujung Jepit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara panjang Efektif menurut Kondisi Ujung Jepit dan sendi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang Efektif menurut Kondisi Ujung Jepit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk panjang Efektif menurut Kondisi Ujung Jepit</li>
-    <li>Pokok sendi pada subbab ini</li>
-    <li>Pokok dan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: kemudahan pasang dan ganti, angka terpilih untuk gambar kerja, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — panjang Efektif menurut Kondisi Ujung Jepit; sendi; dan Bebas: Keputusan Desain Akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas yang memuat panjang Efektif menurut Kondisi Ujung Jepit: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang Efektif menurut Kondisi Ujung Jepit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang Efektif menurut Kondisi Ujung Jepit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk panjang Efektif menurut Kondisi Ujung Jepit</li>
-    <li>Pokok sendi pada subbab ini</li>
-    <li>Pokok dan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), putaran poros (rpm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — panjang Efektif menurut Kondisi Ujung Jepit; sendi; dan Bebas: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus panjang Efektif menurut Kondisi Ujung Jepit dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data panjang Efektif menurut Kondisi Ujung Jepit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Pada akhir subbab, pembaca sanggup membedakan panjang Efektif menurut Kondisi Ujung Jepit dari sendi dan memilih pendekatan yang tepat untuk masing-masing di dalam panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk panjang Efektif menurut Kondisi Ujung Jepit</li>
-    <li>Pokok sendi pada subbab ini</li>
-    <li>Pokok dan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: distribusi beban tidak merata, asumsi beban statis ekivalen, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — panjang Efektif menurut Kondisi Ujung Jepit; sendi; dan Bebas: Persamaan Kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus panjang Efektif menurut Kondisi Ujung Jepit dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data panjang Efektif menurut Kondisi Ujung Jepit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Pada akhir subbab, pembaca sanggup membedakan panjang Efektif menurut Kondisi Ujung Jepit dari sendi dan memilih pendekatan yang tepat untuk masing-masing di dalam panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk panjang Efektif menurut Kondisi Ujung Jepit</li>
-    <li>Pokok sendi pada subbab ini</li>
-    <li>Pokok dan Bebas pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — panjang Efektif menurut Kondisi Ujung Jepit; sendi; dan Bebas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas yang memuat panjang Efektif menurut Kondisi Ujung Jepit: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang Efektif menurut Kondisi Ujung Jepit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas untuk dipakai pada bab berikutnya, "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 3: Panjang Efektif menurut Kondisi Ujung Jepit, Sendi, dan Bebas</h2></summary>
+<p><strong>Catatan:</strong> Faktor panjang efektif K mengonversi kondisi tumpuan apa pun menjadi kolom sendi-sendi ekivalen L_e = K*L.</p>
+<details><summary><h3>A. Empat Kondisi Ujung Klasik Euler dan Faktor K Teoretis</h3></summary>
+<p><strong>Catatan:</strong> Jarak antar-titik belok untuk 4 tumpuan ideal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih K teoretis vs nilai desain AISC.</p>
+<h4>Poin bahasan</h4><ul><li>Sendi-sendi: K_teor=1,0 (desain 1,0).</li><li>Jepit-jepit: K_teor=0,5 (desain 0,65).</li><li>Jepit-sendi: K_teor=0,7 (desain 0,80).</li><li>Jepit-bebas: K_teor=2,0 (desain 2,10).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_e = K * L (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>P_cr = pi^2*E*I / (K*L)^2.</p>
+<h4>Contoh &amp; latihan</h4><p>Jepit-jepit ideal menaikkan P_cr 4x (K desain 0,65 menaikkan 2,37x). Latihan: berapa kali lipat P_cr turun bila sendi dilepas bebas? (kunci: turun 4x).</p>
+<h4>Batas Cakupan</h4><p>Nilai desain selalu lebih konservatif dari teoretis.</p>
+<h4>Keterkaitan</h4><p>Mencegah kesalahan Bab 12.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 4-2; AISC 360-22, Table C-A-7.1.</p>
+</details>
+<details><summary><h3>B. Konsep Fisik Faktor C (End-Condition Constant = 1/K^2)</h3></summary>
+<p><strong>Catatan:</strong> Notasi alternatif Shigley P_cr = C*pi^2*E*I / L^2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Konversi lancar antara K dan C.</p>
+<h4>Poin bahasan</h4><ul><li>C = 1 / K^2.</li><li>Sendi-sendi: C=1; jepit-bebas: C=0,25.</li><li>Jepit-jepit/jepit-sendi: Shigley memakai C=1,2 konservatif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>C = konstanta ujung (Shigley Table 4-2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan memakai K dan C bersamaan dalam satu rumus!</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk K=2,0, C=0,25. Latihan: C teoretis untuk jepit-sendi K=0,699? (kunci: 2,047).</p>
+<h4>Batas Cakupan</h4><p>Periksa edisi buku yang dirujuk.</p>
+<h4>Keterkaitan</h4><p>Mencegah salah konversi lintas buku.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
+</details>
+<details><summary><h3>C. Mengapa K Desain Selalu Lebih Besar dari K Teoretis</h3></summary>
+<p><strong>Catatan:</strong> Kelenturan fondasi dan baut melemahkan jepit nyata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih K rekomendasi AISC.</p>
+<h4>Poin bahasan</h4><ul><li>Fondasi tak kaku tak hingga.</li><li>Sedikit rotasi menaikkan K dari 0,5 ke 0,65.</li><li>Sway frame dapat mencapai K > 2,0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>K_desain >= K_teoritis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan K_desain AISC kecuali kekakuan sambungan dihitung eksplisit.</p>
+<h4>Contoh &amp; latihan</h4><p>Memakai K=0,50 alih-alih 0,65 memberi kapasitas 69% terlalu optimistis. Latihan: rasio P_cr untuk K=0,80 vs K=0,70? (kunci: 0,766).</p>
+<h4>Batas Cakupan</h4><p>Portal bertingkat rujuk nomogram AISC.</p>
+<h4>Keterkaitan</h4><p>Diperdalam Bab 19.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 7.</p>
+</details>
+<details><summary><h3>D. Menghindari Salah Identifikasi Tumpuan pada Dua Sumbu Berbeda</h3></summary>
+<p><strong>Catatan:</strong> Kolom terjepit di sumbu X namun bersendi di sumbu Y.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung KL/r terpisah untuk XY dan XZ.</p>
+<h4>Poin bahasan</h4><ul><li>Sambungan pelat ganda kaku satu arah saja.</li><li>K dievaluasi per bidang.</li><li>Ambil KL/r terbesar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_ex = K_x*L_x; L_ey = K_y*L_y.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kedua nilai KL/r lalu pilih terbesar.</p>
+<h4>Contoh &amp; latihan</h4><p>Connecting rod bebas berputar di bidang pin (K=1,0) dan tertahan kaku di bidang samping (K~0,65). Latihan: cara menentukan arah tekuk kritis link mesin? (kunci: bandingkan kedua KL/r).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada seluruh batang mesin dan rangka.</p>
+<h4>Keterkaitan</h4><p>Langsung diterapkan di Bab 8 dan 14.</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 4.</p>
+</details>
+<details><summary><h3>E. Visualisasi Titik Belok (Inflection Point) sebagai Cek Cepat K</h3></summary>
+<p><strong>Catatan:</strong> Sketsa kurva tekuk untuk menaksir K secara visual.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengecek kewajaran K dari jarak nol momen.</p>
+<h4>Poin bahasan</h4><ul><li>Sendi-sendi: jarak L -> K=1.</li><li>Jepit-jepit: titik belok di L/4 & 3L/4 -> K=0,5.</li><li>Jepit-bebas: cermin gelombang 2L -> K=2.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_e = jarak antar-titik belok berurutan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sketsa bentuk melengkung sesuai syarat tumpuan.</p>
+<h4>Contoh &amp; latihan</h4><p>Tiang kantilever tak punya titik belok di dalam tinggi L karena kelengkungan berlanjut ke bayangan cermin. Latihan: nilai K jepit-sendi? (kunci: ~0,70).</p>
+<h4>Batas Cakupan</h4><p>Alat cek intuisi visual.</p>
+<h4>Keterkaitan</h4><p>Memperkuat Bab 12.</p>
+<p><strong>Sumber:</strong> Gere & Goodno (2018), Sec. 11.4.</p>
+</details>
+<details><summary><h3>F. Tabel Ringkas Perbandingan K Teoretis, K Desain, dan C Shigley</h3></summary>
+<p><strong>Catatan:</strong> Menyatukan seluruh konstanta ujung batang tekan agar tidak tertukar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi cepat nilai K AISC/Hibbeler ke C Shigley.</p>
+<h4>Poin bahasan</h4><ul><li>Sendi-sendi: K_teor=1,0 | K_des=1,0 | C_Shigley=1,0.</li><li>Jepit-jepit: K_teor=0,5 | K_des=0,65 | C_Shigley=1,2.</li><li>Jepit-sendi: K_teor=0,7 | K_des=0,80 | C_Shigley=1,2.</li><li>Jepit-bebas: K_teor=2,0 | K_des=2,10 | C_Shigley=0,25.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>C = 1 / K^2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satu konvensi secara konsisten dalam satu proyek.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada jepit-sendi K_des=0,80, C ekuivalen = 1,56 (> 1,2 konservatif Shigley). Latihan: C ekuivalen untuk K_des=2,10? (kunci: 0,227).</p>
+<h4>Batas Cakupan</h4><p>Verifikasi edisi standar yang diacu.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 3 menuju kelangsingan Bab 4.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 4-2; AISC 360-22.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 4: Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui rasio Kelangsingan dan Batas Keberlakuan Rumus Euler; Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler; Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler; Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rasio Kelangsingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: sudut tekan (derajat), kekasaran permukaan Ra (µm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — rasio Kelangsingan; batas Keberlakuan Rumus Euler: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rasio Kelangsingan dan Batas Keberlakuan Rumus Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rasio Kelangsingan dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rasio Kelangsingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Ke depan, hasilnya diteruskan ke "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rasio Kelangsingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, beban kerja terukur, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (rasio Kelangsingan; batas Keberlakuan Rumus Euler: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rasio Kelangsingan dan Batas Keberlakuan Rumus Euler diambil kasus yang memuat rasio Kelangsingan, lalu rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rasio Kelangsingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rasio Kelangsingan dan Batas Keberlakuan Rumus Euler hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara rasio Kelangsingan dan batas Keberlakuan Rumus Euler: Persamaan Kerja, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rasio Kelangsingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (rasio Kelangsingan; batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rasio Kelangsingan dan Batas Keberlakuan Rumus Euler yang memuat rasio Kelangsingan: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rasio Kelangsingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rasio Kelangsingan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: satuan kepala kolom, pembulatan ke arah aman, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — rasio Kelangsingan; batas Keberlakuan Rumus Euler: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rasio Kelangsingan dan Batas Keberlakuan Rumus Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rasio Kelangsingan dan Batas Keberlakuan Rumus Euler yang memuat rasio Kelangsingan: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rasio Kelangsingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rasio Kelangsingan dan Batas Keberlakuan Rumus Euler hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Pada akhir subbab, pembaca sanggup membedakan rasio Kelangsingan dari batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam rasio Kelangsingan dan Batas Keberlakuan Rumus Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: pencatatan angka penentu, pencatatan angka penentu, syarat diterima atau ditolak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — rasio Kelangsingan; batas Keberlakuan Rumus Euler: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rasio Kelangsingan dan Batas Keberlakuan Rumus Euler diambil kasus yang memuat rasio Kelangsingan, lalu rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rasio Kelangsingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara rasio Kelangsingan dan batas Keberlakuan Rumus Euler: Kriteria Batas Aman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rasio Kelangsingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: pitting atau skor, panas berlebih, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — rasio Kelangsingan; batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rasio Kelangsingan dan Batas Keberlakuan Rumus Euler yang memuat rasio Kelangsingan: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rasio Kelangsingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rasio Kelangsingan dan Batas Keberlakuan Rumus Euler hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian rasio Kelangsingan dan Batas Keberlakuan Rumus Euler. Pada akhir subbab, pembaca sanggup membedakan rasio Kelangsingan dari batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam rasio Kelangsingan dan Batas Keberlakuan Rumus Euler.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk rasio Kelangsingan</li>
-    <li>Pokok batas Keberlakuan Rumus Euler pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: perkakas pemasangan, alasan kandidat gugur, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — rasio Kelangsingan; batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rasio Kelangsingan dan Batas Keberlakuan Rumus Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang rasio Kelangsingan dan Batas Keberlakuan Rumus Euler yang memuat rasio Kelangsingan: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rasio Kelangsingan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini rasio Kelangsingan dan Batas Keberlakuan Rumus Euler hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rasio Kelangsingan dan Batas Keberlakuan Rumus Euler untuk dipakai pada bab berikutnya, "Kolom Menengah dan Rumus Parabola Johnson". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rasio Kelangsingan dan Batas Keberlakuan Rumus Euler: Pemilihan Komponen dari Katalog Pabrikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 4: Rasio Kelangsingan dan Batas Keberlakuan Rumus Euler</h2></summary>
+<p><strong>Catatan:</strong> Bilangan tak berdimensi KL/r dan batas peralihan dari tekuk elastis ke inelastis.</p>
+<details><summary><h3>A. Definisi Rasio Kelangsingan lambda = K*L / r</h3></summary>
+<p><strong>Catatan:</strong> Menggabungkan L_e dan efisiensi bentuk ke satu bilangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung lambda dalam satuan konsisten.</p>
+<h4>Poin bahasan</h4><ul><li>lambda = KL / sqrt(I_min/A).</li><li>Tak berdimensi.</li><li>Nilai besar (> 120 baja) menandakan kolom langsing.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>lambda = KL/r.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bulat pejal: r = d/4; persegi: r = h_min/sqrt(12).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros d=40 mm (r=10), L=1200, K=1 -> lambda=120. Pipa D=50, d=30 mm (r=14,58 mm) -> lambda=82,3. Latihan: r bulat d=60 mm? (kunci: 15,0 mm).</p>
+<h4>Batas Cakupan</h4><p>Batas praktis AISC batang tekan lambda <= 200.</p>
+<h4>Keterkaitan</h4><p>Sumbu horizontal kurva Bab 5–6.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3; AISC 360-22, Sec. E2.</p>
+</details>
+<details><summary><h3>B. Penentuan Rasio Kelangsingan Kritis (L/r)_1 Batas Euler-Johnson</h3></summary>
+<p><strong>Catatan:</strong> Titik singgung parabola Johnson dan hiperbola Euler di Sy/2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung ambang transisi sembarang material.</p>
+<h4>Poin bahasan</h4><ul><li>Titik batas: sigma_cr = Sy/2.</li><li>(KL/r)_1 = sqrt(2*pi^2*E / Sy).</li><li>KL/r >= batas -> Euler; < batas -> Johnson.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>(KL/r)_1 = rasio kelangsingan transisi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung (KL/r)_1 sekali di awal untuk material kolom.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=350, E=200 GPa -> 106,2. Alu 6061-T6 (276, 69 GPa) -> 70,2. Latihan: baja Sy=500 MPa? (kunci: 88,9).</p>
+<h4>Batas Cakupan</h4><p>AISC memakai ambang 4,71*sqrt(E/Sy).</p>
+<h4>Keterkaitan</h4><p>Kunci latihan Bab 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (4-45).</p>
+</details>
+<details><summary><h3>C. Mengapa Rumus Euler Tidak Boleh Dipakai di Bawah (KL/r)_1</h3></summary>
+<p><strong>Catatan:</strong> Lonjakan tak masuk akal sigma_cr saat KL/r kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendeteksi over-prediction kolom pendek/menengah.</p>
+<h4>Poin bahasan</h4><ul><li>Pada KL/r=40, Euler memberi 1234 MPa pada baja Sy=250 MPa!</li><li>Melanggar batas proporsional.</li><li>Ukuran kolom terlalu kurus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Galat prediksi Euler saat KL/r < (KL/r)_1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu cek sigma_cr Euler terhadap Sy/2 dan Sy.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika laporan memberi sigma_cr = 600 MPa pada A36 (Sy=250 MPa), jelas salah rezim. Latihan: batas atas sigma_cr Euler menurut Johnson? (kunci: 0,5*Sy).</p>
+<h4>Batas Cakupan</h4><p>Khusus material elastis-plastis.</p>
+<h4>Keterkaitan</h4><p>Mengarahkan ke Johnson Bab 5.</p>
+<p><strong>Sumber:</strong> Beer et al. (2020), Sec. 10.2.</p>
+</details>
+<details><summary><h3>D. Batas Kelangsingan Praktis Industri (KL/r &lt;= 200)</h3></summary>
+<p><strong>Catatan:</strong> Aturan mencegah batang terlalu mudah bengkok saat diangkat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa kelayakan fisik batang tekan panjang.</p>
+<h4>Poin bahasan</h4><ul><li>AISC: batang tekan utama KL/r <= 200.</li><li>KL/r > 200 rawan bengkok saat transportasi.</li><li>Pertimbangan getaran alami.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas atas praktis lambda <= 200.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perbesar penampang atau pasang pengaku tengah bila KL/r > 200.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa d=20 mm sepanjang 2 m (KL/r ~ 318) dilarang sebagai tiang utama walau beban ringan. Latihan: status KL/r=220 terhadap AISC? (kunci: melebihi batas 200).</p>
+<h4>Batas Cakupan</h4><p>Batang tarik lebih longgar (<= 300).</p>
+<h4>Keterkaitan</h4><p>Terkait Bab 24.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. E2.</p>
+</details>
+<details><summary><h3>E. Membandingkan Kurva Transisi Baja Lunak vs Baja Paduan Tinggi</h3></summary>
+<p><strong>Catatan:</strong> Kenaikan Sy mempersempit zona Euler ke kiri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Di mana baja kuat benar-benar menguntungkan.</p>
+<h4>Poin bahasan</h4><ul><li>Makin tinggi Sy, makin kecil (KL/r)_1.</li><li>Baja kuat unggul di kolom pendek/menengah.</li><li>Di atas KL/r=130 semua baja berimpit di Euler.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pergeseran (KL/r)_1 ~ 1/sqrt(Sy).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kurva kedua material pada KL/r aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Di KL/r=70, Sy=500 unggul jauh atas Sy=250; di KL/r=160 keduanya identik (~77 MPa). Latihan: titik temu Sy=250 dan 500 di kurva Euler? (kunci: mulai KL/r >= 125,7).</p>
+<h4>Batas Cakupan</h4><p>Asumsi E ~ 200 GPa konstan.</p>
+<h4>Keterkaitan</h4><p>Memperjelas Bab 7.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Fig. 4-25.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 5: Kolom Menengah dan Rumus Parabola Johnson</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kolom Menengah dan Rumus Parabola Johnson; Kolom Menengah dan Rumus Parabola Johnson; Kolom Menengah dan Rumus Parabola Johnson; Kolom Menengah dan Rumus Parabola Johnson. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kolom Menengah dan Rumus Parabola Johnson. Pada akhir subbab, pembaca sanggup membedakan kolom Menengah dari rumus Parabola Johnson: Pembacaan Tabel dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom Menengah dan Rumus Parabola Johnson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kolom Menengah</li>
-    <li>Pokok rumus Parabola Johnson pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: nomor tabel dan edisi standar, kolom putaran atau ukuran, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — kolom Menengah; rumus Parabola Johnson: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kolom Menengah dan Rumus Parabola Johnson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Menengah dan Rumus Parabola Johnson diambil kasus yang memuat kolom Menengah, lalu kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Menengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Menengah dan Rumus Parabola Johnson hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kolom Menengah dan Rumus Parabola Johnson. Ke depan, hasilnya diteruskan ke "Kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Menengah dan Rumus Parabola Johnson dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara kolom Menengah dan rumus Parabola Johnson: Pembacaan Tabel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kolom Menengah dan Rumus Parabola Johnson. Pada akhir subbab, pembaca sanggup membedakan kolom Menengah dari rumus Parabola Johnson: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom Menengah dan Rumus Parabola Johnson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kolom Menengah</li>
-    <li>Pokok rumus Parabola Johnson pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan akibat gagal, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (kolom Menengah; rumus Parabola Johnson: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kolom Menengah dan Rumus Parabola Johnson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kolom Menengah dan Rumus Parabola Johnson yang memuat kolom Menengah: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom Menengah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kolom Menengah dan Rumus Parabola Johnson. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Menengah dan Rumus Parabola Johnson: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kolom Menengah dan Rumus Parabola Johnson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom Menengah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kolom Menengah</li>
-    <li>Pokok rumus Parabola Johnson pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, pola kegagalan tipikal, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (kolom Menengah; rumus Parabola Johnson: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kolom Menengah dan Rumus Parabola Johnson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Menengah dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Menengah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kolom Menengah dan Rumus Parabola Johnson. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Menengah dan Rumus Parabola Johnson: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kolom Menengah dan Rumus Parabola Johnson. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem von Mises 15 persen lebih akurat pada geser murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kolom Menengah dan Rumus Parabola Johnson. Pada akhir subbab, pembaca sanggup membedakan kolom Menengah dari rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom Menengah dan Rumus Parabola Johnson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kolom Menengah</li>
-    <li>Pokok rumus Parabola Johnson pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: perkakas pemasangan, kapasitas beban dinamis, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (kolom Menengah; rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kolom Menengah dan Rumus Parabola Johnson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Menengah dan Rumus Parabola Johnson diambil kasus yang memuat kolom Menengah, lalu kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Menengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kolom Menengah dan Rumus Parabola Johnson. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Menengah dan Rumus Parabola Johnson: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Menengah dan Rumus Parabola Johnson dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara kolom Menengah dan rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kolom Menengah dan Rumus Parabola Johnson. Pada akhir subbab, pembaca sanggup membedakan kolom Menengah dari rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom Menengah dan Rumus Parabola Johnson.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kolom Menengah</li>
-    <li>Pokok rumus Parabola Johnson pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, catatan pada lembar hitung, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (kolom Menengah; rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kolom Menengah dan Rumus Parabola Johnson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Menengah dan Rumus Parabola Johnson diambil kasus yang memuat kolom Menengah, lalu kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Menengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kolom Menengah dan Rumus Parabola Johnson. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Menengah dan Rumus Parabola Johnson: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kolom Menengah dan Rumus Parabola Johnson untuk dipakai pada bab berikutnya, "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Menengah dan Rumus Parabola Johnson dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom Menengah dan Rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kolom Menengah dan rumus Parabola Johnson: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 5: Kolom Menengah dan Rumus Parabola Johnson</h2></summary>
+<p><strong>Catatan:</strong> Rumus desain mesin populer menjembatani batas luluh (pendek) dan Euler (panjang).</p>
+<details><summary><h3>A. Persamaan Parabola Johnson (sigma_cr = Sy - (Sy/(2*pi))^2 * (KL/r)^2 / E)</h3></summary>
+<p><strong>Catatan:</strong> Parabola mulus dari Sy di KL/r=0 hingga bersinggungan dengan Euler di Sy/2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung beban kritis kolom menengah.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_cr = Sy - (1/E)*(Sy/(2*pi))^2 * (KL/r)^2.</li><li>P_cr = A * sigma_cr.</li><li>Transisi mulus di (KL/r)_1.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sy = luluh tekan (MPa); E = modulus elastisitas (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai Johnson saat 0 < KL/r < (KL/r)_1.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=250, E=200 GPa, KL/r=80: sigma_cr = 199,3 MPa (Euler keliru 308,4 MPa). Latihan: KL/r=100? (kunci: 170,8 MPa).</p>
+<h4>Batas Cakupan</h4><p>Dipakai luas pada elemen mesin.</p>
+<h4>Keterkaitan</h4><p>Langsung dipakai latihan Bab 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (4-46).</p>
+</details>
+<details><summary><h3>B. Verifikasi Kontinuitas di Titik Singgung (KL/r)_1</h3></summary>
+<p><strong>Catatan:</strong> Bukti aljabar Johnson dan Euler bernilai sama di titik batas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan kurva kontinu tanpa lompatan.</p>
+<h4>Poin bahasan</h4><ul><li>Substitusi (KL/r)^2 = 2*pi^2*E/Sy ke keduanya menghasilkan Sy/2.</li><li>Kemiringan keduanya juga sama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Titik tangen kontinu (Sy/2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan uji titik singgung memvalidasi spreadsheet.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=250, E=200 GPa, KL/r=125,66: keduanya tepat memberi 125,0 MPa. Latihan: alu 6061-T6 (276, 69 GPa, KL/r=70,2)? (kunci: 138,0 MPa).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada kurva Johnson-Euler klasik.</p>
+<h4>Keterkaitan</h4><p>Validasi lembar kerja desain.</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 4.</p>
+</details>
+<details><summary><h3>C. Desain Penampang Kolom Menengah (Iterasi Diameter/Profil)</h3></summary>
+<p><strong>Catatan:</strong> Menentukan ukuran minimum bila P dan L diketahui.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari jebakan salah tebak rezim awal.</p>
+<h4>Poin bahasan</h4><ul><li>Tebak awal memakai Euler untuk d_0.</li><li>Hitung KL/r dari d_0.</li><li>Jika masuk Johnson, hitung ulang hingga konvergen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Iterasi 2 langkah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan kunci ukuran sebelum cek kecocokan rezim akhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika d_0 memberi KL/r=85 (< 125,7), wajib hitung ulang memakai Johnson. Latihan: apakah perubahan d selalu mengubah KL/r? (kunci: ya, karena r berubah).</p>
+<h4>Batas Cakupan</h4><p>Pendekatan analitik cepat.</p>
+<h4>Keterkaitan</h4><p>Dipraktikkan di Bab 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
+</details>
+<details><summary><h3>D. Keunggulan Kolom Berlubang/Pipa pada Rezim Menengah</h3></summary>
+<p><strong>Catatan:</strong> Menyebar luas ke luar menaikkan r drastis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengurangi berat tanpa mengorbankan kapasitas.</p>
+<h4>Poin bahasan</h4><ul><li>Pipa tipis memangkas KL/r.</li><li>Menggeser desain naik ke kurva Johnson.</li><li>Waspadai tekuk lokal (Bab 17).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>r_pipa = sqrt(D^2 + d^2)/4.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan P_cr pipa vs pejal pada luas A sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pejal d=40 (r=10) vs pipa D=60, d=44,7 mm (A sama, r=18,7 mm): r naik 1,87x! Latihan: rasio r_pipa/r_pejal? (kunci: 1,87x).</p>
+<h4>Batas Cakupan</h4><p>Rasio D/t dinding tipis wajib dicek tekuk lokal.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 10.</p>
+<p><strong>Sumber:</strong> Mott et al. (2018); Ashby (2017).</p>
+</details>
+<details><summary><h3>E. Kaitan Rumus Johnson dengan Standar Baja Struktural AISC</h3></summary>
+<p><strong>Catatan:</strong> Kurva eksponensial AISC (0,658^(Fy/Fe))*Fy sejiwa dengan Johnson.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kesamaan filosofi kode mesin dan bangunan.</p>
+<h4>Poin bahasan</h4><ul><li>Menangani zona inelastis tegangan sisa.</li><li>Ambang AISC: 4,71*sqrt(E/Fy).</li><li>Johnson ringkas untuk komponen mesin.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>F_cr AISC.</p>
+<h4>Rumus &amp; prosedur</h4><p>Johnson untuk link/piston mesin; AISC 360 untuk kolom gedung.</p>
+<h4>Contoh &amp; latihan</h4><p>Di KL/r=80 keduanya sejalan untuk baja struktural. Latihan: kode utama kolom gudang baja? (kunci: AISC 360).</p>
+<h4>Batas Cakupan</h4><p>LRFD/ASD penuh di Teknik Sipil.</p>
+<h4>Keterkaitan</h4><p>Menuju Rankine-Gordon Bab 6.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Chapter E.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 6: Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas; Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas; Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas; Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Garis Euler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk perbandingan Garis Euler</li>
-    <li>Pokok johnson pada subbab ini</li>
-    <li>Pokok dan Rankine-Gordon Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, ukuran pasang dan suaian, ukuran pasang dan suaian</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (perbandingan Garis Euler; johnson; dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas diambil kasus yang memuat perbandingan Garis Euler, lalu perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Garis Euler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Ke depan, hasilnya diteruskan ke "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Garis Euler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk perbandingan Garis Euler</li>
-    <li>Pokok johnson pada subbab ini</li>
-    <li>Pokok dan Rankine-Gordon Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: kondisi batas idealisasi, rumus perkiraan kasar, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — perbandingan Garis Euler; johnson; dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan Garis Euler dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan Garis Euler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan Garis Euler dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk perbandingan Garis Euler</li>
-    <li>Pokok johnson pada subbab ini</li>
-    <li>Pokok dan Rankine-Gordon Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: tanda tegangan terbalik, koreksi setempat yang sah, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (perbandingan Garis Euler; johnson; dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas diambil kasus yang memuat perbandingan Garis Euler, lalu perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan Garis Euler dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara perbandingan Garis Euler dan johnson, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan Garis Euler tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk perbandingan Garis Euler</li>
-    <li>Pokok johnson pada subbab ini</li>
-    <li>Pokok dan Rankine-Gordon Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: alasan kandidat gugur, tanggal serta pemberi persetujuan, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — perbandingan Garis Euler; johnson; dan Rankine-Gordon Sekilas: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan Garis Euler dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan Garis Euler yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan Garis Euler — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk perbandingan Garis Euler</li>
-    <li>Pokok johnson pada subbab ini</li>
-    <li>Pokok dan Rankine-Gordon Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: torsi terpasang (N·m), torsi terpasang (N·m), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Garis Euler; johnson; dan Rankine-Gordon Sekilas: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas yang memuat perbandingan Garis Euler: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Garis Euler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Pada akhir subbab, pembaca sanggup membedakan perbandingan Garis Euler dari johnson dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk perbandingan Garis Euler</li>
-    <li>Pokok johnson pada subbab ini</li>
-    <li>Pokok dan Rankine-Gordon Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: pengaruh beban kejut, batas tegangan izin, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — perbandingan Garis Euler; johnson; dan Rankine-Gordon Sekilas: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas yang memuat perbandingan Garis Euler: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan Garis Euler diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas untuk dipakai pada bab berikutnya, "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 6: Perbandingan Garis Euler, Johnson, dan Rankine-Gordon Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Membandingkan tiga model kurva kolom utama untuk memahami konservatisme masing-masing.</p>
+<details><summary><h3>A. Rumus Empiris Rankine-Gordon (1/P_R = 1/P_c + 1/P_e)</h3></summary>
+<p><strong>Catatan:</strong> Formula harmonik tunggal dari KL/r=0 hingga tak hingga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung beban kritis Rankine-Gordon.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_R = sigma_c / (1 + alpha*(KL/r)^2).</li><li>Di 0 mendekati sigma_c.</li><li>Di KL/r besar mendekati Euler.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>alpha ~ 1/7500 untuk baja lunak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Satu persamaan tanpa percabangan rezim.</p>
+<h4>Contoh &amp; latihan</h4><p>W250x89 (A=11400, r=65,3 mm, L=10 m), sigma_c=320 MPa: P_R = 884,0 kN. Latihan: bila alpha=0? (kunci: sigma_c*A).</p>
+<h4>Batas Cakupan</h4><p>alpha bergantung material.</p>
+<h4>Keterkaitan</h4><p>Pembanding historis Johnson-Euler.</p>
+<p><strong>Sumber:</strong> Baldogan Sac Metal (2026); Timoshenko & Gere (1961).</p>
+</details>
+<details><summary><h3>B. Perbandingan Numerik Tiga Kurva pada Rentang KL/r 0–200</h3></summary>
+<p><strong>Catatan:</strong> Konservatisme Rankine-Gordon vs Johnson-Euler.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Di rentang mana Rankine berada di bawah Johnson/Euler.</p>
+<h4>Poin bahasan</h4><ul><li>Rankine paling konservatif di area transisi.</li><li>Johnson tertinggi di KL/r=40–110.</li><li>Ketiganya sepakat di KL/r ekstrem.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Selisih konservatisme antar-kurva.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan pada KL/r = 40, 80, 120, 160.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada KL/r=100, Rankine ~15–20% lebih rendah dari Johnson. Latihan: model utama buku elemen mesin modern? (kunci: Johnson-Euler).</p>
+<h4>Batas Cakupan</h4><p>Khusus kolom konsentris.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 15.</p>
+<p><strong>Sumber:</strong> Beer et al. (2020); Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>C. Pemakaian Praktis Rankine-Gordon pada Material Rapuh (Besi Cor)</h3></summary>
+<p><strong>Catatan:</strong> Besi cor lebih cocok memakai Rankine dengan alpha khusus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari pemakaian Sy tarik untuk kolom tekan.</p>
+<h4>Poin bahasan</h4><ul><li>Kuat tekan besi cor >> kuat tarik.</li><li>alpha besi cor ~ 1/1600.</li><li>Kurva halus tanpa titik patah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>sigma_c tekan besi cor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih alpha spesifik material dari buku pegangan.</p>
+<h4>Contoh &amp; latihan</h4><p>Lama dipakai pada rangka mesin perkakas berat besi cor. Latihan: alasan Johnson berbasis Sy kurang pas untuk besi cor? (kunci: sifat getas dan asimetri tekan-tarik).</p>
+<h4>Batas Cakupan</h4><p>Rujuk standar material untuk cor baru.</p>
+<h4>Keterkaitan</h4><p>Terkait Bab 7.</p>
+<p><strong>Sumber:</strong> Roark's Formulas, 9th ed.</p>
+</details>
+<details><summary><h3>D. Keunggulan Kurva Perry-Robertson sebagai Alternatif Eropa</h3></summary>
+<p><strong>Catatan:</strong> Pendekatan Eurocode 3 berbasis imperfeksi awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Keluarga kurva tekuk majemuk a, b, c, d.</p>
+<h4>Poin bahasan</h4><ul><li>Perry-Robertson memodelkan lengkungan awal.</li><li>Eurocode membagi profil berdasar proses produksi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Faktor imperfeksi alpha_EC3.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan Eurocode 3 bila proyek di yurisdiksi Eropa.</p>
+<h4>Contoh &amp; latihan</h4><p>Tabung bundar canai panas mendapat kurva tertinggi karena tegangan sisa rendah. Latihan: beda filosofi Johnson vs Perry-Robertson? (kunci: parabola empiris vs imperfeksi awal).</p>
+<h4>Batas Cakupan</h4><p>Pembanding internasional.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan Bab 9.</p>
+<p><strong>Sumber:</strong> EN 1993-1-1 (Eurocode 3).</p>
+</details>
+<details><summary><h3>E. Ringkasan Pemilihan Model Kolom</h3></summary>
+<p><strong>Catatan:</strong> Panduan satu baris pemilihan rumus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih rumus sesuai standar proyek.</p>
+<h4>Poin bahasan</h4><ul><li>Mesin KL/r >= batas: Euler.</li><li>Mesin KL/r < batas: Johnson.</li><li>Besi cor: Rankine-Gordon.</li><li>Gedung baja: AISC 360/Eurocode 3.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Peta pemilihan rumus tekuk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat nama model di baris pertama laporan.</p>
+<h4>Contoh &amp; latihan</h4><p>Batang piston memakai Johnson-Euler; kolom gudang memakai AISC 360. Latihan: model untuk baja KL/r=170? (kunci: Euler).</p>
+<h4>Batas Cakupan</h4><p>Wajib disertai faktor keamanan Bab 16.</p>
+<h4>Keterkaitan</h4><p>Menutup teori dasar kolom konsentris.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020); AISC 360-22.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 7: Tegangan Kritis terhadap Kekuatan Luluh Material Kolom</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui tegangan Kritis terhadap Kekuatan Luluh Material Kolom; Tegangan Kritis terhadap Kekuatan Luluh Material Kolom; Tegangan Kritis terhadap Kekuatan Luluh Material Kolom; Tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, syarat pembatal keputusan, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Kritis terhadap Kekuatan Luluh Material Kolom diambil kasus yang memuat tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir, lalu tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Ke depan, hasilnya diteruskan ke "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Kritis terhadap Kekuatan Luluh Material Kolom dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: jari-jari fillet (mm), jari-jari fillet (mm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: faktor beban aplikasi, sifat material pada suhu kerja, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tegangan Kritis terhadap Kekuatan Luluh Material Kolom, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Kritis terhadap Kekuatan Luluh Material Kolom diambil kasus yang memuat tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja, lalu tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Kritis terhadap Kekuatan Luluh Material Kolom dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, data beban dan putaran, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Kritis terhadap Kekuatan Luluh Material Kolom diambil kasus yang memuat tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah, lalu tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Kritis terhadap Kekuatan Luluh Material Kolom dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kolom putaran atau ukuran, nomor tabel dan edisi standar, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: pencatatan angka penentu, tegangan kerja terbesar, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tegangan Kritis terhadap Kekuatan Luluh Material Kolom, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk tegangan Kritis terhadap Kekuatan Luluh Material Kolom</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, umur pakai tersisa, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tegangan Kritis terhadap Kekuatan Luluh Material Kolom yang memuat tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada tegangan Kritis terhadap Kekuatan Luluh Material Kolom. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, tegangan Kritis terhadap Kekuatan Luluh Material Kolom: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tegangan Kritis terhadap Kekuatan Luluh Material Kolom untuk dipakai pada bab berikutnya, "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 7: Tegangan Kritis terhadap Kekuatan Luluh Material Kolom</h2></summary>
+<p><strong>Catatan:</strong> Kapasitas tekan berbagai material sepanjang rentang kelangsingan.</p>
+<details><summary><h3>A. Batas Atas Kapasitas Kolom: Kekuatan Luluh Tekan Sy,c</h3></summary>
+<p><strong>Catatan:</strong> sigma_cr tidak boleh melebihi kekuatan luluh tekan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Beda Sy tarik vs Sy tekan pada logam dan non-logam.</p>
+<h4>Poin bahasan</h4><ul><li>Baja karbon: Sy_c ~ Sy_t.</li><li>Besi cor/kayu/beton: tekan != tarik.</li><li>Kurva berakhir di Sy saat KL/r=0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sy,c = kekuatan luluh tekan (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai Sy,c katalog bila tersedia.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja A36 pada KL/r=15 menahan hingga ~250 MPa*A. Latihan: nilai Johnson pada KL/r=0? (kunci: tepat Sy).</p>
+<h4>Batas Cakupan</h4><p>Batas bawah sangat pendek di Bab 22.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 4 dan 5.</p>
+<p><strong>Sumber:</strong> Callister & Rethwisch (2020); Beer et al. (2020).</p>
+</details>
+<details><summary><h3>B. Perbandingan Baja vs Aluminium pada Kolom Pendek dan Panjang</h3></summary>
+<p><strong>Catatan:</strong> Rasio kapasitas-per-berat antara rezim pendek dan panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih material paling ringan sesuai KL/r.</p>
+<h4>Poin bahasan</h4><ul><li>E_alu ~ 1/3 E_baja; rho_alu ~ 1/3 rho_baja.</li><li>Dimensi sama: alu jauh lebih lemah di Euler.</li><li>Berat sama pipa besar: alu kompetitif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Indeks: E^(1/2)/rho (panjang) vs Sy/rho (pendek).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan pada berat sama, bukan dimensi luar sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Dimensi identik: baja menahan 2,9x beban Euler aluminium. Latihan: rasio E_baja/E_alu? (kunci: ~2,90).</p>
+<h4>Batas Cakupan</h4><p>Periksa korosi dan biaya las.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab 2D.</p>
+<p><strong>Sumber:</strong> Ashby (2017), 5th ed.</p>
+</details>
+<details><summary><h3>C. Pengaruh Suhu Operasi terhadap Modulus E dan Kekuatan Luluh Sy</h3></summary>
+<p><strong>Catatan:</strong> Penurunan kapasitas tekuk di ruang panas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memasukkan E(T) dan Sy(T) untuk kolom tungku/mesin panas.</p>
+<h4>Poin bahasan</h4><ul><li>Di 400–500 C, E dan Sy baja turun signifikan.</li><li>Kurva Euler dan Johnson sama-sama turun.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>E(T), Sy(T) pada suhu T.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil data dari ASME BPVC Section II Part D untuk T > 100 C.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila E turun 20%, P_cr Euler langsung turun 20%. Latihan: efek turunnya Sy terhadap (KL/r)_1? (kunci: batas transisi naik ke kanan).</p>
+<h4>Batas Cakupan</h4><p>Creep jangka panjang di Buku 45.</p>
+<h4>Keterkaitan</h4><p>Cegah salah pakai sifat suhu ruang.</p>
+<p><strong>Sumber:</strong> ASME BPVC Sec. II Part D.</p>
+</details>
+<details><summary><h3>D. Sensitivitas Kurva terhadap Perubahan Tegangan Sisa Manufaktur</h3></summary>
+<p><strong>Catatan:</strong> Las/canai dingin meninggalkan tegangan sisa tekan lokal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penurunan kapasitas kolom menengah akibat tegangan sisa.</p>
+<h4>Poin bahasan</h4><ul><li>Luluh dini menurunkan modulus tangen E_t.</li><li>Stress-relief memulihkan performa.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>E_t = tangent modulus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai faktor keamanan konservatif pada kolom las berat tanpa stress relief.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengelasan tak simetris membengkokkan batang sekaligus menyuntikkan tegangan sisa. Latihan: proses pemulihan tegangan sisa baja? (kunci: stress-relief annealing).</p>
+<h4>Batas Cakupan</h4><p>Teori Engesser penuh di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan Bab 9.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); AISC 360-22.</p>
+</details>
+<details><summary><h3>E. Ringkasan Pertimbangan Pemilihan Material Kolom</h3></summary>
+<p><strong>Catatan:</strong> Matriks bobot, E, Sy, dan biaya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Optimasi material yang masuk akal.</p>
+<h4>Poin bahasan</h4><ul><li>KL/r tinggi -> kejar E dan I.</li><li>KL/r rendah -> kejar Sy.</li><li>Korosif -> stainless/alu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Material vs rezim tekuk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi KL/r sebelum ganti grade.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja kuat mubazir di zona langsing. Latihan: apakah CFRP unggul untuk kolom sangat panjang? (kunci: ya, E^(1/2)/rho sangat tinggi).</p>
+<h4>Batas Cakupan</h4><p>Komposit butuh analisis laminat.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan ke Bab 8.</p>
+<p><strong>Sumber:</strong> Ashby (2017).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 8: Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga; Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga; Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga; Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Pada akhir subbab, pembaca sanggup membedakan aplikasi Tekuk pada Batang Penghubung dari tiang Dongkrak dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk aplikasi Tekuk pada Batang Penghubung</li>
-    <li>Pokok tiang Dongkrak pada subbab ini</li>
-    <li>Pokok dan Kaki Penyangga pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pembulatan ukuran ke standar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — aplikasi Tekuk pada Batang Penghubung; tiang Dongkrak; dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga diambil kasus yang memuat aplikasi Tekuk pada Batang Penghubung, lalu aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Tekuk pada Batang Penghubung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Ke depan, hasilnya diteruskan ke "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara aplikasi Tekuk pada Batang Penghubung dan tiang Dongkrak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi Tekuk pada Batang Penghubung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk aplikasi Tekuk pada Batang Penghubung</li>
-    <li>Pokok tiang Dongkrak pada subbab ini</li>
-    <li>Pokok dan Kaki Penyangga pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: baris beban terdekat, satuan kepala kolom, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — aplikasi Tekuk pada Batang Penghubung; tiang Dongkrak; dan Kaki Penyangga: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga yang memuat aplikasi Tekuk pada Batang Penghubung: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Tekuk pada Batang Penghubung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi Tekuk pada Batang Penghubung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk aplikasi Tekuk pada Batang Penghubung</li>
-    <li>Pokok tiang Dongkrak pada subbab ini</li>
-    <li>Pokok dan Kaki Penyangga pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (aplikasi Tekuk pada Batang Penghubung; tiang Dongkrak; dan Kaki Penyangga: Kriteria Batas Aman) diurai lebih dulu, sebab kekeliruan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga yang memuat aplikasi Tekuk pada Batang Penghubung: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi Tekuk pada Batang Penghubung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Pada akhir subbab, pembaca sanggup membedakan aplikasi Tekuk pada Batang Penghubung dari tiang Dongkrak dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk aplikasi Tekuk pada Batang Penghubung</li>
-    <li>Pokok tiang Dongkrak pada subbab ini</li>
-    <li>Pokok dan Kaki Penyangga pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: keausan berlebih, jadwal pemeriksaan berkala, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — aplikasi Tekuk pada Batang Penghubung; tiang Dongkrak; dan Kaki Penyangga: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga diambil kasus yang memuat aplikasi Tekuk pada Batang Penghubung, lalu aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Tekuk pada Batang Penghubung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi Tekuk pada Batang Penghubung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk aplikasi Tekuk pada Batang Penghubung</li>
-    <li>Pokok tiang Dongkrak pada subbab ini</li>
-    <li>Pokok dan Kaki Penyangga pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, perkakas pemasangan, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — aplikasi Tekuk pada Batang Penghubung; tiang Dongkrak; dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga diambil kasus yang memuat aplikasi Tekuk pada Batang Penghubung, lalu aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi Tekuk pada Batang Penghubung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga untuk dipakai pada bab berikutnya, "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 8: Aplikasi Tekuk pada Batang Penghubung, Tiang Dongkrak, dan Kaki Penyangga</h2></summary>
+<p><strong>Catatan:</strong> Penerapan Euler dan Johnson pada tiga komponen mekanik tekan utama.</p>
+<details><summary><h3>A. Batang Penghubung (Connecting Rod / Link) Mesin</h3></summary>
+<p><strong>Catatan:</strong> Stabilitas dua bidang ortogonal berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penampang efisien H/I mini untuk connecting rod.</p>
+<h4>Poin bahasan</h4><ul><li>Pin-pin in-plane (K=1,0).</li><li>Tertahan lebar out-of-plane (K~0,5–0,65).</li><li>Cek KL/r kedua sumbu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>In-plane vs out-of-plane.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai beban puncak + kejut; cek P_cr >= n * P_max.</p>
+<h4>Contoh &amp; latihan</h4><p>Desain ideal menyeimbangkan tekuk kedua bidang. Latihan: alasan connecting rod berprofil I/H? (kunci: memaksimalkan I_in-plane dengan bobot minimal).</p>
+<h4>Batas Cakupan</h4><p>Kelelahan dinamik di Buku 42.</p>
+<h4>Keterkaitan</h4><p>Contoh Subbab 3D.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020); Norton (2020).</p>
+</details>
+<details><summary><h3>B. Tiang Dongkrak Ulir (Power Screw / Jack Column)</h3></summary>
+<p><strong>Catatan:</strong> Tekuk pada inti ulir saat terentang penuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Wajib memakai minor diameter d_r.</p>
+<h4>Poin bahasan</h4><ul><li>Gunakan d_r bukan diameter nominal d.</li><li>L_max = jarak mur ke tumpuan atas.</li><li>K = 2,0 (jepit-bebas) atau 1,0 (terpandu).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>d_r = minor diameter; I = pi*d_r^4/64.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi kondisi terentang maksimum.</p>
+<h4>Contoh &amp; latihan</h4><p>Dongkrak d_r=24 mm (r=6), L_max=450, K=2 -> KL/r=150 (Euler), P_cr = 39,69 kN. Latihan: KL/r bila L_max=300 mm? (kunci: 100, Johnson).</p>
+<h4>Batas Cakupan</h4><p>Puntir torsi dicek terpisah di Elemen Mesin.</p>
+<h4>Keterkaitan</h4><p>Diperdalam Bab 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 8-2.</p>
+</details>
+<details><summary><h3>C. Kaki Penyangga Meja Mesin dan Rak Gudang</h3></summary>
+<p><strong>Catatan:</strong> Tiang vertikal beban mati dan hidup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kapan perlu palang pengaku horizontal (bracing).</p>
+<h4>Poin bahasan</h4><ul><li>Brace tengah memotong L menjadi L/2 (P_cr naik 4x).</li><li>Cek ketidakrataan lantai.</li><li>Pelat kaki ber-baut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_eff = jarak antar-simpul brace.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pasang pengaku X dan Y bila KL/r > 100.</p>
+<h4>Contoh &amp; latihan</h4><p>Palang tengah pada kaki siku 1,2 m melonjakkan P_cr 4x. Latihan: kenaikan bila L dibagi 3? (kunci: 9x).</p>
+<h4>Batas Cakupan</h4><p>Rak gudang rujuk RMI/EN.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 11 dan 21.</p>
+<p><strong>Sumber:</strong> AISC 360-22; Mott et al. (2018).</p>
+</details>
+<details><summary><h3>D. Batang Piston Silinder Hidrolik (Hydraulic Cylinder Rod)</h3></summary>
+<p><strong>Catatan:</strong> L_eff saat langkah penuh dan pengaruh bushing.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pendekatan ISO/NFPA pencegahan tekuk batang piston.</p>
+<h4>Poin bahasan</h4><ul><li>Diameter batang < bore silinder.</li><li>Kritis di full stroke.</li><li>Tumpuan clevis (K=1,0) vs rigid guide.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_eff = K * L_full_extension.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung d_rod min untuk gaya dorong maksimum P_max = p * A_bore.</p>
+<h4>Contoh &amp; latihan</h4><p>Bore 100 mm, 160 bar -> gaya dorong 125,7 kN. Latihan: efek mengganti clevis depan menjadi rigid guide? (kunci: K turun, kapasitas naik).</p>
+<h4>Batas Cakupan</h4><p>Panduan khusus pabrikan silinder.</p>
+<h4>Keterkaitan</h4><p>Contoh penting hidrolik industri.</p>
+<p><strong>Sumber:</strong> ISO 3320.</p>
+</details>
+<details><summary><h3>E. Daftar Periksa Penerapan Tekuk pada Komponen Mesin</h3></summary>
+<p><strong>Catatan:</strong> Empat pertanyaan wajib sebelum rilis gambar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pastikan kondisi terburuk tidak terlewat.</p>
+<h4>Poin bahasan</h4><ul><li>Panjang terentang maksimum?</li><li>Pakai I_min dan d_r?</li><li>K realistis dua sumbu?</li><li>Faktor keamanan memadai?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Checklist komponen tekan mesin.</p>
+<h4>Rumus &amp; prosedur</h4><p>Verifikasi keempat butir di tiap gambar.</p>
+<h4>Contoh &amp; latihan</h4><p>Memakai d=30 mm alih-alih d_r=24 mm melencengkan I sebesar (30/24)^4 = 2,44x. Latihan: cek rasio jika d=25 vs d_r=20 mm? (kunci: 2,44x).</p>
+<h4>Batas Cakupan</h4><p>Cek ulang saat stroke berubah.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 9.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Bab 4 & 8.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 9: Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas; Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas; Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas; Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketaksempurnaan Awal Kelengkungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk ketaksempurnaan Awal Kelengkungan</li>
-    <li>Pokok beban Eksentris Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: pitting atau skor, panas berlebih, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — ketaksempurnaan Awal Kelengkungan; beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketaksempurnaan Awal Kelengkungan dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketaksempurnaan Awal Kelengkungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Ke depan, hasilnya diteruskan ke "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketaksempurnaan Awal Kelengkungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk ketaksempurnaan Awal Kelengkungan</li>
-    <li>Pokok beban Eksentris Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: batas putaran katalog, kode seri katalog, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — ketaksempurnaan Awal Kelengkungan; beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas diambil kasus yang memuat ketaksempurnaan Awal Kelengkungan, lalu ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketaksempurnaan Awal Kelengkungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketaksempurnaan Awal Kelengkungan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk ketaksempurnaan Awal Kelengkungan</li>
-    <li>Pokok beban Eksentris Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: catatan pada lembar hitung, sumber selisih utama, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — ketaksempurnaan Awal Kelengkungan; beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas yang memuat ketaksempurnaan Awal Kelengkungan: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketaksempurnaan Awal Kelengkungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketaksempurnaan Awal Kelengkungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk ketaksempurnaan Awal Kelengkungan</li>
-    <li>Pokok beban Eksentris Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, tanda tegangan terbalik, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (ketaksempurnaan Awal Kelengkungan; beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas yang memuat ketaksempurnaan Awal Kelengkungan: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketaksempurnaan Awal Kelengkungan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketaksempurnaan Awal Kelengkungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk ketaksempurnaan Awal Kelengkungan</li>
-    <li>Pokok beban Eksentris Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: rekaman alasan teknis, syarat pembatal keputusan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (ketaksempurnaan Awal Kelengkungan; beban Eksentris Kecil Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketaksempurnaan Awal Kelengkungan dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketaksempurnaan Awal Kelengkungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ketaksempurnaan Awal Kelengkungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk ketaksempurnaan Awal Kelengkungan</li>
-    <li>Pokok beban Eksentris Kecil Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), sudut tekan (derajat), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — ketaksempurnaan Awal Kelengkungan; beban Eksentris Kecil Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas diambil kasus yang memuat ketaksempurnaan Awal Kelengkungan, lalu ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ketaksempurnaan Awal Kelengkungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas untuk dipakai pada bab berikutnya, "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 9: Ketaksempurnaan Awal Kelengkungan dan Beban Eksentris Kecil Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Mengapa tidak ada kolom nyata yang lurus sempurna.</p>
+<details><summary><h3>A. Pengaruh Kelengkungan Awal (Initial Crookedness delta_0)</h3></summary>
+<p><strong>Catatan:</strong> Model lendutan awal sinus y_0(x).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Amplifikasi y_total = delta_0 / (1 - P/P_cr).</p>
+<h4>Poin bahasan</h4><ul><li>Defleksi tumbuh sejak P > 0.</li><li>Momen P*y mempercepat luluh.</li><li>Toleransi kelurusan pabrik L/1000–L/500.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>delta_0 = simpangan awal tengah bentang (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>y_max = delta_0 / (1 - P/P_cr).</p>
+<h4>Contoh &amp; latihan</h4><p>delta_0 = 2 mm pada P = 0,5*P_cr membesar ke 4,0 mm. Latihan: bila P = 0,80*P_cr? (kunci: 10,0 mm).</p>
+<h4>Batas Cakupan</h4><p>Rezim elastis sebelum luluh.</p>
+<h4>Keterkaitan</h4><p>Dasar Secant Bab 18.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); Beer et al. (2020).</p>
+</details>
+<details><summary><h3>B. Beban Eksentris Kecil (e) dan Munculnya Momen Lentur Sekunder</h3></summary>
+<p><strong>Catatan:</strong> Gaya P pada jarak e = P konsentris + momen M_0 = P*e.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kenaikan tajam tegangan tekan akibat e kecil.</p>
+<h4>Poin bahasan</h4><ul><li>sigma = P/A + M*c/I.</li><li>Momen diperbesar P*y di kolom langsing.</li><li>Rasio e*c / r^2.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>e = eksentrisitas beban (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pendekatan cepat pada P/P_cr rendah: P/A + P*e*c/I.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros d=40 mm (c=20, r=10), e=2 mm -> e*c/r^2 = 0,40 (+40% tegangan lentur). Latihan: bila e=5 mm? (kunci: 1,00).</p>
+<h4>Batas Cakupan</h4><p>Rumus eksak Secant di Bab 18.</p>
+<h4>Keterkaitan</h4><p>Hubungan rakitan dengan keamanan.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.4.</p>
+</details>
+<details><summary><h3>C. Uji Kelurusan di Bengkel dan Dampak Pengangkutan</h3></summary>
+<p><strong>Catatan:</strong> Pencegahan bengkok sebelum pemasangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan toleransi kelurusan gambar kerja.</p>
+<h4>Poin bahasan</h4><ul><li>Mistar presisi, benang tarik, atau laser.</li><li>Ganjal penyimpanan pipa panjang.</li><li>Tolak batang penyok.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Straightness ASME Y14.5.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan toleransi kelurusan pada batang piston dan tiang panjang.</p>
+<h4>Contoh &amp; latihan</h4><p>Penyok 1 mm di dinding pipa tipis memicu tekuk dini. Latihan: bahaya menumpuk beban di tengah pipa panjang di gudang? (kunci: menimbulkan lengkungan awal permanen).</p>
+<h4>Batas Cakupan</h4><p>Aspek fabrikasi praktis.</p>
+<h4>Keterkaitan</h4><p>Menjaga validitas Bab 2.</p>
+<p><strong>Sumber:</strong> ASME Y14.5-2018.</p>
+</details>
+<details><summary><h3>D. Mengukur Sensitivitas Penurunan Kapasitas di Dekat Titik (KL/r)_1</h3></summary>
+<p><strong>Catatan:</strong> Kolom menengah paling peka terhadap imperfeksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Alasan faktor keamanan ekstra di zona transisi.</p>
+<h4>Poin bahasan</h4><ul><li>Efek luluh dan tekuk saling memperkuat.</li><li>Hasil uji lab paling menyebar di sekitar KL/r=100.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Zona sensitivitas imperfeksi maksimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Waspadai KL/r sekitar 80–130 pada baja.</p>
+<h4>Contoh &amp; latihan</h4><p>Kolom sangat panjang mengikuti Euler cukup rapi. Latihan: mengapa inspeksi kelurusan ketat wajib di zona transisi? (kunci: sensitivitas imperfeksi paling tinggi).</p>
+<h4>Batas Cakupan</h4><p>Konsep sebaran kekuatan kolom.</p>
+<h4>Keterkaitan</h4><p>Memperkuat Bab 16.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); AISC 360-22.</p>
+</details>
+<details><summary><h3>E. Strategi Desain Tahan Imperfeksi</h3></summary>
+<p><strong>Catatan:</strong> Tindakan murah kebal eksentrisitas tak terduga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Optimasi bentuk dan sambungan ujung.</p>
+<h4>Poin bahasan</h4><ul><li>Profil simetris tertutup (SHS/pipa).</li><li>Sendi bola/spherical washer.</li><li>Ujung rata tegak lurus sumbu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Desain self-centering.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rancang permukaan kontak ujung rata tegak lurus.</p>
+<h4>Contoh &amp; latihan</h4><p>Spherical washer di dongkrak menjaga gaya dekat pusat sumbu. Latihan: manfaat pipa bulat dibanding siku tunggal? (kunci: simetri penuh, r sama ke segala arah).</p>
+<h4>Batas Cakupan</h4><p>Ringkasan mitigasi imperfeksi.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 10.</p>
+<p><strong>Sumber:</strong> Norton (2020).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 10: Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya; Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya; Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya; Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom Berpenampang Majemuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, tanda tegangan terbalik, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya diambil kasus yang memuat kolom Berpenampang Majemuk, lalu kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Berpenampang Majemuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Ke depan, hasilnya diteruskan ke "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kolom Berpenampang Majemuk dan jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom Berpenampang Majemuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: perbandingan antar-kandidat, kemudahan pasang dan ganti, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Berpenampang Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Berpenampang Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom Berpenampang Majemuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Berpenampang Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Berpenampang Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom Berpenampang Majemuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: batas tegangan izin, batas tegangan izin, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya yang memuat kolom Berpenampang Majemuk: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom Berpenampang Majemuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom Berpenampang Majemuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pembulatan ukuran ke standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Berpenampang Majemuk dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Berpenampang Majemuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom Berpenampang Majemuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: catatan kaki tabel, kurva faktor koreksi, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya diambil kasus yang memuat kolom Berpenampang Majemuk, lalu kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Berpenampang Majemuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom Berpenampang Majemuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kolom Berpenampang Majemuk</li>
-    <li>Pokok jari-Jari Girasi Minimumnya pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: batas defleksi fungsional, batas defleksi fungsional, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — kolom Berpenampang Majemuk; jari-Jari Girasi Minimumnya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya diambil kasus yang memuat kolom Berpenampang Majemuk, lalu kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Berpenampang Majemuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya untuk dipakai pada bab berikutnya, "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 10: Kolom Berpenampang Majemuk dan Jari-Jari Girasi Minimumnya</h2></summary>
+<p><strong>Catatan:</strong> Menghitung I_min dan r_min profil rakitan dengan teorema Steiner.</p>
+<details><summary><h3>A. Menghitung r_min Profil Gabungan Menggunakan Teorema Sumbu Sejajar</h3></summary>
+<p><strong>Catatan:</strong> Menjauhkan dua profil kecil dari sumbu pusat menaikkan r drastis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung I gabungan dan r_min.</p>
+<h4>Poin bahasan</h4><ul><li>I = sum(I_ci + A_i * d_i^2).</li><li>A_total = sum(A_i).</li><li>r_min = sqrt(min(I_x, I_y) / A_total).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>d_i = jarak ke sumbu netral gabungan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih I terkecil, bagi A_total, tarik akar.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua kanal C disusun box menaikkan I_y tajam tanpa tambah luas baja. Latihan: hitung r bila I_min=4e6 mm^4, A=2000 mm^2 (kunci: 44,72 mm).</p>
+<h4>Batas Cakupan</h4><p>Asumsi pengikat kaku bekerja satu kesatuan.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan Subbab 2B Buku 40.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3.</p>
+</details>
+<details><summary><h3>B. Desain Kolom Seimbang (Balanced Section: I_x = I_y)</h3></summary>
+<p><strong>Catatan:</strong> Spasi s dua kanal agar kekuatan kedua sumbu sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghilangkan kelemahan sumbu minor.</p>
+<h4>Poin bahasan</h4><ul><li>Setel I_x = I_y.</li><li>Selesaikan spasi s dari persamaan Steiner.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>s = spasi bersih antar-punggung profil (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Samakan r_x = r_y bila KL kedua sumbu sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Box section memangkas KL/r sumbu lemah menyamai sumbu kuat. Latihan: mengapa WF tunggal kurang seimbang dibanding box untuk kolom bebas? (kunci: I_y jauh lebih kecil dari I_x).</p>
+<h4>Batas Cakupan</h4><p>Bila KL berbeda, samakan rasio KL/r bukan I.</p>
+<h4>Keterkaitan</h4><p>Efisiensi bobot tiang derek.</p>
+<p><strong>Sumber:</strong> AISC Manual; Gere & Goodno (2018).</p>
+</details>
+<details><summary><h3>C. Peran Pelat Penghubung (Lacing / Batten Plates) dan Jarak Maksimum</h3></summary>
+<p><strong>Catatan:</strong> Cegah profil tunggal menekuk sendiri-sendiri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cek kelangsingan sub-batang antar-batten.</p>
+<h4>Poin bahasan</h4><ul><li>a / r_individu <= 0,75 * (KL/r)_utuh.</li><li>Las penuh pada tiap titik.</li><li>Hindari ikat ujung saja.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>a = jarak antar-pelat pengikat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek ganda: global utuh dan lokal segmen.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua siku diikat tiap 400 mm jauh lebih kaku dari hanya dilas ujung. Latihan: bahaya jarak lacing terlalu lebar? (kunci: sub-batang menekuk lokal duluan).</p>
+<h4>Batas Cakupan</h4><p>Detail penuh lacing di AISC Sec. E6.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan Bab 21.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. E6.</p>
+</details>
+<details><summary><h3>D. Sumbu Utama Miring pada Profil Siku Tunggal (Single Angle)</h3></summary>
+<p><strong>Catatan:</strong> r_min siku sama kaki berada di sumbu diagonal z-z.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cegah salah pakai r_x katalog untuk batang siku.</p>
+<h4>Poin bahasan</h4><ul><li>r_z ~ 0,6 * r_x.</li><li>Wajib baca kolom r_z tabel.</li><li>Salah pakai r_x melencengkan P_cr ~2,4–3x!</li></ul>
+<h4>Definisi &amp; notasi</h4><p>r_z = jari-jari girasi diagonal minimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu pakai r_z untuk siku tunggal tanpa penahan penuh.</p>
+<h4>Contoh &amp; latihan</h4><p>L50x50x5: r_x=15 mm vs r_z=9,7 mm -> rasio (15/9,7)^2 = 2,39x terlalu optimistis! Latihan: persen over-prediction bila salah pakai r_x? (kunci: +139%).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada rangka mesin Bab 24.</p>
+<h4>Keterkaitan</h4><p>Penting bagi rangka baja ringan.</p>
+<p><strong>Sumber:</strong> Tabel Baja Siku SNI/JIS; AISC Manual.</p>
+</details>
+<details><summary><h3>E. Ringkasan Audit Jari-Jari Girasi Minimum</h3></summary>
+<p><strong>Catatan:</strong> Checklist r_min sebelum menghitung KL/r.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cegah kekeliruan sumbu lemah.</p>
+<h4>Poin bahasan</h4><ul><li>Cek r_x, r_y, dan r_z.</li><li>Satuan r dan L sama-sama mm.</li><li>Cek kekakuan pengikat majemuk.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>r_min = min(r_x, r_y, r_z).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat sumbu penentu di samping angka r_min.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 'r_min = r_z = 9,7 mm (L50x50x5).' Latihan: profil tunggal yang memiliki r_x = r_y = r_z? (kunci: pipa bulat atau bulat pejal).</p>
+<h4>Batas Cakupan</h4><p>Berlaku hingga Bab 24.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 11.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017); AISC 360-22.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 11: Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif; Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif; Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif; Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: distribusi beban tidak merata, beban kerja terukur, distribusi beban tidak merata</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif yang memuat pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Ke depan, hasilnya diteruskan ke "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemilihan ukuran awal dari tabel, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif diambil kasus yang memuat pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah, lalu pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, skala sumbu grafik, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif diambil kasus yang memuat pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman, lalu pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, bunyi tidak normal, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif diambil kasus yang memuat pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah, lalu pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif untuk dipakai pada bab berikutnya, "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 11: Pengaruh Titik Tahan Samping terhadap Panjang Tekuk Efektif</h2></summary>
+<p><strong>Catatan:</strong> Cara paling hemat menaikkan kapasitas tekuk: memasang bracing lateral.</p>
+<details><summary><h3>A. Pengaruh Satu Penahan Samping di Tengah Bentang (L -&gt; L/2)</h3></summary>
+<p><strong>Catatan:</strong> Memaksa mode kedua (n=2) dengan beban 4x lipat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung ulang P_cr bila hanya satu sumbu ditahan.</p>
+<h4>Poin bahasan</h4><ul><li>Arah tertahan: L_e = 0,5L.</li><li>Arah bebas: L_e = 1,0L.</li><li>Keduanya ditahan: P_cr naik 4x.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_ex vs L_ey terpisah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi ulang KL/r kedua sumbu pasca-bracing.</p>
+<h4>Contoh &amp; latihan</h4><p>Bracing sumbu lemah WF bisa menaikkan kapasitas y-y 4x menyamai x-x. Latihan: kenaikan dengan 2 brace sama jarak (L/3)? (kunci: 9x).</p>
+<h4>Batas Cakupan</h4><p>Brace harus ditambatkan ke titik kaku.</p>
+<h4>Keterkaitan</h4><p>Dasar Bab 21.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3.</p>
+</details>
+<details><summary><h3>B. Penahan Samping Asimetris (Jarak a dan b Tidak Sama)</h3></summary>
+<p><strong>Catatan:</strong> Segmen terpanjang selalu menentukan tekuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tempatkan brace sedekat mungkin ke L/2.</p>
+<h4>Poin bahasan</h4><ul><li>Brace di 0,3L memberi segmen kritis 0,7L.</li><li>P_cr hanya naik 2,04x alih-alih 4x.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_kritis = max(a, b).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan segmen terpanjang di antara dua simpul.</p>
+<h4>Contoh &amp; latihan</h4><p>L=4 m ditahan di 1 m -> segmen kritis 3 m -> naik 1,78x saja. Latihan: brace di 1,6 m dan 2,4 m? (kunci: 2,78x).</p>
+<h4>Batas Cakupan</h4><p>Konservatif mengabaikan kontinuitas antar-segmen.</p>
+<h4>Keterkaitan</h4><p>Panduan tata letak pengaku.</p>
+<p><strong>Sumber:</strong> Beer et al. (2020), Sec. 10.3.</p>
+</details>
+<details><summary><h3>C. Syarat Kekakuan dan Gaya Minimum Batang Penahan Samping (Bracing)</h3></summary>
+<p><strong>Catatan:</strong> Aturan praktis 2% beban aksial kolom untuk merancang brace.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pastikan brace cukup kaku menahan gaya lateral kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Gaya brace ~ 1–2% P_kolom.</li><li>Brace lembek gagal membentuk simpul.</li><li>Baut rapat tanpa slip.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>P_brace ~ 0,02 * P_kolom.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rancang brace menahan minimal 2% beban kolom utama.</p>
+<h4>Contoh &amp; latihan</h4><p>Kolom 200 kN butuh bracing kuat minimal 4 kN. Latihan: untuk kolom 500 kN? (kunci: 10 kN).</p>
+<h4>Batas Cakupan</h4><p>Eksak rujuk AISC Appendix 6.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 21.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 6.</p>
+</details>
+<details><summary><h3>D. Menyeimbangkan Bracing dengan Kebutuhan Akses Ruang Mesin</h3></summary>
+<p><strong>Catatan:</strong> Tradeoff efisiensi struktur vs kemudahan perawatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Sisi tertutup braced, sisi akses bebas berprofil lebih kuat.</p>
+<h4>Poin bahasan</h4><ul><li>Brace diagonal menutup pintu servis.</li><li>Evaluasi dua sumbu independen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keseimbangan aksesibilitas vs stabilitas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tata letak bracing bersamaan dengan jalur operator.</p>
+<h4>Contoh &amp; latihan</h4><p>Rangka pengemas biasanya braced di 3 sisi dan portal terbuka di depan. Latihan: efek sisi depan tanpa bracing terhadap K? (kunci: K naik > 1, sway frame).</p>
+<h4>Batas Cakupan</h4><p>Spesifik proyek.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teori ke praktik rangka.</p>
+<p><strong>Sumber:</strong> Mott et al. (2018).</p>
+</details>
+<details><summary><h3>E. Ringkasan Audit Simpul Penahan Samping</h3></summary>
+<p><strong>Catatan:</strong> Tiga butir verifikasi efektivitas bracing.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hindari penahan semu yang ikut bergoyang.</p>
+<h4>Poin bahasan</h4><ul><li>Tertambat ke struktur kaku?</li><li>Tahan gaya ~2% P_kolom?</li><li>Cek segmen terpanjang L_kritis?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Verifikasi bracing nyata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lacak jalur gaya lateral hingga ke fondasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Palang datar tanpa diagonal tetap bergoyang bersama (sway). Latihan: mengapa palang datar saja gagal mencegah sway? (kunci: tidak membentuk segitiga kaku).</p>
+<h4>Batas Cakupan</h4><p>Menyiapkan Bab 12.</p>
+<h4>Keterkaitan</h4><p>Mencegah salah hitung Bab 12.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. C2.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 12: Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif; Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif; Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif; Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: syarat diterima atau ditolak, margin terhadap beban puncak, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif diambil kasus yang memuat kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman, lalu kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, perubahan warna permukaan, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif yang memuat kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Pada akhir subbab, pembaca sanggup membedakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: alasan kandidat gugur, kelas toleransi komponen, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: data ukur lapangan, sumber selisih utama, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif yang memuat kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, jejak kesalahan pada angka lain, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif diambil kasus yang memuat kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif untuk dipakai pada bab berikutnya, "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 12: Kesalahan Memakai Panjang Fisik Batang sebagai Panjang Efektif</h2></summary>
+<p><strong>Catatan:</strong> Kesalahan paling mematikan dalam kolom: mengabaikan faktor K.</p>
+<details><summary><h3>A. Fatalnya Mengasumsikan K = 1,0 pada Kolom Jepit-Bebas (Tiang Kantilever)</h3></summary>
+<p><strong>Catatan:</strong> Galat 4x lipat bila tiang kantilever dihitung sebagai sendi-sendi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan besarnya over-prediction akibat melupakan K=2,0.</p>
+<h4>Poin bahasan</h4><ul><li>K=1 memberi P_cr 4x lebih besar dari kenyataan.</li><li>Cek apakah ujung atas bebas bergeser.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio galat = K_benar^2 / 1^2 = 4,0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pertanyaan pertama: apakah ujung atas bisa bergeser ke samping?</p>
+<h4>Contoh &amp; latihan</h4><p>Kanopi bebas L=3 m (K=2,0, L_e=6 m) yang dihitung L=3 m tampak 400 kN padahal hanya 100 kN! Latihan: galat bila K desain 2,10 diabaikan? (kunci: 4,41x).</p>
+<h4>Batas Cakupan</h4><p>Khusus kolom tak tertumpu translasi.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Bab 3.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 4-2.</p>
+</details>
+<details><summary><h3>B. Memakai K = 0,50 pada Kolom Ber-jepit Semu (Baut Tipis)</h3></summary>
+<p><strong>Catatan:</strong> Risiko menganggap sambungan baut tipis sebagai jepit sempurna.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hindari desain terlalu ramping pada sambungan berputar sebagian.</p>
+<h4>Poin bahasan</h4><ul><li>Baut tunggal bekerja mendekati sendi.</li><li>K=0,5 alih-alih 1,0 melenceng 4x terlalu tinggi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio galat = 1,0^2 / 0,5^2 = 4,0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika ragu, pakai K=1,0 sebagai batas aman.</p>
+<h4>Contoh &amp; latihan</h4><p>Pelat dasar tipis 2 baut mudah terangkat. Latihan: nilai K aman sambungan itu? (kunci: 1,0).</p>
+<h4>Batas Cakupan</h4><p>Diperdalam Bab 19.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 13 Buku 40.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 7.</p>
+</details>
+<details><summary><h3>C. Mengabaikan Goyangan Samping (Sidesway) pada Portal Rangka</h3></summary>
+<p><strong>Catatan:</strong> Portal braced (K<=1) vs sway (K>=1).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kapan K > 2,0 pada rangka tanpa diagonal.</p>
+<h4>Poin bahasan</h4><ul><li>Portal bebas goyang: K = 1,2 hingga > 3,0.</li><li>Diagonal silang turunkan K ke <= 1,0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Braced vs sway frame.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek adanya diagonal/dinding geser sebelum membolehkan K <= 1,0.</p>
+<h4>Contoh &amp; latihan</h4><p>Meja berat tanpa diagonal bergeser seperti jajar genjang. Latihan: cara termurah mengubah sway ke braced? (kunci: pasang cross-bracing diagonal).</p>
+<h4>Batas Cakupan</h4><p>Nomogram portal di Teknik Sipil.</p>
+<h4>Keterkaitan</h4><p>Menutup jebakan identifikasi K.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. C1.</p>
+</details>
+<details><summary><h3>D. Mencampur Panjang Bersih vs Panjang Pusat-ke-Pusat Sendi</h3></summary>
+<p><strong>Catatan:</strong> Titik ukur L pada batang penghubung dan silinder hidrolik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cegah pengurangan L tidak konservatif.</p>
+<h4>Poin bahasan</h4><ul><li>Batang pin: ukur pusat pin ke pusat pin.</li><li>Silinder hidrolik: ukur saat terentang penuh.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_pin-ke-pin >= L_bersih.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur jarak antar-pusat sambungan nyata.</p>
+<h4>Contoh &amp; latihan</h4><p>Memakai 180 mm alih-alih 200 mm memberi P_cr +23,5% terlalu optimistis. Latihan: hitung galat (200/180)^2 (kunci: 1,235 atau +23,5%).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada seluruh link mekanik.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 8 dan 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020); ISO 3320.</p>
+</details>
+<details><summary><h3>E. Daftar Periksa Lima Poin Verifikasi Faktor K dan L_e</h3></summary>
+<p><strong>Catatan:</strong> Audit diri cepat sebelum menghitung Euler/Johnson.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menekan kesalahan manusia.</p>
+<h4>Poin bahasan</h4><ul><li>Ujung bebas translasi?</li><li>Benar jepit atau sendi?</li><li>Ada diagonal anti-sway?</li><li>L pusat-ke-pusat?</li><li>Cek terpisah X dan Y?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Checklist QA stabilitas kolom.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sertakan 5 poin ini pada laporan kolom.</p>
+<h4>Contoh &amp; latihan</h4><p>Catatan baik: 'K=2,10 (jepit-bebas tak berpengaku, AISC desain).' Latihan: perbaiki 'P_cr pakai L=2 m' (kunci: wajib cantumkan nilai K dan kondisi ujung).</p>
+<h4>Batas Cakupan</h4><p>Standar dokumentasi internal.</p>
+<h4>Keterkaitan</h4><p>Menutup paruh pertama sebelum Bab 13.</p>
+<p><strong>Sumber:</strong> AISC 360-22; ISO 9001:2015.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 13: Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas; Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas; Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas; Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: toleransi selisih persen, rumus perkiraan kasar, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas diambil kasus yang memuat hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Ke depan, hasilnya diteruskan ke "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, pembacaan alat ukur, jejak kesalahan pada angka lain</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas diambil kasus yang memuat hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, tanggal serta pemberi persetujuan, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), kekasaran permukaan Ra (µm), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas diambil kasus yang memuat hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja, lalu hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Pada akhir subbab, pembaca sanggup membedakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, ukuran akhir siap gambar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Pada akhir subbab, pembaca sanggup membedakan hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: catatan kaki tabel, kurva faktor koreksi, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas yang memuat hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas untuk dipakai pada bab berikutnya, "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 13: Hubungan Stabilitas Batang dengan Getaran Struktur Buku Rumpun Getaran Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Gaya tekan aksial menurunkan frekuensi alami hingga menuju nol tepat di beban tekuk P_cr.</p>
+<details><summary><h3>A. Penurunan Frekuensi Alami Lentur akibat Gaya Tekan Aksial</h3></summary>
+<p><strong>Catatan:</strong> Pendekatan f_n(P) = f_n0 * sqrt(1 - P/P_cr).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tekuk sebagai kondisi frekuensi alami sama dengan nol.</p>
+<h4>Poin bahasan</h4><ul><li>Tarik menaikkan f_n; tekan menurunkan f_n.</li><li>Saat P=P_cr, f_n=0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>f_n0 = frekuensi alami tanpa beban aksial (Hz).</p>
+<h4>Rumus &amp; prosedur</h4><p>f_n / f_n0 = sqrt(1 - P/P_cr).</p>
+<h4>Contoh &amp; latihan</h4><p>f_n0=40 Hz pada P=0,75*P_cr turun ke 20 Hz. Latihan: f_n bila P=0,36*P_cr, f_n0=50 Hz? (kunci: 40,0 Hz).</p>
+<h4>Batas Cakupan</h4><p>Analisis modal penuh di rumpun Getaran Mekanik (Buku 31–35).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Buku 41 ke rumpun Getaran.</p>
+<p><strong>Sumber:</strong> Rao (2017), 6th ed.; Timoshenko & Gere (1961).</p>
+</details>
+<details><summary><h3>B. Konsep Beban Aksial pada Metode Pengukuran P_cr Tak Merusak</h3></summary>
+<p><strong>Catatan:</strong> Estimasi P_cr tanpa merusak kolom via penurunan f_n^2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Plot linear f_n^2 vs P memotong sumbu di P_cr.</p>
+<h4>Poin bahasan</h4><ul><li>Aman karena berhenti jauh sebelum tekuk.</li><li>Mencakup kekakuan tumpuan aktual.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>f_n^2 = f_n0^2 * (1 - P/P_cr).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ekstrapolasi garis lurus dari data uji beban ringan.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua titik uji beban ringan memberi kemiringan langsung menuju P_cr. Latihan: alasan metode disebut tak merusak? (kunci: berhenti jauh di bawah P_cr).</p>
+<h4>Batas Cakupan</h4><p>Wawasan konsep pengukuran.</p>
+<h4>Keterkaitan</h4><p>Melengkapi validasi eksperimental.</p>
+<p><strong>Sumber:</strong> Inman (2014), 4th ed.</p>
+</details>
+<details><summary><h3>C. Risiko Resonansi pada Tiang Mesin Bergetar Berbeban Tekan</h3></summary>
+<p><strong>Catatan:</strong> Beban tekan membuat f_n turun masuk ke zona putaran motor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hindari resonansi akibat koreksi beban aksial terabaikan.</p>
+<h4>Poin bahasan</h4><ul><li>Koreksi f_n0 dengan sqrt(1 - P/P_cr).</li><li>Jaga jarak aman >= 20% dari eksitasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio frekuensi kerja vs f_n(P).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek silang tim getaran bila P >= 0,25*P_cr.</p>
+<h4>Contoh &amp; latihan</h4><p>Tiang kompresor f_n=35 Hz bisa turun tepat ke 25 Hz eksitasi. Latihan: rasio f_n pada P/P_cr=0,50? (kunci: 0,707).</p>
+<h4>Batas Cakupan</h4><p>Getaran parametrik di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menutup batas cakupan stabilitas dinamik.</p>
+<p><strong>Sumber:</strong> Rao (2017), 6th ed.</p>
+</details>
+<details><summary><h3>D. Peran Faktor Keamanan Tekuk dalam Menjaga Jarak Frekuensi</h3></summary>
+<p><strong>Catatan:</strong> n_tekuk >= 2,5–3 otomatis membatasi turunnya f_n.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Manfaat tambahan faktor keamanan besar.</p>
+<h4>Poin bahasan</h4><ul><li>n=3 -> f_n masih 81,6%.</li><li>n=1,2 -> f_n jatuh ke 40,8%.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>f_n / f_n0 = sqrt(1 - 1/n).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek proporsi frekuensi tersisa dari n desain.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan n=4, f_n bertahan di 86,6%. Latihan: persen f_n tersisa bila n=2? (kunci: 70,7%).</p>
+<h4>Batas Cakupan</h4><p>Khusus kolom ramping elastis.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan Bab 16.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>E. Ringkasan Batas Antara Buku 41 dan Rumpun Getaran</h3></summary>
+<p><strong>Catatan:</strong> Fokus Buku 41 pada stabilitas statik kuasi-tunak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kapan analisis getaran terpisah wajib dilakukan.</p>
+<h4>Poin bahasan</h4><ul><li>Beban tetap/lambat -> Buku 41.</li><li>Berdenyut/kejut periodik -> Getaran Mekanik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas statik vs dinamik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Keduanya berbagi EI dan L_e.</p>
+<h4>Contoh &amp; latihan</h4><p>Tiang gudang cukup Buku 41; tiang press berdenyut butuh cek resonansi. Latihan: parameter geometri identik di kedua buku? (kunci: EI dan L_e).</p>
+<h4>Batas Cakupan</h4><p>Menjaga fokus cakupan.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 14.</p>
+<p><strong>Sumber:</strong> Rao (2017).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 14: Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel; Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel; Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel; Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Batang Tekan Dongkrak Ulir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Batang Tekan Dongkrak Ulir</li>
-    <li>Pokok tiang Penyangga Kanopi Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: tegangan izin (MPa), modul atau diametral pitch, diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (studi Penutup: Batang Tekan Dongkrak Ulir; tiang Penyangga Kanopi Bengkel: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Batang Tekan Dongkrak Ulir dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Batang Tekan Dongkrak Ulir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Ke depan, hasilnya diteruskan ke "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Batang Tekan Dongkrak Ulir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Batang Tekan Dongkrak Ulir</li>
-    <li>Pokok tiang Penyangga Kanopi Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: beban kerja terukur, koefisien gesek permukaan kontak, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Batang Tekan Dongkrak Ulir; tiang Penyangga Kanopi Bengkel: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel yang memuat studi Penutup: Batang Tekan Dongkrak Ulir: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Batang Tekan Dongkrak Ulir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Batang Tekan Dongkrak Ulir dari tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Batang Tekan Dongkrak Ulir</li>
-    <li>Pokok tiang Penyangga Kanopi Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, margin terhadap batas izin, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (studi Penutup: Batang Tekan Dongkrak Ulir; tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Batang Tekan Dongkrak Ulir dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Batang Tekan Dongkrak Ulir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem von Mises 15 persen lebih akurat pada geser murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Batang Tekan Dongkrak Ulir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Batang Tekan Dongkrak Ulir</li>
-    <li>Pokok tiang Penyangga Kanopi Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: daerah larangan ekstrapolasi, daerah larangan ekstrapolasi, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Batang Tekan Dongkrak Ulir; tiang Penyangga Kanopi Bengkel: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel diambil kasus yang memuat studi Penutup: Batang Tekan Dongkrak Ulir, lalu studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Batang Tekan Dongkrak Ulir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Batang Tekan Dongkrak Ulir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Batang Tekan Dongkrak Ulir</li>
-    <li>Pokok tiang Penyangga Kanopi Bengkel pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: batas suhu operasi, kriteria kekakuan, tegangan luluh material</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — studi Penutup: Batang Tekan Dongkrak Ulir; tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel diambil kasus yang memuat studi Penutup: Batang Tekan Dongkrak Ulir, lalu studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Batang Tekan Dongkrak Ulir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel untuk dipakai pada bab berikutnya, "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 14: Studi Penutup: Batang Tekan Dongkrak Ulir dan Tiang Penyangga Kanopi Bengkel</h2></summary>
+<p><strong>Catatan:</strong> Dua studi kasus nyata mempraktikkan K, KL/r, Euler/Johnson, dan faktor keamanan.</p>
+<details><summary><h3>A. Kasus 1: Data Dongkrak Ulir dan Klasifikasi Rezim</h3></summary>
+<p><strong>Catatan:</strong> Data inti ulir dongkrak terentang penuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung KL/r berbasis d_r dan K=2,0.</p>
+<h4>Poin bahasan</h4><ul><li>d_r=28, L_max=500 mm, K=2,0.</li><li>Baja E=200 GPa, Sy=350 MPa.</li><li>Beban kerja P=15 kN.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>r = 7,0 mm; L_e = 1000 mm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung KL/r vs (KL/r)_1.</p>
+<h4>Contoh &amp; latihan</h4><p>KL/r = 142,9 > 106,2 (Euler). Latihan: luas inti A? (kunci: 615,8 mm^2).</p>
+<h4>Batas Cakupan</h4><p>Tanpa beban samping horizontal.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Subbab 8B.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 8-2.</p>
+</details>
+<details><summary><h3>B. Kasus 1: Beban Kritis dan Faktor Keamanan Dongkrak</h3></summary>
+<p><strong>Catatan:</strong> P_cr Euler dan cek n >= 3,0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Evaluasi kelayakan beban kerja 15 kN.</p>
+<h4>Poin bahasan</h4><ul><li>I = 30.172 mm^4.</li><li>P_cr = pi^2*EI/L_e^2.</li><li>n = P_cr / 15 kN.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>n_target >= 3,0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung P_cr lalu bagi P kerja.</p>
+<h4>Contoh &amp; latihan</h4><p>P_cr = 59,56 kN -> n = 3,97 (>= 3,0, LULUS). Latihan: P_all bila n=3,5? (kunci: 17,02 kN).</p>
+<h4>Batas Cakupan</h4><p>Tegangan geser dan torsi ulir dicek terpisah.</p>
+<h4>Keterkaitan</h4><p>Pembanding Kasus 2.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Bab 4 & 8.</p>
+</details>
+<details><summary><h3>C. Kasus 2: Tiang Penyangga Kanopi Bengkel (Pipa Bulat)</h3></summary>
+<p><strong>Catatan:</strong> Tiang pipa kantilever D=100, d=90, L=3000 mm.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pakai K desain AISC = 2,10.</p>
+<h4>Poin bahasan</h4><ul><li>t=5 mm, E=200 GPa, Sy=250 MPa.</li><li>L_e = 6300 mm.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>A=1492 mm^2; I=1,69x10^6 mm^4; r=33,63 mm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek KL/r terhadap 125,7 dan batas 200.</p>
+<h4>Contoh &amp; latihan</h4><p>KL/r = 187,3 (Euler, <= 200!). Latihan: rasio D/t? (kunci: 20, aman non-slender).</p>
+<h4>Batas Cakupan</h4><p>Beban angin perlu cek lentur tambahan.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Bab 3, 4, dan 8.</p>
+<p><strong>Sumber:</strong> AISC 360-22; Baldogan Sac Metal (2026).</p>
+</details>
+<details><summary><h3>D. Kasus 2: Kapasitas Kritis dan Manfaat Pemasangan Palang Pengaku</h3></summary>
+<p><strong>Catatan:</strong> P_cr tiang kanopi dan lonjakan kapasitas bila ujung atas ditahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Dampak rekayasa perubahan faktor K.</p>
+<h4>Poin bahasan</h4><ul><li>K=2,10 memberi P_cr terbatas.</li><li>Ikat ujung atas ke dinding turunkan K ke ~0,8–1,0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio kenaikan Euler = (2,10 / K_baru)^2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sebelum dan sesudah diikat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada K=2,10, P_cr = 84,0 kN (P_all n=2,5: 33,6 kN). Ikat ke dinding (K=1,0) turunkan KL/r ke 89,2 (Johnson!). Latihan: kenaikan Euler jika K=2,10 ke 1,05? (kunci: 4,0x).</p>
+<h4>Batas Cakupan</h4><p>Sambungan pengikat tahan gaya lateral bracing.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Bab 11 dan 12.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 7.</p>
+</details>
+<details><summary><h3>E. Pelajaran Utama dan Daftar Audit Dua Kasus</h3></summary>
+<p><strong>Catatan:</strong> Poin kunci tiap proyek kolom.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Evaluasi berurutan K -> r_min -> KL/r -> rezim -> n.</p>
+<h4>Poin bahasan</h4><ul><li>Pakai d_r untuk ulir.</li><li>K desain konservatif.</li><li>Cek transisi sebelum rumus akhir.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>5 langkah baku analisis kolom.</p>
+<h4>Rumus &amp; prosedur</h4><p>L_e -> r_min -> KL/r -> Euler/Johnson -> P_all.</p>
+<h4>Contoh &amp; latihan</h4><p>K dan KL/r adalah penentu utama keberhasilan desain kolom. Latihan: langkah paling sering salah dilakukan pemula? (kunci: memakai K=1 atau memakai d nominal ulir).</p>
+<h4>Batas Cakupan</h4><p>Menutup studi kasus utama.</p>
+<h4>Keterkaitan</h4><p>Mengarah ke Bab 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>F. Ringkasan Verifikasi Akhir Dua Kasus Studi Kolom</h3></summary>
+<p><strong>Catatan:</strong> Checklist akhir sebelum hasil studi diteruskan ke produksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pastikan tidak ada langkah K, r_min, D/t, atau rezim terlewat.</p>
+<h4>Poin bahasan</h4><ul><li>Kasus 1: d_r=28, K=2,0, Euler, n=3,97 (LULUS).</li><li>Kasus 2: D/t=20 (non-slender), K=2,10, KL/r=186,9 <= 200 (Euler).</li><li>Rekomendasi: perkuat sambungan atas kanopi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Lembar audit akhir studi kasus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek ulang tiap angka P_cr dengan skrip independen.</p>
+<h4>Contoh &amp; latihan</h4><p>Perubahan kecil K atau r bisa memindah rezim Euler-Johnson. Latihan: kesimpulan teknis bila beban atap kanopi naik 50%? (kunci: wajib perbesar pipa atau ikat ujung atas).</p>
+<h4>Batas Cakupan</h4><p>Tidak mencakup desain angkur beton.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 14 menuju Bab 15.</p>
+<p><strong>Sumber:</strong> AISC 360-22; Budynas & Nisbett (2020).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 15: Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson; Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson; Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson; Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: interpolasi antarbaris, baris beban terdekat, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson diambil kasus yang memuat latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel, lalu latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan grafik Standar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, tegangan kerja terbesar, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson diambil kasus yang memuat latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman, lalu latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan faktor Keamanannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: deformasi permanen, umur pakai tersisa, jadwal pemeriksaan berkala</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson yang memuat latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: ketersediaan suku cadang, ukuran pasang dan suaian, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson yang memuat latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, sumber selisih utama, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson yang memuat latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: koreksi setempat yang sah, diameter dalam dan luar tertukar, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson yang memuat latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson untuk dipakai pada bab berikutnya, "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 15: Latihan Menentukan Apakah Satu Batang Ditentukan oleh Euler atau Johnson</h2></summary>
+<p><strong>Catatan:</strong> Latihan terpandu mengasah ketepatan memilih rumus pada berbagai material dan tumpuan.</p>
+<details><summary><h3>A. Algoritma Tiga Langkah Penentu Rezim Kolom</h3></summary>
+<p><strong>Catatan:</strong> Flowchart ringkas tanpa tebakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Klasifikasi sembarang kolom < 1 menit.</p>
+<h4>Poin bahasan</h4><ul><li>1) (KL/r)_1 = sqrt(2*pi^2*E/Sy).</li><li>2) KL/r aktual.</li><li>3) >= batas -> Euler; < batas -> Johnson.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Nilai batas bergantung E dan Sy.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis kedua angka berdampingan sebelum memilih rumus.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=400, E=200 GPa -> (KL/r)_1=99,3. Latihan: kuningan E=100 GPa, Sy=200 MPa? (kunci: 99,3).</p>
+<h4>Batas Cakupan</h4><p>Kriteria transisi klasik Shigley/Johnson.</p>
+<h4>Keterkaitan</h4><p>Memperkuat Bab 4 dan 5.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
+</details>
+<details><summary><h3>B. Latihan Kasus 1: Mengubah Kondisi Ujung pada Batang Identik</h3></summary>
+<p><strong>Catatan:</strong> Satu batang berpindah rezim hanya karena ubah tumpuan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Interaksi langsung antara K dan rumus.</p>
+<h4>Poin bahasan</h4><ul><li>L=1200, r=10, Sy=250 (batas 125,7).</li><li>K=2,0 -> 240 (Euler).</li><li>K=1,0 -> 120 (Johnson).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Perubahan rezim akibat ubah K.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung ulang KL/r tiap kali tumpuan berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>K=0,65 turunkan KL/r ke 78 (Johnson). Latihan: rezim bila K=1,2? (kunci: KL/r=144, Euler).</p>
+<h4>Batas Cakupan</h4><p>Pakai K desain untuk kapasitas akhir.</p>
+<h4>Keterkaitan</h4><p>Menekankan Bab 3.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3.</p>
+</details>
+<details><summary><h3>C. Latihan Kasus 2: Mengganti Material pada Geometri Tetap</h3></summary>
+<p><strong>Catatan:</strong> Perubahan Sy mengubah rezim tanpa mengubah E.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung ulang (KL/r)_1 tiap ganti grade.</p>
+<h4>Poin bahasan</h4><ul><li>KL/r=110 tetap.</li><li>A36 (batas 125,7): Johnson.</li><li>Sy=500 (batas 88,9): Euler.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pergeseran batas transisi akibat Sy.</p>
+<h4>Rumus &amp; prosedur</h4><p>Perbarui (KL/r)_1 sebelum hitung ulang.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada KL/r=110: A36 memberi 154,2 MPa (Johnson) vs Sy=500 memberi 163,1 MPa (Euler). Latihan: beda persen keduanya? (kunci: hanya +5,8%).</p>
+<h4>Batas Cakupan</h4><p>Baja kuat mubazir di zona langsing.</p>
+<h4>Keterkaitan</h4><p>Memperjelas Subbab 4E.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Fig. 4-25.</p>
+</details>
+<details><summary><h3>D. Latihan Kasus 3: Pemeriksaan Silang Kesalahan Memakai Rumus Terbalik</h3></summary>
+<p><strong>Catatan:</strong> Magnitudo galat bila Euler keliru dipakai di KL/r=60.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Bahaya fatal salah klasifikasi rezim.</p>
+<h4>Poin bahasan</h4><ul><li>KL/r=60, Sy=250 MPa.</li><li>Johnson benar: 221,5 MPa.</li><li>Euler keliru: 548,3 MPa.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Perbandingan sigma_Euler vs sigma_Johnson.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek kewajaran akhir: sigma_cr <= Sy.</p>
+<h4>Contoh &amp; latihan</h4><p>Selisih di KL/r=60: Johnson 221,5 vs Euler 548,3 MPa. Latihan: persen over-prediction? (kunci: +147,5%).</p>
+<h4>Batas Cakupan</h4><p>Cek akhir menangkap salah rezim.</p>
+<h4>Keterkaitan</h4><p>Mencegah salah hitung Bab 12.</p>
+<p><strong>Sumber:</strong> Beer et al. (2020).</p>
+</details>
+<details><summary><h3>E. Latihan Mandiri Lima Soal Ringkas dengan Kunci</h3></summary>
+<p><strong>Catatan:</strong> Bank latihan cepat mandiri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Penguasaan penuh transisi Euler-Johnson.</p>
+<h4>Poin bahasan</h4><ul><li>E=200 GPa (baja), 69 GPa (alu).</li><li>Tentukan (KL/r)_1, KL/r, rezim, sigma_cr.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Latihan mandiri terukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ikuti algoritma Subbab 15A.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=300, L=1800, r=15, K=1 -> batas 114,7, KL/r=120 -> Euler -> 137,1 MPa. Latihan: alu Sy=276, KL/r=60? (kunci: batas 70,2 -> Johnson -> 175,1 MPa).</p>
+<h4>Batas Cakupan</h4><p>Gunakan satuan MPa dan mm.</p>
+<h4>Keterkaitan</h4><p>Menutup latihan penentu rezim.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 16: Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa; Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa; Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa; Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Keamanan Tekuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, kelas toleransi komponen, kode seri katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa yang memuat faktor Keamanan Tekuk: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Keamanan Tekuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Keamanan Tekuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: data ukur lapangan, keputusan terima atau hitung ulang, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa yang memuat faktor Keamanan Tekuk: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Keamanan Tekuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Keamanan Tekuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: satuan tertukar, baris tabel bergeser, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa yang memuat faktor Keamanan Tekuk: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Keamanan Tekuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises: energi distorsi menyamai uji tarik uniaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Pada akhir subbab, pembaca sanggup membedakan faktor Keamanan Tekuk dari mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: rekaman alasan teknis, rekaman alasan teknis, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Keamanan Tekuk dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Keamanan Tekuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Pada akhir subbab, pembaca sanggup membedakan faktor Keamanan Tekuk dari mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: jari-jari fillet (mm), torsi terpasang (N·m), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Keamanan Tekuk dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Keamanan Tekuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Keamanan Tekuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, sifat material pada suhu kerja, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa diambil kasus yang memuat faktor Keamanan Tekuk, lalu faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Keamanan Tekuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Keamanan Tekuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk faktor Keamanan Tekuk</li>
-    <li>Pokok mengapa Lebih Besar dari Faktor Luluh Biasa pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pembulatan ukuran ke standar, data beban dan putaran, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (faktor Keamanan Tekuk; mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Keamanan Tekuk dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Keamanan Tekuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa untuk dipakai pada bab berikutnya, "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details><summary><h2>Bab 16: Faktor Keamanan Tekuk dan Mengapa Lebih Besar dari Faktor Luluh Biasa</h2></summary>
+<p><strong>Catatan:</strong> Alasan memilih n_tekuk jauh lebih tinggi daripada desain tarik/luluh statik.</p>
+<details><summary><h3>A. Sifat Katastropik Tanpa Peringatan pada Kegagalan Tekuk</h3></summary>
+<p><strong>Catatan:</strong> Luluh tarik memberi peringatan vs runtuh tekuk mendadak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Filosofi n = 2,5–4,0 untuk kolom.</p>
+<h4>Poin bahasan</h4><ul><li>Tarik liat memanjang perlahan.</li><li>Tekuk melengkung seketika.</li><li>Peka terhadap cacat kelurusan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>n_tekuk = P_cr / P_izin.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai n lebih tinggi untuk kolom dibanding batang tarik.</p>
+<h4>Contoh &amp; latihan</h4><p>Tarik baja n=1,5 vs tekan utama n=2,5–3,5. Latihan: dua sumber ketidakpastian besar pada kolom? (kunci: kelurusan awal dan eksentrisitas beban).</p>
+<h4>Batas Cakupan</h4><p>Nilai n spesifik mengikuti kode proyek.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 9 dan 13.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.3; AISC 360-22.</p>
+</details>
+<details><summary><h3>B. Rekomendasi Faktor Keamanan Berdasarkan Aplikasi</h3></summary>
+<p><strong>Catatan:</strong> Rentang n praktis struktur, mesin, dan alat angkat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan n proporsional terhadap risiko.</p>
+<h4>Poin bahasan</h4><ul><li>AISC ASD: ~1,67.</li><li>Mesin industri: 2,5–3,5.</li><li>Alat angkat: 3,5–5,0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rentang n desain kolom.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih n dari konsekuensi gagal dan mutu inspeksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Dongkrak/crane butuh n lebih tinggi dari kaki rak gudang. Latihan: P_all bila P_cr=120 kN, n=3,0? (kunci: 40,0 kN).</p>
+<h4>Batas Cakupan</h4><p>Rujuk standar wajib untuk sertifikasi.</p>
+<h4>Keterkaitan</h4><p>Dipakai pada Bab 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020); ASME BTH-1.</p>
+</details>
+<details><summary><h3>C. Konsep Desain dengan Ketidakpastian Variabel (Sensitivitas n)</h3></summary>
+<p><strong>Catatan:</strong> Dampak ketidakpastian K dan beban terhadap sisa margin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Uji apakah n=2,0 cukup aman.</p>
+<h4>Poin bahasan</h4><ul><li>Error K +20% menggerus P_cr Euler 30,6%.</li><li>Beban kejut +40% menghabiskan n=2,0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Margin tersisa pasca-deviasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji skenario terburuk (K +15%, beban +20%).</p>
+<h4>Contoh &amp; latihan</h4><p>P_cr=100, P=50 (n=2,0) dengan deviasi tersebut menyisakan n efektif 1,26. Latihan: sisa n bila P=30 kN? (kunci: 2,52).</p>
+<h4>Batas Cakupan</h4><p>Pendekatan deterministik sederhana.</p>
+<h4>Keterkaitan</h4><p>Cegah rasa aman semu.</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 1.</p>
+</details>
+<details><summary><h3>D. Menghindari Pemakaian Faktor Keamanan Ganda yang Boros</h3></summary>
+<p><strong>Catatan:</strong> ASD (faktor tunggal n) vs LRFD (faktor beban + phi_c).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jangan mencampur kedua filosofi.</p>
+<h4>Poin bahasan</h4><ul><li>ASD: P <= P_cr / n.</li><li>LRFD: gamma*P <= phi_c*P_cr.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>ASD vs LRFD.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih satu filosofi secara konsisten.</p>
+<h4>Contoh &amp; latihan</h4><p>Beban sudah dikali 1,2D+1,6L jangan dibagi lagi n=1,67. Latihan: filosofi lazim buku Shigley? (kunci: faktor keamanan tunggal n).</p>
+<h4>Batas Cakupan</h4><p>Rujuk kode struktur gedung.</p>
+<h4>Keterkaitan</h4><p>Konsistensi disiplin desain.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Chapter B & E.</p>
+</details>
+<details><summary><h3>E. Ringkasan Pemilihan Faktor Keamanan Kolom</h3></summary>
+<p><strong>Catatan:</strong> Dokumentasi alasan angka n dalam laporan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Prinsip konservatisme terukur.</p>
+<h4>Poin bahasan</h4><ul><li>Cantumkan sumber standar n.</li><li>Catat apakah kejut sudah masuk.</li><li>Catat toleransi kelurusan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Justifikasi n.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis 1 kalimat alasan di samping n.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 'n=3,0 untuk alat angkat beban statik.' Latihan: apakah n=1,2 layak untuk dongkrak? (kunci: tidak, terlalu kecil).</p>
+<h4>Batas Cakupan</h4><p>Menutup kolom konsentris standar.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 17.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Bab 1 & 4.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 17: Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh; Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh; Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh; Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, biaya dan ketersediaan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh yang memuat tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Ke depan, hasilnya diteruskan ke "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: gaya tangensial (N), putaran poros (rpm), sudut tekan (derajat)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem von Mises 15 persen lebih akurat pada geser murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Pada akhir subbab, pembaca sanggup membedakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: distribusi beban tidak merata, pengaruh beban kejut, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh diambil kasus yang memuat tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja, lalu tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya, kekeliruan khas pembaca adalah tertukar antara tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan asumsi Pemakaiannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Pada akhir subbab, pembaca sanggup membedakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, pemeriksaan defleksi atau kekakuan, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: pembulatan ke arah aman, pembulatan ke arah aman, satuan kepala kolom</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh yang memuat tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh untuk dipakai pada bab berikutnya, "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 17: Tekuk Lokal Dinding Tipis Profil Sekilas di Luar Rumus Kolom Utuh</h2></summary>
+<p><strong>Catatan:</strong> Profil berdinding tipis dapat melipat lokal sebelum seluruh batang menekuk.</p>
+<details><summary><h3>A. Perbedaan Tekuk Global (Kolom Utuh) vs Tekuk Lokal (Dinding/Flens)</h3></summary>
+<p><strong>Catatan:</strong> Kerutan lokal pada kaleng atau sayap WF tipis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Euler/Johnson mengasumsikan penampang tak berubah bentuk.</p>
+<h4>Poin bahasan</h4><ul><li>Global: sumbu batang bergeser utuh.</li><li>Lokal: dinding melipat setempat.</li><li>Terjadi pada b/t atau D/t sangat besar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>b/t = rasio lebar terhadap tebal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek b/t dan D/t terhadap AISC Table B4.1a.</p>
+<h4>Contoh &amp; latihan</h4><p>Kaleng tipis remuk lokal saat satu lekukan kecil muncul. Latihan: dua profil rawan tekuk lokal? (kunci: pipa sangat tipis dan sayap kanal tipis).</p>
+<h4>Batas Cakupan</h4><p>Lebar efektif penuh di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menjaga batas Subbab 5D.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Table B4.1a.</p>
+</details>
+<details><summary><h3>B. Batas Rasio D/t pada Tabung Bulat Berongga (HSS)</h3></summary>
+<p><strong>Catatan:</strong> Cek cepat menghindari kerutan dinding pipa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kapan pipa aman memakai Euler/Johnson.</p>
+<h4>Poin bahasan</h4><ul><li>AISC: D/t <= 0,11*(E/Sy).</li><li>Baja Sy=250, E=200 GPa -> batas ~88.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>D/t = rasio diameter luar terhadap tebal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek D/t tiap pipa tekan.</p>
+<h4>Contoh &amp; latihan</h4><p>Sy=350, E=200 GPa -> batas D/t=62,9. Pipa 100x5 mm (D/t=20) aman. Latihan: pipa 200x2 mm? (kunci: D/t=100 > 62,9, rawan lokal).</p>
+<h4>Batas Cakupan</h4><p>Aluminium memiliki batas berbeda.</p>
+<h4>Keterkaitan</h4><p>Verifikasi kasus Bab 14C.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Table B4.1a.</p>
+</details>
+<details><summary><h3>C. Batas Rasio b/t pada Sayap dan Badan Profil I/WF serta Kotak</h3></summary>
+<p><strong>Catatan:</strong> Elemen unstiffened vs stiffened.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Sisi kotak lebih tahan kerut dari ujung flens bebas.</p>
+<h4>Poin bahasan</h4><ul><li>Unstiffened: batas b/t lebih ketat.</li><li>Stiffened: ditopang dua tepi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>lambda_r = batas kelangsingan elemen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek status slender sebelum rumus kolom utuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Kotak las dari pelat sangat tipis rawan tekuk lokal sebelum P_cr global. Latihan: lebih tahan sisi kotak atau ujung sayap bebas? (kunci: sisi kotak).</p>
+<h4>Batas Cakupan</h4><p>Reduksi AISC Sec. E7 di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Subbab 10A.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. B4 & E7.</p>
+</details>
+<details><summary><h3>D. Strategi Mencegah Tekuk Lokal dengan Rusuk dan Lipatan Tepi</h3></summary>
+<p><strong>Catatan:</strong> Naikkan kekakuan dinding tipis tanpa menebalkan seluruh profil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Fungsi lip pada baja ringan C-channel.</p>
+<h4>Poin bahasan</h4><ul><li>Lip menambah inersia tepi.</li><li>Diafragma internal/stiffener.</li><li>Perkecil lebar bebas b.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Stiffener / lip pengaku tepi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tambahkan tekukan bibir atau rusuk pada pelat b/t besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Profil baja ringan atap selalu berbibir tekuk di ujung sayap. Latihan: alasan bodi mobil berlekuk? (kunci: mencegah tekuk lokal pelat tipis).</p>
+<h4>Batas Cakupan</h4><p>Cold-formed steel rujuk AISI S100.</p>
+<h4>Keterkaitan</h4><p>Koneksi otomotif dan struktur ringan.</p>
+<p><strong>Sumber:</strong> AISI S100; Ashby (2017).</p>
+</details>
+<details><summary><h3>E. Ringkasan Batas Verifikasi Elemen Dinding Tipis</h3></summary>
+<p><strong>Catatan:</strong> Tiga cek cepat sebelum memercayai Euler/Johnson.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hindari keruntuhan lokal tak terduga.</p>
+<h4>Poin bahasan</h4><ul><li>D/t pipa.</li><li>b/t pelat/sayap.</li><li>Beralih ke AISC E7 atau tebalkan dinding bila lewat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prasyarat kolom utuh.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat rasio D/t atau b/t di dekat A dan I.</p>
+<h4>Contoh &amp; latihan</h4><p>Catatan 'D/t=20 <= 88 (non-slender)' memastikan validitas. Latihan: risiko jika D/t=120 dipaksa Euler murni? (kunci: over-prediction, tekuk lokal duluan).</p>
+<h4>Batas Cakupan</h4><p>Pengantar ringkas.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 18.</p>
+<p><strong>Sumber:</strong> AISC 360-22.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 18: Kolom dengan Beban Eksentris dan Rumus Secan Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kolom dengan Beban Eksentris dan Rumus Secan Sekilas; Kolom dengan Beban Eksentris dan Rumus Secan Sekilas; Kolom dengan Beban Eksentris dan Rumus Secan Sekilas; Kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom dengan Beban Eksentris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kolom dengan Beban Eksentris</li>
-    <li>Pokok rumus Secan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, ukuran akhir siap gambar, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — kolom dengan Beban Eksentris; rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom dengan Beban Eksentris dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom dengan Beban Eksentris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Ke depan, hasilnya diteruskan ke "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom dengan Beban Eksentris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kolom dengan Beban Eksentris</li>
-    <li>Pokok rumus Secan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, daerah larangan ekstrapolasi, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (kolom dengan Beban Eksentris; rumus Secan Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom dengan Beban Eksentris dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom dengan Beban Eksentris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom dengan Beban Eksentris tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kolom dengan Beban Eksentris</li>
-    <li>Pokok rumus Secan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: faktor keamanan akibat gagal, pencatatan angka penentu, faktor keamanan akibat gagal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (kolom dengan Beban Eksentris; rumus Secan Sekilas: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom dengan Beban Eksentris dan Rumus Secan Sekilas diambil kasus yang memuat kolom dengan Beban Eksentris, lalu kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom dengan Beban Eksentris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom dengan Beban Eksentris dan Rumus Secan Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara kolom dengan Beban Eksentris dan rumus Secan Sekilas: Kriteria Batas Aman, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom dengan Beban Eksentris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kolom dengan Beban Eksentris</li>
-    <li>Pokok rumus Secan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: pola kegagalan tipikal, panas berlebih, panas berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (kolom dengan Beban Eksentris; rumus Secan Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom dengan Beban Eksentris dan Rumus Secan Sekilas diambil kasus yang memuat kolom dengan Beban Eksentris, lalu kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom dengan Beban Eksentris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom dengan Beban Eksentris dan Rumus Secan Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara kolom dengan Beban Eksentris dan rumus Secan Sekilas: Mode Gagal yang Harus Dicegah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Pada akhir subbab, pembaca sanggup membedakan kolom dengan Beban Eksentris dari rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kolom dengan Beban Eksentris</li>
-    <li>Pokok rumus Secan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, perkakas pemasangan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — kolom dengan Beban Eksentris; rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom dengan Beban Eksentris dan Rumus Secan Sekilas diambil kasus yang memuat kolom dengan Beban Eksentris, lalu kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom dengan Beban Eksentris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom dengan Beban Eksentris dan Rumus Secan Sekilas dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara kolom dengan Beban Eksentris dan rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom dengan Beban Eksentris dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kolom dengan Beban Eksentris</li>
-    <li>Pokok rumus Secan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, rumus perkiraan kasar, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — kolom dengan Beban Eksentris; rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom dengan Beban Eksentris dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom dengan Beban Eksentris yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom dengan Beban Eksentris dan Rumus Secan Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kolom dengan Beban Eksentris dan Rumus Secan Sekilas untuk dipakai pada bab berikutnya, "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom dengan Beban Eksentris dan Rumus Secan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kolom dengan Beban Eksentris dan Rumus Secan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details><summary><h2>Bab 18: Kolom dengan Beban Eksentris dan Rumus Secan Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Solusi analitik eksak kolom tekan P pada jarak eksentrisitas e.</p>
+<details><summary><h3>A. Persamaan Secant untuk Tegangan Tekan Maksimum</h3></summary>
+<p><strong>Catatan:</strong> Rumus klasik beban eksentris tanpa iterasi diferensial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung sigma_max di serat tertekan tengah bentang.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_max = (P/A)*[1 + (e*c/r^2)*sec((KL/(2r))*sqrt(P/(EA)))].</li><li>Suku sec menangkap amplifikasi P-delta.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>e = eksentrisitas; c = jarak serat terluar; r = jari-jari girasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Argumen fungsi sec (1/cos) WAJIB dalam RADIAN!</p>
+<h4>Contoh &amp; latihan</h4><p>Salah mode DEG membuat cos~1 dan gagal menangkap amplifikasi. Latihan: e*c/r^2 persegi h=60 (c=30, r^2=300), e=5 mm? (kunci: 0,50).</p>
+<h4>Batas Cakupan</h4><p>Berlaku elastis sebelum sigma_max = Sy.</p>
+<h4>Keterkaitan</h4><p>Memperdalam Bab 9.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (4-50); Hibbeler (2017), Sec. 13.4.</p>
+</details>
+<details><summary><h3>B. Menghitung Beban Luluh Eksentris secara Iteratif</h3></summary>
+<p><strong>Catatan:</strong> Solusi numerik P saat sigma_max = Sy.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pencarian P dengan goal-seek/biseksi.</p>
+<h4>Poin bahasan</h4><ul><li>P selalu < P_cr Euler.</li><li>e*c/r^2 besar menurunkan kapasitas tajam.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>P_y,ecc = beban pemicu luluh pertama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tebak P < P_cr, sesuaikan hingga sigma_max = Sy.</p>
+<h4>Contoh &amp; latihan</h4><p>e*c/r^2=0,5 dapat memangkas kapasitas menengah 30–40%. Latihan: apakah superposisi linear sah untuk P_y,ecc? (kunci: tidak, non-linear).</p>
+<h4>Batas Cakupan</h4><p>Pasca-luluh tidak dibahas.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 6.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017); Beer et al. (2020).</p>
+</details>
+<details><summary><h3>C. Hubungan Rumus Secant dengan Kurva Desain Eksentrisitas</h3></summary>
+<p><strong>Catatan:</strong> Keluarga kurva e*c/r^2 = 0, 0,1, 0,5, 1,0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Estimasi cepat tanpa iterasi trigonometri.</p>
+<h4>Poin bahasan</h4><ul><li>Mendekati Euler di KL/r tinggi.</li><li>Di KL/r pendek, eksentrisitas sangat merugikan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keluarga kurva Secant.</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca kurva sesuai e*c/r^2 aktual.</p>
+<h4>Contoh &amp; latihan</h4><p>Bahkan e*c/r^2=0,10 menurunkan kolom KL/r=40 sekitar 10%. Latihan: rezim paling terpengaruh e*c/r^2? (kunci: kolom pendek-menengah).</p>
+<h4>Batas Cakupan</h4><p>Asumsi kedua ujung sendi.</p>
+<h4>Keterkaitan</h4><p>Memperjelas Bab 9.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Fig. 13-17.</p>
+</details>
+<details><summary><h3>D. Pendekatan Interaksi Sederhana Aksial + Lentur</h3></summary>
+<p><strong>Catatan:</strong> Alternatif praktis (P/P_all) + (M_max/M_all) <= 1,0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Persamaan interaksi beban lateral + aksial.</p>
+<h4>Poin bahasan</h4><ul><li>Sederhana tanpa iterasi secan.</li><li>Umumnya konservatif dengan faktor amplifikasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio interaksi <= 1,0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jumlahkan rasio pemanfaatan aksial dan lentur.</p>
+<h4>Contoh &amp; latihan</h4><p>Rasio 0,40 + 0,50 = 0,90 <= 1,0 (aman). Latihan: 0,60 + 0,55? (kunci: 1,15 > 1,0, GAGAL).</p>
+<h4>Batas Cakupan</h4><p>Interaksi penuh AISC H1-1 di Teknik Sipil.</p>
+<h4>Keterkaitan</h4><p>Alternatif praktis lapangan.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. H1.</p>
+</details>
+<details><summary><h3>E. Cek Kewajaran Angka dan Satuan Radian pada Secan</h3></summary>
+<p><strong>Catatan:</strong> Cegah jebakan mode derajat kalkulator/Excel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Argumen wajib di bawah pi/2 (1,5708 rad).</p>
+<h4>Poin bahasan</h4><ul><li>Saat P -> P_cr, argumen -> pi/2 -> sec -> tak hingga.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>0 <= argumen < 1,5708 rad.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji P=0,9*P_cr: sec harus > 6.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila sec keluar 1,001 maka mode kalkulator salah (DEG). Latihan: nilai sec(pi/2*sqrt(0,9))? (kunci: ~12,4).</p>
+<h4>Batas Cakupan</h4><p>Kesalahan paling sering pada secan.</p>
+<h4>Keterkaitan</h4><p>Menutup beban eksentris.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 19: Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit; Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit; Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit; Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batang Tekan Rangka Berujung Terjepit Sebagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: perubahan warna permukaan, perubahan warna permukaan, umur pakai tersisa</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit yang memuat batang Tekan Rangka Berujung Terjepit Sebagian: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batang Tekan Rangka Berujung Terjepit Sebagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Ke depan, hasilnya diteruskan ke "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batang Tekan Rangka Berujung Terjepit Sebagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kode seri katalog, batas putaran katalog, perkakas pemasangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batang Tekan Rangka Berujung Terjepit Sebagian dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batang Tekan Rangka Berujung Terjepit Sebagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batang Tekan Rangka Berujung Terjepit Sebagian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: data ukur lapangan, rumus perkiraan kasar, pembanding dua kriteria</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit yang memuat batang Tekan Rangka Berujung Terjepit Sebagian: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batang Tekan Rangka Berujung Terjepit Sebagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batang Tekan Rangka Berujung Terjepit Sebagian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, pemeriksaan sebelum rakit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit yang memuat batang Tekan Rangka Berujung Terjepit Sebagian: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batang Tekan Rangka Berujung Terjepit Sebagian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batang Tekan Rangka Berujung Terjepit Sebagian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: penentu akhir suku cadang, angka terpilih untuk gambar kerja, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit diambil kasus yang memuat batang Tekan Rangka Berujung Terjepit Sebagian, lalu batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batang Tekan Rangka Berujung Terjepit Sebagian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Pada akhir subbab, pembaca sanggup membedakan batang Tekan Rangka Berujung Terjepit Sebagian dari k pada Rentang Sendi Jepit: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), tegangan izin (MPa), modul atau diametral pitch</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batang Tekan Rangka Berujung Terjepit Sebagian dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batang Tekan Rangka Berujung Terjepit Sebagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batang Tekan Rangka Berujung Terjepit Sebagian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batang Tekan Rangka Berujung Terjepit Sebagian</li>
-    <li>Pokok k pada Rentang Sendi Jepit pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: distribusi beban tidak merata, sifat material pada suhu kerja, sifat material pada suhu kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (batang Tekan Rangka Berujung Terjepit Sebagian; k pada Rentang Sendi Jepit: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batang Tekan Rangka Berujung Terjepit Sebagian dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batang Tekan Rangka Berujung Terjepit Sebagian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit untuk dipakai pada bab berikutnya, "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 19: Batang Tekan Rangka Berujung Terjepit Sebagian dan K pada Rentang Sendi Jepit</h2></summary>
+<p><strong>Catatan:</strong> Kasus nyata di antara sendi murni (K=1,0) dan jepit sempurna (K=0,5).</p>
+<details><summary><h3>A. Konsep Sambungan Semi-Rigid dan Nilai K Antara 0,65 dan 1,0</h3></summary>
+<p><strong>Catatan:</strong> Mayoritas sambungan mesin berada di antara sendi dan jepit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih K realistis tanpa ekstrem.</p>
+<h4>Poin bahasan</h4><ul><li>Gusset las: K ~ 0,75–0,85.</li><li>Baut tunggal: K=1,0.</li><li>Balok ujung kaku menurunkan K -> 0,65.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>G_A, G_B = rasio kekakuan relatif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Non-sway dengan balok ujung kaku: K ~ 0,70–0,85.</p>
+<h4>Contoh &amp; latihan</h4><p>Las gusset rangka mesin umumnya memakai K=0,85. Latihan: ragu antara 0,80 dan 1,0, pilih mana? (kunci: 1,0).</p>
+<h4>Batas Cakupan</h4><p>Nomogram alignment chart di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menindaklanjuti Bab 12B.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 7.</p>
+</details>
+<details><summary><h3>B. Rasio Kekakuan Balok-ke-Kolom pada Portal Tertahan</h3></summary>
+<p><strong>Catatan:</strong> Kolom kaku di balok lentur hampir seperti sendi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pengaruh ketebalan balok ujung terhadap K kolom.</p>
+<h4>Poin bahasan</h4><ul><li>Balok tipis ikut berputar -> K -> 1,0.</li><li>Balok masif -> K -> 0,65.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio EI/L kolom vs balok.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tinjau kekakuan relatif kedua ujung A dan B.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa besar dilas ke pelat penutup tipis nyaris tak terjepit. Latihan: efek mempertebal balok atas terhadap K kolom? (kunci: K turun mendekati 0,65).</p>
+<h4>Batas Cakupan</h4><p>Konseptual-praktis.</p>
+<h4>Keterkaitan</h4><p>Cegah jepit semu.</p>
+<p><strong>Sumber:</strong> Gere & Goodno (2018), Sec. 11.4.</p>
+</details>
+<details><summary><h3>C. Pengaruh Pelat Dasar (Base Plate) pada Kaki Kolom</h3></summary>
+<p><strong>Catatan:</strong> 2 baut dekat sumbu vs 4 baut berjarak lebar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Apakah kaki kolom boleh dianggap jepit sebagian.</p>
+<h4>Poin bahasan</h4><ul><li>2 baut di tengah = sendi.</li><li>4 baut sudut pelat tebal = tahan momen parsial.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pinned vs fixed base.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai 4 angkur lebar bila ingin K < 1,0.</p>
+<h4>Contoh &amp; latihan</h4><p>Pelat tipis 2 baut tak menahan momen goyangan. Latihan: posisi angkur paling kuat menahan momen? (kunci: jarak terjauh dari sumbu netral).</p>
+<h4>Batas Cakupan</h4><p>Desain beton/angkur di Teknik Sipil.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 14C.</p>
+<p><strong>Sumber:</strong> AISC Design Guide 1.</p>
+</details>
+<details><summary><h3>D. Pendekatan Aman untuk Desain Awal Rangka Mesin</h3></summary>
+<p><strong>Catatan:</strong> Aturan sederhana memakai K=1,0 pada rangka berpengaku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mempercepat desain dengan margin alami.</p>
+<h4>Poin bahasan</h4><ul><li>Menghilangkan risiko over-prediction.</li><li>Turunkan ke 0,80 hanya setelah verifikasi kekakuan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Konservatisme terukur.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai tiap hitungan braced frame dengan K=1,0.</p>
+<h4>Contoh &amp; latihan</h4><p>Lulus di K=1,0 tak perlu membuang waktu membuktikan jepit parsial. Latihan: keuntungan audit K=1,0? (kunci: mudah disetujui tanpa pembuktian kekakuan sambungan).</p>
+<h4>Batas Cakupan</h4><p>Khusus non-sway frame.</p>
+<h4>Keterkaitan</h4><p>Efisiensi rekayasa.</p>
+<p><strong>Sumber:</strong> AISC 360-22; Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>E. Ringkasan Rentang K Praktis untuk Rangka</h3></summary>
+<p><strong>Catatan:</strong> Tabel singkat pin hingga jepit kuat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menempatkan detail sambungan ke kisaran K tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Pin/baut tunggal: 1,0.</li><li>Las gusset sedang: 0,80–0,90.</li><li>Jepit masif 4 angkur: 0,65–0,75.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kisaran K praktis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat tipe fisik sambungan di samping angka K.</p>
+<h4>Contoh &amp; latihan</h4><p>Tulis 'K=0,85 (las gusset non-sway)'. Latihan: rentang K tiang bebas atas? (kunci: 2,0–2,10).</p>
+<h4>Batas Cakupan</h4><p>Sway frame: K >= 1,0.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 20.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 7.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 20: Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler; Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler; Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler; Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: daftar periksa satu halaman, diameter dalam dan luar tertukar, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler yang memuat tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Ke depan, hasilnya diteruskan ke "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, angka terpilih untuk gambar kerja, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler yang memuat tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: gaya tangensial (N), putaran poros (rpm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, sifat material pada suhu kerja, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemeriksaan defleksi atau kekakuan, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler untuk dipakai pada bab berikutnya, "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details><summary><h2>Bab 20: Tekuk Batang Berpenampang Terbuka Tipis Sekilas Bahaya di Luar Rumus Euler</h2></summary>
+<p><strong>Catatan:</strong> Profil C, Z, dan siku tipis dapat terpuntir sebelum menekuk murni.</p>
+<details><summary><h3>A. Mekanisme Tekuk Torsional dan Lentur-Torsional</h3></summary>
+<p><strong>Catatan:</strong> Profil terbuka ber-J kecil mudah terpuntir di bawah beban aksial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Beda tekuk lentur murni Euler vs tekuk terpuntir.</p>
+<h4>Poin bahasan</h4><ul><li>GJ penampang terbuka sangat rendah.</li><li>Pusat geser != pusat berat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pusat geser vs pusat berat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Waspadai puntiran pada profil terbuka bebas.</p>
+<h4>Contoh &amp; latihan</h4><p>Kanal C tipis melengkung sekaligus memuntir. Latihan: lebih kebal puntir, kanal C atau kotak SHS? (kunci: kotak SHS).</p>
+<h4>Batas Cakupan</h4><p>Warping C_w di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Melengkapi batas cakupan awal.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); AISC 360-22, Sec. E4.</p>
+</details>
+<details><summary><h3>B. Perbandingan Kekakuan Puntir Penampang Terbuka vs Tertutup</h3></summary>
+<p><strong>Catatan:</strong> Lompatan ratusan kali lipat konstanta J saat penampang ditutup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pilih tabung/kotak untuk kolom rawan puntir.</p>
+<h4>Poin bahasan</h4><ul><li>Terbuka: J ~ sum(b*t^3/3).</li><li>Tertutup: J ~ 4*A_m^2 / sum(s/t).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>J = konstanta torsi Saint-Venant (mm^4).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai SHS/RHS/CHS pada kolom bebas tanpa penahan puntir.</p>
+<h4>Contoh &amp; latihan</h4><p>Las penutup celah pipa menaikkan kekakuan puntir puluhan hingga ratusan kali. Latihan: alasan rangka pintu berprofil tertutup? (kunci: jauh lebih kaku terhadap puntiran).</p>
+<h4>Batas Cakupan</h4><p>Rujuk AISC E4 untuk profil terbuka.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan keunggulan pipa dan kotak.</p>
+<p><strong>Sumber:</strong> Beer et al. (2020); AISC 360-22.</p>
+</details>
+<details><summary><h3>C. Kapan Rumus Euler Cukup Aman untuk Profil Terbuka</h3></summary>
+<p><strong>Catatan:</strong> Simetri ganda WF umumnya cukup stabil terhadap puntiran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cek simetri penampang sebelum Euler murni.</p>
+<h4>Poin bahasan</h4><ul><li>WF punya pusat geser tepat di pusat berat.</li><li>Kanal/siku tipis wajib waspada puntiran.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Simetri ganda vs tunggal vs asimetris.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prioritaskan WF/SHS/CHS bila memakai Euler-Johnson sederhana.</p>
+<h4>Contoh &amp; latihan</h4><p>Kolom WF gudang umumnya gagal lentur sumbu y duluan. Latihan: dua profil terbuka simetri tunggal? (kunci: kanal C dan profil T).</p>
+<h4>Batas Cakupan</h4><p>Pengantar kualitatif.</p>
+<h4>Keterkaitan</h4><p>Memperkuat Subbab 10D.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. E4.</p>
+</details>
+<details><summary><h3>D. Menambah Pengaku Puntir (Cross-Bracing / Tie-Rod)</h3></summary>
+<p><strong>Catatan:</strong> Cegah rotasi sayap dengan pengikat tengah panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hentikan mode puntir secara murah.</p>
+<h4>Poin bahasan</h4><ul><li>Mengunci rotasi memangkas K_z*L menjadi separuh.</li><li>Kapasitas torsional melonjak tajam.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Torsional bracing.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pasang palang pengikat penahan putar sayap.</p>
+<h4>Contoh &amp; latihan</h4><p>Sag rod di antara kanal C menahan puntiran sekaligus lendutan sumbu lemah. Latihan: efek menutup satu sisi kanal C dengan pelat? (kunci: berubah jadi penampang tertutup super kaku).</p>
+<h4>Batas Cakupan</h4><p>Detail di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 11.</p>
+<p><strong>Sumber:</strong> AISC Design Guide 9; AISI S100.</p>
+</details>
+<details><summary><h3>E. Ringkasan Kewaspadaan Penampang Terbuka Tipis</h3></summary>
+<p><strong>Catatan:</strong> Tiga rambu bahaya sebelum memakai Euler pada profil terbuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hindari kegagalan terpuntir mendadak.</p>
+<h4>Poin bahasan</h4><ul><li>Profil C/Z/L/T tipis?</li><li>Beban di luar pusat geser?</li><li>Tanpa penahan puntir?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rambu bahaya tekuk torsional.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bila >= 2 rambu menyala, ganti profil tertutup atau cek AISC E4.</p>
+<h4>Contoh &amp; latihan</h4><p>Ganti siku tipis ke SHS langsung meniadakan risiko torsional. Latihan: keunggulan pipa bundar vs kanal C? (kunci: simetri penuh & torsi sangat tinggi).</p>
+<h4>Batas Cakupan</h4><p>Menutup tekuk khusus.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 21.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); AISC 360-22.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 21: Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya; Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya; Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya; Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penguat Tengah Batang Tekan Panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk penguat Tengah Batang Tekan Panjang</li>
-    <li>Pokok pembagian Panjang Efektifnya pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: sifat material pada suhu kerja, beban kerja terukur, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — penguat Tengah Batang Tekan Panjang; pembagian Panjang Efektifnya: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya yang memuat penguat Tengah Batang Tekan Panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguat Tengah Batang Tekan Panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Ke depan, hasilnya diteruskan ke "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penguat Tengah Batang Tekan Panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk penguat Tengah Batang Tekan Panjang</li>
-    <li>Pokok pembagian Panjang Efektifnya pada subbab ini</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan tegangan yang terjadi, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (penguat Tengah Batang Tekan Panjang; pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya yang memuat penguat Tengah Batang Tekan Panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguat Tengah Batang Tekan Panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penguat Tengah Batang Tekan Panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk penguat Tengah Batang Tekan Panjang</li>
-    <li>Pokok pembagian Panjang Efektifnya pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: baris beban terdekat, daerah larangan ekstrapolasi, baris beban terdekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — penguat Tengah Batang Tekan Panjang; pembagian Panjang Efektifnya: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya yang memuat penguat Tengah Batang Tekan Panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penguat Tengah Batang Tekan Panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penguat Tengah Batang Tekan Panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk penguat Tengah Batang Tekan Panjang</li>
-    <li>Pokok pembagian Panjang Efektifnya pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, batas defleksi fungsional, pencatatan angka penentu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — penguat Tengah Batang Tekan Panjang; pembagian Panjang Efektifnya: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya diambil kasus yang memuat penguat Tengah Batang Tekan Panjang, lalu penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguat Tengah Batang Tekan Panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil penguat Tengah Batang Tekan Panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk penguat Tengah Batang Tekan Panjang</li>
-    <li>Pokok pembagian Panjang Efektifnya pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: retak permukaan, panas berlebih, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — penguat Tengah Batang Tekan Panjang; pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya diambil kasus yang memuat penguat Tengah Batang Tekan Panjang, lalu penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguat Tengah Batang Tekan Panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penguat Tengah Batang Tekan Panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk penguat Tengah Batang Tekan Panjang</li>
-    <li>Pokok pembagian Panjang Efektifnya pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: alternatif merek setara, batas putaran katalog, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — penguat Tengah Batang Tekan Panjang; pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya diambil kasus yang memuat penguat Tengah Batang Tekan Panjang, lalu penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data penguat Tengah Batang Tekan Panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya untuk dipakai pada bab berikutnya, "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 21: Penguat Tengah Batang Tekan Panjang dan Pembagian Panjang Efektifnya</h2></summary>
+<p><strong>Catatan:</strong> Membagi bentang panjang menjadi segmen pendek lewat cincin, gusset, atau palang pengikat.</p>
+<details><summary><h3>A. Pembagian Sama Panjang: Menurunkan L_e ke L/2 dan L/3</h3></summary>
+<p><strong>Catatan:</strong> Kenaikan kuadratik P_cr Euler terhadap jumlah segmen N.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung kenaikan saat dibagi N segmen sama.</p>
+<h4>Poin bahasan</h4><ul><li>N=2 -> 4x; N=3 -> 9x (rezim Euler).</li><li>Akhirnya dibatasi luluh Sy (Johnson).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>N = jumlah segmen sama panjang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung ulang KL/r dan cek perpindahan ke Johnson.</p>
+<h4>Contoh &amp; latihan</h4><p>KL/r=240 dibagi 2 jadi 120 (naik besar); dibagi 4 jadi 60 tertahan Sy. Latihan: alasan penguat berlebih akhirnya jenuh? (kunci: dibatasi luluh tekan Sy).</p>
+<h4>Batas Cakupan</h4><p>Batas fisik Bab 11.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Bab 5, 11, dan 22.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017); Beer et al. (2020).</p>
+</details>
+<details><summary><h3>B. Desain Cincin Pengarah (Guide Bushings) pada Batang Tekan Panjang</h3></summary>
+<p><strong>Catatan:</strong> Bushing tengah mencegah tekuk batang ulir/poros panjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Clearance cukup rapat agar menahan simpangan lateral.</p>
+<h4>Poin bahasan</h4><ul><li>Bushing bertumpu di rangka kokoh.</li><li>Celah besar membiarkan batang melengkung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Clearance radial bushing pengarah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pasang tetap di dekat titik tengah bentang.</p>
+<h4>Contoh &amp; latihan</h4><p>Penyangga tengah lipat CNC mencegah tekuk sekaligus whipping. Latihan: dampak clearance terlalu longgar? (kunci: gagal membentuk simpul tekuk tepat waktu).</p>
+<h4>Batas Cakupan</h4><p>Periksa gesek dan keausan bushing.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Subbab 8B dan 8D.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>C. Mengatur Jarak Penguat untuk Batang Berpenampang Tidak Simetris</h3></summary>
+<p><strong>Catatan:</strong> Pasang penguat lebih rapat pada sumbu lemah y-y saja.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Samakan KL/r kedua sumbu hemat biaya.</p>
+<h4>Poin bahasan</h4><ul><li>N_y >= r_x / r_y (bila L_x=L_y).</li><li>Hindari pengaku tak perlu di sumbu kuat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>N_y = jumlah segmen sumbu lemah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung r_x/r_y untuk kebutuhan minimum pengaku.</p>
+<h4>Contoh &amp; latihan</h4><p>r_x=60, r_y=20 (rasio 3) -> butuh 2 pengaku tengah (3 segmen). Latihan: r_x=50, r_y=25? (kunci: 2 segmen / 1 pengaku tengah).</p>
+<h4>Batas Cakupan</h4><p>Perhatikan akses ruang Subbab 11D.</p>
+<h4>Keterkaitan</h4><p>Optimasi bracing hemat material.</p>
+<p><strong>Sumber:</strong> AISC 360-22.</p>
+</details>
+<details><summary><h3>D. Cek Kekakuan dan Stabilitas Batang Penguat Sendiri</h3></summary>
+<p><strong>Catatan:</strong> Pastikan bracing tak menekuk duluan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Ukuran minimum bracing memakai aturan 2%.</p>
+<h4>Poin bahasan</h4><ul><li>Palang juga batang tekan.</li><li>Jaga KL/r bracing <= 200.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>P_brace = 0,02 * P_kolom.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek tekuk bracing terhadap 0,02*P_kolom.</p>
+<h4>Contoh &amp; latihan</h4><p>Kolom 300 kN -> bracing kuat minimal 6 kN. Latihan: mengapa kabel baja tipis hanya menahan tarik? (kunci: kekakuan lentur EI mendekati nol).</p>
+<h4>Batas Cakupan</h4><p>Rujuk AISC Appendix 6.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Subbab 11C.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Appendix 6.</p>
+</details>
+<details><summary><h3>E. Evaluasi Biaya: Tebalkan Kolom vs Tambah Penguat Tengah</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan bobot baja dan biaya fabrikasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pilih opsi termurah sesuai ruang.</p>
+<h4>Poin bahasan</h4><ul><li>Penguat: hemat bahan, tambah biaya las.</li><li>Perbesar profil: cepat pasang, ruang terbuka.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Total biaya = material + fabrikasi + pasang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kedua opsi sebelum membekukan gambar.</p>
+<h4>Contoh &amp; latihan</h4><p>Struktur tertutup pilih penguat; kaki terbuka pilih pipa lebih besar. Latihan: kapan perbesar pipa menang? (kunci: akses ruang terbuka wajib dan produksi satuan).</p>
+<h4>Batas Cakupan</h4><p>Spesifik pabrik.</p>
+<h4>Keterkaitan</h4><p>Menutup optimasi penguat tengah.</p>
+<p><strong>Sumber:</strong> Ashby (2017); Boothroyd et al. (2011).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 22: Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain; Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain; Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain; Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Pada akhir subbab, pembaca sanggup membedakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan beban tak pasti, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Ke depan, hasilnya diteruskan ke "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: panas berlebih, panas berlebih, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: kelas toleransi komponen, alternatif merek setara, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain diambil kasus yang memuat kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan, lalu kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: sumber selisih utama, toleransi selisih persen, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain diambil kasus yang memuat kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan, lalu kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Pada akhir subbab, pembaca sanggup membedakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: alasan kandidat gugur, penentu akhir suku cadang, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain yang memuat kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: torsi terpasang (N·m), torsi terpasang (N·m), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain diambil kasus yang memuat kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, lalu kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain untuk dipakai pada bab berikutnya, "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 22: Kolom Pendek Gemuk yang Ditentukan Luluh Tekan Murni sebagai Batas Bawah Desain</h2></summary>
+<p><strong>Catatan:</strong> Batas bawah kurva kolom saat KL/r sangat kecil dan gagal beralih ke luluh tekan murni.</p>
+<details><summary><h3>A. Karakteristik Kolom Pendek (KL/r &lt;= 20–30)</h3></summary>
+<p><strong>Catatan:</strong> Tidak ada fenomena tekuk pada penyangga gemuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung kapasitas luluh murni P_y = Sy * A.</p>
+<h4>Poin bahasan</h4><ul><li>Tegangan merata P/A.</li><li>Pada Sy=250, KL/r=20 -> Johnson 98,7% dari Sy.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>P_y = Sy,c * A (N).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai P_all = Sy*A/n langsung bila KL/r <= 20.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja Sy=250, E=200 GPa, KL/r=20 -> Johnson 246,8 MPa. Latihan: selisih persen di KL/r=10? (kunci: ~0,3%).</p>
+<h4>Batas Cakupan</h4><p>Beban konsentris tanpa takik tajam.</p>
+<h4>Keterkaitan</h4><p>Menutup ujung kiri kurva Bab 4–5.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 13.1.</p>
+</details>
+<details><summary><h3>B. Batas Atas Desain: Tidak Ada Geometri yang Dapat Menembus Sy</h3></summary>
+<p><strong>Catatan:</strong> P_y sebagai langit-langit mutlak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hindari pemborosan menambah pengaku di kolom pendek.</p>
+<h4>Poin bahasan</h4><ul><li>Di bawah KL/r~30, tambah I tak menaikkan kapasitas.</li><li>Wajib tambah A atau Sy.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kapasitas mutlak = Sy * A.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil nilai terkecil antara P_cr dan Sy*A.</p>
+<h4>Contoh &amp; latihan</h4><p>Blok A=1000 mm^2 Sy=250 takkan melebihi 250 kN walau dikelilingi 10 pengaku. Latihan: dua cara menaikkan kapasitas? (kunci: tambah A atau naikkan Sy).</p>
+<h4>Batas Cakupan</h4><p>Material rapuh gunakan Suc.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 7.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-11.</p>
+</details>
+<details><summary><h3>C. Pemendekan Elastis Aksial (delta = P*L / AE)</h3></summary>
+<p><strong>Catatan:</strong> Pemendekan tinggi kolom pendek di bawah beban.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cek toleransi tinggi penyangga presisi.</p>
+<h4>Poin bahasan</h4><ul><li>delta = P*L / (E*A).</li><li>Umumnya < 0,1% panjang pada baja.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>delta = pemendekan aksial (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai satuan N dan mm.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja L=200, A=1000, P=100 kN memendek 0,10 mm. Latihan: jika diganti aluminium E=69 GPa? (kunci: 0,29 mm).</p>
+<h4>Batas Cakupan</h4><p>Di bawah batas luluh.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan stabilitas ke deformasi aksial.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017), Sec. 4.2.</p>
+</details>
+<details><summary><h3>D. Efek Tekanan Tumpu (Bearing) pada Pelat Tumpuan Ujung</h3></summary>
+<p><strong>Catatan:</strong> Mencegah kaki kolom menghancurkan lantai beton.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Hitung ukuran minimum base plate.</p>
+<h4>Poin bahasan</h4><ul><li>Beton jauh lebih lemah dari baja (~20–35 MPa).</li><li>A_base >= P / sigma_b,izin.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>A_base = luas pelat dasar minimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa tegangan tumpu pada material terlemah di bawah kaki.</p>
+<h4>Contoh &amp; latihan</h4><p>200 kN di beton batas 10 MPa butuh min 20.000 mm^2 (~150x150 mm). Latihan: bila beban 360 kN? (kunci: 190x190 mm).</p>
+<h4>Batas Cakupan</h4><p>Tebal lentur pelat rujuk AISC DG1.</p>
+<h4>Keterkaitan</h4><p>Aspek sambungan lantai.</p>
+<p><strong>Sumber:</strong> AISC Design Guide 1.</p>
+</details>
+<details><summary><h3>E. Ringkasan Batas Bawah Kolom Pendek</h3></summary>
+<p><strong>Catatan:</strong> Tiga cek blok/tiang gemuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menutup spektrum KL/r=0 hingga 200.</p>
+<h4>Poin bahasan</h4><ul><li>Cek KL/r <= 20.</li><li>Cek P_all = Sy*A/n.</li><li>Cek tumpu lantai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Verifikasi kolom gemuk.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat kegagalan dikendalikan luluh murni.</p>
+<h4>Contoh &amp; latihan</h4><p>Blok 100 mm diameter 50 mm (KL/r=8) dirancang berdasar Sy*A dan tumpu. Latihan: batas KL/r ketika tekuk mulai nyata? (kunci: > 20–30).</p>
+<h4>Batas Cakupan</h4><p>Menutup kolom pendek.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 23.</p>
+<p><strong>Sumber:</strong> Beer et al. (2020).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 23: Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas; Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas; Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas; Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</li>
-    <li>Kegiatan pokok: menghitung pembanding dari rumus paling sederhana yang tersedia</li>
-    <li>Data kunci: pembanding dua kriteria, sumber selisih utama, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Ke depan, hasilnya diteruskan ke "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, pembacaan alat ukur, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: alasan kandidat gugur, margin keamanan terpilih, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas yang memuat pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: sudut tekan (derajat), lebar muka (mm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas yang memuat pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: distribusi beban tidak merata, faktor beban aplikasi, batas tegangan izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas diambil kasus yang memuat pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja, lalu pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas untuk dipakai pada bab berikutnya, "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 23: Pemeriksaan Batang Tekan Pipa Berisi Fluida Bertekanan Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Pengaruh tekanan dalam pipa terhadap kestabilan tekuk pipa panjang.</p>
+<details><summary><h3>A. Efek Stiffening Tekanan Dalam pada Kolom Pipa Tertutup Ujung</h3></summary>
+<p><strong>Catatan:</strong> Konsep gaya tekan efektif P_eff pada pipa bertekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami kontribusi tekanan fluida internal.</p>
+<h4>Poin bahasan</h4><ul><li>P_eff = P_aksial + p*A_in.</li><li>Tinjau keseimbangan pipa bersama fluida.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>P_eff = gaya tekan efektif pipa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi P_eff terhadap P_cr pipa.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa lurus tertutup bertekanan tinggi bisa menekuk bila P_eff > P_cr. Latihan: komponen kedua dalam P_eff pipa fluida? (kunci: p * A_in).</p>
+<h4>Batas Cakupan</h4><p>Flow-induced buckling di rumpun Fluida dan Getaran.</p>
+<h4>Keterkaitan</h4><p>Aplikasi unik kolom pipa.</p>
+<p><strong>Sumber:</strong> Timoshenko & Gere (1961); ASME B31.3.</p>
+</details>
+<details><summary><h3>B. Beban Tambahan akibat Berat Fluida dan Ekspansi Termal</h3></summary>
+<p><strong>Catatan:</strong> Gaya tekan termal bila pipa panas dilarang memanjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Bahaya tekuk termal pada pipa uap dan rel.</p>
+<h4>Poin bahasan</h4><ul><li>P_termal = E*A*alpha*Delta_T.</li><li>Baja Delta_T=100 C -> 240 MPa!</li></ul>
+<h4>Definisi &amp; notasi</h4><p>alpha = koefisien muai termal (1/C).</p>
+<h4>Rumus &amp; prosedur</h4><p>Sediakan loop ekspansi atau sambungan geser.</p>
+<h4>Contoh &amp; latihan</h4><p>Pipa baja terkunci dipanaskan 100 C mengalami 240 MPa tekan. Latihan: untuk Delta_T=50 C? (kunci: 120 MPa).</p>
+<h4>Batas Cakupan</h4><p>Fleksibilitas pipa rujuk ASME B31.3.</p>
+<h4>Keterkaitan</h4><p>Contoh klasik tekuk termal.</p>
+<p><strong>Sumber:</strong> ASME B31.3; Beer et al. (2020).</p>
+</details>
+<details><summary><h3>C. Tekuk Dinding Tipis akibat Tekanan Luar (Vacuum / Subsea)</h3></summary>
+<p><strong>Catatan:</strong> Kolaps cincin akibat vakum luar vs tekuk kolom utuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Fungsi stiffening rings pada tangki vakum.</p>
+<h4>Poin bahasan</h4><ul><li>Tekanan luar memipihkan dinding.</li><li>Tidak terprediksi rumus Euler batang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tekanan kolaps kritis p_cr.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan ASME BPVC Sec. VIII Div. 1 UG-28.</p>
+<h4>Contoh &amp; latihan</h4><p>Tangki tipis bisa remuk saat dikosongkan tanpa katup udara. Latihan: satu alat pengaman vakum tangki? (kunci: vacuum breaker valve).</p>
+<h4>Batas Cakupan</h4><p>Di luar cakupan kolom utuh.</p>
+<h4>Keterkaitan</h4><p>Melengkapi batas cakupan awal.</p>
+<p><strong>Sumber:</strong> ASME BPVC Sec. VIII Div. 1.</p>
+</details>
+<details><summary><h3>D. Peran Penopang (Pipe Guides) untuk Menjaga Stabilitas Pipa</h3></summary>
+<p><strong>Catatan:</strong> Guide mengizinkan muai aksial namun menahan gerak lateral.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Jarak maksimum antar-pipe guide.</p>
+<h4>Poin bahasan</h4><ul><li>Memotong L_e mencegah tekuk.</li><li>Jangan menjepit aksial terlalu ketat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>L_guide = jarak antar-guide.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jarak agar KL/r aman dari P_eff.</p>
+<h4>Contoh &amp; latihan</h4><p>Guide rutin menjaga pipa uap tetap lurus saat memuai. Latihan: beda pipe anchor vs pipe guide? (kunci: anchor mengunci semua arah, guide izinkan geser aksial).</p>
+<h4>Batas Cakupan</h4><p>Bellows rujuk EJMA.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Bab 11 dan 21.</p>
+<p><strong>Sumber:</strong> EJMA Standards; ASME B31.3.</p>
+</details>
+<details><summary><h3>E. Ringkasan Kewaspadaan Desain Pipa Tekan</h3></summary>
+<p><strong>Catatan:</strong> Tiga cek kunci pipa bertekanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Kapan kode ASME B31 wajib dirujuk.</p>
+<h4>Poin bahasan</h4><ul><li>Cek termal.</li><li>Cek D/t dan risiko vakum.</li><li>Pasang pipe guide.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Integrasi stabilitas dan perpipaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan ASME B31 untuk pipa bertekanan tinggi.</p>
+<h4>Contoh &amp; latihan</h4><p>Jangan perlakukan pipa uap panjang sebagai batang baja biasa. Latihan: kode standar utama perpipaan proses? (kunci: ASME B31.3).</p>
+<h4>Batas Cakupan</h4><p>Pengantar sekilas.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 24.</p>
+<p><strong>Sumber:</strong> ASME B31.3.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 24: Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ketika Lurus Menjadi Bengkok: Tekuk Kolom dan Stabilitas" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin; Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin; Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin; Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tekuk kolom dan stabilitas batang tekan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: modul atau diametral pitch, putaran poros (rpm), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin diambil kasus yang memuat pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, lalu pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Ke depan, hasilnya diteruskan ke "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</li>
-    <li>Kegiatan pokok: memeriksa dimensi tiap suku sebelum angka dimasukkan</li>
-    <li>Data kunci: batas tegangan izin, asumsi beban statis ekivalen, asumsi beban statis ekivalen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin diambil kasus yang memuat pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja, lalu pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: data beban dan putaran, pemeriksaan tegangan yang terjadi, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin yang memuat pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises: energi distorsi menyamai uji tarik uniaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</li>
-    <li>Kegiatan pokok: menginterpolasi di antara dua baris yang berurutan</li>
-    <li>Data kunci: kurva faktor koreksi, kurva faktor koreksi, nomor tabel dan edisi standar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: faktor keamanan akibat gagal, kriteria kekakuan, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin diambil kasus yang memuat pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman, lalu pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: keausan berlebih, deformasi permanen, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin yang memuat pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin. Hal-hal di luar itu, termasuk perluasan ke tekuk torsional dan tekuk lempeng/shell mendalam (di luar cakupan seri ini), serta tidak membahas stabilitas struktur dinamik (milik rumpun Getaran Mekanik), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kekuatan Material dan Teori Kegagalan. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 24: Pemeriksaan Kelangsingan Batang Diagonal Rangka Mesin</h2></summary>
+<p><strong>Catatan:</strong> Praktik akhir kelangsingan dan stabilitas batang diagonal rangka mesin.</p>
+<details><summary><h3>A. Pemetaan Gaya Aksial pada Batang Diagonal (Tarik vs Tekan)</h3></summary>
+<p><strong>Catatan:</strong> Diagonal mana yang tertekan saat beban berbalik arah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Evaluasi semua arah beban agar tak salah pilih batang kritis.</p>
+<h4>Poin bahasan</h4><ul><li>Beban bolak-balik memaksa SEMUA diagonal dirancang tekan.</li><li>Kabel hanya menahan tarik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Cross-bracing X: tekan vs tarik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek semua kombinasi arah beban.</p>
+<h4>Contoh &amp; latihan</h4><p>Siku kaku berbagi beban tarik-tekan. Latihan: keuntungan X-bracing vs satu diagonal tunggal? (kunci: mampu menahan beban bolak-balik secara simetris).</p>
+<h4>Batas Cakupan</h4><p>Gaya batang di buku Statika.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan ke sistem rangka utuh.</p>
+<p><strong>Sumber:</strong> Hibbeler (2017); AISC 360-22.</p>
+</details>
+<details><summary><h3>B. Menghitung KL/r Batang Diagonal dengan r_min (Termasuk Sumbu z)</h3></summary>
+<p><strong>Catatan:</strong> Wajib pakai r_z pada siku tunggal diagonal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Cek terhadap batas AISC 200.</p>
+<h4>Poin bahasan</h4><ul><li>L_diag = sqrt(dx^2 + dy^2).</li><li>Las gusset: K = 0,85–1,0.</li><li>Siku tunggal wajib r_z.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>KL/r <= 200.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung L_diag / r_min * K.</p>
+<h4>Contoh &amp; latihan</h4><p>L50x50x5 (r_z=9,7), L=1500, K=1 -> KL/r=154,6 (<= 200, Euler). Latihan: bila L=2100 mm? (kunci: 216,5 > 200, GAGAL).</p>
+<h4>Batas Cakupan</h4><p>Pertimbangkan SHS bila akses las mudah.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Subbab 10D.</p>
+<p><strong>Sumber:</strong> AISC 360-22, Sec. E2.</p>
+</details>
+<details><summary><h3>C. Mengurangi KL/r Batang Diagonal Panjang dengan Titik Sambung Tengah</h3></summary>
+<p><strong>Catatan:</strong> Perpotongan X sebagai simpul penahan lateral.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Potong panjang tekuk separuhnya lewat baut/las tengah.</p>
+<h4>Poin bahasan</h4><ul><li>Batang tarik menahan batang tekan di titik silang.</li><li>L_eff turun 0,5*L_diag (kapasitas 4x).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Mid-point restraint X-bracing.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan kedua diagonal benar-benar terikat di titik silang.</p>
+<h4>Contoh &amp; latihan</h4><p>Kasus L=2100 mm (216,5 gagal) turun menjadi 108,2 (lulus & masuk Johnson!). Latihan: apakah bersilang tanpa baut memberi tahanan? (kunci: tidak).</p>
+<h4>Batas Cakupan</h4><p>Baut silang wajib kencang.</p>
+<h4>Keterkaitan</h4><p>Aplikasi Bab 11 dan 21.</p>
+<p><strong>Sumber:</strong> AISC 360-22; Mott et al. (2018).</p>
+</details>
+<details><summary><h3>D. Pemeriksaan Akhir Beban Kritis Diagonal dan Faktor Keamanan</h3></summary>
+<p><strong>Catatan:</strong> Hitung P_cr diagonal dan verifikasi n.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tutup desain dengan bukti numerik lengkap.</p>
+<h4>Poin bahasan</h4><ul><li>Pilih Euler atau Johnson.</li><li>P_cr = sigma_cr * A.</li><li>n = P_cr / P_diag >= n_target.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>n_target >= 2,5.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun satu tabel verifikasi seluruh batang tekan rangka.</p>
+<h4>Contoh &amp; latihan</h4><p>L50x50x5 (A=480, r_z=9,7), L=1500, KL/r=154,6 -> sigma_cr=82,6 MPa, P_cr=39,64 kN. Pada 12 kN, n=3,30. Latihan: P_all bila n=2,5? (kunci: 15,86 kN).</p>
+<h4>Batas Cakupan</h4><p>Cek las/baut ujung diagonal terpisah.</p>
+<h4>Keterkaitan</h4><p>Mengakhiri pemeriksaan praktis rangka.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020); AISC 360-22.</p>
+</details>
+<details><summary><h3>E. Peta Lanjut Estafet Pengetahuan Rumpun Kekuatan Material</h3></summary>
+<p><strong>Catatan:</strong> Benang merah Buku 38–41 menuju kelelahan (Buku 42).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menempatkan seluruh alat statik pada peta keandalan mesin.</p>
+<h4>Poin bahasan</h4><ul><li>Buku 38: kegagalan statik.</li><li>Buku 39: konsentrasi tegangan Kt.</li><li>Buku 40: defleksi balok.</li><li>Buku 41: tekuk kolom.</li><li>Selanjutnya Buku 42: kelelahan (fatigue).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Empat pilar statik desain mesin.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan terpadu sebelum berlanjut ke beban siklik.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros transmisi lengkap dievaluasi dengan Buku 38, 39, 40, lalu Buku 42. Latihan: rujukan utama untuk jutaan siklus beban? (kunci: Buku 42).</p>
+<h4>Batas Cakupan</h4><p>Penutup seluruh cakupan Buku 41.</p>
+<h4>Keterkaitan</h4><p>Membuka transisi menuju Buku 42 (Kelelahan).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), 11th ed.; Hibbeler (2017), 10th ed.</p>
+</details>
 </details>
