@@ -1,275 +1,238 @@
 <h1>Pohon Keputusan dan Nilai Harap Keputusan</h1>
 
-<h2>Daftar Bab Buku 38</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / Rumpun 08. Matematika Terapan / Cabang 06. Analisis Keputusan dan Permainan / Blueprint Buku 38.</p>
 
-<p><strong>Batas Cakupan:</strong> Buku 38 pohon keputusan, nilai harap, dan keputusan berurutan; kriteria risiko umum menjadi milik Buku 37, teori peluang beserta nilai harapnya menjadi milik cabang Probabilitas.</p>
+<p><strong>Sumber Utama Terverifikasi:</strong> <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
+
+<h2>Daftar Bab Buku 38</h2>
+<ol>
+  <li>Bab 1: Gagasan pohon keputusan</li>
+  <li>Bab 2: Simbol pada pohon</li>
+  <li>Bab 3: Menghitung nilai harap simpul peluang</li>
+  <li>Bab 4: Menelusuri balik pohon</li>
+  <li>Bab 5: Memilih cabang terbaik</li>
+  <li>Bab 6: Pohon tiga tahap</li>
+  <li>Bab 7: Nilai informasi tambahan</li>
+  <li>Bab 8: Nilai informasi sempurna</li>
+  <li>Bab 9: Memutuskan membeli informasi</li>
+  <li>Bab 10: Peluang hasil survei</li>
+  <li>Bab 11: Pohon dengan keputusan menunggu</li>
+  <li>Bab 12: Tabel hasil dan peluang</li>
+  <li>Bab 13: Kesalahan umum pohon keputusan</li>
+  <li>Bab 14: Latihan pohon dua tahap</li>
+  <li>Bab 15: Latihan nilai informasi</li>
+  <li>Bab 16: Soal cerita peluncuran produk</li>
+  <li>Bab 17: Menaksir manfaat informasi</li>
+  <li>Bab 18: Kajian kasus perluasan pabrik bertahap</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan pohon keputusan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui keputusan berurutan; Contoh dua tahap; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pohon keputusan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kerangka pengambilan keputusan berurutan di bawah ketidakpastian menggunakan diagram pohon. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Keputusan berurutan</h3></summary>
+  <summary><h3>A. Pengertian masalah keputusan berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan berurutan secara tepat dalam rangkaian gagasan pohon keputusan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keputusan berurutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami situasi di mana satu keputusan hari ini membuka pilihan dan kejadian acak di masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok keputusan berurutan dalam gagasan pohon keputusan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian masalah keputusan berurutan: Keputusan → Ketidakpastian → Keputusan Lanjutan.</li>
+    <li>Memahami situasi di mana satu keputusan hari ini membuka pilihan dan kejadian acak di masa depan.</li>
+    <li>Contoh acuan: Perusahaan memilih survei pasar dulu sebelum memutuskan bangun pabrik besar atau kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan berurutan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (keputusan berurutan) diurai lebih dulu, sebab kekeliruan pada gagasan pohon keputusan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keputusan → Ketidakpastian → Keputusan Lanjutan (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan berurutan.</p>
+  <p>Gambarkan urutan kronologis dari kiri ke kanan sesuai waktu kejadian nyata.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan berurutan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Keputusan → Ketidakpastian → Keputusan Lanjutan sesuai konteks pengertian masalah keputusan berurutan.</li>
+    <li>Jalankan langkah analisis: Gambarkan urutan kronologis dari kiri ke kanan sesuai waktu kejadian nyata.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Perusahaan memilih survei pasar dulu sebelum memutuskan bangun pabrik besar atau kecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pohon keputusan yang memuat keputusan berurutan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada keputusan berurutan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Perusahaan memilih survei pasar dulu sebelum memutuskan bangun pabrik besar atau kecil.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan berurutan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan berurutan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Beri satu contoh keputusan berurutan dalam karier atau bisnis.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pohon keputusan. Ruang subbab berikutnya ("Contoh dua tahap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1A mencakup pengertian masalah keputusan berurutan dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan berurutan meletakkan bekal bagi seluruh rangkaian gagasan pohon keputusan. Ke depan, hasilnya diteruskan ke "Contoh dua tahap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keputusan berurutan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 1A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh dua tahap</h3></summary>
+  <summary><h3>B. Perbedaan keputusan dan kejadian acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua tahap secara tepat dalam rangkaian gagasan pohon keputusan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua tahap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memisahkan pilihan yang dikendalikan penuh oleh pengambil keputusan dari hasil di luar kendali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua tahap dalam gagasan pohon keputusan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perbedaan keputusan dan kejadian acak: Alternatif d_i (kontrol) vs State S_j (acak).</li>
+    <li>Memisahkan pilihan yang dikendalikan penuh oleh pengambil keputusan dari hasil di luar kendali.</li>
+    <li>Contoh acuan: Ukuran pabrik (Besar/Kecil) adalah keputusan, sedangkan permintaan pasar (Tinggi/Rendah) adalah acak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua tahap dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (contoh dua tahap) diurai lebih dulu, sebab kekeliruan pada gagasan pohon keputusan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Alternatif d_i (kontrol) vs State S_j (acak) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua tahap bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Beri label jelas pada setiap cabang kontrol dan cabang peluang.</p>
   <ul>
-    <li>Tulis ulang soal contoh dua tahap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Alternatif d_i (kontrol) vs State S_j (acak) sesuai konteks perbedaan keputusan dan kejadian acak.</li>
+    <li>Jalankan langkah analisis: Beri label jelas pada setiap cabang kontrol dan cabang peluang.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Ukuran pabrik (Besar/Kecil) adalah keputusan, sedangkan permintaan pasar (Tinggi/Rendah) adalah acak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon keputusan diambil kasus yang memuat contoh dua tahap, lalu contoh dua tahap dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ukuran pabrik (Besar/Kecil) adalah keputusan, sedangkan permintaan pasar (Tinggi/Rendah) adalah acak.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua tahap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua tahap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Klasifikasikan lima peristiwa pada peluncuran produk baru.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pohon keputusan. Ruang subbab sebelumnya ("Keputusan berurutan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1B mencakup perbedaan keputusan dan kejadian acak dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan berurutan" sebagai bekal masuk; tanpa bekal itu, contoh dua tahap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan pohon keputusan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 1B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengapa pohon unggul dibanding tabel payoff</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan pohon keputusan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pohon keputusan.</p>
+  <p>Menunjukkan kemampuan pohon memvisualisasikan strategi bertahap yang sulit ditulis di tabel datar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan pohon keputusan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengapa pohon unggul dibanding tabel payoff: Tabel: 1 tahap; Pohon: multi-tahap.</li>
+    <li>Menunjukkan kemampuan pohon memvisualisasikan strategi bertahap yang sulit ditulis di tabel datar.</li>
+    <li>Contoh acuan: Survei pasar yang diikuti pilihan pabrik tidak dapat digambarkan rapi dalam satu matriks 2×2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pohon keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tabel: 1 tahap; Pohon: multi-tahap (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan pohon segera bila keputusan kedua bergantung pada informasi antara.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Tabel: 1 tahap; Pohon: multi-tahap sesuai konteks mengapa pohon unggul dibanding tabel payoff.</li>
+    <li>Jalankan langkah analisis: Gunakan pohon segera bila keputusan kedua bergantung pada informasi antara.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Survei pasar yang diikuti pilihan pabrik tidak dapat digambarkan rapi dalam satu matriks 2×2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Survei pasar yang diikuti pilihan pabrik tidak dapat digambarkan rapi dalam satu matriks 2×2.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan tabel payoff polos masih cukup memadai?</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pohon keputusan. Ruang subbab sebelumnya ("Contoh dua tahap") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1C mencakup mengapa pohon unggul dibanding tabel payoff dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua tahap" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 1C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Kriteria hasil finansial pada ujung pohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan pohon keputusan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan satuan payoff bersih seragam (juta rupiah atau NPV) di semua daun pohon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan pohon keputusan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kriteria hasil finansial pada ujung pohon: Payoff bersih = Pendapatan - Biaya tahap.</li>
+    <li>Menetapkan satuan payoff bersih seragam (juta rupiah atau NPV) di semua daun pohon.</li>
+    <li>Contoh acuan: Jika biaya survei Rp10 juta, seluruh payoff di cabang survei wajib dikurangi 10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pohon keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Payoff bersih = Pendapatan - Biaya tahap (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan seluruh biaya tahap awal sudah dikurangkan secara konsisten.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Payoff bersih = Pendapatan - Biaya tahap sesuai konteks kriteria hasil finansial pada ujung pohon.</li>
+    <li>Jalankan langkah analisis: Pastikan seluruh biaya tahap awal sudah dikurangkan secara konsisten.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika biaya survei Rp10 juta, seluruh payoff di cabang survei wajib dikurangi 10.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon keputusan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika biaya survei Rp10 juta, seluruh payoff di cabang survei wajib dikurangi 10.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan bahaya mencampur pendapatan kotor dan laba bersih.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pohon keputusan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1D mencakup kriteria hasil finansial pada ujung pohon dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan pohon keputusan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 1D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Peta langkah analisis keputusan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian gagasan pohon keputusan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar pohon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum alur lima tahap: struktur pohon, peluang, payoff, rollback, dan uji sensitivitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam gagasan pohon keputusan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Peta langkah analisis keputusan: Struktur → Peluang → Payoff → Rollback → Sensitivitas.</li>
+    <li>Merangkum alur lima tahap: struktur pohon, peluang, payoff, rollback, dan uji sensitivitas.</li>
+    <li>Contoh acuan: Lanjut ke simbol baku pada pohon keputusan di Bab 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar pohon sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (latihan menggambar pohon) diurai lebih dulu, sebab kekeliruan pada gagasan pohon keputusan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Struktur → Peluang → Payoff → Rollback → Sensitivitas (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar pohon diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ikuti urutan ini sebelum menandatangani keputusan strategis.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menggambar pohon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Struktur → Peluang → Payoff → Rollback → Sensitivitas sesuai konteks peta langkah analisis keputusan.</li>
+    <li>Jalankan langkah analisis: Ikuti urutan ini sebelum menandatangani keputusan strategis.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Lanjut ke simbol baku pada pohon keputusan di Bab 2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar pohon dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada latihan menggambar pohon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lanjut ke simbol baku pada pohon keputusan di Bab 2.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar pohon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar pohon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke simbol pada pohon di Bab 2.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pohon keputusan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1E mencakup peta langkah analisis keputusan dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar pohon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar pohon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pohon keputusan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa nilai harap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian gagasan pohon keputusan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa nilai harap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai harap dalam gagasan pohon keputusan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai harap dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa nilai harap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pohon keputusan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai harap bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa nilai harap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon keputusan diambil kasus yang memuat memeriksa nilai harap, lalu memeriksa nilai harap dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai harap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai harap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pohon keputusan. Ruang subbab sebelumnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pohon keputusan untuk dipakai pada bab berikutnya, "Simbol pada pohon". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan pohon keputusan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 1E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -278,220 +241,210 @@
 <details>
 <summary><h2>Bab 2: Simbol pada pohon</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui simpul keputusan; Simpul peluang; Daun hasil; Contoh kasus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan simbol pada pohon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Konvensi internasional tiga jenis simpul (kotak, lingkaran, segitiga) dan aturan cabang. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Simpul keputusan</h3></summary>
+  <summary><h3>A. Simpul keputusan (kotak / square)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpul keputusan secara tepat dalam rangkaian simbol pada pohon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simpul keputusan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menandai titik pilihan tempat pengambil keputusan bebas memilih satu cabang terbaik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok simpul keputusan dalam simbol pada pohon</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Simpul keputusan (kotak / square): Simpul □ → pilih cabang EMV maksimum.</li>
+    <li>Menandai titik pilihan tempat pengambil keputusan bebas memilih satu cabang terbaik.</li>
+    <li>Contoh acuan: Dari kotak awal keluar tiga cabang: Pabrik Besar, Pabrik Kecil, dan Tidak Bangun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simpul keputusan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (simpul keputusan) diurai lebih dulu, sebab kekeliruan pada simbol pada pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Simpul □ → pilih cabang EMV maksimum (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simpul keputusan.</p>
+  <p>Tulis setiap alternatif tindakan saling lepas di cabang keluar kotak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simpul keputusan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Simpul □ → pilih cabang EMV maksimum sesuai konteks simpul keputusan (kotak / square).</li>
+    <li>Jalankan langkah analisis: Tulis setiap alternatif tindakan saling lepas di cabang keluar kotak.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Dari kotak awal keluar tiga cabang: Pabrik Besar, Pabrik Kecil, dan Tidak Bangun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simbol pada pohon yang memuat simpul keputusan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada simpul keputusan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dari kotak awal keluar tiga cabang: Pabrik Besar, Pabrik Kecil, dan Tidak Bangun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simpul keputusan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simpul keputusan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Pastikan seluruh alternatif relevan sudah tercantum.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini simbol pada pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Simpul peluang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2A mencakup simpul keputusan (kotak / square) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simpul keputusan meletakkan bekal bagi seluruh rangkaian simbol pada pohon. Ke depan, hasilnya diteruskan ke "Simpul peluang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 2A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Simpul peluang</h3></summary>
+  <summary><h3>B. Simpul peluang (lingkaran / circle)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpul peluang secara tepat dalam rangkaian simbol pada pohon. Pada akhir subbab, pembaca sanggup membedakan simpul peluang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam simbol pada pohon.</p>
+  <p>Menandai peristiwa tidak pasti yang masing-masing cabangnya berbobot probabilitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok simpul peluang dalam simbol pada pohon</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Simpul peluang (lingkaran / circle): Simpul ○ → Σ p_j = 1,00.</li>
+    <li>Menandai peristiwa tidak pasti yang masing-masing cabangnya berbobot probabilitas.</li>
+    <li>Contoh acuan: Lingkaran pasar bercabang dua: Tinggi (0,60) dan Rendah (0,40), jumlah tepat 1,00.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti simpul peluang sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — simpul peluang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam simbol pada pohon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Simpul ○ → Σ p_j = 1,00 (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur simpul peluang diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tuliskan nilai probabilitas di atas tiap cabang dan pastikan berjumlah tepat 1.</p>
   <ul>
-    <li>Berangkat dari definisi simpul peluang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Simpul ○ → Σ p_j = 1,00 sesuai konteks simpul peluang (lingkaran / circle).</li>
+    <li>Jalankan langkah analisis: Tuliskan nilai probabilitas di atas tiap cabang dan pastikan berjumlah tepat 1.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Lingkaran pasar bercabang dua: Tinggi (0,60) dan Rendah (0,40), jumlah tepat 1,00.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus simpul peluang dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada simpul peluang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lingkaran pasar bercabang dua: Tinggi (0,60) dan Rendah (0,40), jumlah tepat 1,00.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data simpul peluang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang simpul peluang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa akibatnya bila probabilitas di satu lingkaran hanya berjumlah 0,90?</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini simbol pada pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Simpul keputusan") dan subbab berikutnya ("Daun hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2B mencakup simpul peluang (lingkaran / circle) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpul keputusan" sebagai bekal masuk; tanpa bekal itu, simpul peluang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Daun hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil simpul peluang sebagai bahan mentahnya.</p>
+  <p>Konsep 2B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Daun hasil</h3></summary>
+  <summary><h3>C. Simpul akhir (segitiga / terminal)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan daun hasil secara tepat dalam rangkaian simbol pada pohon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok daun hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menandai ujung suatu skenario beserta nilai hasil bersih kumulatifnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok daun hasil dalam simbol pada pohon</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Simpul akhir (segitiga / terminal): Simpul △ → nilai payoff akhir x_{ij}.</li>
+    <li>Menandai ujung suatu skenario beserta nilai hasil bersih kumulatifnya.</li>
+    <li>Contoh acuan: Jalur Besar → Pasar Tinggi berakhir di segitiga dengan nilai payoff bersih +200 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah daun hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (daun hasil) diurai lebih dulu, sebab kekeliruan pada simbol pada pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Simpul △ → nilai payoff akhir x_{ij} (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks daun hasil.</p>
+  <p>Hitung total arus kas sepanjang jalur dari akar hingga segitiga.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada daun hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Simpul △ → nilai payoff akhir x_{ij} sesuai konteks simpul akhir (segitiga / terminal).</li>
+    <li>Jalankan langkah analisis: Hitung total arus kas sepanjang jalur dari akar hingga segitiga.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jalur Besar → Pasar Tinggi berakhir di segitiga dengan nilai payoff bersih +200 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang simbol pada pohon yang memuat daun hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada daun hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jalur Besar → Pasar Tinggi berakhir di segitiga dengan nilai payoff bersih +200 juta.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada daun hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada daun hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Periksa tidak ada biaya tahap antara yang terlewat di daun.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam simbol pada pohon. Ruang subbab sebelumnya ("Simpul peluang") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2C mencakup simpul akhir (segitiga / terminal) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpul peluang" sebagai bekal masuk; tanpa bekal itu, daun hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 2C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Contoh kasus</h3></summary>
+  <summary><h3>D. Aturan saling lepas dan menyeluruh (MECE)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian simbol pada pohon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjamin setiap lingkaran peluang mencakup seluruh kemungkinan tanpa tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam simbol pada pohon</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Aturan saling lepas dan menyeluruh (MECE): Mutually Exclusive &amp; Collectively Exhaustive.</li>
+    <li>Menjamin setiap lingkaran peluang mencakup seluruh kemungkinan tanpa tumpang tindih.</li>
+    <li>Contoh acuan: Membagi permintaan menjadi Tinggi, Sedang, dan Rendah memenuhi prinsip MECE.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di simbol pada pohon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mutually Exclusive &amp; Collectively Exhaustive (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sertakan cabang 'Lainnya' bila daftar hasil belum lengkap.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Mutually Exclusive &amp; Collectively Exhaustive sesuai konteks aturan saling lepas dan menyeluruh (mece).</li>
+    <li>Jalankan langkah analisis: Sertakan cabang 'Lainnya' bila daftar hasil belum lengkap.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Membagi permintaan menjadi Tinggi, Sedang, dan Rendah memenuhi prinsip MECE.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Membagi permintaan menjadi Tinggi, Sedang, dan Rendah memenuhi prinsip MECE.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berikan satu contoh pembagian pasar yang melanggar MECE.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam simbol pada pohon. Ruang subbab sebelumnya ("Daun hasil") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2D mencakup aturan saling lepas dan menyeluruh (mece) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Daun hasil" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Konsep 2D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa nilai harap</h3></summary>
+  <summary><h3>E. Tata letak kronologis kiri ke kanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian simbol pada pohon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa nilai harap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggambar cabang secara rapi agar jalur biaya dan waktu mudah ditelusuri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam simbol pada pohon</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tata letak kronologis kiri ke kanan: Waktu t = 0 di kiri → t = T di kanan.</li>
+    <li>Menggambar cabang secara rapi agar jalur biaya dan waktu mudah ditelusuri.</li>
+    <li>Contoh acuan: Struktur rapi mempercepat proses penelusuran balik di Bab 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai harap dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa nilai harap) diurai lebih dulu, sebab kekeliruan pada simbol pada pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Waktu t = 0 di kiri → t = T di kanan (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai harap bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tutup Bab 2 sebelum menghitung nilai harap simpul peluang di Bab 3.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa nilai harap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Waktu t = 0 di kiri → t = T di kanan sesuai konteks tata letak kronologis kiri ke kanan.</li>
+    <li>Jalankan langkah analisis: Tutup Bab 2 sebelum menghitung nilai harap simpul peluang di Bab 3.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Struktur rapi mempercepat proses penelusuran balik di Bab 4.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi simbol pada pohon diambil kasus yang memuat memeriksa nilai harap, lalu memeriksa nilai harap dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Struktur rapi mempercepat proses penelusuran balik di Bab 4.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai harap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai harap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke menghitung nilai harap simpul peluang di Bab 3.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam simbol pada pohon. Ruang subbab sebelumnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2E mencakup tata letak kronologis kiri ke kanan dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal simbol pada pohon untuk dipakai pada bab berikutnya, "Menghitung nilai harap simpul peluang". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan simbol pada pohon dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 2E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -500,226 +453,210 @@
 <details>
 <summary><h2>Bab 3: Menghitung nilai harap simpul peluang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung nilai harap simpul peluang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Konsep Expected Monetary Value (EMV) pada setiap simpul lingkaran sebagai rata-rata tertimbang probabilitas. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Rumus Expected Monetary Value (EMV)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menghitung nilai harap simpul peluang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengalikan setiap hasil akhir dengan peluang kejadiannya lalu menjumlahkannya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menghitung nilai harap simpul peluang</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rumus Expected Monetary Value (EMV): EMV = Σ p_j · x_j.</li>
+    <li>Mengalikan setiap hasil akhir dengan peluang kejadiannya lalu menjumlahkannya.</li>
+    <li>Contoh acuan: Pabrik Besar: EMV = 0,60(200) + 0,40(-80) = 88 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menghitung nilai harap simpul peluang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV = Σ p_j · x_j (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Gunakan formula ini pada seluruh simpul lingkaran dari kanan ke kiri.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi EMV = Σ p_j · x_j sesuai konteks rumus expected monetary value (emv).</li>
+    <li>Jalankan langkah analisis: Gunakan formula ini pada seluruh simpul lingkaran dari kanan ke kiri.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pabrik Besar: EMV = 0,60(200) + 0,40(-80) = 88 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung nilai harap simpul peluang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pabrik Besar: EMV = 0,60(200) + 0,40(-80) = 88 juta.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung EMV Pabrik Kecil: 0,60(100) + 0,40(20) = 68 juta.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung nilai harap simpul peluang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3A mencakup rumus expected monetary value (emv) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menghitung nilai harap simpul peluang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 3A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menafsirkan EMV sebagai rata-rata jangka panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menghitung nilai harap simpul peluang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyadari EMV bukanlah angka hasil yang pasti muncul dalam satu kali eksekusi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menghitung nilai harap simpul peluang</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menafsirkan EMV sebagai rata-rata jangka panjang: EMV = rata-rata jika diulang banyak kali.</li>
+    <li>Menyadari EMV bukanlah angka hasil yang pasti muncul dalam satu kali eksekusi.</li>
+    <li>Contoh acuan: Pada Pabrik Besar (EMV=88), hasil nyata yang mungkin muncul hanya +200 atau -80, bukan 88.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung nilai harap simpul peluang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EMV = rata-rata jika diulang banyak kali (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sampaikan rentang nilai terburuk dan terbaik di samping angka EMV.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EMV = rata-rata jika diulang banyak kali sesuai konteks menafsirkan emv sebagai rata-rata jangka panjang.</li>
+    <li>Jalankan langkah analisis: Sampaikan rentang nilai terburuk dan terbaik di samping angka EMV.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada Pabrik Besar (EMV=88), hasil nyata yang mungkin muncul hanya +200 atau -80, bukan 88.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada Pabrik Besar (EMV=88), hasil nyata yang mungkin muncul hanya +200 atau -80, bukan 88.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan pengambil keputusan menolak EMV tertinggi karena takut hasil -80?</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung nilai harap simpul peluang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3B mencakup menafsirkan emv sebagai rata-rata jangka panjang dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 3B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengurangkan biaya langsung cabang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menghitung nilai harap simpul peluang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan pencatatan biaya di pangkal cabang vs langsung di terminal daun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menghitung nilai harap simpul peluang</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengurangkan biaya langsung cabang: EMV_bersih = (Σ p_j · x_j) - Biaya.</li>
+    <li>Membedakan pencatatan biaya di pangkal cabang vs langsung di terminal daun.</li>
+    <li>Contoh acuan: Mengurangkan biaya survei 10 di awal cabang sama persis dengan mengurangi 10 di tiap daun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung nilai harap simpul peluang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EMV_bersih = (Σ p_j · x_j) - Biaya (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Pilih satu metode pencatatan biaya dan terapkan konsisten di seluruh pohon.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi EMV_bersih = (Σ p_j · x_j) - Biaya sesuai konteks mengurangkan biaya langsung cabang.</li>
+    <li>Jalankan langkah analisis: Pilih satu metode pencatatan biaya dan terapkan konsisten di seluruh pohon.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Mengurangkan biaya survei 10 di awal cabang sama persis dengan mengurangi 10 di tiap daun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung nilai harap simpul peluang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Mengurangkan biaya survei 10 di awal cabang sama persis dengan mengurangi 10 di tiap daun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buktikan secara aljabar sifat kesetaraan ini.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung nilai harap simpul peluang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3C mencakup mengurangkan biaya langsung cabang dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 3C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Perhitungan EMV dengan tiga kondisi pasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menghitung nilai harap simpul peluang. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung nilai harap simpul peluang.</p>
+  <p>Memperluas formula untuk skenario Tinggi, Sedang, dan Rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menghitung nilai harap simpul peluang</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perhitungan EMV dengan tiga kondisi pasar: EMV = p_1 x_1 + p_2 x_2 + p_3 x_3.</li>
+    <li>Memperluas formula untuk skenario Tinggi, Sedang, dan Rendah.</li>
+    <li>Contoh acuan: 0,3(200) + 0,5(80) + 0,2(-50) = 60 + 40 - 10 = 90 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung nilai harap simpul peluang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EMV = p_1 x_1 + p_2 x_2 + p_3 x_3 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa p_1 + p_2 + p_3 = 1,00 sebelum mengalikan.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EMV = p_1 x_1 + p_2 x_2 + p_3 x_3 sesuai konteks perhitungan emv dengan tiga kondisi pasar.</li>
+    <li>Jalankan langkah analisis: Periksa p_1 + p_2 + p_3 = 1,00 sebelum mengalikan.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: 0,3(200) + 0,5(80) + 0,2(-50) = 60 + 40 - 10 = 90 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>0,3(200) + 0,5(80) + 0,2(-50) = 60 + 40 - 10 = 90 juta.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ulang jika skenario Sedang berubah menjadi +40 juta.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung nilai harap simpul peluang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3D mencakup perhitungan emv dengan tiga kondisi pasar dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 3D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Ringkasan aturan simpul lingkaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian menghitung nilai harap simpul peluang. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar pohon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung nilai harap simpul peluang.</p>
+  <p>Menutup Bab 3 sebelum menyusun algoritma rollback penuh di Bab 4.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam menghitung nilai harap simpul peluang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ringkasan aturan simpul lingkaran: Lingkaran → rata-rata tertimbang EMV.</li>
+    <li>Menutup Bab 3 sebelum menyusun algoritma rollback penuh di Bab 4.</li>
+    <li>Contoh acuan: Nilai EMV ini langsung diteruskan mundur ke simpul kotak di sebelah kirinya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar pohon sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — latihan menggambar pohon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung nilai harap simpul peluang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lingkaran → rata-rata tertimbang EMV (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar pohon diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tulis hasil EMV tepat di atas simbol lingkaran.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menggambar pohon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Lingkaran → rata-rata tertimbang EMV sesuai konteks ringkasan aturan simpul lingkaran.</li>
+    <li>Jalankan langkah analisis: Tulis hasil EMV tepat di atas simbol lingkaran.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Nilai EMV ini langsung diteruskan mundur ke simpul kotak di sebelah kirinya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar pohon dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada latihan menggambar pohon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Nilai EMV ini langsung diteruskan mundur ke simpul kotak di sebelah kirinya.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar pohon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar pohon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke menelusuri balik pohon di Bab 4.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung nilai harap simpul peluang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3E mencakup ringkasan aturan simpul lingkaran dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung nilai harap simpul peluang untuk dipakai pada bab berikutnya, "Menelusuri balik pohon". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar pohon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar pohon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung nilai harap simpul peluang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nash tanggapan terbaik dan strategi campuran titik pelana, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 3E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -728,278 +665,210 @@
 <details>
 <summary><h2>Bab 4: Menelusuri balik pohon</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui dari daun ke akar; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menelusuri balik pohon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Algoritma rollback (backward induction) untuk menyelesaikan pohon keputusan multi-tahap secara sistematis. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Dari daun ke akar</h3></summary>
+  <summary><h3>A. Aturan dasar rollback kanan ke kiri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dari daun ke akar secara tepat dalam rangkaian menelusuri balik pohon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dari daun ke akar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan simpul terdalam di kanan lalu bergerak mundur hingga simpul akar di kiri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dari daun ke akar dalam menelusuri balik pohon</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Aturan dasar rollback kanan ke kiri: Lingkaran = EMV ; Kotak = max EMV.</li>
+    <li>Menyelesaikan simpul terdalam di kanan lalu bergerak mundur hingga simpul akar di kiri.</li>
+    <li>Contoh acuan: Rollback selalu dimulai dari daun terminal menuju akar keputusan pertama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dari daun ke akar sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — dari daun ke akar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menelusuri balik pohon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lingkaran = EMV ; Kotak = max EMV (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dari daun ke akar diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jangan pernah melompati simpul sebelum semua cabang keluarnya memiliki nilai.</p>
   <ul>
-    <li>Berangkat dari definisi dari daun ke akar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Lingkaran = EMV ; Kotak = max EMV sesuai konteks aturan dasar rollback kanan ke kiri.</li>
+    <li>Jalankan langkah analisis: Jangan pernah melompati simpul sebelum semua cabang keluarnya memiliki nilai.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Rollback selalu dimulai dari daun terminal menuju akar keputusan pertama.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dari daun ke akar dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada dari daun ke akar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Rollback selalu dimulai dari daun terminal menuju akar keputusan pertama.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dari daun ke akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dari daun ke akar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa pohon tidak dapat diselesaikan dari kiri ke kanan?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menelusuri balik pohon. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4A mencakup aturan dasar rollback kanan ke kiri dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dari daun ke akar meletakkan bekal bagi seluruh rangkaian menelusuri balik pohon. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dari daun ke akar sebagai bahan mentahnya.</p>
+  <p>Konsep 4A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Menandai cabang yang gugur (pruning)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menelusuri balik pohon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memberi tanda silang ganda (//) pada alternatif yang kalah di setiap simpul kotak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menelusuri balik pohon</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menandai cabang yang gugur (pruning): Hapus cabang bukan max dari jalur optimal.</li>
+    <li>Memberi tanda silang ganda (//) pada alternatif yang kalah di setiap simpul kotak.</li>
+    <li>Contoh acuan: Jika di hasil survei positif Besar (144) mengalahkan Kecil (84), coret cabang Kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menelusuri balik pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Hapus cabang bukan max dari jalur optimal (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Catat cabang pemenang di setiap tahap sebagai strategi kontingensi lengkap.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Hapus cabang bukan max dari jalur optimal sesuai konteks menandai cabang yang gugur (pruning).</li>
+    <li>Jalankan langkah analisis: Catat cabang pemenang di setiap tahap sebagai strategi kontingensi lengkap.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika di hasil survei positif Besar (144) mengalahkan Kecil (84), coret cabang Kecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menelusuri balik pohon yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika di hasil survei positif Besar (144) mengalahkan Kecil (84), coret cabang Kecil.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Apa arti tanda // ketika laporan dibaca manajemen puncak?</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menelusuri balik pohon. Ruang subbab sebelumnya ("Dari daun ke akar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4B mencakup menandai cabang yang gugur (pruning) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dari daun ke akar" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 4B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Menulis kebijakan strategi optimal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menelusuri balik pohon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerjemahkan cabang tersisa menjadi instruksi 'jika–maka' yang siap dijalankan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menelusuri balik pohon</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menulis kebijakan strategi optimal: Jika hasil survei X, pilih tindakan Y.</li>
+    <li>Menerjemahkan cabang tersisa menjadi instruksi 'jika–maka' yang siap dijalankan.</li>
+    <li>Contoh acuan: Contoh: 'Lakukan survei; bila Positif bangun Besar, bila Negatif bangun Kecil.'</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menelusuri balik pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika hasil survei X, pilih tindakan Y (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Strategi optimal adalah rencana bersyarat lengkap, bukan sekadar satu keputusan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Jika hasil survei X, pilih tindakan Y sesuai konteks menulis kebijakan strategi optimal.</li>
+    <li>Jalankan langkah analisis: Strategi optimal adalah rencana bersyarat lengkap, bukan sekadar satu keputusan.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Contoh: 'Lakukan survei; bila Positif bangun Besar, bila Negatif bangun Kecil.'</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menelusuri balik pohon yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Contoh: 'Lakukan survei; bila Positif bangun Besar, bila Negatif bangun Kecil.'</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tuliskan strategi lengkap untuk pohon tanpa survei.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menelusuri balik pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4C mencakup menulis kebijakan strategi optimal dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 4C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghitung EMV keseluruhan di simpul akar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menelusuri balik pohon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membawa nilai EMV maksimum dari seluruh percabangan hingga kembali ke kotak awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menelusuri balik pohon</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung EMV keseluruhan di simpul akar: EMV* = nilai di simpul akar t = 0.</li>
+    <li>Membawa nilai EMV maksimum dari seluruh percabangan hingga kembali ke kotak awal.</li>
+    <li>Contoh acuan: Tanpa survei, EMV akar adalah max(88, 68, 0) = 88 juta (pilih Pabrik Besar).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menelusuri balik pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV* = nilai di simpul akar t = 0 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan EMV* terhadap opsi tidak berbuat apa-apa (EMV = 0).</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EMV* = nilai di simpul akar t = 0 sesuai konteks menghitung emv keseluruhan di simpul akar.</li>
+    <li>Jalankan langkah analisis: Bandingkan EMV* terhadap opsi tidak berbuat apa-apa (EMV = 0).</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Tanpa survei, EMV akar adalah max(88, 68, 0) = 88 juta (pilih Pabrik Besar).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menelusuri balik pohon diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tanpa survei, EMV akar adalah max(88, 68, 0) = 88 juta (pilih Pabrik Besar).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Verifikasi hasil ini dengan menghitung ulang jalur terpilih secara manual.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menelusuri balik pohon. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4D mencakup menghitung emv keseluruhan di simpul akar dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menelusuri balik pohon dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 4D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Validasi konsistensi rollback</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian menelusuri balik pohon. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar pohon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menelusuri balik pohon.</p>
+  <p>Memeriksa ulang jumlah peluang di setiap lingkaran dan tanda minus di setiap rugi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam menelusuri balik pohon</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Validasi konsistensi rollback: Cek Σp=1 · Cek max/min sesuai tujuan.</li>
+    <li>Memeriksa ulang jumlah peluang di setiap lingkaran dan tanda minus di setiap rugi.</li>
+    <li>Contoh acuan: Untuk masalah biaya (cost minimization), gunakan min EMV di setiap kotak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar pohon, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — latihan menggambar pohon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menelusuri balik pohon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Cek Σp=1 · Cek max/min sesuai tujuan (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar pohon.</p>
+  <p>Lanjut ke perbandingan kriteria pemilihan cabang di Bab 5.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar pohon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Cek Σp=1 · Cek max/min sesuai tujuan sesuai konteks validasi konsistensi rollback.</li>
+    <li>Jalankan langkah analisis: Lanjut ke perbandingan kriteria pemilihan cabang di Bab 5.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Untuk masalah biaya (cost minimization), gunakan min EMV di setiap kotak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menelusuri balik pohon yang memuat latihan menggambar pohon: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada latihan menggambar pohon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk masalah biaya (cost minimization), gunakan min EMV di setiap kotak.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar pohon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar pohon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke memilih cabang terbaik di Bab 5.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menelusuri balik pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4E mencakup validasi konsistensi rollback dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar pohon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (program linier titik pojok, infeasible-unbounded, simpleks slack-surplus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa nilai harap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian menelusuri balik pohon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai harap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai harap dalam menelusuri balik pohon</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai harap dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa nilai harap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menelusuri balik pohon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai harap bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa nilai harap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menelusuri balik pohon diambil kasus yang memuat memeriksa nilai harap, lalu memeriksa nilai harap dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai harap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai harap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menelusuri balik pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menelusuri balik pohon untuk dipakai pada bab berikutnya, "Memilih cabang terbaik". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menelusuri balik pohon dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa nilai harap, kekeliruan khas pembaca adalah tertukar antara memeriksa nilai harap dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 4E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -1008,229 +877,210 @@
 <details>
 <summary><h2>Bab 5: Memilih cabang terbaik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih cabang terbaik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Perbandingan kriteria EMV terhadap Maximax, Maximin, Minimax Regret, dan sikap terhadap risiko. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Kriteria optimis (Maximax)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian memilih cabang terbaik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memilih alternatif dengan hasil terbaik tertinggi tanpa melihat risiko buruk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam memilih cabang terbaik</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kriteria optimis (Maximax): Maximax = max_i [max_j x_{ij}].</li>
+    <li>Memilih alternatif dengan hasil terbaik tertinggi tanpa melihat risiko buruk.</li>
+    <li>Contoh acuan: Pada contoh kita: Besar(+200), Kecil(+100), Tunda(0) → Maximax memilih Besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih cabang terbaik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Maximax = max_i [max_j x_{ij}] (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Cocok hanya bagi pengambil keputusan yang sangat berani mengambil risiko.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Maximax = max_i [max_j x_{ij}] sesuai konteks kriteria optimis (maximax).</li>
+    <li>Jalankan langkah analisis: Cocok hanya bagi pengambil keputusan yang sangat berani mengambil risiko.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada contoh kita: Besar(+200), Kecil(+100), Tunda(0) → Maximax memilih Besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih cabang terbaik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada contoh kita: Besar(+200), Kecil(+100), Tunda(0) → Maximax memilih Besar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa Maximax bisa memicu kebangkrutan bila skenario terburuk terjadi?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih cabang terbaik. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5A mencakup kriteria optimis (maximax) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian memilih cabang terbaik. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih cabang terbaik dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 5A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Kriteria pesimis (Maximin)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memilih cabang terbaik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih cabang terbaik.</p>
+  <p>Memilih alternatif dengan hasil terburuk yang paling aman (maksimum dari minimum).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam memilih cabang terbaik</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kriteria pesimis (Maximin): Maximin = max_i [min_j x_{ij}].</li>
+    <li>Memilih alternatif dengan hasil terburuk yang paling aman (maksimum dari minimum).</li>
+    <li>Contoh acuan: Nilai minimum: Besar(-80), Kecil(+20), Tunda(0) → Maximin memilih Kecil (+20).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih cabang terbaik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Maximin = max_i [min_j x_{ij}] (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan sebagai pelindung modal pada situasi ketidakpastian ekstrem.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Maximin = max_i [min_j x_{ij}] sesuai konteks kriteria pesimis (maximin).</li>
+    <li>Jalankan langkah analisis: Gunakan sebagai pelindung modal pada situasi ketidakpastian ekstrem.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Nilai minimum: Besar(-80), Kecil(+20), Tunda(0) → Maximin memilih Kecil (+20).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Nilai minimum: Besar(-80), Kecil(+20), Tunda(0) → Maximin memilih Kecil (+20).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan Maximin lebih bijak daripada Maximax?</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih cabang terbaik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5B mencakup kriteria pesimis (maximin) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 5B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kriteria penyesalan minimum (Minimax Regret)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memilih cabang terbaik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Meminimalkan peluang kehilangan keuntungan terbesar akibat salah memilih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam memilih cabang terbaik</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kriteria penyesalan minimum (Minimax Regret): Regret = max_i x_{ij} - x_{ij}.</li>
+    <li>Meminimalkan peluang kehilangan keuntungan terbesar akibat salah memilih.</li>
+    <li>Contoh acuan: Pada S1 regret Kecil = 100; pada S2 regret Besar = 100 → keduanya imbang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih cabang terbaik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Regret = max_i x_{ij} - x_{ij} (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Susun tabel penyesalan lalu ambil nilai regret maksimum terkecil.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Regret = max_i x_{ij} - x_{ij} sesuai konteks kriteria penyesalan minimum (minimax regret).</li>
+    <li>Jalankan langkah analisis: Susun tabel penyesalan lalu ambil nilai regret maksimum terkecil.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada S1 regret Kecil = 100; pada S2 regret Besar = 100 → keduanya imbang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih cabang terbaik diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada S1 regret Kecil = 100; pada S2 regret Besar = 100 → keduanya imbang.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan regret opsi Tunda pada S1 dan S2.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih cabang terbaik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5C mencakup kriteria penyesalan minimum (minimax regret) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih cabang terbaik dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 5C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Perbedaan EMV vs utilitas bagi penghindar risiko</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memilih cabang terbaik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan mengapa banyak manajer menolak taruhan bernilai EMV positif namun berisiko rugi besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam memilih cabang terbaik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perbedaan EMV vs utilitas bagi penghindar risiko: Risk-averse: nilai kepastian &lt; EMV.</li>
+    <li>Menunjukkan mengapa banyak manajer menolak taruhan bernilai EMV positif namun berisiko rugi besar.</li>
+    <li>Contoh acuan: Seseorang mungkin memilih kepastian +68 juta (Kecil) daripada peluang 60/40 dengan EMV 88 namun risiko -80.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih cabang terbaik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Risk-averse: nilai kepastian di bawah  EMV (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kenalkan konsep certainty equivalent untuk proyek bernilai sangat besar.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Risk-averse: nilai kepastian &lt; EMV sesuai konteks perbedaan emv vs utilitas bagi penghindar risiko.</li>
+    <li>Jalankan langkah analisis: Kenalkan konsep certainty equivalent untuk proyek bernilai sangat besar.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Seseorang mungkin memilih kepastian +68 juta (Kecil) daripada peluang 60/40 dengan EMV 88 namun risiko -80.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih cabang terbaik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Seseorang mungkin memilih kepastian +68 juta (Kecil) daripada peluang 60/40 dengan EMV 88 namun risiko -80.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa perusahaan besar lebih mendekati netral risiko dibanding usaha kecil?</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih cabang terbaik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5D mencakup perbedaan emv vs utilitas bagi penghindar risiko dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih cabang terbaik dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 5D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa nilai harap</h3></summary>
+  <summary><h3>E. Ringkasan keselarasan kriteria</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian memilih cabang terbaik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai harap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan kecocokan tiap kriteria terhadap profil risiko organisasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam memilih cabang terbaik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan keselarasan kriteria: EMV → netral risiko; Maximin → konservatif.</li>
+    <li>Memetakan kecocokan tiap kriteria terhadap profil risiko organisasi.</li>
+    <li>Contoh acuan: Pemilihan kriteria wajib disepakati sebelum menghitung rollback.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai harap dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa nilai harap) diurai lebih dulu, sebab kekeliruan pada memilih cabang terbaik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV → netral risiko; Maximin → konservatif (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai harap bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke pohon tiga tahap pada Bab 6.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa nilai harap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EMV → netral risiko; Maximin → konservatif sesuai konteks ringkasan keselarasan kriteria.</li>
+    <li>Jalankan langkah analisis: Lanjut ke pohon tiga tahap pada Bab 6.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pemilihan kriteria wajib disepakati sebelum menghitung rollback.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih cabang terbaik diambil kasus yang memuat memeriksa nilai harap, lalu memeriksa nilai harap dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pemilihan kriteria wajib disepakati sebelum menghitung rollback.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai harap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai harap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke pohon tiga tahap di Bab 6.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memilih cabang terbaik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5E mencakup ringkasan keselarasan kriteria dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih cabang terbaik untuk dipakai pada bab berikutnya, "Pohon tiga tahap". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih cabang terbaik dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 5E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -1239,232 +1089,210 @@
 <details>
 <summary><h2>Bab 6: Pohon tiga tahap</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon tiga tahap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyusun dan menyelesaikan pohon bertingkat tiga: survei/uji → hasil uji → pilihan kapasitas → kondisi pasar. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Anatomi urutan waktu tiga tahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon tiga tahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggambar struktur Kotak 1 (informasi) → Lingkaran 1 (hasil) → Kotak 2 (aksi) → Lingkaran 2 (pasar).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam pohon tiga tahap</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Anatomi urutan waktu tiga tahap: Tahap 1 → 2 → 3 dari kiri ke kanan.</li>
+    <li>Menggambar struktur Kotak 1 (informasi) → Lingkaran 1 (hasil) → Kotak 2 (aksi) → Lingkaran 2 (pasar).</li>
+    <li>Contoh acuan: Cabang 'Lakukan Survei' memiliki dua hasil: Positif (0,60) dan Negatif (0,40).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon tiga tahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tahap 1 → 2 → 3 dari kiri ke kanan (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Pisahkan peluang hasil uji (marginal) dari peluang pasar bersyarat (posterior).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Tahap 1 → 2 → 3 dari kiri ke kanan sesuai konteks anatomi urutan waktu tiga tahap.</li>
+    <li>Jalankan langkah analisis: Pisahkan peluang hasil uji (marginal) dari peluang pasar bersyarat (posterior).</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Cabang 'Lakukan Survei' memiliki dua hasil: Positif (0,60) dan Negatif (0,40).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon tiga tahap yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Cabang 'Lakukan Survei' memiliki dua hasil: Positif (0,60) dan Negatif (0,40).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Gambarkan pula cabang pembanding 'Tanpa Survei' keluar dari Kotak 1.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon tiga tahap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6A mencakup anatomi urutan waktu tiga tahap dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pohon tiga tahap. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 6A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menyelesaikan Lingkaran 2 dengan posterior</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon tiga tahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung EMV tiap aksi menggunakan peluang pasar terbaru hasil Bayes.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pohon tiga tahap</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menyelesaikan Lingkaran 2 dengan posterior: EMV(aksi | hasil survei).</li>
+    <li>Menghitung EMV tiap aksi menggunakan peluang pasar terbaru hasil Bayes.</li>
+    <li>Contoh acuan: Pada hasil Positif: Besar=144, Kecil=84; pada Negatif: Besar=4, Kecil=44.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon tiga tahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EMV(aksi | hasil survei) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lakukan perhitungan terpisah untuk cabang Positif dan cabang Negatif.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EMV(aksi | hasil survei) sesuai konteks menyelesaikan lingkaran 2 dengan posterior.</li>
+    <li>Jalankan langkah analisis: Lakukan perhitungan terpisah untuk cabang Positif dan cabang Negatif.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada hasil Positif: Besar=144, Kecil=84; pada Negatif: Besar=4, Kecil=44.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon tiga tahap diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada hasil Positif: Besar=144, Kecil=84; pada Negatif: Besar=4, Kecil=44.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa hasil survei membalik pilihan terbaik dari Besar menjadi Kecil saat Negatif?</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon tiga tahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6B mencakup menyelesaikan lingkaran 2 dengan posterior dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pohon tiga tahap dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 6B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Memilih cabang terbaik di Kotak 2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon tiga tahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan keputusan optimal bersyarat untuk tiap hasil survei.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam pohon tiga tahap</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Memilih cabang terbaik di Kotak 2: Positif → Besar (144); Negatif → Kecil (44).</li>
+    <li>Menentukan keputusan optimal bersyarat untuk tiap hasil survei.</li>
+    <li>Contoh acuan: Survei bernilai tinggi justru karena hasilnya mengubah keputusan kita!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon tiga tahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Positif → Besar (144); Negatif → Kecil (44) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Coret cabang kalah di kedua kotak agar jalur bersih.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Positif → Besar (144); Negatif → Kecil (44) sesuai konteks memilih cabang terbaik di kotak 2.</li>
+    <li>Jalankan langkah analisis: Coret cabang kalah di kedua kotak agar jalur bersih.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Survei bernilai tinggi justru karena hasilnya mengubah keputusan kita!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon tiga tahap diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Survei bernilai tinggi justru karena hasilnya mengubah keputusan kita!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa jadinya jika pilihan optimal tetap sama untuk semua hasil survei?</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon tiga tahap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6C mencakup memilih cabang terbaik di kotak 2 dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pohon tiga tahap dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 6C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung EMV akhir cabang survei</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pohon tiga tahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan nilai terbaik Kotak 2 dengan peluang marginal hasil survei.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam pohon tiga tahap</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung EMV akhir cabang survei: EMV_SI = P(Pos)·144 + P(Neg)·44.</li>
+    <li>Menggabungkan nilai terbaik Kotak 2 dengan peluang marginal hasil survei.</li>
+    <li>Contoh acuan: EMV dengan informasi sampel = 0,60(144) + 0,40(44) = 104 juta (sebelum biaya survei).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon tiga tahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EMV_SI = P(Pos)·144 + P(Neg)·44 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Jangan lupa mengurangkan biaya survei C jika dicatat terpisah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi EMV_SI = P(Pos)·144 + P(Neg)·44 sesuai konteks menghitung emv akhir cabang survei.</li>
+    <li>Jalankan langkah analisis: Jangan lupa mengurangkan biaya survei C jika dicatat terpisah.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: EMV dengan informasi sampel = 0,60(144) + 0,40(44) = 104 juta (sebelum biaya survei).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon tiga tahap yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>EMV dengan informasi sampel = 0,60(144) + 0,40(44) = 104 juta (sebelum biaya survei).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung EMV bersih bila biaya survei Rp10 juta.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon tiga tahap. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6D mencakup menghitung emv akhir cabang survei dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 6D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Membandingkan cabang survei vs tanpa survei</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian pohon tiga tahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggambar pohon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menarik garis keputusan akhir pada Kotak 1 akar pohon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam pohon tiga tahap</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Membandingkan cabang survei vs tanpa survei: Pilih Survei jika (EMV_SI - C) &gt; EMV_tanpa.</li>
+    <li>Menarik garis keputusan akhir pada Kotak 1 akar pohon.</li>
+    <li>Contoh acuan: Dengan biaya survei Rp10 juta: bersih Rp94 juta &gt; Rp88 juta (tanpa survei) → pilih Survei!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar pohon sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (latihan menggambar pohon) diurai lebih dulu, sebab kekeliruan pada pohon tiga tahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pilih Survei jika (EMV_SI - C) di atas  EMV_tanpa (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar pohon diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lanjut ke konsep nilai informasi tambahan di Bab 7.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menggambar pohon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Pilih Survei jika (EMV_SI - C) &gt; EMV_tanpa sesuai konteks membandingkan cabang survei vs tanpa survei.</li>
+    <li>Jalankan langkah analisis: Lanjut ke konsep nilai informasi tambahan di Bab 7.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Dengan biaya survei Rp10 juta: bersih Rp94 juta &gt; Rp88 juta (tanpa survei) → pilih Survei!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar pohon dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada latihan menggambar pohon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan biaya survei Rp10 juta: bersih Rp94 juta &gt; Rp88 juta (tanpa survei) → pilih Survei!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar pohon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar pohon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke nilai informasi tambahan di Bab 7.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon tiga tahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6E mencakup membandingkan cabang survei vs tanpa survei dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon tiga tahap untuk dipakai pada bab berikutnya, "Nilai informasi tambahan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar pohon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar pohon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pohon tiga tahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 6E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -1473,272 +1301,210 @@
 <details>
 <summary><h2>Bab 7: Nilai informasi tambahan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai informasi tambahan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung Expected Value of Sample Information (EVSI) untuk menilai batas biaya maksimum riset pasar. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi Expected Value of Sample Information</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian nilai informasi tambahan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai informasi tambahan.</p>
+  <p>Mengukur tambahan EMV kotor yang dihasilkan oleh informasi survei tidak sempurna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam nilai informasi tambahan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi Expected Value of Sample Information: EVSI = EMV_dengan_SI - EMV_tanpa_SI.</li>
+    <li>Mengukur tambahan EMV kotor yang dihasilkan oleh informasi survei tidak sempurna.</li>
+    <li>Contoh acuan: EVSI = 104 - 88 = 16 juta rupiah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai informasi tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EVSI = EMV_dengan_SI - EMV_tanpa_SI (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung selalu sebelum mengurangkan biaya survei.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EVSI = EMV_dengan_SI - EMV_tanpa_SI sesuai konteks definisi expected value of sample information.</li>
+    <li>Jalankan langkah analisis: Hitung selalu sebelum mengurangkan biaya survei.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: EVSI = 104 - 88 = 16 juta rupiah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi tambahan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>EVSI = 104 - 88 = 16 juta rupiah.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berapa biaya survei maksimum yang masih rasional dibayar?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai informasi tambahan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7A mencakup definisi expected value of sample information dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian nilai informasi tambahan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi tambahan dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 7A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Syarat agar EVSI bernilai positif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian nilai informasi tambahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan informasi baru hanya bernilai jika berpotensi mengubah keputusan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam nilai informasi tambahan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat agar EVSI bernilai positif: EVSI &gt; 0 ⇔ ada cabang hasil mengubah aksi.</li>
+    <li>Membuktikan informasi baru hanya bernilai jika berpotensi mengubah keputusan.</li>
+    <li>Contoh acuan: Mengeluarkan uang untuk riset yang tidak mengubah tindakan adalah pemborosan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai informasi tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EVSI di atas  0 ⇔ ada cabang hasil mengubah aksi (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bila semua hasil survei tetap mengarah ke Pabrik Besar, EVSI tepat nol.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EVSI &gt; 0 ⇔ ada cabang hasil mengubah aksi sesuai konteks syarat agar evsi bernilai positif.</li>
+    <li>Jalankan langkah analisis: Bila semua hasil survei tetap mengarah ke Pabrik Besar, EVSI tepat nol.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Mengeluarkan uang untuk riset yang tidak mengubah tindakan adalah pemborosan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi tambahan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Mengeluarkan uang untuk riset yang tidak mengubah tindakan adalah pemborosan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berikan contoh nyata survei yang menghasilkan EVSI = 0.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi tambahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7B mencakup syarat agar evsi bernilai positif dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi tambahan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 7B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengukur efisiensi informasi (%)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian nilai informasi tambahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kehebatan survei nyata (EVSI) terhadap informasi sempurna (EVPI).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam nilai informasi tambahan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengukur efisiensi informasi (%): Efisiensi = (EVSI / EVPI) × 100%.</li>
+    <li>Membandingkan kehebatan survei nyata (EVSI) terhadap informasi sempurna (EVPI).</li>
+    <li>Contoh acuan: Dengan EVSI=16 dan EVPI=40, efisiensi riset adalah 40%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai informasi tambahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efisiensi = (EVSI / EVPI) × 100% (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan rasio ini untuk membandingkan dua lembaga survei berbeda.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Efisiensi = (EVSI / EVPI) × 100% sesuai konteks mengukur efisiensi informasi (%).</li>
+    <li>Jalankan langkah analisis: Gunakan rasio ini untuk membandingkan dua lembaga survei berbeda.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Dengan EVSI=16 dan EVPI=40, efisiensi riset adalah 40%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi tambahan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dengan EVSI=16 dan EVPI=40, efisiensi riset adalah 40%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bila lembaga B menawarkan efisiensi 65%, berapa EVSI maksimumnya?</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi tambahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7C mencakup mengukur efisiensi informasi (%) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi tambahan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 7C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung keuntungan bersih informasi (ENGS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian nilai informasi tambahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengurangkan biaya riset C dari nilai informasi tambahan EVSI.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam nilai informasi tambahan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung keuntungan bersih informasi (ENGS): ENGS = EVSI - Biaya_survei.</li>
+    <li>Mengurangkan biaya riset C dari nilai informasi tambahan EVSI.</li>
+    <li>Contoh acuan: Survei berbiaya 10 juta dengan EVSI 16 juta memberi nilai bersih ENGS = +6 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada nilai informasi tambahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ENGS = EVSI - Biaya_survei (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Setujui riset pasar hanya apabila ENGS positif.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi ENGS = EVSI - Biaya_survei sesuai konteks menghitung keuntungan bersih informasi (engs).</li>
+    <li>Jalankan langkah analisis: Setujui riset pasar hanya apabila ENGS positif.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Survei berbiaya 10 juta dengan EVSI 16 juta memberi nilai bersih ENGS = +6 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi tambahan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Survei berbiaya 10 juta dengan EVSI 16 juta memberi nilai bersih ENGS = +6 juta.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berapa ENGS bila konsultan menaikkan tarif menjadi 20 juta?</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi tambahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7D mencakup menghitung keuntungan bersih informasi (engs) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi tambahan dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 7D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Ringkasan batas atas keputusan riset</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian nilai informasi tambahan. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar pohon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai informasi tambahan.</p>
+  <p>Menutup Bab 7 sebelum membahas batas teoritis tertinggi EVPI di Bab 8.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam nilai informasi tambahan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ringkasan batas atas keputusan riset: 0 ≤ EVSI ≤ EVPI.</li>
+    <li>Menutup Bab 7 sebelum membahas batas teoritis tertinggi EVPI di Bab 8.</li>
+    <li>Contoh acuan: Nilai EVPI akan menjadi plafon mutlak biaya riset apa pun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar pohon, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — latihan menggambar pohon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai informasi tambahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>0 ≤ EVSI ≤ EVPI (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar pohon.</p>
+  <p>Lanjut ke nilai informasi sempurna di Bab 8.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar pohon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi 0 ≤ EVSI ≤ EVPI sesuai konteks ringkasan batas atas keputusan riset.</li>
+    <li>Jalankan langkah analisis: Lanjut ke nilai informasi sempurna di Bab 8.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Nilai EVPI akan menjadi plafon mutlak biaya riset apa pun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai informasi tambahan yang memuat latihan menggambar pohon: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada latihan menggambar pohon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Nilai EVPI akan menjadi plafon mutlak biaya riset apa pun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar pohon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar pohon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke nilai informasi sempurna di Bab 8.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi tambahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7E mencakup ringkasan batas atas keputusan riset dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar pohon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa nilai harap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian nilai informasi tambahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai harap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai harap dalam nilai informasi tambahan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa nilai harap sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — memeriksa nilai harap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai informasi tambahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa nilai harap diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa nilai harap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa nilai harap dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada memeriksa nilai harap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa nilai harap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa nilai harap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi tambahan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai informasi tambahan untuk dipakai pada bab berikutnya, "Nilai informasi sempurna". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa nilai harap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa nilai harap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam nilai informasi tambahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 7E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -1747,226 +1513,210 @@
 <details>
 <summary><h2>Bab 8: Nilai informasi sempurna</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan nilai informasi sempurna sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung Expected Value with Perfect Information (EVwPI) dan Expected Value of Perfect Information (EVPI). Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pengertian informasi sempurna</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian nilai informasi sempurna. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membayangkan ramalan akurat 100% atas kondisi masa depan sebelum mengambil keputusan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam nilai informasi sempurna</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengertian informasi sempurna: Tahu S_j dulu → pilih max_i x_{ij}.</li>
+    <li>Membayangkan ramalan akurat 100% atas kondisi masa depan sebelum mengambil keputusan.</li>
+    <li>Contoh acuan: Jika tahu pasti pasar Tinggi kita pilih Besar (200); jika tahu Rendah kita pilih Kecil (20).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada nilai informasi sempurna umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tahu S_j dulu → pilih max_i x_{ij} (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Gunakan sebagai batas atas ideal untuk menyaring proposal riset mahal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Tahu S_j dulu → pilih max_i x_{ij} sesuai konteks pengertian informasi sempurna.</li>
+    <li>Jalankan langkah analisis: Gunakan sebagai batas atas ideal untuk menyaring proposal riset mahal.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika tahu pasti pasar Tinggi kita pilih Besar (200); jika tahu Rendah kita pilih Kecil (20).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang nilai informasi sempurna yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika tahu pasti pasar Tinggi kita pilih Besar (200); jika tahu Rendah kita pilih Kecil (20).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa informasi sempurna hampir mustahil ada di dunia nyata?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi sempurna dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8A mencakup pengertian informasi sempurna dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian nilai informasi sempurna. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 8A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung EVwPI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian nilai informasi sempurna. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merata-ratakan hasil terbaik di masing-masing kolom kondisi masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam nilai informasi sempurna</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung EVwPI: EVwPI = Σ p_j · [max_i x_{ij}].</li>
+    <li>Merata-ratakan hasil terbaik di masing-masing kolom kondisi masa depan.</li>
+    <li>Contoh acuan: EVwPI = 0,60(200) + 0,40(20) = 120 + 8 = 128 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai informasi sempurna, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EVwPI = Σ p_j · [max_i x_{ij}] (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ambil angka maksimum tiap kolom state terlebih dahulu baru kalikan p_j.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EVwPI = Σ p_j · [max_i x_{ij}] sesuai konteks menghitung evwpi.</li>
+    <li>Jalankan langkah analisis: Ambil angka maksimum tiap kolom state terlebih dahulu baru kalikan p_j.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: EVwPI = 0,60(200) + 0,40(20) = 120 + 8 = 128 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi sempurna diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>EVwPI = 0,60(200) + 0,40(20) = 120 + 8 = 128 juta.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung EVwPI jika peluang S1 naik menjadi 0,75.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini nilai informasi sempurna dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8B mencakup menghitung evwpi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi sempurna dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 8B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menghitung EVPI sebagai selisih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian nilai informasi sempurna. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengurangkan EMV tanpa informasi dari nilai EVwPI.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam nilai informasi sempurna</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menghitung EVPI sebagai selisih: EVPI = EVwPI - EMV*.</li>
+    <li>Mengurangkan EMV tanpa informasi dari nilai EVwPI.</li>
+    <li>Contoh acuan: EVPI = 128 - 88 = 40 juta rupiah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di nilai informasi sempurna, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EVPI = EVwPI - EMV* (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>EVPI selalu bernilai non-negatif dan setara dengan Expected Opportunity Loss minimum.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EVPI = EVwPI - EMV* sesuai konteks menghitung evpi sebagai selisih.</li>
+    <li>Jalankan langkah analisis: EVPI selalu bernilai non-negatif dan setara dengan Expected Opportunity Loss minimum.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: EVPI = 128 - 88 = 40 juta rupiah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi sempurna diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>EVPI = 128 - 88 = 40 juta rupiah.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buktikan EVPI juga sama dengan EOL minimum proyek ini.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai informasi sempurna. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8C mencakup menghitung evpi sebagai selisih dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi sempurna dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 8C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menafsirkan EVPI sebagai saringan biaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian nilai informasi sempurna. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai informasi sempurna.</p>
+  <p>Langsung menolak tawaran konsultan mana pun yang tarifnya melebihi EVPI.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam nilai informasi sempurna</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menafsirkan EVPI sebagai saringan biaya: Biaya &gt; EVPI ⇒ Tolak tanpa perlu Bayes.</li>
+    <li>Langsung menolak tawaran konsultan mana pun yang tarifnya melebihi EVPI.</li>
+    <li>Contoh acuan: Jika konsultan meminta Rp50 juta padahal EVPI hanya Rp40 juta, tolak seketika!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam nilai informasi sempurna. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Biaya di atas  EVPI ⇒ Tolak tanpa perlu Bayes (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan EVPI untuk menghemat waktu sebelum repot menghitung matriks survei.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Biaya &gt; EVPI ⇒ Tolak tanpa perlu Bayes sesuai konteks menafsirkan evpi sebagai saringan biaya.</li>
+    <li>Jalankan langkah analisis: Gunakan EVPI untuk menghemat waktu sebelum repot menghitung matriks survei.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika konsultan meminta Rp50 juta padahal EVPI hanya Rp40 juta, tolak seketika!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi sempurna diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika konsultan meminta Rp50 juta padahal EVPI hanya Rp40 juta, tolak seketika!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa artinya jika EVPI = 0 pada suatu keputusan?</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam nilai informasi sempurna. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8D mencakup menafsirkan evpi sebagai saringan biaya dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi sempurna dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 8D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa nilai harap</h3></summary>
+  <summary><h3>E. Hubungan EVPI dengan ketidakpastian pasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian nilai informasi sempurna. Pada akhir subbab, pembaca sanggup membedakan memeriksa nilai harap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam nilai informasi sempurna.</p>
+  <p>Menunjukkan EVPI mencapai puncak ketika peluang berada di sekitar titik imbang p*.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam nilai informasi sempurna</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hubungan EVPI dengan ketidakpastian pasar: Makin ragu (dekat p*) ⇒ EVPI makin tinggi.</li>
+    <li>Menunjukkan EVPI mencapai puncak ketika peluang berada di sekitar titik imbang p*.</li>
+    <li>Contoh acuan: Saat keyakinan sudah 95%, nilai informasi tambahan anjlok mendekati nol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai harap dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (memeriksa nilai harap) diurai lebih dulu, sebab kekeliruan pada nilai informasi sempurna umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Makin ragu (dekat p*) ⇒ EVPI makin tinggi (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai harap bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke aturan keputusan membeli informasi di Bab 9.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa nilai harap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Makin ragu (dekat p*) ⇒ EVPI makin tinggi sesuai konteks hubungan evpi dengan ketidakpastian pasar.</li>
+    <li>Jalankan langkah analisis: Lanjut ke aturan keputusan membeli informasi di Bab 9.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Saat keyakinan sudah 95%, nilai informasi tambahan anjlok mendekati nol.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi nilai informasi sempurna diambil kasus yang memuat memeriksa nilai harap, lalu memeriksa nilai harap dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Saat keyakinan sudah 95%, nilai informasi tambahan anjlok mendekati nol.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai harap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai harap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke memutuskan membeli informasi di Bab 9.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam nilai informasi sempurna. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8E mencakup hubungan evpi dengan ketidakpastian pasar dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal nilai informasi sempurna untuk dipakai pada bab berikutnya, "Memutuskan membeli informasi". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan nilai informasi sempurna dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 8E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -1975,229 +1725,210 @@
 <details>
 <summary><h2>Bab 9: Memutuskan membeli informasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memutuskan membeli informasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Prosedur tiga langkah mengevaluasi kelayakan proposal riset pasar, uji laboratorium, atau jasa konsultan. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Uji gerbang cepat memakai EVPI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian memutuskan membeli informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Bandingkan harga penawaran riset terhadap plafon mutlak EVPI.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam memutuskan membeli informasi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji gerbang cepat memakai EVPI: Jika C ≥ EVPI → langsung tolak.</li>
+    <li>Bandingkan harga penawaran riset terhadap plafon mutlak EVPI.</li>
+    <li>Contoh acuan: Tarif riset 10 juta &lt; EVPI 40 juta sehingga layak masuk uji tahap kedua.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada memutuskan membeli informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika C ≥ EVPI → langsung tolak (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hanya lanjut menghitung EVSI bila C lebih kecil dari EVPI.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Jika C ≥ EVPI → langsung tolak sesuai konteks uji gerbang cepat memakai evpi.</li>
+    <li>Jalankan langkah analisis: Hanya lanjut menghitung EVSI bila C lebih kecil dari EVPI.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Tarif riset 10 juta &lt; EVPI 40 juta sehingga layak masuk uji tahap kedua.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tarif riset 10 juta &lt; EVPI 40 juta sehingga layak masuk uji tahap kedua.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa yang terjadi bila tarif riset tepat 40 juta?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memutuskan membeli informasi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9A mencakup uji gerbang cepat memakai evpi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian memutuskan membeli informasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memutuskan membeli informasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 9A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Membandingkan dua penyedia survei berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memutuskan membeli informasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memutuskan membeli informasi.</p>
+  <p>Memilih konsultan dengan nilai bersih ENGS = EVSI - Biaya tertinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam memutuskan membeli informasi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Membandingkan dua penyedia survei berbeda: max (EVSI_k - C_k).</li>
+    <li>Memilih konsultan dengan nilai bersih ENGS = EVSI - Biaya tertinggi.</li>
+    <li>Contoh acuan: Lembaga A (EVSI 16, biaya 10 → ENGS +6) unggul atas Lembaga B (EVSI 20, biaya 17 → ENGS +3).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memutuskan membeli informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>max (EVSI_k - C_k) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Survei mahal yang sangat akurat bisa kalah dari survei murah cukup akurat.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi max (EVSI_k - C_k) sesuai konteks membandingkan dua penyedia survei berbeda.</li>
+    <li>Jalankan langkah analisis: Survei mahal yang sangat akurat bisa kalah dari survei murah cukup akurat.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Lembaga A (EVSI 16, biaya 10 → ENGS +6) unggul atas Lembaga B (EVSI 20, biaya 17 → ENGS +3).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lembaga A (EVSI 16, biaya 10 → ENGS +6) unggul atas Lembaga B (EVSI 20, biaya 17 → ENGS +3).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ulang jika Lembaga B menurunkan tarif menjadi 12 juta.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memutuskan membeli informasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9B mencakup membandingkan dua penyedia survei berbeda dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memutuskan membeli informasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 9B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mempertimbangkan waktu tunggu survei</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memutuskan membeli informasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menilai risiko kehilangan kesempatan pasar saat menunggu hasil riset selesai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam memutuskan membeli informasi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mempertimbangkan waktu tunggu survei: Sertakan biaya penundaan (delay cost).</li>
+    <li>Menilai risiko kehilangan kesempatan pasar saat menunggu hasil riset selesai.</li>
+    <li>Contoh acuan: Pada industri teknologi cepat, kecepatan sering mengalahkan tambahan sedikit akurasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada memutuskan membeli informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sertakan biaya penundaan (delay cost) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jika menunda peluncuran memotong laba 8 juta, ENGS +6 juta menjadi rugi bersih -2 juta.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Sertakan biaya penundaan (delay cost) sesuai konteks mempertimbangkan waktu tunggu survei.</li>
+    <li>Jalankan langkah analisis: Jika menunda peluncuran memotong laba 8 juta, ENGS +6 juta menjadi rugi bersih -2 juta.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada industri teknologi cepat, kecepatan sering mengalahkan tambahan sedikit akurasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memutuskan membeli informasi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada industri teknologi cepat, kecepatan sering mengalahkan tambahan sedikit akurasi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kapan penundaan demi riset wajib dilakukan (misal izin keamanan)?</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memutuskan membeli informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9C mencakup mempertimbangkan waktu tunggu survei dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memutuskan membeli informasi dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 9C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Keputusan berhenti mencari informasi tambahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memutuskan membeli informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengetahui titik optimal ketika tambahan informasi tidak lagi menambah ENGS.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam memutuskan membeli informasi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keputusan berhenti mencari informasi tambahan: Berhenti saat marginal EVSI ≤ biaya riset.</li>
+    <li>Mengetahui titik optimal ketika tambahan informasi tidak lagi menambah ENGS.</li>
+    <li>Contoh acuan: Dua survei independen yang hampir seragam tidak menggandakan nilai EVSI.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada memutuskan membeli informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Berhenti saat marginal EVSI ≤ biaya riset (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hindari jebakan 'analysis paralysis' akibat terlalu banyak survei berulang.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Berhenti saat marginal EVSI ≤ biaya riset sesuai konteks keputusan berhenti mencari informasi tambahan.</li>
+    <li>Jalankan langkah analisis: Hindari jebakan 'analysis paralysis' akibat terlalu banyak survei berulang.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Dua survei independen yang hampir seragam tidak menggandakan nilai EVSI.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dua survei independen yang hampir seragam tidak menggandakan nilai EVSI.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan tanda praktis bahwa sebuah tim sudah cukup riset.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memutuskan membeli informasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9D mencakup keputusan berhenti mencari informasi tambahan dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 9D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Ringkasan aturan beli informasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian memutuskan membeli informasi. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar pohon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memutuskan membeli informasi.</p>
+  <p>Merangkum tiga cek: C &lt; EVPI, ENGS &gt; 0, dan biaya tunda terkendali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam memutuskan membeli informasi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ringkasan aturan beli informasi: C &lt; EVPI · ENGS &gt; 0 · Waktu Aman.</li>
+    <li>Merangkum tiga cek: C &lt; EVPI, ENGS &gt; 0, dan biaya tunda terkendali.</li>
+    <li>Contoh acuan: Ketiga cek mencegah pemborosan anggaran riset perusahaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar pohon dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — latihan menggambar pohon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memutuskan membeli informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>C di bawah  EVPI · ENGS di atas  0 · Waktu Aman (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar pohon bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke peluang hasil survei dan teorema Bayes di Bab 10.</p>
   <ul>
-    <li>Tulis ulang soal latihan menggambar pohon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi C &lt; EVPI · ENGS &gt; 0 · Waktu Aman sesuai konteks ringkasan aturan beli informasi.</li>
+    <li>Jalankan langkah analisis: Lanjut ke peluang hasil survei dan teorema Bayes di Bab 10.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Ketiga cek mencegah pemborosan anggaran riset perusahaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memutuskan membeli informasi diambil kasus yang memuat latihan menggambar pohon, lalu latihan menggambar pohon dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ketiga cek mencegah pemborosan anggaran riset perusahaan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar pohon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar pohon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke peluang hasil survei di Bab 10.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memutuskan membeli informasi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9E mencakup ringkasan aturan beli informasi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memutuskan membeli informasi untuk dipakai pada bab berikutnya, "Peluang hasil survei". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memutuskan membeli informasi dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar pohon, kekeliruan khas pembaca adalah tertukar antara latihan menggambar pohon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 9E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -2206,272 +1937,210 @@
 <details>
 <summary><h2>Bab 10: Peluang hasil survei</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peluang hasil survei sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung peluang marginal P(hasil) dan peluang posterior Bayes P(state | hasil) secara rapi dalam tabel. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Peluang prior versus likelihood survei</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian peluang hasil survei. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peluang hasil survei.</p>
+  <p>Memisahkan keyakinan awal P(S_j) dari tingkat akurasi alat uji P(I_k | S_j).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam peluang hasil survei</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Peluang prior versus likelihood survei: Prior: P(S_j) ; Likelihood: P(I_k | S_j).</li>
+    <li>Memisahkan keyakinan awal P(S_j) dari tingkat akurasi alat uji P(I_k | S_j).</li>
+    <li>Contoh acuan: Akurasi uji saat pasar Tinggi: P(Pos|S1)=0,80 dan P(Neg|S1)=0,20.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada peluang hasil survei umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prior: P(S_j) ; Likelihood: P(I_k | S_j) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa jumlah likelihood tiap baris state sama dengan 1.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Prior: P(S_j) ; Likelihood: P(I_k | S_j) sesuai konteks peluang prior versus likelihood survei.</li>
+    <li>Jalankan langkah analisis: Periksa jumlah likelihood tiap baris state sama dengan 1.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Akurasi uji saat pasar Tinggi: P(Pos|S1)=0,80 dan P(Neg|S1)=0,20.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang hasil survei diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Akurasi uji saat pasar Tinggi: P(Pos|S1)=0,80 dan P(Neg|S1)=0,20.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa P(Pos|S1) ≠ P(S1|Pos)?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peluang hasil survei dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10A mencakup peluang prior versus likelihood survei dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian peluang hasil survei. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang hasil survei dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 10A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung peluang bersama dan marginal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian peluang hasil survei. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengalikan prior dengan likelihood lalu menjumlahkan per kolom hasil uji.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam peluang hasil survei</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung peluang bersama dan marginal: P(I_k) = Σ_j P(S_j) · P(I_k | S_j).</li>
+    <li>Mengalikan prior dengan likelihood lalu menjumlahkan per kolom hasil uji.</li>
+    <li>Contoh acuan: P(Pos) = 0,60(0,80) + 0,40(0,30) = 0,60; P(Neg) = 0,40.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peluang hasil survei. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(I_k) = Σ_j P(S_j) · P(I_k | S_j) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan seluruh peluang marginal Σ P(I_k) tepat berjumlah 1,00.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi P(I_k) = Σ_j P(S_j) · P(I_k | S_j) sesuai konteks menghitung peluang bersama dan marginal.</li>
+    <li>Jalankan langkah analisis: Pastikan seluruh peluang marginal Σ P(I_k) tepat berjumlah 1,00.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: P(Pos) = 0,60(0,80) + 0,40(0,30) = 0,60; P(Neg) = 0,40.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang hasil survei diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>P(Pos) = 0,60(0,80) + 0,40(0,30) = 0,60; P(Neg) = 0,40.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung peluang bersama P(S1 ∩ Pos) dan P(S2 ∩ Pos).</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peluang hasil survei. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10B mencakup menghitung peluang bersama dan marginal dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang hasil survei dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 10B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Teorema Bayes untuk peluang posterior</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian peluang hasil survei. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peluang hasil survei.</p>
+  <p>Membagi peluang bersama dengan peluang marginal untuk memperbarui keyakinan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam peluang hasil survei</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Teorema Bayes untuk peluang posterior: P(S_j | I_k) = P(S_j ∩ I_k) / P(I_k).</li>
+    <li>Membagi peluang bersama dengan peluang marginal untuk memperbarui keyakinan.</li>
+    <li>Contoh acuan: Posterior Positif: P(S1|Pos)=0,80, P(S2|Pos)=0,20.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada peluang hasil survei umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(S_j | I_k) = P(S_j ∩ I_k) / P(I_k) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Periksa jumlah posterior di tiap hasil uji tepat 1,00.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi P(S_j | I_k) = P(S_j ∩ I_k) / P(I_k) sesuai konteks teorema bayes untuk peluang posterior.</li>
+    <li>Jalankan langkah analisis: Periksa jumlah posterior di tiap hasil uji tepat 1,00.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Posterior Positif: P(S1|Pos)=0,80, P(S2|Pos)=0,20.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peluang hasil survei yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Posterior Positif: P(S1|Pos)=0,80, P(S2|Pos)=0,20.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi posterior Negatif: P(S1|Neg)=0,30, P(S2|Neg)=0,70.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peluang hasil survei. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10C mencakup teorema bayes untuk peluang posterior dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 10C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Tabel Bayes terstruktur 4 kolom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian peluang hasil survei. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun Prior, Likelihood, Joint, dan Posterior guna mencegah salah hitung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam peluang hasil survei</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tabel Bayes terstruktur 4 kolom: Prior × Likelihood = Joint → ÷ P(I_k).</li>
+    <li>Menyusun Prior, Likelihood, Joint, dan Posterior guna mencegah salah hitung.</li>
+    <li>Contoh acuan: Tabel Bayes menjaga ketertelusuran semua angka sebelum masuk ke cabang pohon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peluang hasil survei. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prior × Likelihood = Joint → ÷ P(I_k) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan selalu format tabel ini saat menghitung manual maupun spreadsheet.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Prior × Likelihood = Joint → ÷ P(I_k) sesuai konteks tabel bayes terstruktur 4 kolom.</li>
+    <li>Jalankan langkah analisis: Gunakan selalu format tabel ini saat menghitung manual maupun spreadsheet.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Tabel Bayes menjaga ketertelusuran semua angka sebelum masuk ke cabang pohon.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang hasil survei diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tabel Bayes menjaga ketertelusuran semua angka sebelum masuk ke cabang pohon.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Isi tabel Bayes untuk akurasi baru P(Pos|S1)=0,90 dan P(Neg|S2)=0,85.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peluang hasil survei dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10D mencakup tabel bayes terstruktur 4 kolom dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang hasil survei dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 10D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Efek keandalan survei terhadap posterior</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian peluang hasil survei. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggambar pohon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan makin tajam akurasi uji, makin dekat posterior ke 0% atau 100%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam peluang hasil survei</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Efek keandalan survei terhadap posterior: Survei sempurna ⇒ posterior ∈ {0, 1}.</li>
+    <li>Menunjukkan makin tajam akurasi uji, makin dekat posterior ke 0% atau 100%.</li>
+    <li>Contoh acuan: Uji yang tidak informatif (P(Pos|S1)=P(Pos|S2)) menghasilkan posterior sama dengan prior.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar pohon dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (latihan menggambar pohon) diurai lebih dulu, sebab kekeliruan pada peluang hasil survei umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Survei sempurna ⇒ posterior ∈ {0, 1} (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar pohon bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke pohon dengan opsi menunggu di Bab 11.</p>
   <ul>
-    <li>Tulis ulang soal latihan menggambar pohon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Survei sempurna ⇒ posterior ∈ {0, 1} sesuai konteks efek keandalan survei terhadap posterior.</li>
+    <li>Jalankan langkah analisis: Lanjut ke pohon dengan opsi menunggu di Bab 11.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Uji yang tidak informatif (P(Pos|S1)=P(Pos|S2)) menghasilkan posterior sama dengan prior.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang hasil survei diambil kasus yang memuat latihan menggambar pohon, lalu latihan menggambar pohon dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Uji yang tidak informatif (P(Pos|S1)=P(Pos|S2)) menghasilkan posterior sama dengan prior.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar pohon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar pohon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke pohon dengan keputusan menunggu di Bab 11.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peluang hasil survei. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10E mencakup efek keandalan survei terhadap posterior dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang hasil survei dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar pohon, kekeliruan khas pembaca adalah tertukar antara latihan menggambar pohon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa nilai harap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian peluang hasil survei. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa nilai harap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai harap dalam peluang hasil survei</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa nilai harap sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa nilai harap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peluang hasil survei. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa nilai harap diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa nilai harap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa nilai harap dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa nilai harap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa nilai harap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa nilai harap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peluang hasil survei dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peluang hasil survei untuk dipakai pada bab berikutnya, "Pohon dengan keputusan menunggu". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa nilai harap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa nilai harap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peluang hasil survei. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 10E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -2480,226 +2149,210 @@
 <details>
 <summary><h2>Bab 11: Pohon dengan keputusan menunggu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon dengan keputusan menunggu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Nilai opsi nyata (real option) untuk menunda keputusan hingga ketidakpastian pasar mereda. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Menambahkan cabang 'Tunggu / Tunda'</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon dengan keputusan menunggu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperlakukan keputusan menunda sebagai alternatif aktif bernilai ekonomis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam pohon dengan keputusan menunggu</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menambahkan cabang 'Tunggu / Tunda': Opsi: Investasi sekarang vs Tunda 1 tahun.</li>
+    <li>Memperlakukan keputusan menunda sebagai alternatif aktif bernilai ekonomis.</li>
+    <li>Contoh acuan: Menunda pembangunan hingga tren regulasi jelas menghindarkan kerugian besar -80 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada pohon dengan keputusan menunggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Opsi: Investasi sekarang vs Tunda 1 tahun (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat biaya menunggu atau kehilangan laba tahun pertama secara jujur.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Opsi: Investasi sekarang vs Tunda 1 tahun sesuai konteks menambahkan cabang 'tunggu / tunda'.</li>
+    <li>Jalankan langkah analisis: Catat biaya menunggu atau kehilangan laba tahun pertama secara jujur.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Menunda pembangunan hingga tren regulasi jelas menghindarkan kerugian besar -80 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon dengan keputusan menunggu diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menunda pembangunan hingga tren regulasi jelas menghindarkan kerugian besar -80 juta.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa nilai opsi menunggu selalu positif atau nol saat tak ada biaya?</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon dengan keputusan menunggu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11A mencakup menambahkan cabang 'tunggu / tunda' dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pohon dengan keputusan menunggu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pohon dengan keputusan menunggu dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 11A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghindari jebakan rugi saat kondisi buruk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon dengan keputusan menunggu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan fleksibilitas membatalkan proyek setelah sinyal pasar memburuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pohon dengan keputusan menunggu</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menghindari jebakan rugi saat kondisi buruk: Jika buruk → batal (rugi 0, bukan -80).</li>
+    <li>Menunjukkan fleksibilitas membatalkan proyek setelah sinyal pasar memburuk.</li>
+    <li>Contoh acuan: Opsi membatalkan proyek mengangkat EMV dari 88 menjadi lebih tinggi bila biaya tunda kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pohon dengan keputusan menunggu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika buruk → batal (rugi 0, bukan -80) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung perbandingan EMV dengan dan tanpa opsi pembatalan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Jika buruk → batal (rugi 0, bukan -80) sesuai konteks menghindari jebakan rugi saat kondisi buruk.</li>
+    <li>Jalankan langkah analisis: Hitung perbandingan EMV dengan dan tanpa opsi pembatalan.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Opsi membatalkan proyek mengangkat EMV dari 88 menjadi lebih tinggi bila biaya tunda kecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon dengan keputusan menunggu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Opsi membatalkan proyek mengangkat EMV dari 88 menjadi lebih tinggi bila biaya tunda kecil.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Beri satu contoh nyata opsi tunda di bidang properti atau energi.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon dengan keputusan menunggu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11B mencakup menghindari jebakan rugi saat kondisi buruk dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pohon dengan keputusan menunggu dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 11B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menghitung biaya peluang menunggu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon dengan keputusan menunggu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan keuntungan informasi tambahan terhadap potensi pesaing masuk lebih dulu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam pohon dengan keputusan menunggu</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung biaya peluang menunggu: Nilai opsi bersih = ΔEMV - Biaya_tunda.</li>
+    <li>Membandingkan keuntungan informasi tambahan terhadap potensi pesaing masuk lebih dulu.</li>
+    <li>Contoh acuan: Jika pesaing merebut 30% pasar selama masa tunggu, keuntungan fleksibilitas bisa hilang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon dengan keputusan menunggu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Nilai opsi bersih = ΔEMV - Biaya_tunda (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Batasi lama waktu tunggu bila ancaman kompetitor sangat tinggi.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Nilai opsi bersih = ΔEMV - Biaya_tunda sesuai konteks menghitung biaya peluang menunggu.</li>
+    <li>Jalankan langkah analisis: Batasi lama waktu tunggu bila ancaman kompetitor sangat tinggi.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika pesaing merebut 30% pasar selama masa tunggu, keuntungan fleksibilitas bisa hilang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika pesaing merebut 30% pasar selama masa tunggu, keuntungan fleksibilitas bisa hilang.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tentukan biaya tunda titik impas pada proyek pabrik kita.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon dengan keputusan menunggu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11C mencakup menghitung biaya peluang menunggu dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pohon dengan keputusan menunggu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 11C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Perbedaan menunggu pasif vs survei aktif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pohon dengan keputusan menunggu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon dengan keputusan menunggu.</p>
+  <p>Memisahkan menunggu perkembangan alami pasar dari membeli riset aktif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam pohon dengan keputusan menunggu</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perbedaan menunggu pasif vs survei aktif: Menunggu: waktu; Survei: biaya uang.</li>
+    <li>Memisahkan menunggu perkembangan alami pasar dari membeli riset aktif.</li>
+    <li>Contoh acuan: Menguji langsung keduanya di satu pohon mengungkap mana yang paling hemat risiko.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon dengan keputusan menunggu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menunggu: waktu; Survei: biaya uang (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Masukkan keduanya sebagai dua cabang bersaing pada Kotak 1.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Menunggu: waktu; Survei: biaya uang sesuai konteks perbedaan menunggu pasif vs survei aktif.</li>
+    <li>Jalankan langkah analisis: Masukkan keduanya sebagai dua cabang bersaing pada Kotak 1.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Menguji langsung keduanya di satu pohon mengungkap mana yang paling hemat risiko.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menguji langsung keduanya di satu pohon mengungkap mana yang paling hemat risiko.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke penyusunan tabel hasil dan peluang di Bab 12.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon dengan keputusan menunggu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11D mencakup perbedaan menunggu pasif vs survei aktif dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 11D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa nilai harap</h3></summary>
+  <summary><h3>E. Ringkasan nilai fleksibilitas manajerial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian pohon dengan keputusan menunggu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai harap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan keputusan terbaik adalah yang tetap tangguh saat skenario meleset.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam pohon dengan keputusan menunggu</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan nilai fleksibilitas manajerial: Fleksibilitas memiliki nilai rupiah nyata.</li>
+    <li>Menegaskan keputusan terbaik adalah yang tetap tangguh saat skenario meleset.</li>
+    <li>Contoh acuan: Pohon keputusan memungkinkan kuantifikasi objektif dari fleksibilitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa nilai harap, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa nilai harap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon dengan keputusan menunggu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fleksibilitas memiliki nilai rupiah nyata (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa nilai harap.</p>
+  <p>Tutup Bab 11 sebelum merapikan tabel hasil di Bab 12.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa nilai harap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Fleksibilitas memiliki nilai rupiah nyata sesuai konteks ringkasan nilai fleksibilitas manajerial.</li>
+    <li>Jalankan langkah analisis: Tutup Bab 11 sebelum merapikan tabel hasil di Bab 12.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pohon keputusan memungkinkan kuantifikasi objektif dari fleksibilitas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon dengan keputusan menunggu yang memuat memeriksa nilai harap: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa nilai harap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pohon keputusan memungkinkan kuantifikasi objektif dari fleksibilitas.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa nilai harap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa nilai harap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke tabel hasil dan peluang di Bab 12.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon dengan keputusan menunggu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11E mencakup ringkasan nilai fleksibilitas manajerial dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon dengan keputusan menunggu untuk dipakai pada bab berikutnya, "Tabel hasil dan peluang". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 11E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -2708,230 +2361,210 @@
 <details>
 <summary><h2>Bab 12: Tabel hasil dan peluang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui kolom cabang; Kolom peluang dan hasil; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel hasil dan peluang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyusun payoff table rapi dan melakukan uji kepekaan probabilitas titik impas p*. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom cabang</h3></summary>
+  <summary><h3>A. Anatomi tabel payoff baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom cabang secara tepat dalam rangkaian tabel hasil dan peluang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom cabang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menempatkan alternatif keputusan di baris dan kondisi masa depan di kolom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom cabang dalam tabel hasil dan peluang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Anatomi tabel payoff baku: Baris = Keputusan ; Kolom = State (p_j).</li>
+    <li>Menempatkan alternatif keputusan di baris dan kondisi masa depan di kolom.</li>
+    <li>Contoh acuan: Matriks 3×2 memuat seluruh angka Besar(200, -80), Kecil(100, 20), dan Tunda(0, 0).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom cabang dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (kolom cabang) diurai lebih dulu, sebab kekeliruan pada tabel hasil dan peluang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Baris = Keputusan ; Kolom = State (p_j) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom cabang bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Cantumkan baris probabilitas prior tepat di atas atau di bawah label kolom.</p>
   <ul>
-    <li>Tulis ulang soal kolom cabang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Baris = Keputusan ; Kolom = State (p_j) sesuai konteks anatomi tabel payoff baku.</li>
+    <li>Jalankan langkah analisis: Cantumkan baris probabilitas prior tepat di atas atau di bawah label kolom.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Matriks 3×2 memuat seluruh angka Besar(200, -80), Kecil(100, 20), dan Tunda(0, 0).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel hasil dan peluang diambil kasus yang memuat kolom cabang, lalu kolom cabang dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Matriks 3×2 memuat seluruh angka Besar(200, -80), Kecil(100, 20), dan Tunda(0, 0).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom cabang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom cabang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tambahkan kolom kanan untuk nilai EMV tiap baris.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel hasil dan peluang. Ruang subbab berikutnya ("Kolom peluang dan hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12A mencakup anatomi tabel payoff baku dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom cabang meletakkan bekal bagi seluruh rangkaian tabel hasil dan peluang. Ke depan, hasilnya diteruskan ke "Kolom peluang dan hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel hasil dan peluang dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom cabang, kekeliruan khas pembaca adalah tertukar antara kolom cabang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 12A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom peluang dan hasil</h3></summary>
+  <summary><h3>B. Mencari peluang titik impas (indifference point p*)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom peluang dan hasil secara tepat dalam rangkaian tabel hasil dan peluang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom peluang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyamakan dua persamaan garis EMV guna menemukan batas perubahan keputusan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom peluang dalam tabel hasil dan peluang</li>
-    <li>Pokok hasil pada subbab ini</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mencari peluang titik impas (indifference point p*): EMV_Besar(p) = EMV_Kecil(p).</li>
+    <li>Menyamakan dua persamaan garis EMV guna menemukan batas perubahan keputusan.</li>
+    <li>Contoh acuan: 200p - 80(1-p) = 100p + 20(1-p) ⇒ 200p = 100 ⇒ p* = 0,50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom peluang dan hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (kolom peluang; hasil) diurai lebih dulu, sebab kekeliruan pada tabel hasil dan peluang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV_Besar(p) = EMV_Kecil(p) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom peluang dan hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Selesaikan persamaan linear satu variabel untuk memperoleh p*.</p>
   <ul>
-    <li>Berangkat dari definisi kolom peluang dan hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EMV_Besar(p) = EMV_Kecil(p) sesuai konteks mencari peluang titik impas (indifference point p*).</li>
+    <li>Jalankan langkah analisis: Selesaikan persamaan linear satu variabel untuk memperoleh p*.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: 200p - 80(1-p) = 100p + 20(1-p) ⇒ 200p = 100 ⇒ p* = 0,50.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom peluang dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada kolom peluang dan hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>200p - 80(1-p) = 100p + 20(1-p) ⇒ 200p = 100 ⇒ p* = 0,50.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom peluang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom peluang dan hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Simpulkan pilihan terbaik bila P(S1) &lt; 0,50 vs P(S1) &gt; 0,50.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel hasil dan peluang. Ruang subbab sebelumnya ("Kolom cabang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12B mencakup mencari peluang titik impas (indifference point p*) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom cabang" sebagai bekal masuk; tanpa bekal itu, kolom peluang dan hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom peluang dan hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 12B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Menggambar diagram sensitivitas satu arah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel hasil dan peluang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan garis lurus EMV seluruh alternatif terhadap sumbu p dari 0 sampai 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel hasil dan peluang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menggambar diagram sensitivitas satu arah: Pilih selubung tertinggi (upper envelope).</li>
+    <li>Memetakan garis lurus EMV seluruh alternatif terhadap sumbu p dari 0 sampai 1.</li>
+    <li>Contoh acuan: Karena p saat ini 0,60 cukup jauh dari batas 0,50, keputusan Besar cukup kokoh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel hasil dan peluang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pilih selubung tertinggi (upper envelope) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
+  <p>Gunakan grafik ini untuk menunjukkan seberapa aman keputusan dari kesalahan estimasi p.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Pilih selubung tertinggi (upper envelope) sesuai konteks menggambar diagram sensitivitas satu arah.</li>
+    <li>Jalankan langkah analisis: Gunakan grafik ini untuk menunjukkan seberapa aman keputusan dari kesalahan estimasi p.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Karena p saat ini 0,60 cukup jauh dari batas 0,50, keputusan Besar cukup kokoh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel hasil dan peluang yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Karena p saat ini 0,60 cukup jauh dari batas 0,50, keputusan Besar cukup kokoh.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa margin keamanan probabilitas (0,60 - 0,50 = 0,10)?</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel hasil dan peluang. Ruang subbab sebelumnya ("Kolom peluang dan hasil") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12C mencakup menggambar diagram sensitivitas satu arah dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom peluang dan hasil" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pengisian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 12C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Menghapus strategi terdominasi (dominated)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel hasil dan peluang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuang alternatif yang selalu kalah atau sama di semua kondisi masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel hasil dan peluang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghapus strategi terdominasi (dominated): x_{Aj} ≤ x_{Bj} untuk semua j.</li>
+    <li>Membuang alternatif yang selalu kalah atau sama di semua kondisi masa depan.</li>
+    <li>Contoh acuan: Jika opsi C selalu memberi -10 di bawah opsi B di semua skenario, hapus C.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel hasil dan peluang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>x_{Aj} ≤ x_{Bj} untuk semua j (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Pangkas baris terdominasi sejak awal agar pohon tetap ringkas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi x_{Aj} ≤ x_{Bj} untuk semua j sesuai konteks menghapus strategi terdominasi (dominated).</li>
+    <li>Jalankan langkah analisis: Pangkas baris terdominasi sejak awal agar pohon tetap ringkas.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika opsi C selalu memberi -10 di bawah opsi B di semua skenario, hapus C.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel hasil dan peluang yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika opsi C selalu memberi -10 di bawah opsi B di semua skenario, hapus C.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cek apakah ada opsi terdominasi di tabel 3×2 kita.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel hasil dan peluang. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12D mencakup menghapus strategi terdominasi (dominated) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 12D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Validasi silang tabel dan diagram pohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel hasil dan peluang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan semua payoff dan probabilitas identik di kedua representasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam tabel hasil dan peluang</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Validasi silang tabel dan diagram pohon: Cocokkan jumlah cabang dan angka daun.</li>
+    <li>Memastikan semua payoff dan probabilitas identik di kedua representasi.</li>
+    <li>Contoh acuan: Tabel dan pohon saling melengkapi untuk verifikasi cepat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel hasil dan peluang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cocokkan jumlah cabang dan angka daun (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke enam kesalahan umum pohon keputusan di Bab 13.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Cocokkan jumlah cabang dan angka daun sesuai konteks validasi silang tabel dan diagram pohon.</li>
+    <li>Jalankan langkah analisis: Lanjut ke enam kesalahan umum pohon keputusan di Bab 13.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Tabel dan pohon saling melengkapi untuk verifikasi cepat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel hasil dan peluang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tabel dan pohon saling melengkapi untuk verifikasi cepat.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke kesalahan umum pohon keputusan di Bab 13.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel hasil dan peluang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12E mencakup validasi silang tabel dan diagram pohon dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel hasil dan peluang untuk dipakai pada bab berikutnya, "Kesalahan umum pohon keputusan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel hasil dan peluang dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 12E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -2940,275 +2573,251 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum pohon keputusan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui salah menempatkan simpul; Lupa peluang bersyarat; Salah menjumlah peluang; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum pohon keputusan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Enam kekeliruan teknis paling sering terjadi saat menggambar, menghitung posterior, dan menjalankan rollback. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Salah menempatkan simpul</h3></summary>
+  <summary><h3>A. Tertukar P(A|B) dan P(B|A) pada Bayes</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menempatkan simpul secara tepat dalam rangkaian kesalahan umum pohon keputusan. Pada akhir subbab, pembaca sanggup membedakan salah menempatkan simpul dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pohon keputusan.</p>
+  <p>Mencegah penggunaan langsung akurasi survei sebagai peluang pasar sesudah survei.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menempatkan simpul dalam kesalahan umum pohon keputusan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tertukar P(A|B) dan P(B|A) pada Bayes: Wajib pakai tabel Bayes untuk membalik syarat.</li>
+    <li>Mencegah penggunaan langsung akurasi survei sebagai peluang pasar sesudah survei.</li>
+    <li>Contoh acuan: Pada prior timpang, membalik probabilitas tanpa Bayes dapat memutarbalikkan keputusan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menempatkan simpul sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — salah menempatkan simpul — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pohon keputusan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Wajib pakai tabel Bayes untuk membalik syarat (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menempatkan simpul diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ingat: P(Pos|S1)=0,80 tidak berarti P(S1|Pos) otomatis 0,80 jika prior bukan 0,50.</p>
   <ul>
-    <li>Berangkat dari definisi salah menempatkan simpul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Wajib pakai tabel Bayes untuk membalik syarat sesuai konteks tertukar p(a|b) dan p(b|a) pada bayes.</li>
+    <li>Jalankan langkah analisis: Ingat: P(Pos|S1)=0,80 tidak berarti P(S1|Pos) otomatis 0,80 jika prior bukan 0,50.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada prior timpang, membalik probabilitas tanpa Bayes dapat memutarbalikkan keputusan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menempatkan simpul dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada salah menempatkan simpul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada prior timpang, membalik probabilitas tanpa Bayes dapat memutarbalikkan keputusan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menempatkan simpul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menempatkan simpul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Selalu cek total kolom peluang posterior = 1,00.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum pohon keputusan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa peluang bersyarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13A mencakup tertukar p(a|b) dan p(b|a) pada bayes dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menempatkan simpul meletakkan bekal bagi seluruh rangkaian kesalahan umum pohon keputusan. Ke depan, hasilnya diteruskan ke "Lupa peluang bersyarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menempatkan simpul sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menempatkan simpul rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum pohon keputusan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 13A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa peluang bersyarat</h3></summary>
+  <summary><h3>B. Jumlah probabilitas di lingkaran ≠ 1,00</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa peluang bersyarat secara tepat dalam rangkaian kesalahan umum pohon keputusan. Pada akhir subbab, pembaca sanggup membedakan lupa peluang bersyarat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pohon keputusan.</p>
+  <p>Memastikan seluruh skenario saling lepas dan mencakup 100% ruang hasil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa peluang bersyarat dalam kesalahan umum pohon keputusan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jumlah probabilitas di lingkaran ≠ 1,00: Audit Σ p_j = 1,00 tiap lingkaran.</li>
+    <li>Memastikan seluruh skenario saling lepas dan mencakup 100% ruang hasil.</li>
+    <li>Contoh acuan: Lingkaran dengan peluang 0,6 + 0,5 = 1,1 secara otomatis menggelembungkan EMV.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa peluang bersyarat, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (lupa peluang bersyarat) diurai lebih dulu, sebab kekeliruan pada kesalahan umum pohon keputusan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Audit Σ p_j = 1,00 tiap lingkaran (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa peluang bersyarat.</p>
+  <p>Koreksi pembulatan kecil agar tidak menggeser angka EMV.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa peluang bersyarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Audit Σ p_j = 1,00 tiap lingkaran sesuai konteks jumlah probabilitas di lingkaran ≠ 1,00.</li>
+    <li>Jalankan langkah analisis: Koreksi pembulatan kecil agar tidak menggeser angka EMV.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Lingkaran dengan peluang 0,6 + 0,5 = 1,1 secara otomatis menggelembungkan EMV.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pohon keputusan yang memuat lupa peluang bersyarat: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada lupa peluang bersyarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Lingkaran dengan peluang 0,6 + 0,5 = 1,1 secara otomatis menggelembungkan EMV.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa peluang bersyarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa peluang bersyarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Pasang rumus SUM() pengecek di spreadsheet.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum pohon keputusan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menempatkan simpul") dan subbab berikutnya ("Salah menjumlah peluang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13B mencakup jumlah probabilitas di lingkaran ≠ 1,00 dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menempatkan simpul" sebagai bekal masuk; tanpa bekal itu, lupa peluang bersyarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menjumlah peluang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 13B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah menjumlah peluang</h3></summary>
+  <summary><h3>C. Mengurangkan biaya survei dua kali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menjumlah peluang secara tepat dalam rangkaian kesalahan umum pohon keputusan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah menjumlah peluang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencegah double counting akibat mengurangi biaya di cabang dan juga di terminal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menjumlah peluang dalam kesalahan umum pohon keputusan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengurangkan biaya survei dua kali: Pilih tepat satu lokasi pencatatan biaya.</li>
+    <li>Mencegah double counting akibat mengurangi biaya di cabang dan juga di terminal.</li>
+    <li>Contoh acuan: Mengurangi 10 juta dua kali membuat survei tampak kalah padahal sesungguhnya menang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menjumlah peluang, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — salah menjumlah peluang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pohon keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pilih tepat satu lokasi pencatatan biaya (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menjumlah peluang.</p>
+  <p>Audit jalur dari akar sampai daun untuk memastikan biaya muncul tepat satu kali.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menjumlah peluang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Pilih tepat satu lokasi pencatatan biaya sesuai konteks mengurangkan biaya survei dua kali.</li>
+    <li>Jalankan langkah analisis: Audit jalur dari akar sampai daun untuk memastikan biaya muncul tepat satu kali.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Mengurangi 10 juta dua kali membuat survei tampak kalah padahal sesungguhnya menang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pohon keputusan yang memuat salah menjumlah peluang: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada salah menjumlah peluang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Mengurangi 10 juta dua kali membuat survei tampak kalah padahal sesungguhnya menang.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menjumlah peluang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menjumlah peluang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan jalur total dengan arus kas bersih riil.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum pohon keputusan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa peluang bersyarat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13C mencakup mengurangkan biaya survei dua kali dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa peluang bersyarat" sebagai bekal masuk; tanpa bekal itu, salah menjumlah peluang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menjumlah peluang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (reliabilitas RBD seri AND paralel redundansi dan Weibull beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 13C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Menjalankan rollback dari kiri ke kanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum pohon keputusan. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pohon keputusan.</p>
+  <p>Mengoreksi arah evaluasi yang keliru dalam menyelesaikan pohon multi-tahap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum pohon keputusan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menjalankan rollback dari kiri ke kanan: Selalu mulai dari ujung kanan (daun).</li>
+    <li>Mengoreksi arah evaluasi yang keliru dalam menyelesaikan pohon multi-tahap.</li>
+    <li>Contoh acuan: Mengambil maksimum sebelum mengetahui EMV bersyarat membuat keputusan tidak akurat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum pohon keputusan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Selalu mulai dari ujung kanan (daun) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Selesaikan lingkaran terdalam dulu baru mundur ke kotak di kirinya.</p>
   <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Selalu mulai dari ujung kanan (daun) sesuai konteks menjalankan rollback dari kiri ke kanan.</li>
+    <li>Jalankan langkah analisis: Selesaikan lingkaran terdalam dulu baru mundur ke kotak di kirinya.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Mengambil maksimum sebelum mengetahui EMV bersyarat membuat keputusan tidak akurat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Mengambil maksimum sebelum mengetahui EMV bersyarat membuat keputusan tidak akurat.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Ikuti urutan panah mundur langkah demi langkah.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pohon keputusan. Ruang subbab sebelumnya ("Salah menjumlah peluang") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13D mencakup menjalankan rollback dari kiri ke kanan dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menjumlah peluang" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum pohon keputusan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 13D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Memilih nilai EMV di lingkaran atau rata-rata di kotak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian kesalahan umum pohon keputusan. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar pohon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pohon keputusan.</p>
+  <p>Menghindari tertukarnya aturan keputusan antara kotak dan lingkaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam kesalahan umum pohon keputusan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memilih nilai EMV di lingkaran atau rata-rata di kotak: Kotak = MAX ; Lingkaran = EMV (rata-rata).</li>
+    <li>Menghindari tertukarnya aturan keputusan antara kotak dan lingkaran.</li>
+    <li>Contoh acuan: Merata-ratakan pilihan di simpul kotak merendahkan nilai strategi optimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar pohon, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — latihan menggambar pohon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pohon keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kotak = MAX ; Lingkaran = EMV (rata-rata) (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar pohon.</p>
+  <p>Cetak tebal aturan tersebut di pojok atas lembar kerja.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar pohon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Kotak = MAX ; Lingkaran = EMV (rata-rata) sesuai konteks memilih nilai emv di lingkaran atau rata-rata di kotak.</li>
+    <li>Jalankan langkah analisis: Cetak tebal aturan tersebut di pojok atas lembar kerja.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Merata-ratakan pilihan di simpul kotak merendahkan nilai strategi optimal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pohon keputusan yang memuat latihan menggambar pohon: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada latihan menggambar pohon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Merata-ratakan pilihan di simpul kotak merendahkan nilai strategi optimal.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar pohon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar pohon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Periksa ulang tiap simpul kotak yang memiliki ≥ 2 cabang.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pohon keputusan. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13E mencakup memilih nilai emv di lingkaran atau rata-rata di kotak dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar pohon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (reliabilitas RBD seri AND paralel redundansi dan Weibull beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 13E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa nilai harap</h3></summary>
+  <summary><h3>F. Mengabaikan risiko ekor pada keputusan tunggal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian kesalahan umum pohon keputusan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa nilai harap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyadari proyek bernilai EMV tinggi tetap bisa membangkrutkan usaha kecil bila gagal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam kesalahan umum pohon keputusan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengabaikan risiko ekor pada keputusan tunggal: Sandingkan EMV dengan batas rugi maksimum.</li>
+    <li>Menyadari proyek bernilai EMV tinggi tetap bisa membangkrutkan usaha kecil bila gagal.</li>
+    <li>Contoh acuan: Lanjut ke latihan pohon dua tahap di Bab 14.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa nilai harap sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa nilai harap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pohon keputusan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sandingkan EMV dengan batas rugi maksimum (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa nilai harap diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan kriteria Maximin atau utilitas jika kerugian maksimum mengancam kelangsungan hidup.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa nilai harap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Sandingkan EMV dengan batas rugi maksimum sesuai konteks mengabaikan risiko ekor pada keputusan tunggal.</li>
+    <li>Jalankan langkah analisis: Gunakan kriteria Maximin atau utilitas jika kerugian maksimum mengancam kelangsungan hidup.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Lanjut ke latihan pohon dua tahap di Bab 14.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa nilai harap dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada memeriksa nilai harap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lanjut ke latihan pohon dua tahap di Bab 14.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa nilai harap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa nilai harap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke latihan pohon dua tahap di Bab 14.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pohon keputusan. Ruang subbab sebelumnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13F mencakup mengabaikan risiko ekor pada keputusan tunggal dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum pohon keputusan untuk dipakai pada bab berikutnya, "Latihan pohon dua tahap". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa nilai harap sebagai bahan mentahnya.</p>
+  <p>Konsep 13F mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -3217,229 +2826,210 @@
 <details>
 <summary><h2>Bab 14: Latihan pohon dua tahap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui soal produksi; Soal pemasaran; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan pohon dua tahap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan lengkap EMV, rollback, penghapusan cabang kalah, dan titik impas probabilitas. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal produksi</h3></summary>
+  <summary><h3>A. Hitung EMV seluruh opsi tanpa survei</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal produksi secara tepat dalam rangkaian latihan pohon dua tahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hitung untuk Besar(200,-80), Kecil(100,20), Tunda(0,0) pada p=(0,6; 0,4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal produksi dalam latihan pohon dua tahap</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hitung EMV seluruh opsi tanpa survei: EMV = 0,6·x_1 + 0,4·x_2.</li>
+    <li>Hitung untuk Besar(200,-80), Kecil(100,20), Tunda(0,0) pada p=(0,6; 0,4).</li>
+    <li>Contoh acuan: Besar = 88, Kecil = 68, Tunda = 0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal produksi, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — soal produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pohon dua tahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EMV = 0,6·x_1 + 0,4·x_2 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal produksi.</p>
+  <p>Susun hasil ketiganya secara sejajar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal produksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi EMV = 0,6·x_1 + 0,4·x_2 sesuai konteks hitung emv seluruh opsi tanpa survei.</li>
+    <li>Jalankan langkah analisis: Susun hasil ketiganya secara sejajar.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Besar = 88, Kecil = 68, Tunda = 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan pohon dua tahap yang memuat soal produksi: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada soal produksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Besar = 88, Kecil = 68, Tunda = 0.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal produksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal produksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Ulangi perhitungan bila p=(0,4; 0,6).</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pohon dua tahap. Ruang subbab berikutnya ("Soal pemasaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14A mencakup hitung emv seluruh opsi tanpa survei dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal produksi meletakkan bekal bagi seluruh rangkaian latihan pohon dua tahap. Ke depan, hasilnya diteruskan ke "Soal pemasaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal produksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 14A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal pemasaran</h3></summary>
+  <summary><h3>B. Pilih cabang optimal dan pangkas sisanya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pemasaran secara tepat dalam rangkaian latihan pohon dua tahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal pemasaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Tentukan nilai akar EMV* dan coret dua cabang kalah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal pemasaran dalam latihan pohon dua tahap</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pilih cabang optimal dan pangkas sisanya: EMV* = max(88, 68, 0) = 88.</li>
+    <li>Tentukan nilai akar EMV* dan coret dua cabang kalah.</li>
+    <li>Contoh acuan: Pilihan terbaik tanpa riset adalah Pabrik Besar dengan EMV 88 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal pemasaran sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (soal pemasaran) diurai lebih dulu, sebab kekeliruan pada latihan pohon dua tahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV* = max(88, 68, 0) = 88 (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal pemasaran diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tandai garis silang ganda di cabang Kecil dan Tunda.</p>
   <ul>
-    <li>Berangkat dari definisi soal pemasaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EMV* = max(88, 68, 0) = 88 sesuai konteks pilih cabang optimal dan pangkas sisanya.</li>
+    <li>Jalankan langkah analisis: Tandai garis silang ganda di cabang Kecil dan Tunda.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pilihan terbaik tanpa riset adalah Pabrik Besar dengan EMV 88 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal pemasaran dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada soal pemasaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pilihan terbaik tanpa riset adalah Pabrik Besar dengan EMV 88 juta.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal pemasaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal pemasaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa perubahan keputusan saat peluang pasar baik turun ke 0,4?</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pohon dua tahap. Ruang subbab sebelumnya ("Soal produksi") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14B mencakup pilih cabang optimal dan pangkas sisanya dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal produksi" sebagai bekal masuk; tanpa bekal itu, soal pemasaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal pemasaran sebagai bahan mentahnya.</p>
+  <p>Konsep 14B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Hitung titik impas p* Besar vs Kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan pohon dua tahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Selesaikan persamaan linear 200p - 80(1-p) = 100p + 20(1-p).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan pohon dua tahap</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hitung titik impas p* Besar vs Kecil: 280p - 80 = 80p + 20 ⇒ p* = 0,50.</li>
+    <li>Selesaikan persamaan linear 200p - 80(1-p) = 100p + 20(1-p).</li>
+    <li>Contoh acuan: Pada p=0,50 kedua pabrik sama-sama menghasilkan EMV tepat 60 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pohon dua tahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>280p - 80 = 80p + 20 ⇒ p* = 0,50 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uji substitusi balik p=0,50 ke kedua persamaan.</p>
   <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi 280p - 80 = 80p + 20 ⇒ p* = 0,50 sesuai konteks hitung titik impas p* besar vs kecil.</li>
+    <li>Jalankan langkah analisis: Uji substitusi balik p=0,50 ke kedua persamaan.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pada p=0,50 kedua pabrik sama-sama menghasilkan EMV tepat 60 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada p=0,50 kedua pabrik sama-sama menghasilkan EMV tepat 60 juta.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung p* antara Kecil dan Tunda.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pohon dua tahap. Ruang subbab sebelumnya ("Soal pemasaran") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14C mencakup hitung titik impas p* besar vs kecil dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pemasaran" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Konsep 14C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Hitung EVwPI dan EVPI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan pohon dua tahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Gunakan peluang prior p=(0,6; 0,4) pada kolom terbaik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan pohon dua tahap</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hitung EVwPI dan EVPI: EVwPI = 0,6(200)+0,4(20) ; EVPI = EVwPI-88.</li>
+    <li>Gunakan peluang prior p=(0,6; 0,4) pada kolom terbaik.</li>
+    <li>Contoh acuan: EVwPI = 128 juta dan EVPI = 40 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pohon dua tahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EVwPI = 0,6(200)+0,4(20) ; EVPI = EVwPI-88 (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa bahwa EVPI positif.</p>
   <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EVwPI = 0,6(200)+0,4(20) ; EVPI = EVwPI-88 sesuai konteks hitung evwpi dan evpi.</li>
+    <li>Jalankan langkah analisis: Periksa bahwa EVPI positif.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: EVwPI = 128 juta dan EVPI = 40 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>EVwPI = 128 juta dan EVPI = 40 juta.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tafsirkan arti angka 40 juta bagi negosiasi harga konsultan.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pohon dua tahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14D mencakup hitung evwpi dan evpi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pohon dua tahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 14D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa nilai harap</h3></summary>
+  <summary><h3>E. Audit kunci Bab 14</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian latihan pohon dua tahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai harap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Verifikasi semua jumlah peluang = 1 dan perbandingan max akurat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam latihan pohon dua tahap</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Audit kunci Bab 14: Uji balik p* memberi EMV kembar 60.</li>
+    <li>Verifikasi semua jumlah peluang = 1 dan perbandingan max akurat.</li>
+    <li>Contoh acuan: Seluruh hasil Bab 14 terverifikasi sempurna.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa nilai harap sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa nilai harap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pohon dua tahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji balik p* memberi EMV kembar 60 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa nilai harap diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 14 sebelum latihan nilai informasi Bab 15.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa nilai harap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Uji balik p* memberi EMV kembar 60 sesuai konteks audit kunci bab 14.</li>
+    <li>Jalankan langkah analisis: Tutup Bab 14 sebelum latihan nilai informasi Bab 15.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Seluruh hasil Bab 14 terverifikasi sempurna.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa nilai harap dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada memeriksa nilai harap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Seluruh hasil Bab 14 terverifikasi sempurna.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa nilai harap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa nilai harap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke latihan nilai informasi di Bab 15.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pohon dua tahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14E mencakup audit kunci bab 14 dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan pohon dua tahap untuk dipakai pada bab berikutnya, "Latihan nilai informasi". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa nilai harap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa nilai harap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pohon dua tahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 14E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -3448,223 +3038,210 @@
 <details>
 <summary><h2>Bab 15: Latihan nilai informasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui soal survei; Soal uji mutu; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan nilai informasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan lengkap tabel Bayes, rollback pohon tiga tahap, EVSI, dan efisiensi survei. Rujukan: <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>; <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal survei</h3></summary>
+  <summary><h3>A. Susun tabel Bayes survei pasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal survei secara tepat dalam rangkaian latihan nilai informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal survei — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Prior (0,6; 0,4), P(Pos|S1)=0,8, P(Pos|S2)=0,3.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal survei dalam latihan nilai informasi</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Susun tabel Bayes survei pasar: Joint → Marginal → Posterior.</li>
+    <li>Prior (0,6; 0,4), P(Pos|S1)=0,8, P(Pos|S2)=0,3.</li>
+    <li>Contoh acuan: P(Pos)=0,60, P(Neg)=0,40; S1|Pos=0,80, S1|Neg=0,30.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal survei dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — soal survei — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan nilai informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Joint → Marginal → Posterior (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal survei bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan P(Pos)+P(Neg)=1.</p>
   <ul>
-    <li>Tulis ulang soal soal survei dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Joint → Marginal → Posterior sesuai konteks susun tabel bayes survei pasar.</li>
+    <li>Jalankan langkah analisis: Pastikan P(Pos)+P(Neg)=1.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: P(Pos)=0,60, P(Neg)=0,40; S1|Pos=0,80, S1|Neg=0,30.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan nilai informasi diambil kasus yang memuat soal survei, lalu soal survei dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>P(Pos)=0,60, P(Neg)=0,40; S1|Pos=0,80, S1|Neg=0,30.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal survei dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal survei harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Verifikasi S2|Pos=0,20 dan S2|Neg=0,70.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan nilai informasi. Ruang subbab berikutnya ("Soal uji mutu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15A mencakup susun tabel bayes survei pasar dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal survei meletakkan bekal bagi seluruh rangkaian latihan nilai informasi. Ke depan, hasilnya diteruskan ke "Soal uji mutu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan nilai informasi dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal survei, kekeliruan khas pembaca adalah tertukar antara soal survei dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 15A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal uji mutu</h3></summary>
+  <summary><h3>B. Hitung EMV bersyarat hasil Positif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal uji mutu secara tepat dalam rangkaian latihan nilai informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal uji mutu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Evaluasi Besar dan Kecil memakai posterior (0,8; 0,2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal uji mutu dalam latihan nilai informasi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hitung EMV bersyarat hasil Positif: Besar: 0,8(200)+0,2(-80); Kecil: 0,8(100)+0,2(20).</li>
+    <li>Evaluasi Besar dan Kecil memakai posterior (0,8; 0,2).</li>
+    <li>Contoh acuan: Besar=144 juta mengalahkan Kecil=84 juta → pilih Besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal uji mutu dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — soal uji mutu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan nilai informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Besar: 0,8(200)+0,2(-80); Kecil: 0,8(100)+0,2(20) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal uji mutu bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pilih cabang terbaik pada kotak Positif.</p>
   <ul>
-    <li>Tulis ulang soal soal uji mutu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Besar: 0,8(200)+0,2(-80); Kecil: 0,8(100)+0,2(20) sesuai konteks hitung emv bersyarat hasil positif.</li>
+    <li>Jalankan langkah analisis: Pilih cabang terbaik pada kotak Positif.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Besar=144 juta mengalahkan Kecil=84 juta → pilih Besar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan nilai informasi diambil kasus yang memuat soal uji mutu, lalu soal uji mutu dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Besar=144 juta mengalahkan Kecil=84 juta → pilih Besar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal uji mutu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal uji mutu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tulis ulang keputusan bersyarat bila hasil survei Positif.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan nilai informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal survei") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15B mencakup hitung emv bersyarat hasil positif dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal survei" sebagai bekal masuk; tanpa bekal itu, soal uji mutu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan nilai informasi dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 15B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Hitung EMV bersyarat hasil Negatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan nilai informasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Evaluasi Besar dan Kecil memakai posterior (0,3; 0,7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan nilai informasi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hitung EMV bersyarat hasil Negatif: Besar: 0,3(200)+0,7(-80); Kecil: 0,3(100)+0,7(20).</li>
+    <li>Evaluasi Besar dan Kecil memakai posterior (0,3; 0,7).</li>
+    <li>Contoh acuan: Kecil=44 juta mengalahkan Besar=4 juta → pilih Kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nilai informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Besar: 0,3(200)+0,7(-80); Kecil: 0,3(100)+0,7(20) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pilih cabang terbaik pada kotak Negatif.</p>
   <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Besar: 0,3(200)+0,7(-80); Kecil: 0,3(100)+0,7(20) sesuai konteks hitung emv bersyarat hasil negatif.</li>
+    <li>Jalankan langkah analisis: Pilih cabang terbaik pada kotak Negatif.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Kecil=44 juta mengalahkan Besar=4 juta → pilih Kecil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kecil=44 juta mengalahkan Besar=4 juta → pilih Kecil.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa opsi Besar nyaris nol di hasil Negatif.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan nilai informasi. Ruang subbab sebelumnya ("Soal uji mutu") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15C mencakup hitung emv bersyarat hasil negatif dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal uji mutu" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Konsep 15C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Hitung EMV_SI, EVSI, dan efisiensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan nilai informasi. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan nilai informasi.</p>
+  <p>Gabungkan cabang Positif dan Negatif dengan bobot P(Pos), P(Neg).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan nilai informasi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hitung EMV_SI, EVSI, dan efisiensi: EMV_SI=0,6(144)+0,4(44) ; EVSI=EMV_SI-88.</li>
+    <li>Gabungkan cabang Positif dan Negatif dengan bobot P(Pos), P(Neg).</li>
+    <li>Contoh acuan: EMV_SI=104, EVSI=16 juta, efisiensi=40%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan nilai informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV_SI=0,6(144)+0,4(44) ; EVSI=EMV_SI-88 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan EVSI terhadap EVPI=40.</p>
   <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EMV_SI=0,6(144)+0,4(44) ; EVSI=EMV_SI-88 sesuai konteks hitung emv_si, evsi, dan efisiensi.</li>
+    <li>Jalankan langkah analisis: Bandingkan EVSI terhadap EVPI=40.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: EMV_SI=104, EVSI=16 juta, efisiensi=40%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>EMV_SI=104, EVSI=16 juta, efisiensi=40%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ENGS bila biaya survei sebesar 10 juta.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan nilai informasi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15D mencakup hitung emv_si, evsi, dan efisiensi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Konsep 15D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Audit kunci Bab 15</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan nilai informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pastikan 0 ≤ EVSI ≤ EVPI dan jumlah peluang posterior = 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan nilai informasi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Audit kunci Bab 15: 16 ≤ 40 (terpenuhi).</li>
+    <li>Pastikan 0 ≤ EVSI ≤ EVPI dan jumlah peluang posterior = 1.</li>
+    <li>Contoh acuan: Seluruh hitungan Bayes dan EVSI Bab 15 lolos audit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan nilai informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>16 ≤ 40 (terpenuhi) (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Tutup Bab 15 sebelum soal cerita peluncuran produk di Bab 16.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi 16 ≤ 40 (terpenuhi) sesuai konteks audit kunci bab 15.</li>
+    <li>Jalankan langkah analisis: Tutup Bab 15 sebelum soal cerita peluncuran produk di Bab 16.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Seluruh hitungan Bayes dan EVSI Bab 15 lolos audit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan nilai informasi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh hitungan Bayes dan EVSI Bab 15 lolos audit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke soal cerita peluncuran produk di Bab 16.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan nilai informasi. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15E mencakup audit kunci bab 15 dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan nilai informasi untuk dipakai pada bab berikutnya, "Soal cerita peluncuran produk". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 15E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -3673,275 +3250,210 @@
 <details>
 <summary><h2>Bab 16: Soal cerita peluncuran produk</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui membaca data; Menggambar pohon; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita peluncuran produk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aplikasi pohon keputusan untuk memilih uji coba pasar (pilot) vs langsung peluncuran nasional. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Parameter peluncuran produk baru</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita peluncuran produk. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita peluncuran produk.</p>
+  <p>Skala nasional (laba tinggi/rugi besar) vs regional terbatas vs uji coba pilot.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita peluncuran produk</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Parameter peluncuran produk baru: Catat seluruh biaya pilot di cabang terkait.</li>
+    <li>Skala nasional (laba tinggi/rugi besar) vs regional terbatas vs uji coba pilot.</li>
+    <li>Contoh acuan: Biaya pilot Rp15 juta menyaring produk gagal sebelum menghabiskan Rp100 juta iklan nasional.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita peluncuran produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Catat seluruh biaya pilot di cabang terkait (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
+  <p>Susun tiga skenario pasar: Laris, Biasa, Lesu.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Catat seluruh biaya pilot di cabang terkait sesuai konteks parameter peluncuran produk baru.</li>
+    <li>Jalankan langkah analisis: Susun tiga skenario pasar: Laris, Biasa, Lesu.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Biaya pilot Rp15 juta menyaring produk gagal sebelum menghabiskan Rp100 juta iklan nasional.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita peluncuran produk yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Biaya pilot Rp15 juta menyaring produk gagal sebelum menghabiskan Rp100 juta iklan nasional.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Identifikasi ketidakpastian utama yang bisa diuji lewat pilot.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita peluncuran produk dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16A mencakup parameter peluncuran produk baru dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita peluncuran produk. Ke depan, hasilnya diteruskan ke "Menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 16A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menggambar pohon</h3></summary>
+  <summary><h3>B. Evaluasi tanpa uji coba pilot</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar pohon secara tepat dalam rangkaian soal cerita peluncuran produk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggambar pohon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hitung EMV peluncuran nasional dan regional langsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggambar pohon dalam soal cerita peluncuran produk</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Evaluasi tanpa uji coba pilot: Pilih EMV tertinggi di t = 0.</li>
+    <li>Hitung EMV peluncuran nasional dan regional langsung.</li>
+    <li>Contoh acuan: Peluncuran nasional memberi EMV tertinggi namun berisiko rugi besar bila gagal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar pohon dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — menggambar pohon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita peluncuran produk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pilih EMV tertinggi di t = 0 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar pohon bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat pula potensi kerugian terburuk bagi kas perusahaan.</p>
   <ul>
-    <li>Tulis ulang soal menggambar pohon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Pilih EMV tertinggi di t = 0 sesuai konteks evaluasi tanpa uji coba pilot.</li>
+    <li>Jalankan langkah analisis: Catat pula potensi kerugian terburuk bagi kas perusahaan.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Peluncuran nasional memberi EMV tertinggi namun berisiko rugi besar bila gagal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita peluncuran produk diambil kasus yang memuat menggambar pohon, lalu menggambar pohon dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Peluncuran nasional memberi EMV tertinggi namun berisiko rugi besar bila gagal.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar pohon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar pohon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan terhadap profil risiko perusahaan rintisan.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita peluncuran produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16B mencakup evaluasi tanpa uji coba pilot dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita peluncuran produk dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar pohon, kekeliruan khas pembaca adalah tertukar antara menggambar pohon dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 16B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
+  <summary><h3>C. Evaluasi dengan uji coba pilot</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita peluncuran produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Gunakan akurasi historis pilot untuk memperbarui peluang nasional.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita peluncuran produk</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Evaluasi dengan uji coba pilot: EVSI_pilot = EMV_pilot - EMV_tanpa.</li>
+    <li>Gunakan akurasi historis pilot untuk memperbarui peluang nasional.</li>
+    <li>Contoh acuan: Selama EVSI melampaui 15 juta, uji coba pilot unggul secara finansial.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada soal cerita peluncuran produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EVSI_pilot = EMV_pilot - EMV_tanpa (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan EVSI terhadap biaya pilot 15 juta.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi EVSI_pilot = EMV_pilot - EMV_tanpa sesuai konteks evaluasi dengan uji coba pilot.</li>
+    <li>Jalankan langkah analisis: Bandingkan EVSI terhadap biaya pilot 15 juta.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Selama EVSI melampaui 15 juta, uji coba pilot unggul secara finansial.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Selama EVSI melampaui 15 juta, uji coba pilot unggul secara finansial.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa dampak bila pesaing meluncurkan produk serupa saat masa pilot?</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita peluncuran produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggambar pohon") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16C mencakup evaluasi dengan uji coba pilot dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar pohon" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita peluncuran produk. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 16C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyiapkan strategi keluar (exit option)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita peluncuran produk. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita peluncuran produk.</p>
+  <p>Cantumkan cabang 'Hentikan Produk' setelah hasil pilot mengecewakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita peluncuran produk</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menyiapkan strategi keluar (exit option): Exit menghentikan kerugian lebih lanjut.</li>
+    <li>Cantumkan cabang 'Hentikan Produk' setelah hasil pilot mengecewakan.</li>
+    <li>Contoh acuan: Menghentikan produk sesudah pilot menghemat puluhan juta rupiah modal pemasaran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita peluncuran produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Exit menghentikan kerugian lebih lanjut (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tunjukkan nilai rupiah penghematan dari disiplin memotong rugi dini.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Exit menghentikan kerugian lebih lanjut sesuai konteks menyiapkan strategi keluar (exit option).</li>
+    <li>Jalankan langkah analisis: Tunjukkan nilai rupiah penghematan dari disiplin memotong rugi dini.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Menghentikan produk sesudah pilot menghemat puluhan juta rupiah modal pemasaran.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita peluncuran produk diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menghentikan produk sesudah pilot menghemat puluhan juta rupiah modal pemasaran.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke teknik menaksir manfaat informasi di Bab 17.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita peluncuran produk. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16D mencakup menyiapkan strategi keluar (exit option) dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita peluncuran produk dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 16D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar pohon</h3></summary>
+  <summary><h3>E. Daftar periksa keputusan peluncuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar pohon secara tepat dalam rangkaian soal cerita peluncuran produk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar pohon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum audit biaya pilot, EVSI, risiko ekor, dan jadwal pesaing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar pohon dalam soal cerita peluncuran produk</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Daftar periksa keputusan peluncuran: EVSI · Biaya Tunda · Exit Option.</li>
+    <li>Merangkum audit biaya pilot, EVSI, risiko ekor, dan jadwal pesaing.</li>
+    <li>Contoh acuan: Lanjut ke menaksir manfaat informasi di Bab 17.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar pohon, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (latihan menggambar pohon) diurai lebih dulu, sebab kekeliruan pada soal cerita peluncuran produk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EVSI · Biaya Tunda · Exit Option (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar pohon.</p>
+  <p>Pastikan tim pemasaran dan keuangan menyepakati kriteria sukses pilot.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar pohon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi EVSI · Biaya Tunda · Exit Option sesuai konteks daftar periksa keputusan peluncuran.</li>
+    <li>Jalankan langkah analisis: Pastikan tim pemasaran dan keuangan menyepakati kriteria sukses pilot.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Lanjut ke menaksir manfaat informasi di Bab 17.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita peluncuran produk yang memuat latihan menggambar pohon: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada latihan menggambar pohon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Lanjut ke menaksir manfaat informasi di Bab 17.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar pohon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar pohon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke Bab 17.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita peluncuran produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16E mencakup daftar periksa keputusan peluncuran dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar pohon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa nilai harap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian soal cerita peluncuran produk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nilai harap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nilai harap dalam soal cerita peluncuran produk</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai harap dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa nilai harap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita peluncuran produk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai harap bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa nilai harap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita peluncuran produk diambil kasus yang memuat memeriksa nilai harap, lalu memeriksa nilai harap dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai harap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai harap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita peluncuran produk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita peluncuran produk untuk dipakai pada bab berikutnya, "Menaksir manfaat informasi". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita peluncuran produk dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 16E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -3950,223 +3462,210 @@
 <details>
 <summary><h2>Bab 17: Menaksir manfaat informasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir manfaat informasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aturan cepat menyaring proposal riset mahal memakai EVPI, akurasi minimum, dan kepekaan terhadap prior. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Saringan 10 detik memakai EVPI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir manfaat informasi. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir manfaat informasi.</p>
+  <p>Tolak langsung riset yang harganya melampaui batas kerugian peluang minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir manfaat informasi</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Saringan 10 detik memakai EVPI: Biaya &gt; EVPI → pasti merugi.</li>
+    <li>Tolak langsung riset yang harganya melampaui batas kerugian peluang minimum.</li>
+    <li>Contoh acuan: Menghitung EVPI cukup 1 menit tetapi dapat menghemat ratusan juta anggaran konsultan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir manfaat informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Biaya di atas  EVPI → pasti merugi (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hanya jalankan Bayes penuh untuk proposal di bawah EVPI.</p>
   <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Biaya &gt; EVPI → pasti merugi sesuai konteks saringan 10 detik memakai evpi.</li>
+    <li>Jalankan langkah analisis: Hanya jalankan Bayes penuh untuk proposal di bawah EVPI.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Menghitung EVPI cukup 1 menit tetapi dapat menghemat ratusan juta anggaran konsultan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir manfaat informasi diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menghitung EVPI cukup 1 menit tetapi dapat menghemat ratusan juta anggaran konsultan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kapan proposal jauh di bawah EVPI tetap harus ditolak?</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir manfaat informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17A mencakup saringan 10 detik memakai evpi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir manfaat informasi. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir manfaat informasi dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 17A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Menaksir nilai survei berdasarkan akurasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir manfaat informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hubungan kasar: survei berakurasi 75% jarang mencapai efisiensi di atas 50%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir manfaat informasi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menaksir nilai survei berdasarkan akurasi: EVSI ≈ efisiensi × EVPI.</li>
+    <li>Hubungan kasar: survei berakurasi 75% jarang mencapai efisiensi di atas 50%.</li>
+    <li>Contoh acuan: Survei pasar cepat ber-efisiensi 30% atas EVPI 40 juta bernilai sekitar 12 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir manfaat informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EVSI ≈ efisiensi × EVPI (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan taksiran cepat untuk menegosiasikan harga riset sebelum menandatangani kontrak.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EVSI ≈ efisiensi × EVPI sesuai konteks menaksir nilai survei berdasarkan akurasi.</li>
+    <li>Jalankan langkah analisis: Gunakan taksiran cepat untuk menegosiasikan harga riset sebelum menandatangani kontrak.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Survei pasar cepat ber-efisiensi 30% atas EVPI 40 juta bernilai sekitar 12 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir manfaat informasi diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Survei pasar cepat ber-efisiensi 30% atas EVPI 40 juta bernilai sekitar 12 juta.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung batas harga jika efisiensi diprediksi 45%.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir manfaat informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17B mencakup menaksir nilai survei berdasarkan akurasi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir manfaat informasi dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 17B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mendeteksi informasi yang tidak mengubah aksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir manfaat informasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Waspadai riset yang hasilnya tidak menggeser pilihan dominan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir manfaat informasi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mendeteksi informasi yang tidak mengubah aksi: Dominan kuat ⇒ EVSI = 0.</li>
+    <li>Waspadai riset yang hasilnya tidak menggeser pilihan dominan.</li>
+    <li>Contoh acuan: Jika peluang pasar baik 0,90 sementara p*=0,50, riset kecil jarang mengubah keputusan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir manfaat informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dominan kuat ⇒ EVSI = 0 (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uji jarak prior saat ini terhadap titik impas p*.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Dominan kuat ⇒ EVSI = 0 sesuai konteks mendeteksi informasi yang tidak mengubah aksi.</li>
+    <li>Jalankan langkah analisis: Uji jarak prior saat ini terhadap titik impas p*.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Jika peluang pasar baik 0,90 sementara p*=0,50, riset kecil jarang mengubah keputusan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir manfaat informasi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika peluang pasar baik 0,90 sementara p*=0,50, riset kecil jarang mengubah keputusan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan contoh situasi politik kantor yang memicu riset tak bernilai.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir manfaat informasi. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17C mencakup mendeteksi informasi yang tidak mengubah aksi dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir manfaat informasi dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 17C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menaksir biaya tambahan kesalahan data</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir manfaat informasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyadari sampel riset bias menurunkan efisiensi nyata mendekati nol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir manfaat informasi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menaksir biaya tambahan kesalahan data: Kualitas sampel menentukan validitas likelihood.</li>
+    <li>Menyadari sampel riset bias menurunkan efisiensi nyata mendekati nol.</li>
+    <li>Contoh acuan: Survei online ke teman dekat sering bias optimis sehingga menyesatkan nilai posterior.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir manfaat informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kualitas sampel menentukan validitas likelihood (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa metode pengambilan sampel sebelum mempercayai angka akurasi vendor.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi Kualitas sampel menentukan validitas likelihood sesuai konteks menaksir biaya tambahan kesalahan data.</li>
+    <li>Jalankan langkah analisis: Periksa metode pengambilan sampel sebelum mempercayai angka akurasi vendor.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Survei online ke teman dekat sering bias optimis sehingga menyesatkan nilai posterior.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Survei online ke teman dekat sering bias optimis sehingga menyesatkan nilai posterior.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kajian kasus perluasan pabrik di Bab 18.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir manfaat informasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa nilai harap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17D mencakup menaksir biaya tambahan kesalahan data dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai harap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 17D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa nilai harap</h3></summary>
+  <summary><h3>E. Ringkasan aturan beli informasi cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai harap secara tepat dalam rangkaian menaksir manfaat informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa nilai harap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum empat cek: EVPI, efisiensi, p*, dan bebas bias.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai harap dalam menaksir manfaat informasi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ringkasan aturan beli informasi cepat: 4 cek saringan informasi.</li>
+    <li>Merangkum empat cek: EVPI, efisiensi, p*, dan bebas bias.</li>
+    <li>Contoh acuan: Disiplin ini menjaga biaya analisis tetap proporsional terhadap nilai proyek.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa nilai harap sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa nilai harap) diurai lebih dulu, sebab kekeliruan pada menaksir manfaat informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>4 cek saringan informasi (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa nilai harap diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 17 sebelum kajian kasus terpadu Bab 18.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa nilai harap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi 4 cek saringan informasi sesuai konteks ringkasan aturan beli informasi cepat.</li>
+    <li>Jalankan langkah analisis: Tutup Bab 17 sebelum kajian kasus terpadu Bab 18.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Disiplin ini menjaga biaya analisis tetap proporsional terhadap nilai proyek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa nilai harap dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa nilai harap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Disiplin ini menjaga biaya analisis tetap proporsional terhadap nilai proyek.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa nilai harap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa nilai harap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kajian kasus perluasan pabrik bertahap di Bab 18.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir manfaat informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17E mencakup ringkasan aturan beli informasi cepat dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai harap kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir manfaat informasi untuk dipakai pada bab berikutnya, "Kajian kasus perluasan pabrik bertahap". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa nilai harap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa nilai harap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir manfaat informasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 17E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
@@ -4175,223 +3674,210 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus perluasan pabrik bertahap</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Keputusan dan Nilai Harap Keputusan" (Bidang Matematika, cabang Matematika Terapan, kelompok 06. Analisis Keputusan dan Permainan). Isi bab bergerak melalui membaca data; Menggambar pohon; Memutuskan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus perluasan pabrik bertahap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup menyatukan pohon keputusan tiga tahap, Bayes, EVPI, EVSI, dan opsi tunda pada investasi pabrik. Rujukan: <a href="https://www.cengage.com/c/making-hard-decisions-with-decisiontools-3e-clemen-reilly/9780538797573">Clemen &amp; Reilly (2014)</a>; <a href="https://www.cengage.com/c/an-introduction-to-management-science-quantitative-approaches-to-decision-making-16e-camm-cochran-fry-ohlmann-anderson-sweeney-williams/9780357715468">Anderson dkk. (2023)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Spesifikasi masalah perluasan pabrik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus perluasan pabrik bertahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pilihan: Bangun Besar sekarang, Kecil sekarang, atau Survei Pasar (Rp10 juta) dulu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus perluasan pabrik bertahap</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Spesifikasi masalah perluasan pabrik: Prior: Tinggi 60%, Rendah 40%.</li>
+    <li>Pilihan: Bangun Besar sekarang, Kecil sekarang, atau Survei Pasar (Rp10 juta) dulu.</li>
+    <li>Contoh acuan: Tanpa survei: Besar EMV=88 juta, Kecil=68 juta, EVPI=40 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus perluasan pabrik bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prior: Tinggi 60%, Rendah 40% (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
+  <p>Pastikan seluruh payoff sudah mencakup biaya investasi awal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Prior: Tinggi 60%, Rendah 40% sesuai konteks spesifikasi masalah perluasan pabrik.</li>
+    <li>Jalankan langkah analisis: Pastikan seluruh payoff sudah mencakup biaya investasi awal.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Tanpa survei: Besar EMV=88 juta, Kecil=68 juta, EVPI=40 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus perluasan pabrik bertahap yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tanpa survei: Besar EMV=88 juta, Kecil=68 juta, EVPI=40 juta.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tulis alasan manajemen mempertimbangkan survei Rp10 juta.</li>
+    <li>Evaluasi dampak perubahan biaya survei terhadap keputusan membeli informasi tambahan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus perluasan pabrik bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menggambar pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18A mencakup spesifikasi masalah perluasan pabrik dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus perluasan pabrik bertahap. Ke depan, hasilnya diteruskan ke "Menggambar pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 18A mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menggambar pohon</h3></summary>
+  <summary><h3>B. Analisis hasil survei dan pembaruan Bayes</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar pohon secara tepat dalam rangkaian kajian kasus perluasan pabrik bertahap. Pada akhir subbab, pembaca sanggup membedakan menggambar pohon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus perluasan pabrik bertahap.</p>
+  <p>Memasukkan akurasi survei 80%/70% untuk menghitung peluang posterior.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggambar pohon dalam kajian kasus perluasan pabrik bertahap</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Analisis hasil survei dan pembaruan Bayes: P(Pos)=0,60, P(Neg)=0,40.</li>
+    <li>Memasukkan akurasi survei 80%/70% untuk menghitung peluang posterior.</li>
+    <li>Contoh acuan: Positif → Besar (EMV=144); Negatif → Kecil (EMV=44).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggambar pohon sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — menggambar pohon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus perluasan pabrik bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(Pos)=0,60, P(Neg)=0,40 (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggambar pohon diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Catat strategi bersyarat di kedua hasil survei.</p>
   <ul>
-    <li>Berangkat dari definisi menggambar pohon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Terapkan relasi P(Pos)=0,60, P(Neg)=0,40 sesuai konteks analisis hasil survei dan pembaruan bayes.</li>
+    <li>Jalankan langkah analisis: Catat strategi bersyarat di kedua hasil survei.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Positif → Besar (EMV=144); Negatif → Kecil (EMV=44).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggambar pohon dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menggambar pohon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Positif → Besar (EMV=144); Negatif → Kecil (EMV=44).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggambar pohon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggambar pohon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan bagaimana survei melindungi pabrik dari kerugian -80 juta.</li>
+    <li>Bandingkan nilai EVSI terhadap EVPI guna menaksir keandalan alat uji pasar tersebut.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus perluasan pabrik bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Memutuskan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18B mencakup analisis hasil survei dan pembaruan bayes dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menggambar pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memutuskan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggambar pohon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggambar pohon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus perluasan pabrik bertahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 18B mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memutuskan</h3></summary>
+  <summary><h3>C. Evaluasi nilai bersih ENGS dan perbandingan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutuskan secara tepat dalam rangkaian kajian kasus perluasan pabrik bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memutuskan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan EMV bersih Survei terhadap Tanpa Survei.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memutuskan dalam kajian kasus perluasan pabrik bertahap</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Evaluasi nilai bersih ENGS dan perbandingan: EMV_SI - 10 = 94 vs 88.</li>
+    <li>Membandingkan EMV bersih Survei terhadap Tanpa Survei.</li>
+    <li>Contoh acuan: ENGS = 16 - 10 = +6 juta (efisiensi 40%) → Survei layak dipilih!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memutuskan dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (memutuskan) diurai lebih dulu, sebab kekeliruan pada kajian kasus perluasan pabrik bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EMV_SI - 10 = 94 vs 88 (Anderson dkk., 2023).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memutuskan bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan efisiensi riset memadai dibanding biaya.</p>
   <ul>
-    <li>Tulis ulang soal memutuskan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi EMV_SI - 10 = 94 vs 88 sesuai konteks evaluasi nilai bersih engs dan perbandingan.</li>
+    <li>Jalankan langkah analisis: Pastikan efisiensi riset memadai dibanding biaya.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: ENGS = 16 - 10 = +6 juta (efisiensi 40%) → Survei layak dipilih!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus perluasan pabrik bertahap diambil kasus yang memuat memutuskan, lalu memutuskan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>ENGS = 16 - 10 = +6 juta (efisiensi 40%) → Survei layak dipilih!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memutuskan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memutuskan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung ulang jika biaya survei naik menjadi Rp18 juta.</li>
+    <li>Susun uji kepekaan singkat untuk melihat berapa jauh parameter boleh bergeser sebelum strategi berubah.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus perluasan pabrik bertahap. Ruang subbab sebelumnya ("Menggambar pohon") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18C mencakup evaluasi nilai bersih engs dan perbandingan dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar pohon" sebagai bekal masuk; tanpa bekal itu, memutuskan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus perluasan pabrik bertahap dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 18C mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Uji kepekaan risiko dan opsi bertahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus perluasan pabrik bertahap. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus perluasan pabrik bertahap.</p>
+  <p>Mengevaluasi alternatif bangun Kecil dulu lalu perluas di tahun ke-2 jika pasar Tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus perluasan pabrik bertahap</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Uji kepekaan risiko dan opsi bertahap: Opsi bertahap memangkas risiko ekor -80 juta.</li>
+    <li>Mengevaluasi alternatif bangun Kecil dulu lalu perluas di tahun ke-2 jika pasar Tinggi.</li>
+    <li>Contoh acuan: Bagi perusahaan bermodal terbatas, strategi bertahap sering lebih aman dari ekspansi langsung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus perluasan pabrik bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Opsi bertahap memangkas risiko ekor -80 juta (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Bandingkan ketenangan arus kas terhadap selisih EMV.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Terapkan relasi Opsi bertahap memangkas risiko ekor -80 juta sesuai konteks uji kepekaan risiko dan opsi bertahap.</li>
+    <li>Jalankan langkah analisis: Bandingkan ketenangan arus kas terhadap selisih EMV.</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Bagi perusahaan bermodal terbatas, strategi bertahap sering lebih aman dari ekspansi langsung.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus perluasan pabrik bertahap yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bagi perusahaan bermodal terbatas, strategi bertahap sering lebih aman dari ekspansi langsung.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Susun kriteria pemicu ekspansi tahap kedua.</li>
+    <li>Hitung ulang nilai EMV apabila peluang kondisi pasar baik P(S_1) turun menjadi 0,50.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus perluasan pabrik bertahap. Ruang subbab sebelumnya ("Memutuskan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18D mencakup uji kepekaan risiko dan opsi bertahap dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutuskan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 18D mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 38</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus perluasan pabrik bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum keputusan eksekutif lengkap dengan aturan jika–maka.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus perluasan pabrik bertahap</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rekomendasi akhir dan penutup Buku 38: Lakukan survei Rp10 jt → Pos: Besar, Neg: Kecil.</li>
+    <li>Merangkum keputusan eksekutif lengkap dengan aturan jika–maka.</li>
+    <li>Contoh acuan: Pendekatan terukur menggabungkan logika probabilitas, efisiensi informasi, dan manajemen risiko.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus perluasan pabrik bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lakukan survei Rp10 jt → Pos: Besar, Neg: Kecil (Clemen &amp; Reilly, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tutup seluruh rangkaian Buku 38 (Pohon Keputusan).</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Terapkan relasi Lakukan survei Rp10 jt → Pos: Besar, Neg: Kecil sesuai konteks rekomendasi akhir dan penutup buku 38.</li>
+    <li>Jalankan langkah analisis: Tutup seluruh rangkaian Buku 38 (Pohon Keputusan).</li>
+    <li>Cocokkan hasil perhitungan terhadap contoh: Pendekatan terukur menggabungkan logika probabilitas, efisiensi informasi, dan manajemen risiko.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus perluasan pabrik bertahap diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pendekatan terukur menggabungkan logika probabilitas, efisiensi informasi, dan manajemen risiko.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tutup Buku 38 dan bersiap menuju Buku 39.</li>
+    <li>Periksa apakah keputusan optimal berubah bila hasil buruk proyek besar memburuk dari -80 menjadi -120.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus perluasan pabrik bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18E mencakup rekomendasi akhir dan penutup buku 38 dalam analisis keputusan berurutan satu pengambil keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Analisis Keputusan dan Permainan. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus perluasan pabrik bertahap dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 18E mendukung konstruksi pohon keputusan dan evaluasi informasi pada bab lanjutan Buku 38.</p>
 
   </details>
 
