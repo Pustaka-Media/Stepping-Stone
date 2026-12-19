@@ -62,7 +62,7 @@
   <p><strong>Catatan:</strong> Memilih jarak kisi agar seluruh titik potong sumbu muat dalam satu bidang pandang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menentukan rentang sumbu mendatar dan tegak dari titik potong maksimum kendala (Winston, 2004).</p>
+  <p>Menentukan rentang sumbu mendatar dan tegak dari titik potong maksimum kendala (Winston, 2004, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mencari titik potong sumbu terbesar untuk <em>x<sub>1</sub></em> dan <em>x<sub>2</sub></em></li>
@@ -70,7 +70,7 @@
     <li>Dampak skala terlalu sempit terhadap potongan kendala</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jendela gambar yang baik mencakup rentang <em>[0, max(b<sub>i</sub>/a<sub>i1</sub>)] &times; [0, max(b<sub>i</sub>/a<sub>i2</sub>)]</em> untuk seluruh kendala bertanda positif (Winston, 2004).</p>
+  <p>Jendela gambar yang baik mencakup rentang <em>[0, max(b<sub>i</sub>/a<sub>i1</sub>)] &times; [0, max(b<sub>i</sub>/a<sub>i2</sub>)]</em> untuk seluruh kendala bertanda positif (Winston, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung seluruh titik potong sumbu tiap garis kendala sebelum menggambar sumbu, lalu pilih skala sama rata per kotak kisi.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -88,7 +88,7 @@
   <p><strong>Catatan:</strong> Membedakan himpunan seluruh rencana yang diizinkan dari satu titik terbaik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjelaskan relasi antara <em>feasible region</em> dan titik optimum (Vanderbei, 2001).</p>
+  <p>Menjelaskan relasi antara <em>feasible region</em> dan titik optimum (Vanderbei, 2001, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Daerah layak sebagai seluruh pasangan yang lulus semua kendala</li>
@@ -96,7 +96,7 @@
     <li>Titik unggul di luar daerah layak tetap tidak sah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Solusi layak memenuhi <em>Ax &le; b, x &ge; 0</em>; solusi optimum memenuhi kelayakan sekaligus <em>c<sup>T</sup>x* &ge; c<sup>T</sup>x</em> bagi semua <em>x &isin; S</em> pada maksimisasi (Vanderbei, 2001).</p>
+  <p>Solusi layak memenuhi <em>Ax &le; b, x &ge; 0</em>; solusi optimum memenuhi kelayakan sekaligus <em>c<sup>T</sup>x* &ge; c<sup>T</sup>x</em> bagi semua <em>x &isin; S</em> pada maksimisasi (Vanderbei, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji selalu dua pertanyaan terpisah: apakah titik ini ada di dalam daerah arsir, dan apakah nilai <em>Z</em>-nya mengalahkan seluruh pojok lain?</p>
   <h4>Contoh &amp; latihan</h4>
@@ -167,7 +167,7 @@
   <p><strong>Catatan:</strong> Cara tercepat dan paling akurat menggambar garis linear dengan menetapkan nol bergantian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung pasangan koordinat potong sumbu <em>(b/a<sub>1</sub>, 0)</em> dan <em>(0, b/a<sub>2</sub>)</em> (Winston, 2004).</p>
+  <p>Menghitung pasangan koordinat potong sumbu <em>(b/a<sub>1</sub>, 0)</em> dan <em>(0, b/a<sub>2</sub>)</em> (Winston, 2004, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Substitusi <em>x<sub>2</sub> = 0</em> untuk mencari titik potong mendatar</li>
@@ -175,7 +175,7 @@
     <li>Menarik garis lurus panjang melewati kedua titik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk <em>a<sub>i1</sub>, a<sub>i2</sub>, b<sub>i</sub> &ne; 0</em>, garis batas memotong sumbu di <em>(b<sub>i</sub>/a<sub>i1</sub>, 0)</em> dan <em>(0, b<sub>i</sub>/a<sub>i2</sub>)</em> (Winston, 2004).</p>
+  <p>Untuk <em>a<sub>i1</sub>, a<sub>i2</sub>, b<sub>i</sub> &ne; 0</em>, garis batas memotong sumbu di <em>(b<sub>i</sub>/a<sub>i1</sub>, 0)</em> dan <em>(0, b<sub>i</sub>/a<sub>i2</sub>)</em> (Winston, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai kedua titik potong sumbu dengan lingkaran kecil berlabel koordinat, lalu hubungkan memakai penggaris lurus.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -191,7 +191,7 @@
   <p><strong>Catatan:</strong> Penanganan khusus kendala satu peubah atau kendala perbandingan rasio dengan <em>b<sub>i</sub> = 0</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menggambar akurat batas <em>x<sub>1</sub> = k</em>, <em>x<sub>2</sub> = k</em>, dan <em>a<sub>1</sub>x<sub>1</sub> &minus; a<sub>2</sub>x<sub>2</sub> = 0</em> (Vanderbei, 2001).</p>
+  <p>Menggambar akurat batas <em>x<sub>1</sub> = k</em>, <em>x<sub>2</sub> = k</em>, dan <em>a<sub>1</sub>x<sub>1</sub> &minus; a<sub>2</sub>x<sub>2</sub> = 0</em> (Vanderbei, 2001, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas permintaan <em>x<sub>1</sub> &le; k</em> sebagai garis tegak lurus sumbu <em>x<sub>1</sub></em></li>
@@ -199,7 +199,7 @@
     <li>Kendala rasio melewati (0, 0) digambar memakai titik bantu kedua</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika <em>b<sub>i</sub> = 0</em> dan <em>a<sub>i2</sub> &ne; 0</em>, garis melewati titik asal dengan gradien <em>m = &minus;a<sub>i1</sub>/a<sub>i2</sub></em> (Vanderbei, 2001).</p>
+  <p>Jika <em>b<sub>i</sub> = 0</em> dan <em>a<sub>i2</sub> &ne; 0</em>, garis melewati titik asal dengan gradien <em>m = &minus;a<sub>i1</sub>/a<sub>i2</sub></em> (Vanderbei, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk garis melalui asal, pilih satu nilai <em>x<sub>1</sub> &gt; 0</em> yang menghasilkan <em>x<sub>2</sub></em> bulat agar titik kedua mudah diplot.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -320,7 +320,7 @@
   <p><strong>Catatan:</strong> Kasus saat kendala kesamaan <em>=</em> memadatkan poligon dua dimensi menjadi segmen garis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi daerah layak berdimensi nol atau satu akibat kendala <em>=</em> (Winston, 2004).</p>
+  <p>Mengidentifikasi daerah layak berdimensi nol atau satu akibat kendala <em>=</em> (Winston, 2004, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kendala <em>x<sub>1</sub> + x<sub>2</sub> = 10</em> membatasi solusi hanya di sepanjang satu ruas garis</li>
@@ -328,7 +328,7 @@
     <li>Mengapa titik interior poligon tidak ada pada kasus ini</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kendala kesamaan aktif menurunkan dimensi daerah layak satu tingkat, dari bidang menjadi ruas garis atau titik tunggal (Winston, 2004).</p>
+  <p>Setiap kendala kesamaan aktif menurunkan dimensi daerah layak satu tingkat, dari bidang menjadi ruas garis atau titik tunggal (Winston, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gambar garis kesamaan tebal-tegas, lalu tandai hanya potongan ruas garis yang memenuhi seluruh pertidaksamaan lainnya.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -344,7 +344,7 @@
   <p><strong>Catatan:</strong> Mengenali garis kendala yang seluruh sisinya berada jauh di luar batas poligon layak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan kendala aktif pembentuk sisi poligon dari kendala redundan (Vanderbei, 2001).</p>
+  <p>Membedakan kendala aktif pembentuk sisi poligon dari kendala redundan (Vanderbei, 2001, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Ciri visual: garis kendala tidak pernah menyentuh wilayah arsir</li>
@@ -352,7 +352,7 @@
     <li>Mengapa tetap berguna dicatat sebagai kapasitas cadangan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kendala ke-<em>k</em> bersifat redundan apabila himpunan irisan tanpa kendala <em>k</em> sama persis dengan daerah layak utuh <em>S</em> (Vanderbei, 2001).</p>
+  <p>Kendala ke-<em>k</em> bersifat redundan apabila himpunan irisan tanpa kendala <em>k</em> sama persis dengan daerah layak utuh <em>S</em> (Vanderbei, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Telusuri keliling luar daerah arsir; tandai setiap garis yang tidak ikut membentuk sisi atau titik pojok sebagai kendala longgar/redundan.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -451,7 +451,7 @@
   <p><strong>Catatan:</strong> Memisahkan titik potong sah dari titik potong semu yang melanggar kendala lain.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menguji setiap pasangan koordinat perpotongan terhadap seluruh kendala tersisa (Winston, 2004).</p>
+  <p>Menguji setiap pasangan koordinat perpotongan terhadap seluruh kendala tersisa (Winston, 2004, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Substitusi hasil eliminasi ke kendala yang tidak ikut membentuk titik</li>
@@ -459,7 +459,7 @@
     <li>Eliminasi cepat titik yang gagal minimal satu syarat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sebuah perpotongan garis batas menjadi titik pojok sah hanya jika memenuhi <em>seluruh</em> kendala fungsional dan syarat domain lainnya (Winston, 2004).</p>
+  <p>Sebuah perpotongan garis batas menjadi titik pojok sah hanya jika memenuhi <em>seluruh</em> kendala fungsional dan syarat domain lainnya (Winston, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Setelah menemukan titik potong garis K1 dan K2, uji koordinat itu ke K3, K4, serta sumbu positif; coret jika melanggar.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -475,7 +475,7 @@
   <p><strong>Catatan:</strong> Situasi langka ketika tiga atau lebih kendala berpotongan di satu titik yang sama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenali titik degenerasi dua dimensi tanpa bingung menghitung sudut ganda (Vanderbei, 2001).</p>
+  <p>Mengenali titik degenerasi dua dimensi tanpa bingung menghitung sudut ganda (Vanderbei, 2001, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Ciri visual: tiga garis bertemu rapi di satu simpul poligon</li>
@@ -483,7 +483,7 @@
     <li>Implikasi: tetap dicatat sebagai satu titik pojok unik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada bidang dua dimensi, titik pojok dikatakan terdegenerasi apabila lebih dari dua garis batas kendala aktif secara bersamaan di titik tersebut (Vanderbei, 2001).</p>
+  <p>Pada bidang dua dimensi, titik pojok dikatakan terdegenerasi apabila lebih dari dua garis batas kendala aktif secara bersamaan di titik tersebut (Vanderbei, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi koordinat perpotongan dua garis ke garis ketiga; bila ruas kiri tepat sama dengan ruas kanan, tandai titik itu sebagai sudut degenerasi.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -578,7 +578,7 @@
   <p><strong>Catatan:</strong> Indikasi awal munculnya banyak penyelesaian optimum ketika dua sudut seri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengenali situasi dua simpul bertetangga mencapai nilai optimum identik (Winston, 2004).</p>
+  <p>Mengenali situasi dua simpul bertetangga mencapai nilai optimum identik (Winston, 2004, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kondisi: dua pojok bertetangga sama-sama memberi nilai <em>Z*</em></li>
@@ -586,7 +586,7 @@
     <li>Perbedaan antara seri pada pojok bertetangga dan seri non-optimum</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika dua titik pojok bertetangga <em>A</em> dan <em>B</em> sama-sama optimum bernilai <em>Z*</em>, maka setiap kombinasi <em>&lambda;A + (1 &minus; &lambda;)B</em> (<em>0 &le; &lambda; &le; 1</em>) juga optimum bernilai <em>Z*</em> (Winston, 2004).</p>
+  <p>Jika dua titik pojok bertetangga <em>A</em> dan <em>B</em> sama-sama optimum bernilai <em>Z*</em>, maka setiap kombinasi <em>&lambda;A + (1 &minus; &lambda;)B</em> (<em>0 &le; &lambda; &le; 1</em>) juga optimum bernilai <em>Z*</em> (Winston, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai <em>Z</em> tertinggi di tabel; bila dua sudut bertetangga imbang di puncak, catat keduanya serta nyatakan seluruh sisi penghubung sebagai himpunan optimum.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -604,7 +604,7 @@
   <p><strong>Catatan:</strong> Memastikan angka akhir yang dilaporkan memakai satuan penuh yang diminta soal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengembalikan hasil evaluasi dari skala ringkas (ribu/juta) ke unit moneter atau fisik asli (Vanderbei, 2001).</p>
+  <p>Mengembalikan hasil evaluasi dari skala ringkas (ribu/juta) ke unit moneter atau fisik asli (Vanderbei, 2001, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perkalian balik faktor skala 1.000 atau 1.000.000</li>
@@ -612,7 +612,7 @@
     <li>Penulisan kesimpulan dalam kalimat utuh operasional</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai optimum berskala <em>Z&prime;</em> dikembalikan ke nilai asli melalui <em>Z* = &alpha; &middot; Z&prime;*</em> sesuai faktor skala yang dipilih saat formulasi (Vanderbei, 2001).</p>
+  <p>Nilai optimum berskala <em>Z&prime;</em> dikembalikan ke nilai asli melalui <em>Z* = &alpha; &middot; Z&prime;*</em> sesuai faktor skala yang dipilih saat formulasi (Vanderbei, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis selalu kedua angka bila menggunakan penskalaan: misalnya <em>Z&prime;* = 3.200</em> ribu rupiah = <em>Rp3.200.000 per minggu</em>.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -709,7 +709,7 @@
   <p><strong>Catatan:</strong> Cara fisik menggunakan dua penggaris atau segitiga siku untuk menggeser garis hingga keluar daerah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menemukan sudut optimum tepat dengan melacak titik kontak terakhir garis selidik pada poligon layak (Winston, 2004).</p>
+  <p>Menemukan sudut optimum tepat dengan melacak titik kontak terakhir garis selidik pada poligon layak (Winston, 2004, Bab 3).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Teknik geser sejajar dengan mempertahankan kemiringan tetap</li>
@@ -717,7 +717,7 @@
     <li>Satu sisi penuh sejajar = banyak penyelesaian optimum</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai maksimum tercapai pada garis selidik terjauh searah <em>&nabla;Z</em> yang masih memiliki minimal satu titik irisan dengan daerah layak <em>S</em> (Winston, 2004).</p>
+  <p>Nilai maksimum tercapai pada garis selidik terjauh searah <em>&nabla;Z</em> yang masih memiliki minimal satu titik irisan dengan daerah layak <em>S</em> (Winston, 2004, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Sejajarkan tepi penggaris dengan garis selidik acuan, geser perlahan searah panah perbaikan, dan catat titik sudut terakhir sebelum penggaris meninggalkan daerah arsir.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -733,7 +733,7 @@
   <p><strong>Catatan:</strong> Uji aljabar cepat tanpa menggeser penggaris apakah suatu sudut benar-benar mengunci optimum.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menggunakan perbandingan gradien <em>m<sub>Z</sub></em> terhadap gradien kendala aktif <em>m<sub>1</sub>, m<sub>2</sub></em> (Vanderbei, 2001).</p>
+  <p>Menggunakan perbandingan gradien <em>m<sub>Z</sub></em> terhadap gradien kendala aktif <em>m<sub>1</sub>, m<sub>2</sub></em> (Vanderbei, 2001, Bab 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Syarat optimum sudut: <em>m<sub>Z</sub></em> berada di antara kemiringan dua kendala aktif</li>
@@ -741,7 +741,7 @@
     <li>Kaitannya dengan intuisi rentang sensitivitas harga</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada maksimisasi kuadran I standar, titik perpotongan dua kendala <em>&le;</em> menjadi optimum bila kemiringan <em>m<sub>Z</sub></em> terletak di antara kedua kemiringan kendala tersebut (Vanderbei, 2001).</p>
+  <p>Pada maksimisasi kuadran I standar, titik perpotongan dua kendala <em>&le;</em> menjadi optimum bila kemiringan <em>m<sub>Z</sub></em> terletak di antara kedua kemiringan kendala tersebut (Vanderbei, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung gradien kedua kendala aktif serta gradien <em>Z</em>; pastikan nilai <em>m<sub>Z</sub></em> terjepit di tengah.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1024,7 +1024,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa hasil kali titik c &middot; d antara vektor gradien tujuan (c<sub>1</sub>, c<sub>2</sub>) dan vektor arah sinar batas (d<sub>1</sub>, d<sub>2</sub>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Diberikan Maks Z = 2x<sub>1</sub> + 4x<sub>2</sub> dengan x<sub>1</sub> + 2x<sub>2</sub> &le; 10 dan x<sub>1</sub>, x<sub>2</sub> &ge; 0. Tidak berlaku jika x<sub>1</sub> bebas negatif tanpa batas bawah; misalkan x<sub>1</sub> + 2x<sub>2</sub> &le; 10 dengan x<sub>1</sub> &ge; 0 dan x<sub>2</sub> bebas (tanpa x<sub>2</sub> &ge; 0): sepanjang garis x<sub>1</sub> + 2x<sub>2</sub> = 10 ke kanan bawah (x<sub>1</sub> &rarr; +&infin;, x<sub>2</sub> &rarr; -&infin;), nilai Z tetap tepat 10. Latihan: periksa Maks Z = 5x<sub>2</sub> dengan x<sub>2</sub> &le; 6 dan x<sub>1</sub> &ge; 0.</p>
+  <p>Diberikan Maks Z = 2x<sub>1</sub> + 4x<sub>2</sub> dengan x<sub>1</sub> + 2x<sub>2</sub> &le; 10 dan x<sub>1</sub>, x<sub>2</sub> &ge; 0. Tidak berlaku jika x<sub>1</sub> bebas negatif tanpa batas bawah; misalkan x<sub>1</sub> + 2x<sub>2</sub> &le; 10 dengan x<sub>1</sub> &ge; 0 dan x<sub>2</sub> bebas (tanpa x<sub>2</sub> &ge; 0): sepanjang garis x<sub>1</sub> + 2x<sub>2</sub> = 10 ke kanan bawah (x<sub>1</sub> &rarr; +&infin;, x<sub>2</sub> &rarr; -&infin;), nilai Z tetap tepat 20. Latihan: periksa Maks Z = 5x<sub>2</sub> dengan x<sub>2</sub> &le; 6 dan x<sub>1</sub> &ge; 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya sebagai pendalaman konseptual agar definisi optimum tidak keliru.</p>
   <h4>Keterkaitan</h4>
@@ -1227,7 +1227,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Isi tabel mengikuti urutan keliling daerah layak (searah atau berlawanan arah jarum jam) agar tidak ada titik sudut yang tertinggal atau tertulis ganda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk sistem 2x<sub>1</sub> + x<sub>2</sub> &le; 100 dan x<sub>1</sub> + 2x<sub>2</sub> &le; 80 dengan x<sub>1</sub>, x<sub>2</sub> &ge; 0, urutan titik sudut keliling adalah A(0,0), B(50,0), C(40,20), D(0,40). Dengan Z = 60x<sub>1</sub> + 40x<sub>2</sub>, nilainya berturut-turut 0, 3.000, 3.200, dan 1.600 ribu rupiah. Latihan: buat tabel serupa untuk Maks Z = 12x<sub>1</sub> + 8x<sub>2</sub> dengan x<sub>1</sub> + x<sub>2</sub> &le; 10 dan 2x<sub>1</sub> + x<sub>2</sub> &le; 14.</p>
+  <p>Melanjutkan evaluasi awal di Bab 5A, untuk sistem 2x<sub>1</sub> + x<sub>2</sub> &le; 100 dan x<sub>1</sub> + 2x<sub>2</sub> &le; 80 dengan x<sub>1</sub>, x<sub>2</sub> &ge; 0, urutan titik sudut keliling adalah A(0,0), B(50,0), C(40,20), D(0,40). Dengan Z = 60x<sub>1</sub> + 40x<sub>2</sub>, nilainya berturut-turut 0, 3.000, 3.200, dan 1.600 ribu rupiah. Latihan: buat tabel serupa untuk Maks Z = 12x<sub>1</sub> + 8x<sub>2</sub> dengan x<sub>1</sub> + x<sub>2</sub> &le; 10 dan 2x<sub>1</sub> + x<sub>2</sub> &le; 14.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk program linear dua variabel dengan jumlah kendala moderat (hingga 5 kendala).</p>
   <h4>Keterkaitan</h4>
@@ -2045,7 +2045,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji keempat titik kisi bulat di sekitar sudut pecahan (floor/ceiling masing-masing koordinat) dan pilih yang layak dengan Z terbaik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sudut pecahan (17/7, 12/7) &approx; (2,43; 1,71) untuk Maks Z = 5x<sub>1</sub> + 4x<sub>2</sub> dengan 2x<sub>1</sub> + 3x<sub>2</sub> &le; 10 dan 3x<sub>1</sub> + x<sub>2</sub> &le; 9 (eksak Z = 19), uji empat titik bulat tetangga: (2, 2) gagal di K<sub>1</sub> (10 ok) dan K<sub>2</sub> (8 ok) &rarr; Z = 18! (2, 1) layak &rarr; 14; (3, 1) gagal di K<sub>2</sub> (10 &gt; 9); (3, 2) gagal di K<sub>1</sub> &amp; K<sub>2</sub>. Jadi titik bulat terbaiknya (2, 2) dengan Z = 18 (celah 1). Latihan: cek titik (2, 2) ke kedua kendala.</p>
+  <p>Pada sudut pecahan (17/7, 12/7) &approx; (2,43; 1,71) untuk Maks Z = 5x<sub>1</sub> + 4x<sub>2</sub> dengan 2x<sub>1</sub> + 3x<sub>2</sub> &le; 10 dan 3x<sub>1</sub> + x<sub>2</sub> &le; 9 (eksak Z = 19), uji empat titik bulat tetangga: (2, 2) memenuhi K<sub>1</sub> (10 &le; 10, ok) dan K<sub>2</sub> (8 &le; 9, ok) &rarr; Z = 18! (2, 1) layak &rarr; 14; (3, 1) gagal di K<sub>2</sub> (10 &gt; 9); (3, 2) gagal di K<sub>1</sub> &amp; K<sub>2</sub>. Jadi titik bulat terbaiknya (2, 2) dengan Z = 18 (celah 1). Latihan: cek titik (2, 2) ke kedua kendala.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan algoritma branch-and-bound untuk pemrograman bilangan bulat.</p>
   <h4>Keterkaitan</h4>
@@ -2329,7 +2329,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kerjakan empat soal berikut berurutan menggunakan diagram alur subbab A: (1) Maks Z = x<sub>1</sub> + x<sub>2</sub>, x<sub>1</sub> + x<sub>2</sub> &le; 5, 2x<sub>1</sub> + 2x<sub>2</sub> &ge; 14; (2) Maks Z = 4x<sub>1</sub> + 2x<sub>2</sub>, 2x<sub>1</sub> + x<sub>2</sub> &le; 10, x<sub>2</sub> &le; 4; (3) Maks Z = 3x<sub>1</sub> + x<sub>2</sub>, x<sub>1</sub> - x<sub>2</sub> &le; 2, x<sub>1</sub> &ge; 3; (4) Maks Z = 5x<sub>1</sub> + 2x<sub>2</sub>, x<sub>1</sub> + x<sub>2</sub> &le; 6, x<sub>1</sub> &le; 4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil verifikasi (semua dengan x<sub>1</sub>, x<sub>2</sub> &ge; 0): (1) Kosong (5 &lt; 7); (2) Banyak penyelesaian di ruas (3, 4) sampai (5, 0) dengan Z = 10; (3) Tak terbatas (arah (1, 1) membuat Z = 4t + ... &rarr; +&infin;); (4) Optimum tunggal di (4, 2) dengan Z = 24. Latihan: ubah satu koefisien di soal (4) agar berubah menjadi banyak penyelesaian.</p>
+  <p>Hasil verifikasi (semua dengan x<sub>1</sub>, x<sub>2</sub> &ge; 0): (1) Kosong (5 &lt; 7); (2) Banyak penyelesaian di ruas (3, 4) sampai (5, 0) dengan Z = 20; (3) Tak terbatas (arah (1, 1) membuat Z = 4t + ... &rarr; +&infin;); (4) Optimum tunggal di (4, 2) dengan Z = 24. Latihan: ubah satu koefisien di soal (4) agar berubah menjadi banyak penyelesaian.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfungsi sebagai evaluasi diagnostik formatif dua variabel.</p>
   <h4>Keterkaitan</h4>
