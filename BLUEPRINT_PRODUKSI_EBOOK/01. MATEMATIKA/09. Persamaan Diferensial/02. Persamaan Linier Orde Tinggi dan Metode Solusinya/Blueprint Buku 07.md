@@ -1363,7 +1363,7 @@
   <p>Menyatukan Bab 4 (pergeseran eksponensial) dan Bab 5 (harmonik).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa resonansi terjadi hanya bila *kedua* komponen $\alpha$ dan $\beta$ cocok dengan akar karakteristik $\alpha \pm i\beta$.</p>
+  <p>Lupa bahwa resonansi terjadi hanya bila <em>kedua</em> komponen $\alpha$ dan $\beta$ cocok dengan akar karakteristik $\alpha \pm i\beta$.</p>
 
   </details>
 
@@ -1394,7 +1394,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $g(x) = (x^2 + 1)e^{3x}\cos 2x + 5xe^{3x}\sin 2x$, kedua suku berbagi $\alpha = 3, \beta = 2$ dengan derajat maksimum $n = 2$. Mereka digabung menjadi *satu* blok tebakan $x^s e^{3x}[(Ax^2+Bx+C)\cos 2x + (Dx^2+Ex+F)\sin 2x]$ berjumlah $2(2+1) = 6$ konstanta.</p>
+  <p>Untuk $g(x) = (x^2 + 1)e^{3x}\cos 2x + 5xe^{3x}\sin 2x$, kedua suku berbagi $\alpha = 3, \beta = 2$ dengan derajat maksimum $n = 2$. Mereka digabung menjadi <em>satu</em> blok tebakan $x^s e^{3x}[(Ax^2+Bx+C)\cos 2x + (Dx^2+Ex+F)\sin 2x]$ berjumlah $2(2+1) = 6$ konstanta.</p>
   <ul>
     <li>Hitung total konstanta tak tentu untuk $g(x) = 3x^2 + 4xe^x + 2x\cos 3x$.</li>
     <li>Identifikasi dua suku yang dapat digabung dalam $g(x) = 2e^{-x}\cos x - 5e^{-x}\sin x + e^x$.</li>
@@ -1577,7 +1577,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $y'' - 3y' + 2y = 4e^{2x}$, $r = 1, 2$ sehingga $P(2) = 0, P'(2) = 2(2) - 3 = 1$. Maka $y_p = 4xe^{2x}$. Dengan $y(0) = 1, y'(0) = 0$: $y = C_1 e^x + C_2 e^{2x} + 4xe^{2x}$ memberi $C_1 = -2, C_2 = 3$.</p>
+  <p>Pada $y'' - 3y' + 2y = 4e^{2x}$, $r = 1, 2$ sehingga $P(2) = 0, P'(2) = 2(2) - 3 = 1$. Maka $y_p = 4xe^{2x}$. Dengan $y(0) = 1, y'(0) = 0$: $y = C_1 e^x + C_2 e^{2x} + 4xe^{2x}$ memberi $C_1 = 6, C_2 = -5$ sehingga solusi MNA adalah $y(x) = 6e^x - 5e^{2x} + 4xe^{2x}$ (uji: $y(0) = 6 - 5 = 1$ dan $y'(0) = 6 - 10 + 4 = 0$).</p>
   <ul>
     <li>Selesaikan MNA $y'' - y = 6e^x$ dengan $y(0) = 0, y'(0) = 0$.</li>
     <li>Buktikan bahwa $y_p = Ae^x$ gagal pada soal di atas.</li>
@@ -1634,7 +1634,7 @@
   <p>Memberi alasan fisis mengapa model linier tak teredam memiliki batas keabsahan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira energi hanya tumbuh linier terhadap $t$ mengikuti amplitudo; energi sebanding dengan *kuadrat* amplitudo.</p>
+  <p>Mengira energi hanya tumbuh linier terhadap $t$ mengikuti amplitudo; energi sebanding dengan <em>kuadrat</em> amplitudo.</p>
 
   </details>
 
@@ -1804,7 +1804,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $y^{(4)} + 8y'' + 16y = \cos 2x$, $P(r) = (r^2 + 4)^2$ sehingga $\omega = 2, s = 2$. Dengan rumus di atas: $y_p = -\frac{1}{8(4)} x^2\cos 2x = -\frac{1}{32} x^2\cos 2x$. Uji balik SymPy mengonfirmasi residu identik nol.</p>
+  <p>Pada $y^{(4)} + 8y'' + 16y = \cos 2x$, $P(r) = (r^2 + 4)^2$ sehingga $\omega = 2, s = 2$. Dengan rumus di atas: $y_p = -\frac{1}{8(4)} x^2\cos 2x = -\frac{1}{32} x^2\cos 2x$. Uji substitusi langsung mengonfirmasi residu identik nol.</p>
   <ul>
     <li>Hitung $y_p$ untuk $y^{(4)} + 2y'' + y = 8\sin t$.</li>
     <li>Bandingkan pertumbuhan amplitudo $s = 1$ dan $s = 2$ pada $t = 10$.</li>
@@ -2088,7 +2088,7 @@
   <p>Menerapkan syarat keberadaan akar subbab A untuk keputusan rekayasa praktis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira sistem harus *critically damped* ($\zeta = 1$) agar tidak punya puncak resonansi; cukup $\zeta \geq 0{,}7071$.</p>
+  <p>Mengira sistem harus <em>critically damped</em> ($\zeta = 1$) agar tidak punya puncak resonansi; cukup $\zeta \geq 0{,}7071$.</p>
 
   </details>
 
@@ -2132,7 +2132,7 @@
   <p>Menyatukan amplitudo (subbab A–C) dengan informasi fase dari Bab 5.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\delta$ negatif ketika $\omega > \omega_0$; secara fisis respon selalu *tertinggal* dari gaya pemaksa.</p>
+  <p>Menulis $\delta$ negatif ketika $\omega > \omega_0$; secara fisis respon selalu <em>tertinggal</em> dari gaya pemaksa.</p>
 
   </details>
 
@@ -2746,7 +2746,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tebakan yang kurang lengkap menimbulkan sistem persamaan *overdetermined* (jumlah persamaan melebihi jumlah variabel) yang tidak memiliki solusi. <em>Rujukan: (Tenenbaum &amp; Pollard, 1985).</em></p>
+  <p>Tebakan yang kurang lengkap menimbulkan sistem persamaan <em>overdetermined</em> (jumlah persamaan melebihi jumlah variabel) yang tidak memiliki solusi. <em>Rujukan: (Tenenbaum &amp; Pollard, 1985).</em></p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah mendiagnosis suku hilang:</p>
@@ -2941,7 +2941,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu: $y'' + 2y' = x^2$. Diperoleh $y_h = C_1 + C_2 e^{-2x}$ dan $y_p = \frac{1}{6}x^3 - \frac{1}{4}x^2 + \frac{1}{4}x$ (terverifikasi SymPy). Solusi umum: $y = C_1 + C_2 e^{-2x} + \frac{1}{6}x^3 - \frac{1}{4}x^2 + \frac{1}{4}x$.</p>
+  <p>Contoh terpandu: $y'' + 2y' = x^2$. Diperoleh $y_h = C_1 + C_2 e^{-2x}$ dan $y_p = \frac{1}{6}x^3 - \frac{1}{4}x^2 + \frac{1}{4}x$ (terverifikasi substitusi langsung). Solusi umum: $y = C_1 + C_2 e^{-2x} + \frac{1}{6}x^3 - \frac{1}{4}x^2 + \frac{1}{4}x$.</p>
   <ul>
     <li>Selesaikan $y'' - 4y' + 4y = 8x^2 + 4x$.</li>
     <li>Selesaikan $y'' + 5y' = 10x + 3$.</li>
@@ -3212,7 +3212,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $y'' + 2y' + 5y = 10\sin t$: $y_p = -\cos t + 2\sin t$ (terverifikasi SymPy). Amplitudo $R = \sqrt{5} \approx 2{,}236$, sudut fase $\delta = \pi + \arctan(-2) \approx 2{,}034\,\text{rad}$ (kuadran II).</p>
+  <p>Pada $y'' + 2y' + 5y = 10\sin t$: $y_p = -\cos t + 2\sin t$ (terverifikasi substitusi langsung). Amplitudo $R = \sqrt{5} \approx 2{,}236$, sudut fase $\delta = \pi + \arctan(-2) \approx 2{,}034\,\text{rad}$ (kuadran II).</p>
   <ul>
     <li>Selesaikan $y'' + 4y' + 13y = 26\cos 2t$ dan tentukan $R, \delta$.</li>
     <li>Selesaikan $y'' + 9y = 15\sin 2t$.</li>
@@ -3256,7 +3256,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $y'' + 16y = 8\cos 4t$ dengan $y(0) = 1, y'(0) = 0$: $y_p = t\sin 4t$ (terverifikasi SymPy). Solusi umum $y = C_1\cos 4t + C_2\sin 4t + t\sin 4t$. Dari syarat awal: $C_1 = 1, C_2 = 0$, jadi $y = \cos 4t + t\sin 4t$.</p>
+  <p>Pada $y'' + 16y = 8\cos 4t$ dengan $y(0) = 1, y'(0) = 0$: $y_p = t\sin 4t$ (terverifikasi substitusi langsung). Solusi umum $y = C_1\cos 4t + C_2\sin 4t + t\sin 4t$. Dari syarat awal: $C_1 = 1, C_2 = 0$, jadi $y = \cos 4t + t\sin 4t$.</p>
   <ul>
     <li>Selesaikan MNA $y'' + 9y = 6\sin 3t$ dengan $y(0) = 0, y'(0) = 0$.</li>
     <li>Perkirakan waktu $t$ saat amplitudo mencapai $15$.</li>
@@ -4343,10 +4343,10 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai latihan refleksi akhir, ambil satu persamaan dari catatan Anda sendiri dan klasifikasikan: apakah masuk Buku 07 (koefisien konstan, UC), Buku 05 (variasi parameter), atau Buku 19 (sistem matriks).</p>
+  <p>Contoh klasifikasi konkret: (a) $y'' + y = \cos x$ masuk <strong>Buku 07</strong> karena koefisien konstan dan pemaksa $\cos x$ termasuk keluarga UC ($s = 1$, $y_p = \frac{1}{2}x\sin x$); (b) $y'' + y = \sec x$ masuk <strong>Buku 05</strong> (variasi parameter) karena turunan $\sec x$ tidak membentuk ruang berdimensi hingga; (c) dua massa terkopel $m_1 y_1'' + (k_1+k_2)y_1 - k_2 y_2 = F_0\cos\omega t$, $m_2 y_2'' - k_2 y_1 + k_2 y_2 = 0$ masuk <strong>Buku 19</strong> (sistem matriks).</p>
   <ul>
     <li>Tulis tiga konsep terpenting dari Buku 07 dalam kalimat sendiri.</li>
-    <li>Selesaikan satu soal komprehensif buatan sendiri yang memuat pemaksa gabungan dengan satu blok resonansi dan verifikasi memakai SymPy/manual.</li>
+    <li>Selesaikan satu soal komprehensif buatan sendiri yang memuat pemaksa gabungan dengan satu blok resonansi dan verifikasi memakai uji substitusi langsung.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
