@@ -2,4386 +2,2470 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku 03 proporsionalitas dan kesamaan bentuk; satuan, dimensi, serta penyetaraan skala menjadi milik Buku 04, laju pertumbuhan dan peluruhan menjadi milik Buku 09.</p>
+<p><strong>Bidang:</strong> 01. MATEMATIKA | <strong>Cabang:</strong> 08. Matematika Terapan | <strong>Rumpun:</strong> 01. Fondasi dan Kerangka Pemodelan | <strong>Berkas:</strong> Blueprint Buku 03.md</p>
+
+<p><strong>Batas Cakupan:</strong> Buku 03 membahas proporsionalitas (senilai, berbalik nilai, dan gabungan), skala peta serta model tiga dimensi, kesamaan bentuk bangun datar dan ruang, campuran, hingga perhitungan galat skala dasar; analisis dimensi, konsistensi satuan, dan peubah tanpa-dimensi menjadi milik Buku 04, pemodelan eksperimen dan interpolasi menjadi milik Buku 05, sedangkan laju pertumbuhan dan peluruhan menjadi milik Buku 09 [S1][S2].</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan perbandingan senilai</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui dua besaran naik bersama; Tetapan pembanding; Contoh harga satuan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan perbandingan senilai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Gagasan Perbandingan Senilai</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membangun model perbandingan senilai $y = kx$ dari pengamatan langsung sebelum memperluasnya ke kesebangunan geometri dan skala tiga dimensi [S1].</p>
   <details>
-  <summary><h3>A. Dua besaran naik bersama</h3></summary>
-
+  <summary><h3>A. Arti matematis perbandingan senilai</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan hubungan dua besaran yang rasio nilainya selalu konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua besaran naik bersama secara tepat dalam rangkaian gagasan perbandingan senilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua besaran naik bersama — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengenali dan merumuskan hubungan $y \propto x$ beserta konstanta $k = y/x$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua besaran naik bersama dalam gagasan perbandingan senilai</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi kesebandingan langsung</li>
+    <li>Konstanta proporsionalitas $k > 0$</li>
+    <li>Makna fisik kemiringan garis melewati titik asal</li>
+    <li>Perbedaan proporsionalitas vs fungsi linear berintersep</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua besaran naik bersama dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — dua besaran naik bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Besaran $y$ berbanding senilai dengan $x$ (ditulis $y \propto x$) jika terdapat konstanta tetap $k \ne 0$ sehingga $y = kx$ untuk seluruh pasangan data [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua besaran naik bersama bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua besaran naik bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji rasio $k_i = y_i / x_i$ pada setiap pasang data; model sah apabila seluruh $k_i$ identik dalam batas ketelitian ukur [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan perbandingan senilai diambil kasus yang memuat dua besaran naik bersama, lalu dua besaran naik bersama dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua besaran naik bersama dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua besaran naik bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika 4 kg beras berharga Rp56.000 dan 7 kg berharga Rp98.000, rasionya konstan $k = 14.000$ rupiah/kg sehingga untuk 10 kg diperoleh $y = 140.000$. Latihan: uji apakah pasangan $(2, 11), (4, 17)$ berbanding senilai [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan perbandingan senilai. Ruang subbab berikutnya ("Tetapan pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis dimensi besaran dan satuan dasar SI (ranah Buku 04) [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua besaran naik bersama meletakkan bekal bagi seluruh rangkaian gagasan perbandingan senilai. Ke depan, hasilnya diteruskan ke "Tetapan pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan perbandingan senilai dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tetapan pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tetapan pembanding secara tepat dalam rangkaian gagasan perbandingan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tetapan pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tetapan pembanding dalam gagasan perbandingan senilai</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tetapan pembanding, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (tetapan pembanding) diurai lebih dulu, sebab kekeliruan pada gagasan perbandingan senilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tetapan pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tetapan pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan perbandingan senilai yang memuat tetapan pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada tetapan pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tetapan pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tetapan pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan perbandingan senilai. Ruang subbab sebelumnya ("Dua besaran naik bersama") dan subbab berikutnya ("Contoh harga satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua besaran naik bersama" sebagai bekal masuk; tanpa bekal itu, tetapan pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh harga satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi landasan Bab 2 (berbalik nilai) dan Bab 4 (skala peta) [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tetapan pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap fungsi $y = 2x + 5$ sebagai perbandingan senilai padahal tidak melewati $(0,0)$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh harga satuan</h3></summary>
-
+  <summary><h3>B. Menentukan konstanta proporsionalitas dari data</h3></summary>
+  <p><strong>Catatan:</strong> Prosedur mencari nilai $k$ dari satu pasangan tepat atau beberapa pasangan pengamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh harga satuan secara tepat dalam rangkaian gagasan perbandingan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh harga satuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $k$ dan memprediksi nilai baru secara akurat [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh harga satuan dalam gagasan perbandingan senilai</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Estimasi $k$ dari pasangan tunggal acuan</li>
+    <li>Pengecekan konsistensi pada titik kedua dan ketiga</li>
+    <li>Arti fisik satuan tersirat pada $k$</li>
+    <li>Pemakaian $k$ untuk interpolasi sederhana</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh harga satuan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh harga satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konstanta proporsionalitas dihitung via $k = y_0 / x_0$ dengan $x_0 \ne 0$, lalu dipakai pada $y = kx$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh harga satuan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh harga satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih pasangan pengamatan paling presisi, bagi $y_0/x_0$, kemudian uji prediksi terhadap sisa pasangan data [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan perbandingan senilai diambil kasus yang memuat contoh harga satuan, lalu contoh harga satuan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh harga satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh harga satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada pegas ideal dengan gaya $F=12$ N memanjang $x=0{,}04$ m, maka $k=12/0{,}04=300$ N/m; gaya $21$ N memberi perpanjangan $x=21/300=0{,}07$ m. Latihan: cari gaya untuk $x=0{,}055$ m [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan perbandingan senilai. Ruang subbab sebelumnya ("Tetapan pembanding") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Regresi kuadrat terkecil untuk data berderau statistik berada di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tetapan pembanding" sebagai bekal masuk; tanpa bekal itu, contoh harga satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan perbandingan senilai dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan perbandingan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan perbandingan senilai</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan perbandingan senilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan perbandingan senilai yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan perbandingan senilai. Ruang subbab sebelumnya ("Contoh harga satuan") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh harga satuan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan metode pemeriksaan tabel pada Bab 10 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membalik rasio menjadi $x_0/y_0$ lalu tetap mengalikannya dengan $x$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
+  <summary><h3>C. Grafik perbandingan senilai melalui titik asal</h3></summary>
+  <p><strong>Catatan:</strong> Representasi visual garis lurus $y = kx$ pada bidang Kartesius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian gagasan perbandingan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun perbandingan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membaca konstanta $k$ langsung sebagai gradien garis melalui $(0,0)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun perbandingan dalam gagasan perbandingan senilai</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Syarat wajib melalui $(0,0)$</li>
+    <li>Kemiringan positif vs negatif</li>
+    <li>Perbandingan dua garis berbeda nilai $k$</li>
+    <li>Deteksi kelengkungan penyimpangan model</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun perbandingan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — latihan menyusun perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan perbandingan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Grafik $y = kx$ adalah garis lurus dengan intersep nol dan gradien $m = \Delta y / \Delta x = k$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun perbandingan bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Plot pasangan $(x_i, y_i)$, tarik garis dari $(0,0)$ ke titik acuan, dan amati apakah seluruh titik terletak sejajar [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan perbandingan senilai diambil kasus yang memuat latihan menyusun perbandingan, lalu latihan menyusun perbandingan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Garis melalui $(0,0)$ dan $(5, 40)$ memiliki gradien $k = 8$, sehingga titik $(8, y)$ tepat berada di $y = 64$. Latihan: bandingkan kemiringan $k=8$ dengan $k=5$ pada sumbu sama [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan perbandingan senilai. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji statistik residu linearitas tidak dibahas di Buku 03 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan perbandingan senilai dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pemahaman visual sebelum masuk ke perbandingan berbalik nilai Bab 2 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun perbandingan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap garis lurus mana pun otomatis merupakan perbandingan senilai tanpa memeriksa titik asal [S1].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa satuan</h3></summary>
-
+  <summary><h3>D. Aturan perkalian silang pada proporsi</h3></summary>
+  <p><strong>Catatan:</strong> Teknik aljabar cepat menyelesaikan $\frac{a}{b} = \frac{c}{d}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian gagasan perbandingan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa satuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan satu besaran tak diketahui dengan perkalian silang secara benar [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam gagasan perbandingan senilai</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Persamaan proporsi $a/b = c/d$</li>
+    <li>Syarat penyebut $b \ne 0, d \ne 0$</li>
+    <li>Bentuk setara $ad = bc$</li>
+    <li>Uji satuan kedua sisi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa satuan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa satuan) diurai lebih dulu, sebab kekeliruan pada gagasan perbandingan senilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk $b, d \ne 0$, berlaku $\frac{a}{b} = \frac{c}{d} \iff ad = bc$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa satuan diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pastikan pembilang pada kedua sisi mewakili jenis besaran yang sama (atau berpola konsisten), kalikan silang, lalu isolasi variabel [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa satuan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $\frac{3}{75} = \frac{5}{x}$, perkalian silang memberi $3x = 375$ sehingga $x = 125$. Latihan: selesaikan $\frac{x}{18} = \frac{7}{12}$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan perbandingan senilai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sah untuk hubungan senilai, tidak berlaku pada hubungan berbalik nilai [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan perbandingan senilai untuk dipakai pada bab berikutnya, "Perbandingan berbalik nilai". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa satuan sebagai bahan mentahnya.</p>
-
+  <p>Menjadi alat hitung inti bagi Bab 4 sampai Bab 9 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar pembilang dan penyebut pada salah satu ruas sehingga hasil menjadi terbalik [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Sifat penskalaan linier ketika masukan digandakan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami efek $x \mapsto \alpha x$ terhadap keluaran $y$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memprediksi perubahan persen $y$ seketika dari perubahan persen $x$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat homogenitas $f(\alpha x) = \alpha f(x)$</li>
+    <li>Kenaikan 25% pada $x$ menaikkan $y$ tepat 25%</li>
+    <li>Rasio keluaran $y_2/y_1 = x_2/x_1$</li>
+    <li>Kapan sifat ini gagal (misal luas $A \propto r^2$)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada model senilai $y=kx$, mengalikan $x$ dengan faktor $\alpha > 0$ menghasilkan $y' = k(\alpha x) = \alpha y$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan nilai awal $y_1$ langsung dengan rasio pengali $\alpha = x_2/x_1$ tanpa perlu mencari $k$ lebih dulu [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika biaya cetak $y_1 = Rp240.000$ untuk $x_1 = 80$ eksemplar, maka untuk $x_2 = 120$ eksemplar ($\alpha = 1{,}5$) diperoleh $y_2 = 1{,}5 \times 240.000 = Rp360.000$. Latihan: hitung untuk $x_2 = 60$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pertumbuhan eksponensial $y=ab^x$ berada pada Buku 09 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar langsung bagi skala bangun datar Bab 6 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh biaya produksi selalu proporsional murni tanpa adanya biaya tetap [S1].</p>
+  </details>
+  <details>
+  <summary><h3>F. Uji penyimpangan proporsi akibat nilai tetap awal</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan model $y = kx$ dari model linear berintersep $y = kx + c$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi keberadaan biaya/nilai tetap $c$ lewat uji rasio $y_i/x_i$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala rasio $y_i/x_i$ menurun saat $x$ membesar</li>
+    <li>Bentuk $y = kx + c$ dengan $c > 0$</li>
+    <li>Cara menguji selisih konstan $\Delta y / \Delta x$</li>
+    <li>Keputusan mempertahankan atau memodifikasi model</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada model $y = kx + c$ ($c \ne 0$), rasio $y/x = k + c/x$ berubah terhadap $x$, sedangkan gradien $\Delta y / \Delta x = k$ tetap [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung rasio $y_i/x_i$ dan selisih $\Delta y/\Delta x$; bila rasio berubah tetapi gradien konstan, gunakan model linear berintersep [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tarif ojek: $2$ km Rp14.000 ($y/x=7.000$), $5$ km Rp29.000 ($y/x=5.800$). Gradien $\Delta y/\Delta x = 15.000/3 = 5.000$/km, sehingga $y = 5.000x + 4.000$. Latihan: hitung tarif untuk $8$ km [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis regresi linear lanjutan berada pada cabang Statistika [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi filter kewaspadaan bagi Bab 11 (kesalahan umum) [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu pasangan $(2, 14.000)$ untuk meramal $10$ km sebagai Rp70.000 padahal sebenarnya Rp54.000 [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan berbalik nilai</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui satu naik yang lain turun; Hasil kali tetap; Contoh banyak pekerja dan waktu; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan berbalik nilai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Perbandingan Berbalik Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memodelkan besaran yang hasil kalinya selalu konstan ($xy = k$), lengkap dengan batas domain $x > 0$ [S1].</p>
   <details>
-  <summary><h3>A. Satu naik yang lain turun</h3></summary>
-
+  <summary><h3>A. Pengertian perbandingan berbalik nilai $xy = k$</h3></summary>
+  <p><strong>Catatan:</strong> Dua besaran yang bergerak berlawanan arah secara hiperbolik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satu naik yang lain turun secara tepat dalam rangkaian perbandingan berbalik nilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satu naik yang lain turun — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengenali dan menuliskan model $y = k/x$ dari kondisi nyata [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok satu naik yang lain turun dalam perbandingan berbalik nilai</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi hasil kali tetap $x \cdot y = k$</li>
+    <li>Contoh kecepatan-waktu dan pekerja-hari</li>
+    <li>Syarat mutlak $x > 0$</li>
+    <li>Perbedaan dari hubungan linear turun $y = a - bx$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: satu naik yang lain turun dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (satu naik yang lain turun) diurai lebih dulu, sebab kekeliruan pada perbandingan berbalik nilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran $y$ berbanding berbalik nilai dengan $x$ apabila terdapat konstanta $k \ne 0$ sehingga $xy = k$ atau $y = k/x$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada satu naik yang lain turun bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal satu naik yang lain turun dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung hasil kali $k_i = x_i y_i$ pada tiap pasangan; bila konstan, gunakan $y_2 = x_1 y_1 / x_2$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan berbalik nilai diambil kasus yang memuat satu naik yang lain turun, lalu satu naik yang lain turun dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data satu naik yang lain turun dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga satu naik yang lain turun harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jarak tempuh tetap $k = 180$ km: pada $60$ km/jam perlu $3$ jam; pada $90$ km/jam perlu $180/90 = 2$ jam. Latihan: cari kecepatan agar tiba dalam $2{,}5$ jam [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan berbalik nilai. Ruang subbab berikutnya ("Hasil kali tetap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan kendala waktu jeda atau kapasitas ruang kerja [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satu naik yang lain turun meletakkan bekal bagi seluruh rangkaian perbandingan berbalik nilai. Ke depan, hasilnya diteruskan ke "Hasil kali tetap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan perbandingan berbalik nilai dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berlawanan langsung dengan model Bab 1 dan bergabung pada Bab 3 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada satu naik yang lain turun, kekeliruan khas pembaca adalah tertukar antara satu naik yang lain turun dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap jika $x$ naik 50% maka $y$ turun 50% padahal $y$ menjadi $1/1{,}5 = 66{,}67\%$ (turun 33,33%) [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Hasil kali tetap</h3></summary>
-
+  <summary><h3>B. Konstanta hasil kali dan prediksi pasangan baru</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan nilai $k$ satuannya dan menghitung skenario baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hasil kali tetap secara tepat dalam rangkaian perbandingan berbalik nilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hasil kali tetap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung dan menafsirkan satuan gabungan dari $k = xy$ [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hasil kali tetap dalam perbandingan berbalik nilai</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Identifikasi satuan $k$ (misal orang-hari atau km)</li>
+    <li>Rumus praktis $x_1 y_1 = x_2 y_2$</li>
+    <li>Uji kewajaran fisik jawaban</li>
+    <li>Pembulatan bilangan bulat pekerja</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hasil kali tetap, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (hasil kali tetap) diurai lebih dulu, sebab kekeliruan pada perbandingan berbalik nilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dengan $k = x_1 y_1$, besaran baru dihitung lewat $y_2 = k/x_2$ atau $x_2 = k/y_2$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hasil kali tetap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hasil kali tetap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kalikan pasangan lengkap pertama untuk memperoleh beban total $k$, lalu bagi dengan parameter baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan berbalik nilai yang memuat hasil kali tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada hasil kali tetap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hasil kali tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hasil kali tetap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pengecatan butuh $6$ pekerja selama $10$ hari ($k = 60$ orang-hari). Dengan $8$ pekerja, waktu menjadi $60/8 = 7{,}5$ hari. Latihan: berapa pekerja untuk target $5$ hari [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan berbalik nilai. Ruang subbab sebelumnya ("Satu naik yang lain turun") dan subbab berikutnya ("Contoh banyak pekerja dan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek hukum hasil yang semakin berkurang (*diminishing returns*) dibahas di luar model ideal [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satu naik yang lain turun" sebagai bekal masuk; tanpa bekal itu, hasil kali tetap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh banyak pekerja dan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai ulang pada Bab 13 (latihan berbalik nilai) [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hasil kali tetap ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjumlahkan selisih hari secara linear alih-alih membagi beban total $60$ orang-hari [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh banyak pekerja dan waktu</h3></summary>
-
+  <summary><h3>C. Kurva hiperbola $y = k/x$ pada kuadran pertama</h3></summary>
+  <p><strong>Catatan:</strong> Ciri visual hubungan berbalik nilai pada grafik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh banyak pekerja dan waktu secara tepat dalam rangkaian perbandingan berbalik nilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh banyak pekerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan kurva $y = k/x$ dari garis lurus menurun [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh banyak pekerja dalam perbandingan berbalik nilai</li>
-    <li>Pokok waktu pada subbab ini</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Asimtot sumbu-$x$ dan sumbu-$y$</li>
+    <li>Penurunan curam di $x$ kecil dan landai di $x$ besar</li>
+    <li>Titik simetri $(x, y)$ dan $(y, x)$</li>
+    <li>Uji linearisasi terhadap $1/x$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh banyak pekerja dan waktu dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — contoh banyak pekerja; waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan berbalik nilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Grafik $y = k/x$ ($k > 0, x > 0$) berupa cabang hiperbola monoton turun tanpa menyentuh sumbu koordinat [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh banyak pekerja dan waktu bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh banyak pekerja dan waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Plot $(x_i, y_i)$ atau transformasi $(1/x_i, y_i)$ untuk menguji kelurusan terhadap titik asal [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan berbalik nilai diambil kasus yang memuat contoh banyak pekerja, lalu contoh banyak pekerja dan waktu dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh banyak pekerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh banyak pekerja dan waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $xy = 24$, titik-titiknya $(2,12), (4,6), (6,4), (12,2)$; jika diplot terhadap $u=1/x$, semua titik terletak lurus dengan gradien $24$. Latihan: cek titik saat $x=8$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan berbalik nilai. Ruang subbab sebelumnya ("Hasil kali tetap") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis kalkulus asimtot dibahas pada cabang Calculus [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hasil kali tetap" sebagai bekal masuk; tanpa bekal itu, contoh banyak pekerja dan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan perbandingan berbalik nilai dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan dasar verifikasi model Bab 10 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik garis lurus di antara $(2,12)$ dan $(6,4)$ untuk menaksir $x=4$ (memberi $8$ alih-alih $6$) [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Perubahan persentase asimetris pada hubungan terbalik</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung efek kenaikan $p\%$ terhadap penurunan $y$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perbandingan berbalik nilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memakai rumus faktor $1/(1+p/100)$ tanpa terjebak simetri palsu [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam perbandingan berbalik nilai</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kenaikan $x$ sebesar $\alpha$ menurunkan $y$ menjadi $y/\alpha$</li>
+    <li>Contoh +25% pada $x$ memberi -20% pada $y$</li>
+    <li>Contoh -20% pada $x$ memberi +25% pada $y$</li>
+    <li>Aplikasi pada efisiensi waktu tempuh</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $x' = (1+r)x$ dengan $r > -1$, maka $y' = y/(1+r)$ sehingga perubahan relatif $y$ adalah $-r/(1+r)$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah persentase menjadi faktor pengali $1+r$, ambil kebalikannya $1/(1+r)$, lalu kurangkan $1$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan berbalik nilai yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika kecepatan naik $25\%$ ($r=0{,}25$), waktu menjadi $1/1{,}25 = 0{,}80$ kali semula (turun $20\%$). Jika kecepatan turun $20\%$, waktu naik menjadi $1/0{,}80 = 1{,}25$ (naik $25\%$). Latihan: hitung perubahan waktu saat kecepatan naik $50\%$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan berbalik nilai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh banyak pekerja dan waktu") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup gaya hambat udara yang bergantung pada $v^2$ (lihat Buku 04) [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh banyak pekerja dan waktu" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi pemahaman Bab 1E untuk kasus terbalik [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira penurunan kecepatan 50% hanya menambah waktu perjalanan 50% (sebenarnya berlipat ganda) [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa satuan</h3></summary>
-
+  <summary><h3>E. Batas keberlakuan fisik dan domain aman</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi saat model $xy=k$ berhenti realistis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian perbandingan berbalik nilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menetapkan rentang $x_{\min} \le x \le x_{\max}$ yang sah secara praktis [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam perbandingan berbalik nilai</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Asimtot $x \to 0$ memberi waktu tak terhingga</li>
+    <li>Batas kapasitas ruang atau jumlah mesin</li>
+    <li>Titik jenuh komunikasi tim proyek</li>
+    <li>Penyampaian catatan keterbatasan model</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa satuan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa satuan) diurai lebih dulu, sebab kekeliruan pada perbandingan berbalik nilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Domain fisik model adalah interval tertutup $[x_{\min}, x_{\max}]$ di dalam $(0, \infty)$ sesuai kendala sumber daya [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi prediksi model di kedua ujung batas fisik sebelum melaporkannya kepada pengambil keputusan [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan berbalik nilai yang memuat memeriksa satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menambah pekerja dari 6 ke 600 orang untuk mengecat satu kamar tidak menghasilkan waktu 0,1 hari karena ruang tidak muat. Latihan: tentukan batas masuk akal untuk mengecat ruang kelas $8\times 9$ m [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan berbalik nilai. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model antrean atau manajemen proyek CPM di luar Buku 03 [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan berbalik nilai untuk dipakai pada bab berikutnya, "Perbandingan bergabung". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 2 sebelum masuk ke proporsi gabungan Bab 3 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengekstrapolasi $y=k/x$ hingga mendekati $x=0$ atau $x$ ekstrem tak realistis [S1].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Perbandingan bergabung</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui tiga besaran atau lebih; Menyusun rantai perbandingan; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan bergabung sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Perbandingan Bergabung</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyatukan ketergantungan simultan pada dua atau lebih variabel ($y = k x^a z^b / w^c$) [S1].</p>
   <details>
-  <summary><h3>A. Tiga besaran atau lebih</h3></summary>
-
+  <summary><h3>A. Bentuk umum proporsi gabungan $y = k x z$</h3></summary>
+  <p><strong>Catatan:</strong> Variabel bergantung sebanding dengan hasil kali dua masukan bebas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga besaran atau lebih secara tepat dalam rangkaian perbandingan bergabung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tiga besaran atau lebih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menentukan $k$ dari satu keadaan referensi dan memprediksi keadaan baru [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tiga besaran atau lebih dalam perbandingan bergabung</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Notasi $y \propto x z$</li>
+    <li>Arti menahan satu variabel tetap (*ceteris paribus*)</li>
+    <li>Rasio perbandingan $y_2/y_1 = (x_2/x_1)(z_2/z_1)$</li>
+    <li>Contoh luas persegi panjang dan upah borongan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tiga besaran atau lebih, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — tiga besaran atau lebih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan bergabung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Besaran $y$ berbanding gabungan dengan $x$ dan $z$ bila $y = kxz$ untuk suatu konstanta $k \ne 0$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tiga besaran atau lebih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tiga besaran atau lebih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan rasio tanpa menghitung $k$: $y_2 = y_1 \cdot (x_2/x_1) \cdot (z_2/z_1)$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan bergabung yang memuat tiga besaran atau lebih: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada tiga besaran atau lebih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tiga besaran atau lebih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tiga besaran atau lebih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika 5 mesin selama 4 jam menghasilkan 600 unit, maka 8 mesin selama 6 jam menghasilkan $600 \times (8/5) \times (6/4) = 1.440$ unit. Latihan: hitung keluaran 6 mesin selama 5 jam [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan bergabung. Ruang subbab berikutnya ("Menyusun rantai perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum membahas perpangkatan pecahan atau dimensi besaran (Buku 04) [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga besaran atau lebih meletakkan bekal bagi seluruh rangkaian perbandingan bergabung. Ke depan, hasilnya diteruskan ke "Menyusun rantai perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menggabungkan gagasan Bab 1 menuju Bab 3B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tiga besaran atau lebih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menambahkan rasio $(8/5 + 6/4)$ alih-alih mengalikannya [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun rantai perbandingan</h3></summary>
-
+  <summary><h3>B. Kombinasi senilai dan berbalik nilai sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Menangani rumus $y = k x / w$ dengan satu faktor di pembilang dan satu di penyebut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun rantai perbandingan secara tepat dalam rangkaian perbandingan bergabung. Pada akhir subbab, pembaca sanggup membedakan menyusun rantai perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan bergabung.</p>
-
+  <p>Pembaca mampu menyusun rasio $y_2/y_1 = (x_2/x_1)(w_1/w_2)$ tanpa tertukar posisi [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun rantai perbandingan dalam perbandingan bergabung</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pemisahan faktor pengali dan pembagi</li>
+    <li>Pola $P \propto T / V$ sederhana</li>
+    <li>Pengujian arah perubahan tiap variabel</li>
+    <li>Eliminasi konstanta $k$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun rantai perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menyusun rantai perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan bergabung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bila $y$ senilai dengan $x$ dan berbalik nilai dengan $w$, maka $y = kx/w$ sehingga $y_2 = y_1 (x_2/x_1)(w_1/w_2)$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun rantai perbandingan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun rantai perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis tanda panah naik/turun pada tiap variabel lalu susun rasio pembilang di atas dan penyebut dibalik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun rantai perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada menyusun rantai perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun rantai perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun rantai perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika 4 pekerja selesai 12 hari untuk 200 m pagar, maka 6 pekerja untuk 300 m pagar butuh $12 \times (300/200) \times (4/6) = 12$ hari. Latihan: hitung waktu 8 pekerja untuk 400 m [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan bergabung. Ruang subbab sebelumnya ("Tiga besaran atau lebih") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis hukum termodinamika penuh berada di bidang Fisika [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga besaran atau lebih" sebagai bekal masuk; tanpa bekal itu, menyusun rantai perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun rantai perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Dasar langsung bagi Bab 17 (gabungan senilai dan berbalik nilai) [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun rantai perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan bergabung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menaruh rasio pekerja $6/4$ di pembilang sehingga lebih banyak pekerja malah memakan waktu lebih lama [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Proporsi berpangkat $y = k x^p$</h3></summary>
+  <p><strong>Catatan:</strong> Hubungan sebanding terhadap kuadrat atau pangkat tiga suatu masukan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian perbandingan bergabung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung efek penskalaan $x \mapsto \alpha x$ terhadap $y \mapsto \alpha^p y$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam perbandingan bergabung</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bentuk $y = kx^2$ dan $y = kx^3$</li>
+    <li>Penggandaan $x$ menghasilkan $4\times$ pada kuadrat dan $8\times$ pada kubik</li>
+    <li>Menemukan pangkat $p$ dari rasio data</li>
+    <li>Contoh jarak pengereman dan volume tangki</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan bergabung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada model pangkat $y = k x^p$, rasio dua keadaan memenuhi $y_2 / y_1 = (x_2 / x_1)^p$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tentukan rasio $\alpha = x_2/x_1$, pangkatkan dengan $p$, lalu kalikan pada $y_1$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan bergabung diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jarak pengereman mobil $d \propto v^2$: pada $60$ km/jam perlu $18$ m, maka pada $90$ km/jam ($\alpha=1{,}5$) perlu $18 \times 1{,}5^2 = 40{,}5$ m. Latihan: hitung jarak pada $120$ km/jam [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan bergabung. Ruang subbab sebelumnya ("Menyusun rantai perbandingan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemilihan eksponen empiris lewat log-log regresi ada di Buku 06 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun rantai perbandingan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan perbandingan bergabung dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perbandingan bergabung. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan bergabung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam perbandingan bergabung</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan bergabung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan bergabung diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan bergabung. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan perbandingan bergabung dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjembatani Bab 6 (luas $\propto r^2$) dan Bab 7 (volume $\propto r^3$) [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap kecepatan naik $1{,}5\times$ hanya memperpanjang jarak rem $1{,}5\times$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Menahan variabel bebas (*ceteris paribus*) dalam analisis</h3></summary>
+  <p><strong>Catatan:</strong> Mengisolasi pengaruh satu peubah dengan menjaga peubah lain konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian perbandingan bergabung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menguji kepekaan masing-masing faktor pada model multi-peubah [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam perbandingan bergabung</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi *ceteris paribus*</li>
+    <li>Perbandingan rasio satu peubah per langkah</li>
+    <li>Deteksi faktor dominan dari besar eksponen</li>
+    <li>Ringkasan tabel dampak perubahan +10%</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada perbandingan bergabung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dengan mengunci $z = z_0$ pada $y = k x^p z^q$, perubahan relatif $y$ murni ditentukan oleh $(x_2/x_1)^p$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah satu masukan sebesar $+10\%$ sementara yang lain dikunci, catat perubahan persen keluaran, lalu ulangi untuk masukan berikutnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan bergabung yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $y = k x z^2$, menaikkan $x$ sebesar $+10\%$ menaikkan $y$ sebesar $+10\%$; menaikkan $z$ sebesar $+10\%$ menaikkan $y$ sebesar $1{,}1^2 - 1 = +21\%$. Latihan: ulangi bila $y = k x^2 / z$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan bergabung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivatif parsial formal kalkulus ada di cabang Calculus [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan bergabung untuk dipakai pada bab berikutnya, "Skala peta dan gambar". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan analisis kesalahan taksiran Bab 15 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah dua variabel sekaligus lalu menyalahkan seluruh perubahan pada satu variabel saja [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Verifikasi konsistensi hasil pada perbandingan gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Pemeriksaan dua arah untuk mencegah tertukarnya faktor pembilang dan penyebut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi solusi melalui substitusi balik konstanta $k$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji hitung $k_1$ dan $k_2$ harus sama</li>
+    <li>Cek arah fisis (masuk akal membesar/mengecil)</li>
+    <li>Cek kasus khusus saat satu rasio bernilai 1</li>
+    <li>Penyajian langkah rapi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model gabungan sah apabila nilai konstanta $k_1 = y_1 / (x_1 z_1 / w_1)$ sama persis dengan $k_2 = y_2 / (x_2 z_2 / w_2)$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $k$ dari pasangan awal dan pasangan akhir secara independen; pastikan selisihnya nol [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari contoh Bab 3B: $k_1 = 12 \times 4 / 200 = 0{,}24$ dan $k_2 = 12 \times 6 / 300 = 0{,}24$ (identik). Latihan: uji hasil Bab 3A [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pengujian statistik *goodness-of-fit* [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok teori proporsi Bab 1–3 menuju aplikasi skala Bab 4 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima jawaban akhir tanpa menghitung kembali $k_2$ dan tanpa menguji arah fisisnya [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Skala peta dan gambar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui jarak gambar dan jarak nyata; Contoh peta; Contoh gambar teknik; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skala peta dan gambar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Skala Peta dan Gambar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan perbandingan senilai pada rasio jarak, luas, serta konversi satuan peta dan denah [S1].</p>
   <details>
-  <summary><h3>A. Jarak gambar dan jarak nyata</h3></summary>
-
+  <summary><h3>A. Pengertian skala $1 : n$ dan satuan seragam</h3></summary>
+  <p><strong>Catatan:</strong> Arti rasio jarak gambar terhadap jarak sebenarnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak gambar dan jarak nyata secara tepat dalam rangkaian skala peta dan gambar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jarak gambar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengonversi jarak peta (cm) ke jarak lapangan (m atau km) [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jarak gambar dalam skala peta dan gambar</li>
-    <li>Pokok jarak nyata pada subbab ini</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi $S = d_{\text{peta}} / d_{\text{asli}} = 1/n$</li>
+    <li>Penyetaraan 1 km = 100.000 cm</li>
+    <li>Peta skala besar vs skala kecil</li>
+    <li>Pengukuran penggaris ke lapangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jarak gambar dan jarak nyata sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — jarak gambar; jarak nyata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala peta dan gambar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Skala $1:n$ berarti setiap $1$ satuan panjang pada peta mewakili $n$ satuan panjang yang sama di lapangan [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jarak gambar dan jarak nyata diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jarak gambar dan jarak nyata pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kalikan panjang peta dengan $n$, lalu bagi $100.000$ untuk mengubah cm menjadi km [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jarak gambar dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada jarak gambar dan jarak nyata, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jarak gambar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jarak gambar dan jarak nyata dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada peta $1:25.000$, jarak $8$ cm berarti $8 \times 25.000 = 200.000$ cm $= 2$ km. Latihan: cari jarak pada peta $1:50.000$ untuk $7{,}5$ km [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skala peta dan gambar. Ruang subbab berikutnya ("Contoh peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Distorsi proyeksi kartografi permukaan bumi (Mercator/UTM) di luar lingkup buku ini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jarak gambar dan jarak nyata meletakkan bekal bagi seluruh rangkaian skala peta dan gambar. Ke depan, hasilnya diteruskan ke "Contoh peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jarak gambar dan jarak nyata sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh peta secara tepat dalam rangkaian skala peta dan gambar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh peta dalam skala peta dan gambar</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh peta, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (contoh peta) diurai lebih dulu, sebab kekeliruan pada skala peta dan gambar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skala peta dan gambar yang memuat contoh peta: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada contoh peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini skala peta dan gambar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jarak gambar dan jarak nyata") dan subbab berikutnya ("Contoh gambar teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak gambar dan jarak nyata" sebagai bekal masuk; tanpa bekal itu, contoh peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh gambar teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi landasan Bab 5 (skala 3D) dan Bab 18 (peta rawan banjir) [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh peta ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap $1:25.000$ lebih kecil skalanya daripada $1:100.000$ karena angkanya lebih kecil [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh gambar teknik</h3></summary>
-
+  <summary><h3>B. Konversi skala luas dengan faktor kuadrat $n^2$</h3></summary>
+  <p><strong>Catatan:</strong> Kesalahan paling sering: memakai faktor $n$ untuk luas alih-alih $n^2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh gambar teknik secara tepat dalam rangkaian skala peta dan gambar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh gambar teknik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengonversi luas peta ($	ext{cm}^2$) ke luas sebenarnya ($	ext{m}^2$ atau ha) [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh gambar teknik dalam skala peta dan gambar</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Faktor luas $A_{\text{asli}} = A_{\text{peta}} \cdot n^2$</li>
+    <li>Konversi $1\,\text{m}^2 = 10.000\,\text{cm}^2$</li>
+    <li>Konversi $1\,\text{ha} = 10.000\,\text{m}^2$</li>
+    <li>Uji menggunakan persegi contoh</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh gambar teknik dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh gambar teknik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala peta dan gambar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika skala panjang adalah $1:n$, maka skala luas adalah $1:n^2$, sehingga $A_{\text{asli}} = n^2 A_{\text{peta}}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh gambar teknik bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh gambar teknik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah luas ke $\text{cm}^2$, kalikan $n^2$, lalu bagi $10^8$ untuk hektar atau $10^{10}$ untuk $\text{km}^2$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala peta dan gambar diambil kasus yang memuat contoh gambar teknik, lalu contoh gambar teknik dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh gambar teknik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh gambar teknik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Lahan pada peta $1:10.000$ seluas $4\,\text{cm}^2$ memiliki luas sebenarnya $4 \times 10^8\,\text{cm}^2 = 40.000\,\text{m}^2 = 4$ ha. Latihan: hitung untuk $1:5.000$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skala peta dan gambar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh peta") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengukuran luas poligon menggunakan GPS/GIS berada di luar buku ini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh peta" sebagai bekal masuk; tanpa bekal itu, contoh gambar teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan skala peta dan gambar dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian skala peta dan gambar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam skala peta dan gambar</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada skala peta dan gambar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala peta dan gambar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skala peta dan gambar. Ruang subbab sebelumnya ("Contoh gambar teknik") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh gambar teknik" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan skala peta dan gambar dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian skala peta dan gambar. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam skala peta dan gambar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun perbandingan dalam skala peta dan gambar</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di skala peta dan gambar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun perbandingan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada latihan menyusun perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skala peta dan gambar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Diteruskan langsung pada Bab 6 (kesamaan bangun datar) [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam skala peta dan gambar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengalikan $4\,\text{cm}^2$ dengan $10.000$ saja sehingga meleset sepuluh ribu kali lipat [S1].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa satuan</h3></summary>
-
+  <summary><h3>C. Skala batang (grafis) saat peta diperbesar atau diperkecil</h3></summary>
+  <p><strong>Catatan:</strong> Keunggulan skala batang dibanding skala angka saat pencetakan ulang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian skala peta dan gambar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung skala baru peta sesudah difotokopi diperbesar/diperkecil [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam skala peta dan gambar</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus skala baru $S' = k \cdot S$</li>
+    <li>Skala penyebut baru $n' = n/k$</li>
+    <li>Keawetan akurasi skala batang</li>
+    <li>Contoh fotokopi 125% atau 80%</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memeriksa satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala peta dan gambar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika peta berskala $1:n$ diperbesar secara linear dengan faktor $k > 0$, skala barunya adalah $1:(n/k)$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bagi penyebut $n$ dengan faktor perbesaran linear $k$; bila diperbesar, penyebut mengecil [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala peta dan gambar diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Peta $1:50.000$ diperbesar $200\%$ ($k=2$) menghasilkan skala $1:25.000$. Jika diperkecil ke $50\%$ ($k=0{,}5$), menjadi $1:100.000$. Latihan: hitung skala baru bila dicetak $80\%$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam skala peta dan gambar. Ruang subbab sebelumnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Distorsi printer non-seragam pada sumbu $x$ dan $y$ diabaikan [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal skala peta dan gambar untuk dipakai pada bab berikutnya, "Skala model tiga dimensi". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan skala peta dan gambar dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dipakai pada Bab 8 (perbesaran dan pengecilan) [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa satuan, kekeliruan khas pembaca adalah tertukar antara memeriksa satuan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan penyebut $50.000$ dengan $2$ saat peta diperbesar $2\times$ [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menentukan skala terbaik untuk ukuran kertas tertentu</h3></summary>
+  <p><strong>Catatan:</strong> Memilih skala standar agar objek pas di atas lembar A4 atau A3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih penyebut skala baku ($1:100, 1:200, 1:500$) berdasarkan margin kertas [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung rasio panjang asli / panjang ruang gambar</li>
+    <li>Pembulatan ke skala baku lebih besar penyebutnya</li>
+    <li>Cek sumbu panjang dan sumbu lebar sekaligus</li>
+    <li>Pemilihan rasio pengikat (*binding constraint*)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyebut minimum $n_{\min} = \max(L_{\text{asli}}/L_{\text{kertas}},\, W_{\text{asli}}/W_{\text{kertas}})$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kebutuhan penyebut untuk kedua arah (panjang dan lebar), ambil nilai terbesar, lalu bulatkan ke atas ke skala standar [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bangunan $32\,\text{m} \times 18\,\text{m}$ digambar pada ruang $25\,\text{cm} \times 16\,\text{cm}$: arah panjang perlu $3200/25 = 128$, lebar perlu $1800/16 = 112{,}5$; maka pilih skala baku $1:150$ atau $1:200$. Latihan: cek ukuran gambar akhir pada $1:200$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tata letak CAD dan standar etiket ISO penuh ada di gambar teknik Buku 16 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar langsung ke Bab 16 (proporsi dan gambar teknik) [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih $1:100$ dari lebar tanpa mengecek apakah panjang $32$ cm muat di ruang $25$ cm [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Estimasi jarak tak langsung menggunakan dua peta berskala beda</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan panjang garis yang sama pada dua peta berbeda skala.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan skala peta kedua dari perbandingan satu ruas referensi [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesamaan $d_1 n_1 = d_2 n_2$</li>
+    <li>Rumus $n_2 = n_1 (d_1/d_2)$</li>
+    <li>Pemeriksaan arah besar-kecil penyebut</li>
+    <li>Aplikasi membaca arsip peta lama tanpa legenda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk satu jarak lapangan tetap $D$, berlaku $d_1 n_1 = d_2 n_2$ sehingga $n_2 = n_1 (d_1 / d_2)$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur satu ruas jalan yang sama pada kedua peta ($d_1$ dan $d_2$), lalu hitung $n_2$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jarak dua jembatan adalah $6$ cm pada peta $1:50.000$ dan $10$ cm pada peta tak berskala; maka $n_2 = 50.000 \times (6/10) = 30.000$ (skala $1:30.000$). Latihan: hitung jika jarak di peta kedua $4$ cm [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ketidakpastian pembacaan penggaris dibahas di Buku 05 [S4].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 sebelum skala model 3D Bab 5 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rasio $d_2/d_1$ sehingga menghasilkan skala peta terbalik [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Skala model tiga dimensi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui panjang luas dan volume; Pangkat dua dan pangkat tiga; Contoh maket; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan skala model tiga dimensi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Skala Model Tiga Dimensi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas hukum kuadrat-kubik saat objek tiga dimensi diperbesar atau diperkecil secara geometris [S2].</p>
   <details>
-  <summary><h3>A. Panjang luas dan volume</h3></summary>
-
+  <summary><h3>A. Hukum skala panjang, luas permukaan, dan volume</h3></summary>
+  <p><strong>Catatan:</strong> Tiga pangkat berbeda ($k$, $k^2$, $k^3$) saat dimensi linear diubah faktor $k$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panjang luas dan volume secara tepat dalam rangkaian skala model tiga dimensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok panjang luas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung luas dan volume prototipe langsung dari ukuran maket [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok panjang luas dalam skala model tiga dimensi</li>
-    <li>Pokok volume pada subbab ini</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Skala panjang $k$</li>
+    <li>Skala luas permukaan $k^2$</li>
+    <li>Skala volume dan massa (kerapatan sama) $k^3$</li>
+    <li>Hukum kuadrat-kubik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panjang luas dan volume, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (panjang luas; volume) diurai lebih dulu, sebab kekeliruan pada skala model tiga dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk dua bangun sebangun dengan rasio linear $k = L_2/L_1$, berlaku $A_2/A_1 = k^2$ dan $V_2/V_1 = k^3$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panjang luas dan volume.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panjang luas dan volume, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung $k$ dari satu pasang rusuk seletak, kuadratkan untuk luas, dan pangkat tigakan untuk volume/massa homogen [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skala model tiga dimensi yang memuat panjang luas: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada panjang luas dan volume baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panjang luas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panjang luas dan volume, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Maket gedung berskala $1:50$ ($k=50$): tinggi $0{,}8$ m berarti asli $40$ m; luas kaca $0{,}2\,\text{m}^2$ berarti asli $0{,}2 \times 2500 = 500\,\text{m}^2$; volume beton model $0{,}01\,\text{m}^3$ berarti asli $0{,}01 \times 125.000 = 1.250\,\text{m}^3$. Latihan: ulangi untuk skala $1:20$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skala model tiga dimensi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pangkat dua dan pangkat tiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengujian gaya hidrodinamika/aerodinamika dengan bilangan Reynolds dibahas pada Buku 04 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panjang luas dan volume meletakkan bekal bagi seluruh rangkaian skala model tiga dimensi. Ke depan, hasilnya diteruskan ke "Pangkat dua dan pangkat tiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pangkat dua dan pangkat tiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pangkat dua dan pangkat tiga secara tepat dalam rangkaian skala model tiga dimensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pangkat dua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pangkat dua dalam skala model tiga dimensi</li>
-    <li>Pokok pangkat tiga pada subbab ini</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pangkat dua dan pangkat tiga dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — pangkat dua; pangkat tiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala model tiga dimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pangkat dua dan pangkat tiga bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pangkat dua dan pangkat tiga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala model tiga dimensi diambil kasus yang memuat pangkat dua, lalu pangkat dua dan pangkat tiga dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pangkat dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pangkat dua dan pangkat tiga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skala model tiga dimensi. Ruang subbab sebelumnya ("Panjang luas dan volume") dan subbab berikutnya ("Contoh maket") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panjang luas dan volume" sebagai bekal masuk; tanpa bekal itu, pangkat dua dan pangkat tiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh maket", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan skala model tiga dimensi dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Bab 4B ke ruang tiga dimensi [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pangkat dua dan pangkat tiga, kekeliruan khas pembaca adalah tertukar antara pangkat dua dan pangkat tiga, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan volume maket dengan $50$ atau $50^2$ alih-alih $50^3$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh maket</h3></summary>
-
+  <summary><h3>B. Massa model dan perbandingan kerapatan material</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung massa benda asli bila bahan maket berbeda dari bahan sebenarnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh maket secara tepat dalam rangkaian skala model tiga dimensi. Pada akhir subbab, pembaca sanggup membedakan contoh maket dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam skala model tiga dimensi.</p>
-
+  <p>Pembaca mampu menggabungkan faktor volume $k^3$ dengan rasio massa jenis $\rho_2/\rho_1$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh maket dalam skala model tiga dimensi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus $m = \rho V$</li>
+    <li>Rasio massa $m_2/m_1 = (\rho_2/\rho_1) k^3$</li>
+    <li>Contoh maket kayu vs patung perunggu</li>
+    <li>Estimasi beban angkut</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh maket dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh maket — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala model tiga dimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk dua benda sebangun berkerapatan $\rho_1$ dan $\rho_2$, berlaku $m_2 = m_1 (\rho_2/\rho_1) k^3$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh maket bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh maket dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalikan massa model dengan rasio kerapatan material lalu dengan $k^3$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala model tiga dimensi diambil kasus yang memuat contoh maket, lalu contoh maket dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh maket dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh maket harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Model patung skala $1:10$ dari gips ($\rho=1.200\,\text{kg/m}^3$) bermassa $2$ kg; jika dicor perunggu ($\rho=8.400\,\text{kg/m}^3$), massa asli $= 2 \times (8400/1200) \times 10^3 = 14.000$ kg. Latihan: hitung jika memakai aluminium ($2.700\,\text{kg/m}^3$) [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini skala model tiga dimensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pangkat dua dan pangkat tiga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Struktur berongga tidak memakai $k^3$ penuh melainkan tebal dinding terpisah [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pangkat dua dan pangkat tiga" sebagai bekal masuk; tanpa bekal itu, contoh maket kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan skala model tiga dimensi dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian skala model tiga dimensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam skala model tiga dimensi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam skala model tiga dimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang skala model tiga dimensi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skala model tiga dimensi. Ruang subbab sebelumnya ("Contoh maket") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh maket" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempersiapkan kasus maket jembatan Bab 14 [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa memasukkan rasio massa jenis saat bahan model berbeda dengan bahan asli [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa satuan</h3></summary>
-
+  <summary><h3>C. Rasio luas permukaan terhadap volume ($A/V$)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa objek kecil memiliki rasio permukaan terhadap isi jauh lebih besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian skala model tiga dimensi. Pada akhir subbab, pembaca sanggup membedakan memeriksa satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam skala model tiga dimensi.</p>
-
+  <p>Pembaca mampu menghitung perubahan rasio $A/V \propto 1/L$ pada penskalaan [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam skala model tiga dimensi</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus $(A_2/V_2)/(A_1/V_1) = 1/k$</li>
+    <li>Implikasi pendinginan dan laju penguapan</li>
+    <li>Aplikasi kemasan dan pendingin</li>
+    <li>Batas ukuran struktur biologis sederhana</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa satuan) diurai lebih dulu, sebab kekeliruan pada skala model tiga dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rasio luas permukaan terhadap volume berskala terbalik terhadap panjang: $(A/V) \propto L^{-1}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bagi rasio $A/V$ benda awal dengan faktor perbesaran linear $k$ untuk mendapatkan rasio baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi skala model tiga dimensi diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kubus rusuk $2$ cm memiliki $A=24$, $V=8$, $A/V=3\,\text{cm}^{-1}$. Diperbesar $k=5$ menjadi rusuk $10$ cm, $A/V$ turun menjadi $3/5 = 0{,}6\,\text{cm}^{-1}$. Latihan: cek langsung dari $600/1000$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam skala model tiga dimensi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perpindahan panas konvektif terperinci berada di bidang Teknik Mesin/Fisika [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal skala model tiga dimensi untuk dipakai pada bab berikutnya, "Kesamaan bentuk bangun datar". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan skala model tiga dimensi dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Contoh menarik gabungan Bab 2 dan Bab 5 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira memperbesar ukuran selalu memperbesar rasio luas permukaan per satuan isi [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Kebutuhan cat dan pelapis untuk model berskala</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung volume cat (sebanding luas $k^2$) bukan volume benda ($k^3$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memisahkan besaran berbasis luas dari besaran berbasis volume [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cat pelapis tipis mengikuti luas $k^2$</li>
+    <li>Pengecoran padat mengikuti volume $k^3$</li>
+    <li>Perhitungan jumlah kaleng cat asli</li>
+    <li>Batas tebal lapisan konstan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Volume cat tipis dengan tebal konstan $t$ memenuhi $V_{\text{cat}} = t \cdot A \propto k^2$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan faktor $k^2$ (bukan $k^3$) ketika menghitung kebutuhan cat, plester, atau kaca pembungkus tipis [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Maket tangki skala $1:10$ butuh $0{,}15$ liter cat; tangki asli dengan tebal cat sama butuh $0{,}15 \times 10^2 = 15$ liter (bukan $150$ liter). Latihan: hitung isi cairan tangki bila model berisi $2$ liter [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup penyusutan cat atau faktor tumpah saat penyemprotan [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung Bab 5A menuju Bab 14 (maket jembatan) [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai faktor $k^3$ untuk menghitung kebutuhan cat lapisan tipis [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Keterbatasan skala geometris murni pada kekuatan struktur</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa jembatan yang diperbesar $10\times$ tidak otomatis $10\times$ lebih kuat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan skala beban berat sendiri ($k^3$) terhadap kekuatan penampang ($k^2$) [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Berat sendiri $\propto k^3$</li>
+    <li>Luas penampang penahan beban $\propto k^2$</li>
+    <li>Tegangan akibat berat sendiri $\propto k$</li>
+    <li>Alasan desain struktur nyata wajib diubah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tegangan tekan/tarik akibat berat sendiri memenuhi $\sigma = W/A \propto k^3/k^2 = k$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan rasio kenaikan berat vs kekuatan penampang saat ukuran dilipatgandakan $k$ kali [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika model jembatan kayu diperbesar $k=10$ secara identik, beratnya melonjak $1.000\times$ sementara luas penampang tiang hanya naik $100\times$, sehingga tegangan bertambah $10\times$. Latihan: cek dampak $k=4$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis lentur balok dan faktor keamanan teknik sipil berada pada Bidang 10 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penghubung langsung menuju analisis dimensi penuh di Buku 04 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira model maket yang kokoh otomatis tetap kokoh saat seluruh ukurannya dikalikan sepuluh [S2].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Kesamaan bentuk bangun datar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui syarat sudut dan sisi; Contoh dua segitiga; Mencari sisi tak diketahui; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesamaan bentuk bangun datar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Kesamaan Bentuk Bangun Datar</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merinci syarat kesebangunan dua dimensi beserta perbandingan keliling, diagonal, dan luas [S1].</p>
   <details>
-  <summary><h3>A. Syarat sudut dan sisi</h3></summary>
-
+  <summary><h3>A. Syarat kesebangunan dua bangun datar</h3></summary>
+  <p><strong>Catatan:</strong> Sudut bersesuaian sama besar dan rasio sisi bersesuaian tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan syarat sudut dan sisi secara tepat dalam rangkaian kesamaan bentuk bangun datar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil syarat sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menguji dua poligon datar sebangun lewat sudut dan rasio sisi [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok syarat sudut dalam kesamaan bentuk bangun datar</li>
-    <li>Pokok sisi pada subbab ini</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Sudut seletak kongruen</li>
+    <li>Rasio sisi $s_2/s_1=k$ seragam</li>
+    <li>Pengecekan non-sebangun pada persegi panjang</li>
+    <li>Notasi $\sim$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: syarat sudut dan sisi dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — syarat sudut; sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesamaan bentuk bangun datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua poligon sebangun bila seluruh sudut seletak sama dan $s_{i,2}/s_{i,1} = k$ untuk setiap sisi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada syarat sudut dan sisi bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal syarat sudut dan sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung rasio tiap pasangan sisi seletak lalu verifikasi semua rasio identik dan sudut sama [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesamaan bentuk bangun datar diambil kasus yang memuat syarat sudut, lalu syarat sudut dan sisi dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data syarat sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga syarat sudut dan sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Persegi panjang $4\times 6$ dan $6\times 9$ sebangun ($k=1{,}5$); $4\times 6$ dan $6\times 8$ tidak sebangun ($1{,}5 \ne 1{,}33$). Latihan: uji $5\times 12$ vs $7{,}5\times 18$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesamaan bentuk bangun datar. Ruang subbab berikutnya ("Contoh dua segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema kongruensi penuh dibahas di cabang Geometri [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, syarat sudut dan sisi meletakkan bekal bagi seluruh rangkaian kesamaan bentuk bangun datar. Ke depan, hasilnya diteruskan ke "Contoh dua segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesamaan bentuk bangun datar dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua segitiga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua segitiga secara tepat dalam rangkaian kesamaan bentuk bangun datar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua segitiga dalam kesamaan bentuk bangun datar</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua segitiga dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh dua segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesamaan bentuk bangun datar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua segitiga bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua segitiga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesamaan bentuk bangun datar diambil kasus yang memuat contoh dua segitiga, lalu contoh dua segitiga dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua segitiga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua segitiga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesamaan bentuk bangun datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Syarat sudut dan sisi") dan subbab berikutnya ("Mencari sisi tak diketahui") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Syarat sudut dan sisi" sebagai bekal masuk; tanpa bekal itu, contoh dua segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencari sisi tak diketahui", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesamaan bentuk bangun datar dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mencari sisi tak diketahui</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari sisi tak diketahui secara tepat dalam rangkaian kesamaan bentuk bangun datar. Pada akhir subbab, pembaca sanggup membedakan mencari sisi tak diketahui dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesamaan bentuk bangun datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari sisi tak diketahui dalam kesamaan bentuk bangun datar</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencari sisi tak diketahui sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (mencari sisi tak diketahui) diurai lebih dulu, sebab kekeliruan pada kesamaan bentuk bangun datar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencari sisi tak diketahui diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencari sisi tak diketahui pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencari sisi tak diketahui dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada mencari sisi tak diketahui, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencari sisi tak diketahui yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencari sisi tak diketahui dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesamaan bentuk bangun datar. Ruang subbab sebelumnya ("Contoh dua segitiga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua segitiga" sebagai bekal masuk; tanpa bekal itu, mencari sisi tak diketahui kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencari sisi tak diketahui sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kesamaan bentuk bangun datar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesamaan bentuk bangun datar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kesamaan bentuk bangun datar</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesamaan bentuk bangun datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesamaan bentuk bangun datar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesamaan bentuk bangun datar. Ruang subbab sebelumnya ("Mencari sisi tak diketahui") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari sisi tak diketahui" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesamaan bentuk bangun datar dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesamaan bentuk bangun datar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesamaan bentuk bangun datar</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesamaan bentuk bangun datar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesamaan bentuk bangun datar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesamaan bentuk bangun datar untuk dipakai pada bab berikutnya, "Kesamaan bentuk bangun ruang". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Dasar Bab 6B–E dan Bab 7 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesamaan bentuk bangun datar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menilai kesebangunan hanya dari salah satu pasangan sisi atau hanya kesamaan sudut pada segi empat [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>B. Rasio keliling dan unsur garis seletak</h3></summary>
+  <p><strong>Catatan:</strong> Semua panjang garis (keliling, tinggi, diagonal) berskala $k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung keliling dan tinggi bangun sebangun dengan rasio linear $k$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keliling $K_2 = k K_1$</li>
+    <li>Tinggi dan garis berat</li>
+    <li>Diagonal persegi panjang</li>
+    <li>Jari-jari lingkaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap panjang satu dimensi $L$ memenuhi $L_2 / L_1 = k$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan keliling atau diagonal awal langsung dengan faktor $k$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Segitiga berskala $k=2{,}5$ dengan keliling $18$ cm memiliki keliling baru $45$ cm. Latihan: cari tinggi segitiga awal jika tinggi baru $20$ cm [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup keliling elips umum [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 6A [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengkuadratkan $k$ saat menghitung keliling [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Rasio luas bangun datar sebangun</h3></summary>
+  <p><strong>Catatan:</strong> Luas berskala $k^2$ untuk segitiga, segi empat, maupun lingkaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $A_2 = k^2 A_1$ secara tepat [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti pada segitiga $\frac{1}{2}(ka)(kt)$</li>
+    <li>Lingkaran $A \propto r^2$</li>
+    <li>Mencari $k = \sqrt{A_2/A_1}$</li>
+    <li>Aplikasi penampang pipa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk bangun datar sebangun dengan faktor linear $k$, berlaku $A_2 / A_1 = k^2$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan $k$ dari sisi, kuadratkan, lalu kalikan ke luas awal (atau akarkan rasio luas untuk mencari $k$) [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua lingkaran berjari-jari $3$ cm dan $9$ cm ($k=3$) berasio luas $9:1$. Latihan: jika luas baru $4\times$ luas awal, berapa rasio kelilingnya [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi luas lengkung non-sebangun ada di Calculus [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Bab 4B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rasio $k$ bukan $k^2$ untuk membandingkan dua luas lingkaran [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Kesebangunan segitiga siku-siku dan garis tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung tinggi atau jarak tak langsung memakai dua segitiga sebangun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rasio sisi segitiga sebangun pada pengukuran bayangan [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji AA (dua sudut sama)</li>
+    <li>Perbandingan sisi tegak dan alas</li>
+    <li>Pengukuran tinggi tiang dari bayangan</li>
+    <li>Penempatan garis sejajar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $\triangle ABC \sim \triangle DEF$, maka $AB/DE = BC/EF = AC/DF$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasangkan sisi di hadapan sudut sama lalu selesaikan dengan perkalian silang [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tongkat $2$ m memberi bayangan $1{,}5$ m; tiang berbayangan $9$ m memiliki tinggi $2 \times (9/1{,}5) = 12$ m. Latihan: hitung bayangan menara $20$ m [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Trigonometri sudut elevasi berada di cabang Trigonometri [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi lapangan Bab 6A [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasangkan sisi miring dengan sisi tegak saat membentuk rasio [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Menaksir rasio skala dari luas foto udara</h3></summary>
+  <p><strong>Catatan:</strong> Menarik kembali faktor panjang $k$ dari perbandingan luas dua bidang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $k = \sqrt{A_2/A_1}$ tanpa kehilangan satuan [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan $k = \sqrt{A_2/A_1}$</li>
+    <li>Penyetaraan satuan luas dulu</li>
+    <li>Validasi dengan satu panjang referensi</li>
+    <li>Aplikasi citra satelit sederhana</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio panjang linear sama dengan akar kuadrat rasio luas: $k = \sqrt{A_2/A_1}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Samakan satuan kedua luas, bagi, lalu tarik akar kuadratnya [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kolam $200\,\text{m}^2$ tampak $2\,\text{cm}^2$ pada citra: $A_2/A_1 = 2/(200\times 10^4) = 10^{-6}$, sehingga $k = 10^{-3}$ (skala $1:1.000$). Latihan: uji bila luas tampak $8\,\text{cm}^2$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ortorektifikasi kemiringan foto udara di luar buku ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 menuju Bab 7 (bangun ruang) [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyetarakan $\text{m}^2$ ke $\text{cm}^2$ sebelum menarik akar [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Kesamaan bentuk bangun ruang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui perbandingan panjang; Perbandingan luas permukaan; Perbandingan volume; Contoh kasus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesamaan bentuk bangun ruang sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Kesamaan Bentuk Bangun Ruang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan faktor $k$, $k^2$, dan $k^3$ pada prisma, silinder, kerucut, dan bola sebangun [S2].</p>
   <details>
-  <summary><h3>A. Perbandingan panjang</h3></summary>
-
+  <summary><h3>A. Syarat kesebangunan bangun ruang</h3></summary>
+  <p><strong>Catatan:</strong> Seluruh ukuran panjang seletak harus memiliki rasio $k$ sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan panjang secara tepat dalam rangkaian kesamaan bentuk bangun ruang. Pada akhir subbab, pembaca sanggup membedakan perbandingan panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesamaan bentuk bangun ruang.</p>
-
+  <p>Pembaca mampu memverifikasi apakah dua silinder atau balok sebangun [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan panjang dalam kesamaan bentuk bangun ruang</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rasio panjang-lebar-tinggi sama</li>
+    <li>Rasio jari-jari dan tinggi silinder sama</li>
+    <li>Silinder tidak sebangun bila hanya $r$ berubah</li>
+    <li>Hubungan sudut bidang seletak</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan panjang, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (perbandingan panjang) diurai lebih dulu, sebab kekeliruan pada kesamaan bentuk bangun ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dua bangun ruang sebangun bila seluruh pasangan panjang seletak berasio konstan $k$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan seluruh dimensi linear (misal $r_2/r_1$ dan $h_2/h_1$); jika sama maka sebangun [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesamaan bentuk bangun ruang yang memuat perbandingan panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada perbandingan panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Silinder $(r=2, h=5)$ dan $(r=6, h=15)$ sebangun ($k=3$); $(r=6, h=10)$ tidak sebangun. Latihan: uji balok $2\times 3\times 4$ vs $5\times 7{,}5\times 10$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesamaan bentuk bangun ruang. Ruang subbab berikutnya ("Perbandingan luas permukaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Geometri analitik 3D tidak diulas di sini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan panjang meletakkan bekal bagi seluruh rangkaian kesamaan bentuk bangun ruang. Ke depan, hasilnya diteruskan ke "Perbandingan luas permukaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan luas permukaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan luas permukaan secara tepat dalam rangkaian kesamaan bentuk bangun ruang. Pada akhir subbab, pembaca sanggup membedakan perbandingan luas permukaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesamaan bentuk bangun ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan luas permukaan dalam kesamaan bentuk bangun ruang</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan luas permukaan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (perbandingan luas permukaan) diurai lebih dulu, sebab kekeliruan pada kesamaan bentuk bangun ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan luas permukaan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan luas permukaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesamaan bentuk bangun ruang diambil kasus yang memuat perbandingan luas permukaan, lalu perbandingan luas permukaan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan luas permukaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan luas permukaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesamaan bentuk bangun ruang. Ruang subbab sebelumnya ("Perbandingan panjang") dan subbab berikutnya ("Perbandingan volume") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan panjang" sebagai bekal masuk; tanpa bekal itu, perbandingan luas permukaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan volume", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesamaan bentuk bangun ruang dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perbandingan volume</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan volume secara tepat dalam rangkaian kesamaan bentuk bangun ruang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan volume dalam kesamaan bentuk bangun ruang</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan volume, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (perbandingan volume) diurai lebih dulu, sebab kekeliruan pada kesamaan bentuk bangun ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan volume.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan volume, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesamaan bentuk bangun ruang yang memuat perbandingan volume: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada perbandingan volume baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan volume diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan volume, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesamaan bentuk bangun ruang. Ruang subbab sebelumnya ("Perbandingan luas permukaan") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan luas permukaan" sebagai bekal masuk; tanpa bekal itu, perbandingan volume kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kesamaan bentuk bangun ruang. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesamaan bentuk bangun ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kesamaan bentuk bangun ruang</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesamaan bentuk bangun ruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesamaan bentuk bangun ruang diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesamaan bentuk bangun ruang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan volume") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan volume" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesamaan bentuk bangun ruang dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian kesamaan bentuk bangun ruang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun perbandingan dalam kesamaan bentuk bangun ruang</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (latihan menyusun perbandingan) diurai lebih dulu, sebab kekeliruan pada kesamaan bentuk bangun ruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun perbandingan diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada latihan menyusun perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesamaan bentuk bangun ruang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Perluasan langsung Bab 6A [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesamaan bentuk bangun ruang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira dua silinder otomatis sebangun seperti dua bola [S2].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa satuan</h3></summary>
-
+  <summary><h3>B. Rasio luas permukaan bangun ruang sebangun</h3></summary>
+  <p><strong>Catatan:</strong> Luas selimut dan luas total ikut berskala $k^2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian kesamaan bentuk bangun ruang. Pada akhir subbab, pembaca sanggup membedakan memeriksa satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesamaan bentuk bangun ruang.</p>
-
+  <p>Pembaca mampu menghitung luas permukaan baru dari faktor $k^2$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam kesamaan bentuk bangun ruang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Luas bola $4\pi r^2$</li>
+    <li>Luas total balok/silinder</li>
+    <li>Rasio $A_2/A_1 = k^2$</li>
+    <li>Perhitungan bahan pembungkus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesamaan bentuk bangun ruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk bangun ruang sebangun, rasio luas permukaan ialah $A_2/A_1 = k^2$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kuadratkan rasio linear $k$ lalu kalikan pada luas permukaan awal [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesamaan bentuk bangun ruang diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dua bola berjari-jari $4$ cm dan $10$ cm ($k=2{,}5$) memiliki rasio luas permukaan $2{,}5^2 = 6{,}25$. Latihan: hitung luas bola kedua jika bola pertama $200\,\text{cm}^2$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesamaan bentuk bangun ruang. Ruang subbab sebelumnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup optimasi luas minimum untuk volume tetap [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesamaan bentuk bangun ruang untuk dipakai pada bab berikutnya, "Perbesaran dan pengecilan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesamaan bentuk bangun ruang dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendukung perhitungan kemasan Bab 9 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $k^3$ untuk menghitung luas selimut silinder [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>C. Rasio volume bangun ruang sebangun</h3></summary>
+  <p><strong>Catatan:</strong> Volume dan kapasitas isi ikut berskala $k^3$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $V_2 = k^3 V_1$ untuk berbagai wadah sebangun [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Volume bola $\frac{4}{3}\pi r^3$</li>
+    <li>Volume kerucut/silinder</li>
+    <li>Mencari $k = \sqrt[3]{V_2/V_1}$</li>
+    <li>Aplikasi tangki dan botol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk bangun ruang sebangun, rasio volume memenuhi $V_2/V_1 = k^3$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $k^3$ dari rasio linear atau tarik akar pangkat tiga dari rasio volume [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Botol sebangun dengan tinggi $1{,}5\times$ lebih besar memiliki volume $1{,}5^3 = 3{,}375\times$ (dari $400$ ml menjadi $1.350$ ml). Latihan: cari rasio tinggi jika volume menjadi $8\times$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aliran fluida dalam wadah ada pada Buku 04 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar kasus tangki dan skala Bab 14 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira botol dua kali lebih tinggi hanya menampung dua kali lebih banyak air [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Menarik rasio panjang dari perbandingan volume</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan akar pangkat tiga $\sqrt[3]{V_2/V_1}$ untuk desain ulang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan tinggi baru wadah saat kapasitas target ditetapkan [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $k = \sqrt[3]{V_2/V_1}$</li>
+    <li>Hitung dimensi baru $L_2 = k L_1$</li>
+    <li>Perubahan luas bahan $k^2 = (V_2/V_1)^{2/3}$</li>
+    <li>Contoh kemasan minuman</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio linear ditentukan sebagai $k = (V_2/V_1)^{1/3}$ dan rasio luas sebagai $(V_2/V_1)^{2/3}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi volume target dengan volume awal, ambil akar pangkat tiga, lalu kalikan ke tiap dimensi awal [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menaikkan volume kotak sebangun dari $1$ L ke $8$ L, maka $k=\sqrt[3]{8}=2$ sehingga tiap sisi cukup dikalikan $2$, sementara luas bahan menjadi $4\times$. Latihan: hitung untuk kenaikan volume $27\times$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menghitung ketebalan karton lipat/lem [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 6E ke tiga dimensi [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil akar kuadrat dari rasio volume alih-alih akar pangkat tiga [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan perbandingan 1D, 2D, dan 3D</h3></summary>
+  <p><strong>Catatan:</strong> Satu tabel acuan $k^1, k^2, k^3$ untuk seluruh buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih pangkat tepat secara otomatis berdasarkan dimensi besaran [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Panjang/jarak/keliling: $k^1$</li>
+    <li>Luas/cat/kaca: $k^2$</li>
+    <li>Volume/isi/massa homogen: $k^3$</li>
+    <li>Pengingat periksa satuan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran berdimensi panjang $d$ ($d\in\{1,2,3\}$) berskala sebesar $k^d$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi dimensi besaran yang ditanyakan sebelum menaikkan $k$ ke pangkatnya [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $k=2$: panjang $2\times$, luas $4\times$, volume $8\times$. Untuk $k=0{,}5$: panjang $0{,}5\times$, luas $0{,}25\times$, volume $0{,}125\times$. Latihan: buat baris untuk $k=3$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Besaran tak berdimensi dan grup $\Pi$ dibahas pada Buku 04 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis Bab 5–7 sebelum masuk ke Bab 8 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur pangkat $k^2$ dan $k^3$ saat menghitung dua besaran sekaligus [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 8: Perbesaran dan pengecilan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui faktor perbesaran; Pengaruh pada luas; Pengaruh pada volume; Contoh cetak foto. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbesaran dan pengecilan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Perbesaran dan Pengecilan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas transformasi dilatasi dengan faktor skala $k > 1$ dan $0 < k < 1$ serta perubahan persentasenya [S1].</p>
   <details>
-  <summary><h3>A. Faktor perbesaran</h3></summary>
-
+  <summary><h3>A. Faktor perbesaran ($k>1$) dan pengecilan ($0<k<1$)</h3></summary>
+  <p><strong>Catatan:</strong> Notasi pengali dan kebalikan pengembalian ke ukuran awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor perbesaran secara tepat dalam rangkaian perbesaran dan pengecilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor perbesaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan perbesaran dari pengecilan beserta faktor kebalikannya [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok faktor perbesaran dalam perbesaran dan pengecilan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbesaran $k>1$</li>
+    <li>Pengecilan $0<k<1$</li>
+    <li>Faktor pembalik $1/k$</li>
+    <li>Skala nol tidak sah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor perbesaran, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — faktor perbesaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbesaran dan pengecilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dilatasi dengan faktor $k>0$ memetakan panjang $L$ menjadi $kL$; pembaliknya memakai faktor $1/k$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor perbesaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor perbesaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk kembali dari ukuran hasil ke ukuran semula, bagi dengan $k$ (kalikan $1/k$) [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbesaran dan pengecilan yang memuat faktor perbesaran: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada faktor perbesaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor perbesaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor perbesaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Diperbesar $125\%$ ($k=1{,}25$), untuk kembali ke awal kalikan $1/1{,}25 = 0{,}80$ ($80\%$), bukan $75\%$. Latihan: cari faktor pembalik untuk pengecilan $40\%$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbesaran dan pengecilan. Ruang subbab berikutnya ("Pengaruh pada luas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dilatasi negatif/rotasi dibahas di Geometri Transformasi [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor perbesaran meletakkan bekal bagi seluruh rangkaian perbesaran dan pengecilan. Ke depan, hasilnya diteruskan ke "Pengaruh pada luas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengaruh pada luas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh pada luas secara tepat dalam rangkaian perbesaran dan pengecilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh pada luas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengaruh pada luas dalam perbesaran dan pengecilan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh pada luas, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (pengaruh pada luas) diurai lebih dulu, sebab kekeliruan pada perbesaran dan pengecilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh pada luas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh pada luas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbesaran dan pengecilan yang memuat pengaruh pada luas: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada pengaruh pada luas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh pada luas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh pada luas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbesaran dan pengecilan. Ruang subbab sebelumnya ("Faktor perbesaran") dan subbab berikutnya ("Pengaruh pada volume") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor perbesaran" sebagai bekal masuk; tanpa bekal itu, pengaruh pada luas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh pada volume", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengaruh pada volume</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh pada volume secara tepat dalam rangkaian perbesaran dan pengecilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh pada volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengaruh pada volume dalam perbesaran dan pengecilan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh pada volume sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — pengaruh pada volume — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbesaran dan pengecilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh pada volume diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh pada volume pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh pada volume dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada pengaruh pada volume, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh pada volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh pada volume dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbesaran dan pengecilan. Ruang subbab sebelumnya ("Pengaruh pada luas") dan subbab berikutnya ("Contoh cetak foto") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh pada luas" sebagai bekal masuk; tanpa bekal itu, pengaruh pada volume kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh cetak foto", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh pada volume sebagai bahan mentahnya.</p>
-
+  <p>Menyambung Bab 4C [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh pada volume rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbesaran dan pengecilan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira membalik +25% cukup dengan -25% [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Contoh cetak foto</h3></summary>
-
+  <summary><h3>B. Komposisi dua tahap perbesaran berturutan</h3></summary>
+  <p><strong>Catatan:</strong> Perkalian faktor $k_{\text{total}} = k_1 k_2$ pada dua proses berurutan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh cetak foto secara tepat dalam rangkaian perbesaran dan pengecilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh cetak foto — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung skala gabungan dari dua kali perbesaran/pengecilan [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh cetak foto dalam perbesaran dan pengecilan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Komposisi $k_{\text{total}} = k_1 \cdot k_2$</li>
+    <li>Sifat komutatif $k_1 k_2 = k_2 k_1$</li>
+    <li>Perbedaan dari penjumlahan persen</li>
+    <li>Contoh cetak ulang dua tahap</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh cetak foto dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — contoh cetak foto — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbesaran dan pengecilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua dilatasi berturutan berfaktor $k_1$ dan $k_2$ setara satu dilatasi berfaktor $k = k_1 k_2$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh cetak foto bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh cetak foto dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah setiap persentase tahap menjadi faktor desimal, lalu kalikan seluruhnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbesaran dan pengecilan diambil kasus yang memuat contoh cetak foto, lalu contoh cetak foto dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh cetak foto dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh cetak foto harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Diperbesar $120\%$ ($1{,}2$) lalu diperkecil $80\%$ ($0{,}8$) memberi $k = 0{,}96$ ($96\%$ dari awal). Latihan: uji bila diperbesar $150\%$ lalu $120\%$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbesaran dan pengecilan. Ruang subbab sebelumnya ("Pengaruh pada volume") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup transformasi non-seragam (anisotropik) [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh pada volume" sebagai bekal masuk; tanpa bekal itu, contoh cetak foto kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan perbesaran dan pengecilan dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa satuan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian perbesaran dan pengecilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa satuan dalam perbesaran dan pengecilan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa satuan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa satuan) diurai lebih dulu, sebab kekeliruan pada perbesaran dan pengecilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbesaran dan pengecilan yang memuat memeriksa satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada memeriksa satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbesaran dan pengecilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh cetak foto") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh cetak foto" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbesaran dan pengecilan untuk dipakai pada bab berikutnya, "Proporsi pada resep dan campuran". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berhubungan dengan Bab 1E [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa satuan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjumlahkan $+20\%$ dan $-20\%$ sebagai kembali tepat $100\%$ [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>C. Perubahan persentase luas akibat perubahan panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung persen kenaikan luas dari persen kenaikan panjang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai $(1+p)^2 - 1$ untuk menghitung perubahan luas [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $(1+p)^2 - 1 = 2p + p^2$</li>
+    <li>Contoh kenaikan panjang 10% memberi luas +21%</li>
+    <li>Contoh penurunan panjang 10% memberi luas -19%</li>
+    <li>Perbandingan terhadap pendekatan $2p$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika panjang berubah relatif $p$, perubahan relatif luas ialah $(1+p)^2 - 1 = 2p + p^2$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $(1+p)^2$, kurangi $1$, lalu kalikan $100\%$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Panjang foto naik $20\%$ ($p=0{,}2$), luas foto naik $(1{,}2)^2 - 1 = 44\%$. Latihan: hitung penurunan luas jika sisi turun $30\%$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aproksimasi diferensial untuk $p \ll 1$ ditinjau di Calculus [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 6C ke persentase bisnis [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sisi naik $20\%$ menaikkan luas hanya $40\%$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Perubahan persentase volume akibat perubahan panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung efek $(1+p)^3 - 1$ saat ukuran 3D diubah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lonjakan volume akibat perubahan kecil panjang [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $(1+p)^3 - 1$</li>
+    <li>Kenaikan panjang 10% memberi volume +33,1%</li>
+    <li>Penurunan panjang 10% memberi volume -27,1%</li>
+    <li>Aplikasi ukuran kemasan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika panjang berubah relatif $p$, perubahan relatif volume adalah $(1+p)^3 - 1$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tambahkan $1$ ke $p$, pangkat tigakan, kurangkan $1$, lalu ubah ke persen [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jari-jari tangki naik $10\%$ secara sebangun menaikkan isi $1{,}1^3 - 1 = 33{,}1\%$. Latihan: hitung penurunan volume jika jari-jari turun $20\%$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan perubahan rasio tinggi-diameter [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 8C ke 3D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sisi naik $10\%$ hanya menambah volume $30\%$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Pembagian layar dan pencetakan proporsional (*aspect ratio*)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga proporsi lebar:tinggi gambar agar tidak gepeng.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung dimensi baru dengan rasio aspek terkunci [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rasio aspek $W/H = W'/H'$</li>
+    <li>Pencegahan distorsi gambar</li>
+    <li>Pencocokan foto $16:9$ ke frame $4:3$</li>
+    <li>Perhitungan ruang potong (*crop*)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Agar tidak terdistorsi, dimensi baru harus memenuhi $W'/H' = W/H$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan salah satu sisi target ($W'$ atau $H'$), lalu hitung sisi pasangannya via perkalian silang [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gambar $1920 \times 1080$ ($16:9$) diubah lebarnya menjadi $1280$ piksel; tinggi wajib $1280 \times 9/16 = 720$ piksel. Latihan: cari lebar bila tinggi menjadi $540$ piksel [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Algoritma interpolasi piksel gambar di luar buku ini [S4].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 menuju campuran Bab 9 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah lebar ke $1280$ tetapi membiarkan tinggi $1080$ sehingga gambar terlihat kurus [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Proporsi pada resep dan campuran</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui perbandingan bahan; Menyesuaikan porsi; Contoh adonan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proporsi pada resep dan campuran sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Proporsi pada Resep dan Campuran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan rasio bagian dan perbandingan senilai pada penyesuaian resep, larutan, dan paduan [S1].</p>
   <details>
-  <summary><h3>A. Perbandingan bahan</h3></summary>
-
+  <summary><h3>A. Penyesuaian skala resep dari porsi awal ke porsi target</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan setiap bahan dengan faktor $k = N_{\text{target}} / N_{\text{awal}}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan bahan secara tepat dalam rangkaian proporsi pada resep dan campuran. Pada akhir subbab, pembaca sanggup membedakan perbandingan bahan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proporsi pada resep dan campuran.</p>
-
+  <p>Pembaca mampu menyesuaikan seluruh takaran bahan secara seragam [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan bahan dalam proporsi pada resep dan campuran</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Faktor skala $k = N_2/N_1$</li>
+    <li>Konsistensi seluruh bahan padat dan cair</li>
+    <li>Pembulatan takaran praktis</li>
+    <li>Uji total berat adonan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan bahan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — perbandingan bahan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proporsi pada resep dan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk setiap bahan $m_i$, takaran baru adalah $m_i' = (N_2/N_1) m_i$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan bahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan bahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung faktor $k$ sekali di awal lalu kalikan ke semua baris daftar bahan [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proporsi pada resep dan campuran yang memuat perbandingan bahan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada perbandingan bahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan bahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan bahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Resep 4 porsi memakai $300$ g tepung dan $180$ ml susu; untuk 10 porsi ($k=2{,}5$), perlu $750$ g tepung dan $450$ ml susu. Latihan: hitung untuk 6 porsi [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proporsi pada resep dan campuran. Ruang subbab berikutnya ("Menyesuaikan porsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Waktu panggang tidak berskala linear dengan jumlah porsi [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan bahan meletakkan bekal bagi seluruh rangkaian proporsi pada resep dan campuran. Ke depan, hasilnya diteruskan ke "Menyesuaikan porsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 1E [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbandingan bahan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengalikan jumlah tepung tetapi lupa menyesuaikan garam atau cairan [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyesuaikan porsi</h3></summary>
-
+  <summary><h3>B. Pembagian jumlah total menurut rasio $a:b:c$</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung bagian masing-masing dari total tetap $T$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyesuaikan porsi secara tepat dalam rangkaian proporsi pada resep dan campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyesuaikan porsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membagi besaran total secara adil menurut rasio [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyesuaikan porsi dalam proporsi pada resep dan campuran</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Total bagian $S = a+b+c$</li>
+    <li>Nilai bagian ke-$i$: $(a_i/S) T$</li>
+    <li>Pemeriksaan jumlah kembali tepat $T$</li>
+    <li>Aplikasi adukan semen-pasir-kerikil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyesuaikan porsi, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (menyesuaikan porsi) diurai lebih dulu, sebab kekeliruan pada proporsi pada resep dan campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika $T$ dibagi dengan rasio $a:b:c$, masing-masing porsi adalah $\frac{a}{S}T, \frac{b}{S}T, \frac{c}{S}T$ dengan $S=a+b+c$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyesuaikan porsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyesuaikan porsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Jumlahkan angka rasio, hitung satu satuan bagian $T/S$, lalu kalikan ke tiap komponen [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proporsi pada resep dan campuran yang memuat menyesuaikan porsi: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menyesuaikan porsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyesuaikan porsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyesuaikan porsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Adukan beton $1:2:3$ total $120$ kg ($S=6$, satu bagian $20$ kg): semen $20$ kg, pasir $40$ kg, kerikil $60$ kg. Latihan: bagi $150$ kg dengan rasio $1:2:2$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini proporsi pada resep dan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan bahan") dan subbab berikutnya ("Contoh adonan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Reaksi kimia stoikiometri dibahas pada Bidang Kimia [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan bahan" sebagai bekal masuk; tanpa bekal itu, menyesuaikan porsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh adonan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar bagi campuran Bab 9C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi total $120$ kg langsung dengan masing-masing angka rasio bukan dengan jumlahnya $6$ [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh adonan</h3></summary>
-
+  <summary><h3>C. Mencampur dua larutan berbeda konsentrasi</h3></summary>
+  <p><strong>Catatan:</strong> Keseimbangan zat terlarut $C_1 V_1 + C_2 V_2 = C_f (V_1 + V_2)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh adonan secara tepat dalam rangkaian proporsi pada resep dan campuran. Pada akhir subbab, pembaca sanggup membedakan contoh adonan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proporsi pada resep dan campuran.</p>
-
+  <p>Pembaca mampu menghitung konsentrasi akhir campuran dua larutan homogen [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh adonan dalam proporsi pada resep dan campuran</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kekekalan volume (pendekatan encer)</li>
+    <li>Kekekalan massa zat terlarut</li>
+    <li>Konsentrasi akhir sebagai rata-rata tertimbang</li>
+    <li>Batas $C_1 \le C_f \le C_2$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh adonan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh adonan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proporsi pada resep dan campuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konsentrasi akhir memenuhi $C_f = \frac{C_1 V_1 + C_2 V_2}{V_1 + V_2}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh adonan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh adonan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kalikan konsentrasi dengan volume tiap komponen, jumlahkan, lalu bagi total volume [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proporsi pada resep dan campuran yang memuat contoh adonan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada contoh adonan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh adonan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh adonan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Campur $2$ L larutan $10\%$ dengan $3$ L larutan $25\%$: $C_f = (20+75)/5 = 19\%$. Latihan: cari $C_f$ bila volume pertama $4$ L [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi pada resep dan campuran. Ruang subbab sebelumnya ("Menyesuaikan porsi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kontraksi volume campuran pekat (misal alkohol-air) diabaikan [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyesuaikan porsi" sebagai bekal masuk; tanpa bekal itu, contoh adonan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan rumus pengenceran Bab 9D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merata-ratakan $(10\%+25\%)/2 = 17{,}5\%$ tanpa bobot volume [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Pengenceran larutan dengan air murni</h3></summary>
+  <p><strong>Catatan:</strong> Kasus khusus $C_2 = 0$ menghasilkan hubungan berbalik nilai $C_1 V_1 = C_2 V_2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian proporsi pada resep dan campuran. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proporsi pada resep dan campuran.</p>
-
+  <p>Pembaca mampu menghitung volume air tambahan $V_{\text{air}} = V_2 - V_1$ [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam proporsi pada resep dan campuran</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Persamaan $C_1 V_1 = C_2 V_2$</li>
+    <li>Volume akhir $V_2 = C_1 V_1 / C_2$</li>
+    <li>Air ditambahkan $= V_2 - V_1$</li>
+    <li>Pemeriksaan satuan mL/L</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proporsi pada resep dan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saat menambah pelarut murni ($0\%$), jumlah zat terlarut tetap: $C_1 V_1 = C_2 V_2$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung volume akhir $V_2$, lalu kurangkan dengan volume awal $V_1$ untuk mengetahui air yang ditambah [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proporsi pada resep dan campuran diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk mengencerkan $500$ mL larutan $40\%$ menjadi $10\%$: $V_2 = 40\times 500/10 = 2.000$ mL, sehingga air ditambah $1.500$ mL. Latihan: cari air tambahan untuk target $20\%$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proporsi pada resep dan campuran. Ruang subbab sebelumnya ("Contoh adonan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keselamatan pengenceran asam kuat dibahas pada Bidang Kimia [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh adonan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan proporsi pada resep dan campuran dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Koneksi Bab 2 (berbalik nilai) dengan Bab 9C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan $2.000$ mL air alih-alih $1.500$ mL sehingga konsentrasi menjadi $8\%$ [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Menyelesaikan proporsi bahan saat satu bahan terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jumlah produk maksimum yang dibatasi stok paling sedikit (*limiting ingredient*).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian proporsi pada resep dan campuran. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proporsi pada resep dan campuran.</p>
-
+  <p>Pembaca mampu mencari faktor skala maksimum $k_{\max} = \min_i (S_i / r_i)$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam proporsi pada resep dan campuran</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rasio ketersediaan stok terhadap resep</li>
+    <li>Pemilihan rasio terkecil</li>
+    <li>Perhitungan sisa bahan lain</li>
+    <li>Kewaspadaan terhadap stok habis</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proporsi pada resep dan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kapasitas maksimum ditetapkan oleh $k_{\max} = \min_i (S_i / r_i)$ dengan $S_i$ stok dan $r_i$ takaran resep [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bagi stok tiap bahan dengan takarannya, pilih nilai paling kecil, lalu kalikan ke semua bahan lain [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proporsi pada resep dan campuran yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Resep butuh $2$ telur dan $300$ g tepung; stok ada $10$ telur (faktor $5$) dan $1.200$ g tepung (faktor $4$). Faktor pengikat ialah $k_{\max}=4$, menyisakan $2$ telur. Latihan: tambahkan bahan gula $100$ g (stok $350$ g) [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi pada resep dan campuran. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi multi-produk menggunakan program linear berada di Buku 15 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proporsi pada resep dan campuran untuk dipakai pada bab berikutnya, "Tabel perbandingan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 9 sebelum masuk ke tabel perbandingan Bab 10 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor rata-rata atau maksimum sehingga salah satu bahan habis sebelum selesai [S1].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel perbandingan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui kolom besaran; Kolom nilai; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel perbandingan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tabel Perbandingan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membakukan format tabel uji rasio dan hasil kali untuk membedakan model senilai, berbalik nilai, dan bukan keduanya [S4].</p>
   <details>
-  <summary><h3>A. Kolom besaran</h3></summary>
-
+  <summary><h3>A. Format tabel uji rasio $y/x$ untuk senilai</h3></summary>
+  <p><strong>Catatan:</strong> Menambah kolom kontrol $y_i/x_i$ di samping data pengamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom besaran secara tepat dalam rangkaian tabel perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom besaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menguji proporsi senilai secara cepat lewat satu kolom [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom besaran dalam tabel perbandingan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kolom $x, y, y/x$</li>
+    <li>Toleransi selisih ukur kecil</li>
+    <li>Identifikasi baris pencilan</li>
+    <li>Kesimpulan tegas terima/tolak</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom besaran dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — kolom besaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Model senilai diterima bila seluruh entri kolom $k_i = y_i/x_i$ konstan [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom besaran bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom besaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $y_i/x_i$ tiap baris; bila berubah sistematis, pindah ke uji berbalik nilai atau linear [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan diambil kasus yang memuat kolom besaran, lalu kolom besaran dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom besaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom besaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pasangan $(2,10), (5,25), (8,40)$ menghasilkan rasio $5, 5, 5$ (sah senilai). Latihan: uji $(3,12), (6,24), (9,39)$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel perbandingan. Ruang subbab berikutnya ("Kolom nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji varians statistik berada di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom besaran meletakkan bekal bagi seluruh rangkaian tabel perbandingan. Ke depan, hasilnya diteruskan ke "Kolom nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel perbandingan dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom nilai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom nilai secara tepat dalam rangkaian tabel perbandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom nilai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom nilai dalam tabel perbandingan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom nilai sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — kolom nilai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom nilai diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom nilai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom nilai dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada kolom nilai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom nilai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom nilai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom besaran") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom besaran" sebagai bekal masuk; tanpa bekal itu, kolom nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom nilai sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel perbandingan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom nilai") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom nilai" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel perbandingan dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel perbandingan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel perbandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel perbandingan dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian tabel perbandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun perbandingan dalam tabel perbandingan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — latihan menyusun perbandingan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun perbandingan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada latihan menyusun perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Memanfaatkan Bab 1A [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel perbandingan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menghitung dua baris pertama tanpa mengecek baris akhir [S4].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa satuan</h3></summary>
-
+  <summary><h3>B. Format tabel uji hasil kali $x \cdot y$ untuk berbalik nilai</h3></summary>
+  <p><strong>Catatan:</strong> Kolom kontrol $x_i y_i$ untuk mengonfirmasi hubungan hiperbolik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian tabel perbandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa satuan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mendeteksi proporsi berbalik nilai dalam tabel acak [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam tabel perbandingan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kolom $x, y, xy$</li>
+    <li>Konsistensi satuan konstanta $k$</li>
+    <li>Deteksi penyimpangan pada $x$ besar</li>
+    <li>Prediksi baris baru</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Model berbalik nilai diterima bila seluruh entri $k_i = x_i y_i$ konstan [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalikan tiap baris $x_i$ dengan $y_i$; periksa apakah angkanya stabil [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pasangan $(3,20), (4,15), (6,10)$ menghasilkan hasil kali $60, 60, 60$ (sah berbalik nilai). Latihan: prediksi $y$ saat $x=12$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas fisik domain tetap merujuk Bab 2E [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel perbandingan untuk dipakai pada bab berikutnya, "Kesalahan umum proporsi". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel perbandingan dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pasangan langsung Bab 10A [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hubungan berbalik nilai hanya karena $y$ turun saat $x$ naik [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>C. Uji pangkat $y/x^2$ dan $y/x^3$ pada tabel</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan hubungan kuadratik dan kubik dari senilai biasa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menambahkan kolom uji $y/x^2$ atau $y/x^3$ saat rasio $y/x$ meningkat [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala $y/x$ naik linear: uji $y/x^2$</li>
+    <li>Gejala $y/x$ naik kuadratik: uji $y/x^3$</li>
+    <li>Pemilihan kolom paling stabil</li>
+    <li>Hubungan dengan Bab 3C</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model $y=kx^p$ terkonfirmasi bila kolom $y_i/x_i^p$ bernilai konstan [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat $y/x$ tidak konstan namun tumbuh teratur, uji $y/x^2$ lalu $y/x^3$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Data $(1,5), (2,20), (3,45)$ memberi $y/x = 5, 10, 15$ tetapi $y/x^2 = 5, 5, 5$, sehingga $y=5x^2$. Latihan: uji $(1,3), (2,24), (3,81)$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode pencocokan eksponen umum dengan log-log dibahas pada Buku 06 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 3C dan Bab 7E [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan garis lurus pada data yang jelas tumbuh kuadratik [S4].</p>
+  </details>
+  <details>
+  <summary><h3>D. Tabel perbandingan tiga skenario skala</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan perbandingan side-by-side skala 1:10, 1:20, dan 1:50.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tabel keputusan ukuran, luas, dan volume untuk rapat desain [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Baris dimensi 1D, 2D, 3D</li>
+    <li>Kolom variasi skala</li>
+    <li>Satuan eksplisit tiap baris</li>
+    <li>Perhitungan selisih relatif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap kolom skala $1:n_j$ menghitung ulang $(L/n_j,\, A/n_j^2,\, V/n_j^3)$ secara simetris [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun satu kolom untuk objek asli lalu isi tiap kolom skala menurut pangkat dimensinya [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ruang $20\,\text{m}\times 10\,\text{m}$ ($200\,\text{m}^2$): pada $1:50$ berukuran $40\times 20$ cm ($800\,\text{cm}^2$); pada $1:100$ berukuran $20\times 10$ cm ($200\,\text{cm}^2$). Latihan: tambahkan kolom $1:200$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggambaran etiket teknis standar dibahas di Bab 16 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan Bab 7E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah panjang tanpa memperbarui satuan luas di baris kedua [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengidentifikasi data yang bukan proporsi murni</h3></summary>
+  <p><strong>Catatan:</strong> Menolak model proporsi bila kolom uji gagal konstan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan intersep tetap $c$ atau derau besar dari proporsi murni [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji selisih $\Delta y/\Delta x$</li>
+    <li>Deteksi $y=kx+c$</li>
+    <li>Toleransi galat ukur 1–2%</li>
+    <li>Rekomendasi alih ke Buku 05–06</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika rasio $y/x$, hasil kali $xy$, dan rasio pangkat tidak konstan, model proporsi murni ditolak [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek selisih pertama $\Delta y/\Delta x$; bila stabil, gunakan linear berintersep; bila acak, catat perlunya pemodelan data Buku 05–06 [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Data $(1,8), (2,11), (3,14)$ memiliki $y/x = 8; 5{,}5; 4{,}67$ namun $\Delta y/\Delta x = 3$ konstan, jadi $y=3x+5$. Latihan: klasifikasikan $(2,10), (4,18), (6,30)$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji korelasi Pearson berada di cabang Statistika [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 menuju daftar jebakan Bab 11 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap memakai rata-rata $y/x$ meski nilainya turun drastis dari $8$ ke $4{,}67$ [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum proporsi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui terbalik memilih jenis perbandingan; Lupa satuan; Salah memangkatkan skala; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum proporsi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum Proporsi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas lima kesalahan paling sering terjadi dalam soal proporsi dan skala beserta contoh koreksinya [S1].</p>
   <details>
-  <summary><h3>A. Terbalik memilih jenis perbandingan</h3></summary>
-
+  <summary><h3>A. Menukar perbandingan senilai dan berbalik nilai</h3></summary>
+  <p><strong>Catatan:</strong> Kekeliruan memakai perkalian silang pada soal pekerja-waktu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan terbalik memilih jenis perbandingan secara tepat dalam rangkaian kesalahan umum proporsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai terbalik memilih jenis perbandingan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu melakukan uji logika arah sebelum menulis persamaan [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok terbalik memilih jenis perbandingan dalam kesalahan umum proporsi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji kalimat: 'jika $x$ naik, apakah $y$ naik atau turun?'</li>
+    <li>Dampak terbalik pada waktu pengerjaan</li>
+    <li>Perbandingan $x_1 y_1 = x_2 y_2$ vs $y_1/x_1 = y_2/x_2$</li>
+    <li>Koreksi cepat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti terbalik memilih jenis perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — terbalik memilih jenis perbandingan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Gunakan $y_2 = y_1(x_2/x_1)$ untuk senilai dan $y_2 = y_1(x_1/x_2)$ untuk berbalik nilai [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur terbalik memilih jenis perbandingan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi terbalik memilih jenis perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu uji kewajaran kalimat sebelum mengalikan angka [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus terbalik memilih jenis perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada terbalik memilih jenis perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data terbalik memilih jenis perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang terbalik memilih jenis perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>3 pekerja butuh 8 jam; 6 pekerja butuh $8\times(3/6)=4$ jam, bukan $8\times(6/3)=16$ jam. Latihan: periksa soal kecepatan-waktu [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum proporsi. Ruang subbab berikutnya ("Lupa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas kapasitas kerja sama seperti Bab 2E [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, terbalik memilih jenis perbandingan meletakkan bekal bagi seluruh rangkaian kesalahan umum proporsi. Ke depan, hasilnya diteruskan ke "Lupa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil terbalik memilih jenis perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Merangkum Bab 1 dan Bab 2 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memakai perkalian silang tanpa membaca konteks fisik [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa satuan</h3></summary>
-
+  <summary><h3>B. Kesalahan penjumlahan konstan pada proporsi</h3></summary>
+  <p><strong>Catatan:</strong> Menambah $+c$ ke kedua sisi rasio alih-alih mengalikan $k$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa satuan secara tepat dalam rangkaian kesalahan umum proporsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa satuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan $(a+c)/(b+c) \ne a/b$ saat $a \ne b$ [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa satuan dalam kesalahan umum proporsi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bukti aljabar ketidaksetaraan</li>
+    <li>Contoh nyata pada resep</li>
+    <li>Kapan hanya perkalian yang menjaga rasio</li>
+    <li>Koreksi rasio</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa satuan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (lupa satuan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum proporsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk $a \ne b$ dan $c \ne 0$, selalu berlaku $\frac{a+c}{b+c} \ne \frac{a}{b}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa satuan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pertahankan rasio hanya dengan mengalikan pembilang dan penyebut oleh faktor yang sama [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa satuan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada lupa satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Rasio $2:5$ jika masing-masing ditambah $3$ menjadi $5:8 \ne 2:5$ ($0{,}625$ vs $0{,}4$). Latihan: uji dengan $c=10$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Terbalik memilih jenis perbandingan") dan subbab berikutnya ("Salah memangkatkan skala") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membahas rasio pecahan biasa [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Terbalik memilih jenis perbandingan" sebagai bekal masuk; tanpa bekal itu, lupa satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah memangkatkan skala", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa satuan sebagai bahan mentahnya.</p>
-
+  <p>Terkait dengan Bab 9A [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambah 100 g tepung dan 100 ml air ke resep yang tidak berasio 1:1 [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah memangkatkan skala</h3></summary>
-
+  <summary><h3>C. Melupakan kuadrat pada luas dan kubik pada volume</h3></summary>
+  <p><strong>Catatan:</strong> Memakai faktor skala linear $k$ untuk semua dimensi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memangkatkan skala secara tepat dalam rangkaian kesalahan umum proporsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah memangkatkan skala dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membetulkan kesalahan dimensi pangkat pada soal peta/maket [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah memangkatkan skala dalam kesalahan umum proporsi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Galat $k$ vs $k^2$ di peta</li>
+    <li>Galat $k$ vs $k^3$ di maket</li>
+    <li>Trik cek satuan $\text{cm}^2$ dan $\text{cm}^3$</li>
+    <li>Besaran dampak kesalahan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah memangkatkan skala dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — salah memangkatkan skala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio salah $\frac{k}{k^2} = \frac{1}{k}$ pada luas dan $\frac{1}{k^2}$ pada volume [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah memangkatkan skala bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah memangkatkan skala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tuliskan pangkat dimensi tepat di samping setiap satuan sebelum mengalikan $k$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum proporsi diambil kasus yang memuat salah memangkatkan skala, lalu salah memangkatkan skala dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah memangkatkan skala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah memangkatkan skala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada skala $1:100$, luas $1\,\text{cm}^2$ bernilai $10.000\,\text{cm}^2 = 1\,\text{m}^2$, bukan $100\,\text{cm}^2$ (meleset $100\times$). Latihan: hitung galat volume $1\,\text{cm}^3$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum proporsi. Ruang subbab sebelumnya ("Lupa satuan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis dimensi lengkap dibahas pada Buku 04 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa satuan" sebagai bekal masuk; tanpa bekal itu, salah memangkatkan skala kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum proporsi dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Rangkuman kritis Bab 4–7 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $1\,\text{m} = 100\,\text{cm}$ lalu menganggap $1\,\text{m}^2 = 100\,\text{cm}^2$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Ketidakkonsistenan satuan di kedua ruas proporsi</h3></summary>
+  <p><strong>Catatan:</strong> Mencampur gram dan kilogram atau cm dan meter tanpa konversi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum proporsi. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum proporsi.</p>
-
+  <p>Pembaca mampu mengonversi kedua suku ke satuan sama sebelum menyilang [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum proporsi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji pasangan satuan pembilang-penyebut</li>
+    <li>Konversi dulu baru hitung</li>
+    <li>Deteksi jawaban meleset $10^3$ kali</li>
+    <li>Label satuan di setiap angka</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum proporsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Proporsi $\frac{a}{b} = \frac{c}{d}$ hanya sah bila satuan $(a, c)$ identik dan $(b, d)$ identik [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis satuan di setiap bilangan; bila berbeda awalan (cm vs m), ubah dahulu sebelum perkalian silang [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum proporsi diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari $2$ m / $500$ cm jangan ditulis $2/500$; ubah menjadi $200/500 = 2/5$. Latihan: sederhanakan rasio $750$ g terhadap $3$ kg [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah memangkatkan skala") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konversi satuan gabungan kompleks dibahas pada Buku 04 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memangkatkan skala" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum proporsi dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan langsung menuju Bab 1–3 Buku 04 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung rasio $3$ jam dibanding $45$ menit sebagai $3:45 = 1:15$ (seharusnya $180:45 = 4:1$) [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa satuan</h3></summary>
-
+  <summary><h3>E. Ekstrapolasi jauh melampaui data pengamatan</h3></summary>
+  <p><strong>Catatan:</strong> Memaksakan model proporsi di luar domain fisik sahnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian kesalahan umum proporsi. Pada akhir subbab, pembaca sanggup membedakan memeriksa satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum proporsi.</p>
-
+  <p>Pembaca mampu mengenali risiko kesalahan saat menaksir terlalu jauh [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam kesalahan umum proporsi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Beda interpolasi vs ekstrapolasi</li>
+    <li>Contoh biaya cetak ribuan vs satuan</li>
+    <li>Contoh kapasitas ruang terbatas</li>
+    <li>Pencantuman batas validitas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa satuan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum proporsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Prediksi sah pada rentang pengamatan $[x_{\min}, x_{\max}]$; di luar itu perlu verifikasi ulang [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selalu bandingkan titik prediksi terhadap batas data referensi sebelum menyimpulkan [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum proporsi diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika 1 orang mengecat pintu dalam 2 jam, maka 120 orang tidak mengecat 1 pintu dalam 1 menit. Latihan: beri contoh ekstrapolasi tidak realistis dari peta atau resep [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Validasi eksperimental mendalam dibahas pada Buku 05 [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum proporsi untuk dipakai pada bab berikutnya, "Latihan senilai". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum proporsi dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup blok teori-jebakan Bab 1–11 menuju latihan Bab 12–18 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan hasil ekstrapolasi ekstrem sebagai fakta pasti tanpa catatan asumsi [S1].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan senilai</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal harga; Soal bahan bakar; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan senilai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Terstruktur Perbandingan Senilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan lima kelompok latihan berjenjang untuk mengasah kefasihan perbandingan senilai [S1].</p>
   <details>
-  <summary><h3>A. Soal harga</h3></summary>
-
+  <summary><h3>A. Latihan penentuan konstanta $k$ dan prediksi</h3></summary>
+  <p><strong>Catatan:</strong> Lima kasus penentuan $k$ dari pasangan data bersih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal harga secara tepat dalam rangkaian latihan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal harga dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $k$ dan dua prediksi baru dengan tepat [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal harga dalam latihan senilai</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Data biaya, jarak, dan massa</li>
+    <li>Cek satuan $k$</li>
+    <li>Dua titik prediksi</li>
+    <li>Uji balik rasio</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal harga sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — soal harga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap soal menggunakan $y = kx$ dengan $k = y_0/x_0$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal harga diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal harga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis $k$ lengkap dengan satuannya lalu evaluasi kedua nilai target [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal harga dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada soal harga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal harga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal harga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kabel $12$ m bermassa $4{,}8$ kg memberi $k=0{,}4$ kg/m; maka $25$ m bermassa $10$ kg dan $7{,}2$ kg setara $18$ m. Latihan: selesaikan empat variasi dengan satuan berbeda [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan senilai. Ruang subbab berikutnya ("Soal bahan bakar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya kasus senilai murni tanpa intersep [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal harga meletakkan bekal bagi seluruh rangkaian latihan senilai. Ke depan, hasilnya diteruskan ke "Soal bahan bakar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal harga sebagai bahan mentahnya.</p>
-
+  <p>Latihan langsung dari Bab 1A–B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal harga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan senilai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menukar posisi $x$ dan $y$ saat menghitung kedua prediksi [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal bahan bakar</h3></summary>
-
+  <summary><h3>B. Latihan membaca proporsi dari grafik</h3></summary>
+  <p><strong>Catatan:</strong> Menarik nilai $k$ dan titik baru dari dua titik grafik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bahan bakar secara tepat dalam rangkaian latihan senilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal bahan bakar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung gradien dari $(0,0)$ dan memverifikasi titik ketiga [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal bahan bakar dalam latihan senilai</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cek melewati titik asal</li>
+    <li>Hitung $k = \Delta y/\Delta x$</li>
+    <li>Uji titik segaris</li>
+    <li>Identifikasi penyimpangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal bahan bakar sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — soal bahan bakar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Titik $(x,y)$ berada di garis proporsi jika $y/x = k$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal bahan bakar diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal bahan bakar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tentukan $k$ dari titik paling jelas lalu uji titik lainnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal bahan bakar dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada soal bahan bakar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal bahan bakar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal bahan bakar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Grafik melalui $(0,0)$ dan $(4, 30)$ memberi $k=7{,}5$; titik $(6, 45)$ cocok sedangkan $(8, 55)$ tidak cocok ($55 \ne 60$). Latihan: uji tiga titik pada garis melalui $(0,0)$ dan $(5, 18)$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan senilai. Ruang subbab sebelumnya ("Soal harga") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pencocokan garis untuk data berderau ada di Buku 06 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal harga" sebagai bekal masuk; tanpa bekal itu, soal bahan bakar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal bahan bakar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan senilai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan senilai</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan senilai diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan senilai. Ruang subbab sebelumnya ("Soal bahan bakar") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bahan bakar" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan senilai dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan senilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan senilai</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan senilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan senilai yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan senilai. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan senilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan senilai</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan senilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan senilai diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan senilai. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan senilai untuk dipakai pada bab berikutnya, "Latihan berbalik nilai". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan senilai dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan bagi Bab 1C [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira titik $(8, 55)$ cocok hanya karena mendekati $60$ tanpa menghitung [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>C. Latihan aturan perkalian silang bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan proporsi dengan pecahan dan desimal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengisolasi variabel tak diketahui tanpa galat hitung [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan $a/b = c/d$</li>
+    <li>Pecahan dan desimal</li>
+    <li>Penyederhanaan sebelum perkalian</li>
+    <li>Uji balik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai $x$ pada $a/b = x/d$ ialah $ad/b$ ($b \ne 0$) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sederhanakan rasio lebih dulu agar angka perkalian tetap kecil [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $18/45 = x/25$, sederhanakan $18/45 = 2/5$, sehingga $x = 2 \times 25/5 = 10$. Latihan: selesaikan $0{,}75/1{,}2 = 5/x$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak melibatkan persamaan kuadratik [S4].</p>
+  <h4>Keterkaitan</h4>
+  <p>Latihan bagi Bab 1D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan $2/5$ secara keliru atau salah menggeser koma desimal [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan konversi satuan mata uang dan ukuran</h3></summary>
+  <p><strong>Catatan:</strong> Penerapan perbandingan senilai pada kurs dan ukuran panjang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi satuan majemuk dua tahap berurutan [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kurs tetap dua arah</li>
+    <li>Konversi inci-cm-m</li>
+    <li>Cek kebalikan kurs</li>
+    <li>Pembulatan akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi $y = kx$ dengan kebalikan $x = y/k$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis faktor konversi lengkap dengan satuan pencoret (*unit cancellation*) [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika 1 inci $= 2{,}54$ cm, maka $15$ inci $= 38{,}1$ cm dan $63{,}5$ cm $= 25$ inci. Latihan: konversi $120$ mil/jam ke km/jam ($1$ mil $= 1{,}609$ km) [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurs mata uang mengambang aktual berada di luar buku ini [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar analisis dimensi Bab 3 Buku 04 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan dua kali dengan faktor yang sama alih-alih membagi saat berbalik arah [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan pemisahan senilai murni vs linear berintersep</h3></summary>
+  <p><strong>Catatan:</strong> Memilah lima tabel agar tidak salah memakai rumus $y=kx$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutuskan kapan menolak model senilai murni [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji $y/x$ vs $\Delta y/\Delta x$</li>
+    <li>Identifikasi biaya tetap</li>
+    <li>Menulis $y=kx+c$</li>
+    <li>Prediksi akurat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila $\Delta y/\Delta x = k$ tetapi $y/x$ berubah, modelnya adalah $y=kx+c$ ($c \ne 0$) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kedua kolom uji untuk seluruh baris sebelum memilih rumus [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Paket internet: $1$ GB Rp15.000, $3$ GB Rp35.000, $5$ GB Rp55.000. Selisih $\Delta y/\Delta x = 10.000$/GB, sehingga $y = 10.000x + 5.000$. Latihan: prediksi tarif $8$ GB [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Evaluasi statistik R-kuadrat berada di Statistika [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis Bab 1F dan Bab 10E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rasio $15.000$/GB untuk meramal $5$ GB sebagai Rp75.000 [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan berbalik nilai</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal pekerja; Soal kecepatan; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan berbalik nilai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan Terstruktur Perbandingan Berbalik Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penerapan $xy = k$ pada kecepatan, beban kerja, pengisian tangki, dan roda gigi [S4].</p>
   <details>
-  <summary><h3>A. Soal pekerja</h3></summary>
-
+  <summary><h3>A. Latihan kecepatan, jarak, dan waktu tempuh</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung perubahan waktu pada jarak tetap $d = vt$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pekerja secara tepat dalam rangkaian latihan berbalik nilai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal pekerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan skenario waktu tempuh untuk kecepatan bervariasi [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal pekerja dalam latihan berbalik nilai</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konstanta jarak $d = v_1 t_1$</li>
+    <li>Perbandingan $t_2 = t_1(v_1/v_2)$</li>
+    <li>Konversi jam-menit</li>
+    <li>Cek arah fisis</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal pekerja dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — soal pekerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan berbalik nilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada jarak tetap $d$, $v_1 t_1 = v_2 t_2$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal pekerja bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal pekerja dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung jarak $d$ lalu bagi dengan kecepatan baru (atau gunakan rasio $v_1/v_2$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan berbalik nilai diambil kasus yang memuat soal pekerja, lalu soal pekerja dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal pekerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal pekerja harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $48$ km/jam perlu $2{,}5$ jam ($d=120$ km); pada $60$ km/jam perlu $2$ jam. Latihan: cari kecepatan agar tiba dalam $1$ jam $30$ menit [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan berbalik nilai. Ruang subbab berikutnya ("Soal kecepatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memperhitungkan kemacetan atau kecepatan berubah [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal pekerja meletakkan bekal bagi seluruh rangkaian latihan berbalik nilai. Ke depan, hasilnya diteruskan ke "Soal kecepatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan berbalik nilai dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 2A–B [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal pekerja, kekeliruan khas pembaca adalah tertukar antara soal pekerja dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengubah $1$ jam $30$ menit menjadi $1{,}5$ jam sebelum membagi [S4].</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal kecepatan</h3></summary>
-
+  <summary><h3>B. Latihan jumlah pekerja dan lama penyelesaian</h3></summary>
+  <p><strong>Catatan:</strong> Model beban total orang-hari konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecepatan secara tepat dalam rangkaian latihan berbalik nilai. Pada akhir subbab, pembaca sanggup membedakan soal kecepatan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan berbalik nilai.</p>
-
+  <p>Pembaca mampu menghitung waktu selesai saat jumlah pekerja berubah di awal maupun tengah proyek [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kecepatan dalam latihan berbalik nilai</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Beban $k = P_1 T_1$ orang-hari</li>
+    <li>Perubahan pekerja di tengah jalan</li>
+    <li>Sisa pekerjaan sebelum perubahan</li>
+    <li>Pembulatan pekerja utuh ke atas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal kecepatan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — soal kecepatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sisa beban setelah $t_0$ hari adalah $S = P_1(T_1 - t_0)$ orang-hari [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal kecepatan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal kecepatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kurangi beban yang sudah selesai terlebih dahulu sebelum membagi dengan jumlah pekerja baru [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan berbalik nilai diambil kasus yang memuat soal kecepatan, lalu soal kecepatan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal kecepatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal kecepatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Proyek $10$ pekerja selama $18$ hari ($180$ orang-hari). Setelah $6$ hari (sisa $120$ orang-hari), pekerja ditambah menjadi $12$: sisa waktu $120/12 = 10$ hari (total $16$ hari). Latihan: uji jika pekerja berkurang menjadi $8$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan berbalik nilai. Ruang subbab sebelumnya ("Soal pekerja") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hukum produktivitas marginal menurun tidak dimodelkan [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pekerja" sebagai bekal masuk; tanpa bekal itu, soal kecepatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan berbalik nilai dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan langsung Bab 2B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal kecepatan, kekeliruan khas pembaca adalah tertukar antara soal kecepatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi seluruh $180$ orang-hari dengan $12$ tanpa mengurangkan $6$ hari yang sudah berjalan [S1].</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan kapasitas pengisian oleh banyak pompa</h3></summary>
+  <p><strong>Catatan:</strong> Laju pengisian sebanding jumlah pompa, waktu berbalik nilai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan berbalik nilai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung lama pengisian untuk pompa identik maupun beda laju [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan berbalik nilai</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Laju total $R = \sum r_i$</li>
+    <li>Waktu $T = V / R$</li>
+    <li>Kasus pompa identik $n \cdot r$</li>
+    <li>Uji lebih cepat saat pompa bertambah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan berbalik nilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk $n$ pompa identik, $T_n = T_1 / n$; untuk pompa berbeda, $1/T = 1/T_A + 1/T_B$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah waktu masing-masing pompa menjadi laju (tangki/jam), jumlahkan, lalu balikkan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pompa A mengisi dalam $6$ jam ($1/6$/jam) dan B dalam $3$ jam ($1/3$/jam); bersama-sama laju $= 1/2$/jam sehingga selesai dalam $2$ jam. Latihan: tambah pompa C yang mengisi dalam $6$ jam [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan berbalik nilai. Ruang subbab sebelumnya ("Soal kecepatan") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kerugian gesekan pipa tidak dihitung [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecepatan" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan berbalik nilai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan berbalik nilai</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan berbalik nilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan berbalik nilai. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian latihan berbalik nilai. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan berbalik nilai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun perbandingan dalam latihan berbalik nilai</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun perbandingan dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (latihan menyusun perbandingan) diurai lebih dulu, sebab kekeliruan pada latihan berbalik nilai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun perbandingan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun perbandingan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan berbalik nilai diambil kasus yang memuat latihan menyusun perbandingan, lalu latihan menyusun perbandingan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun perbandingan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun perbandingan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan berbalik nilai. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan berbalik nilai dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan rasio terbalik ke laju gabungan [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun perbandingan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun perbandingan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjumlahkan $6 + 3 = 9$ jam atau merata-ratakan $4{,}5$ jam untuk dua pompa bersama [S4].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa satuan</h3></summary>
-
+  <summary><h3>D. Latihan perbandingan jumlah gigi dan putaran roda gigi</h3></summary>
+  <p><strong>Catatan:</strong> Jumlah putaran per menit (RPM) berbalik nilai dengan jumlah gigi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian latihan berbalik nilai. Pada akhir subbab, pembaca sanggup membedakan memeriksa satuan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan berbalik nilai.</p>
-
+  <p>Pembaca mampu menghitung kecepatan sudut keluaran sistem dua roda gigi [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam latihan berbalik nilai</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hukum $N_1 Z_1 = N_2 Z_2$</li>
+    <li>Rasio reduksi $Z_2/Z_1$</li>
+    <li>Arah putaran berlawanan</li>
+    <li>Contoh transmisi sederhana</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa satuan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk dua roda gigi bertautan berlaku $N_1 Z_1 = N_2 Z_2$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung hasil kali gigi dan RPM roda penggerak lalu bagi dengan jumlah gigi roda digerakkan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan berbalik nilai yang memuat memeriksa satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Roda A ($20$ gigi, $600$ RPM) memutar roda B ($50$ gigi); kecepatan B adalah $600 \times 20 / 50 = 240$ RPM. Latihan: hitung jika ditambah roda C ($40$ gigi) [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan berbalik nilai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Torsi dan efisiensi gesekan gigi dibahas di Bidang Teknik Mesin [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan berbalik nilai untuk dipakai pada bab berikutnya, "Soal cerita maket jembatan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Contoh mekanis nyata Bab 2A [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa satuan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuat roda lebih besar berputar lebih cepat dari roda kecil [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Latihan verifikasi persentase asimetris dan batas fisik</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan hitungan persen terbalik dengan uji domain wajar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengoreksi salah kaprah persen terbalik secara numerik [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji +25% vs -20%</li>
+    <li>Uji +100% vs -50%</li>
+    <li>Identifikasi batas fisik</li>
+    <li>Ringkasan jawaban</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan relatif $x$ sebesar $r$ menghasilkan perubahan relatif $y$ sebesar $-r/(1+r)$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan $r$ desimal ke faktor $1/(1+r)$ lalu beri komentar batas keberlakuan [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika produktivitas tiap pekerja naik $25\%$, lama kerja turun menjadi $1/1{,}25 = 80\%$ (turun $20\%$). Latihan: uji bila arus dana naik $60\%$ untuk beban tetap [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk model ideal $xy=k$ [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 menuju kasus maket Bab 14 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kenaikan $+60\%$ menurunkan waktu sebesar $-60\%$ [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita maket jembatan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca data; Menskalakan; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita maket jembatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Maket Jembatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan satu rangkaian kasus utuh pemodelan maket jembatan berskala $1:40$ [S2].</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Konversi dimensi bentang, lebar, dan tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan skala panjang $1:40$ ke seluruh bagian struktur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita maket jembatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung ukuran lapangan seluruh elemen rangka [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita maket jembatan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bentang utama, lebar jalan, tinggi pilon</li>
+    <li>Konversi cm model ke m asli</li>
+    <li>Uji kesebangunan tiga arah</li>
+    <li>Tabel ukuran ringkas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada soal cerita maket jembatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Setiap panjang asli ialah $L_{\text{asli}} = 40 \cdot L_{\text{model}}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kalikan seluruh panjang model dalam cm dengan $40$ lalu bagi $100$ menjadi meter [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bentang model $150$ cm berarti $60$ m; lebar $25$ cm berarti $10$ m; tinggi pilon $45$ cm berarti $18$ m. Latihan: hitung panjang kabel miring model bila di lapangan $30$ m [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita maket jembatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menskalakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menghitung lendutan elastis kabel [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita maket jembatan. Ke depan, hasilnya diteruskan ke "Menskalakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menskalakan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menskalakan secara tepat dalam rangkaian soal cerita maket jembatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menskalakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menskalakan dalam soal cerita maket jembatan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menskalakan, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — menskalakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita maket jembatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menskalakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menskalakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita maket jembatan yang memuat menskalakan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada menskalakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menskalakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menskalakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita maket jembatan. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menskalakan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita maket jembatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita maket jembatan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita maket jembatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita maket jembatan diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita maket jembatan. Ruang subbab sebelumnya ("Menskalakan") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menskalakan" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita maket jembatan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan Bab 5A pada satu studi kasus [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengubah cm ke meter setelah mengalikan $40$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>B. Menghitung luas permukaan lantai jembatan untuk pelapisan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan faktor $k^2 = 1.600$ untuk aspal/cat jembatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita maket jembatan. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita maket jembatan.</p>
-
+  <p>Pembaca mampu menentukan luas bidang jalan dan kebutuhan cat pelindung [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita maket jembatan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Luas model $\text{cm}^2$ ke $\text{m}^2$</li>
+    <li>Faktor $k^2 = 40^2 = 1.600$</li>
+    <li>Volume cat dari daya sebar $\text{m}^2/\text{L}$</li>
+    <li>Uji silang lewat $L_{\text{asli}} \times W_{\text{asli}}$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita maket jembatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Luas asli adalah $A_{\text{asli}} = k^2 A_{\text{model}}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalikan luas model dengan $1.600$ lalu bagi dengan daya sebar cat (misal $8\,\text{m}^2$/L) [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita maket jembatan diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Lantai model $150\times 25 = 3.750\,\text{cm}^2 = 0{,}375\,\text{m}^2$; luas asli $= 0{,}375 \times 1.600 = 600\,\text{m}^2$ (sama dengan $60\times 10$). Cat (daya sebar $8\,\text{m}^2$/L) perlu $75$ L. Latihan: hitung ulang jika model berskala $1:50$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita maket jembatan. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Faktor kehilangan cat akibat angin di luar bab ini [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita maket jembatan dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 5D ke studi kasus [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa, kekeliruan khas pembaca adalah tertukar antara memeriksa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan luas lantai model dengan $40$ bukan $1.600$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa satuan</h3></summary>
-
+  <summary><h3>C. Menghitung volume beton pilon dan massa struktur</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan faktor $k^3 = 64.000$ beserta rasio massa jenis material.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian soal cerita maket jembatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengestimasi volume beton dan massa asli dari maket [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam soal cerita maket jembatan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Volume beton pilon $k^3 = 64.000$</li>
+    <li>Konversi $\text{cm}^3$ ke $\text{m}^3$</li>
+    <li>Koreksi kerapatan beton/balsa</li>
+    <li>Evaluasi total berat sendiri</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa satuan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita maket jembatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Massa asli memenuhi $m_{\text{asli}} = m_{\text{model}}(\rho_{\text{beton}}/\rho_{\text{model}}) k^3$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa satuan diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa satuan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah volume model ke $\text{m}^3$, kalikan $64.000$, lalu kalikan massa jenis beton ($2.400\,\text{kg/m}^3$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa satuan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa satuan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa satuan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa satuan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Satu pilon model bervolume $500\,\text{cm}^3 = 5\times 10^{-4}\,\text{m}^3$ setara $5\times 10^{-4} \times 64.000 = 32\,\text{m}^3$ beton ($76{,}8$ ton). Latihan: hitung massa dua pilon [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita maket jembatan. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tulangan baja tidak dimodelkan terpisah di sini [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita maket jembatan untuk dipakai pada bab berikutnya, "Menaksir hasil skala". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa satuan sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan penuh Bab 5B [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira volume beton hanya $1.600\times$ volume model [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menilai perbandingan berat sendiri terhadap luas penampang kaki</h3></summary>
+  <p><strong>Catatan:</strong> Demonstrasi mengapa beban meningkat lebih cepat dari penampang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lonjakan tegangan relatif sebesar $k = 40\times$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rasio berat $40^3 = 64.000$</li>
+    <li>Rasio luas penampang $40^2 = 1.600$</li>
+    <li>Rasio tegangan $64.000/1.600 = 40$</li>
+    <li>Kesimpulan rekayasa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tegangan berat sendiri memenuhi $\sigma_{\text{asli}} / \sigma_{\text{model}} = (\rho_2/\rho_1) k$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan faktor beban terhadap faktor penampang dan nyatakan hasilnya sebagai faktor penguatan material yang diperlukan [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Meski bahan sama, tegangan di kaki pilon asli menjadi $40\times$ tegangan maket. Latihan: hitung tambahan rasio tegangan akibat beda kerapatan beton vs kayu balsa ($\rho=160\,\text{kg/m}^3$) [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Desain struktur beton bertulang berada di Bidang Teknik Sipil [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan langsung Bab 5E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan jembatan asli aman semata karena maket kayu balsa tidak patah saat diuji [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Ringkasan laporan teknis maket jembatan</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh hasil perhitungan skala ke satu tabel audit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun lembar ringkasan bersatuan lengkap untuk presentasi [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel 1D, 2D, 3D terintegrasi</li>
+    <li>Catatan asumsi homogenitas</li>
+    <li>Peringatan keterbatasan skala geometris</li>
+    <li>Rekomendasi uji fisik lanjut</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan mencakup identitas skala $1:n$, tabel faktor $(n, n^2, n^3)$, dan batasan model [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tiga kelompok baris (Panjang, Luas, Volume/Massa) lalu sertakan uji silang volume dari dimensi asli [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rangkuman skala $1:40$: bentang $60$ m, luas lantai $600\,\text{m}^2$, volume satu pilon $32\,\text{m}^3$ ($76{,}8$ ton), dan faktor tegangan berat $40\times$. Latihan: lengkapi tabel bila skala diubah ke $1:25$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian pengujian terowongan angin masuk ke Buku 04 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kasus maket menuju penaksiran galat Bab 15 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan tabel angka tanpa mencantumkan satuan maupun peringatan keterbatasan skala [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir hasil skala</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir hasil skala sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Menaksir Hasil Skala</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan estimasi cepat (*order-of-magnitude*) dan perhitungan batas galat pada skala [S4].</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Taksiran kasar orde besar sebelum menghitung rinci</h3></summary>
+  <p><strong>Catatan:</strong> Membulatkan $k$ ke bilangan mudah ($10, 20, 50, 100$) untuk cek kewajaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir hasil skala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mendeteksi kesalahan desimal dengan taksiran mental [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir hasil skala</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pembulatan $k$ ke angka ramah</li>
+    <li>Cek jumlah digit nol di $k^2$ dan $k^3$</li>
+    <li>Pagar cepat hasil</li>
+    <li>Pencegahan salah orde $10\times$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir hasil skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk $k \approx 10^m$, maka $k^2 \approx 10^{2m}$ dan $k^3 \approx 10^{3m}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan taksiran mental lebih dulu sebelum menyentuh kalkulator agar salah pencet segera terlihat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil skala diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada skala $1:48$, bulatkan $k \approx 50$: $k^2 \approx 2.500$, $k^3 \approx 125.000$. Nilai eksak $48^3 = 110.592$ masih dekat dengan $125.000$. Latihan: taksir $21^3$ dan $19^2$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil skala. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan hitungan presisi untuk dokumen kontrak [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir hasil skala. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir hasil skala dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kebiasaan kendali mutu seluruh buku [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerima angka $11.059$ untuk $48^3$ tanpa menyadari kurang satu digit nol [S4].</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Menghitung perambatan galat ukur pada luas</h3></summary>
+  <p><strong>Catatan:</strong> Dampak kesalahan kecil $\delta$ saat mengukur panjang model terhadap luas asli.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir hasil skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menaksir galat relatif luas $\approx 2(\delta/L)$ [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir hasil skala</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Galat relatif panjang $\varepsilon_L = \delta/L$</li>
+    <li>Aproksimasi galat luas $\varepsilon_A \approx 2\varepsilon_L$</li>
+    <li>Contoh selisih 1 mm pada panjang 5 cm</li>
+    <li>Alasan alat ukur presisi diperlukan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir hasil skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika panjang terukur dengan galat relatif kecil $\varepsilon_L$, maka galat relatif luas mendekati $2\varepsilon_L$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $\delta/L$, kalikan $2$ untuk estimasi persen galat luas, lalu bandingkan dengan batas eksak $(1+\varepsilon_L)^2-1$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil skala diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kesalahan $1$ mm pada ruas $50$ mm ($\varepsilon_L = 2\%$) menghasilkan galat luas sekitar $4\%$ (eksak $4{,}04\%$). Latihan: hitung untuk galat $0{,}5$ mm pada ruas $25$ mm [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perambatan ketidakpastian statistik kuadratik berada di cabang Fisika/Statistika [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir hasil skala dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir hasil skala. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir hasil skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir hasil skala</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir hasil skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil skala diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir hasil skala. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir hasil skala dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan analisis galat volume Bab 15C [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira salah ukur $2\%$ pada peta hanya menggeser luas sebesar $2\%$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Menghitung perambatan galat ukur pada volume</h3></summary>
+  <p><strong>Catatan:</strong> Galat relatif volume berlipat tiga kali ($pprox 3\varepsilon_L$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir hasil skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memperkirakan seberapa peka estimasi volume maket terhadap salah ukur [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir hasil skala</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Aproksimasi $\varepsilon_V \approx 3\varepsilon_L$</li>
+    <li>Uji eksak $(1+\varepsilon_L)^3 - 1$</li>
+    <li>Dampak pada biaya bahan beton</li>
+    <li>Kebutuhan toleransi gambar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir hasil skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk galat kecil $\varepsilon_L$, galat relatif volume memenuhi $\varepsilon_V \approx 3\varepsilon_L$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kalikan galat persen panjang dengan $3$ untuk estimasi kasar, atau hitung $(1+\varepsilon_L)^3-1$ untuk batas tepat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Salah ukur $+3\%$ pada maket menaikkan estimasi volume sekitar $+9\%$ (eksak $+9{,}27\%$). Pada beton $100\,\text{m}^3$, itu setara selisih $9{,}27\,\text{m}^3$. Latihan: cek galat untuk $-2\%$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil skala. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas toleransi geometris GD&T manufaktur [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian menaksir hasil skala. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun perbandingan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir hasil skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun perbandingan dalam menaksir hasil skala</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (latihan menyusun perbandingan) diurai lebih dulu, sebab kekeliruan pada menaksir hasil skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun perbandingan diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada latihan menyusun perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir hasil skala untuk dipakai pada bab berikutnya, "Proporsi dan gambar teknik". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi Bab 15B ke ruang tiga dimensi [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir hasil skala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pembesaran galat tiga kali lipat saat menghitung anggaran beton dari maket [S2].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Batas bawah dan batas atas taksiran dari pembulatan skala</h3></summary>
+  <p><strong>Catatan:</strong> Mengapit nilai asli memakai skala bulatan bawah dan atas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuat rentang kepercayaan sederhana bagi hasil skala [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembulatan $n_{\text{bawah}} \le n \le n_{\text{atas}}$</li>
+    <li>Rentang jarak, luas, dan volume</li>
+    <li>Pencatatan lebar rentang</li>
+    <li>Pengambilan keputusan aman</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila $k_1 \le k \le k_2$, maka $k_1^d L_0 \le L_{\text{asli}} \le k_2^d L_0$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi hasil pada batas bawah dan atas untuk memastikan keamanan keputusan [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika skala foto diperkirakan antara $1:45$ dan $1:55$, maka ruas $4$ cm berada di antara $1{,}8$ m dan $2{,}2$ m. Latihan: buat rentang luas untuk $10\,\text{cm}^2$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Interval kepercayaan statistik berbasis sampel dibahas di Statistika [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung taksiran keputusan lapangan [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya melaporkan satu angka pasti padahal skala awal merupakan perkiraan kasar [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Memeriksa kewajaran hasil menggunakan patokan dunia nyata</h3></summary>
+  <p><strong>Catatan:</strong> Validasi akhir lewat perbandingan dengan objek familiar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menangkap galat besar memakai patokan ukuran fisik umum [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tinggi pintu standar $\approx 2$ m</li>
+    <li>Lebar lajur jalan $\approx 3{,}5$ m</li>
+    <li>Berat mobil sedang $\approx 1{,}5$ ton</li>
+    <li>Refleks berhenti saat angka ganjil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji kewajaran membandingkan output hitung dengan rentang fisik umum $\left[M_{\min}, M_{\max}\right]$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan tiap angka akhir dengan patokan nyata; jika tinggi pintu keluar $20$ m atau $0{,}2$ m, cek ulang skala [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika lebar jalan pada gambar rumah keluar $35$ m, jelas ada galat satu digit nol (seharusnya $3{,}5$ m). Latihan: sebutkan patokan untuk memvalidasi luas kamar tidur [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti perhitungan verifikasi formal [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penjaga mutu akhir sebelum masuk ke Bab 16 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima angka mustahil semata karena keluar dari kalkulator [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Proporsi dan gambar teknik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca gambar berskala; Menghitung ukuran nyata; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proporsi dan gambar teknik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Proporsi dan Gambar Teknik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan rasio matematika dengan konvensi skala gambar teknik arsitektur dan mesin [S2].</p>
   <details>
-  <summary><h3>A. Membaca gambar berskala</h3></summary>
-
+  <summary><h3>A. Skala pembesaran dan pengecilan baku ISO</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal seri skala standar (1:2, 1:5, 1:10, 2:1, 5:1).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca gambar berskala secara tepat dalam rangkaian proporsi dan gambar teknik. Pada akhir subbab, pembaca sanggup membedakan membaca gambar berskala dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam proporsi dan gambar teknik.</p>
-
+  <p>Pembaca mampu memilih skala gambar teknik baku sesuai ukuran komponen [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca gambar berskala dalam proporsi dan gambar teknik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Skala pengecilan bangunan (1:50, 1:100)</li>
+    <li>Skala komponen kecil (2:1, 5:1, 10:1)</li>
+    <li>Makna $2:1$ (gambar $2\times$ lebih besar)</li>
+    <li>Pemilihan skala bebas kesalahan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca gambar berskala dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — membaca gambar berskala — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proporsi dan gambar teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi gambar teknik $p:q$ berarti $p$ unit pada gambar mewakili $q$ unit benda asli [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca gambar berskala bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca gambar berskala dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan skala $1:n$ untuk benda besar dan $m:1$ untuk komponen mikro agar ukuran di kertas terbaca jelas [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proporsi dan gambar teknik diambil kasus yang memuat membaca gambar berskala, lalu membaca gambar berskala dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca gambar berskala dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca gambar berskala harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Baut panjang $12$ mm digambar $5:1$ menjadi $60$ mm di kertas. Latihan: tentukan panjang gambar pada skala $2:1$ dan $1:2$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi dan gambar teknik. Ruang subbab berikutnya ("Menghitung ukuran nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar ISO 5455 lengkap serta garis arsiran ada di Teknik Mesin/Sipil [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca gambar berskala meletakkan bekal bagi seluruh rangkaian proporsi dan gambar teknik. Ke depan, hasilnya diteruskan ke "Menghitung ukuran nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan proporsi dan gambar teknik dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung ukuran nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung ukuran nyata secara tepat dalam rangkaian proporsi dan gambar teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung ukuran nyata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung ukuran nyata dalam proporsi dan gambar teknik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung ukuran nyata, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (menghitung ukuran nyata) diurai lebih dulu, sebab kekeliruan pada proporsi dan gambar teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung ukuran nyata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung ukuran nyata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proporsi dan gambar teknik yang memuat menghitung ukuran nyata: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada menghitung ukuran nyata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung ukuran nyata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung ukuran nyata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi dan gambar teknik. Ruang subbab sebelumnya ("Membaca gambar berskala") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca gambar berskala" sebagai bekal masuk; tanpa bekal itu, menghitung ukuran nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi Bab 4D [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ukuran nyata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membaca $5:1$ sama dengan $1:5$ sehingga ukuran komponen justru diperkecil [S2].</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Penulisan ukuran (dimensi) asli pada gambar berskala</h3></summary>
+  <p><strong>Catatan:</strong> Aturan wajib bahwa angka dimensi selalu memuat ukuran sebenarnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian proporsi dan gambar teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membaca dan memberi label dimensi asli tanpa terjebak panjang kertas [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam proporsi dan gambar teknik</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Angka dimensi = ukuran asli</li>
+    <li>Panjang garis = ukuran kertas $\times$ skala</li>
+    <li>Konsistensi seluruh tampilan ortogonal</li>
+    <li>Bahaya mengukur langsung dari PDF terkompresi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proporsi dan gambar teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada gambar teknik baku, nilai dimensi tertulis $D_{\text{tulis}} = D_{\text{asli}}$ terlepas dari skala cetak [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selalu ikuti angka dimensi tertulis; gunakan skala hanya untuk bagian yang tidak diberi angka ukuran [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proporsi dan gambar teknik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sebuah pipa berlabel $500$ mm pada gambar $1:10$ memiliki panjang garis $50$ mm di kertas, namun ukuran pabrikasinya tetap $500$ mm. Latihan: tentukan panjang garis untuk dimensi $1.200$ mm pada skala $1:20$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proporsi dan gambar teknik. Ruang subbab sebelumnya ("Menghitung ukuran nyata") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Toleransi manufaktur dan kekasaran permukaan di luar Buku 03 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung ukuran nyata" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian proporsi dan gambar teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam proporsi dan gambar teknik</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proporsi dan gambar teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi dan gambar teknik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Penerapan praktis Bab 4A [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proporsi dan gambar teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi angka dimensi tertulis dengan penyebut skala saat memotong bahan [S1].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menyusun perbandingan</h3></summary>
-
+  <summary><h3>C. Proporsi ketebalan garis dan ukuran huruf saat skala diubah</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga keterbacaan gambar ketika diperkecil ke ukuran presentasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun perbandingan secara tepat dalam rangkaian proporsi dan gambar teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun perbandingan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung tinggi huruf minimum setelah pengecilan cetak [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun perbandingan dalam proporsi dan gambar teknik</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tinggi huruf hasil $= k \cdot h_{\text{awal}}$</li>
+    <li>Batas keterbacaan cetak $1{,}8$–$2{,}5$ mm</li>
+    <li>Kompensasi ukuran huruf di file awal</li>
+    <li>Kewaspadaan garis terlalu tipis</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun perbandingan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (latihan menyusun perbandingan) diurai lebih dulu, sebab kekeliruan pada proporsi dan gambar teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika gambar dicetak ulang dengan skala $k$, tinggi huruf fisik menjadi $h' = k \cdot h_0$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun perbandingan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bagi batas tinggi huruf minimum cetak ($2$ mm) dengan faktor pengecilan $k$ untuk menentukan tinggi huruf di file asli [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada latihan menyusun perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Gambar A1 diperkecil ke A3 ($k=0{,}5$); agar huruf tetap minimal $2$ mm, file asli wajib memakai huruf minimal $4$ mm. Latihan: hitung untuk A1 ke A4 ($k=0{,}35$) [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi dan gambar teknik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengaturan CSS/plot CAD otomatis tidak dibahas [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun perbandingan sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi langsung Bab 8A [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proporsi dan gambar teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nash tanggapan terbaik dan strategi campuran titik pelana, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencetak langsung file A1 ke A4 hingga seluruh label dimensi tak terbaca [S4].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa satuan</h3></summary>
-
+  <summary><h3>D. Kemiringan atap, tanjakan jalan, dan rasio 1:m</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan gradien kemiringan sebagai perbandingan tinggi terhadap alas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian proporsi dan gambar teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa satuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengonversi rasio kemiringan $1:m$ ke persentase kelandaian [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam proporsi dan gambar teknik</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rasio tinggi:alas = $v:h$</li>
+    <li>Persentase kelandaian $(v/h)\times 100\%$</li>
+    <li>Penggunaan pada ramp aksesibilitas ($1:12$)</li>
+    <li>Panjang miring via Pythagoras</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa satuan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa satuan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proporsi dan gambar teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kemiringan $1:m$ berarti kenaikan vertikal $1$ satuan tiap jarak horizontal $m$ satuan, setara $(100/m)\%$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa satuan bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah rasio $v:h$ ke pecahan $v/h$ lalu kalikan $100\%$ untuk memperoleh persen kemiringan [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proporsi dan gambar teknik diambil kasus yang memuat memeriksa satuan, lalu memeriksa satuan dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Ramp $1:12$ setara kemiringan $8{,}33\%$; untuk naik $0{,}6$ m dibutuhkan panjang horizontal $0{,}6 \times 12 = 7{,}2$ m. Latihan: hitung panjang horizontal untuk kenaikan $0{,}9$ m pada $1:10$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proporsi dan gambar teknik. Ruang subbab sebelumnya ("Latihan menyusun perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sudut dalam derajat memakai fungsi invers tangen (Cabang Trigonometri) [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun perbandingan" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proporsi dan gambar teknik untuk dipakai pada bab berikutnya, "Gabungan senilai dan berbalik nilai". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan proporsi dan gambar teknik dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penghubung Bab 6D dengan gambar teknik [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai panjang sisi miring sebagai jarak horizontal pada rumus rasio [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekonsiliasi antar-pandangan gambar (denah, tampak, potongan)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan satu komponen memiliki ukuran konsisten di tiga tampilan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji rasio konsistensi ukuran antar-skala berbeda pada satu lembar [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Denah $1:100$ vs detail $1:20$</li>
+    <li>Rasio panjang kertas $= 5:1$</li>
+    <li>Cek tinggi jendela dan kolom</li>
+    <li>Deteksi salah gambar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika detail memakai skala $1:n_2$ dan denah $1:n_1$, maka panjang di detail harus $n_1/n_2$ kali panjang di denah [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ukur komponen yang sama di dua gambar lalu cek kesamaan ukuran aslinya [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kolom $40$ cm tampak $4$ mm di denah $1:100$ dan wajib tampak $20$ mm di detail $1:20$ ($4\times 5$). Latihan: cek jendela $120$ cm pada $1:50$ dan $1:25$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas *Building Information Modeling* (BIM) [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 menuju gabungan Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah ukuran satu komponen di gambar detail tanpa memperbarui denah [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan senilai dan berbalik nilai</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca soal; Memilah jenis; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan senilai dan berbalik nilai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Gabungan Senilai dan Berbalik Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menuntaskan masalah multi-peubah kompleks yang mencampur ketergantungan lurus dan terbalik sekaligus [S1].</p>
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Pemodelan tabel empat variabel bersamaan</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kasus pekerja, jam/hari, hari selesai, dan volume kerja sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan senilai dan berbalik nilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca soal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun rasio gabungan tiga sampai empat peubah tanpa tertukar [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan senilai dan berbalik nilai</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Identifikasi variabel target</li>
+    <li>Klasifikasi tiap faktor: senilai vs berbalik</li>
+    <li>Rasio berantai tanpa $k$</li>
+    <li>Uji arah perubahan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca soal sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — membaca soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan senilai dan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $y$ senilai dengan $x_1$ dan berbalik dengan $x_2, x_3$, maka $y_2 = y_1 (x_{1,2}/x_{1,1})(x_{2,1}/x_{2,2})(x_{3,1}/x_{3,2})$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca soal diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan tiap variabel satu per satu terhadap target (tahan lainnya konstan) untuk menentukan rasio lurus atau terbalik [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca soal dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada membaca soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>6 pekerja bekerja 8 jam/hari menyelesaikan 120 m dalam 5 hari. Untuk 240 m dengan 8 pekerja selama 6 jam/hari perlu $5 \times (240/120) \times (6/8) \times (8/6) = 10$ hari. Latihan: uji bila jam/hari naik ke 10 [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan senilai dan berbalik nilai dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilah jenis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model optimasi penjadwalan dibahas di Riset Operasi [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan senilai dan berbalik nilai. Ke depan, hasilnya diteruskan ke "Memilah jenis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca soal sebagai bahan mentahnya.</p>
-
+  <p>Pengembangan penuh Bab 3B [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca soal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan senilai dan berbalik nilai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung rasio jam/hari searah dengan hari selesai padahal keduanya berbalik nilai [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Memilah jenis</h3></summary>
-
+  <summary><h3>B. Menghitung efisiensi bahan bakar pada jarak dan beban berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan konsumsi bahan bakar dengan jarak tempuh dan efisiensi mesin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilah jenis secara tepat dalam rangkaian gabungan senilai dan berbalik nilai. Pada akhir subbab, pembaca sanggup membedakan memilah jenis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan senilai dan berbalik nilai.</p>
-
+  <p>Pembaca mampu memprediksi kebutuhan BBM pada perubahan rute dan efisiensi [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilah jenis dalam gabungan senilai dan berbalik nilai</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>BBM senilai jarak</li>
+    <li>BBM berbalik efisiensi (km/L)</li>
+    <li>Rasio biaya total</li>
+    <li>Perbandingan dua kendaraan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilah jenis sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memilah jenis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan senilai dan berbalik nilai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kebutuhan BBM memenuhi $B = d / E$ (senilai $d$, berbalik $E$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilah jenis diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilah jenis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung rasio jarak baru/lama dikali rasio efisiensi lama/baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilah jenis dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memilah jenis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilah jenis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilah jenis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Mobil menempuh $240$ km dengan efisiensi $12$ km/L butuh $20$ L. Jika jarak naik $30\%$ ($312$ km) dan efisiensi turun ke $10$ km/L, butuh $31{,}2$ L. Latihan: hitung penghematan bila efisiensi naik ke $15$ km/L [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan senilai dan berbalik nilai. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengaruh kecepatan aerodinamis $v^2$ masuk ke Buku 04 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, memilah jenis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilah jenis sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi harian Bab 3B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilah jenis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan senilai dan berbalik nilai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengalikan efisiensi baru/lama saat efisiensi naik sehingga kebutuhan BBM ikut naik [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>C. Masalah pergantian jadwal kerja bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan proyek ketika pekerja dan jam kerja berubah di tengah kontrak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan senilai dan berbalik nilai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung sisa beban dalam satuan orang-jam lalu menyelesaikannya [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan senilai dan berbalik nilai</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konversi total beban ke orang-jam</li>
+    <li>Pengurangan tahap pertama</li>
+    <li>Pembagian sisa ke konfigurasi tahap kedua</li>
+    <li>Uji jumlah total orang-jam</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan senilai dan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Beban total $W = P_1 h_1 t_1 + P_2 h_2 t_2$ orang-jam wajib sama dengan target awal [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah seluruh kondisi awal ke satuan orang-jam, kurangkan hasil tahap 1, lalu bagi dengan laju orang-jam tahap 2 [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan senilai dan berbalik nilai diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Target $400$ orang-jam. Tahap 1: $5$ orang $\times 8$ jam $\times 4$ hari $= 160$ orang-jam (sisa $240$). Tahap 2: $6$ orang $\times 10$ jam/hari $= 60$/hari, selesai dalam $4$ hari lagi. Latihan: uji bila tahap 2 hanya $4$ orang [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan senilai dan berbalik nilai. Ruang subbab sebelumnya ("Memilah jenis") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lembur dan upah berlipat tidak dimodelkan di sini [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilah jenis" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan senilai dan berbalik nilai dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Perluasan langsung Bab 13B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampur satuan orang-hari dengan orang-jam tanpa konversi [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Gabungan proporsi skala dengan laju biaya</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung biaya material/pengecatan setelah skala berubah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan senilai dan berbalik nilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memasangkan biaya dengan pangkat tepat ($k, k^2, k^3$) [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan senilai dan berbalik nilai</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Biaya pagar mengikuti $k$</li>
+    <li>Biaya cat/ubin mengikuti $k^2$</li>
+    <li>Biaya cor beton mengikuti $k^3$</li>
+    <li>Penggabungan dengan perubahan harga satuan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan senilai dan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total biaya tiap komponen memenuhi $C_2 = C_1 (p_2/p_1) k^d$ dengan $p$ harga satuan dan $d \in \{1,2,3\}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pisahkan biaya menurut dimensinya lalu kalikan masing-masing dengan rasio harga dan $k^d$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika kolam diperbesar $k=1{,}5$ dan harga keramik naik $10\%$, biaya keramik berubah $1{,}1 \times 1{,}5^2 = 2{,}475\times$. Latihan: hitung perubahan biaya air pengisi jika tarif air naik $20\%$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan senilai dan berbalik nilai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis bunga dan diskonto biaya ada di Matematika Keuangan [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan Bab 7E dan Bab 3A [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan senilai dan berbalik nilai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengalikan biaya keramik dengan $1{,}5^3$ atau hanya $1{,}5$ [S2].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa satuan</h3></summary>
-
+  <summary><h3>E. Uji kepekaan arah dan besaran pada model gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kontribusi dominan antar-variabel pada output.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan secara tepat dalam rangkaian gabungan senilai dan berbalik nilai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa satuan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengecek apakah hasil gabungan konsisten terhadap tiap faktor [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa satuan dalam gabungan senilai dan berbalik nilai</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji silang satu faktor naik</li>
+    <li>Hitung ulang nilai konstanta $k$</li>
+    <li>Ranking dampak perubahan +10%</li>
+    <li>Ringkasan untuk laporan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa satuan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa satuan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan senilai dan berbalik nilai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konstanta $k$ pada keadaan awal dan akhir wajib identik saat semua rasio dimasukkan benar [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa satuan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa satuan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji hitung $k_1$ dan $k_2$ secara terpisah, lalu urutkan variabel dari pangkat absolut terbesar [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan senilai dan berbalik nilai yang memuat memeriksa satuan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa satuan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa satuan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa satuan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $B = d/E$, kenaikan $d$ sebesar $+10\%$ menaikkan $B$ $+10\%$, sedangkan kenaikan $E$ sebesar $+10\%$ menurunkan $B$ $-9{,}09\%$. Latihan: cek untuk contoh Bab 17D [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan senilai dan berbalik nilai. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sensitivitas kalkulus formal berada di Calculus [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan senilai dan berbalik nilai untuk dipakai pada bab berikutnya, "Kajian kasus perbesaran peta rawan banjir". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 17 menuju studi kasus akhir Bab 18 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa satuan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyerahkan jawaban multi-peubah tanpa memverifikasi $k_1 = k_2$ [S4].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus perbesaran peta rawan banjir</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proporsionalitas dan Kesamaan Bentuk" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca peta; Menskalakan; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus perbesaran peta rawan banjir sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Perbesaran Peta Rawan Banjir</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum seluruh keterampilan proporsi dan skala pada perbesaran peta rawan banjir skala lapangan [S1].</p>
   <details>
-  <summary><h3>A. Membaca peta</h3></summary>
-
+  <summary><h3>A. Pemetaan skala awal dan target perbesaran</h3></summary>
+  <p><strong>Catatan:</strong> Menaikkan peta $1:25.000$ menjadi peta kerja kelurahan $1:5.000$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca peta secara tepat dalam rangkaian kajian kasus perbesaran peta rawan banjir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung faktor perbesaran $k=5$ dan konsekuensi ukuran kertas [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca peta dalam kajian kasus perbesaran peta rawan banjir</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Faktor linear $k = 25.000/5.000 = 5$</li>
+    <li>Ukuran kertas tumbuh $5\times$ panjang dan $25\times$ luas</li>
+    <li>Pembagian lembar (grid) menjadi petak kerja</li>
+    <li>Kebutuhan legenda dan skala batang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca peta, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — membaca peta — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus perbesaran peta rawan banjir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Menaikkan skala $1:n_1$ ke $1:n_2$ ($n_2 < n_1$) memberi faktor linear $k = n_1/n_2$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung $k$, tentukan ukuran total peta baru, lalu bagi menjadi lembar A3/A4 yang mudah dicetak [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus perbesaran peta rawan banjir yang memuat membaca peta: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada membaca peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Peta $20\times 30$ cm ($1:25.000$) diperbesar $k=5$ ke $1:5.000$ menjadi $100\times 150$ cm, dapat dipecah menjadi grid petak cetak. Latihan: hitung ukuran bila target $1:10.000$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus perbesaran peta rawan banjir. Ruang subbab berikutnya ("Menskalakan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengolahan lapisan vektor GIS berada di luar Buku 03 [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca peta meletakkan bekal bagi seluruh rangkaian kajian kasus perbesaran peta rawan banjir. Ke depan, hasilnya diteruskan ke "Menskalakan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan Bab 4C dan Bab 8A [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca peta ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira perbesaran ke $1:5.000$ hanya memperluas kertas $5\times$ bukan $25\times$ [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Menskalakan</h3></summary>
-
+  <summary><h3>B. Konversi jarak jalur evakuasi pada peta kerja</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur panjang rute penyelamatan dan estimasi waktu tempuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menskalakan secara tepat dalam rangkaian kajian kasus perbesaran peta rawan banjir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menskalakan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menggabungkan skala peta $1:5.000$ dengan kecepatan jalan kaki [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menskalakan dalam kajian kasus perbesaran peta rawan banjir</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jarak peta cm ke meter lapangan</li>
+    <li>Gabungan beberapa segmen rute</li>
+    <li>Waktu tempuh $t = d/v$ (berbalik nilai)</li>
+    <li>Buffer waktu keamanan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menskalakan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — menskalakan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus perbesaran peta rawan banjir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jarak sebenarnya $d = n_2 d_{\text{peta}}$ dan waktu tempuh $t = d / v$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menskalakan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menskalakan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah seluruh segmen cm ke meter, jumlahkan, lalu bagi dengan kecepatan jalan rata-rata [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus perbesaran peta rawan banjir yang memuat menskalakan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada menskalakan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menskalakan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menskalakan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jalur evakuasi $18$ cm pada peta $1:5.000$ sepanjang $900$ m; pada kecepatan jalan $4{,}5$ km/jam ($75$ m/mnt), waktu tempuh $12$ menit. Latihan: hitung waktu bila kecepatan turun menjadi $60$ m/mnt [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus perbesaran peta rawan banjir. Ruang subbab sebelumnya ("Membaca peta") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemodelan hidrodinamika banjir dan simulasi kerumunan di luar lingkup buku [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca peta" sebagai bekal masuk; tanpa bekal itu, menskalakan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus perbesaran peta rawan banjir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus perbesaran peta rawan banjir</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus perbesaran peta rawan banjir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus perbesaran peta rawan banjir diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus perbesaran peta rawan banjir. Ruang subbab sebelumnya ("Menskalakan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menskalakan" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus perbesaran peta rawan banjir dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memadukan Bab 4A dan Bab 13A [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan skala lama $1:25.000$ untuk membaca peta yang sudah diperbesar ke $1:5.000$ [S4].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Konversi luas zona genangan dengan faktor kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas wilayah terdampak dalam hektar dan estimasi populasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus perbesaran peta rawan banjir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memakai $k^2$ untuk mengonversi $\text{cm}^2$ peta ke hektar [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus perbesaran peta rawan banjir</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Luas zona $\text{cm}^2$ pada peta $1:5.000$</li>
+    <li>Faktor $5.000^2 = 25\times 10^6$</li>
+    <li>Konversi ke hektar</li>
+    <li>Estimasi populasi $\rho \cdot A$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus perbesaran peta rawan banjir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada skala $1:5.000$, $1\,\text{cm}^2$ peta setara $2.500\,\text{m}^2 = 0{,}25$ ha [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kalikan luas terukur ($	ext{cm}^2$) dengan $0{,}25$ ha/$\text{cm}^2$ lalu kalikan kepadatan penduduk [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus perbesaran peta rawan banjir yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Zona rawan seluas $48\,\text{cm}^2$ di peta $1:5.000$ setara $12$ ha. Dengan kepadatan $150$ jiwa/ha, estimasi penduduk terdampak $1.800$ jiwa. Latihan: hitung ulang jika zona $32\,\text{cm}^2$ [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus perbesaran peta rawan banjir. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sebaran kepadatan spasial per blok bangunan dibahas pada Statistika/GIS [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus perbesaran peta rawan banjir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus perbesaran peta rawan banjir</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus perbesaran peta rawan banjir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus perbesaran peta rawan banjir yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus perbesaran peta rawan banjir. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Fondasi dan Kerangka Pemodelan. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 4B dan Bab 6C [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai faktor $5.000$ bukan $5.000^2$ saat menghitung hektar [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Evaluasi batas galat ukur dan keterbacaan cetak</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa perambatan salah ukur $1$ mm dan batas tinggi huruf.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rentang galat luas zona banjir dan ukuran label minimum [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat $1$ mm di $1:5.000$ setara $5$ m</li>
+    <li>Perambatan galat luas $\approx 2\varepsilon_L$</li>
+    <li>Tinggi huruf cetak minimum</li>
+    <li>Kebutuhan cek lapangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan $d_{\text{ukur}}$ mm pada skala $1:n$ berarti galat lapangan $n \cdot d_{\text{ukur}}/1.000$ meter [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung galat jarak dan luas lalu pastikan peta mencantumkan peringatan ketidakpastian batas zona [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada skala $1:5.000$, selisih goresan $1$ mm setara $5$ m di lapangan; pada zona lebar $100$ m ($5\%$), galat luas mendekati $10\%$. Latihan: hitung galat $1$ mm pada peta lama $1:25.000$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemetaan drone/LiDAR presisi cm berada di Teknik Geodesi [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 15B dan Bab 16C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan batas zona hasil perbesaran peta kasar sebagai patokan patok tanah akurat [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa akhir pemodelan proporsi dan skala</h3></summary>
+  <p><strong>Catatan:</strong> Tujuh uji mutu sebelum laporan atau peta kerja disahkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit seluruh alur proporsi, kesebangunan, dan skala secara mandiri [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek 1–2: jenis hubungan dan keseragaman satuan</li>
+    <li>Cek 3–4: pangkat dimensi $k, k^2, k^3$ dan skala baru</li>
+    <li>Cek 5–6: batas domain fisik dan uji galat ukur</li>
+    <li>Cek 7: validasi konstanta $k$ dan patokan nyata</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan skala dinyatakan lulus apabila seluruh satuan seragam, pangkat sesuai dimensi, dan konstanta $k$ konsisten di tiap uji balik [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Centang ketujuh butir secara berurutan sebelum menyerahkan hasil ke pemangku kepentingan [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus Bab 18: (1) senilai/terbalik jelas; (2) satuan cm-m-ha; (3) $k=5, k^2=25$; (4) skala batang diperbarui; (5) batas galat $5$ m dicatat; (6) kepadatan wajar; (7) uji balik $12$ ha $= 48\times 0{,}25$ ha lolos. Latihan: terapkan pada kasus Bab 14 [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 03; materi selanjutnya mengenai dimensi, satuan, dan peubah tanpa-dimensi berada pada Buku 04 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis seluruh Bab 1–18 Buku 03 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerbitkan peta kerja perbesaran tanpa skala batang maupun catatan keterbatasan ketelitian peta asal [S4].</p>
+  </details>
 </details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+
+<ul>
+  <li><strong>[S1]</strong> Giordano, F. R., Fox, W. P., &amp; Horton, S. B. (2014). <em>A First Course in Mathematical Modeling</em> (ed. ke-5). Brooks/Cole, Cengage Learning. ISBN: 978-1-285-05090-4. (Pemodelan proporsionalitas, kesebangunan geometris, hukum skala, dan siklus verifikasi model.)</li>
+  <li><strong>[S2]</strong> Logan, J. D. (2013). <em>Applied Mathematics</em> (ed. ke-4). John Wiley &amp; Sons. ISBN: 978-1-118-47580-5. (Hukum penskalaan kuadrat-kubik, struktur fisik model, dan pengantar batas menuju analisis dimensi.)</li>
+  <li><strong>[S4]</strong> Meerschaert, M. M. (2013). <em>Mathematical Modeling</em> (ed. ke-4). Academic Press. ISBN: 978-0-12-386912-8. (Prosedur sistematis perumusan masalah cerita proporsi, uji sensitivitas sederhana, dan keterbatasan domain model.)</li>
+</ul>
