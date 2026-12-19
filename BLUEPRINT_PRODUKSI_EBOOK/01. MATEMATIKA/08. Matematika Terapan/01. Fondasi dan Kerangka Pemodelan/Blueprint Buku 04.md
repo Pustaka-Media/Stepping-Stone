@@ -304,7 +304,7 @@
 
 <details>
 <summary><h2>Bab 3: Konversi Satuan Gabungan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih metode faktor rantai (*factor-label*) untuk mengonversi laju, massa jenis, tekanan, dan daya [S3].</p>
+<p><strong>Catatan:</strong> Bab ini melatih metode faktor rantai (<em>factor-label</em>) untuk mengonversi laju, massa jenis, tekanan, dan daya [S3].</p>
   <details>
   <summary><h3>A. Metode faktor rantai (pencoretan satuan)</h3></summary>
   <p><strong>Catatan:</strong> Menyusun pecahan konversi bernilai satu untuk menghindari salah kali/bagi.</p>
@@ -510,11 +510,11 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis dimensi ketiga variabel, selesaikan $c$ terlebih dahulu dari $M$, lalu $a$ dan $b$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gelombang sepanjang $\lambda=10$ m dan $g=9{,}8\,\text{m/s}^2$ memiliki skala kecepatan $\sqrt{98}\a\approx 9{,}9$ m/s. Latihan: turunkan kecepatan suara di gas dari $p$ dan $\rho$ [S2].</p>
+  <p>Gelombang sepanjang $\lambda=10$ m dan $g=9{,}8\,\text{m/s}^2$ memiliki skala kecepatan $\sqrt{98}\approx 9{,}9$ m/s. Latihan: turunkan kecepatan suara di gas dari $p$ dan $\rho$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Gelombang permukaan dangkal ($h \ll \lambda$) memerlukan variabel kedalaman $h$ [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Melatih pengenalan variabel gugur (*zero exponent*) [S1].</p>
+  <p>Melatih pengenalan variabel gugur (<em>zero exponent</em>) [S1].</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan $\rho$ ke hasil akhir meski eksponennya terbukti nol [S2].</p>
   </details>
@@ -558,7 +558,7 @@
     <li>Wajib validasi eksperimen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Analisis dimensi hanya menentukan *struktur* perkalian pangkat yang mungkin, bukan konstanta numerik maupun kombinasi penjumlahan [S1].</p>
+  <p>Analisis dimensi hanya menentukan <em>struktur</em> perkalian pangkat yang mungkin, bukan konstanta numerik maupun kombinasi penjumlahan [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Padukan hasil analisis dimensi dengan satu atau dua titik eksperimen untuk menentukan nilai $C$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -574,7 +574,7 @@
 
 <details>
 <summary><h2>Bab 5: Gagasan Penskalaan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menjelaskan teknik *scaling* dan *nondimensionalization* persamaan matematis sederhana [S2].</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan teknik <em>scaling</em> dan <em>nondimensionalization</em> persamaan matematis sederhana [S2].</p>
   <details>
   <summary><h3>A. Memilih skala karakteristik $L_c, T_c, U_c$</h3></summary>
   <p><strong>Catatan:</strong> Menormalisasi variabel fisik agar bernilai sekitar orde $1$.</p>
@@ -647,9 +647,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada bandul dengan redaman $\varepsilon = 0{,}02$, gerak 1–2 ayunan pertama mendekati harmonik sederhana $\ddot{\theta}+\theta=0$. Latihan: evaluasi $\varepsilon$ jika $c$ dinaikkan $20\times$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Teori lapisan batas (*boundary layer*) dibahas pada mata kuliah lanjut [S2].</p>
+  <p>Teori lapisan batas (<em>boundary layer</em>) dibahas pada mata kuliah lanjut [S2].</p>
   <h4>Keterkaitan</h4>
-  <p>Alasan praktis mengapa ilmuwan melakukan *nondimensionalization* [S2].</p>
+  <p>Alasan praktis mengapa ilmuwan melakukan <em>nondimensionalization</em> [S2].</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan suku kecil sebelum memastikan variabelnya benar-benar berorde $O(1)$ [S2].</p>
   </details>
@@ -754,7 +754,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $\sqrt{gL}$ dalam satuan m/s lalu bagi kecepatan $v$ dengannya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Saluran sedalam $h=1$ m dengan $v=2$ m/s ($g=9{,}81$) memberi $Fr = 2/\sqrt{9{,}81} \a\approx 0{,}639$ (subkritis). Latihan: cari $v$ kritis saat $Fr=1$ [S2].</p>
+  <p>Saluran sedalam $h=1$ m dengan $v=2$ m/s ($g=9{,}81$) memberi $Fr = 2/\sqrt{9{,}81} \approx 0{,}639$ (subkritis). Latihan: cari $v$ kritis saat $Fr=1$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Loncatan air hidrolik penuh dibahas di Teknik Sipil [S2].</p>
   <h4>Keterkaitan</h4>
@@ -789,7 +789,7 @@
   <p>Membagi kecepatan dalam km/jam dengan kecepatan bunyi dalam m/s [S1].</p>
   </details>
   <details>
-  <summary><h3>D. Bilangan rasio geometri dan bentuk (*aspect ratio*, $L/D$)</h3></summary>
+  <summary><h3>D. Bilangan rasio geometri dan bentuk (<em>aspect ratio</em>, $L/D$)</h3></summary>
   <p><strong>Catatan:</strong> Peubah tanpa dimensi paling sederhana dari perbandingan dua panjang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -798,7 +798,7 @@
   <ul>
     <li>Rasio panjang/diameter $L/D$</li>
     <li>Kekasaran relatif $\varepsilon/D$</li>
-    <li>Rasio lebar sayap (*aspect ratio*)</li>
+    <li>Rasio lebar sayap (<em>aspect ratio</em>)</li>
     <li>Syarat kesamaan geometris</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -872,7 +872,7 @@
   <p>Mengira $r$ selalu 3 tanpa memeriksa apakah matriks dimensi penuh rank [S2].</p>
   </details>
   <details>
-  <summary><h3>B. Memilih variabel berulang (*repeating variables*)</h3></summary>
+  <summary><h3>B. Memilih variabel berulang (<em>repeating variables</em>)</h3></summary>
   <p><strong>Catatan:</strong> Syarat tiga variabel basis untuk membentuk seluruh grup $\Pi$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1017,7 +1017,7 @@
     <li>Persamaan $\rho_m v_m L_m / \mu_m = \rho_p v_p L_p / \mu_p$</li>
     <li>Kecepatan model naik saat $L_m$ kecil</li>
     <li>Solusi memakai fluida berbeda (air vs udara)</li>
-    <li>Batas kompressibilitas</li>
+    <li>Batas kompresibilitas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada fluida sama ($\nu_m = \nu_p$), kesamaan $Re$ menuntut $v_m = v_p (L_p / L_m)$ [S2].</p>
@@ -1264,7 +1264,7 @@
     <li>Pengecekan konteks fisik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kesamaan dimensi adalah syarat *perlu*, bukan syarat *cukup*, untuk kesetaraan fisis dua besaran [S2].</p>
+  <p>Kesamaan dimensi adalah syarat <em>perlu</em>, bukan syarat <em>cukup</em>, untuk kesetaraan fisis dua besaran [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa sifat skalar/vektor dan definisi fisis sebelum menjumlahkan dua suku berdimensi sama [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1320,7 +1320,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu tulis konstanta $C$ eksplisit hingga ada bukti teori/data yang menguncinya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $T \propto \sqrt{\ell/g}$, hanya eksperimen atau PDB yang memastikan $C = 2\pi \a\approx 6{,}283$. Latihan: jelaskan mengapa analisis dimensi tak bisa membedakan luas lingkaran $\pi r^2$ dari persegi $r^2$ [S1].</p>
+  <p>Dari $T \propto \sqrt{\ell/g}$, hanya eksperimen atau PDB yang memastikan $C = 2\pi \approx 6{,}283$. Latihan: jelaskan mengapa analisis dimensi tak bisa membedakan luas lingkaran $\pi r^2$ dari persegi $r^2$ [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Metode eksperimen dibahas pada Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
@@ -1342,7 +1342,7 @@
     <li>Konsultasi hukum dasar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan variabel masukan harus *minimum dan cukup* untuk menjelaskan mekanisme fisik dominan [S2].</p>
+  <p>Himpunan variabel masukan harus <em>minimum dan cukup</em> untuk menjelaskan mekanisme fisik dominan [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek apakah tiap gaya utama (inersia, gravitasi, viskositas, tekanan) sudah diwakili dalam daftar variabel [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1425,7 +1425,7 @@
     <li>Ringkasan satuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tiap konstanta mewarisi dimensi agar sukunyanya homogen terhadap ruas kiri [S3].</p>
+  <p>Tiap konstanta mewarisi dimensi agar sukunya homogen terhadap ruas kiri [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi dimensi ruas kiri dengan dimensi peubah yang menempel di koefisien [S2].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1725,7 +1725,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversikan $1\,\text{m}^{1/3}/\text{s}$ menjadi kaki$^{1/3}$/s untuk membuktikan munculnya angka $1{,}486$ [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Cek cepat: $3{,}28084^{1/3} \a\approx 1{,}4859$, tepat menjelaskan faktor imperial pada rumus Manning. Latihan: hitung $Q$ untuk $n=0{,}015, A=2, R_h=0{,}5, S=0{,}001$ [S2].</p>
+  <p>Cek cepat: $3{,}28084^{1/3} \approx 1{,}4859$, tepat menjelaskan faktor imperial pada rumus Manning. Latihan: hitung $Q$ untuk $n=0{,}015, A=2, R_h=0{,}5, S=0{,}001$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Tabel lengkap nilai $n$ Manning berada pada Hidraulika/Teknik Sipil [S2].</p>
   <h4>Keterkaitan</h4>
@@ -1808,7 +1808,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan hukum dominan terlebih dulu, lalu gunakan kolom faktor yang sesuai [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $\lambda=10$: rasio waktu skala Froude ialah $\sqrt{10}\a\approx 3{,}16$, sedangkan gaya ialah $1.000\times$ (bila $\rho$ sama). Latihan: hitung rasio daya $P = Fv$ pada skala Froude [S2].</p>
+  <p>Pada $\lambda=10$: rasio waktu skala Froude ialah $\sqrt{10}\approx 3{,}16$, sedangkan gaya ialah $1.000\times$ (bila $\rho$ sama). Latihan: hitung rasio daya $P = Fv$ pada skala Froude [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup skala elastisitas Cauchy [S2].</p>
   <h4>Keterkaitan</h4>
@@ -1873,16 +1873,16 @@
   <p><strong>Catatan:</strong> Menyadari mengapa hasil model belum tentu identik 100% di prototipe.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mencatat sumber penyimpangan (*scale effect*) secara transparan [S2].</p>
+  <p>Pembaca mampu mencatat sumber penyimpangan (<em>scale effect</em>) secara transparan [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi *scale effect*</li>
+    <li>Definisi <em>scale effect</em></li>
     <li>Selisih $Re$ saat memakai Froude</li>
     <li>Kebutuhan faktor koreksi empiris</li>
     <li>Rentang ketidakpastian laporan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Penyimpangan ekstrapolasi (*scale effect*) muncul ketika salah satu bilangan $\Pi$ sekunder tidak dapat disamakan penuh [S2].</p>
+  <p>Penyimpangan ekstrapolasi (<em>scale effect</em>) muncul ketika salah satu bilangan $\Pi$ sekunder tidak dapat disamakan penuh [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cantumkan baik nilai $\Pi$ utama maupun selisih orde $\Pi$ sekunder pada tabel perbandingan [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1941,7 +1941,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan dimensi mata uang $C$, kuantitas $N$, dan waktu $T$, persamaan biaya $TC = F + v\cdot N$ homogen bila $[F]=C$ dan $[v]=C N^{-1}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perlakukan `Rp` persis seperti `m` atau `kg`: jangan pernah menjumlahkan `Rp/jam` dengan `Rp` tanpa mengalikan durasi [S1].</p>
+  <p>Perlakukan <code>Rp</code> persis seperti <code>m</code> atau <code>kg</code>: jangan pernah menjumlahkan <code>Rp/jam</code> dengan <code>Rp</code> tanpa mengalikan durasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Total biaya $TC = 5.000.000 + 25.000\,N$ ($5$ jt Rp + $25$ rb Rp/unit $\times$ unit). Menjumlahkan $5\,\text{jt} + 25\,\text{rb}$ tanpa mengalikan $N$ melanggar homogenitas. Latihan: uji dimensi titik impas $N^* = F/(p-v)$ [S3].</p>
   <h4>Batas Cakupan</h4>
@@ -1987,7 +1987,7 @@
   <ul>
     <li>Biaya bahan dinding $\propto k^2 \propto V^{2/3}$</li>
     <li>Biaya isi/pondasi $\propto V$</li>
-    <li>Biaya per satuan isi turun saat $V$ naik (*economies of scale*)</li>
+    <li>Biaya per satuan isi turun saat $V$ naik (<em>economies of scale</em>)</li>
     <li>Cek dimensi tiap suku</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2047,7 +2047,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan pembilang dan penyebut dinyatakan dalam mata uang dan rentang waktu identik [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika biaya energi $Rp2.400.000$/bulan dan nilai produksi $Rp12.000.000$/bulan, rasio biaya energi $= 0{,}20$ ($20\%$). Latihan: bandingkan dua cabang berbeda kapasitas [S1].</p>
+  <p>Jika biaya energi Rp2.400.000/bulan dan nilai produksi Rp12.000.000/bulan, rasio biaya energi $= 0{,}20$ ($20\%$). Latihan: bandingkan dua cabang berbeda kapasitas [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Rasio laporan keuangan pasar modal dibahas di Manajemen Keuangan [S1].</p>
   <h4>Keterkaitan</h4>
@@ -2059,7 +2059,7 @@
 
 <details>
 <summary><h2>Bab 16: Gabungan Dimensi dan Skala</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merangkum kombinasi analisis dimensi, *scaling*, dan perancangan uji model secara terpadu [S2].</p>
+<p><strong>Catatan:</strong> Bab ini merangkum kombinasi analisis dimensi, <em>scaling</em>, dan perancangan uji model secara terpadu [S2].</p>
   <details>
   <summary><h3>A. Alur lengkap dari masalah fisik hingga rencana uji model</h3></summary>
   <p><strong>Catatan:</strong> Lima langkah sistematis sebelum masuk ke laboratorium.</p>
@@ -2069,7 +2069,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Daftar variabel relevan</li>
-    <li>Susun matriks dimensi & hitung $p=n-r$</li>
+    <li>Susun matriks dimensi &amp; hitung $p=n-r$</li>
     <li>Bentuk grup $\Pi$ standar</li>
     <li>Pilih skala model dan fluida uji</li>
     <li>Siapkan rumus ekstrapolasi prototipe</li>
@@ -2115,14 +2115,14 @@
   </details>
   <details>
   <summary><h3>C. Menggabungkan analisis dimensi dengan penskalaan persamaan</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan grup $\Pi$ dari Teorema Buckingham cocok dengan koefisien hasil *nondimensionalization*.</p>
+  <p><strong>Catatan:</strong> Memastikan grup $\Pi$ dari Teorema Buckingham cocok dengan koefisien hasil <em>nondimensionalization</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mencocokkan dua jalur berbeda hingga memperoleh bilangan sama [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jalur A: Teorema Buckingham $\Pi$</li>
-    <li>Jalur B: *scaling* PDB</li>
+    <li>Jalur B: <em>scaling</em> PDB</li>
     <li>Identitas kedua himpunan parameter</li>
     <li>Pemilihan jalur tercepat</li>
   </ul>
@@ -2144,7 +2144,7 @@
   <p><strong>Catatan:</strong> Bagaimana salah ukur massa jenis atau viskositas menggeser prediksi $Re$ dan $F_p$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu melakukan analisis kepekaan relatif $\varepsilon_F \a\approx \varepsilon_\rho + 2\varepsilon_v + 2\varepsilon_L$ [S3].</p>
+  <p>Pembaca mampu melakukan analisis kepekaan relatif $\varepsilon_F \approx \varepsilon_\rho + 2\varepsilon_v + 2\varepsilon_L$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perambatan galat relatif pada perkalian pangkat</li>
@@ -2153,7 +2153,7 @@
     <li>Rentang batas atas-bawah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $F = C \rho v^2 L^2$, galat relatif kecil memenuhi $\varepsilon_F \a\approx |\varepsilon_\rho| + 2|\varepsilon_v| + 2|\varepsilon_L|$ [S3].</p>
+  <p>Untuk $F = C \rho v^2 L^2$, galat relatif kecil memenuhi $\varepsilon_F \approx |\varepsilon_\rho| + 2|\varepsilon_v| + 2|\varepsilon_L|$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan galat persen tiap variabel dengan nilai mutlak pangkatnya lalu jumlahkan sebagai batas atas konservatif [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2173,10 +2173,10 @@
   <p>Pembaca mampu menyusun dokumentasi dimensi dan skala yang siap diaudit [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Daftar variabel & dimensi SI</li>
-    <li>Matriks & grup $\Pi$</li>
+    <li>Daftar variabel &amp; dimensi SI</li>
+    <li>Matriks &amp; grup $\Pi$</li>
     <li>Tabel perbandingan model vs prototipe</li>
-    <li>Catatan keterbatasan/*scale effect*</li>
+    <li>Catatan keterbatasan/<em>scale effect</em></li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Laporan lengkap wajib mencantumkan nilai numerik setiap $\Pi_j$ di kedua kolom (Model dan Prototipe) [S1].</p>
@@ -2275,7 +2275,7 @@
   <p>Mengalikan gaya air dengan $16^2$ saja (melupakan kenaikan kecepatan kuadrat $v^2 \propto 16$) [S2].</p>
   </details>
   <details>
-  <summary><h3>D. Evaluasi batas *scale effect* akibat tegangan permukaan dan $Re$</h3></summary>
+  <summary><h3>D. Evaluasi batas <em>scale effect</em> akibat tegangan permukaan dan $Re$</h3></summary>
   <p><strong>Catatan:</strong> Memeriksa apakah tinggi muka air di model cukup tebal agar efek kapiler kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -2310,7 +2310,7 @@
   <ul>
     <li>Tabel $(L, h, v, Q, F, Fr)$ Model vs Asli</li>
     <li>Cek $Fr_m = Fr_p$</li>
-    <li>Catatan *scale effect*</li>
+    <li>Catatan <em>scale effect</em></li>
     <li>Kesiapan dasar desain</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2375,7 +2375,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $v_m$ lalu bagi dengan $c = 340$ m/s untuk menguji apakah $Ma_m$ melanggar batas aliran [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pesawat $v_p = 60$ m/s ($Ma = 0{,}176$) jika dimodelkan $1:10$ di udara biasa menuntut $v_m = 600$ m/s ($Ma = 1{,}76$, berubah menjadi supersonik!). Latihan: berapa tekanan/kerapatan udara $\rho_m/\rho_p$ agar $v_m = v_p$ [S2].</p>
+  <p>Pesawat $v_p = 60$ m/s ($Ma = 0{,}176$) jika dimodelkan $1:10$ di udara biasa menuntut $v_m = 600$ m/s ($Ma = 1{,}765$, berubah menjadi supersonik!). Latihan: berapa tekanan/kerapatan udara $\rho_m/\rho_p$ agar $v_m = v_p$ [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Desain teknis terowongan angin bertekanan tinggi di luar Buku 04 [S2].</p>
   <h4>Keterkaitan</h4>
@@ -2444,9 +2444,9 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Cek 1–2: satuan SI seragam dan homogenitas suku</li>
-    <li>Cek 3–4: argumen transenden & jumlah grup $p=n-r$</li>
-    <li>Cek 5–6: independensi grup $\Pi$ & hukum skala dominan</li>
-    <li>Cek 7: laporan *scale effect* & uji orde nyata</li>
+    <li>Cek 3–4: argumen transenden &amp; jumlah grup $p=n-r$</li>
+    <li>Cek 5–6: independensi grup $\Pi$ &amp; hukum skala dominan</li>
+    <li>Cek 7: laporan <em>scale effect</em> &amp; uji orde nyata</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Analisis lulus audit apabila seluruh suku homogen, grup $\Pi$ berdimensi $1$ dan independen, serta keterbatasan skala ditulis transparan [S1].</p>

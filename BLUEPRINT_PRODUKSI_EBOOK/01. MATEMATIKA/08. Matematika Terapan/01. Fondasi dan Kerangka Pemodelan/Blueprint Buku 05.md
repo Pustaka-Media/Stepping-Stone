@@ -4,7 +4,7 @@
 
 <p><strong>Bidang:</strong> 01. MATEMATIKA | <strong>Cabang:</strong> 08. Matematika Terapan | <strong>Rumpun:</strong> 01. Fondasi dan Kerangka Pemodelan | <strong>Berkas:</strong> Blueprint Buku 05.md</p>
 
-<p><strong>Batas Cakupan:</strong> Buku 05 membahas pemodelan eksperimen sederhana, penyusunan tabel data, perataan ulangan, serta interpolasi polinomial derajat rendah (linear, kuadratik, beda terbagi Newton, dan Lagrange) beserta analisis galat praktis; kriteria pencocokan galat (*least squares*) menjadi milik Buku 06, sedangkan inferensi regresi beserta uji statistiknya menjadi milik cabang Statistika Buku 19–23 [S1][S2].</p>
+<p><strong>Batas Cakupan:</strong> Buku 05 membahas pemodelan eksperimen sederhana, penyusunan tabel data, perataan ulangan, serta interpolasi polinomial derajat rendah (linear, kuadratik, beda terbagi Newton, dan Lagrange) beserta analisis galat praktis; kriteria pencocokan galat (<em>least squares</em>) menjadi milik Buku 06, sedangkan inferensi regresi beserta uji statistiknya menjadi milik cabang Statistika Buku 19–23 [S1][S2].</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan Percobaan dalam Pemodelan</h2></summary>
@@ -147,13 +147,13 @@
   <p>Pembaca mampu merujuk pertanyaan yang tepat ke buku yang sesuai [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Buku 05: eksperimen & interpolasi derajat rendah</li>
+    <li>Buku 05: eksperimen &amp; interpolasi derajat rendah</li>
     <li>Buku 06: kriteria pencocokan galat (least squares)</li>
     <li>Statistika Buku 19–23: regresi dan uji inferensi</li>
     <li>Konsistensi istilah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Polinomial interpolasi *wajib melewati* setiap titik $(x_i, y_i)$, berbeda dari kurva pencocokan Buku 06 yang meminimalkan galat total [S2].</p>
+  <p>Polinomial interpolasi <em>wajib melewati</em> setiap titik $(x_i, y_i)$, berbeda dari kurva pencocokan Buku 06 yang meminimalkan galat total [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah soal menuntut $P(x_i) = y_i$ tepat (Buku 05) atau meminimalkan $\sum [y_i - f(x_i)]^2$ (Buku 06) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -184,11 +184,11 @@
     <li>Kolom tanda anomali</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kolom numerik wajib memuat nama peubah dan satuan baku dalam tanda kurung, misalnya `Suhu (°C)` [S3].</p>
+  <p>Setiap kolom numerik wajib memuat nama peubah dan satuan baku dalam tanda kurung, misalnya <code>Suhu (°C)</code> [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tulis satuan satu kali di header agar tiap sel hanya berisi angka murni siap hitung [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Header benar: `Debit Q (m^3/s)` dengan sel `1,42`. Hindari menulis `1,42 m3/s` di dalam tiap sel karena menghambat pengolahan. Latihan: perbaiki satu contoh tabel acak [S3].</p>
+  <p>Header benar: <code>Debit Q (m^3/s)</code> dengan sel <code>1,42</code>. Hindari menulis <code>1,42 m3/s</code> di dalam tiap sel karena menghambat pengolahan. Latihan: perbaiki satu contoh tabel acak [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Basis data relasional besar di luar Buku 05 [S2].</p>
   <h4>Keterkaitan</h4>
@@ -216,7 +216,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika terdapat $(2; 4{,}1)$ dan $(2; 4{,}3)$, gabungkan menjadi simpul tunggal $(2; 4{,}2)$ agar penyebut $x_j - x_i$ tidak bernilai nol. Latihan: rapikan 5 baris data tak terurut [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Data multi-nilai (*hysteresis* kurva naik-turun) dipisahkan ke dua tabel [S3].</p>
+  <p>Data multi-nilai (<em>hysteresis</em> kurva naik-turun) dipisahkan ke dua tabel [S3].</p>
   <h4>Keterkaitan</h4>
   <p>Prasyarat mutlak Bab 5–8 [S2].</p>
   <h4>Kesalahan umum</h4>
@@ -249,8 +249,8 @@
   <p>Membulatkan tabel beda terbagi terlalu awal hingga merusak koefisien derajat dua [S2].</p>
   </details>
   <details>
-  <summary><h3>D. Deteksi data hilang (*missing values*) dan nilai ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Cara menandai baris kosong atau *outlier* tanpa menghapus jejak mentah.</p>
+  <summary><h3>D. Deteksi data hilang (<em>missing values</em>) dan nilai ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Cara menandai baris kosong atau <em>outlier</em> tanpa menghapus jejak mentah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memisahkan data mentah dari data terverifikasi siap hitung [S3].</p>
@@ -272,7 +272,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjaga mutu masukan Bab 14 (kalibrasi alat) [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengganti baris sensor gagal dengan angka `0` sehingga kurva anjlok tajam [S3].</p>
+  <p>Mengganti baris sensor gagal dengan angka <code>0</code> sehingga kurva anjlok tajam [S3].</p>
   </details>
   <details>
   <summary><h3>E. Ringkasan rentang dan jarak antarsimpul</h3></summary>
@@ -391,7 +391,7 @@
   <p>Pembaca mampu menyusun urutan pengukuran acak sederhana sebelum mencatat ke tabel urut [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Masalah *drift* waktu pada alat ukur</li>
+    <li>Masalah <em>drift</em> waktu pada alat ukur</li>
     <li>Urutan acak saat pengukuran</li>
     <li>Pengurutan ulang ke $x_i$ menaik saat analisis</li>
     <li>Pemeriksaan ulang titik awal di akhir sesi</li>
@@ -401,13 +401,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan pengukuran dalam urutan acak, lalu urutkan kembali berdasarkan $x_i$ menaik saat menyusun tabel Bab 2B [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Alih-alih mengukur $10, 20, 30, 40$ kg secara berurutan, ukur $30, 10, 40, 20$ lalu ulangi $10$ kg di akhir untuk cek *drift*. Latihan: susun urutan acak untuk 6 beban uji [S3].</p>
+  <p>Alih-alih mengukur $10, 20, 30, 40$ kg secara berurutan, ukur $30, 10, 40, 20$ lalu ulangi $10$ kg di akhir untuk cek <em>drift</em>. Latihan: susun urutan acak untuk 6 beban uji [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis blok acak lengkap (RCBD) milik Statistika [S1].</p>
   <h4>Keterkaitan</h4>
   <p>Mencegah bias sistematik Bab 1D [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengukur berurutan dari kecil ke besar sehingga *drift* baterai tampak seperti kelengkungan fisik [S3].</p>
+  <p>Mengukur berurutan dari kecil ke besar sehingga <em>drift</em> baterai tampak seperti kelengkungan fisik [S3].</p>
   </details>
   <details>
   <summary><h3>E. Daftar periksa kesiapan eksperimen sebelum mulai</h3></summary>
@@ -425,7 +425,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Protokol sah mencantumkan tujuan, rentang, daftar titik $x_i$, jumlah ulangan, dan kondisi kontrol [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji satu titik percobaan (*pilot point*) untuk memastikan instrumen membaca stabil sebelum seluruh seri diambil [S3].</p>
+  <p>Uji satu titik percobaan (<em>pilot point</em>) untuk memastikan instrumen membaca stabil sebelum seluruh seri diambil [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kalibrasi termometer, cek titik es ($0^\circ$C) sebagai uji awal sebelum melangkah ke seri $20, 40, 60, 80^\circ$C. Latihan: buat checklist uji kalibrasi pengukur debit [S1].</p>
   <h4>Batas Cakupan</h4>
@@ -460,14 +460,14 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Tiga ulangan pada $x=4$: $12{,}1; 11{,}9; 12{,}0$ memberi $\bar{y} = 12{,}0$. Latihan: hitung rata-rata dari $5{,}2; 5{,}4; 5{,}1; 5{,}3$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Estimator robust seperti *trimmed mean* dibahas di Statistika [S1].</p>
+  <p>Estimator robust seperti <em>trimmed mean</em> dibahas di Statistika [S1].</p>
   <h4>Keterkaitan</h4>
   <p>Mengatasi aturan simpul berbeda Bab 2B [S2].</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu ulangan terakhir saja dan membuang hasil ulangan lainnya [S3].</p>
   </details>
   <details>
-  <summary><h3>B. Rentang sebaran (*range*) dan simpangan baku sederhana</h3></summary>
+  <summary><h3>B. Rentang sebaran (<em>range</em>) dan simpangan baku sederhana</h3></summary>
   <p><strong>Catatan:</strong> Mengukur kestabilan bacaan pada setiap titik simpul.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -493,7 +493,7 @@
   <p>Membagi jumlah kuadrat dengan $r$ bukan $r-1$ pada simpangan baku sampel kecil [S3].</p>
   </details>
   <details>
-  <summary><h3>C. Ketidakpastian rata-rata (*standard error* sederhana)</h3></summary>
+  <summary><h3>C. Ketidakpastian rata-rata (<em>standard error</em> sederhana)</h3></summary>
   <p><strong>Catatan:</strong> Memahami bahwa mengulang $r$ kali mengecilkan galat acak sebesar $1/\sqrt{r}$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -628,7 +628,7 @@
   <p>Menukar bobot menjadi $t y_0 + (1-t) y_1$ sehingga hasil condong ke sisi berlawanan [S3].</p>
   </details>
   <details>
-  <summary><h3>C. Interpolasi linear sepotong-sepotong (*piecewise linear*)</h3></summary>
+  <summary><h3>C. Interpolasi linear sepotong-sepotong (<em>piecewise linear</em>)</h3></summary>
   <p><strong>Catatan:</strong> Menghubungkan banyak simpul menjadi garis patah berurutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -641,7 +641,7 @@
     <li>Stabil terhadap osilasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi *piecewise linear* memakai garis lurus berbeda pada tiap interval $[x_i, x_{i+1}]$ sehingga tetap kontinu di seluruh $[x_0, x_n]$ [S2].</p>
+  <p>Fungsi <em>piecewise linear</em> memakai garis lurus berbeda pada tiap interval $[x_i, x_{i+1}]$ sehingga tetap kontinu di seluruh $[x_0, x_n]$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari indeks $i$ sehingga $x_i \le x \le x_{i+1}$, lalu terapkan rumus Bab 5A hanya pada pasangan itu [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -654,7 +654,7 @@
   <p>Menghitung kemiringan dari ujung awal $(x_0, y_0)$ dan akhir $(x_n, y_n)$ saja [S2].</p>
   </details>
   <details>
-  <summary><h3>D. Interpolasi balik (*inverse linear interpolation*)</h3></summary>
+  <summary><h3>D. Interpolasi balik (<em>inverse linear interpolation</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mencari nilai $x$ ketika nilai target $y^*$ diketahui.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -815,16 +815,16 @@
   <p>Menghitung koreksi $b_2$ tetapi lupa menambahkannya ke $P_1(x)$ [S2].</p>
   </details>
   <details>
-  <summary><h3>E. Kewaspadaan *overshoot* pada parabola dekat titik puncak</h3></summary>
+  <summary><h3>E. Kewaspadaan <em>overshoot</em> pada parabola dekat titik puncak</h3></summary>
   <p><strong>Catatan:</strong> Ketika interpolasi kuadratik melampaui nilai batas fisik data.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mendeteksi lonjakan tak wajar $P_2(x)$ di dekat perubahan curam [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Fenomena *overshoot* di luar $[y_{\min}, y_{\max}]$</li>
+    <li>Fenomena <em>overshoot</em> di luar $[y_{\min}, y_{\max}]$</li>
     <li>Contoh kurva tangga/monoton</li>
-    <li>Mengapa $P_1$ tidak pernah *overshoot*</li>
+    <li>Mengapa $P_1$ tidak pernah <em>overshoot</em></li>
     <li>Tindakan: kembali ke linear atau tambah titik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -880,7 +880,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bentuk $P_n(x) = \sum_{k=0}^n f[x_0,\dots,x_k]\prod_{j=0}^{k-1}(x-x_j)$</li>
-    <li>Sifat bertahap (*incremental*)</li>
+    <li>Sifat bertahap (<em>incremental</em>)</li>
     <li>Mudah menambah satu titik baru</li>
     <li>Evaluasi efisien bersarang (Horner)</li>
   </ul>
@@ -1046,7 +1046,7 @@
     <li>Konfirmasi $P_{\text{Newton}}(x) \equiv P_{\text{Lagrange}}(x)$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $n+1$ simpul berbeda, terdapat *tepat satu* polinomial berderajat $\le n$ yang melewati seluruh titik $(x_k, y_k)$ [S2].</p>
+  <p>Untuk $n+1$ simpul berbeda, terdapat <em>tepat satu</em> polinomial berderajat $\le n$ yang melewati seluruh titik $(x_k, y_k)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan Newton untuk menghitung dan Lagrange pada satu titik sebagai uji silang independen [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1159,7 +1159,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selesaikan pertidaksamaan $M_2 h^2 / 8 \le \varepsilon$ terhadap $h$ untuk merencanakan tabel [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $e^x$ di $[0,1]$ ($M_2 = e \a\approx 2{,}7183$) dan target $\varepsilon = 0{,}001$: $h \le \sqrt{8(0{,}001)/e} \a\approx 0{,}054$. Latihan: hitung $h$ jika memakai kuadratik [S2].</p>
+  <p>Untuk $e^x$ di $[0,1]$ ($M_2 = e \approx 2{,}7183$) dan target $\varepsilon = 0{,}001$: $h \le \sqrt{8(0{,}001)/e} \approx 0{,}054$. Latihan: hitung $h$ jika memakai kuadratik [S2].</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus berlaku hanya bila fungsi cukup mulus ($C^{n+1}$) [S2].</p>
   <h4>Keterkaitan</h4>
@@ -1207,7 +1207,7 @@
     <li>Pelaporan estimasi galat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada data eksperimen mulus tanpa rumus tertutup, $|E_n(x)| \a\approx |f[x_0,\dots,x_{n+1}] \prod_{k=0}^n (x-x_k)|$ [S2].</p>
+  <p>Pada data eksperimen mulus tanpa rumus tertutup, $|E_n(x)| \approx |f[x_0,\dots,x_{n+1}] \prod_{k=0}^n (x-x_k)|$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung satu tingkat derajat lebih tinggi di titik $x$ yang sama dan pakai selisihnya sebagai taksiran galat [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1239,7 +1239,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Jika sensor berderau $s=0{,}1$ dan $|P_2 - P_1| = 0{,}005$, menaikkan ke derajat 3 hanya memperbesar penguatan derau. Latihan: putuskan derajat tepat saat $s=0{,}002$ dan $|P_2 - P_1| = 0{,}05$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Teori *smoothing spline* dibahas pada Buku 06 [S2].</p>
+  <p>Teori <em>smoothing spline</em> dibahas pada Buku 06 [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 9 menuju tabel beda terbagi Bab 10 [S1].</p>
   <h4>Kesalahan umum</h4>
@@ -1346,7 +1346,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa magnitudo maksimum tiap kolom baru sebelum memutuskan membuat kolom berikutnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila kolom orde 2 bernilai `[0.001, -0.001]` pada data bernilai ribuan, interpolasi linear sudah sangat presisi. Latihan: tentukan kapan berhenti pada tabel debit [S3].</p>
+  <p>Bila kolom orde 2 bernilai <code>[0.001, -0.001]</code> pada data bernilai ribuan, interpolasi linear sudah sangat presisi. Latihan: tentukan kapan berhenti pada tabel debit [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Pemilihan derajat berbasis AIC/BIC berada di Statistika [S1].</p>
   <h4>Keterkaitan</h4>
@@ -1439,7 +1439,7 @@
   </details>
   <details>
   <summary><h3>C. Mengabaikan derau data dan memaksa kurva melewati semua titik</h3></summary>
-  <p><strong>Catatan:</strong> Gejala *overfitting* pada interpolasi derajat tinggi.</p>
+  <p><strong>Catatan:</strong> Gejala <em>overfitting</em> pada interpolasi derajat tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengenali kapan harus beralih ke pencocokan Buku 06 [S1].</p>
@@ -1447,7 +1447,7 @@
   <ul>
     <li>Kurva bergetar naik-turun di antara simpul</li>
     <li>Sensitivitas tinggi terhadap 0,1% perubahan $y$</li>
-    <li>Alternatif derajat rendah atau *least squares*</li>
+    <li>Alternatif derajat rendah atau <em>least squares</em></li>
     <li>Kriteria pemilih</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1457,7 +1457,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Menarik polinomial derajat 8 melewati 9 titik bacaan suhu yang berfluktuasi $\pm 0{,}5^\circ$C menciptakan puncak palsu di antara jam ukur. Latihan: sebutkan dua solusi lebih aman [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Algoritma *least squares* lengkap ada di Buku 06 [S2].</p>
+  <p>Algoritma <em>least squares</em> lengkap ada di Buku 06 [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Pengingat Bab 1E dan Bab 9E [S3].</p>
   <h4>Kesalahan umum</h4>
@@ -1499,11 +1499,11 @@
   <ul>
     <li>Perbesaran galat saat dibagi $x_{i+k}-x_i$ kecil</li>
     <li>Aturan simpan $\ge 6$ desimal</li>
-    <li>Dampak *catastrophic cancellation*</li>
+    <li>Dampak <em>catastrophic cancellation</em></li>
     <li>Pembulatan hanya di output akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengurangan dua beda terbagi hampir sama yang sudah dibulatkan kehilangan angka penting (*cancellation*) [S2].</p>
+  <p>Pengurangan dua beda terbagi hampir sama yang sudah dibulatkan kehilangan angka penting (<em>cancellation</em>) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Simpan seluruh desimal di kalkulator/spreadsheet selama menyusun tabel, lalu bulatkan hanya $P_n(x)$ akhir [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1551,7 +1551,7 @@
   <p><strong>Catatan:</strong> Menemukan interval pengapit $[x_i, x_{i+1}]$ yang tepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengerjakan *piecewise linear* tanpa salah baris [S2].</p>
+  <p>Pembaca mampu mengerjakan <em>piecewise linear</em> tanpa salah baris [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tabel 6–8 baris</li>
@@ -1573,7 +1573,7 @@
   <p>Salah memilih $[2,5]$ untuk target $x=7$ [S2].</p>
   </details>
   <details>
-  <summary><h3>C. Latihan interpolasi balik (*inverse*)</h3></summary>
+  <summary><h3>C. Latihan interpolasi balik (<em>inverse</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mencari $x$ dari nilai target $y^*$ pada data monoton.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1753,7 +1753,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Simpul $[0, 1, 2, 3, 4, 5]$, target $x=3{,}2$: jendela $(2,3,4)$ memberi $|\omega| = 0{,}192$; jendela $(3,4,5)$ memberi $0{,}288$. Maka pilih $(2,3,4)$. Latihan: uji target $x=3{,}7$ [S2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak memakai *cubic spline* [S2].</p>
+  <p>Tidak memakai <em>cubic spline</em> [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Latihan Bab 6C [S1].</p>
   <h4>Kesalahan umum</h4>
@@ -1761,7 +1761,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan membandingkan hasil linear vs kuadratik</h3></summary>
-  <p><strong>Catatan:</strong> Menilai besarnya koreksi kelengkungan dan bahaya *overshoot*.</p>
+  <p><strong>Catatan:</strong> Menilai besarnya koreksi kelengkungan dan bahaya <em>overshoot</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memutuskan apakah $P_2$ lebih baik daripada $P_1$ pada tiga data uji [S2].</p>
@@ -1769,7 +1769,7 @@
   <ul>
     <li>Hitung $P_1(x)$ dan $P_2(x)$ berdampingan</li>
     <li>Catat selisih $|P_2-P_1|$</li>
-    <li>Periksa apakah terjadi *overshoot*</li>
+    <li>Periksa apakah terjadi <em>overshoot</em></li>
     <li>Kesimpulan akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -1783,7 +1783,7 @@
   <h4>Keterkaitan</h4>
   <p>Sintesis Bab 5–8 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan peringatan *overshoot* saat memilih parabola [S2].</p>
+  <p>Mengabaikan peringatan <em>overshoot</em> saat memilih parabola [S2].</p>
   </details>
 </details>
 
@@ -1801,7 +1801,7 @@
     <li>Standar acuan terkalibrasi</li>
     <li>Rentang $[x_{\min}, x_{\max}]$</li>
     <li>Minimal 3 ulangan tiap titik</li>
-    <li>Pencegahan *drift* suhu</li>
+    <li>Pencegahan <em>drift</em> suhu</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva kalibrasi memetakan pembacaan mentah sensor ($x$) ke nilai fisik benar ($y$) [S3].</p>
@@ -1818,7 +1818,7 @@
   </details>
   <details>
   <summary><h3>B. Mengolah ulangan dan memeriksa bias titik nol</h3></summary>
-  <p><strong>Catatan:</strong> Merata-ratakan bacaan serta memisahkan *zero offset*.</p>
+  <p><strong>Catatan:</strong> Merata-ratakan bacaan serta memisahkan <em>zero offset</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung $\bar{y}_i, s_i$ dan mengoreksi geseran nol [S3].</p>
@@ -1830,17 +1830,17 @@
     <li>Verifikasi stabilitas $s_i$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Koreksi *offset* menggeser seluruh bacaan sebesar $-b_0$ agar titik nol sesuai acuan [S3].</p>
+  <p>Koreksi <em>offset</em> menggeser seluruh bacaan sebesar $-b_0$ agar titik nol sesuai acuan [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa titik $0$ terlebih dulu sebelum menyusun tabel beda terbagi kalibrasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika saat $0$ kPa sensor konsisten membaca $1{,}2$ mV, maka nilai terkalibrasi dikurangi *offset* $1{,}2$ mV sebelum interpolasi. Latihan: hitung ulang 3 titik setelah koreksi *offset* [S3].</p>
+  <p>Jika saat $0$ kPa sensor konsisten membaca $1{,}2$ mV, maka nilai terkalibrasi dikurangi <em>offset</em> $1{,}2$ mV sebelum interpolasi. Latihan: hitung ulang 3 titik setelah koreksi <em>offset</em> [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Kompensasi suhu otomatis mikrokontroler di luar Buku 05 [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Penerapan Bab 1D dan Bab 4A–B [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan *offset* nol sehingga seluruh hasil bacaan bias tetap [S3].</p>
+  <p>Mengabaikan <em>offset</em> nol sehingga seluruh hasil bacaan bias tetap [S3].</p>
   </details>
   <details>
   <summary><h3>C. Membangun kurva kalibrasi linear vs kuadratik</h3></summary>
@@ -1869,7 +1869,7 @@
   <p>Memilih metode semata dari teori tanpa mengujinya pada satu titik cek independen [S2].</p>
   </details>
   <details>
-  <summary><h3>D. Pembacaan balik (*inverse*) saat sensor dipakai di lapangan</h3></summary>
+  <summary><h3>D. Pembacaan balik (<em>inverse</em>) saat sensor dipakai di lapangan</h3></summary>
   <p><strong>Catatan:</strong> Mengonversi tegangan terbaca di lapangan kembali menjadi tekanan kPa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1912,7 +1912,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ringkas semua hasil dalam satu tabel standar disertai catatan larangan ekstrapolasi [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan mencantumkan: 'Rentang 0–100 kPa, kuadratik Newton, galat titik cek $0{,}001$ V ($\a\approx 0{,}02$ kPa), dilarang ekstrapolasi.' Latihan: buat ringkasan untuk sensor suhu [S1].</p>
+  <p>Ringkasan mencantumkan: 'Rentang 0–100 kPa, kuadratik Newton, galat titik cek $0{,}001$ V ($\approx 0{,}02$ kPa), dilarang ekstrapolasi.' Latihan: buat ringkasan untuk sensor suhu [S1].</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 14 menuju menaksir nilai antara Bab 15 [S3].</p>
   <h4>Keterkaitan</h4>
@@ -1965,7 +1965,7 @@
     <li>Penggunaan praktis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada fungsi cekung atas ($f'' > 0$), garis tali busur $P_1(x)$ selalu berada di *atas* kurva sejati $f(x)$ [S2].</p>
+  <p>Pada fungsi cekung atas ($f'' > 0$), garis tali busur $P_1(x)$ selalu berada di <em>atas</em> kurva sejati $f(x)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Lihat tanda beda kedua di sekitar segmen untuk segera tahu arah bias interpolasi linear [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1987,7 +1987,7 @@
   <ul>
     <li>Hitung $P_1$ dan $P_2$</li>
     <li>Catat rentang perubahan</li>
-    <li>Taksiran galat $\a\approx |P_2-P_1|$</li>
+    <li>Taksiran galat $\approx |P_2-P_1|$</li>
     <li>Kapan menambah $P_3$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2087,7 +2087,7 @@
   <p>Memakai angka interpolasi pas-pasan sebagai batas desain tanpa margin galat [S1].</p>
   </details>
   <details>
-  <summary><h3>B. Menentukan nilai ambang (*threshold*) via interpolasi balik</h3></summary>
+  <summary><h3>B. Menentukan nilai ambang (<em>threshold</em>) via interpolasi balik</h3></summary>
   <p><strong>Catatan:</strong> Mencari titik operasi maksimum sebelum parameter melampaui batas izin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -2182,9 +2182,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa rasio $s/|\Delta y|$ dan jumlah titik $n$ sebelum memaksakan interpolasi [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 50 titik sensor harian yang berfluktuasi acak, pencocokan *least squares* Buku 06 jauh lebih berguna dibanding polinomial derajat 49. Latihan: putuskan Buku 05 vs 06 untuk dua kasus baru [S1].</p>
+  <p>Untuk 50 titik sensor harian yang berfluktuasi acak, pencocokan <em>least squares</em> Buku 06 jauh lebih berguna dibanding polinomial derajat 49. Latihan: putuskan Buku 05 vs 06 untuk dua kasus baru [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail metode *least squares* menjadi isi Buku 06 [S2].</p>
+  <p>Detail metode <em>least squares</em> menjadi isi Buku 06 [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 16 menuju gabungan Bab 17 [S1].</p>
   <h4>Kesalahan umum</h4>
@@ -2211,7 +2211,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ambang $|P_2 - P_1| \le \varepsilon$ memisahkan zona linear dari zona yang memerlukan koreksi kuadratik [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai setiap segmen `[L]` (linear) atau `[K]` (kuadratik) sebelum memproses banyak titik target [S3].</p>
+  <p>Tandai setiap segmen <code>[L]</code> (linear) atau <code>[K]</code> (kuadratik) sebelum memproses banyak titik target [S3].</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kurva kalibrasi yang lurus di $0$–$60$ namun melengkung di $60$–$100$, cukup gunakan linear di bawah $60$ dan kuadratik di atas $60$. Latihan: tandai zona pada 6 titik contoh [S2].</p>
   <h4>Batas Cakupan</h4>
@@ -2258,27 +2258,27 @@
     <li>Hitung $P_1(x)$ lebih dulu</li>
     <li>Hitung koreksi $b_2(x-x_0)(x-x_1)$</li>
     <li>Jika kecil, cukup $P_1$; jika besar, terima $P_2$</li>
-    <li>Uji *overshoot*</li>
+    <li>Uji <em>overshoot</em></li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $|b_2(x-x_0)(x-x_1)| \le \varepsilon$, koreksi kuadratik tidak signifikan sehingga $P_1$ sudah memadai [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung suku koreksi terlebih dahulu sebelum mengevaluasi apakah perlu beralih ke kuadratik [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila toleransi $\varepsilon = 0{,}05$ dan koreksi kuadratik di $x$ hanya $0{,}01$, hasil linear diterima. Jika koreksi $0{,}28$ dan bebas *overshoot*, terima $P_2$. Latihan: terapkan pada dua titik uji [S3].</p>
+  <p>Bila toleransi $\varepsilon = 0{,}05$ dan koreksi kuadratik di $x$ hanya $0{,}01$, hasil linear diterima. Jika koreksi $0{,}28$ dan bebas <em>overshoot</em>, terima $P_2$. Latihan: terapkan pada dua titik uji [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas toleransi adaptif integrasi numerik [S2].</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan Bab 6B dan Bab 9D [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan uji *overshoot* ketika menerima $P_2$ [S3].</p>
+  <p>Mengabaikan uji <em>overshoot</em> ketika menerima $P_2$ [S3].</p>
   </details>
   <details>
-  <summary><h3>D. Menghindari *overshoot* dengan kembali ke linear (*fallback*)</h3></summary>
+  <summary><h3>D. Menghindari <em>overshoot</em> dengan kembali ke linear (<em>fallback</em>)</h3></summary>
   <p><strong>Catatan:</strong> Pengaman praktis ketika parabola melampaui batas fisik lokal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan aturan *fallback* ke $P_1(x)$ secara konsisten [S3].</p>
+  <p>Pembaca mampu menerapkan aturan <em>fallback</em> ke $P_1(x)$ secara konsisten [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Deteksi keluar dari $[y_{\min}, y_{\max}]$ lokal</li>
@@ -2287,11 +2287,11 @@
     <li>Catat alasan di log</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan *fallback* mengembalikan taksiran ke $P_1(x)$ setiap kali $P_2(x)$ melanggar batas fisik atau monotonisitas tegas [S3].</p>
+  <p>Aturan <em>fallback</em> mengembalikan taksiran ke $P_1(x)$ setiap kali $P_2(x)$ melanggar batas fisik atau monotonisitas tegas [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sertakan satu cek `if P2 di luar batas: pakai P1` pada lembar kerja Anda [S1].</p>
+  <p>Sertakan satu cek <code>if P2 di luar batas: pakai P1</code> pada lembar kerja Anda [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada data konsentrasi monoton $(0,0), (1,8), (2,8)$, $P_2(1{,}5)=9$ (melampaui batas 8); aturan *fallback* mengembalikannya ke $P_1(1{,}5)=8$. Latihan: terapkan pada $(0,0),(1,1),(2,1)$ [S3].</p>
+  <p>Pada data konsentrasi monoton $(0,0), (1,8), (2,8)$, $P_2(1{,}5)=9$ (melampaui batas 8); aturan <em>fallback</em> mengembalikannya ke $P_1(1{,}5)=8$. Latihan: terapkan pada $(0,0),(1,1),(2,1)$ [S3].</p>
   <h4>Batas Cakupan</h4>
   <p>Filter monotonisasi PCHIP berada di luar lingkup Buku 05 [S2].</p>
   <h4>Keterkaitan</h4>
@@ -2307,7 +2307,7 @@
   <p>Pembaca mampu memilih strategi hibrida tepat dalam satu lirikan [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Baris data lurus ($\Delta^2 y \a\approx 0$)</li>
+    <li>Baris data lurus ($\Delta^2 y \approx 0$)</li>
     <li>Baris data melengkung mulus</li>
     <li>Baris dekat batas fisik/berderau</li>
     <li>Baris banyak titik ($n>15$)</li>
@@ -2329,7 +2329,7 @@
 
 <details>
 <summary><h2>Bab 18: Kajian Kasus Tabel Debit Sungai</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup menyatukan penyusunan tabel, interpolasi linear, kuadratik Newton, Lagrange, dan analisis galat pada kurva debit sungai (*rating curve*) [S2].</p>
+<p><strong>Catatan:</strong> Bab penutup menyatukan penyusunan tabel, interpolasi linear, kuadratik Newton, Lagrange, dan analisis galat pada kurva debit sungai (<em>rating curve</em>) [S2].</p>
   <details>
   <summary><h3>A. Penyusunan tabel tinggi muka air ($h$) vs debit ($Q$)</h3></summary>
   <p><strong>Catatan:</strong> Merapikan data hasil pengukuran lapangan menjadi tabel simpul bersih.</p>
@@ -2344,7 +2344,7 @@
     <li>Kesiapan tabel</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kurva debit (*stage-discharge*) memetakan tinggi muka air $h$ ke debit sungai $Q(h)$ yang monoton naik [S3].</p>
+  <p>Kurva debit (<em>stage-discharge</em>) memetakan tinggi muka air $h$ ke debit sungai $Q(h)$ yang monoton naik [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan $h_i$ menaik, gabungkan ulangan di $h$ sama, dan catat jarak $\Delta h_i$ antar-simpul [S1].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2370,7 +2370,7 @@
     <li>Arah bias cekung ke atas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena kurva debit sungai umumnya cekung ke atas ($Q \propto h^p, p>1$), interpolasi linear cenderung sedikit *terlalu tinggi* [S2].</p>
+  <p>Karena kurva debit sungai umumnya cekung ke atas ($Q \propto h^p, p>1$), interpolasi linear cenderung sedikit <em>terlalu tinggi</em> [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung rata-rata pada titik tengah $[1{,}5; 2{,}5]$ lalu catat arah biasnya [S3].</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2448,7 +2448,7 @@
     <li>Cek 7: kewajaran fisik, koreksi kelengkungan, dan batas Buku 06</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan lulus audit apabila seluruh simpul bersih, metode bebas *overshoot*, dan uji silang dua bentuk polinomial cocok [S1].</p>
+  <p>Laporan lulus audit apabila seluruh simpul bersih, metode bebas <em>overshoot</em>, dan uji silang dua bentuk polinomial cocok [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Centang ketujuh cek berurutan sebelum menyerahkan tabel interpolasi atau kurva kalibrasi [S3].</p>
   <h4>Contoh &amp; latihan</h4>
