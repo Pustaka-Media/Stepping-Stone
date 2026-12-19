@@ -1474,7 +1474,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa nilai RHS baris W saat berhenti: jika W* = 0 lanjut ke Fase II; jika W* &lt; 0 (r* &gt; 0) berhenti karena tidak layak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lanjutan contoh subbab A: Iterasi 0 (basis R<sub>1</sub>, R<sub>2</sub>, s<sub>3</sub>; W=-9) pivot x<sub>1</sub> masuk, R<sub>1</sub> keluar (elem 3, rasio 1) memberi x<sub>1</sub>=1, R<sub>2</sub>=2, s<sub>3</sub>=3, W=-2. Iterasi 1 (baris W [0, -5/3, 1, 0, 7/3, 0 | -2]) pivot x<sub>2</sub> masuk, R<sub>2</sub> keluar (elem 5/3, rasio 6/5) memberi x<sub>1</sub>=3/5, x<sub>2</sub>=6/5, s<sub>3</sub>=1, W=0! Latihan: verifikasi bahwa 3(3/5)+6/5 = 3 dan 4(3/5)+3(6/5) = 6.</p>
+  <p>Lanjutan contoh subbab A: Iterasi 0 (basis R<sub>1</sub>, R<sub>2</sub>, s<sub>3</sub>; W=-9) pivot x<sub>1</sub> masuk, R<sub>1</sub> keluar (elem 3, rasio 1) memberi x<sub>1</sub>=1, R<sub>2</sub>=2, s<sub>3</sub>=3, W=-2. Iterasi 1 (urutan kolom x<sub>1</sub>, x<sub>2</sub>, e<sub>2</sub>, s<sub>3</sub>, R<sub>1</sub>, R<sub>2</sub> | RHS; baris W [0, -5/3, 1, 0, 7/3, 0 | -2]) pivot x<sub>2</sub> masuk, R<sub>2</sub> keluar (elem 5/3, rasio 6/5) memberi x<sub>1</sub>=3/5, x<sub>2</sub>=6/5, s<sub>3</sub>=1, W=0! Latihan: verifikasi bahwa 3(3/5)+6/5 = 3 dan 4(3/5)+3(6/5) = 6.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada Fase I tanpa kasus khusus peubah buatan tersisa nol di basis (dibahas di subbab E).</p>
   <h4>Keterkaitan</h4>
@@ -1663,14 +1663,14 @@
     <li>Iterasi 0 (R<sub>1</sub>, R<sub>2</sub>, s<sub>3</sub>): x<sub>1</sub> masuk, R<sub>1</sub> keluar (elem 3, rasio 1).</li>
     <li>Iterasi 1 (x<sub>1</sub>, R<sub>2</sub>, s<sub>3</sub>): x<sub>2</sub> masuk, R<sub>2</sub> keluar (elem 5/3, rasio 6/5).</li>
     <li>Iterasi 2 (x<sub>1</sub>, x<sub>2</sub>, s<sub>3</sub>): seluruh R keluar; baris W memberi -1/5 pada e<sub>2</sub>, e<sub>2</sub> masuk, s<sub>3</sub> keluar.</li>
-    <li>Iterasi 3 (x<sub>1</sub>, x<sub>2</sub>, e<sub>2</sub>): baris W optimal [0, 0, 0, 1/5, M-3/5, M-1/5 | -17/5].</li>
+    <li>Iterasi 3 (x<sub>1</sub>, x<sub>2</sub>, e<sub>2</sub>): baris W optimal (kolom x<sub>1</sub>, x<sub>2</sub>, e<sub>2</sub>, s<sub>3</sub>, R<sub>1</sub>, R<sub>2</sub> | RHS) [0, 0, 0, 1/5, M - 7/5, M | -17/5].</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah seluruh peubah buatan keluar dari basis, koefisien M pada kolom variabel asli dan RHS baris W selalu tepat 0.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek baris W akhir: pada kolom x, e, s, dan RHS tidak boleh ada M tersisa; jika optimal dan R<sub>i</sub> = 0, baca Min Z* = -RHS<sub>W</sub>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada akhir iterasi 3 contoh Bab 11–12, diperoleh VB: x<sub>1</sub> = 2/5, x<sub>2</sub> = 9/5, e<sub>2</sub> = 1, dan Min Z* = 17/5 = 3,4 (identik dengan Dua Fase!). Perhatikan koefisien kolom R<sub>1</sub> dan R<sub>2</sub> di baris W akhir bernilai positif (M - 3/5 &gt; 0 dan M - 1/5 &gt; 0). Latihan: sebutkan perbedaan jumlah tabel antara Dua Fase dan Big-M pada contoh ini.</p>
+  <p>Pada akhir iterasi 3 contoh Bab 11–12, diperoleh VB: x<sub>1</sub> = 2/5, x<sub>2</sub> = 9/5, e<sub>2</sub> = 1, dan Min Z* = 17/5 = 3,4 (identik dengan Dua Fase!). Perhatikan koefisien kolom R<sub>1</sub> dan R<sub>2</sub> di baris W akhir bernilai positif (M - 7/5 &gt; 0 dan M &gt; 0). Latihan: sebutkan perbedaan jumlah tabel antara Dua Fase dan Big-M pada contoh ini.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup implementasi numerik perangkat lunak.</p>
   <h4>Keterkaitan</h4>
