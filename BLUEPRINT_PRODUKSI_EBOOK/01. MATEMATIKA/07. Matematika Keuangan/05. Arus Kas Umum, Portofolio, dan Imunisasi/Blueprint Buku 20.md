@@ -4,12 +4,12 @@
 
 <h2>Daftar Bab Buku 20</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas pengukuran kinerja investasi: return periode kepemilikan (HPR), rata-rata aritmetika vs geometrik, *money-weighted rate of return* (MWRR/Dietz), *time-weighted rate of return* (TWRR/NAB), perbandingan dua ukuran dan *behavior gap*, return portofolio multi-aset dan *drift*, indeks pasar (harga, kapitalisasi, bobot sama), return nominal vs riil (Fisher), pengantar risiko/Sharpe Ratio, serta kajian kasus laporan kinerja reksa dana. Evaluasi proyek NPV/IRR menjadi milik Buku 19; estimasi statistik variansi/korelasi milik cabang Statistika; teori portofolio *mean-variance* dan CAPM menjadi milik Buku 21; imunisasi menjadi milik Buku 24.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas pengukuran kinerja investasi: return periode kepemilikan (HPR), rata-rata aritmetika vs geometrik, <em>money-weighted rate of return</em> (MWRR/Dietz), <em>time-weighted rate of return</em> (TWRR/NAB), perbandingan dua ukuran dan <em>behavior gap</em>, return portofolio multi-aset dan <em>drift</em>, indeks pasar (harga, kapitalisasi, bobot sama), return nominal vs riil (Fisher), pengantar risiko/Sharpe Ratio, serta kajian kasus laporan kinerja reksa dana. Evaluasi proyek NPV/IRR menjadi milik Buku 19; estimasi statistik variansi/korelasi milik cabang Statistika; teori portofolio <em>mean-variance</em> dan CAPM menjadi milik Buku 21; imunisasi menjadi milik Buku 24.</p>
 
 <p><strong>Rujukan Utama:</strong></p>
 <ul>
   <li><strong>[S1]</strong> Broverman, S. A. (2017). <em>Mathematics of Investment and Credit</em> (7th ed.). ACTEX Learning. ISBN 978-1-63588-221-6. Ch. 5 (§5.2.1 <em>Dollar-Weighted Rate of Return</em>, §5.2.2 <em>Time-Weighted Rate of Return</em>, §5.3).</li>
-  <li><strong>[S2]</strong> Bodie, Z., Kane, A., &amp; Marcus, A. J. <em>Investments</em>. McGraw-Hill. (<em>Portfolio Returns, Arithmetic vs. Geometric Average, Real vs. Nominal Returns, Market Indexes</em>).</li>
+  <li><strong>[S2]</strong> Bodie, Z., Kane, A., &amp; Marcus, A. J. (2018). <em>Investments</em> (11th ed., Ch. 2, Ch. 5, &amp; Ch. 24). McGraw-Hill. (<em>Portfolio Returns, Arithmetic vs. Geometric Average, Real vs. Nominal Returns, Market Indexes</em>).</li>
   <li><strong>[S3]</strong> Kellison, S. G. (2009). <em>The Theory of Interest</em> (3rd ed.). McGraw-Hill. Ch. 5 (<em>Dollar-Weighted &amp; Time-Weighted Yield Rates</em>).</li>
 </ul>
 
@@ -24,7 +24,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung HPR dengan memasukkan perubahan harga sekaligus pendapatan tunai.</p>
   <h4>Poin bahasan</h4>
-  <p>Komponen *capital gain/loss* dan *income yield*; rumus dasar HPR. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Komponen <em>capital gain/loss</em> dan <em>income yield</em>; rumus dasar HPR. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$HPR = \dfrac{P_1 - P_0 + D_1}{P_0}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -63,12 +63,12 @@
 
   <details>
   <summary><h3>C. Dampak setoran dan penarikan eksternal</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa `B/A - 1` gagal ketika investor menambah atau menarik dana di tengah tahun.</p>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa <code>B/A - 1</code> gagal ketika investor menambah atau menarik dana di tengah tahun.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memisahkan pertumbuhan hasil investasi dari penambahan modal segar.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *external cash flow* $C_t$; total bunga diperoleh $I = B - A - \sum C_t$. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Definisi <em>external cash flow</em> $C_t$; total bunga diperoleh $I = B - A - \sum C_t$. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$I = B_{\text{akhir}} - A_{\text{awal}} - \sum C_t$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -85,7 +85,7 @@
 
   <details>
   <summary><h3>D. Menandai garis waktu portofolio</h3></summary>
-  <p><strong>Catatan:</strong> Menggambar diagram saldo sebelum (*pre-cashflow*) dan sesudah (*post-cashflow*) arus eksternal.</p>
+  <p><strong>Catatan:</strong> Menggambar diagram saldo sebelum (<em>pre-cashflow</em>) dan sesudah (<em>post-cashflow</em>) arus eksternal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menata tanggal valuasi tepat sebelum setiap setoran atau penarikan.</p>
@@ -170,7 +170,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Awal 100jt, setor +40jt di $t=0{,}25$, tarik -20jt di $t=0{,}75$, akhir 132jt: $I = 12$jt, penyebut $= 100 + 40(0{,}75) - 20(0{,}25) = 125$jt $\implies i \approx 9{,}60\%$. Latihan: Ulangi bila setoran +40jt digeser ke $t=0{,}75$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Metode *Modified Dietz* harian lanjutan cukup disinggung konsepnya.</p>
+  <p>Metode <em>Modified Dietz</em> harian lanjutan cukup disinggung konsepnya.</p>
   <h4>Keterkaitan</h4>
   <p>Mempercepat perhitungan Subbab 2.A; diuji ketepatannya di Subbab 2.C.</p>
   <h4>Kesalahan umum</h4>
@@ -204,7 +204,7 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa dua investor di reksa dana yang sama bisa punya MWRR sangat berbeda.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menunjukkan efek *market timing* investor pada angka MWRR.</p>
+  <p>Pembaca mampu menunjukkan efek <em>market timing</em> investor pada angka MWRR.</p>
   <h4>Poin bahasan</h4>
   <p>Kasus masuk saat puncak vs masuk saat dasar pasar. Sumber: [S1] Broverman (2017) §5.2.1; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -240,7 +240,7 @@
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 2; membuka TWRR di Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis penarikan sebagai angka positif pada rumus `B - A - C`.</p>
+  <p>Menulis penarikan sebagai angka positif pada rumus <code>B - A - C</code>.</p>
   </details>
 
   <details>
@@ -248,7 +248,7 @@
   <p><strong>Catatan:</strong> Mengenal penyempurnaan bobot hari eksak pada penyebut MWRR.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengganti `0,5` atau pecahan kasar dengan proporsi hari tepat `(T - d_k) / T`.</p>
+  <p>Pembaca mampu mengganti <code>0,5</code> atau pecahan kasar dengan proporsi hari tepat <code>(T - d_k) / T</code>.</p>
   <h4>Poin bahasan</h4>
   <p>Notasi $w_k = (T - d_k)/T$ dalam kalender aktual. Sumber: [S1] Broverman (2017) §5.2.1; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -258,7 +258,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setoran pada hari ke-90 dari 365 hari memiliki bobot $w_k = 275/365 = 0{,}7534$. Latihan: Hitung bobot untuk hari ke-200 dari 365 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas *linked Modified Dietz* harian otomatis.</p>
+  <p>Tidak membahas <em>linked Modified Dietz</em> harian otomatis.</p>
   <h4>Keterkaitan</h4>
   <p>Memperhalus rumus Bab 2.B; mengarah ke TWRR Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -300,7 +300,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung TWRR menggunakan perkalian faktor $(1 + r_j)$.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus *geometric linking* standar industri reksa dana dan GIPS. Sumber: [S1] Broverman (2017) §5.2.2; [S3] Kellison (2009) Ch. 5.</p>
+  <p>Rumus <em>geometric linking</em> standar industri reksa dana dan GIPS. Sumber: [S1] Broverman (2017) §5.2.2; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$TWRR = \prod_{j=1}^{m} (1 + r_j) - 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -320,7 +320,7 @@
   <p><strong>Catatan:</strong> Mengubah TWRR kumulatif 6 bulan atau 3 tahun menjadi laju tahunan efektif (CAGR).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu melakukan *annualizing* memakai pangkat $1/T$ (untuk $T \ge 1$ tahun).</p>
+  <p>Pembaca mampu melakukan <em>annualizing</em> memakai pangkat $1/T$ (untuk $T \ge 1$ tahun).</p>
   <h4>Poin bahasan</h4>
   <p>Rumus CAGR; peringatan kehati-hatian bila menyetahunkan periode sangat pendek ($\lt 1$ tahun). Sumber: [S1] Broverman (2017) §5.2.2; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -364,9 +364,9 @@
   <p><strong>Catatan:</strong> Menghubungkan TWRR secara langsung dengan perubahan harga NAB/UP harian reksa dana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung TWRR langsung dari `NAB_akhir / NAB_awal - 1`.</p>
+  <p>Pembaca mampu menghitung TWRR langsung dari <code>NAB_akhir / NAB_awal - 1</code>.</p>
   <h4>Poin bahasan</h4>
-  <p>Mekanisme unit penyertaan (*unitization*); setoran baru hanya menambah jumlah unit. Sumber: [S1] Broverman (2017) §5.2.2; [S3] Kellison (2009) Ch. 5.</p>
+  <p>Mekanisme unit penyertaan (<em>unitization</em>); setoran baru hanya menambah jumlah unit. Sumber: [S1] Broverman (2017) §5.2.2; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$TWRR = \dfrac{NAB_T}{NAB_0} - 1$ (bila seluruh dividen diinvestasikan kembali ke unit).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -374,7 +374,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: NAB/UP naik dari Rp1.000 menjadi Rp1.125 $\implies TWRR = 12{,}5\%$ berapa pun jumlah nasabah yang masuk/keluar. Latihan: Hitung TWRR jika NAB/UP bergerak dari Rp1.500 ke Rp1.620.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan *subscription/redemption fee*.</p>
+  <p>Tidak membahas perhitungan <em>subscription/redemption fee</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 3; mengantar langsung ke Bab 4.</p>
   <h4>Kesalahan umum</h4>
@@ -385,7 +385,7 @@
 
 <details>
 <summary><h2>Bab 4: Perbandingan dua ukuran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan secara berdampingan MWRR dan TWRR untuk membaca efek waktu keputusan investor (*investor behavior gap*).</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan secara berdampingan MWRR dan TWRR untuk membaca efek waktu keputusan investor (<em>investor behavior gap</em>).</p>
 
   <details>
   <summary><h3>A. Kapan MWRR tepat sama dengan TWRR</h3></summary>
@@ -411,16 +411,16 @@
 
   <details>
   <summary><h3>B. Menafsirkan MWRR < TWRR dan MWRR > TWRR</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan selisih `MWRR - TWRR` sebagai indikator keberhasilan *timing* investor.</p>
+  <p><strong>Catatan:</strong> Menggunakan selisih <code>MWRR - TWRR</code> sebagai indikator keberhasilan <em>timing</em> investor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyimpulkan apakah investor menambah dana tepat sebelum pasar naik atau sebelum pasar turun.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *behavior gap* (`MWRR - TWRR`). Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Konsep <em>behavior gap</em> (<code>MWRR - TWRR</code>). Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{Timing Gap} = MWRR - TWRR$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung selisih `MWRR - TWRR`; positif berarti *timing* baik, negatif berarti *timing* buruk.</p>
+  <p>Hitung selisih <code>MWRR - TWRR</code>; positif berarti <em>timing</em> baik, negatif berarti <em>timing</em> buruk.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada kasus Bab 2–3, $MWRR = 0\%$ dan $TWRR = 9.09\% \implies \text{Gap} = -9.09\%$ (investor terlalu besar masuk sebelum penurunan). Latihan: Buat satu contoh sederhana saat $MWRR \gt TWRR$.</p>
   <h4>Batas Cakupan</h4>
@@ -455,7 +455,7 @@
 
   <details>
   <summary><h3>D. Tabel pembanding berdampingan</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan input saldo, arus kas, MWRR, TWRR, dan *gap* dalam satu tabel ringkas.</p>
+  <p><strong>Catatan:</strong> Menyajikan input saldo, arus kas, MWRR, TWRR, dan <em>gap</em> dalam satu tabel ringkas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membaca selisih kinerja secara sekilas dari satu tampilan.</p>
@@ -477,7 +477,7 @@
 
   <details>
   <summary><h3>E. Latihan cepat mendeteksi efek timing</h3></summary>
-  <p><strong>Catatan:</strong> Melatih intuisi menebak tanda `MWRR - TWRR` tanpa menghitung eksak.</p>
+  <p><strong>Catatan:</strong> Melatih intuisi menebak tanda <code>MWRR - TWRR</code> tanpa menghitung eksak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memprediksi apakah MWRR lebih tinggi atau lebih rendah dari TWRR hanya dari arah pasar dan tanggal setoran.</p>
@@ -501,7 +501,7 @@
 
 <details>
 <summary><h2>Bab 5: Hasil portofolio sederhana</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menghitung return gabungan portofolio multi-aset sebagai rata-rata tertimbang bobot modal awal, serta mencatat efek *rebalancing*.</p>
+<p><strong>Catatan:</strong> Bab ini menghitung return gabungan portofolio multi-aset sebagai rata-rata tertimbang bobot modal awal, serta mencatat efek <em>rebalancing</em>.</p>
 
   <details>
   <summary><h3>A. Bobot awal dan return portofolio 2–3 aset</h3></summary>
@@ -540,11 +540,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari Subbab 5.A (Rp100jt $\to$ Rp111jt), saham naik Rp60jt $\to$ Rp69jt sehingga bobot barunya $69/111 = 62{,}16\%$. Latihan: Hitung bobot akhir obligasi dan pastikan jumlahnya 100%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup biaya transaksi *rebalancing*.</p>
+  <p>Tidak mencakup biaya transaksi <em>rebalancing</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Menunjukkan dinamika dua periode; diterapkan di Subbab 5.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan kembali bobot awal 60/40 pada tahun kedua tanpa *rebalancing*.</p>
+  <p>Menggunakan kembali bobot awal 60/40 pada tahun kedua tanpa <em>rebalancing</em>.</p>
   </details>
 
   <details>
@@ -554,13 +554,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung return dua periode untuk kedua strategi tersebut.</p>
   <h4>Poin bahasan</h4>
-  <p>Strategi *buy-and-hold* vs *rebalancing* tahunan. Sumber: [S2] Bodie, Kane, & Marcus; [S1] Broverman (2017) §5.2.</p>
+  <p>Strategi <em>buy-and-hold</em> vs <em>rebalancing</em> tahunan. Sumber: [S2] Bodie, Kane, & Marcus; [S1] Broverman (2017) §5.2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan *rebalancing*, return periode ke-2 kembali memakai $w_0$; tanpa *rebalancing*, memakai $w_1$.</p>
+  <p>Dengan <em>rebalancing</em>, return periode ke-2 kembali memakai $w_0$; tanpa <em>rebalancing</em>, memakai $w_1$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung nilai akhir tiap aset setelah 2 periode untuk kedua skenario lalu bandingkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila tahun ke-2 saham -10% dan obligasi +6%, tanpa *rebalancing* $r_2 = 0{,}6216(-10\%) + 0{,}3784(6\%) = -3{,}95\%$; dengan *rebalancing* $r_2 = -3{,}60\%$. Latihan: Bandingkan nilai akhir Rp100jt pada kedua strategi.</p>
+  <p>Contoh: Bila tahun ke-2 saham -10% dan obligasi +6%, tanpa <em>rebalancing</em> $r_2 = 0{,}6216(-10\%) + 0{,}3784(6\%) = -3{,}95\%$; dengan <em>rebalancing</em> $r_2 = -3{,}60\%$. Latihan: Bandingkan nilai akhir Rp100jt pada kedua strategi.</p>
   <h4>Batas Cakupan</h4>
   <p>Aspek pajak jual beli diabaikan.</p>
   <h4>Keterkaitan</h4>
@@ -580,7 +580,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$c_k = w_k r_k$ dengan $\sum c_k = r_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sajikan kolom `Bobot`, `Return`, dan `Kontribusi` sejajar.</p>
+  <p>Sajikan kolom <code>Bobot</code>, <code>Return</code>, dan <code>Kontribusi</code> sejajar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada Subbab 5.A, saham menyumbang +9,0% poin dan obligasi +2,0% poin (total +11,0%). Latihan: Hitung kontribusi pada tahun ke-2 Subbab 5.C.</p>
   <h4>Batas Cakupan</h4>
@@ -617,16 +617,16 @@
 
 <details>
 <summary><h2>Bab 6: Gagasan indeks pasar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengenalkan fungsi indeks pasar sebagai tolok ukur (*benchmark*) serta membedakan tiga skema pembobotan: harga, kapitalisasi pasar, dan bobot sama.</p>
+<p><strong>Catatan:</strong> Bab ini mengenalkan fungsi indeks pasar sebagai tolok ukur (<em>benchmark</em>) serta membedakan tiga skema pembobotan: harga, kapitalisasi pasar, dan bobot sama.</p>
 
   <details>
   <summary><h3>A. Fungsi indeks sebagai tolok ukur</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan mengapa kinerja portofolio selalu harus dibandingkan terhadap indeks yang sebanding.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung selisih kinerja aktif (*excess return*) terhadap *benchmark*.</p>
+  <p>Pembaca mampu menghitung selisih kinerja aktif (<em>excess return</em>) terhadap <em>benchmark</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *benchmark* relevan; return relatif `r_p - r_b`. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Definisi <em>benchmark</em> relevan; return relatif <code>r_p - r_b</code>. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$r_{\text{aktif}} = r_p - r_{\text{benchmark}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -642,19 +642,19 @@
   </details>
 
   <details>
-  <summary><h3>B. Indeks tertimbang harga (*price-weighted*)</h3></summary>
+  <summary><h3>B. Indeks tertimbang harga (<em>price-weighted</em>)</h3></summary>
   <p><strong>Catatan:</strong> Memahami cara kerja indeks seperti Dow Jones yang bobotnya mengikuti nominal harga per saham.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung return indeks harga dan mengenali biasnya terhadap saham berharga mahal.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus rata-rata harga; kebutuhan penyesuaian divisor saat *stock split*. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Rumus rata-rata harga; kebutuhan penyesuaian divisor saat <em>stock split</em>. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$I_t = \dfrac{\sum P_{k,t}}{d_t}$, dengan $d_t$ divisor indeks.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan harga saham anggota dan bagi oleh divisor aktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saham A (10.000$\to$12.000) dan B (2.000$\to$2.000) memberi return indeks harga 16.67% meski kapitalisasi B jauh lebih besar! Latihan: Apa efek *stock split* 1:2 pada saham A?</p>
+  <p>Contoh: Saham A (10.000$\to$12.000) dan B (2.000$\to$2.000) memberi return indeks harga 16.67% meski kapitalisasi B jauh lebih besar! Latihan: Apa efek <em>stock split</em> 1:2 pada saham A?</p>
   <h4>Batas Cakupan</h4>
   <p>Detail teknis perhitungan divisor bursa berada di luar buku.</p>
   <h4>Keterkaitan</h4>
@@ -664,29 +664,29 @@
   </details>
 
   <details>
-  <summary><h3>C. Indeks tertimbang nilai pasar (*market-cap weighted*)</h3></summary>
+  <summary><h3>C. Indeks tertimbang nilai pasar (<em>market-cap weighted</em>)</h3></summary>
   <p><strong>Catatan:</strong> Memahami cara kerja IHSG dan S&P 500 yang menimbang setiap saham berdasarkan total kapitalisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung return indeks kapitalisasi dan melihat ketahanannya terhadap *stock split*.</p>
+  <p>Pembaca mampu menghitung return indeks kapitalisasi dan melihat ketahanannya terhadap <em>stock split</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus kapitalisasi $P_k \times Q_k$; konsep *free-float*. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Rumus kapitalisasi $P_k \times Q_k$; konsep <em>free-float</em>. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$r_{\text{VW}} = \dfrac{\sum P_{k,1} Q_{k,0}}{\sum P_{k,0} Q_{k,0}} - 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung total nilai pasar awal dan akhir seluruh anggota, lalu hitung persentase perubahannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A (10.000×1jt$\to$12.000×1jt) dan B (2.000×10jt$\to$2.000×10jt): total naik 30M$\to$32M $\implies$ return 6.67%. Latihan: Tunjukkan *stock split* A tidak mengubah kapitalisasinya.</p>
+  <p>Contoh: A (10.000×1jt$\to$12.000×1jt) dan B (2.000×10jt$\to$2.000×10jt): total naik 30M$\to$32M $\implies$ return 6.67%. Latihan: Tunjukkan <em>stock split</em> A tidak mengubah kapitalisasinya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aturan *rebalancing* kuartalan indeks BEI.</p>
+  <p>Tidak membahas aturan <em>rebalancing</em> kuartalan indeks BEI.</p>
   <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan Subbab 6.B; dilengkapi *equal-weighted* di Subbab 6.D.</p>
+  <p>Berpasangan dengan Subbab 6.B; dilengkapi <em>equal-weighted</em> di Subbab 6.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah jumlah saham tanpa menyesuaikan tanggal dasar saat menghitung return harian.</p>
   </details>
 
   <details>
-  <summary><h3>D. Indeks bobot sama (*equal-weighted*)</h3></summary>
+  <summary><h3>D. Indeks bobot sama (<em>equal-weighted</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mengenali indeks yang memberi bobot seragam $1/N$ kepada seluruh anggotanya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -700,7 +700,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada data Subbab 6.B–C, A (+20%) dan B (0%) memberi $r_{\text{EW}} = +10{,}00\%$. Latihan: Bandingkan ketiga return indeks (16,67%, 6,67%, 10,00%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup biaya *rebalancing* berkala indeks bobot sama.</p>
+  <p>Tidak mencakup biaya <em>rebalancing</em> berkala indeks bobot sama.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup perbandingan tiga metode pembobotan indeks.</p>
   <h4>Kesalahan umum</h4>
@@ -712,15 +712,15 @@
   <p><strong>Catatan:</strong> Membedakan indeks yang mengabaikan dividen dari indeks yang menginvestasikan kembali dividen.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali bias perbandingan bila portofolio berdividen diuji ke *price index*.</p>
+  <p>Pembaca mampu mengenali bias perbandingan bila portofolio berdividen diuji ke <em>price index</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Selisih *dividend yield* antara indeks harga dan *total return index*. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Selisih <em>dividend yield</em> antara indeks harga dan <em>total return index</em>. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$r_{\text{TR}} \approx r_{\text{harga}} + \text{Dividend Yield}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan konsistensi: portofolio total return dibandingkan ke *total return index*.</p>
+  <p>Pastikan konsistensi: portofolio total return dibandingkan ke <em>total return index</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika saham naik 8% dan dividen 3%, *price index* hanya mencatat +8% sementara *total return index* mencatat +11%. Latihan: Mengapa reksa dana saham terlihat 'mudah mengalahkan' indeks harga murni?</p>
+  <p>Contoh: Jika saham naik 8% dan dividen 3%, <em>price index</em> hanya mencatat +8% sementara <em>total return index</em> mencatat +11%. Latihan: Mengapa reksa dana saham terlihat 'mudah mengalahkan' indeks harga murni?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pajak dividen indeks internasional.</p>
   <h4>Keterkaitan</h4>
@@ -744,7 +744,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Indeks AS +10% dalam USD saat USD menguat +5% terhadap IDR memberi return rupiah $+15{,}5\%$. Latihan: Hitung jika USD melemah $-4\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas strategi *hedging* nilai tukar derivatif.</p>
+  <p>Tidak membahas strategi <em>hedging</em> nilai tukar derivatif.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi pemahaman benchmark Bab 6.A–E.</p>
   <h4>Kesalahan umum</h4>
@@ -755,7 +755,7 @@
 
 <details>
 <summary><h2>Bab 7: Menghitung indeks sederhana</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mempraktikkan perhitungan numerik indeks 2–3 saham termasuk penyesuaian divisor saat terjadi pemecahan saham (*stock split*).</p>
+<p><strong>Catatan:</strong> Bab ini mempraktikkan perhitungan numerik indeks 2–3 saham termasuk penyesuaian divisor saat terjadi pemecahan saham (<em>stock split</em>).</p>
 
   <details>
   <summary><h3>A. Indeks dasar 100 pada tahun acuan</h3></summary>
@@ -764,7 +764,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung level indeks baru dari rasio total nilai pasar terhadap nilai dasar.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *base value* dan *base index* = 100 (atau 1000). Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Konsep <em>base value</em> dan <em>base index</em> = 100 (atau 1000). Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$I_t = \dfrac{\sum P_{k,t} Q_{k,t}}{\sum P_{k,0} Q_{k,0}} \times 100$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -781,7 +781,7 @@
 
   <details>
   <summary><h3>B. Penyesuaian divisor akibat stock split</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga agar indeks tertimbang harga tidak anjlok secara artifisial setelah *stock split*.</p>
+  <p><strong>Catatan:</strong> Menjaga agar indeks tertimbang harga tidak anjlok secara artifisial setelah <em>stock split</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung divisor baru $d_{\text{baru}}$ tepat pada hari pemecahan saham.</p>
@@ -794,7 +794,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dua saham harga 10.000 dan 2.000 ($d=2, I=6.000$). Jika saham 10.000 split 1:2 menjadi 5.000, maka $d_{\text{baru}} = (5.000 + 2.000)/6.000 = 1{,}1667$. Latihan: Hitung divisor baru bila split 1:5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas *rights issue* atau *spin-off* kompleks.</p>
+  <p>Tidak membahas <em>rights issue</em> atau <em>spin-off</em> kompleks.</p>
   <h4>Keterkaitan</h4>
   <p>Menjawab pertanyaan Subbab 6.B secara eksak.</p>
   <h4>Kesalahan umum</h4>
@@ -820,7 +820,7 @@
   <h4>Keterkaitan</h4>
   <p>Menghubungkan indeks ke TWRR Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung selisih poin indeks (`108 - 100 = 8`) sebagai persentase pada periode mulai selain 100.</p>
+  <p>Menghitung selisih poin indeks (<code>108 - 100 = 8</code>) sebagai persentase pada periode mulai selain 100.</p>
   </details>
 
   <details>
@@ -836,7 +836,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung tiap indeks terpisah, cek tidak ada salah satuan lembar vs rupiah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada data Bab 6, return berkisar 6,67% (cap-weighted) hingga 16,67% (price-weighted). Latihan: Buat data 3 saham di mana *equal-weighted* paling tinggi.</p>
+  <p>Contoh: Pada data Bab 6, return berkisar 6,67% (cap-weighted) hingga 16,67% (price-weighted). Latihan: Buat data 3 saham di mana <em>equal-weighted</em> paling tinggi.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan rekomendasi investasi ETF tertentu.</p>
   <h4>Keterkaitan</h4>
@@ -852,7 +852,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membangun satu tabel indeks utuh dari nol.</p>
   <h4>Poin bahasan</h4>
-  <p>Data 3 saham, 2 periode, 1 peristiwa *stock split*. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Data 3 saham, 2 periode, 1 peristiwa <em>stock split</em>. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pastikan kontinuitas indeks tepat di hari split.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -860,7 +860,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tiga saham berkapitalisasi 10M, 20M, 30M naik menjadi 12M, 22M, 33M $\implies I_1 = 67/60 \times 100 = 111{,}67$. Latihan: Tambahkan 1 peristiwa split dan hitung indeks harga barunya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas *capping* bobot indeks.</p>
+  <p>Tidak membahas <em>capping</em> bobot indeks.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 7; membuka return nominal vs riil di Bab 8.</p>
   <h4>Kesalahan umum</h4>
@@ -897,7 +897,7 @@
 
   <details>
   <summary><h3>B. Aproksimasi vs eksak saat inflasi tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Mengamati melebarnya galat rumus `r_nom - pi` ketika inflasi mencapai dua digit.</p>
+  <p><strong>Catatan:</strong> Mengamati melebarnya galat rumus <code>r_nom - pi</code> ketika inflasi mencapai dua digit.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih rumus eksak bila inflasi di atas 5%.</p>
@@ -924,7 +924,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung $r_{\text{nom, net}} = r_{\text{nom}}(1-T)$ lalu menyesuaikannya dengan inflasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Pajak dikenakan pada return **nominal**, bukan return riil. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
+  <p>Pajak dikenakan pada return <strong>nominal</strong>, bukan return riil. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$r_{\text{riil, net}} = \dfrac{1 + r_{\text{nom}}(1 - T)}{1 + \pi} - 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -972,7 +972,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Surplus daya beli terjadi jika dan hanya jika $r_{\text{riil, net}} \gt 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung `r_riil, net` per tahun lalu tautkan secara geometrik.</p>
+  <p>Hitung <code>r_riil, net</code> per tahun lalu tautkan secara geometrik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika tahun 1–3 inflasi 3%, 4%, 5% dan deposito bersih 4,8%/thn, tautkan ketiganya untuk melihat hasil bersih. Latihan: Tentukan rata-rata geometrik daya beli 3 tahun tersebut.</p>
   <h4>Batas Cakupan</h4>
@@ -996,19 +996,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuat tabel standar dari tanggal, saldo pra/pasca-arus, hingga return sub-periode.</p>
   <h4>Poin bahasan</h4>
-  <p>Kolom: `Tanggal`, `Saldo Pra-Arus`, `Arus Eksternal`, `Saldo Pasca-Arus`, `r_j`, `Faktor Kumulatif`. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Kolom: <code>Tanggal</code>, <code>Saldo Pra-Arus</code>, <code>Arus Eksternal</code>, <code>Saldo Pasca-Arus</code>, <code>r_j</code>, <code>Faktor Kumulatif</code>. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek baris: `Pasca = Pra + Arus`.</p>
+  <p>Cek baris: <code>Pasca = Pra + Arus</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan format persen 2 desimal dan pisahkan blok asumsi inflasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Baris $t=0{,}5$ menampilkan `Pra 120`, `Arus +100`, `Pasca 220`, `r_1 = +20,00%`. Latihan: Rancang tabel untuk 4 tanggal transaksi.</p>
+  <p>Contoh: Baris $t=0{,}5$ menampilkan <code>Pra 120</code>, <code>Arus +100</code>, <code>Pasca 220</code>, <code>r_1 = +20,00%</code>. Latihan: Rancang tabel untuk 4 tanggal transaksi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ekspor PDF otomatis.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan tabel Bab 2–8; diisi penuh pada Subbab 9.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghapus kolom `Saldo Pra-Arus` sehingga TWRR tidak bisa dihitung ulang.</p>
+  <p>Menghapus kolom <code>Saldo Pra-Arus</code> sehingga TWRR tidak bisa dihitung ulang.</p>
   </details>
 
   <details>
@@ -1024,7 +1024,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tarik seluruh angka ringkasan langsung dari kolom tabel utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: TWRR +9,09%, MWRR 0,00%, Gap -9,09%, IHSG +6,00%, TWRR Riil +4,89% (inflasi 4%). Latihan: Tambahkan baris `Excess Return vs IHSG`.</p>
+  <p>Contoh: TWRR +9,09%, MWRR 0,00%, Gap -9,09%, IHSG +6,00%, TWRR Riil +4,89% (inflasi 4%). Latihan: Tambahkan baris <code>Excess Return vs IHSG</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perhitungan rasio Sharpe (dibahas Bab 10).</p>
   <h4>Keterkaitan</h4>
@@ -1040,19 +1040,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menangkap kesalahan entri arus kas dalam satu menit.</p>
   <h4>Poin bahasan</h4>
-  <p>Tiga cek: (1) `Pra + Arus = Pasca`; (2) `Laba = Akhir - Awal - Total Arus`; (3) `Faktor akhir - 1 = TWRR`. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Tiga cek: (1) <code>Pra + Arus = Pasca</code>; (2) <code>Laba = Akhir - Awal - Total Arus</code>; (3) <code>Faktor akhir - 1 = TWRR</code>. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Semua ketiga cek wajib bernilai benar tanpa selisih.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa tiap cek secara berurutan sebelum merilis laporan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada data Bab 2–3, `Laba = 200 - 100 - 100 = 0`, `Faktor = 1,2 × 0,9091 = 1,0909`. Latihan: Cari satu baris salah pada tabel latihan.</p>
+  <p>Contoh: Pada data Bab 2–3, <code>Laba = 200 - 100 - 100 = 0</code>, <code>Faktor = 1,2 × 0,9091 = 1,0909</code>. Latihan: Cari satu baris salah pada tabel latihan.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti audit akuntansi eksternal.</p>
   <h4>Keterkaitan</h4>
   <p>Menjamin keandalan angka sebelum dibahas ke publik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek tanda penarikan dana di kolom `Arus Eksternal`.</p>
+  <p>Lupa mengecek tanda penarikan dana di kolom <code>Arus Eksternal</code>.</p>
   </details>
 
   <details>
@@ -1062,7 +1062,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menilai apakah portofolio benar-benar memberi nilai tambah.</p>
   <h4>Poin bahasan</h4>
-  <p>Kolom *excess return* nominal dan *real return*. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Kolom <em>excess return</em> nominal dan <em>real return</em>. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{Excess} = TWRR - r_{\text{benchmark}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1103,7 +1103,7 @@
 
 <details>
 <summary><h2>Bab 10: Hasil dan risiko</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan hubungan dasar antara return dan risiko volatilitas serta pengantar rasio *risk-adjusted return* (Sharpe Ratio sederhana).</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan hubungan dasar antara return dan risiko volatilitas serta pengantar rasio <em>risk-adjusted return</em> (Sharpe Ratio sederhana).</p>
 
   <details>
   <summary><h3>A. Volatilitas sebagai pengukur naik-turun return</h3></summary>
@@ -1112,13 +1112,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memaknai deviasi standar return sebagai sebaran hasil di sekitar rata-rata.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep volatilitas $\sigma$; pengantar *drawdown* maksimum. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Konsep volatilitas $\sigma$; pengantar <em>drawdown</em> maksimum. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Semakin besar $\sigma$, semakin lebar rentang ketidakpastian hasil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu baca return berdampingan dengan volatilitas atau *drawdown* terburuknya.</p>
+  <p>Selalu baca return berdampingan dengan volatilitas atau <em>drawdown</em> terburuknya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dana A (+10%, +10%, +10%) dan Dana B (+30%, -10%, +10%) punya rata-rata aritmetika sama (10%), tetapi B memiliki $\sigma$ tinggi dan $R_G$ lebih rendah (8,78%). Latihan: Mana yang lebih unggul secara geometrik?</p>
+  <p>Contoh: Dana A (+10%, +10%, +10%) dan Dana B (+30%, -10%, +10%) punya rata-rata aritmetika sama (10%), tetapi B memiliki $\sigma$ tinggi dan $R_G$ lebih rendah (8,77%). Latihan: Mana yang lebih unggul secara geometrik?</p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi kovarian/korelasi statistik rinci berada di cabang Statistika.</p>
   <h4>Keterkaitan</h4>
@@ -1132,9 +1132,9 @@
   <p><strong>Catatan:</strong> Mengukur kerugian terbesar dari puncak ke lembah sebelum pulih kembali.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung *max drawdown* dari deret level nilai portofolio.</p>
+  <p>Pembaca mampu menghitung <em>max drawdown</em> dari deret level nilai portofolio.</p>
   <h4>Poin bahasan</h4>
-  <p>Definisi *peak-to-trough decline*; persentase kenaikan yang dibutuhkan untuk pulih. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Definisi <em>peak-to-trough decline</em>; persentase kenaikan yang dibutuhkan untuk pulih. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$MDD = \dfrac{\text{Lembah} - \text{Puncak}}{\text{Puncak}}$; pemulihan butuh $\dfrac{1}{1 - |MDD|} - 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1142,7 +1142,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Turun dari Rp100jt ke Rp60jt adalah MDD $-40\%$; untuk kembali ke Rp100jt butuh kenaikan $+66{,}67\%$! Latihan: Berapa persen naik yang dibutuhkan untuk pulih dari MDD $-20\%$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas distribusi *Value at Risk* (VaR).</p>
+  <p>Tidak membahas distribusi <em>Value at Risk</em> (VaR).</p>
   <h4>Keterkaitan</h4>
   <p>Memberi ukuran risiko intuitif bagi investor ritel.</p>
   <h4>Kesalahan umum</h4>
@@ -1154,7 +1154,7 @@
   <p><strong>Catatan:</strong> Mengukur kelebihan return di atas bunga bebas risiko per satu unit volatilitas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung *Sharpe Ratio* sederhana untuk membandingkan dua reksa dana.</p>
+  <p>Pembaca mampu menghitung <em>Sharpe Ratio</em> sederhana untuk membandingkan dua reksa dana.</p>
   <h4>Poin bahasan</h4>
   <p>Rumus $S = (r_p - r_f) / \sigma_p$; tafsir nilai positif lebih tinggi lebih efisien. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1164,7 +1164,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika $r_f = 5\%$, Dana X ($r=13\%, \sigma=8\%$) punya $S = 1{,}00$, sedangkan Dana Y ($r=15\%, \sigma=15\%$) hanya $S = 0{,}67$. Latihan: Hitung $S$ bila $r_p = 4\%$ dan $r_f = 5\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penurunan *Capital Allocation Line* penuh adalah milik Buku 21.</p>
+  <p>Penurunan <em>Capital Allocation Line</em> penuh adalah milik Buku 21.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi jembatan langsung ke Teori Portofolio Buku 21.</p>
   <h4>Kesalahan umum</h4>
@@ -1178,13 +1178,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan dua dana menggunakan pasangan $(r_p, \sigma_p)$ dan Sharpe.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep kompensasi risiko (*risk premium* = $r_p - r_f$). Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Konsep kompensasi risiko (<em>risk premium</em> = $r_p - r_f$). Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Premi risiko positif menuntut kesediaan menanggung fluktuasi $\sigma_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Waspadai produk yang menjanjikan return sangat tinggi dengan klaim volatilitas nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dana X lebih efisien secara risiko dibanding Dana Y meskipun return mentahnya 2% lebih rendah. Latihan: Tulis 2 kalimat menjelaskan mengapa *risk-adjusted return* lebih adil.</p>
+  <p>Contoh: Dana X lebih efisien secara risiko dibanding Dana Y meskipun return mentahnya 2% lebih rendah. Latihan: Tulis 2 kalimat menjelaskan mengapa <em>risk-adjusted return</em> lebih adil.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manipulasi likuiditas aset tidak tercatat.</p>
   <h4>Keterkaitan</h4>
@@ -1200,7 +1200,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun rekomendasi objektif berdasarkan profil risiko.</p>
   <h4>Poin bahasan</h4>
-  <p>Tabel 4 kolom: `Produk`, `Return`, `MDD`, `Sharpe`. Sumber: [S2] Bodie, Kane, & Marcus.</p>
+  <p>Tabel 4 kolom: <code>Produk</code>, <code>Return</code>, <code>MDD</code>, <code>Sharpe</code>. Sumber: [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Cek semua satuan sudah tahunan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1223,7 +1223,7 @@
 
   <details>
   <summary><h3>A. Menjumlahkan return sub-periode secara langsung</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi kesalahan `r_1 + r_2` alih-alih tautan geometrik.</p>
+  <p><strong>Catatan:</strong> Mendeteksi kesalahan <code>r_1 + r_2</code> alih-alih tautan geometrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan selisih galat saat return sub-periode besar.</p>
@@ -1234,9 +1234,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu gunakan perkalian faktor $(1+r_j)$ ketika menggabungkan sub-periode.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada +20% dan +20%, penjumlahan memberi 40%, sedangkan geometrik benar adalah **44%**. Latihan: Hitung suku silang untuk -10% dan +10%.</p>
+  <p>Contoh: Pada +20% dan +20%, penjumlahan memberi 40%, sedangkan geometrik benar adalah <strong>44%</strong>. Latihan: Hitung suku silang untuk -10% dan +10%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penjumlahan hanya berlaku untuk *log return* kontinu.</p>
+  <p>Penjumlahan hanya berlaku untuk <em>log return</em> kontinu.</p>
   <h4>Keterkaitan</h4>
   <p>Mengulang prinsip Bab 3.B secara diagnostik.</p>
   <h4>Kesalahan umum</h4>
@@ -1250,7 +1250,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memisahkan arus masuk dana baru dari imbal hasil aset.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan `Pertumbuhan Saldo` vs `Return Investasi`. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Perbedaan <code>Pertumbuhan Saldo</code> vs <code>Return Investasi</code>. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$\Delta B = I + \sum C_k$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1270,17 +1270,17 @@
   <p><strong>Catatan:</strong> Mencegah perbandingan portofolio berisiko tinggi terhadap tolok ukur terlalu mudah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi *benchmark mismatch* (misal saham vs deposito, total return vs harga).</p>
+  <p>Pembaca mampu mendeteksi <em>benchmark mismatch</em> (misal saham vs deposito, total return vs harga).</p>
   <h4>Poin bahasan</h4>
   <p>Tiga kecocokan: kelas aset, mata uang, dan perlakuan dividen. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tolok ukur sah harus mencerminkan risiko dan semesta aset yang serupa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah indeks acuan sudah memasukkan dividen (*total return*).</p>
+  <p>Periksa apakah indeks acuan sudah memasukkan dividen (<em>total return</em>).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur dana saham Indonesia dalam rupiah terhadap deposito dolar AS menyesatkan karena mencampur risiko kurs. Latihan: Tentukan benchmark tepat untuk reksa dana obligasi pemerintah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas strategi *factor tilting*.</p>
+  <p>Tidak membahas strategi <em>factor tilting</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Menguatkan Bab 6.A & 6.E.</p>
   <h4>Kesalahan umum</h4>
@@ -1294,7 +1294,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan bahaya mengekstrapolasi volatilitas jangka pendek.</p>
   <h4>Poin bahasan</h4>
-  <p>Larangan praktik GIPS untuk *annualizing* di bawah 1 tahun. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Larangan praktik GIPS untuk <em>annualizing</em> di bawah 1 tahun. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$(1{,}05)^{12} - 1 = 79{,}59\%$ (tidak realistis sebagai proyeksi!).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1320,7 +1320,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Skor kredibilitas = jumlah poin terpenuhi dari 5.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Centang tiap syarat saat membaca *fund fact sheet*.</p>
+  <p>Centang tiap syarat saat membaca <em>fund fact sheet</em>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Laporan yang lolos 5/5 poin layak dipakai sebagai dasar evaluasi objektif. Latihan: Audit satu ringkasan kinerja contoh di Bab 18.</p>
   <h4>Batas Cakupan</h4>
@@ -1350,7 +1350,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selesaikan untuk $x \gt 0$ lalu kuadratkan dan kurangkan $1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $A=100, C=+50 (t=0{,}5), B=170$: Dietz memberi $20/125 = 16{,}00\%$; eksak memberi $15{,}70\%$. Latihan: Ulangi jika $B=140$.</p>
+  <p>Contoh: $A=100, C=+50 (t=0{,}5), B=170$: Dietz memberi $20/125 = 16{,}00\%$; eksak memberi $16{,}12\%$. Latihan: Ulangi jika $B=140$.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum mencakup arus harian tak beraturan.</p>
   <h4>Keterkaitan</h4>
@@ -1374,7 +1374,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: $A=200, C_1=+60 (t=0{,}25), C_2=-40 (t=0{,}75), B=240$: $I=20$, penyebut $= 200+45-10 = 235 \implies 8{,}51\%$. Latihan: Geser penarikan ke $t=0{,}25$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas metode *Modified Dietz* harian otomatis.</p>
+  <p>Tidak membahas metode <em>Modified Dietz</em> harian otomatis.</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Subbab 12.A; ke verifikasi di Subbab 12.C.</p>
   <h4>Kesalahan umum</h4>
@@ -1512,7 +1512,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: NAB 1.000 $\to$ 1.200 (+20%); berapa pun unit dibeli pada harga 1.100, TWRR tetap tepat 20,00%. Latihan: Hitung saldo rupiah nasabah yang membeli 10.000 unit awal dan 5.000 unit di harga 1.100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan biaya pembelian (*subscription fee*).</p>
+  <p>Tidak memasukkan biaya pembelian (<em>subscription fee</em>).</p>
   <h4>Keterkaitan</h4>
   <p>Menguji Bab 3.E; kunci dibahas pada Subbab 13.D.</p>
   <h4>Kesalahan umum</h4>
@@ -1552,7 +1552,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak ada rumus baru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan langsung apakah arah *gap* sesuai intuisi Bab 4.E.</p>
+  <p>Bandingkan langsung apakah arah <em>gap</em> sesuai intuisi Bab 4.E.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bila dana makin besar di periode rugi, verifikasi bahwa hasil MWRR benar-benar di bawah TWRR. Latihan: Tulis simpulan 2 kalimat perbedaan hasil kedua bab.</p>
   <h4>Batas Cakupan</h4>
@@ -1574,11 +1574,11 @@
   <p><strong>Catatan:</strong> Mengekstrak tanggal setor, tarik, dan valuasi dari paragraf cerita.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membangun tabel `Pra / Arus / Pasca` bersih dari cerita.</p>
+  <p>Pembaca mampu membangun tabel <code>Pra / Arus / Pasca</code> bersih dari cerita.</p>
   <h4>Poin bahasan</h4>
   <p>Identifikasi tanggal asal, transaksi, dan nilai akhir. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek `Pasca = Pra + Arus` di tiap baris.</p>
+  <p>Cek <code>Pasca = Pra + Arus</code> di tiap baris.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan seluruh peristiwa kronologis dari awal hingga akhir tahun.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1596,7 +1596,7 @@
   <p><strong>Catatan:</strong> Menyelesaikan metrik kinerja untuk akun Rina Subbab 14.A.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memperoleh TWRR, MWRR, dan selisih *timing* secara akurat.</p>
+  <p>Pembaca mampu memperoleh TWRR, MWRR, dan selisih <em>timing</em> secara akurat.</p>
   <h4>Poin bahasan</h4>
   <p>Perhitungan penuh satu kasus utuh. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1620,7 +1620,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memisahkan evaluasi manajer dari evaluasi keputusan waktu Rina.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji *excess return* dan *real return*. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Uji <em>excess return</em> dan <em>real return</em>. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$r_{\text{riil}} = (1+r_{\text{nom}})/(1+\pi) - 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1659,7 +1659,7 @@
 
   <details>
   <summary><h3>E. Memeriksa skenario bila setoran diratakan</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan manfaat sederhana menyetor berkala (*dollar-cost averaging*) terhadap gap.</p>
+  <p><strong>Catatan:</strong> Menunjukkan manfaat sederhana menyetor berkala (<em>dollar-cost averaging</em>) terhadap gap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membandingkan efek setoran sekaligus di puncak vs dipecah bertahap.</p>
@@ -1670,9 +1670,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung ulang penyebut modal tertimbang untuk melihat pergeseran MWRR.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengurangi porsi dana masuk sebelum penurunan mempersempit *negative timing gap*. Latihan: Hitung MWRR jika seluruh Rp44jt baru disetor di $t=0{,}9$.</p>
+  <p>Contoh: Mengurangi porsi dana masuk sebelum penurunan mempersempit <em>negative timing gap</em>. Latihan: Hitung MWRR jika seluruh Rp44jt baru disetor di $t=0{,}9$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengklaim DCA selalu mengalahkan *lump sum* di pasar naik terus.</p>
+  <p>Tidak mengklaim DCA selalu mengalahkan <em>lump sum</em> di pasar naik terus.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 14; membuka penaksiran hasil tahunan Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -1746,7 +1746,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan prediksi arah pasar saham.</p>
   <h4>Keterkaitan</h4>
-  <p>Melindungi pembaca dari jebakan *compound illusion*.</p>
+  <p>Melindungi pembaca dari jebakan <em>compound illusion</em>.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima janji return bulanan tetap tinggi tanpa menghitung ekuivalen tahunannya.</p>
   </details>
@@ -1830,7 +1830,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun tabel return nominal vs riil untuk tiga kelas aset utama.</p>
   <h4>Poin bahasan</h4>
-  <p>Konsep *real wealth preservation*. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
+  <p>Konsep <em>real wealth preservation</em>. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Kas sering mendekati inflasi; obligasi memberi premi moderat; saham memberi premi tertinggi dengan volatilitas tertinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1874,7 +1874,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memberi label satuan tegas pada setiap baris tabel kinerja.</p>
   <h4>Poin bahasan</h4>
-  <p>Label wajib: `(nominal)` vs `(riil, tahun dasar t=0)`. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
+  <p>Label wajib: <code>(nominal)</code> vs <code>(riil, tahun dasar t=0)</code>. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak ada rumus baru.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1896,7 +1896,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan dana mana yang masih memberi pertumbuhan riil positif.</p>
   <h4>Poin bahasan</h4>
-  <p>Perhitungan *real return* pada dua skenario inflasi. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
+  <p>Perhitungan <em>real return</em> pada dua skenario inflasi. Sumber: [S2] Bodie, Kane, & Marcus; [S3] Kellison (2009) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Cek tanda $r_{\text{riil}} \gt 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1966,7 +1966,7 @@
   <p><strong>Catatan:</strong> Menangkap galat hitung ketika hubungan wajar antar-metrik saling bertabrakan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi misalnya `R_G > R_A` atau `r_riil > r_nom` (pada inflasi positif).</p>
+  <p>Pembaca mampu mendeteksi misalnya <code>R_G > R_A</code> atau <code>r_riil > r_nom</code> (pada inflasi positif).</p>
   <h4>Poin bahasan</h4>
   <p>Tiga aturan cek logis universal. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -2018,13 +2018,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kumpulkan semua data ke satu blok parameter sebelum mulai berhitung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memastikan data NAB/UP sudah bersih dari biaya manajemen harian (*net of fees*). Latihan: Tandai data apa yang hilang bila brosur hanya menampilkan return 1 tahun tanpa benchmark.</p>
+  <p>Contoh: Memastikan data NAB/UP sudah bersih dari biaya manajemen harian (<em>net of fees</em>). Latihan: Tandai data apa yang hilang bila brosur hanya menampilkan return 1 tahun tanpa benchmark.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup data kepemilikan saham tersembunyi.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 17; membuka kajian kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur return *gross of fees* dengan return *net of fees*.</p>
+  <p>Mencampur return <em>gross of fees</em> dengan return <em>net of fees</em>.</p>
   </details>
 
 </details>
@@ -2060,15 +2060,15 @@
   <p><strong>Catatan:</strong> Mengevaluasi keterampilan manajer dana bersih dari gangguan arus nasabah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menautkan return keempat kuartal dan membandingkannya dengan *total return index*.</p>
+  <p>Pembaca mampu menautkan return keempat kuartal dan membandingkannya dengan <em>total return index</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Perhitungan `TWRR = prod(1+r_q) - 1` dan `Excess = TWRR - r_b`. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Perhitungan <code>TWRR = prod(1+r_q) - 1</code> dan <code>Excess = TWRR - r_b</code>. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Tautan geometrik 4 kuartal + cek terhadap rasio NAB akhir/awal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan return kumulatif identik dengan `NAB_4 / NAB_0 - 1`.</p>
+  <p>Pastikan return kumulatif identik dengan <code>NAB_4 / NAB_0 - 1</code>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kuartal 1–4 (+6%, +5%, -4%, +7%) memberi $TWRR = 14{,}33\%$; dibanding indeks +11,00% menghasilkan *excess return* +3,33%. Latihan: Cek ulang perkalian keempat faktor kuartal tersebut.</p>
+  <p>Contoh: Kuartal 1–4 (+6%, +5%, -4%, +7%) memberi $TWRR = 14{,}33\%$; dibanding indeks +11,00% menghasilkan <em>excess return</em> +3,33%. Latihan: Cek ulang perkalian keempat faktor kuartal tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas atribusi sektor saham individu.</p>
   <h4>Keterkaitan</h4>
@@ -2082,15 +2082,15 @@
   <p><strong>Catatan:</strong> Mengukur return rata-rata aktual yang dirasakan seluruh rupiah investor di reksa dana tersebut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung MWRR Dietz dan mengukur besar *behavior gap*.</p>
+  <p>Pembaca mampu menghitung MWRR Dietz dan mengukur besar <em>behavior gap</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Identitas `I = B - A - sum C_k` dan bobot waktu $(1-t_k)$. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
+  <p>Identitas <code>I = B - A - sum C_k</code> dan bobot waktu $(1-t_k)$. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$i_{\text{MW}} = \dfrac{155 - 100 - 40}{100 + 40(1 - 0{,}5)} = \dfrac{15}{120} = 12{,}50\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan MWRR 12,50% terhadap TWRR 14,33% untuk memperoleh *gap* -1,83%.</p>
+  <p>Bandingkan MWRR 12,50% terhadap TWRR 14,33% untuk memperoleh <em>gap</em> -1,83%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: *Negative gap* -1,83% membuktikan arus masuk Rp40M di awal Q3 mengalami koreksi -4% sebelum pulih di Q4. Latihan: Hitung ulang jika setoran terjadi di awal Q1.</p>
+  <p>Contoh: <em>Negative gap</em> -1,83% membuktikan arus masuk Rp40M di awal Q3 mengalami koreksi -4% sebelum pulih di Q4. Latihan: Hitung ulang jika setoran terjadi di awal Q1.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup data transaksi tiap nasabah individu.</p>
   <h4>Keterkaitan</h4>
@@ -2110,11 +2110,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$TWRR_{\text{riil}} = 1{,}1433/1{,}04 - 1 = 9{,}93\%$; $S = (14{,}33\% - 5\%)/10\% = 0{,}93$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung *real return* dan Sharpe baik untuk dana maupun untuk indeks pembanding.</p>
+  <p>Hitung <em>real return</em> dan Sharpe baik untuk dana maupun untuk indeks pembanding.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Indeks (+11%, $\sigma=9\%$) memiliki Sharpe $0{,}67$, sehingga dana lebih unggul baik absolut maupun *risk-adjusted*. Latihan: Hitung *real return* MWRR investor pada inflasi 4%.</p>
+  <p>Contoh: Indeks (+11%, $\sigma=9\%$) memiliki Sharpe $0{,}67$, sehingga dana lebih unggul baik absolut maupun <em>risk-adjusted</em>. Latihan: Hitung <em>real return</em> MWRR investor pada inflasi 4%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis *downside deviation* (Sortino Ratio).</p>
+  <p>Tidak mencakup analisis <em>downside deviation</em> (Sortino Ratio).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi analisis risiko kasus; dirangkum di Subbab 18.E.</p>
   <h4>Kesalahan umum</h4>
@@ -2123,7 +2123,7 @@
 
   <details>
   <summary><h3>E. Ringkasan laporan kinerja akhir</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun *one-page performance summary* yang jujur, transparan, dan lengkap.</p>
+  <p><strong>Catatan:</strong> Menyusun <em>one-page performance summary</em> yang jujur, transparan, dan lengkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menutup laporan dengan memisahkan kinerja manajer, pengalaman investor, dan risiko.</p>
@@ -2148,7 +2148,7 @@
   <p><strong>Catatan:</strong> Menghubungkan ukuran return historis menuju pembentukan portofolio optimal masa depan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan analisis kinerja masa lalu (Buku 20) dari alokasi optimal *mean-variance* (Buku 21).</p>
+  <p>Pembaca mampu membedakan analisis kinerja masa lalu (Buku 20) dari alokasi optimal <em>mean-variance</em> (Buku 21).</p>
   <h4>Poin bahasan</h4>
   <p>Pergeseran fokus: $r_p, \sigma_p$ historis $\to E[r_p], \sigma_p$ ekspektasi, korelasi $\rho$, dan CAPM. Sumber: [S1] Broverman (2017) §5.2; [S2] Bodie, Kane, & Marcus.</p>
   <h4>Definisi &amp; notasi</h4>
