@@ -39,7 +39,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Nilai par $F$ adalah pokok yang dibayar penerbit saat jatuh tempo.</li><li>Jika $g &gt; r$, arus kas kupon lebih menarik daripada imbal hasil pasar sehingga $B_0 &gt; F$.</li><li>Selisih $B_0 - F$ disebut premium awal obligasi.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan harga beli di atas nilai par: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Simbol yang digunakan: $F$ nilai par (nominal), $g$ tingkat kupon tahunan, $m$ frekuensi kupon per tahun, $C=(g/m)F$ kupon per periode, $r$ imbal hasil pasar nominal (YTM), $i=r/m$ imbal hasil efektif per periode, $n$ jumlah periode kupon, $a_{\overline{n}|i}$ faktor anuitas kini, dan $B_0$ harga beli awal obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $C=(g/m)F$, $i=r/m$, faktor anuitas $a_{\overline{n}|i}=[1-(1+i)^{-n}]/i$, dan $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$. Premium awal $=B_0-F$ bila $B_0&gt;F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -59,7 +59,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Kupon kas $C$ selalu lebih besar dari bunga efektif $I_t$ pada obligasi premium.</li><li>Kelebihan kupon $P_t=C-I_t$ mengurangi saldo nilai tercatat $B_t$.</li><li>Di akhir tenor ($t=n$), nilai tercatat tepat sama dengan nilai par $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk $t=1,\dots,n$: hitung $I_t=iB_{t-1}$, $P_t=C-I_t$, dan $B_t=B_{t-1}-P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -79,7 +79,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jumlah seluruh $P_t$ dari $t=1$ hingga $n$ harus sama dengan $B_0-F$.</li><li>Pada obligasi premium dengan metode efektif, nilai $P_t$ selalu meningkat tiap periode.</li><li>Bunga efektif $I_t$ terus menurun seiring mengecilnya basis $B_{t-1}$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji dua syarat: (1) $\sum_{t=1}^n P_t = B_0 - F$ (toleransi pembulatan maksimal Rp1), dan (2) $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -99,7 +99,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Kupon yang diterima lebih besar daripada hasil ekonomi sejati ($C &gt; I_t$).</li><li>Selisih $C-I_t$ merupakan pengembalian modal (<em>return of capital</em>), bukan laba.</li><li>Pada saat jatuh tempo, investor menerima $F$ tanpa rugi modal mendadak.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan total kas diterima $nC+F$ terhadap total bunga efektif $\sum I_t = nC - (B_0-F)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -119,7 +119,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Mulai dari $B_0$ yang dihitung menggunakan $a_{\overline{n}|i}$.</li><li>Hitung $I_1$, $P_1$, dan $B_1$ sebelum berpindah ke periode kedua.</li><li>Pastikan angka $B_2$ menutup tepat ke $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Terapkan relasi rekursif $B_t = B_{t-1}(1+i) - C$ untuk memverifikasi langkah pengurangan $B_{t-1}-P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -139,7 +139,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jika $B_0 &gt; F$ (premium), maka $B_t$ wajib turun monoton menuju $F$.</li><li>Jika $g &gt; r$, maka kupon selalu melebihi bunga efektif di setiap periode.</li><li>Arah yang salah langsung memicu pembesaran selisih $|B_t - F|$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan cek tanda: $\text{jika } B_{t-1} &gt; F \implies B_t &lt; B_{t-1}$ dan $B_t \ge F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -164,7 +164,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jika $g &lt; r$, kupon kontraktual lebih kecil daripada tingkat pasar sehingga investor menuntut harga lebih murah.</li><li>Selisih $F - B_0$ disebut diskon awal obligasi.</li><li>Diskon tersebut akan terakumulasi bertahap hingga $B_n = F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan harga beli di bawah nilai par: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada harga beli di bawah nilai par: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$. Bila $B_0 &lt; F$, diskon awal $= F - B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -184,7 +184,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada obligasi diskon, $I_t &gt; C$ di setiap periode.</li><li>Selisih $D_t = I_t - C$ ditambahkan ke nilai tercatat sebelumnya.</li><li>Seiring $B_{t-1}$ naik, bunga efektif $I_t$ dan akumulasi diskon $D_t$ ikut naik.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk $t=1,\dots,n$: $I_t=iB_{t-1}$, $D_t=I_t-C$, dan $B_t=B_{t-1}+D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -204,7 +204,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jumlah seluruh $D_t$ wajib sama dengan diskon awal $F-B_0$.</li><li>Pada metode bunga efektif, $D_{t+1} = D_t(1+i)$.</li><li>Saldo akhir $B_n$ wajib menutup tepat di nilai par $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji: (1) $\sum_{t=1}^n D_t = F - B_0$, (2) $D_{t+1}/D_t = 1+i$, dan (3) $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -224,7 +224,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Total bunga efektif $\sum I_t$ sama dengan total kupon $nC$ ditambah diskon awal $F-B_0$.</li><li>Bagi investor, diskon diakui bertahap sebagai tambahan pendapatan bunga.</li><li>Bagi penerbit, diskon menambah beban bunga di atas kas kupon yang dibayar.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Identitas total: $\sum_{t=1}^n I_t = nC + (F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -244,7 +244,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bila $B_0 &lt; F$ (diskon), $B_t$ wajib naik monoton ke arah $F$.</li><li>Kupon $C$ selalu lebih kecil daripada bunga efektif $I_t$.</li><li>Saldo diskon tersisa $F-B_t$ mengecil ke nol saat $t=n$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat arah diskon: $B_0 &lt; B_1 &lt; \dots &lt; B_n = F$ dengan $I_t &gt; C$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -269,7 +269,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Metode garis lurus membagi $|B_0 - F|$ sama rata ke seluruh $n$ periode.</li><li>Nominal penyesuaian tetap konstan sehingga mudah dihitung secara manual.</li><li>Akibatnya, tingkat bunga efektif tersirat ($I_t / B_{t-1}$) berubah tiap periode.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan penyesuaian sama tiap periode: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada penyesuaian sama tiap periode: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk premium: $P_t^{\mathrm{GL}} = (B_0 - F)/n$ dan $I_t^{\mathrm{GL}} = C - P_t^{\mathrm{GL}}$. Untuk diskon: $D_t^{\mathrm{GL}} = (F - B_0)/n$ dan $I_t^{\mathrm{GL}} = C + D_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -289,7 +289,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Gunakan faktor anuitas $a_{\overline{n}|i}$ dan faktor diskonto $(1+i)^{-n}$ dengan presisi minimal 8 desimal.</li><li>Periksa ulang perkalian $C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$ sebelum membagi dengan $n$.</li><li>Setiap periode mengurangi $B_{t-1}$ sebesar $P_t^{\mathrm{GL}}$ tetap.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $a_{\overline{n}|i}$ faktor nilai kini anuitas; $P_t=C-I_t$ amortisasi premium periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah: (1) Hitung $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$, (2) $P_t^{\mathrm{GL}} = (B_0-F)/n$, (3) susun $B_t = B_0 - t\cdot P_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -309,7 +309,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Untuk obligasi diskon, $D_t^{\mathrm{GL}} = (F-B_0)/n$ bersifat tetap dan positif.</li><li>Bunga dilaporkan $I_t^{\mathrm{GL}} = C + D_t^{\mathrm{GL}}$ tetap tiap periode.</li><li>Hasil akhir $B_0 + n\cdot D_t^{\mathrm{GL}}$ wajib sama persis dengan $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji saldo diskon: $n\cdot D_t^{\mathrm{GL}} = F - B_0$ dan $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -329,7 +329,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Metode garis lurus praktis untuk estimasi cepat atau obligasi jangka sangat pendek.</li><li>Menurut IFRS 9 / PSAK 71, metode bunga efektif wajib kecuali hasil garis lurus tidak material.</li><li>Perbedaan antar-metode membesar ketika tenor panjang dan selisih $|g-r|$ lebar.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $P_t=C-I_t$ amortisasi premium periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan selisih materialitas $|P_t^{\mathrm{GL}} - P_t|$ terhadap total beban bunga periode.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -349,7 +349,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada obligasi diskon, beban bunga penerbit melebihi kas kupon sebesar $D_t^{\mathrm{GL}}$.</li><li>Kredit utang obligasi menambah nilai tercatat menuju par.</li><li>Jurnal penutup tahunan harus mencantumkan saldo akhir bersih $B_t$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jurnal penerbit (diskon): Debit Beban Bunga $I_t^{\mathrm{GL}}$; Kredit Kas $C$ dan Kredit Utang Obligasi $D_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -374,7 +374,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Imbal hasil efektif $i=r/m$ diterapkan konstan terhadap $B_{t-1}$.</li><li>Pada premium, $B_{t-1}$ turun sehingga $I_t$ ikut turun dan $P_t$ naik.</li><li>Pada diskon, $B_{t-1}$ naik sehingga $I_t$ dan $D_t$ ikut naik.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan penyesuaian mengikuti nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada penyesuaian mengikuti nilai tercatat: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus inti: $I_t = i B_{t-1}$; jika $C&gt;I_t$ maka $P_t=C-I_t, B_t=B_{t-1}-P_t$; jika $I_t&gt;C$ maka $D_t=I_t-C, B_t=B_{t-1}+D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -394,7 +394,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Hitung $B_0$ dengan $a_{\overline{3}|0{,}08}$ sebelum membuat jadwal.</li><li>Lakukan rekursi bertahap $t=1, 2, 3$.</li><li>Verifikasi bahwa $B_3 = F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $B_t = B_{t-1}(1+i) - C$ sebagai cek silang terhadap $B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -414,7 +414,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bagi tingkat kupon dan imbal hasil tahunan dengan $m=2$.</li><li>Kalikan jumlah tahun dengan $m=2$ untuk mendapatkan $n$.</li><li>Gunakan $i=r/2$ dan $C=(g/2)F$ secara konsisten.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk tenor 2 tahun semesteran: $n=4$, $C=(g/2)F$, dan $i=r/2$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -434,7 +434,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Baik $P_t$ maupun $D_t$ membentuk barisan geometri dengan rasio $(1+i)$.</li><li>Rumus tertutup mempercepat verifikasi silang baris tengah jadwal.</li><li>Pada diskon panjang, kenaikan $D_t$ paling besar terjadi menjelang jatuh tempo.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $m$ frekuensi kupon per tahun.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rumus tertutup: $P_t = P_1(1+i)^{t-1}$ dan $D_t = D_1(1+i)^{t-1}$, atau $P_t = (g-r)/m\cdot F(1+i)^{-(n-t+1)}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -454,7 +454,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Metode retrospektif: $B_t = B_0(1+i)^t - C\cdot s_{\overline{t}|i}$.</li><li>Metode prospektif: $B_t = C\cdot a_{\overline{n-t}|i} + F(1+i)^{-(n-t)}$.</li><li>Keduanya wajib memberi nilai $B_t$ yang identik.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Cek prospektif pada $t=1$: $B_1 = (C+F)/(1+i)$ bila sisa tenor $n-t=1$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -474,7 +474,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Saat $n-t$ mengecil, nilai kini $F$ makin dekat ke $F$.</li><li>Tidak mungkin obligasi premium berbalik menjadi diskon bila $r$ tetap konstan.</li><li>Tanda $P_t$ atau $D_t$ tidak pernah berganti sepanjang tenor.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Invarian: $\mathrm{sgn}(B_t - F) = \mathrm{sgn}(g - r)$ untuk semua $0 \le t &lt; n$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -499,7 +499,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Sisa arus kas dari waktu $t$ hingga $n$ adalah $n-t$ kupon dan pokok $F$.</li><li>Metode prospektif mendiskontokan sisa arus kas tersebut pada tingkat $i$.</li><li>Sangat efisien untuk obligasi berjangka panjang.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t = C\cdot a_{\overline{n-t}|i} + F(1+i)^{-(n-t)}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -519,7 +519,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Metode retrospektif mengakumulasikan $B_0$ dan menguranginya dengan nilai akan datang kupon.</li><li>Hasil retrospektif harus identik dengan metode prospektif.</li><li>Selisih kecil hanya muncul karena pembulatan faktor.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t^{\mathrm{retro}} = B_0(1+i)^t - C\cdot s_{\overline{t}|i}$, dengan $s_{\overline{t}|i} = [(1+i)^t-1]/i$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -539,7 +539,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bentuk alternatif langsung memperlihatkan besar sisa premium atau diskon.</li><li>Jika $C &gt; iF$, suku kedua positif (premium tersisa).</li><li>Jika $C &lt; iF$, suku kedua negatif (diskon tersisa).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t - F = (C - iF)\cdot a_{\overline{n-t}|i}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -559,7 +559,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Di neraca, obligasi dilaporkan sebesar biaya perolehan diamortisasi $B_t$ (PSAK 71).</li><li>Diskon belum diamortisasi menjadi pengurang nilai par ($F - (F-B_t)$).</li><li>Premium belum diamortisasi menjadi penambah nilai par.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Neraca (diskon): Utang Obligasi Nominal $F$ dikurangi Diskon Belum Diamortisasi $(F-B_t)$ = Nilai Tercatat $B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -579,7 +579,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Nilai tercatat $B_t$ selalu terjepit antara $B_0$ dan $F$.</li><li>Pada premium: $F \le B_t \le B_0$.</li><li>Pada diskon: $B_0 \le B_t \le F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Interval wajar: $\min(B_0, F) \le B_t \le \max(B_0, F)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -595,7 +595,7 @@
 </details>
 
 <details><summary><h2>Bab 6: Tabel amortisasi premium</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyusun dan mengaudit tabel amortisasi premium lengkap termasuk koreksi eksak Latihan 1.</p>
+<p><strong>Catatan:</strong> Bab ini menyusun dan mengaudit tabel amortisasi premium lengkap termasuk perhitungan eksak jadwal amortisasi multi-periode.</p>
 
 <details><summary><h3>A. Kolom periode</h3></summary>
 <p><strong>Brief:</strong> Merancang struktur kolom baku tabel amortisasi obligasi premium.</p>
@@ -604,7 +604,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Baris $t=0$ hanya berisi saldo awal $B_0$.</li><li>Kolom standar terdiri atas: Periode ($t$), Kupon ($C$), Bunga Efektif ($I_t$), Amortisasi Premium ($P_t$), dan Nilai Tercatat ($B_t$).</li><li>Bila ada perubahan tahun buku, pisahkan kolom tanggal kalender dan nomor periode.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan kolom periode: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada kolom periode: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Struktur baris $t \ge 1$: $(t,\; C,\; I_t = iB_{t-1},\; P_t = C - I_t,\; B_t = B_{t-1} - P_t)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -624,7 +624,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Hitung $I_t$ terlebih dahulu dari $B_{t-1}$ baris sebelumnya.</li><li>Kurangkan $I_t$ dari $C$ untuk memperoleh $P_t$.</li><li>Kurangkan $P_t$ dari $B_{t-1}$ untuk mengisi $B_t$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan kolom penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada kolom penyesuaian: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $i=r/m$ imbal hasil efektif per periode; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Urutan hitung kolom pada baris $t$: $I_t \to P_t \to B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -638,13 +638,13 @@
 </details>
 
 <details><summary><h3>C. Contoh pengisian</h3></summary>
-<p><strong>Brief:</strong> Menyusun tabel amortisasi premium 4 tahun penuh beserta koreksi eksak Latihan 1.</p>
+<p><strong>Brief:</strong> Menyusun tabel amortisasi premium 4 tahun penuh beserta perhitungan eksak jadwal amortisasi.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membangun tabel amortisasi premium lengkap hingga jatuh tempo.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Setiap baris dikaitkan langsung dengan nilai tercatat akhir baris sebelumnya.</li><li>Total kolom kupon dikurangi total bunga efektif harus tepat sama dengan total kolom amortisasi.</li><li>Gunakan pembulatan akhir baris hanya pada nilai tampilan, bukan saat meneruskan perhitungan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh pengisian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh pengisian: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$ dan rekursi eksak tanpa pembulatan dini.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -664,7 +664,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Tambahkan baris <strong>Total</strong> di bawah periode $n$.</li><li>Uji $\sum C - \sum I_t = \sum P_t$.</li><li>Uji $\sum P_t = B_0 - F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kontrol vertikal: $B_0 - \sum_{t=1}^n P_t = F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -684,7 +684,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Kolom $I_t$ masuk ke laporan laba rugi sebagai beban (penerbit) atau pendapatan (investor).</li><li>Kolom $C$ masuk ke arus kas aktivitas operasi/pendanaan.</li><li>Kolom $B_t$ masuk ke neraca akhir periode.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Saldo laporan akhir tahun $t$: Laba Rugi $= I_t$, Arus Kas $= C$, Neraca $= B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -700,7 +700,7 @@
 </details>
 
 <details><summary><h2>Bab 7: Tabel akumulasi diskon</h2></summary>
-<p><strong>Catatan:</strong> Bab ini telah diperbaiki penuh sehingga seluruh contoh dan latihannya merupakan tabel akumulasi diskon sejati (kupon lebih rendah dari imbal hasil pasar).</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan penyusunan dan audit tabel akumulasi diskon sejati (kupon lebih rendah dari imbal hasil pasar).</p>
 
 <details><summary><h3>A. Kolom periode</h3></summary>
 <p><strong>Brief:</strong> Merancang tabel akumulasi diskon sejati (kupon $g &lt; r$) agar nilai tercatat naik ke par.</p>
@@ -709,7 +709,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pastikan $g &lt; r$ sehingga $B_0 &lt; F$ (diskon/disagio).</li><li>Kolom standar: Periode ($t$), Kupon ($C$), Bunga Efektif ($I_t$), Akumulasi Diskon ($D_t$), dan Nilai Tercatat ($B_t$).</li><li>Baris $t=0$ mencatat harga diskon awal $B_0$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan kolom periode: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada kolom periode: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat wajib diskon: $g &lt; r \implies I_t &gt; C,\; D_t = I_t - C &gt; 0,\; B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -729,7 +729,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Hitung $I_t = iB_{t-1}$ (lebih besar dari kupon $C$).</li><li>Hitung $D_t = I_t - C$ (bernilai positif).</li><li>Tambahkan $D_t$ ke saldo sebelumnya: $B_t = B_{t-1} + D_t$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan kolom penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada kolom penyesuaian: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Urutan hitung diskon: $I_t = iB_{t-1} \to D_t = I_t - C \to B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -749,7 +749,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Setiap baris $t=1..4$ menunjukkan kenaikan monoton $I_t$, $D_t$, dan $B_t$.</li><li>Sisa diskon $F-B_t$ menyusut ke nol tepat di $t=4$.</li><li>Seluruh angka diverifikasi tanpa pembulatan antara.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh pengisian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh pengisian: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Gunakan $B_0 = C\cdot a_{\overline{4}|0{,}09} + F(1{,}09)^{-4}$ lalu akumulasikan $D_t$ tiap tahun.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -769,7 +769,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada obligasi diskon, $\sum I_t - \sum C = \sum D_t$.</li><li>Total akumulasi diskon wajib tepat sama dengan $F - B_0$.</li><li>Rasio $D_{t+1}/D_t$ harus sama dengan $1+i$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji diskon: $B_0 + \sum_{t=1}^n D_t = F$ dan $\sum I_t = \sum C + (F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -789,7 +789,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Sisa diskon akhir periode ke-$t$ adalah $U_t = F - B_t$.</li><li>Penurunan sisa diskon setiap periode sama persis dengan $D_t$: $U_t = U_{t-1} - D_t$.</li><li>Di akhir tenor, $U_n = 0$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $U_t$ sisa diskon yang belum diamortisasi pada akhir periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$U_0 = F - B_0$, lalu $U_t = U_{t-1} - D_t$ dan $B_t = F - U_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -809,7 +809,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bagi kupon dan imbal hasil menjadi per semester: $C=(g/2)F, i=r/2$.</li><li>Syarat diskon tetap $g/2 &lt; r/2$ atau $g &lt; r$.</li><li>Seluruh $D_t$ meningkat geometris sebesar $(1+r/2)$ per semester.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Semesteran ($m=2$): $n = 2\times\text{tahun}$, $B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -825,16 +825,16 @@
 </details>
 
 <details><summary><h2>Bab 8: Pengaruh terhadap laba</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperbaiki seluruh perhitungan berantai dari Subbab A hingga E dengan harga awal eksak Rp225.420.723,14 dan membahas dampak laba serta arus kas.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan perhitungan berantai eksak dari Subbab A hingga E dengan harga awal eksak Rp225.420.723,14 dan membahas dampak laba serta arus kas.</p>
 
 <details><summary><h3>A. Contoh kasus</h3></summary>
-<p><strong>Brief:</strong> Mengukur pengaruh amortisasi diskon terhadap beban bunga penerbit (koreksi eksak harga $B_0$).</p>
+<p><strong>Brief:</strong> Mengukur pengaruh amortisasi diskon terhadap beban bunga penerbit dari harga terbit $B_0 = Rp225.420.723,14$.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung harga terbit yang akurat dan mengukur tambahan beban bunga non-kas.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Pada obligasi diskon, beban bunga akrual $I_t$ lebih besar daripada kas kupon $C$.</li><li>Tambahan beban bunga non-kas sama persis dengan akumulasi diskon $D_t$.</li><li>Selisih harga $F-B_0$ tidak langsung menjadi beban pada tahun penerbitan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$; laba sebelum pajak berkurang sebesar $I_t = C + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -854,7 +854,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Total kas kupon selama 4 tahun adalah $4C$.</li><li>Total beban bunga efektif selama 4 tahun adalah $4C + (F-B_0)$.</li><li>Seluruh diskon terdistribusi ke laba rugi sepanjang tenor.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kontrol laba rugi 4 tahun: $\sum_{t=1}^4 I_t = 4C + (F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -874,7 +874,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada <strong>diskon</strong> ($g&lt;r$): $I_t &gt; C$ sehingga laba penerbit lebih kecil (pendapatan investor lebih besar) daripada kupon kas.</li><li>Pada <strong>premium</strong> ($g&gt;r$): $I_t &lt; C$ sehingga laba penerbit lebih besar (pendapatan investor lebih kecil) daripada kupon kas.</li><li>Arus kas kupon $C$ tidak dipengaruhi oleh metode amortisasi.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Dampak laba bersih (sebelum pajak) relatif terhadap kas kupon: $\Delta\text{Laba penerbit} = -(I_t - C)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -894,7 +894,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Karena $D_t$ adalah beban non-kas, laba bersih akrual lebih rendah daripada arus kas keluar bunga.</li><li>Dalam laporan arus kas metode tidak langsung, $D_t$ ditambahkan kembali ke laba bersih.</li><li>Untuk premium, $P_t$ dikurangkan dari laba bersih.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Arus kas operasi (penerbit, diskon) $= \text{Laba sebelum bunga} - I_t + D_t = \text{Laba sebelum bunga} - C$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -914,7 +914,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada diskon, garis lurus mencatat $I_t^{\mathrm{GL}}$ tetap, sedangkan efektif mulai lebih rendah lalu meningkat.</li><li>Akibatnya di tahun awal, laba penerbit dengan bunga efektif lebih tinggi daripada garis lurus.</li><li>Total 4 tahun tetap sama persis untuk kedua metode.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Selisih beban tahun $t$: $\Delta I_t = I_t^{\mathrm{eff}} - I_t^{\mathrm{GL}}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -930,7 +930,7 @@
 </details>
 
 <details><summary><h2>Bab 9: Perbandingan dua metode</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan metode garis lurus dan bunga efektif secara berdampingan dengan rumus Bab 9.D yang telah diperbaiki bersih.</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan metode garis lurus dan bunga efektif secara berdampingan termasuk penyandingan jurnal pembanding pada Bab 9.D.</p>
 
 <details><summary><h3>A. Contoh pembanding</h3></summary>
 <p><strong>Brief:</strong> Menyandingkan metode garis lurus dan bunga efektif pada obligasi premium empat tahun yang sama.</p>
@@ -939,7 +939,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Gunakan $F, g, r, n$ yang identik untuk perbandingan yang adil.</li><li>Garis lurus memiliki $P_t$ tetap; efektif memiliki $P_t$ meningkat.</li><li>Kedua metode mulai dari $B_0$ yang sama dan berakhir di $F$ yang sama.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh pembanding: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada contoh pembanding: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan $(I_t^{\mathrm{eff}}, P_t^{\mathrm{eff}}, B_t^{\mathrm{eff}})$ dengan $(I_t^{\mathrm{GL}}, P_t^{\mathrm{GL}}, B_t^{\mathrm{GL}})$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -959,7 +959,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Selisih nilai tercatat nol di $t=0$ dan kembali nol di $t=n$.</li><li>Puncak perbedaan terjadi di sekitar pertengahan masa berlaku obligasi.</li><li>Untuk premium, $B_t^{\mathrm{eff}} &gt; B_t^{\mathrm{GL}}$ selama $0&lt;t&lt;n$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta B_t = B_t^{\mathrm{eff}} - B_t^{\mathrm{GL}}$ dengan $\Delta B_0 = \Delta B_n = 0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -979,7 +979,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Metode bunga efektif menjaga rasio $I_t/B_{t-1} = i$ tetap konstan.</li><li>Metode garis lurus mendistorsi imbal hasil tersirat dari tahun ke tahun.</li><li>Semakin panjang tenor, semakin besar distorsi metode garis lurus.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $I_t=iB_{t-1}$ bunga efektif periode $t$; $i=r/m$ imbal hasil efektif per periode; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji imbal hasil tersirat: $y_t = I_t / B_{t-1}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -999,7 +999,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada obligasi premium berlaku identitas $C = iB_{t-1} + P_t$ (bukan $C + P_t = iB_{t-1}$).</li><li>Kas kupon selalu lebih besar daripada bunga efektif sebesar $P_t$.</li><li>Sisi kredit pendapatan bunga investor lebih kecil daripada debit kas.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Identitas obligasi premium: $C = I_t + P_t$ dengan $I_t = iB_{t-1}$, sehingga $I_t = C - P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1007,7 +1007,7 @@
 <h4>Batas Cakupan</h4>
 <p>Jurnal pembanding kedua metode untuk obligasi premium.</p>
 <h4>Keterkaitan</h4>
-<p>Menutup koreksi rumus Bab 9; Sumber: Kieso dkk. (2020), Bab 14.</p>
+<p>Merangkum perbandingan jurnal Bab 9; Sumber: Kieso dkk. (2020), Bab 14.</p>
 <h4>Kesalahan umum</h4>
 <p>Menuliskan persamaan $C + P_t = rB_{t-1}$ yang membalik tanda amortisasi premium.</p>
 </details>
@@ -1019,7 +1019,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada diskon, $B_t^{\mathrm{eff}} &lt; B_t^{\mathrm{GL}}$ selama $0 &lt; t &lt; n$.</li><li>Total akumulasi diskon kedua metode tetap sama.</li><li>Di tahun terakhir, $D_n^{\mathrm{eff}}$ paling besar.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji selisih diskon: $B_t^{\mathrm{eff}} - B_t^{\mathrm{GL}} &lt; 0$ untuk $0 &lt; t &lt; n$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1035,7 +1035,7 @@
 </details>
 
 <details><summary><h2>Bab 10: Amortisasi dan pajak</h2></summary>
-<p><strong>Catatan:</strong> Bab ini telah diperkaya dengan simulasi nyata PPh final 10% (PP No. 91 Tahun 2021) dan pajak tangguhan 22% (UU HPP No. 7 Tahun 2021) beserta pemisahannya dari saldo tercatat.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan simulasi PPh final 10% (PP No. 91 Tahun 2021) dan pajak tangguhan 22% (UU HPP No. 7 Tahun 2021) beserta pemisahannya dari saldo tercatat.</p>
 
 <details><summary><h3>A. Contoh kasus</h3></summary>
 <p><strong>Brief:</strong> Menghitung PPh final 10% atas bunga kupon dan diskonto obligasi sesuai PP No. 91 Tahun 2021.</p>
@@ -1044,7 +1044,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Di Indonesia, PP No. 91 Tahun 2021 menetapkan PPh final 10% atas bunga dan diskonto obligasi bagi Wajib Pajak Dalam Negeri (WPDN) dan BUT.</li><li>Kupon tahunan dikenai PPh final saat dibayarkan: $T_{\mathrm{kupon}} = 10\% \times C$.</li><li>Diskonto $(F - B_0)$ dikenai PPh final saat jatuh tempo atau penjualan sebesar $10\% \times (F - B_0)$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $\tau_f$ tarif PPh final obligasi; $T_{\mathrm{disk}}$ pajak atas diskon; $P_t$ amortisasi premium periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $\tau_f$ tarif PPh final bunga/diskonto obligasi; $T_{\mathrm{disk}}$ beban pajak atas diskonto obligasi; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Pajak kas tahun $t$: $T_t = \tau_f C$. Pajak diskonto saat jatuh tempo: $T_{\mathrm{disk}} = \tau_f (F - B_0)$. Total pajak $= \tau_f (nC + F - B_0)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1064,7 +1064,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bila pajak final dipotong dari kupon bruto $C$, investor obligasi premium membayar pajak atas porsi pengembalian modal $P_t$.</li><li>Hal tersebut menurunkan imbal hasil efektif setelah pajak lebih dalam dari $r(1-\tau_f)$.</li><li>Pemeriksaan ini penting sebelum membandingkan obligasi premium dan diskon.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $\tau_f$ tarif PPh final obligasi; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $\tau_f$ tarif PPh final bunga/diskonto obligasi; $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Kupon bersih setelah pajak $= C(1-\tau_f)$. Bandingkan total pajak premium $\tau_f nC$ dengan $\tau_f \sum I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1084,7 +1084,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Untuk emiten korporasi dengan tarif PPh Badan $\tau_b = 22\%$ (UU HPP No. 7 Tahun 2021), perbedaan waktu pengakuan antara beban bunga akuntansi ($I_t$) dan kas kupon ($C$) dapat menimbulkan perbedaan temporer.</li><li>Pada obligasi diskon, $D_t = I_t - C$ menghasilkan beban bunga komersial lebih besar di periode berjalan.</li><li>Dampak pajak tangguhan per periode $= \tau_b \times D_t$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $\tau_b$ tarif PPh badan; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $\tau_b$ tarif PPh badan; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Perbedaan temporer periode $t$: $\Delta_t = I_t - C = D_t$. Efek pajak tangguhan $= \tau_b \cdot D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1104,7 +1104,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Debit Kas sebesar kupon bersih $C(1-\tau_f)$.</li><li>Debit Beban PPh Final sebesar $\tau_f C$.</li><li>Kredit Investasi Obligasi sebesar $P_t$ (premium) dan Kredit Pendapatan Bunga sebesar $I_t$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $\tau_f$ tarif PPh final obligasi; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $\tau_f$ tarif PPh final bunga/diskonto obligasi; $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Keseimbangan jurnal: $C(1-\tau_f) + \tau_f C = P_t + I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1124,7 +1124,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pemotongan PPh final mengurangi kas bersih investor, bukan nilai pokok yang wajib dibayar penerbit.</li><li>Karena itu jadwal amortisasi nilai tercatat $B_t$ tetap menggunakan $C$ dan $i$ sebelum pajak.</li><li>Pajak dicatat terpisah pada pos laba rugi dan utang/piutang pajak.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $\tau_f$ tarif PPh final obligasi; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $\tau_f$ tarif PPh final bunga/diskonto obligasi; $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Arus kas setelah pajak tahun $t$: $CF_t^{\mathrm{at}} = C(1-\tau_f)$; namun saldo neraca tetap $B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1144,7 +1144,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Karena diskonto ditunda pajaknya hingga jatuh tempo (<em>tax deferral</em>), nilai kini pajak obligasi diskon lebih rendah daripada obligasi premium berkupon tinggi.</li><li>Dalam kondisi tarif pajak final seragam 10%, obligasi diskon memberi efisiensi waktu kas pajak lebih baik.</li><li>Seluruh perbandingan harus memakai nilai kini setelah pajak pada tingkat diskonto yang sama.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $\tau_f$ tarif PPh final obligasi; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $\tau_f$ tarif PPh final bunga/diskonto obligasi; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Arus kas pajak tahun $t$: $T_t = \tau_f C$ ($t=1..n-1$), dan $T_n = \tau_f(C + \max(0, F-B_0))$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1169,7 +1169,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Kesalahan arah membuat $|B_t - F|$ membesar tiap periode.</li><li>Cek segera dengan aturan: $B_t$ selalu bergerak menuju $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan salah arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada salah arah penyesuaian: $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji cepat: $|B_1 - F| &lt; |B_0 - F|$. Bila gagal, arah tanda pasti terbalik.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1189,7 +1189,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bunga efektif wajib menggunakan $i = r/m$, bukan $g/m$ dan bukan $r$ saat $m=2$.</li><li>Jika salah memakai $g$, maka $I_t$ pada tahun pertama melenceng sebesar $(g-r)/m\cdot B_0$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan salah tingkat efektif: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada salah tingkat efektif: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $m$ frekuensi kupon per tahun.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa: $I_1 / B_0 = r/m$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1209,7 +1209,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jika tanggal neraca jatuh di antara dua tanggal kupon, bunga akrual dan amortisasi harus diprorata.</li><li>Untuk porsi waktu $\alpha$ (misalnya $6/12$), bunga akrual $= \alpha\cdot I_t$ dan amortisasi akrual $= \alpha\cdot P_t$ (atau $D_t$).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan lupa waktu berjalan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada lupa waktu berjalan: $I_{\mathrm{akrual}}$ bunga akrual waktu berjalan; $D_{\mathrm{akrual}}$ diskon akrual waktu berjalan; $\alpha$ porsi waktu berjalan dalam satu periode kupon; $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prorata linier akuntansi: $I_{\mathrm{akrual}} = \alpha\cdot I_t$, $D_{\mathrm{akrual}} = \alpha\cdot D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1229,7 +1229,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Langkah 1: verifikasi ulang $B_0$ dari rumus $C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$.</li><li>Langkah 2: periksa apakah $i = r/m$ dan $C = (g/m)F$.</li><li>Langkah 3: cek tanda arah $|B_t-F| &lt; |B_{t-1}-F|$.</li><li>Langkah 4: uji rasio $P_{t+1}/P_t$ atau $D_{t+1}/D_t = 1+i$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan cara memperbaiki: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada cara memperbaiki: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Audit rasio: jika $P_{t+1}/P_t \ne 1+i$, kesalahan pertama terletak pada baris $t$ atau $t+1$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1249,7 +1249,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Uji 1: saldo awal $B_0$ berada di sisi yang benar terhadap $F$ (sesuai $g$ vs $r$).</li><li>Uji 2: seluruh $I_t, P_t/D_t$ positif dan monoton.</li><li>Uji 3: jumlah seluruh amortisasi $= |B_0 - F|$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Tiga syarat sah: (1) $\mathrm{sgn}(B_0-F)=\mathrm{sgn}(g-r)$, (2) $\sum \mathrm{adj}_t = |B_0-F|$, (3) $B_n = F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1265,16 +1265,16 @@
 </details>
 
 <details><summary><h2>Bab 12: Latihan premium</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan paket latihan premium lengkap dengan koreksi presisi penuh pada Subbab A dan C.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan paket latihan premium lengkap dengan perhitungan presisi penuh pada Subbab A hingga E.</p>
 
 <details><summary><h3>A. Soal garis lurus</h3></summary>
-<p><strong>Brief:</strong> Latihan amortisasi premium metode garis lurus (koreksi eksak harga $B_0$).</p>
+<p><strong>Brief:</strong> Latihan amortisasi premium metode garis lurus dari harga terbit $B_0 = Rp225.420.723,14$.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menghitung harga awal, premium, dan amortisasi garis lurus secara akurat.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Pastikan faktor anuitas dan diskonto dihitung minimal 9 desimal.</li><li>Bagi premium awal dengan jumlah periode $n$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan soal garis lurus: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada soal garis lurus: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $a_{\overline{n}|i}$ faktor nilai kini anuitas; $P_t=C-I_t$ amortisasi premium periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_0 = C\cdot a_{\overline{n}|i} + F(1+i)^{-n}$ dan $P_t^{\mathrm{GL}} = (B_0-F)/n$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1294,7 +1294,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Hitung $I_t$ dari saldo awal $B_{t-1}$ tiap tahun.</li><li>Pastikan $P_t$ naik dengan rasio $1+i$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan soal bunga efektif: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada soal bunga efektif: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_t=iB_{t-1}$, $P_t=C-I_t$, $B_t=B_{t-1}-P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1308,13 +1308,13 @@
 </details>
 
 <details><summary><h3>C. Soal campuran</h3></summary>
-<p><strong>Brief:</strong> Latihan membedakan kasus premium dan diskon (seluruh angka telah dikoreksi eksak).</p>
+<p><strong>Brief:</strong> Latihan membedakan kasus premium dan diskon.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu menentukan arah amortisasi secara tepat berdasarkan perbandingan $g$ dan $r$.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Bandingkan $g$ dan $r$ terlebih dahulu sebelum memilih rumus $P_t$ atau $D_t$.</li><li>Periksa perkalian nilai kini dengan presisi tinggi.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan soal campuran: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada soal campuran: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika $g&lt;r \Rightarrow$ diskon ($D_t=I_t-C$); jika $g&gt;r \Rightarrow$ premium ($P_t=C-I_t$).</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1334,7 +1334,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Ubah parameter $n=4$ semester, $C=(g/2)F$, $i=r/2$.</li><li>Hitung rekursi hingga semester keempat menutup ke par.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan pembahasan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada pembahasan: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Semesteran ($m=2$): $I_t=(r/2)B_{t-1}$, $P_t=(g/2)F - I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1354,7 +1354,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Cantumkan $B_0$, total kupon, total bunga efektif, dan total amortisasi premium.</li><li>Tutup dengan konfirmasi $B_n = F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $P_t=C-I_t$ amortisasi premium periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Ringkasan akhir: $\sum I_t = nC - (B_0 - F)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1370,7 +1370,7 @@
 </details>
 
 <details><summary><h2>Bab 13: Latihan diskon</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperbaiki seluruh angka berantai untuk kasus Rp250 juta menjadi B0 = Rp241.083.676,27 serta menseragamkan syarat diskon r > g > 0.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan seluruh angka berantai eksak untuk kasus Rp250 juta menjadi B0 = Rp241.083.676,27 serta menseragamkan syarat diskon r > g > 0.</p>
 
 <details><summary><h3>A. Soal garis lurus</h3></summary>
 <p><strong>Brief:</strong> Latihan amortisasi diskon metode garis lurus (koreksi eksak harga $B_0$ dan syarat $r&gt;g&gt;0$).</p>
@@ -1379,7 +1379,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Syarat obligasi diskon kupon tahunan adalah $r &gt; g &gt; 0$ (atau $i &gt; g/m &gt; 0$).</li><li>Hitung diskon awal $F-B_0$ lalu bagi dengan $n$ untuk metode garis lurus.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan soal garis lurus: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada soal garis lurus: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $a_{\overline{n}|i}$ faktor nilai kini anuitas; $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Syarat diskon: $r &gt; g &gt; 0 \implies B_0 &lt; F$ dan $D_t^{\mathrm{GL}} = (F-B_0)/n$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1399,7 +1399,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Gunakan $B_0$ eksak dari Subbab A.</li><li>Hitung bunga efektif tahun 1 dan tahun 2.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan soal bunga efektif: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada soal bunga efektif: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_t = iB_{t-1}$, $D_t = I_t - C$, $B_t = B_{t-1} + D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1419,7 +1419,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Hitung $B_0$ lalu rekursi $t=1,2,3$.</li><li>Verifikasi selisih total bunga efektif minus total kupon.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan soal campuran: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada soal campuran: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji akhir: $\sum_{t=1}^3 I_t - 3C = F - B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1439,7 +1439,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada tahun 1 obligasi diskon, $I_1^{\mathrm{eff}} &lt; I_1^{\mathrm{GL}}$.</li><li>Pada tahun 2 (terakhir), $I_2^{\mathrm{eff}} &gt; I_2^{\mathrm{GL}}$.</li><li>Total kedua tahun tetap identik.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan pembahasan: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada pembahasan: $P_t^{\mathrm{GL}}, D_t^{\mathrm{GL}}$ penyesuaian garis lurus per periode; $I_t=iB_{t-1}$ bunga efektif periode $t$; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta I_t = I_t^{\mathrm{eff}} - I_t^{\mathrm{GL}}$, dengan $\sum \Delta I_t = 0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1459,7 +1459,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pembayaran tersisa pada akhir tahun 2 adalah $C + F$.</li><li>Nilai kini satu periode adalah $(C+F)/(1+i)$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_1 = (C + F) / (1 + i)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1479,7 +1479,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bagi $g$ dan $r$ dengan 2.</li><li>Pastikan $B_t$ naik monoton menuju $F$ pada setiap semester.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Semesteran ($m=2$): $B_0 &lt; B_1 &lt; B_2 &lt; B_3 &lt; B_4 = F$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1498,19 +1498,19 @@
 <p><strong>Catatan:</strong> Bab ini menerapkan metode bunga efektif PSAK 71 pada kasus nyata emiten dan investor beserta analisis rasio cakupan bunga.</p>
 
 <details><summary><h3>A. Membaca data laporan</h3></summary>
-<p><strong>Brief:</strong> Mengekstrak nilai par, tingkat kupon, imbal hasil pasar, dan tenor dari catatan atas laporan keuangan (CALK) berbasis PSAK 71.</p>
+<p><strong>Brief:</strong> Mengekstrak nilai par, tingkat kupon, imbal hasil pasar, dan tenor dari catatan atas laporan keuangan (CALK) berbasis PSAK 71 (IAI).</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu mengenali pos utang/investasi obligasi biaya perolehan diamortisasi sesuai PSAK 71.</p>
+<p>Pembaca mampu mengenali pos utang/investasi obligasi biaya perolehan diamortisasi sesuai PSAK 71 (IAI).</p>
 <h4>Poin bahasan</h4>
 <ul><li>PSAK 71 (mengadopsi IFRS 9) mengatur pengukuran obligasi pada <em>amortized cost</em> menggunakan metode bunga efektif.</li><li>Data kunci di CALK: nilai nominal $F$, kupon $g$, frekuensi $m$, tenor, dan YTM awal $r$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan membaca data laporan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada membaca data laporan: $U_t$ sisa diskon yang belum diamortisasi pada akhir periode $t$; $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $m$ frekuensi kupon per tahun.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Nilai tercatat di laporan posisi keuangan = $B_t = F - U_t$ (diskon) atau $F + U_t$ (premium).</p>
 <h4>Contoh &amp; latihan</h4>
 <ul><li><strong>Contoh:</strong> CALK PT Nusantara menyebut obligasi nominal $Rp500.000.000$, kupon 8% tahunan, tenor 4 tahun, diterbitkan dengan YTM 10% (harga terbit $Rp468.301.345,54$).</li><li><strong>Latihan:</strong> Tentukan apakah PT Nusantara mencatat agio (premium) atau disagio (diskon). <strong>Kunci:</strong> Disagio (diskon) sebesar $Rp31.698.654,46$.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Pembacaan data laporan keuangan PSAK 71.</p>
+<p>Pembacaan data laporan keuangan PSAK 71 (IAI).</p>
 <h4>Keterkaitan</h4>
 <p>Menghubungkan teori ke CALK nyata; Sumber: PSAK 71 (IAI) &amp; Kieso dkk. (2020), Bab 14.</p>
 <h4>Kesalahan umum</h4>
@@ -1524,7 +1524,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Gunakan saldo awal $B_0$ dan tingkat efektif $i$ untuk menghitung $I_1$ dan $D_1$.</li><li>Lanjutkan ke tahun kedua menggunakan $B_1$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menghitung: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menghitung: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $i=r/m$ imbal hasil efektif per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Rekonstruksi tahun 1–2: $I_t=iB_{t-1}$, $D_t=I_t-C$, $B_t=B_{t-1}+D_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1544,7 +1544,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Kreditur membandingkan laba operasi (EBIT) terhadap beban bunga efektif $I_t$.</li><li>Pada obligasi diskon, pemakaian kupon kas $C$ membuat rasio tampak lebih aman secara semu.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $\mathrm{ICR}$ rasio cakupan bunga; $\mathrm{EBIT}$ laba sebelum bunga dan pajak; $I_t=iB_{t-1}$ bunga efektif periode $t$; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\mathrm{ICR} = \mathrm{EBIT} / I_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1564,13 +1564,13 @@
 <h4>Poin bahasan</h4>
 <ul><li>Bagi investor, obligasi pada biaya perolehan diamortisasi adalah aset keuangan (PSAK 71).</li><li>Amortisasi premium mengurangi nilai tercatat aset menuju $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa: $P_t=C-I_t$ amortisasi premium periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Aset bersih akhir periode $t$: $B_t = B_{t-1} - P_t$.</p>
 <h4>Contoh &amp; latihan</h4>
 <ul><li><strong>Contoh ($F=Rp500.000.000, g=10\%, r=8\%, n=4$):</strong> $B_0=Rp533.121.268,40$. Akhir tahun 1: pendapatan bunga $Rp42.649.701,47$, $P_1=Rp7.350.298,53$, nilai tercatat aset $B_1=Rp525.770.969,87$.</li><li><strong>Latihan:</strong> Berapa selisih kas kupon diterima terhadap pendapatan bunga tahun 1? <strong>Kunci:</strong> $Rp7.350.298,53$.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Sudut pandang aset investor PSAK 71.</p>
+<p>Sudut pandang aset investor PSAK 71 (IAI).</p>
 <h4>Keterkaitan</h4>
 <p>Melengkapi sudut pandang emiten di Subbab A–C; Sumber: PSAK 71 &amp; Kieso dkk. (2020), Bab 14.</p>
 <h4>Kesalahan umum</h4>
@@ -1584,7 +1584,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Saldo akhir = Saldo awal + Penambahan non-kas ($D_t$) atau − Pengurangan non-kas ($P_t$).</li><li>Pastikan tidak ada transaksi pelunasan dini sebelum memakai rumus sederhana ini.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t - B_{t-1} = I_t - C$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1600,16 +1600,16 @@
 </details>
 
 <details><summary><h2>Bab 15: Menaksir nilai tercatat</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan teknik taksiran cepat beserta koreksi faktor anuitas eksak dan konsistensi tanda operasi diskon.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan teknik taksiran cepat beserta nilai faktor anuitas eksak dan konsistensi tanda operasi diskon.</p>
 
 <details><summary><h3>A. Contoh pembanding</h3></summary>
 <p><strong>Brief:</strong> Menaksir nilai tercatat secara cepat menggunakan pendekatan linier dan mengujinya terhadap nilai eksak (faktor anuitas 10%, 3 tahun dikoreksi eksak).</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu membuat taksiran mental nilai tercatat lalu memverifikasinya dengan faktor anuitas eksak.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Taksiran linier awal membagi $|B_0-F|$ secara merata.</li><li>Gunakan faktor anuitas eksak $a_{\overline{3}|0{,}10} = 2{,}486851991$ (bukan 2,486852742) untuk verifikasi akhir.</li></ul>
+<ul><li>Taksiran linier awal membagi $|B_0-F|$ secara merata.</li><li>Gunakan faktor anuitas eksak $a_{\overline{3}|0{,}10} = 2{,}486851991$ untuk verifikasi akhir.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh pembanding: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada contoh pembanding: $\hat{B}_t$ taksiran linier nilai tercatat; $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Taksiran linier: $\hat{B}_t = B_0 + (t/n)(F - B_0)$; eksak: $B_t = C\cdot a_{\overline{n-t}|i} + F(1+i)^{-(n-t)}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1623,13 +1623,13 @@
 </details>
 
 <details><summary><h3>B. Memeriksa kewajaran</h3></summary>
-<p><strong>Brief:</strong> Memeriksa konsistensi tanda operasi penambahan akumulasi diskon pada taksiran saldo (perbaikan tanda Subbab B).</p>
+<p><strong>Brief:</strong> Memeriksa konsistensi tanda operasi penambahan akumulasi diskon pada taksiran saldo.</p>
 <h4>Tujuan</h4>
 <p>Pembaca mampu memastikan operasi tambah pada diskon menaikkan nilai tercatat menuju par.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Untuk obligasi diskon ($B_0 &lt; F$), saldo wajib <strong>naik</strong>: $B_1 = B_0 + D_1$.</li><li>Hindari menulis kalimat 'saldo turun' diikuti tanda tambah atau sebaliknya.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa kewajaran: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa kewajaran: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Aturan tanda diskon: $B_1 = B_0 + D_1 &gt; B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1649,7 +1649,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Kurva $B_t$ pada metode bunga efektif bersifat cekung (<em>concave</em>) untuk premium dan cembung (<em>convex</em>) untuk diskon terhadap garis lurus.</li><li>Besar deviasi sebanding dengan $r$ dan sisa tenor.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $\hat{B}_t$ taksiran linier nilai tercatat; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Diskon: $\hat{B}_t^{\mathrm{lin}} &gt; B_t^{\mathrm{eff}}$; Premium: $\hat{B}_t^{\mathrm{lin}} &lt; B_t^{\mathrm{eff}}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1669,7 +1669,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Nilai tercatat = $F + (C - iF)\cdot a_{\overline{n-t}|i}$.</li><li>Untuk $r$ moderat dan tenor pendek, $a_{\overline{k}|i}$ mendekati $k/(1+0{,}5ki)$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Aproksimasi cepat: $B_t \approx F + (C - iF)\cdot (n-t)/(1+0{,}5(n-t)i)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1689,7 +1689,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Hitung taksiran linier dari $B_0$ ke $F$.</li><li>Verifikasi dengan rumus prospektif eksak.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Bandingkan $\hat{B}_2^{\mathrm{lin}}$ dan $B_2 = C\cdot a_{\overline{2}|i} + F(1+i)^{-2}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1714,7 +1714,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada premium, $C &gt; I_1$ sehingga $C/B_0 &gt; r$.</li><li>Selisihnya mendekati rasio amortisasi $P_1/B_0$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan contoh kasus: $\mathrm{CY}=C/B_0$ imbal hasil berjalan; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada contoh kasus: $\mathrm{CY}=C/B_0$ imbal hasil berjalan; $P_t=C-I_t$ amortisasi premium periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\mathrm{CY} = C / B_0$, sedangkan $r = I_1 / B_0 = (C - P_1) / B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1734,7 +1734,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada diskon, $g &lt; \mathrm{CY} &lt; r$.</li><li>Tambahan imbal hasil modal tahun pertama sama dengan $D_1/B_0$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa hasil: $\mathrm{CY}=C/B_0$ imbal hasil berjalan; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada memeriksa hasil: $\mathrm{CY}=C/B_0$ imbal hasil berjalan; $D_t=I_t-C$ akumulasi diskon periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$r = (C + D_1) / B_0 = \mathrm{CY} + D_1 / B_0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1754,7 +1754,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Saat dijual pada $t=2$, bandingkan harga pasar baru terhadap nilai tercatat $B_2$.</li><li>Jika YTM pasar naik melebihi YTM awal, harga jual berada di bawah $B_2$ (rugi modal).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $P_{\mathrm{jual}}$ harga jual obligasi; $r_{\mathrm{awal}}$ imbal hasil saat pembelian; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\text{Laba/(Rugi) Penjualan} = P_{\mathrm{jual}} - B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1774,7 +1774,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jika YTM pasar turun di bawah $r_{\mathrm{awal}}$, harga jual melampaui $B_t$.</li><li>Selisihnya dicatat sebagai keuntungan penjualan investasi obligasi.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $P_{\mathrm{jual}}$ harga jual obligasi; $r_{\mathrm{awal}}$ imbal hasil saat pembelian; $B_t$ nilai tercatat akhir periode $t$; $g$ tingkat kupon tahunan; $n$ jumlah periode kupon hingga jatuh tempo.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jurnal investor: Debit Kas $P_{\mathrm{jual}}$; Kredit Investasi Obligasi $B_t$; Kredit Keuntungan Penjualan $P_{\mathrm{jual}}-B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1794,7 +1794,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Seluruh selisih harga beli awal sudah masuk bertahap melalui $I_t$.</li><li>Pada $t=n$, Kas diterima $F$ dan Investasi Obligasi dikredit $B_n = F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan latihan menyesuaikan nilai tercatat: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada latihan menyesuaikan nilai tercatat: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $n$ jumlah periode kupon hingga jatuh tempo; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Laba/rugi pelunasan saat jatuh tempo $= F - B_n = 0$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1814,7 +1814,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jika investor mengklasifikasikan obligasi pada <em>amortized cost</em> (PSAK 71), fluktuasi harga pasar tidak mengubah $B_t$.</li><li>Kenaikan suku bunga pasar hanya menciptakan selisih nilai wajar negatif jika obligasi benar-benar dijual.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $P_{\mathrm{jual}}$ harga jual obligasi; $r_{\mathrm{awal}}$ imbal hasil saat pembelian; $B_t$ nilai tercatat akhir periode $t$; $C=(g/m)F$ kupon per periode; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji hubungan: $r_{\mathrm{pasar}} &gt; r_{\mathrm{awal}} \implies P_{\mathrm{jual}} &lt; B_t$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1839,7 +1839,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jangan pernah menggabungkan tingkat kupon rata-rata sebelum menghitung masing-masing $B_0$.</li><li>Hitung amortisasi Seri A ($P_t$) dan Seri B ($D_t$) secara terpisah.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan membaca soal: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada membaca soal: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_t^{\mathrm{port}} = B_t^A + B_t^B$ dan $I_t^{\mathrm{port}} = I_t^A + I_t^B$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1859,7 +1859,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Karena Seri A turun ($-P_t^A$) dan Seri B naik ($+D_t^B$), penyesuaian bersih portofolio $= D_t^B - P_t^A$.</li><li>Total pendapatan bunga efektif = $I_t^A + I_t^B$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menghitung: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menghitung: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta B_t^{\mathrm{port}} = D_t^B - P_t^A$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1879,7 +1879,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jumlahkan seluruh penyesuaian bersih tiga tahun.</li><li>Pastikan $B_3^A + B_3^B = F^A + F^B$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa: $P_t=C-I_t$ amortisasi premium periode $t$; $D_t=I_t-C$ akumulasi diskon periode $t$; $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$B_0^{\mathrm{port}} + \sum (D_t^B - P_t^A) = F^A + F^B$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1899,7 +1899,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Pada portofolio asimetris, saldo awal gabungan tidak sama dengan total nilai par.</li><li>Arah pergerakan $\Delta B_t^{\mathrm{port}}$ mengikuti sisi yang lebih dominan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $B_t$ nilai tercatat akhir periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk bobot $w_A, w_B$: $B_0^{\mathrm{port}} = w_A B_0^A + w_B B_0^B$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1919,7 +1919,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Walaupun dua obligasi berada di satu portofolio, masing-masing tetap memakai YTM awalnya sendiri ($i_A \ne i_B$).</li><li>Jangan menerapkan rata-rata tertimbang YTM tunggal pada dua arus kas berbeda tenor.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan memeriksa arah penyesuaian: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada memeriksa arah penyesuaian: $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_0$ harga perolehan/nilai tercatat awal.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_t^{\mathrm{port}} = i_A B_{t-1}^A + i_B B_{t-1}^B$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1944,7 +1944,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>PT Maju Karya menerbitkan obligasi $F=Rp1.000.000.000$, kupon $g=8{,}5\%$ per tahun dibayar semesteran ($m=2, C=Rp42.500.000$), tenor 3 tahun ($n=6$ semester), YTM pasar $r=10\%$ ($i=5\%$).</li><li>Karena $g &lt; r$, obligasi diterbitkan dengan diskon (disagio).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan membaca data: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada membaca data: $a_{\overline{n}|i}$ faktor nilai kini anuitas; $B_0$ harga perolehan/nilai tercatat awal; $g$ tingkat kupon tahunan; $r$ imbal hasil pasar nominal tahunan (YTM); $m$ frekuensi kupon per tahun.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Parameter semesteran: $n=6, C=Rp42.500.000, i=0{,}05$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1964,7 +1964,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Lakukan rekursi $I_t=0{,}05 B_{t-1}$, $D_t=I_t-C$, dan $B_t=B_{t-1}+D_t$.</li><li>Pastikan saldo akhir semester 6 tepat Rp1.000.000.000,00.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menghitung: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menghitung: $D_t=I_t-C$ akumulasi diskon periode $t$; $I_t=iB_{t-1}$ bunga efektif periode $t$; $B_t$ nilai tercatat akhir periode $t$; $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Jadwal 6 semester: $B_t = B_{t-1} + (0{,}05 B_{t-1} - C)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1984,7 +1984,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Tahun 1 = Sem 1 + Sem 2; Tahun 2 = Sem 3 + Sem 4; Tahun 3 = Sem 5 + Sem 6.</li><li>Bandingkan beban bunga efektif tahunan terhadap garis lurus.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyimpulkan: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada menyimpulkan: $C=(g/m)F$ kupon per periode.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$I_{\mathrm{Thn}\,k} = I_{2k-1} + I_{2k}$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2004,7 +2004,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Neraca akhir Tahun 1 menampilkan $B_2$.</li><li>Laba rugi mencatat $I_{\mathrm{Thn}\,1}$.</li><li>Simulasi pajak tangguhan mencatat $22\% \times D_{\mathrm{Thn}\,1}$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan menyusun laporan: $\tau_b$ tarif PPh badan; $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$.</p>
+<p>Variabel relevan pada menyusun laporan: $B_t$ nilai tercatat akhir periode $t$; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Sisa diskon akhir Thn 1 $= F - B_2$. Pajak tangguhan $= 0{,}22 \times (D_1 + D_2)$.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2024,7 +2024,7 @@
 <h4>Poin bahasan</h4>
 <ul><li>Jurnal penerbitan mencatat kas sebesar $B_0$, diskon sebesar $F-B_0$, dan utang nominal $F$.</li><li>Jurnal pelunasan menutup utang nominal $F$ dengan kas $F$.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Simbol inti pada bahasan mencatat hasil: $P_t$ amortisasi premium periode $t$; $D_t$ akumulasi diskon periode $t$; $I_t$ bunga efektif periode $t$.</p>
+<p>Variabel relevan pada mencatat hasil: $B_0$ harga perolehan/nilai tercatat awal; $F$ nilai par (nominal) obligasi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Total saldo akhir akun Diskon Utang Obligasi setelah semester 6 $= 0$.</p>
 <h4>Contoh &amp; latihan</h4>
