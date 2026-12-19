@@ -187,7 +187,7 @@
 <h4>Poin bahasan</h4><p>Laju penolakan = lambda x P_K; sifat PASTA.</p>
 <h4>Definisi &amp; notasi</h4><p>Karena kedatangan berdistribusi Poisson, pelanggan yang datang melihat distribusi steady-state P_n; sehingga P(ditolak) = P_K.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P_K terlebih dahulu lalu kalikan dengan lambda dan jam operasional.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebuah ATM tunggal beruang antre 3 orang (M/M/1/4) menerima lambda = 12 orang/jam dan mu = 15 orang/jam (rho = 0,8). P_4 = 0,0891 (8,91%... cek: P_0 = 0,2/(1-0,8^5)=0,2/0,67232=0,29748; P_4 = 0,29748 x 0,4096 = 0,12185 = 12,19%). Maka pelanggan ditolak = 12 x 0,12185 ≈ 1,46 orang/jam (atau ~15 orang dalam 10 jam!). Latihan: Berapa persen pelanggan yang BERHASIL masuk? Kunci: 1 - 0,12185 = 87,81%.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah ATM tunggal beruang antre 3 orang (M/M/1/4) menerima lambda = 12 orang/jam dan mu = 15 orang/jam (rho = 0,8). P_0 = 0,2/(1-0,8^5)=0,2/0,67232=0,29748; P_4 = 0,29748 x 0,4096 = 0,12185 (12,19%). Maka pelanggan ditolak = 12 x 0,12185 ≈ 1,46 orang/jam (atau ~15 orang dalam 10 jam!). Latihan: Berapa persen pelanggan yang BERHASIL masuk? Kunci: 1 - 0,12185 = 87,81%.</p>
 <h4>Batas Cakupan</h4><p>Konversi peluang P_K ke kerugian volume pelanggan.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 3 menuju pemeriksaan kehilangan pendapatan di Subbab B. Sumber: Hillier &amp; Lieberman (2021), Ch. 17.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan lambda_eff alih-alih lambda total saat menghitung jumlah pelanggan yang ditolak.</p>
@@ -480,10 +480,10 @@
 <h4>Poin bahasan</h4><p>Konvergensi M/M/1/K -&gt; M/M/1 saat K -&gt; tak terhingga (bila rho &lt; 1).</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk rho = 0,8 pada M/M/1 tak terbatas: L = 0,8/0,2 = 4,0; L_q = 3,2; P_K = 0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai P_K dan L tiap baris terhadap batas tak terhingga.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada rho = 0,8: K=1 (P_K=44,4%, L=0,44); K=2 (P_K=26,2%, L=0,84); K=4 (P_K=12,2%, L=1,52); K=8 (P_K=3,1%, L=2,61); tak terhingga (P_K=0%, L=4,00). Latihan: Kapan M/M/1/K tidak pernah konvergen ke angka berhingga saat K -&gt; tak terhingga? Kunci: Ketika rho &gt;= 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada rho = 0,8: K=1 (P_K=44,4%, L=0,44); K=2 (P_K=26,2%, L=0,85); K=4 (P_K=12,2%, L=1,56); K=8 (P_K=3,9%, L=2,61); tak terhingga (P_K=0%, L=4,00). Latihan: Kapan M/M/1/K tidak pernah konvergen ke angka berhingga saat K -&gt; tak terhingga? Kunci: Ketika rho &gt;= 1.</p>
 <h4>Batas Cakupan</h4><p>Visualisasi konvergensi kapasitas terbatas ke tak terbatas.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 7 menuju pemeriksaan pola peningkatan W_q di Subbab B. Sumber: Hillier &amp; Lieberman (2021), Ch. 17.</p>
-<h4>Kesalahan umum</h4><p>Menggunakan aproksimasi M/M/1 tak terbatas pada K = 4 saat rho = 0,8 (padahal L meleset dari 1,52 ke 4,0!).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan aproksimasi M/M/1 tak terbatas pada K = 4 saat rho = 0,8 (padahal L meleset dari 1,56 ke 4,0!).</p>
 </details>
 <details>
 <summary><h3>B. Memeriksa hasil</h3></summary>
@@ -493,7 +493,7 @@
 <h4>Poin bahasan</h4><p>Monotonisitas: P_K turun, lambda_eff naik, L naik, W naik.</p>
 <h4>Definisi &amp; notasi</h4><p>Tidak mungkin menambah ruang tunggu membuat P_K bertambah atau L berkurang pada input tetap.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa arah tanda selisih antarbaris pada tiap kolom.</p>
-<h4>Contoh &amp; latihan</h4><p>Dari K=4 ke K=8 pada rho = 0,8: P_K turun 9,1 poin persen (12,2% -&gt; 3,1%) dan L naik +1,09 pelanggan (1,52 -&gt; 2,61). Latihan: Bila seorang analis mendapati W turun saat K naik dari 4 ke 8, apa indikasinya? Kunci: Terjadi kesalahan rumus (biasanya masih memakai lambda bruto di satu baris).</p>
+<h4>Contoh &amp; latihan</h4><p>Dari K=4 ke K=8 pada rho = 0,8: P_K turun 8,3 poin persen (12,2% -&gt; 3,9%) dan L naik +1,05 pelanggan (1,56 -&gt; 2,61). Latihan: Bila seorang analis mendapati W turun saat K naik dari 4 ke 8, apa indikasinya? Kunci: Terjadi kesalahan rumus (biasanya masih memakai lambda bruto di satu baris).</p>
 <h4>Batas Cakupan</h4><p>Audit monotonisitas tabel sensitivitas.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan pemilihan ukuran K yang seimbang di Subbab C. Sumber: Winston (2004), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Tidak melakukan cek monotonisitas antarbaris K.</p>
@@ -506,7 +506,7 @@
 <h4>Poin bahasan</h4><p>Ambang pendekatan M/M/1 vs M/M/1/K.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada rho tinggi (0,8-1,2), galat mengabaikan batas K sangat besar bahkan untuk K = 8 atau 10.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa nilai rho^K: bila sangat kecil (&lt; 0,01) dan rho &lt; 0,8, pendekatan tak terbatas memadai.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada rho = 0,5 dan K = 8, P_8 = 0,2% sehingga selisih L terhadap M/M/1 sangat kecil. Sebaliknya, pada rho = 0,9 dan K = 8, P_8 ≈ 6,3% sehingga mengabaikan batas K merusak akurasi. Latihan: Apakah boleh memakai M/M/1 bila rho = 0,95 dan K = 5? Kunci: Tidak boleh; wajib M/M/1/5.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada rho = 0,5 dan K = 8, P_8 = 0,2% sehingga selisih L terhadap M/M/1 sangat kecil. Sebaliknya, pada rho = 0,9 dan K = 8, P_8 ≈ 7,0% sehingga mengabaikan batas K merusak akurasi. Latihan: Apakah boleh memakai M/M/1 bila rho = 0,95 dan K = 5? Kunci: Tidak boleh; wajib M/M/1/5.</p>
 <h4>Batas Cakupan</h4><p>Panduan pemilihan model efisien.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan rekomendasi di Subbab D. Sumber: Hillier &amp; Lieberman (2021), Ch. 17.</p>
 <h4>Kesalahan umum</h4><p>Memakai aturan 'K = 5 sudah besar' tanpa memeriksa nilai rho.</p>
@@ -1022,7 +1022,7 @@
 <h4>Poin bahasan</h4><p>Target GoS: P_K &lt;= 5%.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada rho = 0,6 cukup K = 5; pada rho = 0,9 dibutuhkan K lebih dari dua kali lipatnya!</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji bertahap K sampai P_K &lt;= 0,05.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk rho = 0,6: K=4 (5,62%), K=5 (3,26% &lt;= 5%!). Untuk rho = 0,9: K=5 (13,5%), K=10 (5,09%), K=11 (4,38% &lt;= 5%!). Latihan: Apa pelajaran operasional dari perbandingan 5 vs 11 slot ini? Kunci: Menjaga rho di bawah 0,7-0,8 menghemat banyak ruang tunggu.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rho = 0,6: K=4 (5,62%), K=5 (3,26% &lt;= 5%!). Untuk rho = 0,9: K=5 (12,6%), K=10 (5,09%), K=11 (4,38% &lt;= 5%!). Latihan: Apa pelajaran operasional dari perbandingan 5 vs 11 slot ini? Kunci: Menjaga rho di bawah 0,7-0,8 menghemat banyak ruang tunggu.</p>
 <h4>Batas Cakupan</h4><p>Perbandingan non-linear kebutuhan kapasitas.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran Erlang-B di Subbab C. Sumber: Winston (2004), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Menaksir kebutuhan ruang pada rho = 0,9 dengan mengalikan 0,9/0,6 x 5 = 7,5 (terlalu kecil!).</p>
@@ -1315,7 +1315,7 @@
 <h4>Poin bahasan</h4><p>Opsi A: M/M/2/4; Opsi B: M/M/2/6; Opsi C: M/M/3/6.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada Opsi A &amp; B (c=2, a=2): r_0=1, r_1=2, r_2=2, r_3=2, r_4=2, r_5=2, r_6=2!</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan r_n konstan 2 untuk n &gt;= 2 pada Opsi A &amp; B, lalu hitung Opsi C (c=3, a=2).</p>
-<h4>Contoh &amp; latihan</h4><p>Opsi A (M/M/2/4): Sigma = 7 =&gt; P_4 = 2/7 = 28,6%; lambda_eff = 4,29/jam; penolakan = 1,71 x 75k = Rp128,6k/jam; ruang (2) = Rp50k; mekanik (2) = Rp240k =&gt; TC = Rp418,6k/jam. Opsi B (M/M/2/6): Sigma = 11 =&gt; P_6 = 2/11 = 18,2%; penolakan = 1,09 x 75k = Rp81,8k; ruang (4) = Rp100k; mekanik = Rp240k =&gt; TC = Rp421,8k/jam. Opsi C (M/M/3/6): r = [1, 2, 2, 4/3, 8/9, 16/27, 32/81], Sigma = 8,214 =&gt; P_6 = 0,395/8,214 = 4,81%; penolakan = 0,289 x 75k = Rp21,6k; ruang (3) = Rp75k; mekanik (3) = Rp360k =&gt; TC = Rp456,6k/jam. Latihan: Berapa L_q dan W_q pada Opsi A (M/M/2/4)? Kunci: L_q = (1(2)+2(2))/7 = 6/7 = 0,857 motor; W_q = 0,857/4,29 = 12,0 menit.</p>
+<h4>Contoh &amp; latihan</h4><p>Opsi A (M/M/2/4): Sigma = 9 =&gt; P_4 = 2/9 = 22,2%; lambda_eff = 4,67/jam; penolakan = 1,33 x 75k = Rp100,0k/jam; ruang (2) = Rp50k; mekanik (2) = Rp240k =&gt; TC = Rp390,0k/jam. Opsi B (M/M/2/6): Sigma = 13 =&gt; P_6 = 2/13 = 15,4%; penolakan = 0,92 x 75k = Rp69,2k; ruang (4) = Rp100k; mekanik = Rp240k =&gt; TC = Rp409,2k/jam. Opsi C (M/M/3/6): r = [1, 2, 2, 4/3, 8/9, 16/27, 32/81], Sigma = 8,2099 =&gt; P_6 = 0,3951/8,2099 = 4,81%; penolakan = 0,289 x 75k = Rp21,6k; ruang (3) = Rp75k; mekanik (3) = Rp360k =&gt; TC = Rp456,6k/jam. Latihan: Berapa L_q dan W_q pada Opsi A (M/M/2/4)? Kunci: L_q = (1(2)+2(2))/9 = 6/9 = 0,667 motor; W_q = 0,667/4,667 = 8,57 menit.</p>
 <h4>Batas Cakupan</h4><p>Perhitungan utuh tiga alternatif desain.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan pilihan terbaik di Subbab C. Sumber: Winston (2004), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Salah menghitung r_3 pada M/M/3/6 sebagai 2 x 2/2 alih-alih 2 x 2/3 = 4/3.</p>
@@ -1325,13 +1325,13 @@
 <p><strong>Catatan:</strong> Menilai pertukaran biaya total (TC) vs kepuasan dan retensi jangka panjang pelanggan di ketiga opsi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu memilih opsi terbaik sesuai prioritas biaya murni vs reputasi layanan.</p>
-<h4>Poin bahasan</h4><p>Opsi A: TC terendah (Rp418,6k) tapi P_K = 28,6% sangat buruk. Opsi C: P_K = 4,81% sangat baik namun TC Rp456,6k (+Rp38k/jam).</p>
+<h4>Poin bahasan</h4><p>Opsi A: TC terendah (Rp390,0k) tapi P_K = 22,2% cukup buruk. Opsi C: P_K = 4,81% sangat baik namun TC Rp456,6k (+Rp66,6k/jam).</p>
 <h4>Definisi &amp; notasi</h4><p>Jika pelanggan yang kecewa juga menurunkan reputasi jangka panjang (C_tolak riil &gt; Rp75k), Opsi C segera menjadi pemenang!</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji pada C_tolak = Rp120.000: berapa total biaya Opsi A vs C?</p>
-<h4>Contoh &amp; latihan</h4><p>Pada C_tolak = Rp120k: Opsi A = 1,71(120)+290 = Rp495,7k/jam; Opsi C = 0,289(120)+435 = Rp469,7k/jam (Opsi C lebih hemat Rp26k/jam!). Latihan: Pada C_tolak berapa Opsi C tepat impas dengan Opsi A? Kunci: (435 - 290) / (1,714 - 0,289) = 145 / 1,425 ≈ Rp101.750/motor.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada C_tolak = Rp120k: Opsi A = 1,333(120)+290 = Rp450,0k/jam; Opsi C = 0,289(120)+435 = Rp469,7k/jam (Opsi A masih lebih hemat Rp19,7k/jam!). Latihan: Pada C_tolak berapa Opsi C tepat impas dengan Opsi A? Kunci: (435 - 290) / (1,333 - 0,289) = 145 / 1,044 ≈ Rp138.900/motor.</p>
 <h4>Batas Cakupan</h4><p>Analisis titik impas keputusan manajerial.</p>
 <h4>Keterkaitan</h4><p>Menuju penyusunan laporan ringkas di Subbab D. Sumber: Hillier &amp; Lieberman (2021), Ch. 17.</p>
-<h4>Kesalahan umum</h4><p>Memilih Opsi A semata karena biaya per jam terkecil sambil mengabaikan 28,6% pelanggan kabur.</p>
+<h4>Kesalahan umum</h4><p>Memilih Opsi A semata karena biaya per jam terkecil sambil mengabaikan 22,2% pelanggan kabur.</p>
 </details>
 <details>
 <summary><h3>D. Menyusun laporan</h3></summary>
@@ -1341,7 +1341,7 @@
 <h4>Poin bahasan</h4><p>Format: Kondisi Awal | Perbandingan 3 Opsi | Titik Impas | Rekomendasi.</p>
 <h4>Definisi &amp; notasi</h4><p>Laporan eksekutif wajib mencantumkan angka biaya dan persentase penolakan berdampingan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rangkai 4 poin tersebut dalam bahasa Indonesia baku.</p>
-<h4>Contoh &amp; latihan</h4><p>Laporan: 'Kondisi awal M/M/2/4 menolak 28,6% motor (W_q = 12 mnt, biaya Rp418,6k/jam). Menambah slot saja (M/M/2/6) hanya menurunkan penolakan ke 18,2% dan menaikkan biaya ke Rp421,8k/jam. Menambah 1 mekanik (M/M/3/6) memangkas penolakan ke 4,81% dengan biaya Rp456,6k/jam; titik impas tercapai bila nilai pelanggan hilang &gt;= Rp102k/motor.' Latihan: Sebutkan 1 data tambahan yang perlu dipantau bulan pertama setelah menambah mekanik ke-3. Kunci: Tingkat utilisasi mekanik dan penurunan aktual pelanggan pergi.</p>
+<h4>Contoh &amp; latihan</h4><p>Laporan: 'Kondisi awal M/M/2/4 menolak 22,2% motor (W_q = 8,57 mnt, biaya Rp390,0k/jam). Menambah slot saja (M/M/2/6) hanya menurunkan penolakan ke 15,4% dan menaikkan biaya ke Rp409,2k/jam. Menambah 1 mekanik (M/M/3/6) memangkas penolakan ke 4,81% dengan biaya Rp456,6k/jam; titik impas tercapai bila nilai pelanggan hilang &gt;= Rp138,9k/motor.' Latihan: Sebutkan 1 data tambahan yang perlu dipantau bulan pertama setelah menambah mekanik ke-3. Kunci: Tingkat utilisasi mekanik dan penurunan aktual pelanggan pergi.</p>
 <h4>Batas Cakupan</h4><p>Format pelaporan siap presentasi.</p>
 <h4>Keterkaitan</h4><p>Menutup dengan rangkuman akhir seluruh Buku 32 di Subbab E. Sumber: Winston (2004), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Melupakan perhitungan titik impas saat opsi termahal ternyata unggul secara layanan.</p>
