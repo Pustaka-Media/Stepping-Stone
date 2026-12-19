@@ -14,6 +14,8 @@
   <details>
   <summary><h3>A. Anatomi studi kasus pemodelan</h3></summary>
 
+  <p><strong>Catatan:</strong> Subbab Bab 1.A menguraikan 'anatomi studi kasus pemodelan' secara operasional sebagai bagian dari Bab 1: Pola studi kasus lintas bidang.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -35,10 +37,10 @@
   <p>Pola 5 tahap: Masalah -> Asumsi & Data -> Formulasi Model -> Uji & Interpretasi -> Rekomendasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada seluruh kasus Buku 08 (logistik, kesehatan, air, transportasi, pertanian), kerangka lima tahap ini dipakai seragam. Latihan mandiri: ulangi langkah 'anatomi studi kasus pemodelan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 1.</p>
+  <p>Pada seluruh kasus Buku 08 (logistik, kesehatan, air, transportasi, pertanian), kerangka lima tahap ini dipakai seragam. Latihan terarah (Bab 1.A): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'anatomi studi kasus pemodelan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.A berfokus khusus pada 'anatomi studi kasus pemodelan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 1.A berhenti pada aspek 'anatomi studi kasus pemodelan'; landasan sebelumnya berada di kerangka teori umum pada Buku 01 hingga Buku 07, sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 1.B (Memetakan bidang ke tipe model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi peta navigasi bagi seluruh studi kasus Bab 2 hingga Bab 18.</p>
@@ -50,6 +52,8 @@
 
   <details>
   <summary><h3>B. Memetakan bidang ke tipe model</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.B menguraikan 'memetakan bidang ke tipe model' secara operasional sebagai bagian dari Bab 1: Pola studi kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -71,10 +75,10 @@
   <p>Peta cepat: stok -> EOQ; antrean -> M/M/1; jadwal/alokasi -> program linear; populasi -> logistik; tarif -> optimasi kuadratik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masalah antrean klinik (Bab 4) membutuhkan model M/M/1, bukan rata-rata statis yang mengabaikan variabilitas kedatangan pasien. Latihan mandiri: ulangi langkah 'memetakan bidang ke tipe model' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 1.</p>
+  <p>Masalah antrean klinik (Bab 4) membutuhkan model M/M/1, bukan rata-rata statis yang mengabaikan variabilitas kedatangan pasien. Latihan terarah (Bab 1.B): terapkan prosedur pada 'memetakan bidang ke tipe model' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.B berfokus khusus pada 'memetakan bidang ke tipe model' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 1.B berhenti pada aspek 'memetakan bidang ke tipe model'; landasan sebelumnya berada di subbab Bab 1.A (Anatomi studi kasus pemodelan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 1.C (Menyusun asumsi eksplisit lintas sektor).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar latihan pemilihan model utama pada Bab 12.</p>
@@ -86,6 +90,8 @@
 
   <details>
   <summary><h3>C. Menyusun asumsi eksplisit lintas sektor</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.C menguraikan 'menyusun asumsi eksplisit lintas sektor' secara operasional sebagai bagian dari Bab 1: Pola studi kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -107,10 +113,10 @@
   <p>Format catatan: Asumsi | Alasan Dipakai | Risiko Jika Melenceng.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus EOQ apotek (Bab 3), permintaan diasumsikan konstan sepanjang tahun; lonjakan musiman menuntut stok pengaman tambahan. Latihan mandiri: ulangi langkah 'menyusun asumsi eksplisit lintas sektor' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 1.</p>
+  <p>Pada kasus EOQ apotek (Bab 3), permintaan diasumsikan konstan sepanjang tahun; lonjakan musiman menuntut stok pengaman tambahan. Latihan terarah (Bab 1.C): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyusun asumsi eksplisit lintas sektor', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.C berfokus khusus pada 'menyusun asumsi eksplisit lintas sektor' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 1.C berhenti pada aspek 'menyusun asumsi eksplisit lintas sektor'; landasan sebelumnya berada di subbab Bab 1.B (Memetakan bidang ke tipe model), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 1.D (Menjaga konsistensi satuan dan skala).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan disiplin batas domain yang dibahas di Buku 07.</p>
@@ -122,6 +128,8 @@
 
   <details>
   <summary><h3>D. Menjaga konsistensi satuan dan skala</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.D menguraikan 'menjaga konsistensi satuan dan skala' secara operasional sebagai bagian dari Bab 1: Pola studi kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -143,10 +151,10 @@
   <p>Cek baku: laju kedatangan pasien (pasien/jam) harus satu basis dengan laju layanan dokter (pasien/jam).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika permintaan obat 100 kotak/bulan sementara biaya simpan dicatat per tahun, permintaan wajib dikalikan 12 menjadi 1.200 kotak/tahun sebelum masuk EOQ. Latihan mandiri: ulangi langkah 'menjaga konsistensi satuan dan skala' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 1.</p>
+  <p>Jika permintaan obat 100 kotak/bulan sementara biaya simpan dicatat per tahun, permintaan wajib dikalikan 12 menjadi 1.200 kotak/tahun sebelum masuk EOQ. Latihan terarah (Bab 1.D): terapkan prosedur pada 'menjaga konsistensi satuan dan skala' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.D berfokus khusus pada 'menjaga konsistensi satuan dan skala' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 1.D berhenti pada aspek 'menjaga konsistensi satuan dan skala'; landasan sebelumnya berada di subbab Bab 1.C (Menyusun asumsi eksplisit lintas sektor), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 1.E (Standar pelaporan rekomendasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Meneruskan prinsip analisis dimensi dari Buku 07 ke kasus nyata.</p>
@@ -158,6 +166,8 @@
 
   <details>
   <summary><h3>E. Standar pelaporan rekomendasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.E menguraikan 'standar pelaporan rekomendasi' secara operasional sebagai bagian dari Bab 1: Pola studi kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -179,10 +189,10 @@
   <p>Format 4 baris: Rekomendasi | Dampak Utama | Asumsi Kunci | Pengaman Risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rekomendasi apotek: pesan 190 unit per kali pesan (sekitar 6 kali/tahun) dengan biaya persediaan total terendah sekitar Rp1.897.367/tahun. Latihan mandiri: ulangi langkah 'standar pelaporan rekomendasi' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 1.</p>
+  <p>Rekomendasi apotek: pesan 190 unit per kali pesan (sekitar 6 kali/tahun) dengan biaya persediaan total terendah sekitar Rp1.897.367/tahun. Latihan terarah (Bab 1.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'standar pelaporan rekomendasi', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.E berfokus khusus pada 'standar pelaporan rekomendasi' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 1.E berhenti pada aspek 'standar pelaporan rekomendasi'; landasan sebelumnya berada di subbab Bab 1.D (Menjaga konsistensi satuan dan skala), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 1.F (Peta keterkaitan antar delapan kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyiapkan format komunikasi resmi yang diperdalam pada Bab 16.</p>
@@ -194,6 +204,8 @@
 
   <details>
   <summary><h3>F. Peta keterkaitan antar delapan kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.F menguraikan 'peta keterkaitan antar delapan kasus' secara operasional sebagai bagian dari Bab 1: Pola studi kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -215,10 +227,10 @@
   <p>Empat klaster: alokasi (Bab 2, 5, 6), keseimbangan biaya (Bab 3, 7), kapasitas & tarif (Bab 4, 8), dinamika (Bab 9).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan peta ini, pembaca segera melihat bahwa jadwal perawatan mesin dan EOQ apotek memakai logika keseimbangan biaya yang serupa. Latihan mandiri: ulangi langkah 'peta keterkaitan antar delapan kasus' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 1.</p>
+  <p>Dengan peta ini, pembaca segera melihat bahwa jadwal perawatan mesin dan EOQ apotek memakai logika keseimbangan biaya yang serupa. Latihan terarah (Bab 1.F): terapkan prosedur pada 'peta keterkaitan antar delapan kasus' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.F berfokus khusus pada 'peta keterkaitan antar delapan kasus' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 1.F berhenti pada aspek 'peta keterkaitan antar delapan kasus'; landasan sebelumnya berada di subbab Bab 1.E (Standar pelaporan rekomendasi), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 2 (Kasus penjadwalan angkutan barang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi pengantar visual sebelum masuk studi kasus pertama Bab 2.</p>
@@ -237,6 +249,8 @@
 
   <details>
   <summary><h3>A. Deskripsi operasi dan batas armada</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.A menguraikan 'deskripsi operasi dan batas armada' secara operasional sebagai bagian dari Bab 2: Kasus penjadwalan angkutan barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -258,10 +272,10 @@
   <p>Syarat kelayakan dasar: total kapasitas armada &ge; total muatan harian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua gudang memasok 30 ton dan 40 ton (total 70 ton) ke tiga toko dengan kebutuhan 20, 25, dan 25 ton (total 70 ton), sehingga pasokan seimbang. Latihan mandiri: ulangi langkah 'deskripsi operasi dan batas armada' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 2.</p>
+  <p>Dua gudang memasok 30 ton dan 40 ton (total 70 ton) ke tiga toko dengan kebutuhan 20, 25, dan 25 ton (total 70 ton), sehingga pasokan seimbang. Latihan terarah (Bab 2.A): terapkan prosedur pada 'deskripsi operasi dan batas armada' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.A berfokus khusus pada 'deskripsi operasi dan batas armada' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 2.A berhenti pada aspek 'deskripsi operasi dan batas armada'; landasan sebelumnya berada di Bab 1 (Pola studi kasus lintas bidang), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 2.B (Variabel keputusan dan biaya pengiriman).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengenalkan kasus logistik dasar yang kelak dipadukan pada terminal barang Bab 14.</p>
@@ -273,6 +287,8 @@
 
   <details>
   <summary><h3>B. Variabel keputusan dan biaya pengiriman</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.B menguraikan 'variabel keputusan dan biaya pengiriman' secara operasional sebagai bagian dari Bab 2: Kasus penjadwalan angkutan barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -294,10 +310,10 @@
   <p>Z = sum_i sum_j c_ij * x_ij, tunduk pada x_ij &ge; 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika biaya gudang A ke toko 1 adalah Rp120.000/ton dan mengirim 20 ton, kontribusi biayanya Rp2.400.000. Latihan mandiri: ulangi langkah 'variabel keputusan dan biaya pengiriman' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 2.</p>
+  <p>Jika biaya gudang A ke toko 1 adalah Rp120.000/ton dan mengirim 20 ton, kontribusi biayanya Rp2.400.000. Latihan terarah (Bab 2.B): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'variabel keputusan dan biaya pengiriman', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.B berfokus khusus pada 'variabel keputusan dan biaya pengiriman' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 2.B berhenti pada aspek 'variabel keputusan dan biaya pengiriman'; landasan sebelumnya berada di subbab Bab 2.A (Deskripsi operasi dan batas armada), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 2.C (Kendala pasokan, permintaan, dan kelayakan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi kerangka alokasi dasar sebelum kasus rute sampah Bab 6.</p>
@@ -309,6 +325,8 @@
 
   <details>
   <summary><h3>C. Kendala pasokan, permintaan, dan kelayakan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.C menguraikan 'kendala pasokan, permintaan, dan kelayakan' secara operasional sebagai bagian dari Bab 2: Kasus penjadwalan angkutan barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -330,10 +348,10 @@
   <p>sum_j x_ij &le; S_i untuk setiap gudang i; sum_i x_ij &ge; D_j untuk setiap toko j.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk toko 2 yang butuh 25 ton, x_A2 + x_B2 = 25 memastikan pasokan tepat memenuhi pesanan. Latihan mandiri: ulangi langkah 'kendala pasokan, permintaan, dan kelayakan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 2.</p>
+  <p>Untuk toko 2 yang butuh 25 ton, x_A2 + x_B2 = 25 memastikan pasokan tepat memenuhi pesanan. Latihan terarah (Bab 2.C): terapkan prosedur pada 'kendala pasokan, permintaan, dan kelayakan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.C berfokus khusus pada 'kendala pasokan, permintaan, dan kelayakan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 2.C berhenti pada aspek 'kendala pasokan, permintaan, dan kelayakan'; landasan sebelumnya berada di subbab Bab 2.B (Variabel keputusan dan biaya pengiriman), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 2.D (Perbandingan jadwal heuristik vs optimal).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan struktur kendala yang serupa dengan alokasi air Bab 5.</p>
@@ -345,6 +363,8 @@
 
   <details>
   <summary><h3>D. Perbandingan jadwal heuristik vs optimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.D menguraikan 'perbandingan jadwal heuristik vs optimal' secara operasional sebagai bagian dari Bab 2: Kasus penjadwalan angkutan barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -366,10 +386,10 @@
   <p>Penghematan (%) = (Biaya_baseline - Biaya_optimal) / Biaya_baseline * 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika rencana manual menghabiskan Rp9.600.000/hari dan solusi optimal Rp8.400.000/hari, model menghemat Rp1.200.000/hari (12,5%). Latihan mandiri: ulangi langkah 'perbandingan jadwal heuristik vs optimal' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 2.</p>
+  <p>Jika rencana manual menghabiskan Rp9.600.000/hari dan solusi optimal Rp8.400.000/hari, model menghemat Rp1.200.000/hari (12,5%). Latihan terarah (Bab 2.D): terapkan prosedur pada 'perbandingan jadwal heuristik vs optimal' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.D berfokus khusus pada 'perbandingan jadwal heuristik vs optimal' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 2.D berhenti pada aspek 'perbandingan jadwal heuristik vs optimal'; landasan sebelumnya berada di subbab Bab 2.C (Kendala pasokan, permintaan, dan kelayakan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 2.E (Rekomendasi jadwal dan risiko keterlambatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mempersiapkan analisis dampak keputusan pada Bab 15.</p>
@@ -381,6 +401,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi jadwal dan risiko keterlambatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.E menguraikan 'rekomendasi jadwal dan risiko keterlambatan' secara operasional sebagai bagian dari Bab 2: Kasus penjadwalan angkutan barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -402,10 +424,10 @@
   <p>Tambahkan buffer waktu 15% pada rute dengan kepadatan tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rekomendasi mengunci pembagian muatan harian antar dua gudang sekaligus menjaga cadangan kapasitas 10% untuk pesanan mendadak. Latihan mandiri: ulangi langkah 'rekomendasi jadwal dan risiko keterlambatan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 2.</p>
+  <p>Rekomendasi mengunci pembagian muatan harian antar dua gudang sekaligus menjaga cadangan kapasitas 10% untuk pesanan mendadak. Latihan terarah (Bab 2.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi jadwal dan risiko keterlambatan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.E berfokus khusus pada 'rekomendasi jadwal dan risiko keterlambatan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 2.E berhenti pada aspek 'rekomendasi jadwal dan risiko keterlambatan'; landasan sebelumnya berada di subbab Bab 2.D (Perbandingan jadwal heuristik vs optimal), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 3 (Kasus persediaan apotek).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan kasus angkutan ke penggabungan model Bab 10.</p>
@@ -424,6 +446,8 @@
 
   <details>
   <summary><h3>A. Karakteristik permintaan dan biaya apotek</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.A menguraikan 'karakteristik permintaan dan biaya apotek' secara operasional sebagai bagian dari Bab 3: Kasus persediaan apotek.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -445,10 +469,10 @@
   <p>Parameter kasus: D = 1.200 unit/tahun, S = Rp150.000/pesan, H = Rp10.000/unit/tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika apotek memesan terlalu kecil (50 unit/pesan), frekuensi pesan mencapai 24 kali/tahun dan biaya pesan membengkak menjadi Rp3.600.000. Latihan mandiri: ulangi langkah 'karakteristik permintaan dan biaya apotek' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 3.</p>
+  <p>Jika apotek memesan terlalu kecil (50 unit/pesan), frekuensi pesan mencapai 24 kali/tahun dan biaya pesan membengkak menjadi Rp3.600.000. Latihan terarah (Bab 3.A): terapkan prosedur pada 'karakteristik permintaan dan biaya apotek' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.A berfokus khusus pada 'karakteristik permintaan dan biaya apotek' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 3.A berhenti pada aspek 'karakteristik permintaan dan biaya apotek'; landasan sebelumnya berada di Bab 2 (Kasus penjadwalan angkutan barang), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 3.B (Menghitung ukuran pesan optimal EOQ).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi kasus stok klasik yang melengkapi kasus antrean kesehatan Bab 4.</p>
@@ -460,6 +484,8 @@
 
   <details>
   <summary><h3>B. Menghitung ukuran pesan optimal EOQ</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.B menguraikan 'menghitung ukuran pesan optimal eoq' secara operasional sebagai bagian dari Bab 3: Kasus persediaan apotek.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -481,10 +507,10 @@
   <p>Q* = sqrt(2 * D * S / H); TC(Q) = (D/Q)*S + (Q/2)*H.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan D=1.200, S=Rp150.000, H=Rp10.000: Q* = 189,74 unit (dibulatkan 190 unit), frekuensi 6,32 kali/tahun, total biaya Rp1.897.367/tahun. Latihan mandiri: ulangi langkah 'menghitung ukuran pesan optimal eoq' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 3.</p>
+  <p>Dengan D=1.200, S=Rp150.000, H=Rp10.000: Q* = 189,74 unit (dibulatkan 190 unit), frekuensi 6,32 kali/tahun, total biaya Rp1.897.367/tahun. Latihan terarah (Bab 3.B): terapkan prosedur pada 'menghitung ukuran pesan optimal eoq' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.B berfokus khusus pada 'menghitung ukuran pesan optimal eoq' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 3.B berhenti pada aspek 'menghitung ukuran pesan optimal eoq'; landasan sebelumnya berada di subbab Bab 3.A (Karakteristik permintaan dan biaya apotek), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 3.C (Titik pemesanan ulang dan stok pengaman).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi tolok ukur efisiensi stok sebelum penggabungan dengan jadwal kirim.</p>
@@ -496,6 +522,8 @@
 
   <details>
   <summary><h3>C. Titik pemesanan ulang dan stok pengaman</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.C menguraikan 'titik pemesanan ulang dan stok pengaman' secara operasional sebagai bagian dari Bab 3: Kasus persediaan apotek.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -517,10 +545,10 @@
   <p>ROP = d_harian * L + SS.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika permintaan rata-rata 3,3 unit/hari, waktu tunggu 6 hari, dan stok pengaman 15 unit, maka apotek wajib memesan ulang saat stok mencapai 35 unit. Latihan mandiri: ulangi langkah 'titik pemesanan ulang dan stok pengaman' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 3.</p>
+  <p>Jika permintaan rata-rata 3,3 unit/hari, waktu tunggu 6 hari, dan stok pengaman 15 unit, maka apotek wajib memesan ulang saat stok mencapai 35 unit. Latihan terarah (Bab 3.C): terapkan prosedur pada 'titik pemesanan ulang dan stok pengaman' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.C berfokus khusus pada 'titik pemesanan ulang dan stok pengaman' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 3.C berhenti pada aspek 'titik pemesanan ulang dan stok pengaman'; landasan sebelumnya berada di subbab Bab 3.B (Menghitung ukuran pesan optimal EOQ), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 3.D (Kepekaan biaya terhadap ukuran kemasan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mewakili pengaman operasional pada model persediaan.</p>
@@ -532,6 +560,8 @@
 
   <details>
   <summary><h3>D. Kepekaan biaya terhadap ukuran kemasan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.D menguraikan 'kepekaan biaya terhadap ukuran kemasan' secara operasional sebagai bagian dari Bab 3: Kasus persediaan apotek.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -553,10 +583,10 @@
   <p>TC(200) = (1.200/200)*150.000 + (200/2)*10.000 = Rp900.000 + Rp1.000.000 = Rp1.900.000/tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Selisih TC(200) terhadap optimum (Rp1.897.367) hanya Rp2.633/tahun (0,14%), sehingga memesan tepat 200 unit sangat praktis. Latihan mandiri: ulangi langkah 'kepekaan biaya terhadap ukuran kemasan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 3.</p>
+  <p>Selisih TC(200) terhadap optimum (Rp1.897.367) hanya Rp2.633/tahun (0,14%), sehingga memesan tepat 200 unit sangat praktis. Latihan terarah (Bab 3.D): terapkan prosedur pada 'kepekaan biaya terhadap ukuran kemasan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.D berfokus khusus pada 'kepekaan biaya terhadap ukuran kemasan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 3.D berhenti pada aspek 'kepekaan biaya terhadap ukuran kemasan'; landasan sebelumnya berada di subbab Bab 3.C (Titik pemesanan ulang dan stok pengaman), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 3.E (Rekomendasi kebijakan stok apotek).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan kaitan analisis kepekaan Buku 07 dengan negosiasi pemasok.</p>
@@ -568,6 +598,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi kebijakan stok apotek</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.E menguraikan 'rekomendasi kebijakan stok apotek' secara operasional sebagai bagian dari Bab 3: Kasus persediaan apotek.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -589,10 +621,10 @@
   <p>Aturan dua angka: (Q = 200 unit, ROP = 35 unit).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penerapan aturan (200, 35) memangkas beban administrasi pemesanan dan menjaga ketersediaan obat utama sepanjang tahun. Latihan mandiri: ulangi langkah 'rekomendasi kebijakan stok apotek' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 3.</p>
+  <p>Penerapan aturan (200, 35) memangkas beban administrasi pemesanan dan menjaga ketersediaan obat utama sepanjang tahun. Latihan terarah (Bab 3.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi kebijakan stok apotek', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.E berfokus khusus pada 'rekomendasi kebijakan stok apotek' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 3.E berhenti pada aspek 'rekomendasi kebijakan stok apotek'; landasan sebelumnya berada di subbab Bab 3.D (Kepekaan biaya terhadap ukuran kemasan), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 4 (Kasus antrean layanan kesehatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi contoh sukses penerjemahan model ke prosedur kerja.</p>
@@ -611,6 +643,8 @@
 
   <details>
   <summary><h3>A. Karakteristik kedatangan dan layanan klinik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.A menguraikan 'karakteristik kedatangan dan layanan klinik' secara operasional sebagai bagian dari Bab 4: Kasus antrean layanan kesehatan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -632,10 +666,10 @@
   <p>rho = lambda / mu; syarat stabilitas mutlak: rho kurang dari 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan lambda = 12 pasien/jam dan mu = 15 pasien/jam (4 menit per pasien), utilisasi dokter sebesar rho = 0,80 (80%). Latihan mandiri: ulangi langkah 'karakteristik kedatangan dan layanan klinik' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 4.</p>
+  <p>Dengan lambda = 12 pasien/jam dan mu = 15 pasien/jam (4 menit per pasien), utilisasi dokter sebesar rho = 0,80 (80%). Latihan terarah (Bab 4.A): terapkan prosedur pada 'karakteristik kedatangan dan layanan klinik' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.A berfokus khusus pada 'karakteristik kedatangan dan layanan klinik' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 4.A berhenti pada aspek 'karakteristik kedatangan dan layanan klinik'; landasan sebelumnya berada di Bab 3 (Kasus persediaan apotek), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 4.B (Menghitung panjang antrean dan waktu tunggu).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambungkan sektor kesehatan dari apotek Bab 3 ke layanan rawat jalan.</p>
@@ -647,6 +681,8 @@
 
   <details>
   <summary><h3>B. Menghitung panjang antrean dan waktu tunggu</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.B menguraikan 'menghitung panjang antrean dan waktu tunggu' secara operasional sebagai bagian dari Bab 4: Kasus antrean layanan kesehatan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -668,10 +704,10 @@
   <p>L_q = rho^2 / (1 - rho); W_q = L_q / lambda; W = 1 / (mu - lambda).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk rho = 0,80: rata-rata antrean L_q = 3,20 pasien, waktu tunggu antre W_q = 16,0 menit, waktu total W = 20,0 menit. Latihan mandiri: ulangi langkah 'menghitung panjang antrean dan waktu tunggu' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 4.</p>
+  <p>Untuk rho = 0,80: rata-rata antrean L_q = 3,20 pasien, waktu tunggu antre W_q = 16,0 menit, waktu total W = 20,0 menit. Latihan terarah (Bab 4.B): terapkan prosedur pada 'menghitung panjang antrean dan waktu tunggu' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.B berfokus khusus pada 'menghitung panjang antrean dan waktu tunggu' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 4.B berhenti pada aspek 'menghitung panjang antrean dan waktu tunggu'; landasan sebelumnya berada di subbab Bab 4.A (Karakteristik kedatangan dan layanan klinik), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 4.C (Dampak lonjakan pasien saat jam sibuk).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjelaskan fenomena lonjakan antrean saat jam sibuk.</p>
@@ -683,6 +719,8 @@
 
   <details>
   <summary><h3>C. Dampak lonjakan pasien saat jam sibuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.C menguraikan 'dampak lonjakan pasien saat jam sibuk' secara operasional sebagai bagian dari Bab 4: Kasus antrean layanan kesehatan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -704,10 +742,10 @@
   <p>Pada lambda = 14, mu = 15: rho = 0,933; W_q = (0,933^2 / 0,067) / 14 * 60 = 56,0 menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Waktu tunggu melonjak dari 16,0 menit menjadi 56,0 menit (naik 3,5 kali lipat) hanya karena tambahan 2 pasien per jam. Latihan mandiri: ulangi langkah 'dampak lonjakan pasien saat jam sibuk' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 4.</p>
+  <p>Waktu tunggu melonjak dari 16,0 menit menjadi 56,0 menit (naik 3,5 kali lipat) hanya karena tambahan 2 pasien per jam. Latihan terarah (Bab 4.C): terapkan prosedur pada 'dampak lonjakan pasien saat jam sibuk' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.C berfokus khusus pada 'dampak lonjakan pasien saat jam sibuk' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 4.C berhenti pada aspek 'dampak lonjakan pasien saat jam sibuk'; landasan sebelumnya berada di subbab Bab 4.B (Menghitung panjang antrean dan waktu tunggu), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 4.D (Opsi penambahan kapasitas atau penjadwalan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan kepekaan tinggi sistem antrean terhadap parameter beban.</p>
@@ -719,6 +757,8 @@
 
   <details>
   <summary><h3>D. Opsi penambahan kapasitas atau penjadwalan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.D menguraikan 'opsi penambahan kapasitas atau penjadwalan' secara operasional sebagai bagian dari Bab 4: Kasus antrean layanan kesehatan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -740,10 +780,10 @@
   <p>Target layanan: W_q &le; 15 menit dan utilisasi ideal 70% hingga 80%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan sedikit mempercepat administrasi awal hingga mu naik dari 15 ke 16 pasien/jam, W_q turun dari 16,0 menit menjadi 11,3 menit tanpa menambah dokter baru. Latihan mandiri: ulangi langkah 'opsi penambahan kapasitas atau penjadwalan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 4.</p>
+  <p>Dengan sedikit mempercepat administrasi awal hingga mu naik dari 15 ke 16 pasien/jam, W_q turun dari 16,0 menit menjadi 11,3 menit tanpa menambah dokter baru. Latihan terarah (Bab 4.D): terapkan prosedur pada 'opsi penambahan kapasitas atau penjadwalan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.D berfokus khusus pada 'opsi penambahan kapasitas atau penjadwalan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 4.D berhenti pada aspek 'opsi penambahan kapasitas atau penjadwalan'; landasan sebelumnya berada di subbab Bab 4.C (Dampak lonjakan pasien saat jam sibuk), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 4.E (Rekomendasi layanan klinik).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi bahan perbandingan dampak keputusan pada Bab 15.</p>
@@ -755,6 +795,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi layanan klinik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.E menguraikan 'rekomendasi layanan klinik' secara operasional sebagai bagian dari Bab 4: Kasus antrean layanan kesehatan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -776,10 +818,10 @@
   <p>Aturan pemicu: jika antrean fisik &ge; 6 pasien selama 15 menit, aktifkan dokter cadangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Klinik dapat menjaga rata-rata tunggu di bawah 15 menit dengan biaya operasional terkendali pada sebagian besar jam praktik. Latihan mandiri: ulangi langkah 'rekomendasi layanan klinik' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 4.</p>
+  <p>Klinik dapat menjaga rata-rata tunggu di bawah 15 menit dengan biaya operasional terkendali pada sebagian besar jam praktik. Latihan terarah (Bab 4.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi layanan klinik', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.E berfokus khusus pada 'rekomendasi layanan klinik' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 4.E berhenti pada aspek 'rekomendasi layanan klinik'; landasan sebelumnya berada di subbab Bab 4.D (Opsi penambahan kapasitas atau penjadwalan), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 5 (Kasus alokasi air irigasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi contoh kasus layanan publik yang dapat dipadukan pada model kota Bab 18.</p>
@@ -798,6 +840,8 @@
 
   <details>
   <summary><h3>A. Kendala pasokan air dan kebutuhan lahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.A menguraikan 'kendala pasokan air dan kebutuhan lahan' secara operasional sebagai bagian dari Bab 5: Kasus alokasi air irigasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -819,10 +863,10 @@
   <p>Kendala utama: sum(x_i) &le; W_tersedia - W_lingkungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari pasokan 1.000 ribu m^3, 200 ribu m^3 dicadangkan untuk aliran ekologis, menyisakan 800 ribu m^3 bagi tiga blok lahan. Latihan mandiri: ulangi langkah 'kendala pasokan air dan kebutuhan lahan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 5.</p>
+  <p>Dari pasokan 1.000 ribu m^3, 200 ribu m^3 dicadangkan untuk aliran ekologis, menyisakan 800 ribu m^3 bagi tiga blok lahan. Latihan terarah (Bab 5.A): terapkan prosedur pada 'kendala pasokan air dan kebutuhan lahan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.A berfokus khusus pada 'kendala pasokan air dan kebutuhan lahan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 5.A berhenti pada aspek 'kendala pasokan air dan kebutuhan lahan'; landasan sebelumnya berada di Bab 4 (Kasus antrean layanan kesehatan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 5.B (Fungsi manfaat hasil panen per komoditas).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan pemodelan alokasi ke sektor sumber daya alam.</p>
@@ -834,6 +878,8 @@
 
   <details>
   <summary><h3>B. Fungsi manfaat hasil panen per komoditas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.B menguraikan 'fungsi manfaat hasil panen per komoditas' secara operasional sebagai bagian dari Bab 5: Kasus alokasi air irigasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -855,10 +901,10 @@
   <p>Z = sum_i (b_i * x_i), dengan L_min_i &le; x_i &le; L_max_i.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika padi menghasilkan Rp4,5 jt per ribu m^3, jagung Rp3,8 jt, dan kedelai Rp5,2 jt, kedelai memberi nilai marjinal tertinggi. Latihan mandiri: ulangi langkah 'fungsi manfaat hasil panen per komoditas' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 5.</p>
+  <p>Jika padi menghasilkan Rp4,5 jt per ribu m^3, jagung Rp3,8 jt, dan kedelai Rp5,2 jt, kedelai memberi nilai marjinal tertinggi. Latihan terarah (Bab 5.B): terapkan prosedur pada 'fungsi manfaat hasil panen per komoditas' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.B berfokus khusus pada 'fungsi manfaat hasil panen per komoditas' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 5.B berhenti pada aspek 'fungsi manfaat hasil panen per komoditas'; landasan sebelumnya berada di subbab Bab 5.A (Kendala pasokan air dan kebutuhan lahan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 5.C (Menentukan alokasi prioritas dan cadangan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan struktur optimasi linear sederhana.</p>
@@ -870,6 +916,8 @@
 
   <details>
   <summary><h3>C. Menentukan alokasi prioritas dan cadangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.C menguraikan 'menentukan alokasi prioritas dan cadangan' secara operasional sebagai bagian dari Bab 5: Kasus alokasi air irigasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -891,10 +939,10 @@
   <p>Sisa_bagi = W_bersih - sum(L_min_i).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah memenuhi minimum 150 ribu m^3 per blok (450 ribu m^3 total), sisa 350 ribu m^3 diprioritaskan ke blok kedelai lalu padi. Latihan mandiri: ulangi langkah 'menentukan alokasi prioritas dan cadangan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 5.</p>
+  <p>Setelah memenuhi minimum 150 ribu m^3 per blok (450 ribu m^3 total), sisa 350 ribu m^3 diprioritaskan ke blok kedelai lalu padi. Latihan terarah (Bab 5.C): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menentukan alokasi prioritas dan cadangan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.C berfokus khusus pada 'menentukan alokasi prioritas dan cadangan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 5.C berhenti pada aspek 'menentukan alokasi prioritas dan cadangan'; landasan sebelumnya berada di subbab Bab 5.B (Fungsi manfaat hasil panen per komoditas), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 5.D (Skenario musim kemarau).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengenalkan pertimbangan keadilan sosial pada keputusan kuantitatif.</p>
@@ -906,6 +954,8 @@
 
   <details>
   <summary><h3>D. Skenario musim kemarau</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.D menguraikan 'skenario musim kemarau' secara operasional sebagai bagian dari Bab 5: Kasus alokasi air irigasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -927,10 +977,10 @@
   <p>Skenario kering: W_tersedia turun dari 1.000 menjadi 750 ribu m^3 (bersih 550 ribu m^3).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan cadangan kemarau, sisa air di atas batas minimum hanya 100 ribu m^3 sehingga pola tanam perlu bergeser ke komoditas hemat air. Latihan mandiri: ulangi langkah 'skenario musim kemarau' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 5.</p>
+  <p>Dengan cadangan kemarau, sisa air di atas batas minimum hanya 100 ribu m^3 sehingga pola tanam perlu bergeser ke komoditas hemat air. Latihan terarah (Bab 5.D): terapkan prosedur pada 'skenario musim kemarau' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.D berfokus khusus pada 'skenario musim kemarau' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 5.D berhenti pada aspek 'skenario musim kemarau'; landasan sebelumnya berada di subbab Bab 5.C (Menentukan alokasi prioritas dan cadangan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 5.E (Rekomendasi tata kelola irigasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan uji kepekaan skenario pada pengelolaan sumber daya air.</p>
@@ -942,6 +992,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi tata kelola irigasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.E menguraikan 'rekomendasi tata kelola irigasi' secara operasional sebagai bagian dari Bab 5: Kasus alokasi air irigasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -963,10 +1015,10 @@
   <p>Tiga angka utama per blok: jatah minimum, jatah normal, dan jatah kemarau.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kombinasi batas minimum dan prioritas marjinal menghasilkan peningkatan nilai panen sekaligus menjaga ketahanan air hilir. Latihan mandiri: ulangi langkah 'rekomendasi tata kelola irigasi' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 5.</p>
+  <p>Kombinasi batas minimum dan prioritas marjinal menghasilkan peningkatan nilai panen sekaligus menjaga ketahanan air hilir. Latihan terarah (Bab 5.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi tata kelola irigasi', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.E berfokus khusus pada 'rekomendasi tata kelola irigasi' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 5.E berhenti pada aspek 'rekomendasi tata kelola irigasi'; landasan sebelumnya berada di subbab Bab 5.D (Skenario musim kemarau), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 6 (Kasus rute pengangkutan sampah).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi ragam studi kasus publik pada paruh pertama Buku 08.</p>
@@ -985,6 +1037,8 @@
 
   <details>
   <summary><h3>A. Pemetaan titik kumpul dan kapasitas truk</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.A menguraikan 'pemetaan titik kumpul dan kapasitas truk' secara operasional sebagai bagian dari Bab 6: Kasus rute pengangkutan sampah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1006,10 +1060,10 @@
   <p>Trip minimum = pembulatan ke atas(sum(v_j) / Kapasitas).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika 6 TPS menghasilkan 27 ton/hari dan truk berkapasitas 10 ton, kota membutuhkan minimal 3 trip angkutan penuh. Latihan mandiri: ulangi langkah 'pemetaan titik kumpul dan kapasitas truk' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 6.</p>
+  <p>Jika 6 TPS menghasilkan 27 ton/hari dan truk berkapasitas 10 ton, kota membutuhkan minimal 3 trip angkutan penuh. Latihan terarah (Bab 6.A): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'pemetaan titik kumpul dan kapasitas truk', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.A berfokus khusus pada 'pemetaan titik kumpul dan kapasitas truk' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 6.A berhenti pada aspek 'pemetaan titik kumpul dan kapasitas truk'; landasan sebelumnya berada di Bab 5 (Kasus alokasi air irigasi), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 6.B (Menyusun rute awal berbasis kedekatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperluas kasus logistik Bab 2 menjadi masalah perutean melingkar.</p>
@@ -1021,6 +1075,8 @@
 
   <details>
   <summary><h3>B. Menyusun rute awal berbasis kedekatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.B menguraikan 'menyusun rute awal berbasis kedekatan' secara operasional sebagai bagian dari Bab 6: Kasus rute pengangkutan sampah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1042,10 +1098,10 @@
   <p>Pilih argmin jarak(lokasi_kini, TPS_j) selama muatan + v_j &le; Kapasitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiga rute awal menghasilkan total jarak 68 km/hari dengan satu trip terakhir hanya terisi 70%. Latihan mandiri: ulangi langkah 'menyusun rute awal berbasis kedekatan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 6.</p>
+  <p>Tiga rute awal menghasilkan total jarak 68 km/hari dengan satu trip terakhir hanya terisi 70%. Latihan terarah (Bab 6.B): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyusun rute awal berbasis kedekatan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.B berfokus khusus pada 'menyusun rute awal berbasis kedekatan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 6.B berhenti pada aspek 'menyusun rute awal berbasis kedekatan'; landasan sebelumnya berada di subbab Bab 6.A (Pemetaan titik kumpul dan kapasitas truk), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 6.C (Perbaikan rute dengan penukaran pasangan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memberikan baseline terukur sebelum perbaikan urutan titik.</p>
@@ -1057,6 +1113,8 @@
 
   <details>
   <summary><h3>C. Perbaikan rute dengan penukaran pasangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.C menguraikan 'perbaikan rute dengan penukaran pasangan' secara operasional sebagai bagian dari Bab 6: Kasus rute pengangkutan sampah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1078,10 +1136,10 @@
   <p>Simpan perubahan jika Jarak_baru kurang dari Jarak_lama dan muatan_trip &le; Kapasitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menukar urutan kunjungan TPS-3 dan TPS-4 menghilangkan persilangan tengah kota dan memangkas total jarak dari 68 km menjadi 57 km/hari (hemat 16,2%). Latihan mandiri: ulangi langkah 'perbaikan rute dengan penukaran pasangan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 6.</p>
+  <p>Menukar urutan kunjungan TPS-3 dan TPS-4 menghilangkan persilangan tengah kota dan memangkas total jarak dari 68 km menjadi 57 km/hari (hemat 16,2%). Latihan terarah (Bab 6.C): terapkan prosedur pada 'perbaikan rute dengan penukaran pasangan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.C berfokus khusus pada 'perbaikan rute dengan penukaran pasangan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 6.C berhenti pada aspek 'perbaikan rute dengan penukaran pasangan'; landasan sebelumnya berada di subbab Bab 6.B (Menyusun rute awal berbasis kedekatan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 6.D (Menaksir dampak bahan bakar dan waktu kerja).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan iterasi perbaikan praktis tanpa perangkat lunak mahal.</p>
@@ -1093,6 +1151,8 @@
 
   <details>
   <summary><h3>D. Menaksir dampak bahan bakar dan waktu kerja</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.D menguraikan 'menaksir dampak bahan bakar dan waktu kerja' secara operasional sebagai bagian dari Bab 6: Kasus rute pengangkutan sampah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1114,10 +1174,10 @@
   <p>Hemat BBM/thn = (Delta km/hari * 300 hari) / efisiensi (km/liter).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penghematan 11 km/hari selama 300 hari kerja (3.300 km/thn) pada truk 4 km/liter menghemat 825 liter solar setiap tahun. Latihan mandiri: ulangi langkah 'menaksir dampak bahan bakar dan waktu kerja' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 6.</p>
+  <p>Penghematan 11 km/hari selama 300 hari kerja (3.300 km/thn) pada truk 4 km/liter menghemat 825 liter solar setiap tahun. Latihan terarah (Bab 6.D): terapkan prosedur pada 'menaksir dampak bahan bakar dan waktu kerja' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.D berfokus khusus pada 'menaksir dampak bahan bakar dan waktu kerja' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 6.D berhenti pada aspek 'menaksir dampak bahan bakar dan waktu kerja'; landasan sebelumnya berada di subbab Bab 6.C (Perbaikan rute dengan penukaran pasangan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 6.E (Rekomendasi rute dan penyesuaian musiman).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi latihan dampak keputusan pada Bab 15.</p>
@@ -1129,6 +1189,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi rute dan penyesuaian musiman</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.E menguraikan 'rekomendasi rute dan penyesuaian musiman' secara operasional sebagai bagian dari Bab 6: Kasus rute pengangkutan sampah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1150,10 +1212,10 @@
   <p>Batas cadangan volume: rancang trip normal &le; 85% kapasitas truk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rute baru menghemat biaya bahan bakar 16,2% sekaligus memberi ruang 15% untuk lonjakan sampah hari besar. Latihan mandiri: ulangi langkah 'rekomendasi rute dan penyesuaian musiman' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 6.</p>
+  <p>Rute baru menghemat biaya bahan bakar 16,2% sekaligus memberi ruang 15% untuk lonjakan sampah hari besar. Latihan terarah (Bab 6.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi rute dan penyesuaian musiman', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.E berfokus khusus pada 'rekomendasi rute dan penyesuaian musiman' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 6.E berhenti pada aspek 'rekomendasi rute dan penyesuaian musiman'; landasan sebelumnya berada di subbab Bab 6.D (Menaksir dampak bahan bakar dan waktu kerja), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 7 (Kasus perawatan mesin pabrik).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan pengelolaan kota menuju kajian akhir Bab 18.</p>
@@ -1172,6 +1234,8 @@
 
   <details>
   <summary><h3>A. Biaya perawatan pencegahan vs rusak</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.A menguraikan 'biaya perawatan pencegahan vs rusak' secara operasional sebagai bagian dari Bab 7: Kasus perawatan mesin pabrik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1193,10 +1257,10 @@
   <p>Contoh pabrik: C_p = Rp400.000, C_f = Rp1.800.000 (rasio 4,5x), rata-rata antar kerusakan 200 jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena satu kerusakan mendadak setara 4,5 kali biaya pencegahan, mengganti komponen sebelum aus berpotensi besar menekan biaya total. Latihan mandiri: ulangi langkah 'biaya perawatan pencegahan vs rusak' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 7.</p>
+  <p>Karena satu kerusakan mendadak setara 4,5 kali biaya pencegahan, mengganti komponen sebelum aus berpotensi besar menekan biaya total. Latihan terarah (Bab 7.A): terapkan prosedur pada 'biaya perawatan pencegahan vs rusak' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.A berfokus khusus pada 'biaya perawatan pencegahan vs rusak' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 7.A berhenti pada aspek 'biaya perawatan pencegahan vs rusak'; landasan sebelumnya berada di Bab 6 (Kasus rute pengangkutan sampah), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 7.B (Menghitung laju kerusakan dan biaya per jam).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi kasus industri manufaktur dalam ragam kasus Buku 08.</p>
@@ -1208,6 +1272,8 @@
 
   <details>
   <summary><h3>B. Menghitung laju kerusakan dan biaya per jam</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.B menguraikan 'menghitung laju kerusakan dan biaya per jam' secara operasional sebagai bagian dari Bab 7: Kasus perawatan mesin pabrik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1229,10 +1295,10 @@
   <p>Biaya reaktif = Rp1.800.000 / 200 jam = Rp9.000/jam operasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika penggantian dilakukan tiap 150 jam saat peluang rusak dini hanya 10%, ekspektasi biaya per siklus turun drastis dibanding menunggu rusak. Latihan mandiri: ulangi langkah 'menghitung laju kerusakan dan biaya per jam' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 7.</p>
+  <p>Jika penggantian dilakukan tiap 150 jam saat peluang rusak dini hanya 10%, ekspektasi biaya per siklus turun drastis dibanding menunggu rusak. Latihan terarah (Bab 7.B): terapkan prosedur pada 'menghitung laju kerusakan dan biaya per jam' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.B berfokus khusus pada 'menghitung laju kerusakan dan biaya per jam' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 7.B berhenti pada aspek 'menghitung laju kerusakan dan biaya per jam'; landasan sebelumnya berada di subbab Bab 7.A (Biaya perawatan pencegahan vs rusak), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 7.C (Pengaruh kualitas pencatatan riwayat mesin).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memadukan peluang keandalan dasar dengan perhitungan biaya.</p>
@@ -1244,6 +1310,8 @@
 
   <details>
   <summary><h3>C. Pengaruh kualitas pencatatan riwayat mesin</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.C menguraikan 'pengaruh kualitas pencatatan riwayat mesin' secara operasional sebagai bagian dari Bab 7: Kasus perawatan mesin pabrik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1265,10 +1333,10 @@
   <p>Data minimum: tanggal, jam operasi saat gagal, mode kegagalan, dan durasi perbaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pencatatan jam operasi aktual mengungkap bahwa mesin shift malam aus 20% lebih cepat karena suhu pendingin lebih tinggi. Latihan mandiri: ulangi langkah 'pengaruh kualitas pencatatan riwayat mesin' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 7.</p>
+  <p>Pencatatan jam operasi aktual mengungkap bahwa mesin shift malam aus 20% lebih cepat karena suhu pendingin lebih tinggi. Latihan terarah (Bab 7.C): terapkan prosedur pada 'pengaruh kualitas pencatatan riwayat mesin' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.C berfokus khusus pada 'pengaruh kualitas pencatatan riwayat mesin' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 7.C berhenti pada aspek 'pengaruh kualitas pencatatan riwayat mesin'; landasan sebelumnya berada di subbab Bab 7.B (Menghitung laju kerusakan dan biaya per jam), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 7.D (Menyeimbangkan perawatan dengan target produksi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menekankan mutu data empiris seperti pada Buku 07.</p>
@@ -1280,6 +1348,8 @@
 
   <details>
   <summary><h3>D. Menyeimbangkan perawatan dengan target produksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.D menguraikan 'menyeimbangkan perawatan dengan target produksi' secara operasional sebagai bagian dari Bab 7: Kasus perawatan mesin pabrik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1301,10 +1371,10 @@
   <p>Jendela servis ideal: durasi servis &le; jeda akhir pekan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menggabungkan servis bantalan dan pelumasan dalam satu jeda Sabtu pagi menghemat 4 jam waktu henti per bulan. Latihan mandiri: ulangi langkah 'menyeimbangkan perawatan dengan target produksi' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 7.</p>
+  <p>Menggabungkan servis bantalan dan pelumasan dalam satu jeda Sabtu pagi menghemat 4 jam waktu henti per bulan. Latihan terarah (Bab 7.D): terapkan prosedur pada 'menyeimbangkan perawatan dengan target produksi' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.D berfokus khusus pada 'menyeimbangkan perawatan dengan target produksi' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 7.D berhenti pada aspek 'menyeimbangkan perawatan dengan target produksi'; landasan sebelumnya berada di subbab Bab 7.C (Pengaruh kualitas pencatatan riwayat mesin), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 7.E (Rekomendasi kebijakan perawatan pabrik).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan potensi penggabungan model pada Bab 10.</p>
@@ -1316,6 +1386,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi kebijakan perawatan pabrik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.E menguraikan 'rekomendasi kebijakan perawatan pabrik' secara operasional sebagai bagian dari Bab 7: Kasus perawatan mesin pabrik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1337,10 +1409,10 @@
   <p>Indikator kinerja: porsi perawatan terencana &ge; 75% dari total kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan transisi ke perawatan terencana per 150 jam operasi, pabrik menargetkan penurunan biaya kerusakan darurat secara signifikan. Latihan mandiri: ulangi langkah 'rekomendasi kebijakan perawatan pabrik' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 7.</p>
+  <p>Dengan transisi ke perawatan terencana per 150 jam operasi, pabrik menargetkan penurunan biaya kerusakan darurat secara signifikan. Latihan terarah (Bab 7.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi kebijakan perawatan pabrik', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.E berfokus khusus pada 'rekomendasi kebijakan perawatan pabrik' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 7.E berhenti pada aspek 'rekomendasi kebijakan perawatan pabrik'; landasan sebelumnya berada di subbab Bab 7.D (Menyeimbangkan perawatan dengan target produksi), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 8 (Kasus harga tiket angkutan umum).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi contoh kasus operasional industri.</p>
@@ -1359,6 +1431,8 @@
 
   <details>
   <summary><h3>A. Fungsi permintaan linear terhadap tarif</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.A menguraikan 'fungsi permintaan linear terhadap tarif' secara operasional sebagai bagian dari Bab 8: Kasus harga tiket angkutan umum.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1380,10 +1454,10 @@
   <p>Persamaan kasus (dalam satuan ribuan rupiah): Q(p) = 1.000 - 20p.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada tarif p = 20 (Rp20.000), penumpang 600 orang/hari; jika tarif naik ke p = 30, penumpang turun menjadi 400 orang/hari. Latihan mandiri: ulangi langkah 'fungsi permintaan linear terhadap tarif' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 8.</p>
+  <p>Pada tarif p = 20 (Rp20.000), penumpang 600 orang/hari; jika tarif naik ke p = 30, penumpang turun menjadi 400 orang/hari. Latihan terarah (Bab 8.A): terapkan prosedur pada 'fungsi permintaan linear terhadap tarif' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.A berfokus khusus pada 'fungsi permintaan linear terhadap tarif' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 8.A berhenti pada aspek 'fungsi permintaan linear terhadap tarif'; landasan sebelumnya berada di Bab 7 (Kasus perawatan mesin pabrik), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 8.B (Menghitung tarif maksimum laba).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan pemodelan ekonomi dasar dengan keputusan transportasi.</p>
@@ -1395,6 +1469,8 @@
 
   <details>
   <summary><h3>B. Menghitung tarif maksimum laba</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.B menguraikan 'menghitung tarif maksimum laba' secara operasional sebagai bagian dari Bab 8: Kasus harga tiket angkutan umum.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1416,10 +1492,10 @@
   <p>p* = (a/b + c) / 2. Untuk Q = 1.000 - 20p dan c = 10: a/b = 50, sehingga p* = (50 + 10)/2 = 30.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada p* = 30 (Rp30.000): Q* = 400 penumpang/hari dan laba operasi maksimum Pi* = 8000 ribu (Rp8.000.000/hari). Latihan mandiri: ulangi langkah 'menghitung tarif maksimum laba' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 8.</p>
+  <p>Pada p* = 30 (Rp30.000): Q* = 400 penumpang/hari dan laba operasi maksimum Pi* = 8000 ribu (Rp8.000.000/hari). Latihan terarah (Bab 8.B): terapkan prosedur pada 'menghitung tarif maksimum laba' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.B berfokus khusus pada 'menghitung tarif maksimum laba' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 8.B berhenti pada aspek 'menghitung tarif maksimum laba'; landasan sebelumnya berada di subbab Bab 8.A (Fungsi permintaan linear terhadap tarif), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 8.C (Membandingkan tujuan laba vs layanan publik).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan optimasi kuadratik yang mudah diuji secara aljabar.</p>
@@ -1431,6 +1507,8 @@
 
   <details>
   <summary><h3>C. Membandingkan tujuan laba vs layanan publik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.C menguraikan 'membandingkan tujuan laba vs layanan publik' secara operasional sebagai bagian dari Bab 8: Kasus harga tiket angkutan umum.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1452,10 +1530,10 @@
   <p>Pada p = 20: Q = 600 penumpang (+50% lebih banyak), laba = (20-10)*600 = Rp6.000.000/hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Selisih laba Rp2.000.000/hari dapat dibandingkan langsung dengan manfaat sosial bertambahnya 200 pengguna angkutan umum setiap hari. Latihan mandiri: ulangi langkah 'membandingkan tujuan laba vs layanan publik' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 8.</p>
+  <p>Selisih laba Rp2.000.000/hari dapat dibandingkan langsung dengan manfaat sosial bertambahnya 200 pengguna angkutan umum setiap hari. Latihan terarah (Bab 8.C): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'membandingkan tujuan laba vs layanan publik', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.C berfokus khusus pada 'membandingkan tujuan laba vs layanan publik' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 8.C berhenti pada aspek 'membandingkan tujuan laba vs layanan publik'; landasan sebelumnya berada di subbab Bab 8.B (Menghitung tarif maksimum laba), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 8.D (Batas kapasitas kursi armada).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperlihatkan pentingnya memilih fungsi tujuan yang tepat sesuai pemilik masalah.</p>
@@ -1467,6 +1545,8 @@
 
   <details>
   <summary><h3>D. Batas kapasitas kursi armada</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.D menguraikan 'batas kapasitas kursi armada' secara operasional sebagai bagian dari Bab 8: Kasus harga tiket angkutan umum.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1488,10 +1568,10 @@
   <p>Syarat fisik: Q(p) &le; Kapasitas_kursi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika armada hanya sanggup mengangkut 500 penumpang/hari, tarif p = 20 (permintaan 600) akan menimbulkan penumpukan 100 penumpang tertinggal. Latihan mandiri: ulangi langkah 'batas kapasitas kursi armada' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 8.</p>
+  <p>Jika armada hanya sanggup mengangkut 500 penumpang/hari, tarif p = 20 (permintaan 600) akan menimbulkan penumpukan 100 penumpang tertinggal. Latihan terarah (Bab 8.D): terapkan prosedur pada 'batas kapasitas kursi armada' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.D berfokus khusus pada 'batas kapasitas kursi armada' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 8.D berhenti pada aspek 'batas kapasitas kursi armada'; landasan sebelumnya berada di subbab Bab 8.C (Membandingkan tujuan laba vs layanan publik), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 8.E (Rekomendasi struktur tarif bertingkat).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggabungkan kasus harga tiket dengan kendala antrean/kapasitas.</p>
@@ -1503,6 +1583,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi struktur tarif bertingkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.E menguraikan 'rekomendasi struktur tarif bertingkat' secara operasional sebagai bagian dari Bab 8: Kasus harga tiket angkutan umum.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1524,10 +1606,10 @@
   <p>Evaluasi pasca-uji: bandingkan total penumpang dan laba 30 hari sebelum vs sesudah perubahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji coba tarif bertingkat memberi data empiris baru untuk memperbaiki persamaan permintaan Q(p) pada periode berikutnya. Latihan mandiri: ulangi langkah 'rekomendasi struktur tarif bertingkat' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 8.</p>
+  <p>Uji coba tarif bertingkat memberi data empiris baru untuk memperbaiki persamaan permintaan Q(p) pada periode berikutnya. Latihan terarah (Bab 8.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi struktur tarif bertingkat', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.E berfokus khusus pada 'rekomendasi struktur tarif bertingkat' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 8.E berhenti pada aspek 'rekomendasi struktur tarif bertingkat'; landasan sebelumnya berada di subbab Bab 8.D (Batas kapasitas kursi armada), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 9 (Kasus pengendalian populasi hama).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi bahan latihan memadukan dua model di Bab 13.</p>
@@ -1546,6 +1628,8 @@
 
   <details>
   <summary><h3>A. Pertumbuhan populasi dan daya dukung lahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.A menguraikan 'pertumbuhan populasi dan daya dukung lahan' secara operasional sebagai bagian dari Bab 9: Kasus pengendalian populasi hama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1567,10 +1651,10 @@
   <p>N(t) = K / (1 + ((K - N_0)/N_0) * exp(-r*t)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan N_0 = 200, r = 0,5/minggu, dan K = 2.000: N(2) = 463,9 ekor dan N(4) = 901,7 ekor. Latihan mandiri: ulangi langkah 'pertumbuhan populasi dan daya dukung lahan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 9.</p>
+  <p>Dengan N_0 = 200, r = 0,5/minggu, dan K = 2.000: N(2) = 463,9 ekor dan N(4) = 901,7 ekor. Latihan terarah (Bab 9.A): terapkan prosedur pada 'pertumbuhan populasi dan daya dukung lahan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.A berfokus khusus pada 'pertumbuhan populasi dan daya dukung lahan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 9.A berhenti pada aspek 'pertumbuhan populasi dan daya dukung lahan'; landasan sebelumnya berada di Bab 8 (Kasus harga tiket angkutan umum), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 9.B (Menentukan ambang ekonomi pengendalian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi ragam studi kasus sektor biologi dan pertanian.</p>
@@ -1582,6 +1666,8 @@
 
   <details>
   <summary><h3>B. Menentukan ambang ekonomi pengendalian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.B menguraikan 'menentukan ambang ekonomi pengendalian' secara operasional sebagai bagian dari Bab 9: Kasus pengendalian populasi hama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1603,10 +1689,10 @@
   <p>Titik pertumbuhan tercepat: N = K/2 = 1.000 ekor (terjadi sekitar minggu ke-4,4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena populasi sudah mencapai 901,7 ekor pada minggu ke-4, penundaan tindakan selama dua minggu lagi akan mendorong ledakan populasi cepat. Latihan mandiri: ulangi langkah 'menentukan ambang ekonomi pengendalian' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 9.</p>
+  <p>Karena populasi sudah mencapai 901,7 ekor pada minggu ke-4, penundaan tindakan selama dua minggu lagi akan mendorong ledakan populasi cepat. Latihan terarah (Bab 9.B): terapkan prosedur pada 'menentukan ambang ekonomi pengendalian' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.B berfokus khusus pada 'menentukan ambang ekonomi pengendalian' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 9.B berhenti pada aspek 'menentukan ambang ekonomi pengendalian'; landasan sebelumnya berada di subbab Bab 9.A (Pertumbuhan populasi dan daya dukung lahan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 9.C (Membandingkan jadwal intervensi dini vs lambat).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan dinamika populasi dengan keputusan ekonomi petani.</p>
@@ -1618,6 +1704,8 @@
 
   <details>
   <summary><h3>C. Membandingkan jadwal intervensi dini vs lambat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.C menguraikan 'membandingkan jadwal intervensi dini vs lambat' secara operasional sebagai bagian dari Bab 9: Kasus pengendalian populasi hama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1639,10 +1727,10 @@
   <p>Setelah intervensi yang memangkas populasi f%, nilai awal baru menjadi N_baru = (1 - f) * N_sebelum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika intervensi dini dilakukan di minggu ke-3 saat populasi masih sedang, satu kali tindakan mampu menahan populasi di bawah ambang hingga panen. Latihan mandiri: ulangi langkah 'membandingkan jadwal intervensi dini vs lambat' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 9.</p>
+  <p>Jika intervensi dini dilakukan di minggu ke-3 saat populasi masih sedang, satu kali tindakan mampu menahan populasi di bawah ambang hingga panen. Latihan terarah (Bab 9.C): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'membandingkan jadwal intervensi dini vs lambat', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.C berfokus khusus pada 'membandingkan jadwal intervensi dini vs lambat' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 9.C berhenti pada aspek 'membandingkan jadwal intervensi dini vs lambat'; landasan sebelumnya berada di subbab Bab 9.B (Menentukan ambang ekonomi pengendalian), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 9.D (Ketidakpastian cuaca dan laju r).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan perbandingan skenario lintas waktu.</p>
@@ -1654,6 +1742,8 @@
 
   <details>
   <summary><h3>D. Ketidakpastian cuaca dan laju r</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.D menguraikan 'ketidakpastian cuaca dan laju r' secara operasional sebagai bagian dari Bab 9: Kasus pengendalian populasi hama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1672,13 +1762,13 @@
   <p>Pergeseran parameter r yang tampak kecil berlipat ganda secara eksponensial pada fase awal kurva S (Meerschaert, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada r = 0,6/minggu dan t = 4: N(4) = 2.000 / (1 + 9 * exp(-2,4)) = 1.101,3 ekor.</p>
+  <p>Pada r = 0,6/minggu dan t = 4: N(4) = 2.000 / (1 + 9 * exp(-2,4)) = 2.000 / (1 + 9 * 0,09072) = 1.101,0 ekor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kenaikan r sebesar 20% membuat populasi minggu ke-4 melompat sekitar 200 ekor lebih tinggi dan melewati titik tengah K/2 lebih cepat. Latihan mandiri: ulangi langkah 'ketidakpastian cuaca dan laju r' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 9.</p>
+  <p>Kenaikan r sebesar 20% membuat populasi minggu ke-4 melompat sekitar 200 ekor lebih tinggi dan melewati titik tengah K/2 lebih cepat. Latihan terarah (Bab 9.D): terapkan prosedur pada 'ketidakpastian cuaca dan laju r' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.D berfokus khusus pada 'ketidakpastian cuaca dan laju r' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 9.D berhenti pada aspek 'ketidakpastian cuaca dan laju r'; landasan sebelumnya berada di subbab Bab 9.C (Membandingkan jadwal intervensi dini vs lambat), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 9.E (Rekomendasi pengendalian terpadu).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengulang disiplin kepekaan parameter dari Buku 07.</p>
@@ -1690,6 +1780,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi pengendalian terpadu</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.E menguraikan 'rekomendasi pengendalian terpadu' secara operasional sebagai bagian dari Bab 9: Kasus pengendalian populasi hama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1711,10 +1803,10 @@
   <p>Protokol: pantau -> bandingkan terhadap ambang K/2 -> tindak tepat waktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penerapan jadwal berbasis data pengamatan menggantikan penyemprotan rutin berlebih. Latihan mandiri: ulangi langkah 'rekomendasi pengendalian terpadu' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 9.</p>
+  <p>Penerapan jadwal berbasis data pengamatan menggantikan penyemprotan rutin berlebih. Latihan terarah (Bab 9.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi pengendalian terpadu', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.E berfokus khusus pada 'rekomendasi pengendalian terpadu' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 9.E berhenti pada aspek 'rekomendasi pengendalian terpadu'; landasan sebelumnya berada di subbab Bab 9.D (Ketidakpastian cuaca dan laju r), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 10 (Memadukan dua model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup rangkaian kasus sektor tunggal (Bab 2-9) sebelum integrasi Bab 10.</p>
@@ -1733,6 +1825,8 @@
 
   <details>
   <summary><h3>A. Pola rantai model berurutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.A menguraikan 'pola rantai model berurutan' secara operasional sebagai bagian dari Bab 10: Memadukan dua model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1754,10 +1848,10 @@
   <p>Model 1 (EOQ apotek) -> frekuensi pesan N -> Model 2 (jadwal truk angkutan mingguan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika EOQ apotek menghasilkan 6,3 pesanan/tahun (tiap 58 hari), hasil itu menjadi masukan frekuensi kirim dalam jadwal armada gudang. Latihan mandiri: ulangi langkah 'pola rantai model berurutan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 10.</p>
+  <p>Jika EOQ apotek menghasilkan 6,3 pesanan/tahun (tiap 58 hari), hasil itu menjadi masukan frekuensi kirim dalam jadwal armada gudang. Latihan terarah (Bab 10.A): terapkan prosedur pada 'pola rantai model berurutan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.A berfokus khusus pada 'pola rantai model berurutan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 10.A berhenti pada aspek 'pola rantai model berurutan'; landasan sebelumnya berada di Bab 9 (Kasus pengendalian populasi hama), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 10.B (Model persediaan dan transportasi bersama).</p>
 
   <h4>Keterkaitan</h4>
   <p>Membuka latihan penggabungan model pada Bab 13.</p>
@@ -1769,6 +1863,8 @@
 
   <details>
   <summary><h3>B. Model persediaan dan transportasi bersama</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.B menguraikan 'model persediaan dan transportasi bersama' secara operasional sebagai bagian dari Bab 10: Memadukan dua model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1790,10 +1886,10 @@
   <p>TC_gab = (D/Q)*S + (Q/2)*H + (D/Q)*C_truk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ongkos truk tetap Rp400.000 per kirim digabung ke S = Rp150.000, maka S efektif naik menjadi Rp550.000 dan Q* meningkat untuk menekan frekuensi kirim. Latihan mandiri: ulangi langkah 'model persediaan dan transportasi bersama' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 10.</p>
+  <p>Jika ongkos truk tetap Rp400.000 per kirim digabung ke S = Rp150.000, maka S efektif naik menjadi Rp550.000 dan Q* meningkat untuk menekan frekuensi kirim. Latihan terarah (Bab 10.B): terapkan prosedur pada 'model persediaan dan transportasi bersama' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.B berfokus khusus pada 'model persediaan dan transportasi bersama' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 10.B berhenti pada aspek 'model persediaan dan transportasi bersama'; landasan sebelumnya berada di subbab Bab 10.A (Pola rantai model berurutan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 10.C (Model harga tiket dan antrean penumpang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggabungkan Bab 2 dan Bab 3 dalam satu keputusan bisnis nyata.</p>
@@ -1805,6 +1901,8 @@
 
   <details>
   <summary><h3>C. Model harga tiket dan antrean penumpang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.C menguraikan 'model harga tiket dan antrean penumpang' secara operasional sebagai bagian dari Bab 10: Memadukan dua model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1826,10 +1924,10 @@
   <p>lambda(p) = Q(p) / jam_operasi; cek rho = lambda(p) / mu kurang dari 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menurunkan tarif dari Rp30.000 ke Rp20.000 menaikkan penumpang 50%, sehingga kapasitas layanan harus diperiksa agar waktu tunggu tidak meledak. Latihan mandiri: ulangi langkah 'model harga tiket dan antrean penumpang' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 10.</p>
+  <p>Menurunkan tarif dari Rp30.000 ke Rp20.000 menaikkan penumpang 50%, sehingga kapasitas layanan harus diperiksa agar waktu tunggu tidak meledak. Latihan terarah (Bab 10.C): terapkan prosedur pada 'model harga tiket dan antrean penumpang' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.C berfokus khusus pada 'model harga tiket dan antrean penumpang' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 10.C berhenti pada aspek 'model harga tiket dan antrean penumpang'; landasan sebelumnya berada di subbab Bab 10.B (Model persediaan dan transportasi bersama), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 10.D (Menjaga perambatan ketidakpastian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyatukan Bab 4 dan Bab 8 secara kuantitatif.</p>
@@ -1841,6 +1939,8 @@
 
   <details>
   <summary><h3>D. Menjaga perambatan ketidakpastian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.D menguraikan 'menjaga perambatan ketidakpastian' secara operasional sebagai bagian dari Bab 10: Memadukan dua model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1862,10 +1962,10 @@
   <p>Rentang akhir = [M2(M1_rendah), M2(M1_tinggi)].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika perkiraan permintaan Q(p) meleset +-10%, maka utilisasi loket rho dan waktu tunggu W_q dapat bergeser jauh lebih lebar dari +-10%. Latihan mandiri: ulangi langkah 'menjaga perambatan ketidakpastian' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 10.</p>
+  <p>Jika perkiraan permintaan Q(p) meleset +-10%, maka utilisasi loket rho dan waktu tunggu W_q dapat bergeser jauh lebih lebar dari +-10%. Latihan terarah (Bab 10.D): terapkan prosedur pada 'menjaga perambatan ketidakpastian' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.D berfokus khusus pada 'menjaga perambatan ketidakpastian' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 10.D berhenti pada aspek 'menjaga perambatan ketidakpastian'; landasan sebelumnya berada di subbab Bab 10.C (Model harga tiket dan antrean penumpang), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 10.E (Mendokumentasikan antarmuka antar model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan disiplin kepekaan Buku 07 ke sistem dua model.</p>
@@ -1877,6 +1977,8 @@
 
   <details>
   <summary><h3>E. Mendokumentasikan antarmuka antar model</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.E menguraikan 'mendokumentasikan antarmuka antar model' secara operasional sebagai bagian dari Bab 10: Memadukan dua model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1898,10 +2000,10 @@
   <p>Format kontrak: Nama | Satuan | Sumber | Rentang Aman | Frekuensi Pembaruan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim pemasaran mengirim Q(p) per jam dalam format bulat ke tim operasi armada setiap awal pekan. Latihan mandiri: ulangi langkah 'mendokumentasikan antarmuka antar model' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 10.</p>
+  <p>Tim pemasaran mengirim Q(p) per jam dalam format bulat ke tim operasi armada setiap awal pekan. Latihan terarah (Bab 10.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'mendokumentasikan antarmuka antar model', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.E berfokus khusus pada 'mendokumentasikan antarmuka antar model' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 10.E berhenti pada aspek 'mendokumentasikan antarmuka antar model'; landasan sebelumnya berada di subbab Bab 10.D (Menjaga perambatan ketidakpastian), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 11 (Kesalahan umum studi kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi bekal koordinasi studi kasus kota kecil di Bab 18.</p>
@@ -1920,6 +2022,8 @@
 
   <details>
   <summary><h3>A. Salah memilih kelas model untuk masalah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.A menguraikan 'salah memilih kelas model untuk masalah' secara operasional sebagai bagian dari Bab 11: Kesalahan umum studi kasus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1941,10 +2045,10 @@
   <p>Uji cepat: apakah ada stok/tunggu? Gunakan EOQ/antrean. Apakah ada batas sumber daya? Gunakan alokasi/optimasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menilai kecukupan loket klinik hanya dari rata-rata pasien harian mengabaikan lonjakan jam pagi yang memicu antrean panjang. Latihan mandiri: ulangi langkah 'salah memilih kelas model untuk masalah' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 11.</p>
+  <p>Menilai kecukupan loket klinik hanya dari rata-rata pasien harian mengabaikan lonjakan jam pagi yang memicu antrean panjang. Latihan terarah (Bab 11.A): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'salah memilih kelas model untuk masalah', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.A berfokus khusus pada 'salah memilih kelas model untuk masalah' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 11.A berhenti pada aspek 'salah memilih kelas model untuk masalah'; landasan sebelumnya berada di Bab 10 (Memadukan dua model), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 11.B (Mengabaikan kendala operasional tersembunyi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat keterampilan memilih model pada Bab 12.</p>
@@ -1956,6 +2060,8 @@
 
   <details>
   <summary><h3>B. Mengabaikan kendala operasional tersembunyi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.B menguraikan 'mengabaikan kendala operasional tersembunyi' secara operasional sebagai bagian dari Bab 11: Kesalahan umum studi kasus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1977,10 +2083,10 @@
   <p>Daftar cek: kapasitas fisik, batas waktu, aturan kerja, standar keselamatan, ketersediaan dana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>EOQ merekomendasikan 500 kotak obat tetapi lemari pendingin apotek hanya muat 250 kotak. Latihan mandiri: ulangi langkah 'mengabaikan kendala operasional tersembunyi' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 11.</p>
+  <p>EOQ merekomendasikan 500 kotak obat tetapi lemari pendingin apotek hanya muat 250 kotak. Latihan terarah (Bab 11.B): terapkan prosedur pada 'mengabaikan kendala operasional tersembunyi' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.B berfokus khusus pada 'mengabaikan kendala operasional tersembunyi' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 11.B berhenti pada aspek 'mengabaikan kendala operasional tersembunyi'; landasan sebelumnya berada di subbab Bab 11.A (Salah memilih kelas model untuk masalah), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 11.C (Mengoptimalkan satu bagian dengan merugikan sistem).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mencegah kegagalan rekomendasi pada Bab 16.</p>
@@ -1992,6 +2098,8 @@
 
   <details>
   <summary><h3>C. Mengoptimalkan satu bagian dengan merugikan sistem</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.C menguraikan 'mengoptimalkan satu bagian dengan merugikan sistem' secara operasional sebagai bagian dari Bab 11: Kesalahan umum studi kasus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2013,10 +2121,10 @@
   <p>Evaluasi bersih = Manfaat Unit A - Beban Tambahan Unit B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengurangi jumlah dokter paruh waktu menghemat gaji klinik namun membuat antrean meledak sehingga pasien berpindah ke tempat lain. Latihan mandiri: ulangi langkah 'mengoptimalkan satu bagian dengan merugikan sistem' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 11.</p>
+  <p>Mengurangi jumlah dokter paruh waktu menghemat gaji klinik namun membuat antrean meledak sehingga pasien berpindah ke tempat lain. Latihan terarah (Bab 11.C): terapkan prosedur pada 'mengoptimalkan satu bagian dengan merugikan sistem' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.C berfokus khusus pada 'mengoptimalkan satu bagian dengan merugikan sistem' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 11.C berhenti pada aspek 'mengoptimalkan satu bagian dengan merugikan sistem'; landasan sebelumnya berada di subbab Bab 11.B (Mengabaikan kendala operasional tersembunyi), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 11.D (Menyajikan hasil tanpa baseline dan risiko).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menegaskan pentingnya integrasi Bab 10.</p>
@@ -2028,6 +2136,8 @@
 
   <details>
   <summary><h3>D. Menyajikan hasil tanpa baseline dan risiko</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.D menguraikan 'menyajikan hasil tanpa baseline dan risiko' secara operasional sebagai bagian dari Bab 11: Kesalahan umum studi kasus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2049,10 +2159,10 @@
   <p>Tiga kolom wajib: Baseline | Usulan Model | Skenario Risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Melaporkan biaya rute sampah Rp57 km tanpa menyebut rute lama 68 km membuat pimpinan tidak melihat penghematan 16,2%. Latihan mandiri: ulangi langkah 'menyajikan hasil tanpa baseline dan risiko' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 11.</p>
+  <p>Melaporkan jarak rute sampah 57 km tanpa menyebut rute lama 68 km membuat pimpinan tidak melihat penghematan 16,2%. Latihan terarah (Bab 11.D): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyajikan hasil tanpa baseline dan risiko', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.D berfokus khusus pada 'menyajikan hasil tanpa baseline dan risiko' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 11.D berhenti pada aspek 'menyajikan hasil tanpa baseline dan risiko'; landasan sebelumnya berada di subbab Bab 11.C (Mengoptimalkan satu bagian dengan merugikan sistem), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 11.E (Daftar periksa tinjauan studi kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar penyusunan ringkasan eksekutif Bab 16.</p>
@@ -2064,6 +2174,8 @@
 
   <details>
   <summary><h3>E. Daftar periksa tinjauan studi kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.E menguraikan 'daftar periksa tinjauan studi kasus' secara operasional sebagai bagian dari Bab 11: Kesalahan umum studi kasus.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2086,10 +2198,10 @@
   <p>Tandai [SIAP] atau [REVISI] untuk setiap pertanyaan sebelum presentasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh 8 kasus di Buku 08 dapat diaudit cepat dengan lima pertanyaan tersebut. Latihan mandiri: ulangi langkah 'daftar periksa tinjauan studi kasus' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 11.</p>
+  <p>Seluruh 8 kasus di Buku 08 dapat diaudit cepat dengan lima pertanyaan tersebut. Latihan terarah (Bab 11.E): terapkan prosedur pada 'daftar periksa tinjauan studi kasus' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.E berfokus khusus pada 'daftar periksa tinjauan studi kasus' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 11.E berhenti pada aspek 'daftar periksa tinjauan studi kasus'; landasan sebelumnya berada di subbab Bab 11.D (Menyajikan hasil tanpa baseline dan risiko), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 12 (Latihan memilih model utama).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup bahasan kesalahan umum sebelum rangkaian latihan Bab 12-14.</p>
@@ -2108,6 +2220,8 @@
 
   <details>
   <summary><h3>A. Latihan kasus layanan dan antrean</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.A menguraikan 'latihan kasus layanan dan antrean' secara operasional sebagai bagian dari Bab 12: Latihan memilih model utama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2129,10 +2243,10 @@
   <p>Jika kedatangan acak dan ada waktu tunggu -> model antrean; jika jadwal pasti -> analisis kapasitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus antrean loket pajak dengan kedatangan 18 warga/jam dan layanan 20 warga/jam (rho = 0,90) harus dianalisis dengan model antrean, bukan rata-rata tetap. Latihan mandiri: ulangi langkah 'latihan kasus layanan dan antrean' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 12.</p>
+  <p>Kasus antrean loket pajak dengan kedatangan 18 warga/jam dan layanan 20 warga/jam (rho = 0,90) harus dianalisis dengan model antrean, bukan rata-rata tetap. Latihan terarah (Bab 12.A): terapkan prosedur pada 'latihan kasus layanan dan antrean' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.A berfokus khusus pada 'latihan kasus layanan dan antrean' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 12.A berhenti pada aspek 'latihan kasus layanan dan antrean'; landasan sebelumnya berada di Bab 11 (Kesalahan umum studi kasus), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 12.B (Latihan kasus stok dan pembelian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menguji pemahaman dari Bab 1B dan Bab 4.</p>
@@ -2144,6 +2258,8 @@
 
   <details>
   <summary><h3>B. Latihan kasus stok dan pembelian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.B menguraikan 'latihan kasus stok dan pembelian' secara operasional sebagai bagian dari Bab 12: Latihan memilih model utama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2165,10 +2281,10 @@
   <p>Permintaan stabil + biaya pesan tetap -> EOQ; permintaan acak -> EOQ + stok pengaman (ROP).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pembelian kertas cetak kantor cocok memakai EOQ; pembelian roti harian memerlukan model persediaan satu periode (newsvendor). Latihan mandiri: ulangi langkah 'latihan kasus stok dan pembelian' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 12.</p>
+  <p>Pembelian kertas cetak kantor cocok memakai EOQ; pembelian roti harian memerlukan model persediaan satu periode (newsvendor). Latihan terarah (Bab 12.B): terapkan prosedur pada 'latihan kasus stok dan pembelian' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.B berfokus khusus pada 'latihan kasus stok dan pembelian' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 12.B berhenti pada aspek 'latihan kasus stok dan pembelian'; landasan sebelumnya berada di subbab Bab 12.A (Latihan kasus layanan dan antrean), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 12.C (Latihan kasus alokasi sumber daya).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengulang kriteria kasus apotek Bab 3 pada konteks berbeda.</p>
@@ -2180,6 +2296,8 @@
 
   <details>
   <summary><h3>C. Latihan kasus alokasi sumber daya</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.C menguraikan 'latihan kasus alokasi sumber daya' secara operasional sebagai bagian dari Bab 12: Latihan memilih model utama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2201,10 +2319,10 @@
   <p>Bentuk umum: Maksimalkan Z = sum(b_i x_i) dengan sum(a_i x_i) &le; B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Membagi anggaran beasiswa atau pasokan air irigasi memakai batas minimum per wilayah lalu prioritas manfaat tertinggi. Latihan mandiri: ulangi langkah 'latihan kasus alokasi sumber daya' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 12.</p>
+  <p>Membagi anggaran beasiswa atau pasokan air irigasi memakai batas minimum per wilayah lalu prioritas manfaat tertinggi. Latihan terarah (Bab 12.C): terapkan prosedur pada 'latihan kasus alokasi sumber daya' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.C berfokus khusus pada 'latihan kasus alokasi sumber daya' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 12.C berhenti pada aspek 'latihan kasus alokasi sumber daya'; landasan sebelumnya berada di subbab Bab 12.B (Latihan kasus stok dan pembelian), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 12.D (Latihan kasus tarif dan pertumbuhan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan pola alokasi air Bab 5 ke kasus sumber daya lain.</p>
@@ -2216,6 +2334,8 @@
 
   <details>
   <summary><h3>D. Latihan kasus tarif dan pertumbuhan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.D menguraikan 'latihan kasus tarif dan pertumbuhan' secara operasional sebagai bagian dari Bab 12: Latihan memilih model utama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2237,10 +2357,10 @@
   <p>Harga-permintaan -> laba kuadratik; populasi terbatas -> kurva logistik S.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penetapan harga tiket acara memakai optimasi kuadratik; perkiraan penyebaran hama memakai kurva logistik. Latihan mandiri: ulangi langkah 'latihan kasus tarif dan pertumbuhan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 12.</p>
+  <p>Penetapan harga tiket acara memakai optimasi kuadratik; perkiraan penyebaran hama memakai kurva logistik. Latihan terarah (Bab 12.D): terapkan prosedur pada 'latihan kasus tarif dan pertumbuhan' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.D berfokus khusus pada 'latihan kasus tarif dan pertumbuhan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 12.D berhenti pada aspek 'latihan kasus tarif dan pertumbuhan'; landasan sebelumnya berada di subbab Bab 12.C (Latihan kasus alokasi sumber daya), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 12.E (Ringkasan keputusan pemilihan model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggabungkan pola Bab 8 dan Bab 9.</p>
@@ -2252,6 +2372,8 @@
 
   <details>
   <summary><h3>E. Ringkasan keputusan pemilihan model</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.E menguraikan 'ringkasan keputusan pemilihan model' secara operasional sebagai bagian dari Bab 12: Latihan memilih model utama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2273,10 +2395,10 @@
   <p>Format tabel: Kasus | Model Terpilih | Alasan Kunci | Asumsi Rentan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pemilihan model yang tepat sejak awal menghemat separuh waktu pengerjaan studi kasus. Latihan mandiri: ulangi langkah 'ringkasan keputusan pemilihan model' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 12.</p>
+  <p>Pemilihan model yang tepat sejak awal menghemat separuh waktu pengerjaan studi kasus. Latihan terarah (Bab 12.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'ringkasan keputusan pemilihan model', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.E berfokus khusus pada 'ringkasan keputusan pemilihan model' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 12.E berhenti pada aspek 'ringkasan keputusan pemilihan model'; landasan sebelumnya berada di subbab Bab 12.D (Latihan kasus tarif dan pertumbuhan), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 13 (Latihan memadukan model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyiapkan pembaca ke latihan memadukan dua model di Bab 13.</p>
@@ -2295,6 +2417,8 @@
 
   <details>
   <summary><h3>A. Latihan EOQ digabung ongkos kirim</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.A menguraikan 'latihan eoq digabung ongkos kirim' secara operasional sebagai bagian dari Bab 13: Latihan memadukan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2316,10 +2440,10 @@
   <p>Q*_gab = sqrt(2 * 1.200 * 550.000 / 10.000) = sqrt(132.000) = 363,3 unit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ukuran pesan optimal naik dari 190 unit menjadi sekitar 363 unit (dibulatkan 360 unit), menurunkan frekuensi kirim dari 6,3 menjadi 3,3 kali/tahun. Latihan mandiri: ulangi langkah 'latihan eoq digabung ongkos kirim' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 13.</p>
+  <p>Ukuran pesan optimal naik dari 190 unit menjadi sekitar 363 unit (dibulatkan 360 unit), menurunkan frekuensi kirim dari 6,3 menjadi 3,3 kali/tahun. Latihan terarah (Bab 13.A): terapkan prosedur pada 'latihan eoq digabung ongkos kirim' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.A berfokus khusus pada 'latihan eoq digabung ongkos kirim' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 13.A berhenti pada aspek 'latihan eoq digabung ongkos kirim'; landasan sebelumnya berada di Bab 12 (Latihan memilih model utama), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 13.B (Latihan tarif tiket digabung kapasitas antrean).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menguji konsep Bab 10B secara numerik.</p>
@@ -2331,6 +2455,8 @@
 
   <details>
   <summary><h3>B. Latihan tarif tiket digabung kapasitas antrean</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.B menguraikan 'latihan tarif tiket digabung kapasitas antrean' secara operasional sebagai bagian dari Bab 13: Latihan memadukan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2352,10 +2478,10 @@
   <p>Pada p=20 -> Q=600 -> lam=60 -> rho=0,923; pada p=25 -> Q=500 -> lam=50 -> rho=0,769; pada p=30 -> Q=400 -> lam=40 -> rho=0,615.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tarif p = 20 memicu antrean padat (rho = 0,923), sedangkan p = 25 dan p = 30 menjaga layanan tetap lancar dan nyaman. Latihan mandiri: ulangi langkah 'latihan tarif tiket digabung kapasitas antrean' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 13.</p>
+  <p>Tarif p = 20 memicu antrean padat (rho = 0,923), sedangkan p = 25 dan p = 30 menjaga layanan tetap lancar dan nyaman. Latihan terarah (Bab 13.B): terapkan prosedur pada 'latihan tarif tiket digabung kapasitas antrean' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.B berfokus khusus pada 'latihan tarif tiket digabung kapasitas antrean' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 13.B berhenti pada aspek 'latihan tarif tiket digabung kapasitas antrean'; landasan sebelumnya berada di subbab Bab 13.A (Latihan EOQ digabung ongkos kirim), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 13.C (Latihan populasi hama digabung jadwal semprot).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menguji integrasi Bab 10C dengan angka nyata.</p>
@@ -2367,6 +2493,8 @@
 
   <details>
   <summary><h3>C. Latihan populasi hama digabung jadwal semprot</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.C menguraikan 'latihan populasi hama digabung jadwal semprot' secara operasional sebagai bagian dari Bab 13: Latihan memadukan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2388,10 +2516,10 @@
   <p>Saat N mencapai ~902 ekor (minggu 4), pangkas 60% -> sisa ~361 ekor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan satu intervensi terarah pada minggu ke-4, laju pertumbuhan tertekan jauh di bawah titik kritis hingga akhir musim. Latihan mandiri: ulangi langkah 'latihan populasi hama digabung jadwal semprot' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 13.</p>
+  <p>Dengan satu intervensi terarah pada minggu ke-4, laju pertumbuhan tertekan jauh di bawah titik kritis hingga akhir musim. Latihan terarah (Bab 13.C): terapkan prosedur pada 'latihan populasi hama digabung jadwal semprot' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.C berfokus khusus pada 'latihan populasi hama digabung jadwal semprot' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 13.C berhenti pada aspek 'latihan populasi hama digabung jadwal semprot'; landasan sebelumnya berada di subbab Bab 13.B (Latihan tarif tiket digabung kapasitas antrean), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 13.D (Mengecek konsistensi satuan di titik sambung).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperluas Bab 9 menjadi aturan operasi musiman.</p>
@@ -2403,6 +2531,8 @@
 
   <details>
   <summary><h3>D. Mengecek konsistensi satuan di titik sambung</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.D menguraikan 'mengecek konsistensi satuan di titik sambung' secara operasional sebagai bagian dari Bab 13: Latihan memadukan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2424,10 +2554,10 @@
   <p>Contoh: Q(p) orang/hari dibagi 10 jam/hari = lambda orang/jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengecekan satuan memastikan angka 600 orang/hari tidak salah dimasukkan sebagai 600 orang/jam ke rumus antrean. Latihan mandiri: ulangi langkah 'mengecek konsistensi satuan di titik sambung' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 13.</p>
+  <p>Pengecekan satuan memastikan angka 600 orang/hari tidak salah dimasukkan sebagai 600 orang/jam ke rumus antrean. Latihan terarah (Bab 13.D): terapkan prosedur pada 'mengecek konsistensi satuan di titik sambung' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.D berfokus khusus pada 'mengecek konsistensi satuan di titik sambung' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 13.D berhenti pada aspek 'mengecek konsistensi satuan di titik sambung'; landasan sebelumnya berada di subbab Bab 13.C (Latihan populasi hama digabung jadwal semprot), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 13.E (Menyusun kesimpulan gabungan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjaga disiplin verifikasi sebelum masuk soal cerita besar Bab 14.</p>
@@ -2439,6 +2569,8 @@
 
   <details>
   <summary><h3>E. Menyusun kesimpulan gabungan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.E menguraikan 'menyusun kesimpulan gabungan' secara operasional sebagai bagian dari Bab 13: Latihan memadukan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2460,10 +2592,10 @@
   <p>Format: Kombinasi (Keputusan A, Keputusan B) menghasilkan dampak X dengan syarat Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kombinasi tarif Rp25.000 dan jam layanan normal menjaga utilisasi di 77% sekaligus menghasilkan laba harian Rp7.500.000. Latihan mandiri: ulangi langkah 'menyusun kesimpulan gabungan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 13.</p>
+  <p>Kombinasi tarif Rp25.000 dan jam layanan normal menjaga utilisasi di 77% sekaligus menghasilkan laba harian Rp7.500.000. Latihan terarah (Bab 13.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyusun kesimpulan gabungan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.E berfokus khusus pada 'menyusun kesimpulan gabungan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 13.E berhenti pada aspek 'menyusun kesimpulan gabungan'; landasan sebelumnya berada di subbab Bab 13.D (Mengecek konsistensi satuan di titik sambung), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 14 (Soal cerita terminal barang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengantarkan pembaca menuju soal cerita terminal barang Bab 14.</p>
@@ -2482,6 +2614,8 @@
 
   <details>
   <summary><h3>A. Memahami persoalan terminal barang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.A menguraikan 'memahami persoalan terminal barang' secara operasional sebagai bagian dari Bab 14: Soal cerita terminal barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2503,10 +2637,10 @@
   <p>Data inti: lam = 8 truk/jam, mu = 10 truk/jam (rho = 0,80), biaya tunggu Rp150.000/jam/truk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan rho = 0,80, rata-rata antrean L_q = 3,2 truk dan waktu tunggu W_q = 24 menit per truk. Latihan mandiri: ulangi langkah 'memahami persoalan terminal barang' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 14.</p>
+  <p>Dengan rho = 0,80, rata-rata antrean L_q = 3,2 truk dan waktu tunggu W_q = 24 menit per truk. Latihan terarah (Bab 14.A): terapkan prosedur pada 'memahami persoalan terminal barang' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.A berfokus khusus pada 'memahami persoalan terminal barang' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 14.A berhenti pada aspek 'memahami persoalan terminal barang'; landasan sebelumnya berada di Bab 13 (Latihan memadukan model), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 14.B (Menghitung biaya antrean truk harian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggabungkan pola Bab 2, Bab 3, dan Bab 4 dalam satu skenario logistik.</p>
@@ -2518,6 +2652,8 @@
 
   <details>
   <summary><h3>B. Menghitung biaya antrean truk harian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.B menguraikan 'menghitung biaya antrean truk harian' secara operasional sebagai bagian dari Bab 14: Soal cerita terminal barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2539,10 +2675,10 @@
   <p>Untuk 80 truk/hari (10 jam operasi), total antre = 80 * (24/60) = 32 jam-truk/hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada biaya tunggu Rp150.000/jam, total kerugian antrean mencapai Rp4.800.000/hari. Latihan mandiri: ulangi langkah 'menghitung biaya antrean truk harian' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 14.</p>
+  <p>Pada biaya tunggu Rp150.000/jam, total kerugian antrean mencapai Rp4.800.000/hari. Latihan terarah (Bab 14.B): terapkan prosedur pada 'menghitung biaya antrean truk harian' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.B berfokus khusus pada 'menghitung biaya antrean truk harian' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 14.B berhenti pada aspek 'menghitung biaya antrean truk harian'; landasan sebelumnya berada di subbab Bab 14.A (Memahami persoalan terminal barang), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 14.C (Mengevaluasi perbaikan laju bongkar muat).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambungkan metrik teknis antrean ke analisis biaya dampak Bab 15.</p>
@@ -2554,6 +2690,8 @@
 
   <details>
   <summary><h3>C. Mengevaluasi perbaikan laju bongkar muat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.C menguraikan 'mengevaluasi perbaikan laju bongkar muat' secara operasional sebagai bagian dari Bab 14: Soal cerita terminal barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2575,10 +2713,10 @@
   <p>Pada lam = 8, mu = 12: rho = 0,667; L_q = 1,33 truk; W_q = 10,0 menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Waktu tunggu turun dari 24 menit menjadi 10 menit, memangkas kerugian tunggu dari Rp4.800.000 menjadi Rp2.000.000/hari (hemat Rp2.800.000/hari). Latihan mandiri: ulangi langkah 'mengevaluasi perbaikan laju bongkar muat' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 14.</p>
+  <p>Waktu tunggu turun dari 24 menit menjadi 10 menit, memangkas kerugian tunggu dari Rp4.800.000 menjadi Rp2.000.000/hari (hemat Rp2.800.000/hari). Latihan terarah (Bab 14.C): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'mengevaluasi perbaikan laju bongkar muat', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.C berfokus khusus pada 'mengevaluasi perbaikan laju bongkar muat' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 14.C berhenti pada aspek 'mengevaluasi perbaikan laju bongkar muat'; landasan sebelumnya berada di subbab Bab 14.B (Menghitung biaya antrean truk harian), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 14.D (Menyelaraskan jadwal kedatangan pemasok).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan nilai ekonomis pemodelan pada keputusan investasi operasional.</p>
@@ -2590,6 +2728,8 @@
 
   <details>
   <summary><h3>D. Menyelaraskan jadwal kedatangan pemasok</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.D menguraikan 'menyelaraskan jadwal kedatangan pemasok' secara operasional sebagai bagian dari Bab 14: Soal cerita terminal barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2611,10 +2751,10 @@
   <p>Target: kedatangan puncak tidak melampaui 85% kapasitas bongkar dermaga.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengombinasikan slot kedatangan dengan alat bantu bongkar menjaga waktu tunggu stabil di bawah 10 menit sepanjang hari. Latihan mandiri: ulangi langkah 'menyelaraskan jadwal kedatangan pemasok' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 14.</p>
+  <p>Mengombinasikan slot kedatangan dengan alat bantu bongkar menjaga waktu tunggu stabil di bawah 10 menit sepanjang hari. Latihan terarah (Bab 14.D): terapkan prosedur pada 'menyelaraskan jadwal kedatangan pemasok' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.D berfokus khusus pada 'menyelaraskan jadwal kedatangan pemasok' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 14.D berhenti pada aspek 'menyelaraskan jadwal kedatangan pemasok'; landasan sebelumnya berada di subbab Bab 14.C (Mengevaluasi perbaikan laju bongkar muat), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 14.E (Rekomendasi terpadu terminal barang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperlihatkan sinergi solusi fisik dan prosedural.</p>
@@ -2626,6 +2766,8 @@
 
   <details>
   <summary><h3>E. Rekomendasi terpadu terminal barang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.E menguraikan 'rekomendasi terpadu terminal barang' secara operasional sebagai bagian dari Bab 14: Soal cerita terminal barang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2647,10 +2789,10 @@
   <p>Ambang kelayakan investasi: biaya alat harian jauh lebih kecil dari Rp2.800.000/hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Manajemen terminal memperoleh keputusan tegas lengkap dengan batas volume yang memicu perluasan berikutnya. Latihan mandiri: ulangi langkah 'rekomendasi terpadu terminal barang' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 14.</p>
+  <p>Manajemen terminal memperoleh keputusan tegas lengkap dengan batas volume yang memicu perluasan berikutnya. Latihan terarah (Bab 14.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'rekomendasi terpadu terminal barang', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.E berfokus khusus pada 'rekomendasi terpadu terminal barang' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 14.E berhenti pada aspek 'rekomendasi terpadu terminal barang'; landasan sebelumnya berada di subbab Bab 14.D (Menyelaraskan jadwal kedatangan pemasok), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 15 (Menaksir dampak keputusan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyiapkan konteks penilaian dampak menyeluruh di Bab 15.</p>
@@ -2669,6 +2811,8 @@
 
   <details>
   <summary><h3>A. Matriks dampak multi-kriteria</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.A menguraikan 'matriks dampak multi-kriteria' secara operasional sebagai bagian dari Bab 15: Menaksir dampak keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2690,10 +2834,10 @@
   <p>Kolom baku: Opsi | Biaya | Layanan | Risiko Utama | Kemudahan Eksekusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus klinik, menambah jam administrasi mengungguli opsi membangun ruang baru dari sisi biaya maupun kecepatan pelaksanaan. Latihan mandiri: ulangi langkah 'matriks dampak multi-kriteria' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 15.</p>
+  <p>Pada kasus klinik, menambah jam administrasi mengungguli opsi membangun ruang baru dari sisi biaya maupun kecepatan pelaksanaan. Latihan terarah (Bab 15.A): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'matriks dampak multi-kriteria', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.A berfokus khusus pada 'matriks dampak multi-kriteria' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 15.A berhenti pada aspek 'matriks dampak multi-kriteria'; landasan sebelumnya berada di Bab 14 (Soal cerita terminal barang), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 15.B (Menghitung penghematan bersih dan waktu balik modal).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyempurnakan analisis perbandingan pada seluruh studi kasus sebelumnya.</p>
@@ -2705,6 +2849,8 @@
 
   <details>
   <summary><h3>B. Menghitung penghematan bersih dan waktu balik modal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.B menguraikan 'menghitung penghematan bersih dan waktu balik modal' secara operasional sebagai bagian dari Bab 15: Menaksir dampak keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2726,10 +2872,10 @@
   <p>Payback = Investasi Awal / Manfaat Bersih Tahunan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penghematan BBM rute sampah 825 liter/tahun atau penghematan tunggu terminal Rp2,8 jt/hari memberi dasar ROI yang sangat kuat. Latihan mandiri: ulangi langkah 'menghitung penghematan bersih dan waktu balik modal' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 15.</p>
+  <p>Penghematan BBM rute sampah 825 liter/tahun atau penghematan tunggu terminal Rp2,8 jt/hari memberi dasar ROI yang sangat kuat. Latihan terarah (Bab 15.B): terapkan prosedur pada 'menghitung penghematan bersih dan waktu balik modal' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.B berfokus khusus pada 'menghitung penghematan bersih dan waktu balik modal' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 15.B berhenti pada aspek 'menghitung penghematan bersih dan waktu balik modal'; landasan sebelumnya berada di subbab Bab 15.A (Matriks dampak multi-kriteria), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 15.C (Dampak tidak langsung dan pihak terdampak).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan hasil matematika dengan pertimbangan anggaran.</p>
@@ -2741,6 +2887,8 @@
 
   <details>
   <summary><h3>C. Dampak tidak langsung dan pihak terdampak</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.C menguraikan 'dampak tidak langsung dan pihak terdampak' secara operasional sebagai bagian dari Bab 15: Menaksir dampak keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2762,10 +2910,10 @@
   <p>Daftar cek: pelanggan, staf operasional, manajemen, komunitas/lingkungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus air irigasi, batas minimum per blok melindungi petani hilir sehingga kesepakatan lebih mudah diterima semua pihak. Latihan mandiri: ulangi langkah 'dampak tidak langsung dan pihak terdampak' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 15.</p>
+  <p>Pada kasus air irigasi, batas minimum per blok melindungi petani hilir sehingga kesepakatan lebih mudah diterima semua pihak. Latihan terarah (Bab 15.C): terapkan prosedur pada 'dampak tidak langsung dan pihak terdampak' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.C berfokus khusus pada 'dampak tidak langsung dan pihak terdampak' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 15.C berhenti pada aspek 'dampak tidak langsung dan pihak terdampak'; landasan sebelumnya berada di subbab Bab 15.B (Menghitung penghematan bersih dan waktu balik modal), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 15.D (Analisis skenario terbaik, dasar, dan terburuk).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat keputusan publik pada kasus Bab 4, Bab 5, Bab 8, dan Bab 18.</p>
@@ -2777,6 +2925,8 @@
 
   <details>
   <summary><h3>D. Analisis skenario terbaik, dasar, dan terburuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.D menguraikan 'analisis skenario terbaik, dasar, dan terburuk' secara operasional sebagai bagian dari Bab 15: Menaksir dampak keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2798,10 +2948,10 @@
   <p>Tiga skenario: Pesimis (-15%), Dasar (0%), Optimis (+15%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika opsi alat bantu terminal tetap hemat Rp1,5 jt/hari pada skenario pesimis, keputusan itu tergolong kokoh (robust). Latihan mandiri: ulangi langkah 'analisis skenario terbaik, dasar, dan terburuk' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 15.</p>
+  <p>Jika opsi alat bantu terminal tetap hemat Rp1,5 jt/hari pada skenario pesimis, keputusan itu tergolong kokoh (robust). Latihan terarah (Bab 15.D): terapkan prosedur pada 'analisis skenario terbaik, dasar, dan terburuk' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.D berfokus khusus pada 'analisis skenario terbaik, dasar, dan terburuk' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 15.D berhenti pada aspek 'analisis skenario terbaik, dasar, dan terburuk'; landasan sebelumnya berada di subbab Bab 15.C (Dampak tidak langsung dan pihak terdampak), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 15.E (Ringkasan trade-off utama).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi latihan kepekaan dari Buku 07 dalam format keputusan.</p>
@@ -2813,6 +2963,8 @@
 
   <details>
   <summary><h3>E. Ringkasan trade-off utama</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.E menguraikan 'ringkasan trade-off utama' secara operasional sebagai bagian dari Bab 15: Menaksir dampak keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2834,10 +2986,10 @@
   <p>Pola kalimat: Memilih opsi X memberi manfaat A dengan pengorbanan B yang masih terkendali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menahan tarif tiket di Rp25.000 mengorbankan sedikit laba maksimal namun mempertahankan keterisian dan dukungan publik. Latihan mandiri: ulangi langkah 'ringkasan trade-off utama' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 15.</p>
+  <p>Menahan tarif tiket di Rp25.000 mengorbankan sedikit laba maksimal namun mempertahankan keterisian dan dukungan publik. Latihan terarah (Bab 15.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'ringkasan trade-off utama', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.E berfokus khusus pada 'ringkasan trade-off utama' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 15.E berhenti pada aspek 'ringkasan trade-off utama'; landasan sebelumnya berada di subbab Bab 15.D (Analisis skenario terbaik, dasar, dan terburuk), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 16 (Menyusun ringkasan untuk pengambil keputusan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi bahan inti ringkasan eksekutif pada Bab 16.</p>
@@ -2856,6 +3008,8 @@
 
   <details>
   <summary><h3>A. Prinsip piramida terbalik dalam pelaporan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.A menguraikan 'prinsip piramida terbalik dalam pelaporan' secara operasional sebagai bagian dari Bab 16: Menyusun ringkasan untuk pengambil keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2877,10 +3031,10 @@
   <p>Urutan: Rekomendasi Utama -> Dampak Kunci -> Risiko & Pengaman -> Langkah Berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Laporan terminal barang dimulai dengan: 'Sewa alat bongkar muat dan terapkan slot jadwal untuk memangkas waktu tunggu dari 24 menjadi 10 menit.' Latihan mandiri: ulangi langkah 'prinsip piramida terbalik dalam pelaporan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 16.</p>
+  <p>Laporan terminal barang dimulai dengan: 'Sewa alat bongkar muat dan terapkan slot jadwal untuk memangkas waktu tunggu dari 24 menjadi 10 menit.' Latihan terarah (Bab 16.A): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'prinsip piramida terbalik dalam pelaporan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.A berfokus khusus pada 'prinsip piramida terbalik dalam pelaporan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 16.A berhenti pada aspek 'prinsip piramida terbalik dalam pelaporan'; landasan sebelumnya berada di Bab 15 (Menaksir dampak keputusan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 16.B (Menyajikan angka dengan skala yang tepat).</p>
 
   <h4>Keterkaitan</h4>
   <p>Merangkum disiplin komunikasi dari seluruh bab sebelumnya.</p>
@@ -2892,6 +3046,8 @@
 
   <details>
   <summary><h3>B. Menyajikan angka dengan skala yang tepat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.B menguraikan 'menyajikan angka dengan skala yang tepat' secara operasional sebagai bagian dari Bab 16: Menyusun ringkasan untuk pengambil keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2913,10 +3069,10 @@
   <p>Ubah 'Rp1.897.366,596' menjadi 'sekitar Rp1,90 juta/tahun'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menyebut penghematan jarak 16,2% (11 km/hari) jauh lebih mudah diingat daripada angka mentah dengan empat desimal. Latihan mandiri: ulangi langkah 'menyajikan angka dengan skala yang tepat' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 16.</p>
+  <p>Menyebut penghematan jarak 16,2% (11 km/hari) jauh lebih mudah diingat daripada angka mentah dengan empat desimal. Latihan terarah (Bab 16.B): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyajikan angka dengan skala yang tepat', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.B berfokus khusus pada 'menyajikan angka dengan skala yang tepat' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 16.B berhenti pada aspek 'menyajikan angka dengan skala yang tepat'; landasan sebelumnya berada di subbab Bab 16.A (Prinsip piramida terbalik dalam pelaporan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 16.C (Menyatakan batas berlaku dan risiko secara ringkas).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyelaraskan prinsip angka signifikan Buku 07 ke laporan bisnis.</p>
@@ -2928,6 +3084,8 @@
 
   <details>
   <summary><h3>C. Menyatakan batas berlaku dan risiko secara ringkas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.C menguraikan 'menyatakan batas berlaku dan risiko secara ringkas' secara operasional sebagai bagian dari Bab 16: Menyusun ringkasan untuk pengambil keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2949,10 +3107,10 @@
   <p>Format: Berlaku untuk [rentang]; tinjau ulang jika [pemicu angka].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kebijakan stok apotek (Q=200, ROP=35) berlaku selama permintaan sekitar 100 unit/bulan dan waktu tunggu &le; 7 hari. Latihan mandiri: ulangi langkah 'menyatakan batas berlaku dan risiko secara ringkas' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 16.</p>
+  <p>Kebijakan stok apotek (Q=200, ROP=35) berlaku selama permintaan sekitar 100 unit/bulan dan waktu tunggu &le; 7 hari. Latihan terarah (Bab 16.C): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyatakan batas berlaku dan risiko secara ringkas', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.C berfokus khusus pada 'menyatakan batas berlaku dan risiko secara ringkas' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 16.C berhenti pada aspek 'menyatakan batas berlaku dan risiko secara ringkas'; landasan sebelumnya berada di subbab Bab 16.B (Menyajikan angka dengan skala yang tepat), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 16.D (Menutup dengan rencana tindak lanjut konkret).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan tata kelola model Buku 07 dengan komunikasi eksekutif.</p>
@@ -2964,6 +3122,8 @@
 
   <details>
   <summary><h3>D. Menutup dengan rencana tindak lanjut konkret</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.D menguraikan 'menutup dengan rencana tindak lanjut konkret' secara operasional sebagai bagian dari Bab 16: Menyusun ringkasan untuk pengambil keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2985,10 +3145,10 @@
   <p>Tabel aksi: Langkah | Penanggung Jawab | Target Waktu | Indikator Sukses.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji coba jadwal slot kedatangan terminal dilakukan pada 10 pemasok terbesar selama 4 minggu pertama. Latihan mandiri: ulangi langkah 'menutup dengan rencana tindak lanjut konkret' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 16.</p>
+  <p>Uji coba jadwal slot kedatangan terminal dilakukan pada 10 pemasok terbesar selama 4 minggu pertama. Latihan terarah (Bab 16.D): terapkan prosedur pada 'menutup dengan rencana tindak lanjut konkret' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.D berfokus khusus pada 'menutup dengan rencana tindak lanjut konkret' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 16.D berhenti pada aspek 'menutup dengan rencana tindak lanjut konkret'; landasan sebelumnya berada di subbab Bab 16.C (Menyatakan batas berlaku dan risiko secara ringkas), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 16.E (Templat ringkasan satu halaman).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mempersiapkan eksekusi nyata dari studi kasus.</p>
@@ -3000,6 +3160,8 @@
 
   <details>
   <summary><h3>E. Templat ringkasan satu halaman</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.E menguraikan 'templat ringkasan satu halaman' secara operasional sebagai bagian dari Bab 16: Menyusun ringkasan untuk pengambil keputusan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3022,10 +3184,10 @@
   <p>Batasi panjang total satu halaman atau sekitar 300-400 kata.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh kasus dari Bab 2 hingga Bab 18 dapat dirangkum rapi dengan lima kotak ini. Latihan mandiri: ulangi langkah 'templat ringkasan satu halaman' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 16.</p>
+  <p>Seluruh kasus dari Bab 2 hingga Bab 18 dapat dirangkum rapi dengan lima kotak ini. Latihan terarah (Bab 16.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'templat ringkasan satu halaman', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.E berfokus khusus pada 'templat ringkasan satu halaman' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 16.E berhenti pada aspek 'templat ringkasan satu halaman'; landasan sebelumnya berada di subbab Bab 16.D (Menutup dengan rencana tindak lanjut konkret), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 17 (Gabungan kasus lintas bidang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi format penutup pada kajian kota kecil Bab 18.</p>
@@ -3044,6 +3206,8 @@
 
   <details>
   <summary><h3>A. Membandingkan delapan keluarga kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.A menguraikan 'membandingkan delapan keluarga kasus' secara operasional sebagai bagian dari Bab 17: Gabungan kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3065,10 +3229,10 @@
   <p>Tiga pola besar: keseimbangan biaya (EOQ, mesin), kapasitas & antrean (klinik, terminal, tiket), dan alokasi/rute (angkutan, air, sampah).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Meski konteksnya berbeda jauh, apotek dan perawatan mesin sama-sama menyeimbangkan biaya preventif terhadap risiko kekurangan/kerusakan. Latihan mandiri: ulangi langkah 'membandingkan delapan keluarga kasus' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 17.</p>
+  <p>Meski konteksnya berbeda jauh, apotek dan perawatan mesin sama-sama menyeimbangkan biaya preventif terhadap risiko kekurangan/kerusakan. Latihan terarah (Bab 17.A): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'membandingkan delapan keluarga kasus', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.A berfokus khusus pada 'membandingkan delapan keluarga kasus' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 17.A berhenti pada aspek 'membandingkan delapan keluarga kasus'; landasan sebelumnya berada di Bab 16 (Menyusun ringkasan untuk pengambil keputusan), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 17.B (Mengidentifikasi ketergantungan antar sistem).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyiapkan pembaca menghadapi kajian kota terpadu di Bab 18.</p>
@@ -3080,6 +3244,8 @@
 
   <details>
   <summary><h3>B. Mengidentifikasi ketergantungan antar sistem</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.B menguraikan 'mengidentifikasi ketergantungan antar sistem' secara operasional sebagai bagian dari Bab 17: Gabungan kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3101,10 +3267,10 @@
   <p>Contoh rantai efek: tarif bus naik -> penumpang turun -> kendaraan pribadi naik -> waktu tempuh truk sampah melambat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pemetaan hubungan sederhana mencegah kebijakan satu dinas bertabrakan dengan target dinas lain. Latihan mandiri: ulangi langkah 'mengidentifikasi ketergantungan antar sistem' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 17.</p>
+  <p>Pemetaan hubungan sederhana mencegah kebijakan satu dinas bertabrakan dengan target dinas lain. Latihan terarah (Bab 17.B): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'mengidentifikasi ketergantungan antar sistem', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.B berfokus khusus pada 'mengidentifikasi ketergantungan antar sistem' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 17.B berhenti pada aspek 'mengidentifikasi ketergantungan antar sistem'; landasan sebelumnya berada di subbab Bab 17.A (Membandingkan delapan keluarga kasus), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 17.C (Menyelaraskan metrik keberhasilan lintas sektor).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi pengantar langsung peta sistem kota kecil Bab 18.</p>
@@ -3116,6 +3282,8 @@
 
   <details>
   <summary><h3>C. Menyelaraskan metrik keberhasilan lintas sektor</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.C menguraikan 'menyelaraskan metrik keberhasilan lintas sektor' secara operasional sebagai bagian dari Bab 17: Gabungan kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3137,10 +3305,10 @@
   <p>Tiga sumbu evaluasi: Efisiensi | Kualitas Layanan | Ketahanan Risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kota yang baik tidak hanya meminimalkan biaya sampah, tetapi juga menjaga waktu tunggu klinik dan ketersediaan air irigasi. Latihan mandiri: ulangi langkah 'menyelaraskan metrik keberhasilan lintas sektor' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 17.</p>
+  <p>Kota yang baik tidak hanya meminimalkan biaya sampah, tetapi juga menjaga waktu tunggu klinik dan ketersediaan air irigasi. Latihan terarah (Bab 17.C): terapkan prosedur pada 'menyelaraskan metrik keberhasilan lintas sektor' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.C berfokus khusus pada 'menyelaraskan metrik keberhasilan lintas sektor' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 17.C berhenti pada aspek 'menyelaraskan metrik keberhasilan lintas sektor'; landasan sebelumnya berada di subbab Bab 17.B (Mengidentifikasi ketergantungan antar sistem), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 17.D (Menyusun urutan prioritas perbaikan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperluas matriks dampak Bab 15 ke skala sistem.</p>
@@ -3152,6 +3320,8 @@
 
   <details>
   <summary><h3>D. Menyusun urutan prioritas perbaikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.D menguraikan 'menyusun urutan prioritas perbaikan' secara operasional sebagai bagian dari Bab 17: Gabungan kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3173,10 +3343,10 @@
   <p>Skor sederhana: Dampak Tinggi + Usaha Rendah = Prioritas 1 (Quick Win).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penataan ulang rute sampah (hemat 16,2% BBM tanpa beli truk baru) adalah quick win prioritas pertama dibanding membangun fasilitas baru. Latihan mandiri: ulangi langkah 'menyusun urutan prioritas perbaikan' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 17.</p>
+  <p>Penataan ulang rute sampah (hemat 16,2% BBM tanpa beli truk baru) adalah quick win prioritas pertama dibanding membangun fasilitas baru. Latihan terarah (Bab 17.D): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'menyusun urutan prioritas perbaikan', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.D berfokus khusus pada 'menyusun urutan prioritas perbaikan' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 17.D berhenti pada aspek 'menyusun urutan prioritas perbaikan'; landasan sebelumnya berada di subbab Bab 17.C (Menyelaraskan metrik keberhasilan lintas sektor), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 17.E (Daftar periksa sebelum kajian kota kecil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi alat bantu manajemen proyek pada Bab 18.</p>
@@ -3188,6 +3358,8 @@
 
   <details>
   <summary><h3>E. Daftar periksa sebelum kajian kota kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.E menguraikan 'daftar periksa sebelum kajian kota kecil' secara operasional sebagai bagian dari Bab 17: Gabungan kasus lintas bidang.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3209,10 +3381,10 @@
   <p>Cek akhir: siap pakai untuk memetakan tiga layanan kota secara bersamaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lima kompetensi tersebut langsung dipakai penuh pada Bab 18. Latihan mandiri: ulangi langkah 'daftar periksa sebelum kajian kota kecil' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 17.</p>
+  <p>Lima kompetensi tersebut langsung dipakai penuh pada Bab 18. Latihan terarah (Bab 17.E): terapkan prosedur pada 'daftar periksa sebelum kajian kota kecil' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.E berfokus khusus pada 'daftar periksa sebelum kajian kota kecil' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 17.E berhenti pada aspek 'daftar periksa sebelum kajian kota kecil'; landasan sebelumnya berada di subbab Bab 17.D (Menyusun urutan prioritas perbaikan), sedangkan tindak lanjut operasionalnya diserahkan ke Bab 18 (Kajian kasus pemodelan kota kecil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup tahap sintesis dan membuka Bab 18.</p>
@@ -3231,6 +3403,8 @@
 
   <details>
   <summary><h3>A. Profil kota kecil dan tiga masalah utama</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.A menguraikan 'profil kota kecil dan tiga masalah utama' secara operasional sebagai bagian dari Bab 18: Kajian kasus pemodelan kota kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3252,10 +3426,10 @@
   <p>Tiga sub-masalah: (1) rute sampah 27 ton/hari, (2) antrean klinik rawat jalan rho = 0,80, (3) alokasi air irigasi 800 ribu m^3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pemerintah kota memiliki anggaran terbatas sehingga harus memadukan quick win efisiensi dengan penambahan kapasitas tepat sasaran. Latihan mandiri: ulangi langkah 'profil kota kecil dan tiga masalah utama' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 18.</p>
+  <p>Pemerintah kota memiliki anggaran terbatas sehingga harus memadukan quick win efisiensi dengan penambahan kapasitas tepat sasaran. Latihan terarah (Bab 18.A): terapkan prosedur pada 'profil kota kecil dan tiga masalah utama' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.A berfokus khusus pada 'profil kota kecil dan tiga masalah utama' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 18.A berhenti pada aspek 'profil kota kecil dan tiga masalah utama'; landasan sebelumnya berada di Bab 17 (Gabungan kasus lintas bidang), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 18.B (Solusi terpadu sektor sampah dan transportasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan kembali Bab 4, Bab 5, dan Bab 6 ke dalam satu narasi kota.</p>
@@ -3267,6 +3441,8 @@
 
   <details>
   <summary><h3>B. Solusi terpadu sektor sampah dan transportasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.B menguraikan 'solusi terpadu sektor sampah dan transportasi' secara operasional sebagai bagian dari Bab 18: Kajian kasus pemodelan kota kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3288,10 +3464,10 @@
   <p>Penghematan rute = 11 km/hari (16,2%) x 300 hari = 3.300 km/tahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penghematan ini langsung mendanai perbaikan alur pendaftaran klinik. Latihan mandiri: ulangi langkah 'solusi terpadu sektor sampah dan transportasi' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 18.</p>
+  <p>Penghematan ini langsung mendanai perbaikan alur pendaftaran klinik. Latihan terarah (Bab 18.B): terapkan prosedur pada 'solusi terpadu sektor sampah dan transportasi' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.B berfokus khusus pada 'solusi terpadu sektor sampah dan transportasi' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 18.B berhenti pada aspek 'solusi terpadu sektor sampah dan transportasi'; landasan sebelumnya berada di subbab Bab 18.A (Profil kota kecil dan tiga masalah utama), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 18.C (Solusi layanan klinik dan ketahanan air).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan keterhubungan anggaran antar dinas.</p>
@@ -3303,6 +3479,8 @@
 
   <details>
   <summary><h3>C. Solusi layanan klinik dan ketahanan air</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.C menguraikan 'solusi layanan klinik dan ketahanan air' secara operasional sebagai bagian dari Bab 18: Kajian kasus pemodelan kota kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3324,10 +3502,10 @@
   <p>Hasil klinik: rho turun dari 0,80 ke 0,75; W_q turun 29,4%. Hasil air: batas minimum terlindungi di skenario kemarau.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kedua layanan memenuhi target mutu dasar dengan biaya tambahan yang sangat rendah. Latihan mandiri: ulangi langkah 'solusi layanan klinik dan ketahanan air' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 18.</p>
+  <p>Kedua layanan memenuhi target mutu dasar dengan biaya tambahan yang sangat rendah. Latihan terarah (Bab 18.C): terapkan prosedur pada 'solusi layanan klinik dan ketahanan air' untuk satu skenario pembanding dengan nilai masukan yang berbeda dari contoh utama (uji satu kasus batas bawah dan satu kasus batas atas), catat selisih keluarannya, dan verifikasi apakah arah keputusan manajerial berubah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.C berfokus khusus pada 'solusi layanan klinik dan ketahanan air' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 18.C berhenti pada aspek 'solusi layanan klinik dan ketahanan air'; landasan sebelumnya berada di subbab Bab 18.B (Solusi terpadu sektor sampah dan transportasi), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 18.D (Mengukur dampak gabungan dan risiko kota).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggabungkan analisis antrean dan alokasi berkeadilan.</p>
@@ -3339,6 +3517,8 @@
 
   <details>
   <summary><h3>D. Mengukur dampak gabungan dan risiko kota</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.D menguraikan 'mengukur dampak gabungan dan risiko kota' secara operasional sebagai bagian dari Bab 18: Kajian kasus pemodelan kota kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3360,10 +3540,10 @@
   <p>Paket prioritas: (1) Rute 2-opt, (2) Perbaikan alur klinik, (3) Jadwal air berkeadilan + cadangan kemarau.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh tiga indikator utama (biaya sampah, waktu tunggu klinik, keamanan air) membaik secara bersamaan dibanding kondisi awal. Latihan mandiri: ulangi langkah 'mengukur dampak gabungan dan risiko kota' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 18.</p>
+  <p>Seluruh tiga indikator utama (biaya sampah, waktu tunggu klinik, keamanan air) membaik secara bersamaan dibanding kondisi awal. Latihan terarah (Bab 18.D): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'mengukur dampak gabungan dan risiko kota', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.D berfokus khusus pada 'mengukur dampak gabungan dan risiko kota' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 18.D berhenti pada aspek 'mengukur dampak gabungan dan risiko kota'; landasan sebelumnya berada di subbab Bab 18.C (Solusi layanan klinik dan ketahanan air), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 18.E (Ringkasan eksekutif dan penutup Kelompok 01).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan langsung metodologi Bab 15 dan Bab 17.</p>
@@ -3375,6 +3555,8 @@
 
   <details>
   <summary><h3>E. Ringkasan eksekutif dan penutup Kelompok 01</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.E menguraikan 'ringkasan eksekutif dan penutup kelompok 01' secara operasional sebagai bagian dari Bab 18: Kajian kasus pemodelan kota kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3396,10 +3578,10 @@
   <p>Peta lanjut: setelah menguasai kerangka umum (Buku 01-08), pembaca siap mendalami model dinamika dan pertumbuhan di Buku 09.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kota kecil memperoleh paket rencana kerja berbasis data yang hemat biaya, adil, dan mudah dipantau warga. Latihan mandiri: ulangi langkah 'ringkasan eksekutif dan penutup kelompok 01' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 18.</p>
+  <p>Kota kecil memperoleh paket rencana kerja berbasis data yang hemat biaya, adil, dan mudah dipantau warga. Latihan terarah (Bab 18.E): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'ringkasan eksekutif dan penutup kelompok 01', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.E berfokus khusus pada 'ringkasan eksekutif dan penutup kelompok 01' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 18.E berhenti pada aspek 'ringkasan eksekutif dan penutup kelompok 01'; landasan sebelumnya berada di subbab Bab 18.D (Mengukur dampak gabungan dan risiko kota), sedangkan tindak lanjut operasionalnya diserahkan ke subbab Bab 18.F (Jembatan menuju Kelompok 02).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi jembatan penutup menuju Kelompok 02 (Buku 09).</p>
@@ -3411,6 +3593,8 @@
 
   <details>
   <summary><h3>F. Jembatan menuju Kelompok 02</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.F menguraikan 'jembatan menuju kelompok 02' secara operasional sebagai bagian dari Bab 18: Kajian kasus pemodelan kota kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3432,10 +3616,10 @@
   <p>Alur kurikulum: Fondasi & Validasi (Buku 01-07) -> Kasus Lintas Bidang (Buku 08) -> Model Pertumbuhan & Perubahan (Buku 09 dst.).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Data mingguan hama pada Bab 9 menjadi jembatan langsung menuju persamaan beda dan pertumbuhan eksponensial-logistik di Buku 09. Latihan mandiri: ulangi langkah 'jembatan menuju kelompok 02' dengan parameter utama digeser +-10%, bandingkan terhadap baseline, lalu tuliskan satu kalimat rekomendasi untuk Bab 18.</p>
+  <p>Data mingguan hama pada Bab 9 menjadi jembatan langsung menuju persamaan beda dan pertumbuhan eksponensial-logistik di Buku 09. Latihan terarah (Bab 18.F): buat satu lembar evaluasi ringkas untuk kasus baru di luar buku (misalnya layanan kasir minimarket, jadwal bus sekolah, atau gudang pangan) yang memuat tiga butir keputusan terkait 'jembatan menuju kelompok 02', satu bukti angka pendukung, serta satu risiko utama jika asumsi tersebut dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.F berfokus khusus pada 'jembatan menuju kelompok 02' dalam studi kasus lintas bidang Buku 08. Klasifikasi umum model berada di Buku 01, teknik validasi mendalam berada di Buku 07, dan model pertumbuhan lanjutan berada di Kelompok 02 (Buku 09 dst.).</p>
+  <p>Bahasan Bab 18.F berhenti pada aspek 'jembatan menuju kelompok 02'; landasan sebelumnya berada di subbab Bab 18.E (Ringkasan eksekutif dan penutup Kelompok 01), sedangkan tindak lanjut operasionalnya diserahkan ke topik model pertumbuhan lanjutan pada Kelompok 02 (Buku 09 dan seterusnya).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup seluruh rangkaian Kelompok 01 dan membuka Kelompok 02.</p>
