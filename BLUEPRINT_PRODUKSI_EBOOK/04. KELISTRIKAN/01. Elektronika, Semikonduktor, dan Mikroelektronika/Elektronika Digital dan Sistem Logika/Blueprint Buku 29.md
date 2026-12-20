@@ -13,6 +13,11 @@
   <li>Texas Instruments (2015). <em>SN54HC165, SN74HC165 8-Bit Parallel-Load Shift Registers</em>, Rev. H (SCLS116H, December 2015).</li>
   <li>Texas Instruments (1988). <em>SN54/7490A, SN54/7492A, SN54/7493A, SN54/74LS90, SN54/74LS92, SN54/74LS93 Decade, Divide-by-Twelve and Binary Counters</em> (SDLS072, Rev. A).</li>
   <li>IEEE Std 91/91a-1984 (dan IEC 60617). <em>Graphic Symbols for Logic Functions</em>.</li>
+  <li>Texas Instruments — Datasheet seri <em>SN74HC160 / SN74HC162</em> (Pencacah Dekade BCD Sinkron 4-Bit).</li>
+  <li>Texas Instruments — Datasheet seri <em>SN74HC191 / SN74HC193</em> (Pencacah Naik/Turun Sinkron 4-Bit).</li>
+  <li>Texas Instruments — Datasheet seri <em>SN74HC374 / SN74HC574</em> (Register D 8-Bit Tri-State).</li>
+  <li>Texas Instruments — Datasheet seri <em>SN74HC194</em> (Universal Shift Register 4-Bit Dua Arah).</li>
+  <li>Texas Instruments — Datasheet seri <em>SN74HC14</em> (Hex Schmitt-Trigger Inverter untuk Debouncing Masukan).</li>
 </ul>
 
 <details>
@@ -22,13 +27,13 @@
   <summary><h3>A. Kedudukan Counter dan Shift Register di Atas Flip-Flop</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 1.A, pembaca mampu menjelaskan dan menerapkan kedudukan counter dan shift register di atas flip-flop secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Kedudukan Counter dan Shift Register di Atas Flip-Flop&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hubungan register dan counter dengan elemen penyimpan satu bit</li>
-    <li>pembedaan fungsi pencacahan versus pergeseran data</li>
-    <li>posisi modul pada hierarki MSI</li>
-    <li>peta alur data serial dan paralel</li>
+    <li>Pembedaan fungsi pencacahan versus pergeseran data</li>
+    <li>Posisi modul pada hierarki MSI</li>
+    <li>Peta alur data serial dan paralel</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Register n-bit adalah larik n flip-flop dengan satu clock bersama yang mampu menyimpan 2^n kombinasi keadaan. Counter mengubah keadaan menurut urutan numerik biner, sedangkan shift register memindahkan bit antar-tahap secara berurutan.</p>
@@ -47,13 +52,13 @@
   <summary><h3>B. Taksonomi Counter: Ripple (Asinkron) versus Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 1.B, pembaca mampu menjelaskan dan menerapkan taksonomi counter: ripple (asinkron) versus sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Taksonomi Counter: Ripple (Asinkron) versus Sinkron&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Distribusi sinyal clock pada pencacah asinkron dan sinkron</li>
-    <li>akumulasi tunda propagasi</li>
-    <li>konsumsi daya dan kesederhanaan pengawatan</li>
-    <li>kriteria pemilihan arsitektur</li>
+    <li>Akumulasi tunda propagasi</li>
+    <li>Konsumsi daya dan kesederhanaan pengawatan</li>
+    <li>Kriteria pemilihan arsitektur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ripple counter (asinkron) memicu clock tahap berikutnya dari keluaran Q tahap sebelumnya sehingga tunda kumulatif sebesar n × t_pd,ff (ns). Synchronous counter menyuplai satu clock bersama ke semua flip-flop secara paralel.</p>
@@ -72,14 +77,14 @@
   <summary><h3>C. Taksonomi Empat Topologi Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 1.C, pembaca mampu menjelaskan dan menerapkan taksonomi empat topologi shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Taksonomi Empat Topologi Shift Register&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Arsitektur SISO (Serial-In Serial-Out)</li>
     <li>SIPO (Serial-In Parallel-Out)</li>
     <li>PISO (Parallel-In Serial-Out)</li>
     <li>PIPO (Parallel-In Parallel-Out)</li>
-    <li>arah geser kiri, kanan, dan dua arah</li>
+    <li>Arah geser kiri, kanan, dan dua arah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SISO (Serial-In Serial-Out) menggeser bit masuk dan keluar secara seri. SIPO mengubah seri ke paralel n-bit, PISO mengubah paralel n-bit ke seri, dan PIPO memuat serta membaca n-bit serentak.</p>
@@ -98,13 +103,13 @@
   <summary><h3>D. Standar Simbol Grafis dan Notasi IC Logika</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 1.D, pembaca mampu menjelaskan dan menerapkan standar simbol grafis dan notasi ic logika secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Standar Simbol Grafis dan Notasi IC Logika&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Notasi IEEE Std 91/91a dan IEC 60617</li>
-    <li>penanda aktif-rendah (garis atas atau prefiks garis miring)</li>
-    <li>penanda tepi clock (segitiga dinamis)</li>
-    <li>konvensi nama pin datasheet</li>
+    <li>Penanda aktif-rendah (garis atas atau prefiks garis miring)</li>
+    <li>Penanda tepi clock (segitiga dinamis)</li>
+    <li>Konvensi nama pin datasheet</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Standar IEEE Std 91/91a dan IEC 60617 menandai pemicu tepi dinamis dengan segitiga pada pin CLK dan polaritas aktif-rendah dengan lingkaran gelembung atau prefiks garis miring (/CLR, /LOAD, /OE).</p>
@@ -123,13 +128,13 @@
   <summary><h3>E. Peta Sumber Primer, Datasheet, dan Batas Cakupan Buku</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 1.E, pembaca mampu menjelaskan dan menerapkan peta sumber primer, datasheet, dan batas cakupan buku secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Peta Sumber Primer, Datasheet, dan Batas Cakupan Buku&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Posisi buku teks Mano &amp; Ciletti (2018) dan Harris &amp; Harris (2007)</li>
-    <li>datasheet TI seri 74HC dan 74LS</li>
-    <li>batas cakupan tanpa counter modulus-N custom</li>
-    <li>prasyarat pembaca</li>
+    <li>Datasheet TI seri 74HC dan 74LS</li>
+    <li>Batas cakupan tanpa counter modulus-N custom</li>
+    <li>Prasyarat pembaca</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Spesifikasi uji datasheet mengacu pada tegangan catu nominal VCC (V), suhu sekitar TA (°C), dan batas waktu propagasi t_pd (ns). Perancangan counter modulus-N custom secara eksplisit di luar cakupan buku ini.</p>
@@ -153,13 +158,13 @@
   <summary><h3>A. Flip-Flop D sebagai Pembagi Frekuensi Dua</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 2.A, pembaca mampu menjelaskan dan menerapkan flip-flop d sebagai pembagi frekuensi dua secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Flip-Flop D sebagai Pembagi Frekuensi Dua&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Umpan balik keluaran komplemen Q' ke masukan D</li>
-    <li>persamaan keadaan Q(t+1) = Q'(t)</li>
-    <li>pembagian frekuensi f_out = f_clk / 2</li>
-    <li>siklus kerja (duty cycle) 50%</li>
+    <li>Persamaan keadaan Q(t+1) = Q'(t)</li>
+    <li>Pembagian frekuensi f_out = f_clk / 2</li>
+    <li>Siklus kerja (duty cycle) 50%</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagi frekuensi dua menggunakan flip-flop D dengan umpan balik Q' ke D sehingga Q(t+1) = Q'(t). Frekuensi keluaran menjadi f_out = f_clk / 2 (Hz) dengan siklus kerja (duty cycle) mendekati 50%.</p>
@@ -178,13 +183,13 @@
   <summary><h3>B. Flip-Flop JK dan T dalam Mode Toggle</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 2.B, pembaca mampu menjelaskan dan menerapkan flip-flop jk dan t dalam mode toggle secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Flip-Flop JK dan T dalam Mode Toggle&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kondisi J = K = 1 pada flip-flop JK</li>
-    <li>ekuivalensi dengan T = 1 pada flip-flop T</li>
-    <li>pengaruh tunda propagasi terhadap lebar pulsa</li>
-    <li>stabilitas saat transisi</li>
+    <li>Ekuivalensi dengan T = 1 pada flip-flop T</li>
+    <li>Pengaruh tunda propagasi terhadap lebar pulsa</li>
+    <li>Stabilitas saat transisi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mode toggle flip-flop JK tercapai saat J = K = 1, ekuivalen dengan flip-flop T pada T = 1. Persamaan karakteristik Q(t+1) = JQ' + K'Q tereduksi menjadi Q'(t) pada setiap tepi aktif clock.</p>
@@ -203,20 +208,20 @@
   <summary><h3>C. Kaskade Pembagi Frekuensi dan Hubungan f_n = f_clk / 2^n</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 2.C, pembaca mampu menjelaskan dan menerapkan kaskade pembagi frekuensi dan hubungan f_n = f_clk / 2^n secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Kaskade Pembagi Frekuensi dan Hubungan f_n = f_clk / 2^n&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyambungan berjenjang n tahap toggle</li>
-    <li>rumus frekuensi tahap ke-n</li>
-    <li>hubungan periode T_n = 2^n × T_clk</li>
-    <li>penamaan bit LSB ke MSB</li>
+    <li>Rumus frekuensi tahap ke-n</li>
+    <li>Hubungan periode T_n = 2^n × T_clk</li>
+    <li>Penamaan bit LSB ke MSB</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kaskade n tahap pembagi dua menghasilkan frekuensi f_n = f_clk / 2^(n+1) pada indeks tahap ke-n (LSB = 0) dan periode T_n = 2^n × T_clk (s) pada keluaran pembagi penuh n-bit.</p>
+  <p>Pada kaskade pembagi frekuensi berjumlah total n tahap (flip-flop), indeks tahap dinyatakan oleh k dalam {0, 1, ..., n-1} dengan keluaran tahap ke-k memenuhi f_k = f_clk / 2^(k+1) (Hz) dan periode total T_n = 2^n · T_clk (s).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk kaskade n tahap pembagi dua, frekuensi pada keluaran tahap ke-n (indeks 0 untuk LSB) adalah f_n = f_clk / 2^(n+1). Keluaran paling signifikan dari pencacah n-bit membagi frekuensi clock masukan sebesar 2^n, sehingga pencacah 4-bit membagi frekuensi sebesar 16. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan jumlah tahap flip-flop minimum untuk menurunkan sinyal osilator kristal 32.768 Hz menjadi tepat 1 Hz, dan hitung frekuensi di keluaran tahap ke-8.</p>
+  <p>Contoh terhitung: Untuk menurunkan osilator kristal f_clk = 32.768 Hz menjadi 1 Hz, diperlukan n = log2(32.768) = 15 tahap karena 2^15 = 32.768. Pada tahap indeks k = 7 (keluaran ke-8 jika dihitung dari 1), frekuensinya f_7 = 32.768 / 2^8 = 128 Hz (sedangkan indeks k = 8 menghasilkan 64 Hz). Latihan: hitung jumlah tahap n dan frekuensi tahap terakhir bila f_clk = 1 MHz diturunkan hingga di bawah 1 kHz.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas pembagian pangkat dua (2^n); pembagian dekade (10) dibahas pada Bab 9–10.</p>
   <h4>Keterkaitan</h4>
@@ -228,12 +233,12 @@
   <summary><h3>D. Polaritas Tepi Clock dan Arah Cacahan Biner</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 2.D, pembaca mampu menjelaskan dan menerapkan polaritas tepi clock dan arah cacahan biner secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Polaritas Tepi Clock dan Arah Cacahan Biner&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kaitan tepi aktif (negatif vs positif) terhadap urutan naik/turun</li>
-    <li>efek menggerakkan clock tahap berikutnya dari Q versus Q'</li>
-    <li>pembuktian dengan diagram pewaktuan</li>
+    <li>Efek menggerakkan clock tahap berikutnya dari Q versus Q'</li>
+    <li>Pembuktian dengan diagram pewaktuan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Polaritas tepi aktif (negatif 1→0 atau positif 0→1) bersama pemilihan sumber clock (Q atau Q') menentukan arah cacahan biner naik (increment) atau turun (decrement) pada pencacah asinkron.</p>
@@ -252,12 +257,12 @@
   <summary><h3>E. Diagram Pewaktuan dan Verifikasi Keadaan Transisi</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 2.E, pembaca mampu menjelaskan dan menerapkan diagram pewaktuan dan verifikasi keadaan transisi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Diagram Pewaktuan dan Verifikasi Keadaan Transisi&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Urutan pembacaan gelombang clock dan keluaran Q0, Q1, Q2, Q3</li>
-    <li>identifikasi nilai desimal di setiap slot waktu</li>
-    <li>konvensi penandaan tepi transisi vertikal</li>
+    <li>Identifikasi nilai desimal di setiap slot waktu</li>
+    <li>Konvensi penandaan tepi transisi vertikal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Diagram pewaktuan memplot tegangan logika terhadap waktu t (ns) dari CLK di baris teratas hingga MSB di terbawah. Nilai desimal atau heksadesimal dibaca vertikal pada kondisi mantap pasca-tunda t_pd.</p>
@@ -281,13 +286,13 @@
   <summary><h3>A. Konstruksi Ripple Counter Naik 2-Bit dan 3-Bit</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 3.A, pembaca mampu menjelaskan dan menerapkan konstruksi ripple counter naik 2-bit dan 3-bit secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Konstruksi Ripple Counter Naik 2-Bit dan 3-Bit&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Skematik 2-bit dan 3-bit dengan flip-flop JK atau D</li>
-    <li>tabel urutan keadaan</li>
-    <li>jumlah keadaan unik 2^n</li>
-    <li>efek pengguliran (rollover)</li>
+    <li>Tabel urutan keadaan</li>
+    <li>Jumlah keadaan unik 2^n</li>
+    <li>Efek pengguliran (rollover)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ripple counter biner 2-bit memiliki 4 keadaan (00–11, modulus 4) dan 3-bit memiliki 8 keadaan (000–111, modulus 8). Rollover adalah kembalinya cacahan dari nilai maksimum ke 000.</p>
@@ -306,20 +311,20 @@
   <summary><h3>B. Ripple Counter Naik 4-Bit dan Representasi Heksadesimal</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 3.B, pembaca mampu menjelaskan dan menerapkan ripple counter naik 4-bit dan representasi heksadesimal secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Ripple Counter Naik 4-Bit dan Representasi Heksadesimal&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rentang cacahan 0000 sampai 1111 (0–15)</li>
-    <li>frekuensi pada Q0, Q1, Q2, Q3</li>
-    <li>penggunaan indikator 4-LED</li>
-    <li>transisi kritis 0111 ke 1000 dan 1111 ke 0000</li>
+    <li>Frekuensi pada Q0, Q1, Q2, Q3</li>
+    <li>Penggunaan indikator 4-LED</li>
+    <li>Transisi kritis 0111 ke 1000 dan 1111 ke 0000</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pencacah biner 4-bit (modulus 16) menjangkau kode 0000 sampai 1111 (heksadesimal 0–F). Transisi kritis 0111→1000 dan 1111→0000 melibatkan pembalikan serentak seluruh 4 bit keluaran.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada pencacah biner 4-bit (modulus 16), transisi terberat terjadi saat 0111 berubah menjadi 1000 dan saat 1111 kembali ke 0000, karena seluruh 4 flip-flop harus berubah keadaan secara berantai. Setiap perubahan satu tahap memicu tahap berikutnya setelah tunda tpd. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung urutan keadaan sementara (transient) saat transisi 0111 → 1000 berlangsung pada pencacah ripple 4-bit jika setiap flip-flop memiliki tpd = 12 ns (0111 → 0110 → 0100 → 0000 → 1000).</p>
+  <p>Hitung urutan keadaan sementara (transient) saat transisi 0111 → 1000 berlangsung pada pencacah ripple 4-bit jika setiap flip-flop memiliki tpd = 12 ns (0111 (t = 0 ns) → 0110 (t = 12 ns) → 0100 (t = 24 ns) → 0000 (t = 36 ns) → 1000 (t = 48 ns, stabil setelah 4 × 12 ns)).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rangkaian sinkronisasi keluaran terhadap clock sistem.</p>
   <h4>Keterkaitan</h4>
@@ -331,12 +336,12 @@
   <summary><h3>C. Ripple Counter Turun (Down Counter) Asinkron</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 3.C, pembaca mampu menjelaskan dan menerapkan ripple counter turun (down counter) asinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Ripple Counter Turun (Down Counter) Asinkron&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Koneksi Q' ke CLK tahap berikutnya pada flip-flop tepi negatif</li>
-    <li>urutan mundur 1111 → 1110 → ... → 0000</li>
-    <li>kesetaraan fungsi dengan komplemen biner</li>
+    <li>Urutan mundur 1111 → 1110 → ... → 0000</li>
+    <li>Kesetaraan fungsi dengan komplemen biner</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Down counter asinkron mengurangi nilai biner sebesar 1 per pulsa clock (1111 → 1110 → ... → 0000), diperoleh lewat umpan Q'→CLK pada flip-flop tepi negatif atau Q→CLK pada tepi positif.</p>
@@ -355,13 +360,13 @@
   <summary><h3>D. Reset Asinkron dan Pemetaan Pin SN74LS93A</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 3.D, pembaca mampu menjelaskan dan menerapkan reset asinkron dan pemetaan pin sn74ls93a secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Reset Asinkron dan Pemetaan Pin SN74LS93A&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Struktur internal SN74LS93A (1 bagian divide-by-2 dan 1 bagian divide-by-8)</li>
-    <li>pin input R0(1) dan R0(2)</li>
-    <li>cara menghubungkan QA ke B untuk mode 4-bit</li>
-    <li>batas kelistrikan seri LS</li>
+    <li>Pin input R0(1) dan R0(2)</li>
+    <li>Cara menghubungkan QA ke B untuk mode 4-bit</li>
+    <li>Batas kelistrikan seri LS</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>IC SN74LS93A memuat satu tahap bagi-2 (A→QA) dan satu tahap bagi-8 (B→QB,QC,QD). Pin R0(1) dan R0(2) merupakan reset asinkron aktif-tinggi melalui gerbang NAND internal.</p>
@@ -380,13 +385,13 @@
   <summary><h3>E. Kaskade Multi-IC Ripple Counter untuk Lebar Bit Lebih Besar</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 3.E, pembaca mampu menjelaskan dan menerapkan kaskade multi-ic ripple counter untuk lebar bit lebih besar secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Kaskade Multi-IC Ripple Counter untuk Lebar Bit Lebih Besar&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggabungan dua pencacah 4-bit menjadi pencacah 8-bit (modulus 256)</li>
-    <li>sinyal QD ke clock IC kedua</li>
-    <li>penghitungan tunda kumulatif 8 tahap</li>
-    <li>konsekuensi arus fan-out</li>
+    <li>Sinyal QD ke clock IC kedua</li>
+    <li>Penghitungan tunda kumulatif 8 tahap</li>
+    <li>Konsekuensi arus fan-out</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kaskade dua pencacah 4-bit membentuk pencacah 8-bit (modulus 256) dengan menghubungkan MSB IC pertama (QD) ke clock IC kedua. Tunda total mencapai 8 × t_pd,ff (ns).</p>
@@ -410,13 +415,13 @@
   <summary><h3>A. Model Akumulasi Tunda Propagasi Berantai</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 4.A, pembaca mampu menjelaskan dan menerapkan model akumulasi tunda propagasi berantai secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Model Akumulasi Tunda Propagasi Berantai&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Persamaan t_total = n × tpd,ff</li>
-    <li>perbedaan tPLH dan tPHL pada flip-flop</li>
-    <li>skenario kasus terburuk (0111→1000 dan 1111→0000)</li>
-    <li>kurva pertumbuhan tunda terhadap n</li>
+    <li>Perbedaan tPLH dan tPHL pada flip-flop</li>
+    <li>Skenario kasus terburuk (0111→1000 dan 1111→0000)</li>
+    <li>Kurva pertumbuhan tunda terhadap n</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tunda propagasi kasus terburuk ripple counter n-bit adalah t_total = n × max(t_PLH, t_PHL) dalam satuan ns, tumbuh secara linear terhadap lebar bit n.</p>
@@ -435,13 +440,13 @@
   <summary><h3>B. Batas Frekuensi Kerja Maksimum Ripple Counter</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 4.B, pembaca mampu menjelaskan dan menerapkan batas frekuensi kerja maksimum ripple counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Batas Frekuensi Kerja Maksimum Ripple Counter&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus T_clk,min ≥ n × tpd,ff + t_comb + t_setup</li>
-    <li>perhitungan f_max = 1 / T_clk,min</li>
-    <li>margin suhu dan tegangan</li>
-    <li>perbandingan ripple 4-bit versus 8-bit</li>
+    <li>Perhitungan f_max = 1 / T_clk,min</li>
+    <li>Margin suhu dan tegangan</li>
+    <li>Perbandingan ripple 4-bit versus 8-bit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas frekuensi kerja maksimum ditentukan oleh T_clk,min ≥ n × t_pd,ff + t_comb + t_setup (ns), sehingga f_max = 1 / T_clk,min (Hz).</p>
@@ -460,12 +465,12 @@
   <summary><h3>C. Mekanisme Terbentuknya Glitch pada Rangkaian Decoder</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 4.C, pembaca mampu menjelaskan dan menerapkan mekanisme terbentuknya glitch pada rangkaian decoder secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Mekanisme Terbentuknya Glitch pada Rangkaian Decoder&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Munculnya keadaan antara (transient state) selama transisi multi-bit</li>
-    <li>pulsa sempit palsu (spike/glitch) pada keluaran gerbang decoder</li>
-    <li>durasi glitch sebanding tpd,ff</li>
+    <li>Pulsa sempit palsu (spike/glitch) pada keluaran gerbang decoder</li>
+    <li>Durasi glitch sebanding tpd,ff</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Glitch adalah pulsa transien sempit palsu (durasi seorde t_pd,ff) yang muncul pada keluaran decoder kombinasional akibat keadaan antara sementara selama transisi multi-bit ripple counter.</p>
@@ -484,13 +489,13 @@
   <summary><h3>D. Teknik Strobing dan Penyaringan Glitch Sederhana</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 4.D, pembaca mampu menjelaskan dan menerapkan teknik strobing dan penyaringan glitch sederhana secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Teknik Strobing dan Penyaringan Glitch Sederhana&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan sinyal enable/strobe aktif setelah t_total</li>
-    <li>pengikatan sinyal clock terbalik ke gerbang decoder</li>
-    <li>penangkapan keluaran memakai register sinkron</li>
-    <li>kompromi siklus kerja</li>
+    <li>Pengikatan sinyal clock terbalik ke gerbang decoder</li>
+    <li>Penangkapan keluaran memakai register sinkron</li>
+    <li>Kompromi siklus kerja</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Strobing adalah teknik menggandeng keluaran decoder dengan sinyal enable/strobe yang baru aktif setelah t_total = n × t_pd,ff berlalu sehingga pulsa transien tidak diteruskan ke blok hilir.</p>
@@ -509,13 +514,13 @@
   <summary><h3>E. Evaluasi Kapan Ripple Counter Tetap Layak Dipakai</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 4.E, pembaca mampu menjelaskan dan menerapkan evaluasi kapan ripple counter tetap layak dipakai secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Evaluasi Kapan Ripple Counter Tetap Layak Dipakai&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aplikasi berkecepatan rendah dan indikator visual</li>
-    <li>pembagi frekuensi baterai daya sangat rendah</li>
-    <li>penghitung pulsa tanpa decoder paralel</li>
-    <li>matriks keputusan ripple versus sinkron</li>
+    <li>Pembagi frekuensi baterai daya sangat rendah</li>
+    <li>Penghitung pulsa tanpa decoder paralel</li>
+    <li>Matriks keputusan ripple versus sinkron</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Prescaler adalah blok pembagi frekuensi awal (sering memakai ripple counter daya rendah) yang hanya mengekstrak satu keluaran periodik tanpa mendekode kombinasi paralel seluruh bit.</p>
@@ -539,13 +544,13 @@
   <summary><h3>A. Distribusi Clock Bersama dan Eliminasi Tunda Berantai</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 5.A, pembaca mampu menjelaskan dan menerapkan distribusi clock bersama dan eliminasi tunda berantai secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Distribusi Clock Bersama dan Eliminasi Tunda Berantai&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Semua pin CLK terhubung ke sumber clock tunggal</li>
-    <li>perubahan serentak seluruh keluaran Q</li>
-    <li>penyamaan fase keluaran</li>
-    <li>peran jaringan logika kombinasi input</li>
+    <li>Perubahan serentak seluruh keluaran Q</li>
+    <li>Penyamaan fase keluaran</li>
+    <li>Peran jaringan logika kombinasi input</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Synchronous counter menyatukan seluruh pin CLK ke satu jalur clock tunggal. Jalur kritis (critical path) diukur dari satu tepi aktif clock menuju masukan D/J/K/T flip-flop tujuan.</p>
@@ -564,12 +569,12 @@
   <summary><h3>B. Syarat Logika Toggle untuk Bit Q0 hingga Q3</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 5.B, pembaca mampu menjelaskan dan menerapkan syarat logika toggle untuk bit q0 hingga q3 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Syarat Logika Toggle untuk Bit Q0 hingga Q3&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pola transisi biner naik</li>
-    <li>aturan bahwa bit Qk hanya toggle ketika seluruh bit yang lebih rendah bernilai 1</li>
-    <li>persamaan T0 = 1, T1 = Q0, T2 = Q0·Q1, T3 = Q0·Q1·Q2</li>
+    <li>Aturan bahwa bit Qk hanya toggle ketika seluruh bit yang lebih rendah bernilai 1</li>
+    <li>Persamaan T0 = 1, T1 = Q0, T2 = Q0·Q1, T3 = Q0·Q1·Q2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pada pencacah biner naik sinkron, persamaan toggle setiap bit ke-k mengikuti T_k = Q0 · Q1 · ... · Q_(k-1), dengan bit LSB selalu aktif T0 = 1.</p>
@@ -588,12 +593,12 @@
   <summary><h3>C. Perbandingan Serial-Carry (Ripple-Enable) dan Parallel-Carry (Look-Ahead)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 5.C, pembaca mampu menjelaskan dan menerapkan perbandingan serial-carry (ripple-enable) dan parallel-carry (look-ahead) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Perbandingan Serial-Carry (Ripple-Enable) dan Parallel-Carry (Look-Ahead)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Topologi serial-carry (gerbang AND 2-input berantai) versus parallel-carry (gerbang AND multi-input paralel)</li>
-    <li>perbedaan tunda gerbang</li>
-    <li>beban fan-out pada bit LSB</li>
+    <li>Perbedaan tunda gerbang</li>
+    <li>Beban fan-out pada bit LSB</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Serial-carry merantai gerbang AND 2-masukan sehingga tunda kombinasi sebesar (n-2) × t_pd,AND; parallel-carry (look-ahead) memakai gerbang AND multi-input paralel dengan tunda konstan 1 × t_pd,AND.</p>
@@ -612,12 +617,12 @@
   <summary><h3>D. Persamaan Keadaan Berikutnya pada Flip-Flop D</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 5.D, pembaca mampu menjelaskan dan menerapkan persamaan keadaan berikutnya pada flip-flop d secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Persamaan Keadaan Berikutnya pada Flip-Flop D&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penurunan persamaan Dk = Qk XOR (Q0·Q1·...·Q_(k-1))</li>
-    <li>perbandingan efisiensi gerbang XOR versus flip-flop JK</li>
-    <li>kesesuaian untuk implementasi logika modern dan FPGA</li>
+    <li>Perbandingan efisiensi gerbang XOR versus flip-flop JK</li>
+    <li>Kesesuaian untuk implementasi logika modern dan FPGA</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Implementasi pencacah sinkron berbasis flip-flop D menggunakan gerbang XOR: D_k = Q_k XOR (Q0 · Q1 · ... · Q_(k-1)) untuk membentuk aksi toggle bersyarat.</p>
@@ -636,12 +641,12 @@
   <summary><h3>E. Perhitungan Frekuensi Kerja Maksimum Pencacah Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 5.E, pembaca mampu menjelaskan dan menerapkan perhitungan frekuensi kerja maksimum pencacah sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Perhitungan Frekuensi Kerja Maksimum Pencacah Sinkron&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus T_clk,min ≥ tpd,ff + tpd,logic + t_setup + t_skew</li>
-    <li>pengaruh clock skew terhadap margin waktu</li>
-    <li>perbandingan langsung terhadap ripple counter 4-bit dan 8-bit</li>
+    <li>Pengaruh clock skew terhadap margin waktu</li>
+    <li>Perbandingan langsung terhadap ripple counter 4-bit dan 8-bit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Periode clock minimum pencacah sinkron memenuhi T_clk,min ≥ t_pd,ff + t_pd,logic + t_setup + t_skew (ns), dengan t_skew menyatakan selisih waktu tiba clock antar-flip-flop.</p>
@@ -660,13 +665,13 @@
   <summary><h3>F. Analisis Glitch Minimal pada Keluaran Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 5.F, pembaca mampu menjelaskan dan menerapkan analisis glitch minimal pada keluaran sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Analisis Glitch Minimal pada Keluaran Sinkron&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa keluaran sinkron berubah hampir serentak</li>
-    <li>sisa skew kecil antar-bit</li>
-    <li>kebutuhan register keluaran saat menghadapi perbedaan tPLH vs tPHL</li>
-    <li>verifikasi dengan penganalisis logika</li>
+    <li>Sisa skew kecil antar-bit</li>
+    <li>Kebutuhan register keluaran saat menghadapi perbedaan tPLH vs tPHL</li>
+    <li>Verifikasi dengan penganalisis logika</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jendela ketidakpastian (skew window) antar-bit keluaran sinkron bernilai sekitar |t_PLH - t_PHL| + t_skew dalam orde beberapa nanodetik.</p>
@@ -690,13 +695,13 @@
   <summary><h3>A. Arsitektur Internal dan Fungsi Pin SN74HC161</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 6.A, pembaca mampu menjelaskan dan menerapkan arsitektur internal dan fungsi pin sn74hc161 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Arsitektur Internal dan Fungsi Pin SN74HC161&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rentang tegangan operasi 2–6 V</li>
-    <li>arus quiescent ICC maks 80 µA</li>
-    <li>tpd tipikal 14 ns</li>
-    <li>pin QA–QD, A–D, CLK, /CLR, /LOAD, ENP, ENT, dan RCO</li>
+    <li>Arus quiescent ICC maks 80 µA</li>
+    <li>Tpd tipikal 14 ns</li>
+    <li>Pin QA–QD, A–D, CLK, /CLR, /LOAD, ENP, ENT, dan RCO</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC161 (TI SCLS297D) adalah pencacah biner sinkron 4-bit: VCC 2–6 V, I_CC maks 80 µA, arus keluaran rated ±4 mA pada 5 V (hingga 10 beban LSTTL), dan t_pd tipikal 14 ns.</p>
@@ -715,12 +720,12 @@
   <summary><h3>B. Reset Asinkron (/CLR) versus Muat Paralel Sinkron (/LOAD)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 6.B, pembaca mampu menjelaskan dan menerapkan reset asinkron (/clr) versus muat paralel sinkron (/load) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Reset Asinkron (/CLR) versus Muat Paralel Sinkron (/LOAD)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Prioritas absolut /CLR yang langsung mengosongkan QA–QD tanpa menunggu clock</li>
-    <li>mekanisme /LOAD sinkron yang menunggu tepi naik CLK</li>
-    <li>waktu setup dan hold data A–D</li>
+    <li>Mekanisme /LOAD sinkron yang menunggu tepi naik CLK</li>
+    <li>Waktu setup dan hold data A–D</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pin /CLR (aktif-rendah asinkron) langsung mereset QA–QD = 0000 tanpa clock, sedangkan /LOAD (aktif-rendah sinkron) memuat data A–D pada tepi naik CLK berikutnya.</p>
@@ -739,12 +744,12 @@
   <summary><h3>C. Perbedaan Kritis Pin Enable ENP dan ENT serta Sinyal RCO</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 6.C, pembaca mampu menjelaskan dan menerapkan perbedaan kritis pin enable enp dan ent serta sinyal rco secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Perbedaan Kritis Pin Enable ENP dan ENT serta Sinyal RCO&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Persamaan RCO = QA · QB · QC · QD · ENT</li>
-    <li>mengapa kedua ENP dan ENT harus HIGH untuk mencacah</li>
-    <li>fungsi ENT untuk mematikan RCO saat tahan</li>
+    <li>Mengapa kedua ENP dan ENT harus HIGH untuk mencacah</li>
+    <li>Fungsi ENT untuk mematikan RCO saat tahan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ENP dan ENT adalah dua pin enable aktif-tinggi yang keduanya wajib HIGH untuk mencacah. Keluaran Ripple Carry Output memenuhi persamaan RCO = QA · QB · QC · QD · ENT.</p>
@@ -763,13 +768,13 @@
   <summary><h3>D. Kaskade 8-Bit dan 12-Bit dengan Look-Ahead Carry</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 6.D, pembaca mampu menjelaskan dan menerapkan kaskade 8-bit dan 12-bit dengan look-ahead carry secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Kaskade 8-Bit dan 12-Bit dengan Look-Ahead Carry&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Koneksi RCO tahap 1 ke ENT tahap 2</li>
-    <li>penyambungan ENP bersama secara paralel</li>
-    <li>kaskade 3 IC menjadi 12-bit (modulus 4.096)</li>
-    <li>perbandingan skema ripple-carry vs look-ahead</li>
+    <li>Penyambungan ENP bersama secara paralel</li>
+    <li>Kaskade 3 IC menjadi 12-bit (modulus 4.096)</li>
+    <li>Perbandingan skema ripple-carry vs look-ahead</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kaskade multi-IC sinkron membagi jalur CLK global ke semua SN74HC161, menghubungkan RCO tahap rendah ke ENT tahap berikutnya, dan menggabungkan ENP ke enable global.</p>
@@ -788,13 +793,13 @@
   <summary><h3>E. Verifikasi Timing dan Fan-Out pada Kaskade SN74HC161</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 6.E, pembaca mampu menjelaskan dan menerapkan verifikasi timing dan fan-out pada kaskade sn74hc161 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Verifikasi Timing dan Fan-Out pada Kaskade SN74HC161&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perhitungan f_max kaskade 2-IC</li>
-    <li>penjumlahan tpd(CLK→RCO) + t_setup(ENT) + margin skew</li>
-    <li>batas beban keluaran RCO</li>
-    <li>penggunaan dekoupling 100 nF</li>
+    <li>Penjumlahan tpd(CLK→RCO) + t_setup(ENT) + margin skew</li>
+    <li>Batas beban keluaran RCO</li>
+    <li>Penggunaan dekoupling 100 nF</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jalur kritis kaskade SN74HC161 adalah t_pd(CLK→RCO) + t_setup(ENT) + t_skew (ns). Kapasitor decoupling keramik 100 nF dipasang dekat pin VCC–GND setiap paket IC.</p>
@@ -818,12 +823,12 @@
   <summary><h3>A. Persamaan Toggle untuk Arah Naik dan Arah Turun</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 7.A, pembaca mampu menjelaskan dan menerapkan persamaan toggle untuk arah naik dan arah turun secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Persamaan Toggle untuk Arah Naik dan Arah Turun&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Syarat toggle turun (semua bit lebih rendah bernilai 0)</li>
-    <li>persamaan naik menggunakan Q sedangkan turun menggunakan Q'</li>
-    <li>penggabungan melalui sinyal arah U/D</li>
+    <li>Persamaan naik menggunakan Q sedangkan turun menggunakan Q'</li>
+    <li>Penggabungan melalui sinyal arah U/D</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sinyal kendali arah M memilih kondisi toggle naik (M = 1, suku Q) atau toggle turun (M = 0, suku Q') untuk setiap bit Q_k pada pencacah up/down sinkron.</p>
@@ -842,12 +847,12 @@
   <summary><h3>B. Arsitektur Pengarah Arah dengan Multiplexer dan Gerbang AND-OR</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 7.B, pembaca mampu menjelaskan dan menerapkan arsitektur pengarah arah dengan multiplexer dan gerbang and-or secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Arsitektur Pengarah Arah dengan Multiplexer dan Gerbang AND-OR&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Struktur sel AND-OR untuk memilih jalur carry naik atau borrow turun</li>
-    <li>pengurangan gerbang menggunakan XOR</li>
-    <li>pemetaan logika ke IC MSI standar</li>
+    <li>Pengurangan gerbang menggunakan XOR</li>
+    <li>Pemetaan logika ke IC MSI standar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Blok AND-OR berfungsi sebagai multiplexer 2:1 sederhana untuk memilih jalur carry naik atau borrow turun sebelum memasuki masukan T atau XOR flip-flop berikutnya.</p>
@@ -866,12 +871,12 @@
   <summary><h3>C. Mencegah Glitch saat Pergantian Sinyal Arah Up/Down</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 7.C, pembaca mampu menjelaskan dan menerapkan mencegah glitch saat pergantian sinyal arah up/down secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Mencegah Glitch saat Pergantian Sinyal Arah Up/Down&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aturan perubahan sinyal M hanya pada fase aman sebelum t_setup</li>
-    <li>bahaya mengubah arah tepat di sekitar tepi aktif clock</li>
-    <li>sinkronisasi masukan tombol arah</li>
+    <li>Bahaya mengubah arah tepat di sekitar tepi aktif clock</li>
+    <li>Sinkronisasi masukan tombol arah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jendela terlarang perubahan sinyal arah M mencakup rentang waktu t_comb + t_su sebelum tepi aktif CLK hingga t_h setelah tepi aktif CLK (satuan ns).</p>
@@ -890,11 +895,11 @@
   <summary><h3>D. Pengenalan IC Up/Down Sinkron Standar (SN74HC191 / SN74HC193)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 7.D, pembaca mampu menjelaskan dan menerapkan pengenalan ic up/down sinkron standar (sn74hc191 / sn74hc193) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Pengenalan IC Up/Down Sinkron Standar (SN74HC191 / SN74HC193)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbedaan arsitektur clock tunggal + pin U/D (SN74HC191) versus dual clock UP/DOWN terpisah (SN74HC193)</li>
-    <li>fungsi pin /LOAD, MAX/MIN, /BO, dan /CO</li>
+    <li>Fungsi pin /LOAD, MAX/MIN, /BO, dan /CO</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC191 memakai satu pin CLK dengan pin arah D/U' dan keluaran MAX/MIN, sedangkan SN74HC193 memakai dua pin clock terpisah (UP dan DOWN) dengan keluaran /CO dan /BO.</p>
@@ -913,12 +918,12 @@
   <summary><h3>E. Verifikasi Transisi Batas: Rollover dan Underflow</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 7.E, pembaca mampu menjelaskan dan menerapkan verifikasi transisi batas: rollover dan underflow secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Verifikasi Transisi Batas: Rollover dan Underflow&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Uji transisi kritis naik 1111 → 0000 (overflow/rollover)</li>
-    <li>uji transisi kritis turun 0000 → 1111 (underflow/borrow)</li>
-    <li>fungsi bendera carry/borrow untuk kendali sistem</li>
+    <li>Uji transisi kritis turun 0000 → 1111 (underflow/borrow)</li>
+    <li>Fungsi bendera carry/borrow untuk kendali sistem</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Overflow/rollover terjadi pada transisi naik 1111→0000 (carry aktif), sedangkan underflow/borrow terjadi pada transisi turun 0000→1111 (borrow aktif).</p>
@@ -942,12 +947,12 @@
   <summary><h3>A. Penghitung Posisi Kuadratur (Rotary Encoder Sederhana)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 8.A, pembaca mampu menjelaskan dan menerapkan penghitung posisi kuadratur (rotary encoder sederhana) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Penghitung Posisi Kuadratur (Rotary Encoder Sederhana)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sinyal dua kanal A dan B berbeda fase 90°</li>
-    <li>penentuan arah putar dari level B saat tepi naik A</li>
-    <li>pengumpanan arah ke pin U/D dan pulsa ke CLK</li>
+    <li>Penentuan arah putar dari level B saat tepi naik A</li>
+    <li>Pengumpanan arah ke pin U/D dan pulsa ke CLK</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Encoder kuadratur mengeluarkan dua gelombang kotak kanal A dan B berbeda fase 90°. Level logika B pada saat tepi naik A menentukan arah putar searah atau berlawanan jarum jam.</p>
@@ -966,13 +971,13 @@
   <summary><h3>B. Penghitung Jumlah Objek Masuk-Keluar (Bi-Directional Tracker)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 8.B, pembaca mampu menjelaskan dan menerapkan penghitung jumlah objek masuk-keluar (bi-directional tracker) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Penghitung Jumlah Objek Masuk-Keluar (Bi-Directional Tracker)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dua sensor gerbang (masuk dan keluar)</li>
-    <li>logika pencegah penghitungan serentak</li>
-    <li>deteksi kondisi penuh (MAX) dan kosong (MIN)</li>
-    <li>antarmuka tampilan desimal</li>
+    <li>Logika pencegah penghitungan serentak</li>
+    <li>Deteksi kondisi penuh (MAX) dan kosong (MIN)</li>
+    <li>Antarmuka tampilan desimal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Bi-directional tracker adalah pencacah dua arah yang terhubung ke sensor masuk (increment) dan keluar (decrement) dengan indikator batas penuh (MAX) dan kosong (MIN).</p>
@@ -991,13 +996,13 @@
   <summary><h3>C. Timer Hitung Mundur Berbasis Preset dan Zero-Detect</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 8.C, pembaca mampu menjelaskan dan menerapkan timer hitung mundur berbasis preset dan zero-detect secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Timer Hitung Mundur Berbasis Preset dan Zero-Detect&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemuatan awal nilai detik/menit melalui /LOAD dan pin A–D</li>
-    <li>penghitungan turun 1 Hz</li>
-    <li>deteksi nol memakai gerbang NOR semua bit</li>
-    <li>penghentian otomatis di 0000</li>
+    <li>Penghitungan turun 1 Hz</li>
+    <li>Deteksi nol memakai gerbang NOR semua bit</li>
+    <li>Penghentian otomatis di 0000</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Timer hitung mundur memuat nilai awal biner N melalui /LOAD lalu mendekremen tiap pulsa referensi (misalnya 1 Hz). Deteksi nol memakai gerbang NOR atas seluruh bit QA–QD.</p>
@@ -1016,12 +1021,12 @@
   <summary><h3>D. Pengaturan Kecerahan dan Volume Digital Tanpa Mikrokontroler</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 8.D, pembaca mampu menjelaskan dan menerapkan pengaturan kecerahan dan volume digital tanpa mikrokontroler secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Pengaturan Kecerahan dan Volume Digital Tanpa Mikrokontroler&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan pencacah up/down dengan dua tombol tekan (NAIK/TURUN)</li>
-    <li>keluaran biner ke DAC R-2R atau pembanding PWM</li>
-    <li>pembatasan di ujung atas dan bawah</li>
+    <li>Keluaran biner ke DAC R-2R atau pembanding PWM</li>
+    <li>Pembatasan di ujung atas dan bawah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tangga resistor R-2R atau pembanding PWM mengubah kode biner 4-bit (16 tingkat, 0–15) menjadi tegangan atau lebar pulsa analog untuk mengatur kecerahan atau volume.</p>
@@ -1040,19 +1045,19 @@
   <summary><h3>E. Pengujian Batas dan Penanganan Pulsa Asinkron dari Tombol</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 8.E, pembaca mampu menjelaskan dan menerapkan pengujian batas dan penanganan pulsa asinkron dari tombol secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Pengujian Batas dan Penanganan Pulsa Asinkron dari Tombol&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rangkaian RC + Schmitt trigger (misalnya 74HC14) untuk debounce</li>
-    <li>pencegahan double-trigger</li>
-    <li>verifikasi kestabilan logika menggunakan osiloskop</li>
+    <li>Pencegahan double-trigger</li>
+    <li>Verifikasi kestabilan logika menggunakan osiloskop</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Contact bounce mekanis berlangsung 1–20 ms. Tapis RC (konstanta waktu τ = R × C dalam ms) diikuti Schmitt trigger berhisteresis (74HC14) menghasilkan satu tepi clock bersih.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tombol mekanis mengalami pantulan kontak (contact bounce) selama 1 ms hingga 20 ms yang terlihat sebagai puluhan pulsa clock palsu oleh pencacah berkecepatan MHz. Pemasangan tapis RC diikuti gerbang Schmitt trigger berhisteresis membersihkan pantulan tersebut menjadi satu tepi bersih. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung nilai resistor R dan kapasitor C minimum agar konstanta waktu τ = R × C ≈ 10 ms cukup meredam pantulan tombol 8 ms sebelum memasuki input Schmitt trigger.</p>
+  <p>Contoh terhitung: Untuk konstanta waktu debounce tau = R · C ≈ 10 ms, dipilih R = 10 kΩ dan C = 1 µF sehingga tau = 10.000 × 10^-6 = 10 ms, lalu dilewatkan ke gerbang Schmitt trigger 74HC14 agar tepi naik/turun menjadi bersih. Latihan: tentukan nilai resistor alternatif jika kapasitor yang tersedia hanya C = 100 nF.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup metode debounce berbasis perangkat lunak (polling/interrupt mikrokontroler).</p>
   <h4>Keterkaitan</h4>
@@ -1069,12 +1074,12 @@
   <summary><h3>A. Representasi BCD 8421 dan Rentang Keadaan Sah</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 9.A, pembaca mampu menjelaskan dan menerapkan representasi bcd 8421 dan rentang keadaan sah secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Representasi BCD 8421 dan Rentang Keadaan Sah&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kode 4-bit untuk digit desimal 0 (0000) hingga 9 (1001)</li>
-    <li>enam keadaan tak terpakai (1010–1111)</li>
-    <li>alasan manusiawi BCD pada tampilan 7-segmen</li>
+    <li>Enam keadaan tak terpakai (1010–1111)</li>
+    <li>Alasan manusiawi BCD pada tampilan 7-segmen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>BCD 8421 (Binary Coded Decimal) mengodekan tiap digit desimal 0–9 ke dalam 4 bit berbobot 8, 4, 2, dan 1. Enam kombinasi 1010–1111 tidak terpakai dalam cacahan dekade.</p>
@@ -1093,13 +1098,13 @@
   <summary><h3>B. Mekanisme Pemotongan Siklus 1010 pada Ripple Counter</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 9.B, pembaca mampu menjelaskan dan menerapkan mekanisme pemotongan siklus 1010 pada ripple counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Mekanisme Pemotongan Siklus 1010 pada Ripple Counter&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Deteksi kombinasi 1010 (QD = 1 dan QB = 1)</li>
-    <li>pengumpanan gerbang NAND ke pin reset asinkron</li>
-    <li>kembalinya keluaran ke 0000 secara seketika</li>
-    <li>sifat pulsa sempit 1010</li>
+    <li>Pengumpanan gerbang NAND ke pin reset asinkron</li>
+    <li>Kembalinya keluaran ke 0000 secara seketika</li>
+    <li>Sifat pulsa sempit 1010</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pemotongan siklus dekade asinkron memakai gerbang NAND pada bit QD dan QB (mendeteksi kemunculan pertama angka 10 = 1010) untuk memicu jalur reset asinkron ke 0000.</p>
@@ -1118,12 +1123,12 @@
   <summary><h3>C. Arsitektur Internal dan Mode Kerja IC SN74LS90A</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 9.C, pembaca mampu menjelaskan dan menerapkan arsitektur internal dan mode kerja ic sn74ls90a secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Arsitektur Internal dan Mode Kerja IC SN74LS90A&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembagian bagian divide-by-2 (CLKA → QA) dan divide-by-5 (CLKB → QB, QC, QD)</li>
-    <li>koneksi QA ke B untuk mode BCD</li>
-    <li>koneksi QD ke A untuk keluaran simetris 50% (bi-quinary)</li>
+    <li>Koneksi QA ke B untuk mode BCD</li>
+    <li>Koneksi QD ke A untuk keluaran simetris 50% (bi-quinary)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74LS90A (TI SDLS072 Rev. A) memuat blok bagi-2 (CLKA→QA) dan bagi-5 (CLKB→QB,QC,QD). Mode BCD menyambung QA→B (siklus kerja QD 20%); mode bi-quinary menyambung QD→A (50%).</p>
@@ -1142,12 +1147,12 @@
   <summary><h3>D. Kaskade Multi-Digit Desimal (Satuan, Puluhan, Ratusan)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 9.D, pembaca mampu menjelaskan dan menerapkan kaskade multi-digit desimal (satuan, puluhan, ratusan) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Kaskade Multi-Digit Desimal (Satuan, Puluhan, Ratusan)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyambungan QD (MSB) digit satuan ke clock digit puluhan</li>
-    <li>penggunaan transisi 9 → 0 (1001 → 0000) yang turun dari 1 ke 0</li>
-    <li>perluasan ke 3 atau 4 digit</li>
+    <li>Penggunaan transisi 9 → 0 (1001 → 0000) yang turun dari 1 ke 0</li>
+    <li>Perluasan ke 3 atau 4 digit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kaskade BCD asinkron mengikat keluaran MSB (QD) digit satuan ke masukan CLKA digit puluhan karena transisi 9→0 (1001→0000) menyediakan tepi turun aktif.</p>
@@ -1166,12 +1171,12 @@
   <summary><h3>E. Pengaruh Glitch Reset pada Pencacah Dekade Asinkron</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 9.E, pembaca mampu menjelaskan dan menerapkan pengaruh glitch reset pada pencacah dekade asinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Pengaruh Glitch Reset pada Pencacah Dekade Asinkron&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kemunculan spike 1010 yang sangat singkat</li>
-    <li>keterbatasan kecepatan pencacah BCD ripple</li>
-    <li>bahaya membaca keluaran menggunakan logic analyzer atau mikrokontroler saat transisi</li>
+    <li>Keterbatasan kecepatan pencacah BCD ripple</li>
+    <li>Bahaya membaca keluaran menggunakan logic analyzer atau mikrokontroler saat transisi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Spike reset 1010 adalah pulsa sangat sempit (puluhan ns) pada jalur reset dan keluaran MSB/QB yang timbul sesaat sebelum pencacah dekade ripple kembali ke 0000.</p>
@@ -1195,12 +1200,12 @@
   <summary><h3>A. Tabel Keadaan dan Persamaan Eksitasi BCD Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 10.A, pembaca mampu menjelaskan dan menerapkan tabel keadaan dan persamaan eksitasi bcd sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Tabel Keadaan dan Persamaan Eksitasi BCD Sinkron&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Transisi wajib 0000 sampai 1001 lalu kembali ke 0000</li>
-    <li>kondisi don't-care untuk 1010–1111</li>
-    <li>persamaan toggle T0 = 1, T1 = Q0·Q3', T2 = Q0·Q1, T3 = Q0·Q1·Q2 + Q0·Q3</li>
+    <li>Kondisi don't-care untuk 1010–1111</li>
+    <li>Persamaan toggle T0 = 1, T1 = Q0·Q3', T2 = Q0·Q1, T3 = Q0·Q1·Q2 + Q0·Q3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan toggle BCD sinkron hasil peta Karnaugh adalah T0 = 1, T1 = Q0·Q3', T2 = Q0·Q1, dan T3 = Q0·Q1·Q2 + Q0·Q3, memaksa transisi langsung 1001→0000.</p>
@@ -1219,12 +1224,12 @@
   <summary><h3>B. Arsitektur dan Pemakaian IC SN74HC160 / SN74HC162</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 10.B, pembaca mampu menjelaskan dan menerapkan arsitektur dan pemakaian ic sn74hc160 / sn74hc162 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Arsitektur dan Pemakaian IC SN74HC160 / SN74HC162&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kesamaan pinout dengan SN74HC161</li>
-    <li>perbedaan reset asinkron (160) vs reset sinkron (162)</li>
-    <li>pembangkitan RCO tepat pada angka 9 (1001) saat ENT = 1</li>
+    <li>Perbedaan reset asinkron (160) vs reset sinkron (162)</li>
+    <li>Pembangkitan RCO tepat pada angka 9 (1001) saat ENT = 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC160 (reset asinkron) dan SN74HC162 (reset sinkron) memiliki pinout identik dengan SN74HC161, tetapi membangkitkan RCO = HIGH tepat pada hitungan 9 (1001) saat ENT = 1.</p>
@@ -1243,13 +1248,13 @@
   <summary><h3>C. Kaskade Multi-Digit BCD Sinkron dengan RCO</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 10.C, pembaca mampu menjelaskan dan menerapkan kaskade multi-digit bcd sinkron dengan rco secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Kaskade Multi-Digit BCD Sinkron dengan RCO&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Semua digit berbagi satu jalur CLK global</li>
     <li>RCO digit satuan ke ENT digit puluhan</li>
     <li>RCO digit puluhan ke ENT digit ratusan</li>
-    <li>kaskade 4 digit (0000–9999)</li>
+    <li>Kaskade 4 digit (0000–9999)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kaskade multi-digit BCD sinkron membagi satu clock global ke semua digit dan meneruskan carry melalui pasangan pin RCO→ENT serta sinyal enable global ENP.</p>
@@ -1268,12 +1273,12 @@
   <summary><h3>D. Penggabungan dengan Pembagi Prescaler dan Jam Digital</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 10.D, pembaca mampu menjelaskan dan menerapkan penggabungan dengan pembagi prescaler dan jam digital secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Penggabungan dengan Pembagi Prescaler dan Jam Digital&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pembagian sinyal 1 kHz atau 100 Hz menuju 1 Hz memakai beberapa SN74HC160</li>
-    <li>arsitektur pemrosesan pulsa detik menuju tampilan</li>
-    <li>stabilitas osilator kuarsa</li>
+    <li>Arsitektur pemrosesan pulsa detik menuju tampilan</li>
+    <li>Stabilitas osilator kuarsa</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Prescaler dekade membagi frekuensi oleh pangkat 10 (10^m), misalnya tiga buah SN74HC160 menurunkan osilator 1 kHz menjadi pulsa presisi 1 Hz.</p>
@@ -1292,12 +1297,12 @@
   <summary><h3>E. Penanganan Keadaan Tak Terpakai (Lock-Up Prevention)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 10.E, pembaca mampu menjelaskan dan menerapkan penanganan keadaan tak terpakai (lock-up prevention) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Penanganan Keadaan Tak Terpakai (Lock-Up Prevention)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Apa yang terjadi jika derau/power-on mendorong BCD sinkron ke 1010–1111</li>
-    <li>verifikasi jalur pemulihan otomatis (self-correcting) dari persamaan Bab 10A</li>
-    <li>pentingnya Power-On Reset</li>
+    <li>Verifikasi jalur pemulihan otomatis (self-correcting) dari persamaan Bab 10A</li>
+    <li>Pentingnya Power-On Reset</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Self-correcting counter menjamin setiap keadaan tak terpakai (1010–1111 pada BCD) selalu kembali masuk ke siklus sah 0–9 tanpa terjebak dalam lock-up.</p>
@@ -1316,11 +1321,11 @@
   <summary><h3>F. Ringkasan Komparatif Arsitektur Counter (Bab 1–10)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 10.F, pembaca mampu menjelaskan dan menerapkan ringkasan komparatif arsitektur counter (bab 1–10) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Ringkasan Komparatif Arsitektur Counter (Bab 1–10)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbandingan ripple biner, sinkron biner, up/down sinkron, BCD ripple, dan BCD sinkron</li>
-    <li>kriteria pemilihan cepat berdasarkan kecepatan, pin, dan konsumsi daya</li>
+    <li>Kriteria pemilihan cepat berdasarkan kecepatan, pin, dan konsumsi daya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks seleksi arsitektur counter menimbang tiga sumbu: kecepatan &amp; bebas glitch (sinkron), efisiensi daya prescaler (ripple), dan tampilan manusia langsung (BCD).</p>
@@ -1344,13 +1349,13 @@
   <summary><h3>A. Struktur Rantai Flip-Flop D pada SISO</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 11.A, pembaca mampu menjelaskan dan menerapkan struktur rantai flip-flop d pada siso secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Struktur Rantai Flip-Flop D pada SISO&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Koneksi seri Q0 → D1, Q1 → D2, Q2 → D3</li>
-    <li>distribusi clock bersama</li>
-    <li>arah geser kanan (LSB ke MSB atau sebaliknya)</li>
-    <li>kebutuhan pin minimal</li>
+    <li>Distribusi clock bersama</li>
+    <li>Arah geser kanan (LSB ke MSB atau sebaliknya)</li>
+    <li>Kebutuhan pin minimal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Rantai SISO n-bit menyambungkan Q tahap k ke D tahap k+1 dengan clock bersama. Setiap tepi aktif clock menggeser seluruh bit satu posisi tanpa merusak urutan.</p>
@@ -1369,13 +1374,13 @@
   <summary><h3>B. Fungsi Tunda Waktu Digital (Time Delay Line)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 11.B, pembaca mampu menjelaskan dan menerapkan fungsi tunda waktu digital (time delay line) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Fungsi Tunda Waktu Digital (Time Delay Line)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Persamaan t_delay = n × T_clk</li>
-    <li>presisi tunda berbasis kristal</li>
-    <li>keunggulan dibandingkan rangkaian tunda RC analog</li>
-    <li>penskalaan jumlah tahap</li>
+    <li>Presisi tunda berbasis kristal</li>
+    <li>Keunggulan dibandingkan rangkaian tunda RC analog</li>
+    <li>Penskalaan jumlah tahap</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Waktu tunda digital diskrit pada SISO memenuhi t_delay = n × T_clk (s atau µs), ditentukan eksak oleh jumlah tahap flip-flop n dan periode clock T_clk.</p>
@@ -1394,13 +1399,13 @@
   <summary><h3>C. Perbedaan Arah Geser: Shift-Right versus Shift-Left</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 11.C, pembaca mampu menjelaskan dan menerapkan perbedaan arah geser: shift-right versus shift-left secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Perbedaan Arah Geser: Shift-Right versus Shift-Left&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Konvensi posisi MSB/LSB</li>
-    <li>efek pergeseran kanan (bagi 2 pada bilangan tak bertanda)</li>
-    <li>efek pergeseran kiri (kali 2 pada bilangan tak bertanda)</li>
-    <li>pengisian bit kosong (zero-fill)</li>
+    <li>Efek pergeseran kanan (bagi 2 pada bilangan tak bertanda)</li>
+    <li>Efek pergeseran kiri (kali 2 pada bilangan tak bertanda)</li>
+    <li>Pengisian bit kosong (zero-fill)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Logical shift right membagi bilangan biner tak bertanda oleh 2 (menggeser MSB menuju LSB), sedangkan logical shift left mengalikannya oleh 2 selama tidak terjadi overflow.</p>
@@ -1419,12 +1424,12 @@
   <summary><h3>D. Pelanggaran Timing Hold pada Rantai Flip-Flop Berkecepatan Tinggi</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 11.D, pembaca mampu menjelaskan dan menerapkan pelanggaran timing hold pada rantai flip-flop berkecepatan tinggi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Pelanggaran Timing Hold pada Rantai Flip-Flop Berkecepatan Tinggi&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Syarat tpd,ff + t_wire ≥ t_hold + t_skew</li>
-    <li>bahaya race-through (tembus dua tahap dalam satu clock)</li>
-    <li>mitigasi clock skew di papan PCB</li>
+    <li>Bahaya race-through (tembus dua tahap dalam satu clock)</li>
+    <li>Mitigasi clock skew di papan PCB</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Syarat bebas hold-time violation pada rantai shift register adalah t_pd,ff(min) + t_wire ≥ t_hold + t_skew (ns). Pelanggaran memicu race-through dua tahap dalam satu siklus.</p>
@@ -1443,13 +1448,13 @@
   <summary><h3>E. Penggunaan Register SISO sebagai Buffer Komunikasi Serial Sederhana</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 11.E, pembaca mampu menjelaskan dan menerapkan penggunaan register siso sebagai buffer komunikasi serial sederhana secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Penggunaan Register SISO sebagai Buffer Komunikasi Serial Sederhana&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyelarasan frame data serial</li>
-    <li>perbandingan SISO dengan memori FIFO</li>
-    <li>pengosongan bit melalui pin reset /CLR</li>
-    <li>contoh penggunaan pada pengujian loop-back</li>
+    <li>Perbandingan SISO dengan memori FIFO</li>
+    <li>Pengosongan bit melalui pin reset /CLR</li>
+    <li>Contoh penggunaan pada pengujian loop-back</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Buffer serial SISO menahan jumlah bit tetap n secara berurutan tanpa logika alamat baca/tulis, berbeda dari memori FIFO sejati yang memiliki pointer independen.</p>
@@ -1473,12 +1478,12 @@
   <summary><h3>A. Prinsip Kerja Konversi Serial ke Paralel</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 12.A, pembaca mampu menjelaskan dan menerapkan prinsip kerja konversi serial ke paralel secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Prinsip Kerja Konversi Serial ke Paralel&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Masukan serial tunggal menuju keluaran n-bit simultan</li>
-    <li>kebutuhan n pulsa clock untuk memuat 1 byte</li>
-    <li>isu tampilan berkedip (flicker) saat tidak ada latch keluaran</li>
+    <li>Kebutuhan n pulsa clock untuk memuat 1 byte</li>
+    <li>Isu tampilan berkedip (flicker) saat tidak ada latch keluaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Register SIPO memuat n bit data satu per satu secara serial lalu menampilkan seluruh bit secara paralel di pin keluaran Q0–Q_(n-1) setelah n tepi clock.</p>
@@ -1497,13 +1502,13 @@
   <summary><h3>B. Arsitektur Dual-Register pada IC SN74HC595</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 12.B, pembaca mampu menjelaskan dan menerapkan arsitektur dual-register pada ic sn74hc595 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Arsitektur Dual-Register pada IC SN74HC595&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Datasheet TI SN74HC595 (SCLS041J, Rev. J)</li>
-    <li>tegangan 2–6 V</li>
+    <li>Tegangan 2–6 V</li>
     <li>ICC maks 80 µA</li>
-    <li>pemisahan 8-bit shift register (SRCLK) dan 8-bit storage/latch register (RCLK)</li>
+    <li>Pemisahan 8-bit shift register (SRCLK) dan 8-bit storage/latch register (RCLK)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC595 (TI SCLS041J) memisahkan 8-bit shift register (clock SRCLK) dan 8-bit storage/latch register (clock RCLK), VCC 2–6 V, I_CC maks 80 µA, f_max 25 MHz @ 4,5 V.</p>
@@ -1522,12 +1527,12 @@
   <summary><h3>C. Kendali Reset (/SRCLR) dan Keluaran Tri-State (/OE)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 12.C, pembaca mampu menjelaskan dan menerapkan kendali reset (/srclr) dan keluaran tri-state (/oe) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Kendali Reset (/SRCLR) dan Keluaran Tri-State (/OE)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pin /SRCLR aktif-rendah yang hanya mengosongkan shift register (bukan storage register)</li>
-    <li>pin /OE aktif-rendah untuk mode high-impedance (Hi-Z)</li>
-    <li>aplikasi peredupan PWM</li>
+    <li>Pin /OE aktif-rendah untuk mode high-impedance (Hi-Z)</li>
+    <li>Aplikasi peredupan PWM</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pin /SRCLR (aktif-rendah) hanya mengosongkan shift register internal, sedangkan /OE (aktif-rendah) mengubah keluaran QA–QH ke impedansi tinggi (Hi-Z) tanpa menghapus memori.</p>
@@ -1546,13 +1551,13 @@
   <summary><h3>D. Kaskade Multi-IC SN74HC595 Menggunakan Pin QH'</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 12.D, pembaca mampu menjelaskan dan menerapkan kaskade multi-ic sn74hc595 menggunakan pin qh' secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Kaskade Multi-IC SN74HC595 Menggunakan Pin QH'&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fungsi keluaran serial QH' (bukan QH yang melewati tri-state)</li>
-    <li>penyambungan QH' IC1 ke SER IC2</li>
-    <li>pembagian jalur SRCLK, RCLK, dan /OE bersama</li>
-    <li>ekspansi 16, 24, hingga 32 bit</li>
+    <li>Penyambungan QH' IC1 ke SER IC2</li>
+    <li>Pembagian jalur SRCLK, RCLK, dan /OE bersama</li>
+    <li>Ekspansi 16, 24, hingga 32 bit</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pin QH' adalah keluaran serial langsung dari tahap ke-8 shift register (sebelum latch dan tri-state), dipakai untuk kaskade ke pin SER SN74HC595 berikutnya.</p>
@@ -1571,12 +1576,12 @@
   <summary><h3>E. Perhitungan Anggaran Arus Total pada Penggerak LED SN74HC595</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 12.E, pembaca mampu menjelaskan dan menerapkan perhitungan anggaran arus total pada penggerak led sn74hc595 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Perhitungan Anggaran Arus Total pada Penggerak LED SN74HC595&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batas arus per pin (±6 mA rekomendasi pada 4,5 V, ±35 mA maks absolut)</li>
-    <li>batas total arus pin VCC/GND (±70 mA absolut pada SN74HC595)</li>
-    <li>pemilihan resistor seri LED</li>
+    <li>Batas total arus pin VCC/GND (±70 mA absolut pada SN74HC595)</li>
+    <li>Pemilihan resistor seri LED</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Menurut TI SCLS041J, arus keluaran rated SN74HC595 adalah ±6 mA pada 4,5 V, arus kontinu absolut per pin ±35 mA, dan batas arus total pin VCC/GND ±70 mA.</p>
@@ -1600,13 +1605,13 @@
   <summary><h3>A. Prinsip Kerja Pemuatan Paralel dan Pergeseran Serial</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 13.A, pembaca mampu menjelaskan dan menerapkan prinsip kerja pemuatan paralel dan pergeseran serial secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Prinsip Kerja Pemuatan Paralel dan Pergeseran Serial&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jalur masukan paralel D0–D7</li>
-    <li>pemilih mode LOAD versus SHIFT</li>
-    <li>perpindahan bit berurutan menuju satu pin keluaran serial</li>
-    <li>efisiensi kabel transmisi jarak jauh</li>
+    <li>Pemilih mode LOAD versus SHIFT</li>
+    <li>Perpindahan bit berurutan menuju satu pin keluaran serial</li>
+    <li>Efisiensi kabel transmisi jarak jauh</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Register PISO memuat n bit masukan paralel secara serentak ketika mode LOAD aktif, lalu menggeser bit keluar satu demi satu lewat satu pin serial pada mode SHIFT.</p>
@@ -1625,15 +1630,15 @@
   <summary><h3>B. Arsitektur dan Pemetaan Pin IC SN74HC165</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 13.B, pembaca mampu menjelaskan dan menerapkan arsitektur dan pemetaan pin ic sn74hc165 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Arsitektur dan Pemetaan Pin IC SN74HC165&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Datasheet TI SN74HC165 (SCLS116H)</li>
-    <li>pin paralel A–H</li>
-    <li>pin kontrol SH//LD aktif-rendah</li>
-    <li>pin CLK dan CLK INH</li>
-    <li>masukan serial SER</li>
-    <li>keluaran QH dan komplemen /QH</li>
+    <li>Pin paralel A–H</li>
+    <li>Pin kontrol SH//LD aktif-rendah</li>
+    <li>Pin CLK dan CLK INH</li>
+    <li>Masukan serial SER</li>
+    <li>Keluaran QH dan komplemen /QH</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC165 (TI SCLS116H) memakai pin paralel A–H, kontrol SH//LD aktif-rendah (muat asinkron), clock CLK, pemblokir CLK INH, masukan SER, serta keluaran QH dan /QH.</p>
@@ -1652,12 +1657,12 @@
   <summary><h3>C. Peran Pin CLK INH untuk Menghentikan Pergeseran Data</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 13.C, pembaca mampu menjelaskan dan menerapkan peran pin clk inh untuk menghentikan pergeseran data secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Peran Pin CLK INH untuk Menghentikan Pergeseran Data&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Gerbang OR internal antara CLK dan CLK INH</li>
-    <li>penggunaan CLK INH untuk pembekuan pembacaan atau berbagi jalur clock SPI</li>
-    <li>aturan pencegahan tepi palsu saat transisi</li>
+    <li>Penggunaan CLK INH untuk pembekuan pembacaan atau berbagi jalur clock SPI</li>
+    <li>Aturan pencegahan tepi palsu saat transisi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pin CLK INH terhubung lewat gerbang OR internal ke CLK; menaikkan CLK INH ke HIGH membekukan pergeseran data tanpa menjadikan pin QH impedansi tinggi (Hi-Z).</p>
@@ -1676,12 +1681,12 @@
   <summary><h3>D. Kaskade Multi-IC SN74HC165 untuk Ekspansi Input</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 13.D, pembaca mampu menjelaskan dan menerapkan kaskade multi-ic sn74hc165 untuk ekspansi input secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Kaskade Multi-IC SN74HC165 untuk Ekspansi Input&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyambungan QH IC sebelumnya ke SER IC berikutnya</li>
-    <li>pengikatan paralel SH//LD, CLK, dan CLK INH</li>
-    <li>urutan bit yang pertama kali dibaca (H terlebih dahulu)</li>
+    <li>Pengikatan paralel SH//LD, CLK, dan CLK INH</li>
+    <li>Urutan bit yang pertama kali dibaca (H terlebih dahulu)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kaskade SN74HC165 menyambungkan keluaran QH IC terjauh ke masukan serial SER IC berikutnya sementara SH//LD, CLK, dan CLK INH dibagi bersama.</p>
@@ -1700,12 +1705,12 @@
   <summary><h3>E. Pengurutan Bit (MSB-First vs LSB-First) dan Timing Bacaan</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 13.E, pembaca mampu menjelaskan dan menerapkan pengurutan bit (msb-first vs lsb-first) dan timing bacaan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Pengurutan Bit (MSB-First vs LSB-First) dan Timing Bacaan&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kapan pembacaan pin QH dilakukan (sebelum vs sesudah tepi naik CLK)</li>
-    <li>mengapa bit H sudah langsung muncul di QH tepat setelah SH//LD turun ke LOW</li>
-    <li>pencegahan kehilangan bit pertama</li>
+    <li>Mengapa bit H sudah langsung muncul di QH tepat setelah SH//LD turun ke LOW</li>
+    <li>Pencegahan kehilangan bit pertama</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tepat setelah pulsa SH//LD turun ke LOW dan kembali HIGH, bit H sudah muncul di pin QH sebelum tepi naik CLK pertama diberikan.</p>
@@ -1729,13 +1734,13 @@
   <summary><h3>A. Struktur Dasar PIPO dan Perbandingan dengan Latch Transparan</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 14.A, pembaca mampu menjelaskan dan menerapkan struktur dasar pipo dan perbandingan dengan latch transparan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Struktur Dasar PIPO dan Perbandingan dengan Latch Transparan&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>N buah flip-flop D dengan clock bersama</li>
-    <li>tanpa jalur geser serial antar-tahap</li>
-    <li>pemicu tepi versus transparan berbasis level</li>
-    <li>kestabilan selama satu periode clock</li>
+    <li>Tanpa jalur geser serial antar-tahap</li>
+    <li>Pemicu tepi versus transparan berbasis level</li>
+    <li>Kestabilan selama satu periode clock</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Register PIPO berpemicu tepi (seperti 74HC374/574) hanya memperbarui keluaran paralel pada tepi aktif clock, berbeda dari latch transparan (74HC373) yang mengikuti D selama EN HIGH.</p>
@@ -1754,12 +1759,12 @@
   <summary><h3>B. Fungsi Load Enable (Hold) pada Register Paralel</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 14.B, pembaca mampu menjelaskan dan menerapkan fungsi load enable (hold) pada register paralel secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Fungsi Load Enable (Hold) pada Register Paralel&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penambahan MUX 2:1 di depan setiap flip-flop D</li>
-    <li>pilihan antara data baru D_in (LOAD=1) atau nilai lama Q (LOAD=0)</li>
-    <li>keunggulan dibanding mematikan clock (clock gating)</li>
+    <li>Pilihan antara data baru D_in (LOAD=1) atau nilai lama Q (LOAD=0)</li>
+    <li>Keunggulan dibanding mematikan clock (clock gating)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sinyal load enable memakai MUX 2:1 di depan setiap flip-flop D (LOAD=1 memuat D_in, LOAD=0 mengumpan balik Q) untuk menahan nilai tanpa memutus jalur clock.</p>
@@ -1778,12 +1783,12 @@
   <summary><h3>C. Peran Keluaran Tri-State pada Bus Data Bersama</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 14.C, pembaca mampu menjelaskan dan menerapkan peran keluaran tri-state pada bus data bersama secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Peran Keluaran Tri-State pada Bus Data Bersama&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga kondisi keluaran: HIGH, LOW, dan impedansi tinggi (Hi-Z)</li>
-    <li>pin /OE untuk arbitrase bus</li>
-    <li>pencegahan bus contention (korsleting logika antara dua IC)</li>
+    <li>Pin /OE untuk arbitrase bus</li>
+    <li>Pencegahan bus contention (korsleting logika antara dua IC)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Keluaran tri-state menyediakan tiga kondisi: HIGH, LOW, dan Hi-Z (impedansi tinggi). Bus contention terjadi bila dua keluaran berlawanan aktif serentak pada satu jalur bus.</p>
@@ -1802,19 +1807,19 @@
   <summary><h3>D. Penggunaan Register PIPO sebagai Tahap Pipeline Digital</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 14.D, pembaca mampu menjelaskan dan menerapkan penggunaan register pipo sebagai tahap pipeline digital secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Penggunaan Register PIPO sebagai Tahap Pipeline Digital&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memecah jalur kombinasional panjang menjadi dua tahap</li>
-    <li>peningkatan frekuensi clock sistem</li>
-    <li>kompromi latensi tambahan satu siklus clock terhadap throughput tinggi</li>
+    <li>Peningkatan frekuensi clock sistem</li>
+    <li>Kompromi latensi tambahan satu siklus clock terhadap throughput tinggi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pipeline membagi blok logika kombinasi panjang memakai register PIPO di antaranya guna memendekkan jalur kritis, menaikkan frekuensi clock dan throughput dengan tambahan latensi 1 siklus.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Dalam rangkaian digital berkecepatan tinggi, register PIPO ditempatkan di antara blok logika kombinasi untuk membentuk pipeline. Memecah jalur kritis sepanjang 40 ns menjadi dua tahap masing-masing 20 ns memungkinkan frekuensi clock naik hampir dua kali lipat, meski latensi total dari masukan ke keluaran tetap sama (atau sedikit bertambah). Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung peningkatan frekuensi maksimum dan throughput apabila sebuah blok logika 40 ns dipartisi merata menjadi 2 tahap pipeline menggunakan register PIPO (tpd = 6 ns, t_setup = 4 ns).</p>
+  <p>Contoh terhitung: Untuk periode clock T_clk = 40 ns, t_pd = 6 ns, dan t_setup = 4 ns, anggaran tunda logika kombinasional maksimum adalah t_comb,max = 40 - 6 - 4 = 30 ns (sebelum dikurangi margin t_skew). Jika t_skew = 2 ns, maka t_comb,max = 28 ns. Latihan: hitung ulang f_max sistem bila t_comb aktual sebesar 18 ns.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pipeline instruksi CPU multi-tahap (forwarding/hazard stalling).</p>
   <h4>Keterkaitan</h4>
@@ -1826,12 +1831,12 @@
   <summary><h3>E. Pengenalan IC PIPO Populer (SN74HC374 / SN74HC574)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 14.E, pembaca mampu menjelaskan dan menerapkan pengenalan ic pipo populer (sn74hc374 / sn74hc574) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Pengenalan IC PIPO Populer (SN74HC374 / SN74HC574)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbedaan tata letak pin konvensional (374) versus aliran lurus flow-through (574)</li>
-    <li>spesifikasi 8-bit edge-triggered dengan 3-state output</li>
-    <li>batas arus VCC/GND</li>
+    <li>Spesifikasi 8-bit edge-triggered dengan 3-state output</li>
+    <li>Batas arus VCC/GND</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC374 dan SN74HC574 sama-sama register D 8-bit tri-state berpemicu tepi; versi 574 memiliki tata letak pin flow-through (masukan di kiri, keluaran di kanan).</p>
@@ -1850,12 +1855,12 @@
   <summary><h3>F. Verifikasi Kestabilan Data dan Inisialisasi Power-On</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 14.F, pembaca mampu menjelaskan dan menerapkan verifikasi kestabilan data dan inisialisasi power-on secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Verifikasi Kestabilan Data dan Inisialisasi Power-On&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keadaan acak flip-flop saat catu daya baru menyala</li>
-    <li>pentingnya sinyal /CLR atau urutan reset awal</li>
-    <li>pemeriksaan t_setup dan t_hold pada bus paralel</li>
+    <li>Pentingnya sinyal /CLR atau urutan reset awal</li>
+    <li>Pemeriksaan t_setup dan t_hold pada bus paralel</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Inisialisasi aman power-on mewajibkan pengisian nilai awal aman (0x00) pada register tanpa pin /CLR sebelum pin /OE diturunkan ke LOW untuk menggerakkan beban.</p>
@@ -1879,12 +1884,12 @@
   <summary><h3>A. Arsitektur Multiplexer 4:1 per Bit pada Universal Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 15.A, pembaca mampu menjelaskan dan menerapkan arsitektur multiplexer 4:1 per bit pada universal shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Arsitektur Multiplexer 4:1 per Bit pada Universal Shift Register&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dua sinyal pemilih mode S1 dan S0</li>
-    <li>empat mode operasi (00 = Hold, 01 = Shift Right, 10 = Shift Left, 11 = Parallel Load)</li>
-    <li>masukan serial SR dan SL terpisah</li>
+    <li>Empat mode operasi (00 = Hold, 01 = Shift Right, 10 = Shift Left, 11 = Parallel Load)</li>
+    <li>Masukan serial SR dan SL terpisah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Universal shift register menempatkan MUX 4:1 per bit yang dikendalikan pasangan pin S1S0: 00 = Hold, 01 = Shift Right (SR), 10 = Shift Left (SL), dan 11 = Parallel Load.</p>
@@ -1903,12 +1908,12 @@
   <summary><h3>B. Studi Datasheet IC SN74HC194</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 15.B, pembaca mampu menjelaskan dan menerapkan studi datasheet ic sn74hc194 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Studi Datasheet IC SN74HC194&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Fungsi pin A–D, QA–QD, S0, S1, SR, SL, CLK, dan /CLR</li>
-    <li>mode reset asinkron aktif-rendah</li>
-    <li>kecepatan kerja dan konsumsi daya seri HC</li>
+    <li>Mode reset asinkron aktif-rendah</li>
+    <li>Kecepatan kerja dan konsumsi daya seri HC</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SN74HC194 adalah universal bidirectional shift register 4-bit dengan reset asinkron aktif-rendah (/CLR) dan empat mode sinkron terhadap tepi naik CLK.</p>
@@ -1927,12 +1932,12 @@
   <summary><h3>C. Kaskade Dua IC SN74HC194 Menjadi 8-Bit Dua Arah</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 15.C, pembaca mampu menjelaskan dan menerapkan kaskade dua ic sn74hc194 menjadi 8-bit dua arah secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Kaskade Dua IC SN74HC194 Menjadi 8-Bit Dua Arah&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sambungan dua arah antar-IC: QD IC1 → SR IC2 dan QA IC2 → SL IC1</li>
-    <li>pengikatan paralel S0, S1, CLK, dan /CLR</li>
-    <li>pemetaan bit Q0–Q7</li>
+    <li>Pengikatan paralel S0, S1, CLK, dan /CLR</li>
+    <li>Pemetaan bit Q0–Q7</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kaskade dua arah 8-bit memakai dua koneksi serial bersilangan: QD IC1 → SR IC2 untuk geser kanan dan QA IC2 → SL IC1 untuk geser kiri.</p>
@@ -1951,12 +1956,12 @@
   <summary><h3>D. Penggunaan Mode Parallel Load + Shift untuk Konversi Ganda</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 15.D, pembaca mampu menjelaskan dan menerapkan penggunaan mode parallel load + shift untuk konversi ganda secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Penggunaan Mode Parallel Load + Shift untuk Konversi Ganda&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Operasi PISO (mode 11 diikuti mode 01/10)</li>
-    <li>operasi SIPO (mode 01/10 diikuti pembacaan paralel)</li>
-    <li>fungsi SISO dan PIPO dalam satu jenis komponen</li>
+    <li>Operasi SIPO (mode 01/10 diikuti pembacaan paralel)</li>
+    <li>Fungsi SISO dan PIPO dalam satu jenis komponen</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Mode konversi ganda memanfaatkan perubahan dinamis S1S0 (misalnya 11 untuk memuat paralel lalu 01 untuk menggeser serial) guna menjalankan PISO, SIPO, SISO, atau PIPO.</p>
@@ -1975,12 +1980,12 @@
   <summary><h3>E. Penerapan pada Pola Lampu Berjalan Dua Arah dan Rotasi Bit</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 15.E, pembaca mampu menjelaskan dan menerapkan penerapan pada pola lampu berjalan dua arah dan rotasi bit secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Penerapan pada Pola Lampu Berjalan Dua Arah dan Rotasi Bit&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Efek Knight Rider/marquee dua arah</li>
-    <li>perbedaan shift biasa (isi 0/1) versus rotate (umpan balik QD ke SL atau QA ke SR)</li>
-    <li>logika pembalik arah di ujung LED</li>
+    <li>Perbedaan shift biasa (isi 0/1) versus rotate (umpan balik QD ke SL atau QA ke SR)</li>
+    <li>Logika pembalik arah di ujung LED</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Rotasi melingkar (circular shift) mengumpan balik bit ujung keluaran ke masukan serial ujung sebaliknya sehingga pola bit berputar tanpa hilang.</p>
@@ -2004,13 +2009,13 @@
   <summary><h3>A. Arsitektur Ring Counter dan Urutan Satu-Panas (One-Hot)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 16.A, pembaca mampu menjelaskan dan menerapkan arsitektur ring counter dan urutan satu-panas (one-hot) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Arsitektur Ring Counter dan Urutan Satu-Panas (One-Hot)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Umpan balik langsung keluaran terakhir Q_(n-1) ke masukan serial D0</li>
-    <li>jumlah keadaan sah = n</li>
-    <li>kode one-hot (hanya satu bit bernilai 1)</li>
-    <li>bebas decoder tambahan</li>
+    <li>Jumlah keadaan sah = n</li>
+    <li>Kode one-hot (hanya satu bit bernilai 1)</li>
+    <li>Bebas decoder tambahan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ring counter n-bit mengumpan balik Q_(n-1) ke D0 sehingga membentuk n keadaan one-hot (tepat satu bit HIGH) yang tidak membutuhkan decoder keluaran.</p>
@@ -2029,12 +2034,12 @@
   <summary><h3>B. Mekanisme Inisialisasi dan Koreksi Mandiri pada Ring Counter</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 16.B, pembaca mampu menjelaskan dan menerapkan mekanisme inisialisasi dan koreksi mandiri pada ring counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Mekanisme Inisialisasi dan Koreksi Mandiri pada Ring Counter&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Risiko masuk ke keadaan terlarang (0000 atau 1010)</li>
-    <li>metode preset 1000 saat Power-On Reset</li>
-    <li>teknik umpan balik NOR semua bit sebelumnya (self-correcting ring)</li>
+    <li>Metode preset 1000 saat Power-On Reset</li>
+    <li>Teknik umpan balik NOR semua bit sebelumnya (self-correcting ring)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Self-correcting ring counter mengganti umpan balik D0 dengan NOR(Q0, ..., Q_(n-2)) agar angka 1 otomatis disuntikkan jika semua bit sebelumnya sempat nol.</p>
@@ -2053,12 +2058,12 @@
   <summary><h3>C. Arsitektur Johnson Counter (Twisted Ring Counter)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 16.C, pembaca mampu menjelaskan dan menerapkan arsitektur johnson counter (twisted ring counter) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Arsitektur Johnson Counter (Twisted Ring Counter)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Umpan balik komplemen Q'_(n-1) ke masukan serial D0</li>
-    <li>jumlah keadaan unik = 2n (ganda dari ring counter)</li>
-    <li>pola gelombang segiempat simetris berbeda fase</li>
+    <li>Jumlah keadaan unik = 2n (ganda dari ring counter)</li>
+    <li>Pola gelombang segiempat simetris berbeda fase</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Johnson counter (twisted ring) mengumpan balik Q'_(n-1) ke D0 sehingga menghasilkan 2n keadaan unik dengan keluaran berfrekuensi f_clk / (2n) dan siklus kerja 50%.</p>
@@ -2077,12 +2082,12 @@
   <summary><h3>D. Dekoding Bebas Glitch pada Johnson Counter</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 16.D, pembaca mampu menjelaskan dan menerapkan dekoding bebas glitch pada johnson counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Dekoding Bebas Glitch pada Johnson Counter&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa setiap transisi Johnson counter hanya mengubah tepat 1 bit (kode mirip Gray)</li>
-    <li>dekoding tiap keadaan cukup dengan satu gerbang AND 2-masukan</li>
-    <li>ketiadaan glitch</li>
+    <li>Dekoding tiap keadaan cukup dengan satu gerbang AND 2-masukan</li>
+    <li>Ketiadaan glitch</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Transisi Johnson counter hanya mengubah tepat 1 bit (unit-distance coding), sehingga tiap keadaan dapat didekode bebas glitch hanya dengan satu gerbang AND/NOR 2-masukan.</p>
@@ -2101,11 +2106,11 @@
   <summary><h3>E. Perbandingan Ring, Johnson, dan Biner untuk Sekuenser Sistem</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 16.E, pembaca mampu menjelaskan dan menerapkan perbandingan ring, johnson, dan biner untuk sekuenser sistem secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Perbandingan Ring, Johnson, dan Biner untuk Sekuenser Sistem&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Matriks perbandingan jumlah flip-flop untuk 8/10 keadaan, kebutuhan gerbang decoder, potensi glitch, dan risiko keadaan terlarang</li>
-    <li>panduan pemilihan desain</li>
+    <li>Panduan pemilihan desain</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks perbandingan sekuenser membandingkan Ring (M flip-flop, 0 gerbang), Johnson (M/2 flip-flop, gerbang 2-input bebas glitch), dan biner (log2(M) flip-flop, decoder lebih besar).</p>
@@ -2129,13 +2134,13 @@
   <summary><h3>A. Perbandingan Keluarga Logika 74HC, 74HCT, dan 74LS</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 17.A, pembaca mampu menjelaskan dan menerapkan perbandingan keluarga logika 74hc, 74hct, dan 74ls secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Perbandingan Keluarga Logika 74HC, 74HCT, dan 74LS&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rentang tegangan suplai (74HC 2–6 V vs 74HCT/74LS 4,5–5,5 V)</li>
-    <li>ambang masukan CMOS vs TTL</li>
-    <li>arus statis (µA vs mA)</li>
-    <li>kecepatan propagasi</li>
+    <li>Ambang masukan CMOS vs TTL</li>
+    <li>Arus statis (µA vs mA)</li>
+    <li>Kecepatan propagasi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Keluarga 74HC bekerja pada VCC 2–6 V (ambang ≈ VCC/2, I_CC maks 80 µA), 74HCT pada 4,5–5,5 V dengan ambang TTL (VIH ≥ 2,0 V), dan 74LS pada 4,75–5,25 V (arus diam mA).</p>
@@ -2154,12 +2159,12 @@
   <summary><h3>B. Konsumsi Daya Dinamis CMOS pada Frekuensi Tinggi</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 17.B, pembaca mampu menjelaskan dan menerapkan konsumsi daya dinamis cmos pada frekuensi tinggi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Konsumsi Daya Dinamis CMOS pada Frekuensi Tinggi&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus P_dyn = (Cpd + CL) × VCC^2 × f</li>
-    <li>pengaruh kapasitansi disipasi daya internal (Cpd) dan kapasitansi beban (CL)</li>
-    <li>mengapa daya CMOS naik tajam bersama f_clk</li>
+    <li>Pengaruh kapasitansi disipasi daya internal (Cpd) dan kapasitansi beban (CL)</li>
+    <li>Mengapa daya CMOS naik tajam bersama f_clk</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Daya dinamis CMOS mengikuti P_dyn = (C_pd + C_L) × VCC^2 × f (W), dengan C_pd adalah kapasitansi disipasi internal (F) dan C_L beban eksternal (F).</p>
@@ -2178,12 +2183,12 @@
   <summary><h3>C. Kapasitor Decoupling dan Penekanan Ground Bounce</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 17.C, pembaca mampu menjelaskan dan menerapkan kapasitor decoupling dan penekanan ground bounce secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Kapasitor Decoupling dan Penekanan Ground Bounce&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyebab lonjakan arus dI/dt saat banyak bit berpindah bersamaan (1111→0000)</li>
-    <li>kapasitor keramik 100 nF sedekat mungkin ke pin VCC/GND</li>
-    <li>bidang ground yang baik</li>
+    <li>Kapasitor keramik 100 nF sedekat mungkin ke pin VCC/GND</li>
+    <li>Bidang ground yang baik</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Ground bounce adalah lonjakan tegangan pada jalur ground akibat laju perubahan arus dI/dt melalui induktansi kaki IC saat banyak keluaran berpindah bersamaan; diredam oleh decoupling 100 nF.</p>
@@ -2202,12 +2207,12 @@
   <summary><h3>D. Penanganan Pin Masukan Tidak Terpakai dan Perlindungan ESD</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 17.D, pembaca mampu menjelaskan dan menerapkan penanganan pin masukan tidak terpakai dan perlindungan esd secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Penanganan Pin Masukan Tidak Terpakai dan Perlindungan ESD&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bahaya pin CMOS mengambang (floating input) yang masuk ke wilayah linear dan menarik arus besar</li>
-    <li>aturan mengikat pin tidak terpakai ke VCC atau GND</li>
-    <li>pencegahan ESD</li>
+    <li>Aturan mengikat pin tidak terpakai ke VCC atau GND</li>
+    <li>Pencegahan ESD</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Floating input adalah pin masukan CMOS tak terhubung yang dapat berada di daerah linear dan menarik arus bocor besar; seluruh pin tak terpakai wajib diikat ke VCC atau GND.</p>
@@ -2226,12 +2231,12 @@
   <summary><h3>E. Pengaruh Kapasitansi Beban terhadap Waktu Naik/Turun dan Tunda</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 17.E, pembaca mampu menjelaskan dan menerapkan pengaruh kapasitansi beban terhadap waktu naik/turun dan tunda secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Pengaruh Kapasitansi Beban terhadap Waktu Naik/Turun dan Tunda&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kurva tunda propagasi terhadap CL (15 pF vs 50 pF vs kabel panjang)</li>
-    <li>degradasi tepi clock lambat</li>
-    <li>batasan panjang kabel untuk clock dan jalur data serial</li>
+    <li>Degradasi tepi clock lambat</li>
+    <li>Batasan panjang kabel untuk clock dan jalur data serial</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitansi beban C_L (pF) memperlambat waktu naik t_r dan turun t_f. Laju tepi masukan (Δt/Δv) harus tetap lebih cepat dari batas maksimum datasheet (sekitar 500 ns pada 4,5 V).</p>
@@ -2255,12 +2260,12 @@
   <summary><h3>A. Daftar Periksa Kegagalan Paling Umum pada Counter</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 18.A, pembaca mampu menjelaskan dan menerapkan daftar periksa kegagalan paling umum pada counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Daftar Periksa Kegagalan Paling Umum pada Counter&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Counter diam di 0000 (/CLR rendah atau ENP/ENT mengambang)</li>
-    <li>melompat acak (tombol bounce atau decoupling hilang)</li>
-    <li>hanya 1 bit bergerak (QA→B terputus pada LS93)</li>
+    <li>Melompat acak (tombol bounce atau decoupling hilang)</li>
+    <li>Hanya 1 bit bergerak (QA→B terputus pada LS93)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Alur diagnosis pencacah memeriksa berurutan tegangan VCC, level aktif-rendah (/CLR, /LOAD), pin enable (ENP/ENT), jembatan internal (QA→B pada LS93), dan pulsa clock bersih.</p>
@@ -2279,12 +2284,12 @@
   <summary><h3>B. Daftar Periksa Kegagalan Paling Umum pada Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 18.B, pembaca mampu menjelaskan dan menerapkan daftar periksa kegagalan paling umum pada shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Daftar Periksa Kegagalan Paling Umum pada Shift Register&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tampilan LED acak saat idle (RCLK belum dipicu atau /OE mengambang)</li>
-    <li>data bergeser satu bit (timing baca QH SN74HC165)</li>
-    <li>kaskade berhenti di IC ke-2 (QH vs QH')</li>
+    <li>Data bergeser satu bit (timing baca QH SN74HC165)</li>
+    <li>Kaskade berhenti di IC ke-2 (QH vs QH')</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Alur diagnosis shift register memverifikasi sambungan QH' (bukan QH) saat kaskade 595, pulsa latch RCLK, urutan baca bit pertama QH pada 165, serta urutan MSB/LSB-first.</p>
@@ -2303,12 +2308,12 @@
   <summary><h3>C. Teknik Pengukuran dengan Logic Analyzer dan Osiloskop</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 18.C, pembaca mampu menjelaskan dan menerapkan teknik pengukuran dengan logic analyzer dan osiloskop secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Teknik Pengukuran dengan Logic Analyzer dan Osiloskop&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemasangan kanal CLK, SER/DATA, RCLK/LOAD, dan QA–QD</li>
-    <li>pengaturan mode pemicu (trigger edge)</li>
-    <li>perbedaan tampilan digital logic analyzer versus analog osiloskop</li>
+    <li>Pengaturan mode pemicu (trigger edge)</li>
+    <li>Perbedaan tampilan digital logic analyzer versus analog osiloskop</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Logic analyzer memverifikasi urutan bit digital multi-kanal, sedangkan osiloskop analog diperlukan untuk memeriksa bentuk gelombang fisik, glitch sempit, ringing, dan level tegangan.</p>
@@ -2327,12 +2332,12 @@
   <summary><h3>D. Metode Isolasi Bertahap (Divide and Conquer)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 18.D, pembaca mampu menjelaskan dan menerapkan metode isolasi bertahap (divide and conquer) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Metode Isolasi Bertahap (Divide and Conquer)&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memutus beban eksternal (LED/relai) untuk memisahkan masalah arus</li>
-    <li>menguji satu IC terlebih dahulu sebelum kaskade</li>
-    <li>menyuntikkan clock manual lambat 1 Hz</li>
+    <li>Menguji satu IC terlebih dahulu sebelum kaskade</li>
+    <li>Menyuntikkan clock manual lambat 1 Hz</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Strategi divide-and-conquer menguji setiap IC secara terpisah dengan clock langkah-tunggal lambat (1 Hz ter-debounce) tanpa beban besar sebelum disatukan dalam kaskade.</p>
@@ -2351,12 +2356,12 @@
   <summary><h3>E. Simulasi Logika Digital Sebelum Perakitan Fisik</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 18.E, pembaca mampu menjelaskan dan menerapkan simulasi logika digital sebelum perakitan fisik secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Simulasi Logika Digital Sebelum Perakitan Fisik&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penggunaan simulator skematik gratis (seperti Logisim-evolution atau Falstad)</li>
-    <li>keterbatasan simulator ideal (tidak memodelkan ground bounce dan tunda kawat)</li>
-    <li>validasi tabel kebenaran</li>
+    <li>Keterbatasan simulator ideal (tidak memodelkan ground bounce dan tunda kawat)</li>
+    <li>Validasi tabel kebenaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Simulator logika digital memvalidasi persamaan dan tabel kebenaran secara cepat, tetapi tidak memodelkan tunda parasitik PCB, ground bounce, atau batas arus VCC/GND.</p>
@@ -2375,12 +2380,12 @@
   <summary><h3>F. Dokumentasi Prototipe dan Pengujian Keberterimaan</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 18.F, pembaca mampu menjelaskan dan menerapkan dokumentasi prototipe dan pengujian keberterimaan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Dokumentasi Prototipe dan Pengujian Keberterimaan&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pencatatan hasil uji transisi batas (0↔9, 0↔15, 0↔255)</li>
-    <li>penyimpanan tabel tegangan terukur</li>
-    <li>lembar verifikasi sebelum pindah ke fase PCB akhir</li>
+    <li>Penyimpanan tabel tegangan terukur</li>
+    <li>Lembar verifikasi sebelum pindah ke fase PCB akhir</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Pengujian keberterimaan (acceptance test) mencakup uji transisi batas penuh (0↔9, 0↔15, 0↔255), arus diam terukur, serta uji tegangan minimum operasi (4,5 V).</p>
@@ -2404,12 +2409,12 @@
   <summary><h3>A. Proyek 1: Pencacah Produksi 4-Digit (0000–9999) Berbasis SN74HC160</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 19.A, pembaca mampu menjelaskan dan menerapkan proyek 1: pencacah produksi 4-digit (0000–9999) berbasis sn74hc160 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menganalisis dan memetakan konsep serta parameter praktis pada topik &ldquo;Proyek 1: Pencacah Produksi 4-Digit (0000–9999) Berbasis SN74HC160&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Arsitektur sensor optik ter-debounce + 4× SN74HC160 sinkron</li>
-    <li>penggerak tampilan 7-segmen via 4× SN74HC595 atau decoder BCD</li>
-    <li>tombol RESET dan HOLD (pause)</li>
+    <li>Penggerak tampilan 7-segmen via 4× SN74HC595 atau decoder BCD</li>
+    <li>Tombol RESET dan HOLD (pause)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Proyek penghitung produksi 4-digit (0000–9999) menggabungkan sensor fotoelektrik, Schmitt trigger 74HC14, 4× SN74HC160 sinkron, dan jalur kendali PAUSE via ENP serta RESET via /CLR.</p>
@@ -2428,19 +2433,19 @@
   <summary><h3>B. Proyek 2: Panel Kontrol 16-Input dan 16-Output Hanya dengan 4 Pin MCU</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 19.B, pembaca mampu menjelaskan dan menerapkan proyek 2: panel kontrol 16-input dan 16-output hanya dengan 4 pin mcu secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Proyek 2: Panel Kontrol 16-Input dan 16-Output Hanya dengan 4 Pin MCU&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pasangan 2× SN74HC165 (membaca 16 sakelar/sensor) dan 2× SN74HC595 (menggerakkan 16 indikator LED)</li>
-    <li>berbagi jalur clock SPI</li>
-    <li>manajemen SH//LD dan RCLK</li>
+    <li>Berbagi jalur clock SPI</li>
+    <li>Manajemen SH//LD dan RCLK</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Panel ekspansi 16-input/16-output memasangkan 2× SN74HC165 dan 2× SN74HC595 dengan bus clock SPI bersama dan isolasi sinyal SH//LD serta RCLK (anggaran arus 64 mA untuk 16 LED @ 4 mA).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Dengan membagi jalur clock (SRCLK/CLK) secara paralel ke kedua rantai kaskade, sebuah mikrokontroler kecil hanya membutuhkan 4 atau 5 pin I/O untuk memantau 16 masukan digital (melalui 2× SN74HC165) sekaligus mengendalikan 16 keluaran LED (melalui 2× SN74HC595) secara serentak tanpa kedipan tampilan. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung anggaran arus total pada rel 5 V bila seluruh 16 LED menyala serentak pada arus 4 mA per LED (64 mA beban + arus diam IC) dan verifikasi keamanan terhadap batas ±70 mA per IC SN74HC595.</p>
+  <p>Hitung anggaran arus total pada rel 5 V bila seluruh 16 LED menyala serentak pada arus 4 mA per LED (32 mA per IC SN74HC595 (8 × 4 mA, di bawah batas absolut ±70 mA per paket), dengan total beban rel 5 V sebesar 64 mA + arus diam seluruh IC) dan verifikasi keamanan terhadap batas ±70 mA per IC SN74HC595.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada skematik koneksi dan anggaran arus/timing perangkat keras.</p>
   <h4>Keterkaitan</h4>
@@ -2452,12 +2457,12 @@
   <summary><h3>C. Verifikasi Waktu Eksekusi dan Anggaran Margin Timing</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 19.C, pembaca mampu menjelaskan dan menerapkan verifikasi waktu eksekusi dan anggaran margin timing secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Verifikasi Waktu Eksekusi dan Anggaran Margin Timing&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perhitungan frekuensi transfer SPI maksimum untuk rantai 595/165</li>
-    <li>pemeriksaan jalur kritis tpd pada SN74HC160 4-digit</li>
-    <li>margin suhu operasi 0–70 °C</li>
+    <li>Pemeriksaan jalur kritis tpd pada SN74HC160 4-digit</li>
+    <li>Margin suhu operasi 0–70 °C</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Margin timing sistem dihitung ujung ke ujung: pada transfer SPI, T_clk,min ≥ t_pd(CLK→QH) + t_wire + t_setup(MCU) dalam satuan ns.</p>
@@ -2476,12 +2481,12 @@
   <summary><h3>D. Evaluasi Tata Letak PCB dan Proteksi Lingkungan</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 19.D, pembaca mampu menjelaskan dan menerapkan evaluasi tata letak pcb dan proteksi lingkungan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Evaluasi Tata Letak PCB dan Proteksi Lingkungan&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penempatan kapasitor decoupling 100 nF di tiap IC</li>
-    <li>pemisahan jalur arus tinggi LED dari jalur clock sensitif</li>
-    <li>proteksi ESD pada konektor sakelar eksternal</li>
+    <li>Pemisahan jalur arus tinggi LED dari jalur clock sensitif</li>
+    <li>Proteksi ESD pada konektor sakelar eksternal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Tata letak PCB yang bersih menempatkan kapasitor decoupling 100 nF sedekat mungkin ke setiap IC, memisahkan jalur arus LED dari jalur clock, dan menambah proteksi ESD pada konektor luar.</p>
@@ -2500,7 +2505,7 @@
   <summary><h3>E. Rencana Pengujian Terpadu dari Modul ke Sistem Penuh</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 19.E, pembaca mampu menjelaskan dan menerapkan rencana pengujian terpadu dari modul ke sistem penuh secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Rencana Pengujian Terpadu dari Modul ke Sistem Penuh&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tahap 1: uji catu daya tanpa IC</li>
@@ -2530,7 +2535,7 @@
   <summary><h3>A. Matriks Keputusan Cepat: Counter dan Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 20.A, pembaca mampu menjelaskan dan menerapkan matriks keputusan cepat: counter dan shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu merancang dan memverifikasi konsep serta parameter praktis pada topik &ldquo;Matriks Keputusan Cepat: Counter dan Shift Register&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemetaan masalah nyata ke solusi IC/arsitektur optimal: ripple biner, sinkron biner, up/down, BCD, SISO, SIPO, PISO, PIPO, universal, Ring, dan Johnson</li>
@@ -2552,7 +2557,7 @@
   <summary><h3>B. Tabel Perbandingan Spesifikasi Kunci IC Rujukan</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 20.B, pembaca mampu menjelaskan dan menerapkan tabel perbandingan spesifikasi kunci ic rujukan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menghitung dan membuktikan konsep serta parameter praktis pada topik &ldquo;Tabel Perbandingan Spesifikasi Kunci IC Rujukan&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rangkuman komparatif SN74LS93A, SN74LS90A, SN74HC160/161, SN74HC191/193, SN74HC595, SN74HC165, SN74HC574, dan SN74HC194 (tegangan, lebar bit, mode reset, fitur khas)</li>
@@ -2574,7 +2579,7 @@
   <summary><h3>C. Glosarium Istilah Teknis dan Simbol Baku</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 20.C, pembaca mampu menjelaskan dan menerapkan glosarium istilah teknis dan simbol baku secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu menguji dan mendiagnosis konsep serta parameter praktis pada topik &ldquo;Glosarium Istilah Teknis dan Simbol Baku&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi ringkas: asynchronous/ripple, synchronous, rollover, underflow, carry/borrow, RCO, ENP/ENT, glitch, strobe, duty cycle, tri-state (Hi-Z), bus contention, decoupling, ground bounce</li>
@@ -2596,12 +2601,12 @@
   <summary><h3>D. Peta Batas Cakupan dan Jalur Belajar Berikutnya</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 20.D, pembaca mampu menjelaskan dan menerapkan peta batas cakupan dan jalur belajar berikutnya secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu membandingkan dan memilih konsep serta parameter praktis pada topik &ldquo;Peta Batas Cakupan dan Jalur Belajar Berikutnya&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengingat bahwa counter modulus-N custom tidak dibahas di sini (kandidat buku baru)</li>
-    <li>tautan ke buku Multiplexer dan Demultiplexer (Buku 30)</li>
-    <li>transisi ke HDL/FPGA (rumpun Desain IC Digital)</li>
+    <li>Tautan ke buku Multiplexer dan Demultiplexer (Buku 30)</li>
+    <li>Transisi ke HDL/FPGA (rumpun Desain IC Digital)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Batas cakupan buku ini mengecualikan counter modulus-N custom; materi lanjutan mengarah ke buku Multiplexer dan Demultiplexer serta rumpun Desain IC Digital, VLSI, dan FPGA.</p>
@@ -2620,11 +2625,10 @@
   <summary><h3>E. Daftar Sumber Primer Terverifikasi</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab 20.E, pembaca mampu menjelaskan dan menerapkan daftar sumber primer terverifikasi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <p>Pembaca mampu mengonstruksi dan mengevaluasi konsep serta parameter praktis pada topik &ldquo;Daftar Sumber Primer Terverifikasi&rdquo; sehingga siap menerapkan atau mengujinya pada rangkaian digital nyata.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Daftar lengkap buku teks klasik (Mano &amp; Ciletti 2018</li>
-    <li>Harris &amp; Harris 2007), datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta standar simbol IEEE Std 91/91a-1984</li>
+    <li>Daftar lengkap buku teks klasik (Mano &amp; Ciletti 2018; Harris &amp; Harris 2007), datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta standar simbol IEEE Std 91/91a-1984</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sumber primer terverifikasi mencakup Mano &amp; Ciletti (2018), Harris &amp; Harris (2007), datasheet TI (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta IEEE Std 91/91a-1984.</p>
