@@ -1,4353 +1,2124 @@
 <h1>Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / 09. Persamaan Diferensial / 09. Aplikasi Klasik Persamaan Diferensial / Buku 40</p>
+
 <h2>Daftar Bab Buku 40</h2>
 
-<p><strong>Batas Cakupan:</strong> pendinginan Newton, campuran tangki, serta kinetika reaksi orde satu beserta grafik laju penyelesaiannya; persamaan panas serta difusi sebagai masalah nilai batasnya menjadi milik Buku 34, metode analitik khususnya menjadi milik Buku 01, penyelesaian numeriknya menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> Buku 40 memodelkan proses termal dan kimiawi menggunakan persamaan diferensial biasa orde satu dan sistem linier sederhana: hukum pendinginan Newton, variasi suhu lingkungan, tangki campuran volume tetap dan berubah, kinetika reaksi orde nol/satu/dua, reaksi seri-paralel, serta ketergantungan suhu Arrhenius. Sirkuit RLC dibahas pada Buku 39, sedangkan gerak partikel berhambatan pada Buku 41.</p>
+
+<p><strong>Rujukan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2021). <em>Elementary Differential Equations and Boundary Value Problems</em> (12th ed.). Wiley (Ch. 2, Modeling with First-Order Equations).</li>
+  <li><strong>[S2]</strong> Edwards, C. H., &amp; Penney, D. E. (2014). <em>Differential Equations and Boundary Value Problems: Computing and Modeling</em> (5th ed.). Pearson (Ch. 1.5–1.6).</li>
+  <li><strong>[S3]</strong> Atkins, P., &amp; de Paula, J. (2018). <em>Atkins' Physical Chemistry</em> (11th ed.). Oxford University Press (Chemical Kinetics).</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan pemodelan termal</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui suhu menuju keseimbangan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pemodelan termal sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 1: Gagasan Pemodelan Termal</h2></summary>
+<p><strong>Catatan:</strong> Menerjemahkan prinsip keseimbangan panas dan laju suhu menuju kesetimbangan lingkungan.</p>
 
   <details>
   <summary><h3>A. Suhu menuju keseimbangan</h3></summary>
-
+  <p><strong>Catatan:</strong> Fokus A: Arah aliran panas selalu dari benda panas ke benda lebih dingin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan suhu menuju keseimbangan secara tepat dalam rangkaian gagasan pemodelan termal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil suhu menuju keseimbangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merumuskan tanda laju $dT/dt$ terhadap selisih $T - T_a$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok suhu menuju keseimbangan dalam gagasan pemodelan termal</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Arah aliran panas selalu dari benda panas ke benda lebih dingin. Merumuskan tanda laju $dT/dt$ terhadap selisih $T - T_a$. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: suhu menuju keseimbangan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (suhu menuju keseimbangan) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan termal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selisih suhu positif $(T \gt T_a)$ menghasilkan pendinginan $(dT/dt \lt 0)$, dan sebaliknya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada suhu menuju keseimbangan bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal suhu menuju keseimbangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\frac{dT}{dt} = -k(T - T_a), \qquad k \gt 0$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pemodelan termal diambil kasus yang memuat suhu menuju keseimbangan, lalu suhu menuju keseimbangan dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data suhu menuju keseimbangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga suhu menuju keseimbangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Saat kopi bersuhu $T_0=90^\circ$C ditaruh di ruang $T_a=25^\circ$C, selisih awal $65^\circ$C memicu laju turun paling cepat tepat di $t=0$. Latihan: Apa tanda $dT/dt$ bagi minuman dingin $5^\circ$C di ruang $25^\circ$C?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pemodelan termal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi suhu benda seragam di seluruh volume (<em>lumped capacitance</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, suhu menuju keseimbangan meletakkan bekal bagi seluruh rangkaian gagasan pemodelan termal. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan pemodelan termal dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan pemodelan termal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan pemodelan termal</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan termal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan termal yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan termal. Ruang subbab sebelumnya ("Suhu menuju keseimbangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Suhu menuju keseimbangan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan pemodelan termal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan pemodelan termal</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan termal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan termal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan langsung Bab 2–4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pemodelan termal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah menaruh tanda positif $+k(T-T_a)$ sehingga suhu meledak menjauhi ruang.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Konstanta laju perpindahan panas $k$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Faktor fisik $k = hA/(mc)$ yang mengatur kecepatan pendinginan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan pemodelan termal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $k$ dari data dua pengukuran suhu $(t_0, T_0)$ dan $(t_1, T_1)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan pemodelan termal</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Faktor fisik $k = hA/(mc)$ yang mengatur kecepatan pendinginan. Menghitung $k$ dari data dua pengukuran suhu $(t_0, T_0)$ dan $(t_1, T_1)$. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pemodelan termal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Makin besar luas permukaan $A$ atau makin kecil kapasitas panas $mc$, makin cepat benda menyesuaikan suhu ruang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$k = -\frac{1}{t_1} \ln\left(\frac{T_1 - T_a}{T_0 - T_a}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $T(0)=90^\circ$C, $T_a=25^\circ$C, dan $T(10)=60^\circ$C diperoleh $k = -\frac{1}{10}\ln(35/65) \approx 0,0619$ /menit. Latihan: Hitung $k$ bila pada $t=10$ suhu turun menjadi $50^\circ$C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pemodelan termal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Satuan $k$ selalu kebalikan satuan waktu ($\text{menit}^{-1}$ atau $\text{s}^{-1}$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian gagasan pemodelan termal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun neraca dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam gagasan pemodelan termal</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun neraca sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (latihan menyusun neraca) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan termal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun neraca diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun neraca pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun neraca dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada latihan menyusun neraca, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun neraca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun neraca dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pemodelan termal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun neraca sebagai bahan mentahnya.</p>
-
+  <p>Digunakan berulang di seluruh contoh Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun neraca rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pemodelan termal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Frobenius: selisih bulat memunculkan suku logaritma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengurangkan $T_a$ sebelum mengambil logaritma natural.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Kapasitas termal dan sifat bahan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Pengaruh massa $m$ dan kalor jenis $c$ pada laju perubahan suhu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian gagasan pemodelan termal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa laju proses tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghubungkan laju kalor $q = mc\,dT/dt$ dengan konveksi Newton.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam gagasan pemodelan termal</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pengaruh massa $m$ dan kalor jenis $c$ pada laju perubahan suhu. Menghubungkan laju kalor $q = mc\,dT/dt$ dengan konveksi Newton. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa laju proses, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan termal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Air berkalor jenis tinggi ($4.186$ J/kg·K) mendingin jauh lebih lambat dibanding logam berkalor jenis rendah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa laju proses.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa laju proses, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$mc \frac{dT}{dt} = -hA(T - T_a)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan termal yang memuat memeriksa laju proses: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa laju proses baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa laju proses diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa laju proses, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dua benda bergeometri sama namun berkalor jenis $c_2 = 2 c_1$ memiliki konstanta laju $k_2 = k_1 / 2$ (waktu pendinginan dua kali lebih lama). Latihan: Bandingkan $k$ aluminium vs air untuk massa sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan termal. Ruang subbab sebelumnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas gradien suhu internal (bilangan Biot $\lt 0,1$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun neraca" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pemodelan termal untuk dipakai pada bab berikutnya, "Hukum pendinginan Newton". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan PD matematika dengan fisika termodinamika.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan laju perubahan suhu dengan laju aliran kalor.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Titik kesetimbangan dan stabilitas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Analisis kualitatif garis fase untuk $T^* = T_a$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menunjukkan bahwa $T = T_a$ adalah titik tetap stabil asimtotik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Analisis kualitatif garis fase untuk $T^* = T_a$. Menunjukkan bahwa $T = T_a$ adalah titik tetap stabil asimtotik. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua lintasan suhu awal di atas maupun di bawah $T_a$ akan memusat menuju $T_a$ saat $t \to \infty$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\lim_{t \to \infty} T(t) = T_a$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Baik sup panas $90^\circ$C maupun es teh $4^\circ$C akhirnya menuju $25^\circ$C di ruangan yang sama. Latihan: Gambar sketsa garis fase $dT/dt$ vs $T$ untuk $T_a=25^\circ$C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk $T_a$ konstan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diperluas ke $T_a(t)$ periodik pada Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap solusi memotong garis $T=T_a$ dalam waktu berhingga.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Asumsi dan batas hukum Newton</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Kapan model linier Newton gagal (radiasi suhu tinggi, perubahan fase).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi kondisi validitas perpindahan panas konveksi sedang.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapan model linier Newton gagal (radiasi suhu tinggi, perubahan fase). Mengidentifikasi kondisi validitas perpindahan panas konveksi sedang. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada suhu sangat tinggi, radiasi Stefan–Boltzmann ($\propto T^4 - T_a^4$) mendominasi sehingga PD menjadi non-linier.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{dT}{dt} = -k_r(T^4 - T_a^4) \text{ (radiasi dominan)}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada penguapan atau pembekuan air ($0^\circ$C atau $100^\circ$C), suhu tetap konstan karena kalor laten meski panas terus berpindah. Latihan: Sebutkan satu proses dapur yang melanggar model Newton.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas cakupan menuju Bab 16 (model non-linier).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga akurasi penerapan model di industri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan hukum pendinginan Newton pada pembakaran tungku $1.000^\circ$C.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Hukum pendinginan Newton</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hukum pendinginan Newton sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hukum pendinginan Newton. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum pendinginan Newton.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hukum pendinginan Newton</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada hukum pendinginan Newton umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum pendinginan Newton. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian hukum pendinginan Newton. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 2: Hukum Pendinginan Newton</h2></summary>
+<p><strong>Catatan:</strong> Solusi eksponensial lengkap, waktu paruh termal, dan prediksi waktu pendinginan.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Solusi analitik eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Penurunan dengan pemisahan variabel dari PD orde satu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hukum pendinginan Newton. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menurunkan dan memakai rumus $T(t) = T_a + (T_0 - T_a)e^{-kt}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hukum pendinginan Newton</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penurunan dengan pemisahan variabel dari PD orde satu. Menurunkan dan memakai rumus $T(t) = T_a + (T_0 - T_a)e^{-kt}$. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum pendinginan Newton, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Selisih suhu terhadap lingkungan meluruh secara eksponensial terhadap waktu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$T(t) = T_a + (T_0 - T_a) e^{-kt}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum pendinginan Newton yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan $T_0=90, T_a=25, k=0,0619$, pada $t=20$ menit diperoleh $T(20) = 25 + 65e^{-20k} \approx 43,85^\circ$C. Latihan: Hitung suhu pada $t=30$ menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hukum pendinginan Newton dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memerlukan $T_a$ tetap dan $k \gt 0$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Rumus inti bagi Bab 3 dan 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai $T_0 e^{-kt}$ tanpa menyertakan $T_a$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Waktu paruh selisih suhu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Durasi untuk memangkas selisih $(T - T_a)$ tepat menjadi separuhnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hukum pendinginan Newton. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum pendinginan Newton.</p>
-
+  <p>Pembaca mampu menghitung $t_{1/2} = \ln 2 / k$ yang bebas dari nilai $T_0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hukum pendinginan Newton</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Durasi untuk memangkas selisih $(T - T_a)$ tepat menjadi separuhnya. Menghitung $t_{1/2} = \ln 2 / k$ yang bebas dari nilai $T_0$. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum pendinginan Newton. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sifat khas peluruhan eksponensial: waktu paruh konstan kapan pun pengukuran dimulai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$t_{1/2} = \frac{\ln 2}{k}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum pendinginan Newton yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk kasus kopi ($k=0,0619$ /menit), waktu paruh selisih suhu adalah $t_{1/2} = 0,6931/0,0619 \approx 11,20$ menit. Latihan: Cek suhu tepat setelah $2t_{1/2}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini hukum pendinginan Newton dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dihitung terhadap <em>selisih</em> $T - T_a$, bukan suhu $T$ mentah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hukum pendinginan Newton. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum pendinginan Newton.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hukum pendinginan Newton</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada hukum pendinginan Newton umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum pendinginan Newton. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Identik strukturnya dengan waktu paruh kimia Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum pendinginan Newton. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira $t_{1/2}$ memotong $90^\circ$C langsung ke $45^\circ$C pada $T_a=25^\circ$C.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Menentukan waktu mencapai target suhu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Membalik rumus eksponensial untuk mencari $t$ ketika $T(t) = T_{\text{target}}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian hukum pendinginan Newton. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa laju proses — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyelesaikan $t = -\frac{1}{k}\ln\left(\frac{T_{\text{target}} - T_a}{T_0 - T_a}\right)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam hukum pendinginan Newton</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Membalik rumus eksponensial untuk mencari $t$ ketika $T(t) = T_{\text{target}}$. Menyelesaikan $t = -\frac{1}{k}\ln\left(\frac{T_{\text{target}} - T_a}{T_0 - T_a}\right)$. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa laju proses sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada hukum pendinginan Newton umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Target suhu harus selalu berada di antara $T_0$ dan $T_a$ agar argumen logaritma positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa laju proses diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa laju proses pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$t = -\frac{1}{k} \ln\left(\frac{T_{\text{target}} - T_a}{T_0 - T_a}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa laju proses dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada memeriksa laju proses, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa laju proses yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa laju proses dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kopi mencapai $T=40^\circ$C pada $t = -\ln(15/65)/0,0619 \approx 23,69$ menit. Latihan: Hitung waktu mencapai $30^\circ$C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum pendinginan Newton. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Solusi eksak tidak ada jika $T_{\text{target}} = T_a$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum pendinginan Newton untuk dipakai pada bab berikutnya, "Waktu untuk mencapai suhu tertentu". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa laju proses sebagai bahan mentahnya.</p>
+  <p>Praktis untuk penjadwalan proses pemanasan/pendinginan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan $T_{\text{target}} \lt T_a$ yang menghasilkan $\ln$ bilangan negatif.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Konstanta waktu termal $\tau_T = 1/k$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menafsirkan penurunan 63,2% selisih awal pada satu $\tau_T$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan $\tau_T$ termal dengan $\tau=RC$ pada Buku 39.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menafsirkan penurunan 63,2% selisih awal pada satu $\tau_T$. Menghubungkan $\tau_T$ termal dengan $\tau=RC$ pada Buku 39. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah $5\tau_T$, benda telah menyelesaikan 99,3% perjalanan suhunya menuju lingkungan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\tau_T = \frac{1}{k} = \frac{mc}{hA}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai $\tau_T = 1/0,0619 \approx 16,15$ menit; kondisi tunak praktis ($5\tau_T$) tercapai sekitar 80,8 menit. Latihan: Bandingkan $\tau_T$ dan $t_{1/2}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menunjukkan kesatuan analogi RC dan termal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terhubung langsung ke Buku 39 Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar rumus $\tau_T = 1/k$ dengan $t_{1/2} = 0,693/k$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pemanasan benda dingin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menerapkan rumus yang sama saat $T_0 \lt T_a$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi tanda selisih $(T_0 - T_a) \lt 0$ tetap valid.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menerapkan rumus yang sama saat $T_0 \lt T_a$. Memverifikasi tanda selisih $(T_0 - T_a) \lt 0$ tetap valid. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak perlu rumus baru untuk pemanasan: $(T_0 - T_a)$ otomatis negatif sehingga suhu naik eksponensial.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$T(t) = T_a - (T_a - T_0) e^{-kt}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila kaleng $5^\circ$C ditaruh di ruang $25^\circ$C dengan $k=0,05$/menit, pada $t=10$ menit suhunya $25 - 20e^{-0,5} \approx 12,87^\circ$C. Latihan: Hitung suhu pada $t=20$ menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku simetris untuk pendinginan dan pemanasan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga konsistensi model orde satu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah tanda eksponen menjadi $+kt$ saat memanaskan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Waktu untuk mencapai suhu tertentu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan waktu untuk mencapai suhu tertentu sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian waktu untuk mencapai suhu tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam waktu untuk mencapai suhu tertentu</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada waktu untuk mencapai suhu tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu untuk mencapai suhu tertentu yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu untuk mencapai suhu tertentu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian waktu untuk mencapai suhu tertentu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 3: Estimasi Parameter dan Forensik Termal</h2></summary>
+<p><strong>Catatan:</strong> Menaksir waktu kejadian ($t_0$) dari dua pembacaan suhu berurutan.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Metode dua pembacaan suhu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menentukan waktu mundur ke suhu normal $T_N$ tanpa mengetahui $k$ di awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian waktu untuk mencapai suhu tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membentuk rasio dua selang waktu untuk mengeliminasi $k$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam waktu untuk mencapai suhu tertentu</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Menentukan waktu mundur ke suhu normal $T_N$ tanpa mengetahui $k$ di awal. Membentuk rasio dua selang waktu untuk mengeliminasi $k$. Rujukan bab: [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu untuk mencapai suhu tertentu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua pengukuran $(t_1, T_1)$ dan $(t_2, T_2)$ cukup untuk menyelesaikan baik $k$ maupun waktu awal $t_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\frac{T_2 - T_a}{T_1 - T_a} = e^{-k(t_2 - t_1)}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu untuk mencapai suhu tertentu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Misal ruang $20^\circ$C, pada 10.00 terbaca $32^\circ$C dan pada 11.00 terbaca $28^\circ$C: $k = -\ln(8/12) \approx 0,4055$/jam. Mundur ke $37^\circ$C: $\Delta t = \ln(17/12)/0,4055 \approx 0,86$ jam (52 menit sebelum 10.00). Latihan: Cek ulang bila $T_a=22^\circ$C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu untuk mencapai suhu tertentu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model klasik pedagogis dengan asumsi $T_a$ konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan waktu untuk mencapai suhu tertentu dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian waktu untuk mencapai suhu tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam waktu untuk mencapai suhu tertentu</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu untuk mencapai suhu tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu untuk mencapai suhu tertentu diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu untuk mencapai suhu tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan waktu untuk mencapai suhu tertentu dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian waktu untuk mencapai suhu tertentu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam waktu untuk mencapai suhu tertentu</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada waktu untuk mencapai suhu tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu untuk mencapai suhu tertentu yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu untuk mencapai suhu tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian waktu untuk mencapai suhu tertentu. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam waktu untuk mencapai suhu tertentu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam waktu untuk mencapai suhu tertentu</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun neraca, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun neraca — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu untuk mencapai suhu tertentu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun neraca.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun neraca, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu untuk mencapai suhu tertentu yang memuat latihan menyusun neraca: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada latihan menyusun neraca baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun neraca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun neraca, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu untuk mencapai suhu tertentu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal waktu untuk mencapai suhu tertentu untuk dipakai pada bab berikutnya, "Benda dengan suhu lingkungan berubah". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguji penguasaan logaritma dan pembalikan rumus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun neraca ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membulatkan $k$ terlalu kasar (mis. $0,4$) sebelum menghitung waktu mundur.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Linearisasi semilog untuk banyak data</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Plot $\ln|T - T_a|$ terhadap $t$ guna menguji kecocokan model Newton.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung kemiringan garis lurus $-k$ lewat regresi linier sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <p>Plot $\ln|T - T_a|$ terhadap $t$ guna menguji kecocokan model Newton. Menghitung kemiringan garis lurus $-k$ lewat regresi linier sederhana. Rujukan bab: [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika data benar-benar mengikuti hukum Newton, grafik $\ln(T - T_a)$ vs $t$ akan berupa garis lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\ln(T - T_a) = \ln(T_0 - T_a) - kt$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika titik $(0, \ln 65)$ dan $(10, \ln 35)$ sejajar di garis lurus, kemiringannya persis $(3,555-4,174)/10 = -0,0619$/menit. Latihan: Apa artinya bila grafik melengkung ke atas di waktu lama?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menghindari overfitting pada satu titik ukur yang berderau.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penting untuk verifikasi eksperimen Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan regresi pada $\ln T$ tanpa mengurangkan $T_a$ lebih dulu.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Sensitivitas terhadap salah ukur $T_a$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Mengukur besarnya galat estimasi $t$ ketika suhu ruang meleset $2^\circ$C.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan waktu mundur pada dua nilai $T_a$ berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengukur besarnya galat estimasi $t$ ketika suhu ruang meleset $2^\circ$C. Membandingkan waktu mundur pada dua nilai $T_a$ berbeda. Rujukan bab: [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika $T$ makin dekat ke $T_a$, galat kecil pada $T_a$ menyebabkan galat sangat besar pada estimasi waktu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\Delta t \text{ membesar tajam saat } T \to T_a$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $T_1=28, T_a=25$, salah ukur $T_a$ sebesar $1^\circ$C menggeser selisih $(T_1-T_a)$ sebesar 33%! Latihan: Hitung selisih waktu jika $T_a$ bergeser dari $20^\circ$C ke $22^\circ$C pada contoh 3.A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Alasan praktis mengapa pengukuran awal harus segera dilakukan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih kepekaan sensitivitas parameter.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan estimasi waktu hingga ketelitian detik tanpa rentang galat.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pendinginan dua tahap berbeda ruang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Memindahkan benda dari ruang bersuhu $T_{a1}$ ke ruang $T_{a2}$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai $T(t_1^-)$ sebagai kondisi awal baru pada persamaan ruang kedua.</p>
+  <h4>Poin bahasan</h4>
+  <p>Memindahkan benda dari ruang bersuhu $T_{a1}$ ke ruang $T_{a2}$. Memakai $T(t_1^-)$ sebagai kondisi awal baru pada persamaan ruang kedua. Rujukan bab: [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontinuitas suhu menggabungkan kedua segmen eksponensial dengan bersih.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$T_2(t_1^+) = T_1(t_1^-)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kopi dingin 10 menit di ruang $25^\circ$C mencapai $60^\circ$C lalu dipindah ke kulkas $5^\circ$C ($k=0,1$/menit): setelah 10 menit di kulkas, suhunya $5 + 55e^{-1} \approx 25,23^\circ$C. Latihan: Hitung suhu setelah 20 menit di kulkas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model ideal untuk rantai dingin logistik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Identik dengan sakelar dua tahap pada Buku 39 Bab 3.F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan $T_0=90^\circ$C lagi alih-alih $60^\circ$C saat pindah ruang.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan uji validitas data</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Tiga cek cepat sebelum memercayai hasil prediksi pendinginan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu cek konstan $T_a$, linearitas semilog, dan ketiadaan sumber panas internal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga cek cepat sebelum memercayai hasil prediksi pendinginan. Cek konstan $T_a$, linearitas semilog, dan ketiadaan sumber panas internal. Rujukan bab: [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Validasi tiga cek ini memastikan estimasi termal tidak bias sistematis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$R^2_{\text{semilog}} \approx 1 \implies \text{model Newton cocok}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila lampu pijar menyala atau reaksi eksoterm terjadi di dalam bejana, kurva semilog melengkung dan model sumber-nol tidak lagi sah. Latihan: Bagaimana memodifikasi PD bila ada pemanas internal konstan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup pembahasan pendinginan dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengarah ke pemodelan sumber panas dan $T_a(t)$ di Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan energi internal yang dibangkitkan selama pengukuran.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Benda dengan suhu lingkungan berubah</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan benda dengan suhu lingkungan berubah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian benda dengan suhu lingkungan berubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam benda dengan suhu lingkungan berubah</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada benda dengan suhu lingkungan berubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang benda dengan suhu lingkungan berubah yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam benda dengan suhu lingkungan berubah. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian benda dengan suhu lingkungan berubah. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 4: Suhu Lingkungan Berubah dan Sumber Panas</h2></summary>
+<p><strong>Catatan:</strong> Menggunakan faktor pengintegrasi saat $T_a(t)$ berubah terhadap waktu.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. PD linier tak homogen dengan $T_a(t)$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Bentuk $T' + kT = kT_a(t) + q(t)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian benda dengan suhu lingkungan berubah. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam benda dengan suhu lingkungan berubah.</p>
-
+  <p>Pembaca mampu menyelesaikan menggunakan faktor pengintegrasi $\mu(t) = e^{kt}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam benda dengan suhu lingkungan berubah</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Bentuk $T' + kT = kT_a(t) + q(t)$. Menyelesaikan menggunakan faktor pengintegrasi $\mu(t) = e^{kt}$. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam benda dengan suhu lingkungan berubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ketika suhu ruang berubah harian atau ada pemanas internal, solusi mengandung integral konvolusi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$T(t) = e^{-kt}\left(T_0 + \int_0^t e^{ks} [k T_a(s) + q(s)]\,ds\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang benda dengan suhu lingkungan berubah yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan pemanas internal konstan $q=1,2^\circ$C/menit dan $k=0,06$/menit di ruang $25^\circ$C, suhu tunak naik menjadi $25 + 1,2/0,06 = 45^\circ$C! Latihan: Tentukan suhu tunak jika $q=0,6^\circ$C/menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam benda dengan suhu lingkungan berubah. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memerlukan metode faktor pengintegrasi orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitkan langsung ke cabang PD orde satu.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melupakan faktor $k$ di depan $T_a(s)$ saat mengintegralkan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Suhu lingkungan sinusoidal (siang-malam)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Model $T_a(t) = T_m + A\cos(\omega t)$ untuk bangunan atau kolam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian benda dengan suhu lingkungan berubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menentukan solusi tunak periodik dan keterlambatan fasa (<em>phase lag</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam benda dengan suhu lingkungan berubah</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Model $T_a(t) = T_m + A\cos(\omega t)$ untuk bangunan atau kolam. Menentukan solusi tunak periodik dan keterlambatan fasa (<em>phase lag</em>). Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di benda dengan suhu lingkungan berubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suhu dalam ruangan ikut berosilasi pada frekuensi sama tetapi amplitudonya mengecil dan fasanya tertinggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$T_{\text{tunak}}(t) = T_m + \frac{kA}{\sqrt{k^2 + \omega^2}} \cos(\omega t - \phi), \quad \phi = \arctan(\omega/k)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang benda dengan suhu lingkungan berubah yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila $k=\omega$, amplitudo dalam ruangan turun ke $A/\sqrt{2} \approx 0,707A$ dan puncak suhu tertinggal tepat $45^\circ$ (3 jam untuk siklus 24 jam). Latihan: Hitung peredaman bila dinding tebal membuat $k=0,2\omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam benda dengan suhu lingkungan berubah. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analogi matematis identik dengan filter <em>low-pass</em> RC (Buku 39 Bab 13.A).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian benda dengan suhu lingkungan berubah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam benda dengan suhu lingkungan berubah</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di benda dengan suhu lingkungan berubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini benda dengan suhu lingkungan berubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian benda dengan suhu lingkungan berubah. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam benda dengan suhu lingkungan berubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam benda dengan suhu lingkungan berubah</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun neraca sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (latihan menyusun neraca) diurai lebih dulu, sebab kekeliruan pada benda dengan suhu lingkungan berubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun neraca diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun neraca pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun neraca dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada latihan menyusun neraca, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun neraca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun neraca dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam benda dengan suhu lingkungan berubah. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun neraca sebagai bahan mentahnya.</p>
-
+  <p>Memperlihatkan kesatuan lintas disiplin fisika.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun neraca rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam benda dengan suhu lingkungan berubah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira puncak suhu dalam ruangan selalu serentak dengan puncak terik matahari.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Pemanasan bertahap dengan termostat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Model <em>on-off</em> sederhana sebagai pembanding kontrol suhu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian benda dengan suhu lingkungan berubah. Pada akhir subbab, pembaca sanggup membedakan memeriksa laju proses dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam benda dengan suhu lingkungan berubah.</p>
-
+  <p>Pembaca mampu menulis persamaan terpisah saat pemanas aktif ($q \gt 0$) dan mati ($q = 0$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam benda dengan suhu lingkungan berubah</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Model <em>on-off</em> sederhana sebagai pembanding kontrol suhu. Menulis persamaan terpisah saat pemanas aktif ($q \gt 0$) dan mati ($q = 0$). Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa laju proses, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa laju proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam benda dengan suhu lingkungan berubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Termostat menjaga suhu dalam pita $[T_{\min}, T_{\max}]$ lewat peralihan dua solusi eksponensial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa laju proses.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa laju proses, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$T' = -k(T - T_a) + q \cdot \mathbf{1}_{\text{ON}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang benda dengan suhu lingkungan berubah yang memuat memeriksa laju proses: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada memeriksa laju proses baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa laju proses diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa laju proses, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Ruangan dingin $15^\circ$C memanas menuju $25^\circ$C; saat menyentuh $22^\circ$C pemanas mati lalu turun ke $20^\circ$C sebelum menyala kembali. Latihan: Jelaskan mengapa celah <em>hysteresis</em> $2^\circ$C mencegah sakelar cepat rusak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam benda dengan suhu lingkungan berubah. Ruang subbab sebelumnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengantar kontrol bangunan sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun neraca" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal benda dengan suhu lingkungan berubah untuk dipakai pada bab berikutnya, "Gagasan neraca campuran". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan solusi <em>piecewise</em> ke otomasi sehari-hari.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira termostat ideal mematikan/menyalakan tanpa jeda pita mati.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Perpindahan panas dua benda bersentuhan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Sistem kopel $T_1' = -k_1(T_1-T_2)$ dan $T_2' = k_2(T_1-T_2)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan suhu kesetimbangan akhir rata-rata berbobot kapasitas panas.</p>
+  <h4>Poin bahasan</h4>
+  <p>Sistem kopel $T_1' = -k_1(T_1-T_2)$ dan $T_2' = k_2(T_1-T_2)$. Menemukan suhu kesetimbangan akhir rata-rata berbobot kapasitas panas. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanpa rugi ke luar, energi total $C_1 T_1 + C_2 T_2$ kekal sehingga $T_{\infty} = (C_1 T_{1,0}+C_2 T_{2,0})/(C_1+C_2)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$T_{\infty} = \frac{C_1 T_{1,0} + C_2 T_{2,0}}{C_1 + C_2}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Air panas 1 kg ($90^\circ$C) dicampur air dingin 1 kg ($20^\circ$C) berujung di $55^\circ$C; jika air dingin 3 kg, $T_{\infty} = (90+60)/4 = 37,5^\circ$C. Latihan: Hitung $T_{\infty}$ bila $C_1=2C_2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Transisi halus menuju sistem PD linier orde dua.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitkan dengan sistem tangki seri Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil rata-rata aritmetik $(T_1+T_2)/2$ tanpa menimbang kapasitas panas.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan perbandingan model termal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Memilih model tepat sesuai kondisi lingkungan dan sumber panas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu tabel keputusan: Newton murni vs $T_a(t)$ vs dua benda vs radiasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Memilih model tepat sesuai kondisi lingkungan dan sumber panas. Tabel keputusan: Newton murni vs $T_a(t)$ vs dua benda vs radiasi. Rujukan bab: [S1] Ch. 2.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilih model paling sederhana yang masih memenuhi galat target rekayasa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Pemilihan model} = f(\text{variasi } T_a, \text{sumber internal}, \text{rentang } T)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk suhu ruangan $15$–$95^\circ$C tanpa pemanas internal, Newton murni sudah memadai; untuk oven industri $800^\circ$C, sertakan suku $T^4$. Latihan: Tentukan model terbaik untuk suhu kopi di termos.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup blok termal sebelum berpindah ke model campuran tangki.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan masuk Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai model kompleks saat data parameter saja tidak tersedia.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Gagasan neraca campuran</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui masuk keluar dan tercampur; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan neraca campuran sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Masuk keluar dan tercampur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masuk keluar dan tercampur secara tepat dalam rangkaian gagasan neraca campuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok masuk keluar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok masuk keluar dalam gagasan neraca campuran</li>
-    <li>Pokok tercampur pada subbab ini</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masuk keluar dan tercampur, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (masuk keluar; tercampur) diurai lebih dulu, sebab kekeliruan pada gagasan neraca campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masuk keluar dan tercampur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masuk keluar dan tercampur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan neraca campuran yang memuat masuk keluar: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada masuk keluar dan tercampur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masuk keluar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masuk keluar dan tercampur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan neraca campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, masuk keluar dan tercampur meletakkan bekal bagi seluruh rangkaian gagasan neraca campuran. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 5: Model Tangki Campuran Volume Tetap</h2></summary>
+<p><strong>Catatan:</strong> Keseimbangan massa zat terlarut saat laju masuk sama dengan laju keluar ($r_{\text{in}} = r_{\text{out}}$).</p>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Persamaan neraca massa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Laju perubahan jumlah zat $dQ/dt = \text{laju masuk} - \text{laju keluar}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan neraca campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun $dQ/dt = r_{\text{in}} c_{\text{in}} - r_{\text{out}} (Q/V)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan neraca campuran</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Laju perubahan jumlah zat $dQ/dt = \text{laju masuk} - \text{laju keluar}$. Menyusun $dQ/dt = r_{\text{in}} c_{\text{in}} - r_{\text{out}} (Q/V)$. Rujukan bab: [S1] Ch. 2.3, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan neraca campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Asumsi pencampuran sempurna (<em>well-mixed</em>) memastikan konsentrasi keluar tepat sama dengan $Q(t)/V$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\frac{dQ}{dt} = r_{\text{in}} c_{\text{in}} - r_{\text{out}} \frac{Q}{V}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan $V=100$ L, $r=5$ L/menit, $c_{\text{in}}=0,5$ kg/L: PD menjadi $Q' + 0,05Q = 2,5$ kg/menit. Latihan: Tentukan laju keluar saat $Q=20$ kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan neraca campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Masuk keluar dan tercampur") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi zat terlarut seragam seketika di seluruh tangki.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masuk keluar dan tercampur" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan neraca campuran. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan neraca campuran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan neraca campuran</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan neraca campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan neraca campuran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Dasar bagi seluruh Bab 5–7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan neraca campuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis konsentrasi keluar sebagai konstanta padahal berubah terhadap $t$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Solusi eksponensial volume konstan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menyelesaikan $Q(t) = V c_{\text{in}} + (Q_0 - V c_{\text{in}})e^{-t/\tau}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan neraca campuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung jumlah zat terlarut $Q(t)$ dan konsentrasi $c(t)=Q(t)/V$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan neraca campuran</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Menyelesaikan $Q(t) = V c_{\text{in}} + (Q_0 - V c_{\text{in}})e^{-t/\tau}$. Menghitung jumlah zat terlarut $Q(t)$ dan konsentrasi $c(t)=Q(t)/V$. Rujukan bab: [S1] Ch. 2.3, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan neraca campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konstanta waktu tangki adalah waktu tinggal hidraulik $\tau = V/r$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$Q(t) = V c_{\text{in}} + (Q_0 - V c_{\text{in}}) e^{-(r/V)t}, \qquad \tau = \frac{V}{r}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dari $Q_0=10$ kg menuju setimbang $Q_{\text{eq}}=50$ kg ($\tau=20$ menit), pada $t=20$ menit diperoleh $Q(20) \approx 35,28$ kg. Latihan: Hitung konsentrasi $c(20)$ dalam kg/L.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan neraca campuran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analogi matematis identik dengan pengisian RC dan pendinginan Newton.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Dapat langsung diuji silang dengan rumus Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi $Q$ dengan volume $V$ saat diminta konsentrasi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Waktu mencapai konsentrasi target</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Membalik rumus untuk mencari $t$ saat $Q(t) = Q_{\text{target}}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian gagasan neraca campuran. Pada akhir subbab, pembaca sanggup membedakan memeriksa laju proses dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan neraca campuran.</p>
-
+  <p>Pembaca mampu menghitung durasi pembilasan atau pengayaan tangki.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam gagasan neraca campuran</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Membalik rumus untuk mencari $t$ saat $Q(t) = Q_{\text{target}}$. Menghitung durasi pembilasan atau pengayaan tangki. Rujukan bab: [S1] Ch. 2.3, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa laju proses, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada gagasan neraca campuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai $Q_{\text{eq}} = V c_{\text{in}}$ menentukan batas asimtotik yang tidak dapat dilewati.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa laju proses.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa laju proses, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$t = -\frac{V}{r} \ln\left(\frac{Q_{\text{target}} - Q_{\text{eq}}}{Q_0 - Q_{\text{eq}}}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan neraca campuran yang memuat memeriksa laju proses: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa laju proses baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa laju proses diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa laju proses, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tangki mencapai 40 kg garam ($c=0,4$ kg/L) pada $t = -20\ln(10/40) \approx 27,73$ menit. Latihan: Hitung waktu pembilasan dari 50 kg menjadi 10 kg dengan air murni ($c_{\text{in}}=0$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan neraca campuran. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penting pada operasi pembersihan tangki (CIP).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan neraca campuran untuk dipakai pada bab berikutnya, "Campuran tangki satu larutan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan peran praktis $\tau = V/r$.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap waktu pengisian linear $Q_0 + (r c_{\text{in}})t$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Waktu tinggal hidraulik (HRT)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Makna fisis $\tau = V/r$ dalam teknik kimia dan pengolahan air.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menginterpretasi $5\tau$ sebagai waktu penggantian 99,3% isi tangki.</p>
+  <h4>Poin bahasan</h4>
+  <p>Makna fisis $\tau = V/r$ dalam teknik kimia dan pengolahan air. Menginterpretasi $5\tau$ sebagai waktu penggantian 99,3% isi tangki. Rujukan bab: [S1] Ch. 2.3, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menurunkan debit $r$ separuh langsung menggandakan waktu pencapaian kesetimbangan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{HRT} = \frac{V}{r}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tangki 100 L berdebit 5 L/menit punya HRT = 20 menit; butuh sekitar $5\times 20 = 100$ menit untuk mencapai 99,3% kondisi baru. Latihan: Berapa debit agar HRT turun ke 10 menit?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konsep fundamental reaktor CSTR (Continuous Stirred-Tank Reactor).</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai ulang pada reaksi kimia kontinu Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar rasio menjadi $r/V$ sebagai satuan waktu.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Konsentrasi masuk berubah-ubah $c_{\text{in}}(t)$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menangani aliran masuk berpulsa atau sinusoidal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan faktor pengintegrasi $e^{(r/V)t}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menangani aliran masuk berpulsa atau sinusoidal. Menerapkan faktor pengintegrasi $e^{(r/V)t}$. Rujukan bab: [S1] Ch. 2.3, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangki berfungsi sebagai peredam (<em>buffer</em>) alami terhadap fluktuasi konsentrasi masuk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$Q' + \frac{r}{V} Q = r c_{\text{in}}(t)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Fluktuasi cepat di saluran masuk teredam oleh tangki bervolume besar $\tau = V/r$ besar. Latihan: Tulis bentuk solusi jika $c_{\text{in}}$ berupa fungsi langkah di $t=10$ menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menghubungkan pengolahan limbah ke teori filter sinyal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Analogi langsung dengan Bab 4.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan ketergantungan waktu di ruas kanan saat mengintegralkan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Campuran tangki satu larutan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan campuran tangki satu larutan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian campuran tangki satu larutan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam campuran tangki satu larutan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam campuran tangki satu larutan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang campuran tangki satu larutan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam campuran tangki satu larutan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian campuran tangki satu larutan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 6: Model Tangki Volume Berubah</h2></summary>
+<p><strong>Catatan:</strong> Saat debit masuk tidak sama dengan debit keluar ($V(t) = V_0 + (r_{\text{in}} - r_{\text{out}})t$).</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Persamaan volume terhadap waktu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menentukan domain waktu fisik $0 \le t \le t_{\max}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian campuran tangki satu larutan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam campuran tangki satu larutan.</p>
-
+  <p>Pembaca mampu mencari saat tangki penuh ($V=V_{\max}$) atau kosong ($V=0$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam campuran tangki satu larutan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Menentukan domain waktu fisik $0 \le t \le t_{\max}$. Mencari saat tangki penuh ($V=V_{\max}$) atau kosong ($V=0$). Rujukan bab: [S1] Ch. 2.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada campuran tangki satu larutan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Volume berubah linier terhadap waktu sehingga koefisien $r_{\text{out}}/V(t)$ menjadi fungsi waktu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$V(t) = V_0 + (r_{\text{in}} - r_{\text{out}}) t$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi campuran tangki satu larutan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bila $V_0=100$ L, $r_{\text{in}}=6$ L/menit, dan $r_{\text{out}}=4$ L/menit, maka $V(t)=100+2t$ L; tangki 200 L akan penuh di $t=50$ menit. Latihan: Kapan tangki kosong jika $r_{\text{in}}=4$ dan $r_{\text{out}}=6$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini campuran tangki satu larutan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Solusi PD hanya bermakna fisik selama $0 \lt V(t) \le V_{\max}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan campuran tangki satu larutan dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Wajib dicek sebelum menghitung faktor pengintegrasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai solusi tangki hingga meluap atau bernilai volume negatif.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Faktor pengintegrasi untuk $V(t)$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menurunkan $\mu(t) = [V_0 + \Delta r\,t]^{r_{\text{out}}/\Delta r}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian campuran tangki satu larutan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan PD linier berkoefisien tak konstan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam campuran tangki satu larutan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Menurunkan $\mu(t) = [V_0 + \Delta r\,t]^{r_{\text{out}}/\Delta r}$. Menyelesaikan PD linier berkoefisien tak konstan. Rujukan bab: [S1] Ch. 2.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada campuran tangki satu larutan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pangkat faktor pengintegrasi adalah rasio $r_{\text{out}}/(r_{\text{in}}-r_{\text{out}})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\frac{dQ}{dt} + \frac{r_{\text{out}}}{V_0 + \Delta r\,t} Q = r_{\text{in}} c_{\text{in}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi campuran tangki satu larutan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $r_{\text{in}}=6, r_{\text{out}}=4$ ($\Delta r=2$), pangkat faktor pengintegrasi tepat $4/2 = 2$, sehingga $\mu(t) = (100+2t)^2$. Latihan: Tentukan $\mu(t)$ bila $r_{\text{in}}=4, r_{\text{out}}=6$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam campuran tangki satu larutan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus istimewa $\Delta r=0$ kembali ke eksponensial Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan campuran tangki satu larutan dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian campuran tangki satu larutan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam campuran tangki satu larutan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada campuran tangki satu larutan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi campuran tangki satu larutan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam campuran tangki satu larutan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan campuran tangki satu larutan dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Uji keterampilan faktor pengintegrasi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan eksponensial $e^{(r_{\text{out}}/V_0)t}$ saat volume berubah.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
+  <summary><h3>C. Contoh tangki mengisi sampai penuh</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menghitung jumlah garam tepat saat air mencapai bibir atas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian campuran tangki satu larutan. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam campuran tangki satu larutan.</p>
-
+  <p>Pembaca mampu mengevaluasi $Q(t_{\text{penuh}})$ dan konsentrasi akhirnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam campuran tangki satu larutan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Menghitung jumlah garam tepat saat air mencapai bibir atas. Mengevaluasi $Q(t_{\text{penuh}})$ dan konsentrasi akhirnya. Rujukan bab: [S1] Ch. 2.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun neraca dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — latihan menyusun neraca — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam campuran tangki satu larutan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Integrasi langsung dari $\frac{d}{dt}[\mu Q] = \mu r_{\text{in}} c_{\text{in}}$ memberi solusi aljabar bersih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun neraca bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun neraca dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$Q(t) = c_{\text{in}} V(t) + \left(Q_0 - c_{\text{in}} V_0\right)\left(\frac{V_0}{V(t)}\right)^{r_{\text{out}}/\Delta r}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi campuran tangki satu larutan diambil kasus yang memuat latihan menyusun neraca, lalu latihan menyusun neraca dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun neraca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun neraca harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $V_0=100, Q_0=10, c_{\text{in}}=0,5, r_{\text{in}}=6, r_{\text{out}}=4$: saat penuh $V=200$ L diperoleh $Q = 100 + (10-50)(1/2)^2 = 90$ kg ($c=0,45$ kg/L). Latihan: Cek hasil saat $t=0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini campuran tangki satu larutan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus ringkas berlaku selama $c_{\text{in}}$ konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal campuran tangki satu larutan untuk dipakai pada bab berikutnya, "Campuran dua tangki". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan campuran tangki satu larutan dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mudah diverifikasi dengan substitusi $t=0$.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun neraca, kekeliruan khas pembaca adalah tertukar antara latihan menyusun neraca dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah membalik rasio $V_0/V(t)$ menjadi $V(t)/V_0$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Perilaku konsentrasi saat tangki hampir kosong</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menganalisis limit $Q(t)/V(t)$ ketika $V(t) \to 0^+$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan apakah konsentrasi mendekati $c_{\text{in}}$ atau meledak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menganalisis limit $Q(t)/V(t)$ ketika $V(t) \to 0^+$. Membuktikan apakah konsentrasi mendekati $c_{\text{in}}$ atau meledak. Rujukan bab: [S1] Ch. 2.3.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat $\Delta r \lt 0$, rasio $-r_{\text{out}}/\Delta r \gt 1$ sehingga suku transien lenyap cepat mendekati $c_{\text{in}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\lim_{V \to 0^+} \frac{Q(t)}{V(t)} = c_{\text{in}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Meski volume menyusut menuju nol, konsentrasi larutan tetap terbatas pada $c_{\text{in}}$ (tidak menjadi tak hingga). Latihan: Cek nilai eksak $Q(t)$ di $V=10$ L bila $r_{\text{in}}=4, r_{\text{out}}=6, c_{\text{in}}=0,5$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kondisi aliran masuk tidak nol.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah tafsir limit $0/0$.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan konsentrasi meledak karena penyebut $V \to 0$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Validasi dengan neraca massa numerik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Uji satu langkah kecil Euler $\Delta Q \approx (r_{\text{in}} c_{\text{in}} - r_{\text{out}} Q/V)\Delta t$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan estimasi awal terhadap rumus analitik Bab 6.C.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji satu langkah kecil Euler $\Delta Q \approx (r_{\text{in}} c_{\text{in}} - r_{\text{out}} Q/V)\Delta t$. Membandingkan estimasi awal terhadap rumus analitik Bab 6.C. Rujukan bab: [S1] Ch. 2.3.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode Euler 1–2 langkah memverifikasi cepat apakah tanda dan skala rumus analitik sudah masuk akal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$Q_{n+1} = Q_n + \Delta t\left(r_{\text{in}} c_{\text{in}} - r_{\text{out}} \frac{Q_n}{V_n}\right)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di $t=0$ ($Q_0=10, V_0=100$), laju awal $= 6(0,5) - 4(0,1) = 2,6$ kg/menit; dalam $\Delta t=1$ menit, $Q(1) \approx 12,6$ kg. Latihan: Bandingkan dengan rumus analitik pada $t=1$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jaring pengaman cepat dari kesalahan aljabar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan kembali di Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pembaruan $V_{n+1}$ tiap langkah Euler.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Campuran dua tangki</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan campuran dua tangki sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian campuran dua tangki. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam campuran dua tangki</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di campuran dua tangki, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam campuran dua tangki. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian campuran dua tangki. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 7: Tangki Campuran Berseri</h2></summary>
+<p><strong>Catatan:</strong> Dua tangki terhubung berurutan menghasilkan sistem PD linier segitiga.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Keluaran tangki 1 menjadi masukan tangki 2</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menulis $Q_1' = -k_1 Q_1$ dan $Q_2' = k_1 Q_1 - k_2 Q_2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian campuran dua tangki. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan secara berurutan tanpa harus mendiagonalisasi matriks.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam campuran dua tangki</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menulis $Q_1' = -k_1 Q_1$ dan $Q_2' = k_1 Q_1 - k_2 Q_2$. Menyelesaikan secara berurutan tanpa harus mendiagonalisasi matriks. Rujukan bab: [S1] Ch. 7.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada campuran dua tangki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena aliran hanya satu arah, $Q_1(t)$ diselesaikan dulu lalu disubstitusikan ke PD $Q_2(t)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$Q_1' = -k_1 Q_1, \qquad Q_2' + k_2 Q_2 = k_1 Q_1(t)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang campuran dua tangki yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dua tangki 100 L berseri berdebit 5 L/menit ($k_1=k_2=0,05$/menit): zat awal 50 kg di tangki 1 menghasilkan $Q_1(t)=50e^{-0,05t}$ kg. Latihan: Tulis PD bagi $Q_2(t)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam campuran dua tangki. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup aliran balik (<em>recycle</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Struktur identik dengan reaksi seri $A \to B \to C$ di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menuliskan laju masuk tangki 2 sebagai $k_2 Q_1$ alih-alih $k_1 Q_1$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Solusi kasus laju sama ($k_1 = k_2 = k$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Munculnya faktor $t$ pada $Q_2(t) = Q_{1,0} k t\,e^{-kt}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian campuran dua tangki. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menentukan waktu puncak zat di tangki kedua ($t_{\text{puncak}} = 1/k$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam campuran dua tangki</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Munculnya faktor $t$ pada $Q_2(t) = Q_{1,0} k t\,e^{-kt}$. Menentukan waktu puncak zat di tangki kedua ($t_{\text{puncak}} = 1/k$). Rujukan bab: [S1] Ch. 7.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada campuran dua tangki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ketika kedua tangki identik, jumlah zat di tangki kedua naik lalu turun mengikuti bentuk gamma.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$Q_2(t) = Q_{1,0} k t\, e^{-kt}, \qquad t_{\max} = \frac{1}{k}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi campuran dua tangki diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $Q_{1,0}=50$ kg dan $k=0,05$/menit, puncak zat di tangki 2 tercapai di $t=20$ menit sebesar $50 e^{-1} \approx 18,39$ kg! Latihan: Cek jumlah $Q_1+Q_2$ di $t=20$ menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam campuran dua tangki. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analogi matematis identik dengan <em>critically damped</em> Buku 39 Bab 5.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan campuran dua tangki dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian campuran dua tangki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam campuran dua tangki</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada campuran dua tangki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang campuran dua tangki yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam campuran dua tangki. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian campuran dua tangki. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam campuran dua tangki.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam campuran dua tangki</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun neraca, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun neraca — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di campuran dua tangki, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun neraca.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun neraca, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang campuran dua tangki yang memuat latihan menyusun neraca: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada latihan menyusun neraca baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun neraca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun neraca, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini campuran dua tangki dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mencegah pembagian nol $k_2-k_1$.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun neraca ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Frobenius: selisih bulat memunculkan suku logaritma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai rumus $1/(k_2-k_1)$ saat $k_1=k_2$.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Solusi kasus laju berbeda ($k_1 \neq k_2$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Selisih dua eksponensial yang selalu positif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian campuran dua tangki. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa laju proses dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $Q_2(t)$ dan titik puncaknya $t_{\max} = \frac{\ln(k_1/k_2)}{k_1-k_2}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam campuran dua tangki</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Selisih dua eksponensial yang selalu positif. Menghitung $Q_2(t)$ dan titik puncaknya $t_{\max} = \frac{\ln(k_1/k_2)}{k_1-k_2}$. Rujukan bab: [S1] Ch. 7.1, [S2] Ch. 1.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa laju proses, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — memeriksa laju proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam campuran dua tangki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Urutan tangki besar-kecil maupun kecil-besar memberi puncak berbeda meski total waktu tinggal sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa laju proses.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa laju proses, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$Q_2(t) = \frac{k_1 Q_{1,0}}{k_2 - k_1}\left(e^{-k_1 t} - e^{-k_2 t}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang campuran dua tangki yang memuat memeriksa laju proses: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada memeriksa laju proses baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa laju proses diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa laju proses, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $k_1=0,1, k_2=0,05, Q_{1,0}=1,0$: puncak tercapai di $t_{\max} = 13,86$ menit sebesar $Q_{2,\max} = 0,500$. Latihan: Verifikasi tanda positif pembilang dan penyebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam campuran dua tangki. Ruang subbab sebelumnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku sama persis untuk reaksi kimia seri Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun neraca" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal campuran dua tangki untuk dipakai pada bab berikutnya, "Konsentrasi kesetimbangan tangki". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga konsistensi rumus antar-aplikasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda sehingga menghasilkan konsentrasi negatif.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Tangki berumpan balik (<em>recycle</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Pengantar sistem kopel penuh saat sebagian keluaran tangki 2 kembali ke tangki 1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengamati munculnya matriks sistem $2\times 2$ penuh.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengantar sistem kopel penuh saat sebagian keluaran tangki 2 kembali ke tangki 1. Mengamati munculnya matriks sistem $2\times 2$ penuh. Rujukan bab: [S1] Ch. 7.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arus balik menghubungkan kedua PD secara dua arah sehingga memerlukan nilai eigen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{d\mathbf{Q}}{dt} = A \mathbf{Q}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan aliran balik $r_b$, jumlah zat total tetap kekal bila tidak ada keluaran luar, sehingga salah satu nilai eigen matriks $A$ bernilai 0. Latihan: Mengapa $\det(A)=0$ saat sistem tertutup?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar konseptual menuju sistem PD linier.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 40 ke cabang Sistem PD Linier.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap menyelesaikan satu per satu saat ada umpan balik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Efek perataan konsentrasi seri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Mengapa dua tangki 50 L berseri lebih stabil terhadap lonjakan daripada satu tangki 100 L.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan distribusi waktu tinggal (RTD).</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengapa dua tangki 50 L berseri lebih stabil terhadap lonjakan daripada satu tangki 100 L. Membandingkan distribusi waktu tinggal (RTD). Rujukan bab: [S1] Ch. 7.1, [S2] Ch. 1.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tangki berseri mempersempit puncak penyebaran zat dibandingkan satu tangki tunggal bervolume sama.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Variansi waktu tinggal turun oleh faktor } \frac{1}{N}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $N=4$ tangki seri kecil, variansi waktu tinggal hanya $1/4$ dari satu tangki besar bervolume total sama. Latihan: Jelaskan dampaknya terhadap mutu produk kontinu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Prinsip penting perancangan instalasi pengolahan air.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok tangki campuran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira volume total sama selalu menghasilkan respons transien sama.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Konsentrasi kesetimbangan tangki</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan konsentrasi kesetimbangan tangki sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian konsentrasi kesetimbangan tangki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam konsentrasi kesetimbangan tangki</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konsentrasi kesetimbangan tangki, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konsentrasi kesetimbangan tangki. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian konsentrasi kesetimbangan tangki. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 8: Pengantar Kinetika Reaksi Kimia</h2></summary>
+<p><strong>Catatan:</strong> Hukum laju reaksi, koefisien stoikiometri, dan orde reaksi dasar.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Definisi laju reaksi dan stoikiometri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menghubungkan $r = -\frac{1}{a}\frac{d[A]}{dt} = \frac{1}{b}\frac{d[B]}{dt}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian konsentrasi kesetimbangan tangki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menulis persamaan laju konsisten terhadap koefisien reaksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam konsentrasi kesetimbangan tangki</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menghubungkan $r = -\frac{1}{a}\frac{d[A]}{dt} = \frac{1}{b}\frac{d[B]}{dt}$. Menulis persamaan laju konsisten terhadap koefisien reaksi. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konsentrasi kesetimbangan tangki. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda negatif diberikan untuk reaktan (berkurang) dan tanda positif untuk produk (bertambah).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$aA \to bB \implies -\frac{1}{a}\frac{d[A]}{dt} = \frac{1}{b}\frac{d[B]}{dt}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konsentrasi kesetimbangan tangki diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada reaksi $2A \to B$, jika $[A]$ turun $0,4$ M/menit, maka $[B]$ terbentuk sebesar $0,2$ M/menit. Latihan: Tulis hubungan laju untuk $N_2 + 3H_2 \to 2NH_3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konsentrasi kesetimbangan tangki. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus reaktor batch bervolume tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan konsentrasi kesetimbangan tangki dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian konsentrasi kesetimbangan tangki. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam konsentrasi kesetimbangan tangki</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada konsentrasi kesetimbangan tangki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konsentrasi kesetimbangan tangki. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian konsentrasi kesetimbangan tangki. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam konsentrasi kesetimbangan tangki</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada konsentrasi kesetimbangan tangki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang konsentrasi kesetimbangan tangki yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konsentrasi kesetimbangan tangki. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Fondasi seluruh Bab 9–14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melupakan pembagian koefisien stoikiometri saat menghitung laju produk.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>B. Hukum laju pangkat ($r = k[A]^n$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Membedakan orde reaksi $n=0, 1, 2$ dari koefisien stoikiometri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian konsentrasi kesetimbangan tangki. Pada akhir subbab, pembaca sanggup membedakan memeriksa laju proses dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam konsentrasi kesetimbangan tangki.</p>
-
+  <p>Pembaca mampu menentukan satuan konstanta laju $k$ sesuai orde $n$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam konsentrasi kesetimbangan tangki</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Membedakan orde reaksi $n=0, 1, 2$ dari koefisien stoikiometri. Menentukan satuan konstanta laju $k$ sesuai orde $n$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa laju proses sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada konsentrasi kesetimbangan tangki umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Orde reaksi $n$ ditentukan dari eksperimen, tidak selalu sama dengan koefisien stoikiometri persamaan setara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa laju proses diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa laju proses pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$[k] = \text{M}^{1-n}\,\text{s}^{-1}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa laju proses dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada memeriksa laju proses, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa laju proses yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa laju proses dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Orde 0 bersatuan $\text{M/s}$; orde 1 bersatuan $\text{s}^{-1}$; orde 2 bersatuan $\text{M}^{-1}\text{s}^{-1}$. Latihan: Tentukan satuan $k$ untuk reaksi orde 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konsentrasi kesetimbangan tangki. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji dimensi sangat cepat menangkap kesalahan rumus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal konsentrasi kesetimbangan tangki untuk dipakai pada bab berikutnya, "Reaksi orde satu". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa laju proses sebagai bahan mentahnya.</p>
+  <p>Dipakai di seluruh contoh Bab 9–11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua konstanta laju $k$ bersatuan sama.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Konversi reaksi $X$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menyatakan $[A] = [A]_0(1 - X)$ dalam fraksi konversi $0 \le X \le 1$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerjemahkan target produksi 90% menjadi nilai $X=0,9$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menyatakan $[A] = [A]_0(1 - X)$ dalam fraksi konversi $0 \le X \le 1$. Menerjemahkan target produksi 90% menjadi nilai $X=0,9$. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fraksi konversi menstandarkan perbandingan kemajuan reaksi di berbagai konsentrasi awal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$X = \frac{[A]_0 - [A]}{[A]_0}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat $[A]$ turun dari $2,0$ M menjadi $0,5$ M, fraksi konversinya adalah $X = (2-0,5)/2 = 0,75$ (75%). Latihan: Hitung $[A]$ bila $X=0,95$ dan $[A]_0=2,0$ M.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk standar pada buku teknik reaksi kimia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan perbandingan orde 0, 1, dan 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira konversi $X$ boleh melebihi angka 1.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menentukan orde dari grafik linier</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Uji garis lurus: $[A]$ vs $t$ (orde 0), $\ln[A]$ vs $t$ (orde 1), $1/[A]$ vs $t$ (orde 2).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih orde terbaik berdasarkan kelinieran data.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji garis lurus: $[A]$ vs $t$ (orde 0), $\ln[A]$ vs $t$ (orde 1), $1/[A]$ vs $t$ (orde 2). Memilih orde terbaik berdasarkan kelinieran data. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap orde reaksi memiliki satu transformasi sumbu vertikal yang mengubah kurva menjadi garis lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$n=0: [A]; \quad n=1: \ln[A]; \quad n=2: \frac{1}{[A]}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika tabel data memberi $1/[A]$ naik persis $0,5, 1,0, 1,5$ tiap 10 menit, reaksi dipastikan berorde dua! Latihan: Apa transformasi untuk memeriksa reaksi orde satu?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik diagnostik tercepat pada analisis kinetika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai penuh di Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menebak orde hanya dari satu pengamatan sesaat.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Reaksi elementer vs bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Kapan orde reaksi boleh langsung dibaca dari stoikiometri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami peran tahap penentu laju (<em>rate-determining step</em>).</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapan orde reaksi boleh langsung dibaca dari stoikiometri. Memahami peran tahap penentu laju (<em>rate-determining step</em>). Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hanya reaksi elementer satu tahap yang hukum lajunya sesuai langsung dengan koefisien stoikiometri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Tahap paling lambat} \implies \text{mengendalikan laju total}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila tahap pertama cepat dan tahap kedua sangat lambat, konstanta laju keseluruhan ditentukan oleh hambatan tahap kedua. Latihan: Mengapa banyak reaksi nyata memiliki orde pecahan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konsep penting agar tidak salah memodelkan reaksi kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pengantar kinetika.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyamakan orde dengan angka koefisien reaksi total.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Reaksi orde satu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan reaksi orde satu sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian reaksi orde satu. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam reaksi orde satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam reaksi orde satu</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada reaksi orde satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi reaksi orde satu diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini reaksi orde satu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian reaksi orde satu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan reaksi orde satu dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 9: Reaksi Orde Nol</h2></summary>
+<p><strong>Catatan:</strong> Laju reaksi konstan yang tidak bergantung pada konsentrasi reaktan ($d[A]/dt = -k_0$).</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. PD dan solusi linier</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Integrasi langsung menghasilkan garis lurus menurun hingga habis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian reaksi orde satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $[A](t) = [A]_0 - k_0 t$ beserta waktu habis total.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam reaksi orde satu</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Integrasi langsung menghasilkan garis lurus menurun hingga habis. Menghitung $[A](t) = [A]_0 - k_0 t$ beserta waktu habis total. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam reaksi orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada reaksi orde nol, reaktan dapat benar-benar habis 100% dalam waktu berhingga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$[A](t) = [A]_0 - k_0 t, \qquad t_{\text{habis}} = \frac{[A]_0}{k_0}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi reaksi orde satu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $[A]_0=2,0$ M dan $k_0=0,1$ M/menit, reaksi habis tuntas di $t=20,0$ menit! Latihan: Hitung konsentrasi pada $t=12$ menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini reaksi orde satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Solusi hanya sah secara fisik untuk $0 \le t \le [A]_0/k_0$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan reaksi orde satu dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian reaksi orde satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam reaksi orde satu</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada reaksi orde satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reaksi orde satu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini reaksi orde satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berbeda tajam dengan orde 1 yang hanya mendekati nol asimtotik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membiarkan rumus menghasilkan konsentrasi negatif setelah $t_{\text{habis}}$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Waktu paruh orde nol</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Rumus $t_{1/2} = [A]_0 / (2k_0)$ yang sebanding dengan $[A]_0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian reaksi orde satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menunjukkan bahwa tiap paruh berikutnya berlangsung makin cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam reaksi orde satu</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rumus $t_{1/2} = [A]_0 / (2k_0)$ yang sebanding dengan $[A]_0$. Menunjukkan bahwa tiap paruh berikutnya berlangsung makin cepat. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reaksi orde satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Berbeda dengan orde satu, waktu paruh reaksi orde nol menyusut separuh setiap kali konsentrasi berkurang separuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$t_{1/2} = \frac{[A]_0}{2k_0}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reaksi orde satu yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari $2,0$ M ke $1,0$ M butuh 10,0 menit, tetapi dari $1,0$ M ke $0,5$ M hanya butuh 5,0 menit! Latihan: Hitung waktu dari $0,5$ M ke $0,25$ M.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam reaksi orde satu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ciri khas penting untuk membedakan orde 0 vs orde 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian reaksi orde satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun neraca tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam reaksi orde satu</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun neraca dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — latihan menyusun neraca — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam reaksi orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun neraca bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun neraca dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi reaksi orde satu diambil kasus yang memuat latihan menyusun neraca, lalu latihan menyusun neraca dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun neraca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun neraca harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reaksi orde satu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal reaksi orde satu untuk dipakai pada bab berikutnya, "Reaksi orde dua sederhana". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan reaksi orde satu dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dibandingkan pada Bab 11.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun neraca, kekeliruan khas pembaca adalah tertukar antara latihan menyusun neraca dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap semua waktu paruh bebas dari konsentrasi awal.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Contoh katalisis permukaan jenuh</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Mengapa enzim atau katalis padat memicu kinetika orde nol pada konsentrasi tinggi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan batas jenuh situs aktif dengan laju maksimum konstan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengapa enzim atau katalis padat memicu kinetika orde nol pada konsentrasi tinggi. Menghubungkan batas jenuh situs aktif dengan laju maksimum konstan. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika seluruh situs katalis penuh, menambah reaktan tidak lagi mempercepat laju reaksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$r = \frac{V_{\max} [S]}{K_m + [S]} \xrightarrow{[S] \gg K_m} V_{\max}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada metabolisme obat tertentu (mis. etanol) ketika enzim jenuh, konsentrasi turun linier dengan laju konstan per jam. Latihan: Apa yang terjadi saat $[S] \ll K_m$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jembatan menuju kinetika Michaelis–Menten di Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan fenomena nyata orde nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira laju konstan berlaku hingga nol tanpa transisi ke orde satu.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pembentukan produk orde nol</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menghitung $[B](t) = [B]_0 + k_0 t$ selama reaktan masih tersedia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencocokkan kurva naik linier produk dan batas datarnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghitung $[B](t) = [B]_0 + k_0 t$ selama reaktan masih tersedia. Mencocokkan kurva naik linier produk dan batas datarnya. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Begitu reaktan $A$ habis pada $t_{\text{habis}}$, konsentrasi produk $B$ langsung mendatar konstan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$[B](t) = [B]_0 + \min(k_0 t,\; [A]_0)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $[B]_0=0, [A]_0=2,0, k_0=0,1$, produk mencapai 2,0 M tepat di menit ke-20 lalu mendatar seterusnya. Latihan: Tulis grafik sketsa $[A](t)$ dan $[B](t)$ berpasangan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga kekekalan massa $[A]+[B]=[A]_0$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Format sama dipakai pada Bab 10–11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar $[B]$ terus naik setelah menit ke-20.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan tanda uji orde nol</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Tiga identitas utama untuk mengenali data orde nol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu kemiringan konstan, $t_{1/2} \propto [A]_0$, dan waktu habis berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga identitas utama untuk mengenali data orde nol. Kemiringan konstan, $t_{1/2} \propto [A]_0$, dan waktu habis berhingga. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cek rasio dua waktu paruh berurutan langsung membedakan orde 0, 1, dan 2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$t_{1/2}^{(2)} = \frac{1}{2} t_{1/2}^{(1)} \implies \text{orde nol}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika penurunan 100% ke 50% butuh 10 menit dan 50% ke 25% butuh 5 menit, rasionya tepat $1/2$ (orde nol). Latihan: Bandingkan rasio tersebut untuk orde 1 dan 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Alat diagnostik cepat tanpa regresi rumit.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan orde nol.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa perubahan waktu paruh pada data beruntun.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Reaksi orde dua sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan reaksi orde dua sederhana sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 10: Reaksi Orde Satu</h2></summary>
+<p><strong>Catatan:</strong> Model eksponensial universal untuk peluruhan radioaktif, kimia, dan farmakokinetika.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. PD dan solusi eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menyelesaikan $d[A]/dt = -k_1[A]$ menjadi $[A](t) = [A]_0 e^{-k_1 t}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian reaksi orde dua sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung sisa konsentrasi pada waktu $t$ sembarang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam reaksi orde dua sederhana</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Menyelesaikan $d[A]/dt = -k_1[A]$ menjadi $[A](t) = [A]_0 e^{-k_1 t}$. Menghitung sisa konsentrasi pada waktu $t$ sembarang. Rujukan bab: [S1] Ch. 2.1, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reaksi orde dua sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Laju reaksi sebanding langsung dengan jumlah reaktan yang masih tersisa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$[A](t) = [A]_0 e^{-k_1 t}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reaksi orde dua sederhana yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan $[A]_0=2,0$ M dan $k_1=0,05$/menit: pada $t=20$ menit tersisa $0,7358$ M, pada $t=40$ menit tersisa $0,2707$ M. Latihan: Hitung konversi $X$ di $t=20$ menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reaksi orde dua sederhana. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Struktur identik dengan peluruhan RC dan pendinginan Newton.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian reaksi orde dua sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dapat diterapkan pula pada peluruhan radioaktif.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menukar rumus orde satu menjadi linier.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Waktu paruh konstan $t_{1/2} = \ln 2 / k_1$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Membuktikan ketidaktergantungan $t_{1/2}$ terhadap $[A]_0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian reaksi orde dua sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung jumlah waktu paruh yang dibutuhkan untuk mencapai konversi target.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam reaksi orde dua sederhana</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Membuktikan ketidaktergantungan $t_{1/2}$ terhadap $[A]_0$. Menghitung jumlah waktu paruh yang dibutuhkan untuk mencapai konversi target. Rujukan bab: [S1] Ch. 2.1, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di reaksi orde dua sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hanya reaksi orde satu yang memiliki waktu paruh konstan sepanjang proses.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$t_{1/2} = \frac{\ln 2}{k_1} \approx \frac{0,6931}{k_1}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $k_1=0,05$/menit, $t_{1/2} \approx 13,86$ menit baik saat mulai dari $2,0$ M maupun dari $0,2$ M! Latihan: Berapa menit untuk mencapai konversi 93,75% (4 kali waktu paruh)?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reaksi orde dua sederhana. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sangat berguna pada perhitungan dosis obat dan karbon-14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian reaksi orde dua sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam reaksi orde dua sederhana</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada reaksi orde dua sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi reaksi orde dua sederhana diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reaksi orde dua sederhana. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan reaksi orde dua sederhana dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian reaksi orde dua sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam reaksi orde dua sederhana</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada reaksi orde dua sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reaksi orde dua sederhana. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian reaksi orde dua sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam reaksi orde dua sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam reaksi orde dua sederhana</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun neraca, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (latihan menyusun neraca) diurai lebih dulu, sebab kekeliruan pada reaksi orde dua sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun neraca.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun neraca, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang reaksi orde dua sederhana yang memuat latihan menyusun neraca: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada latihan menyusun neraca baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun neraca diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun neraca, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam reaksi orde dua sederhana. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung dengan Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun neraca ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira konsentrasi awal dua kali lipat menggandakan waktu paruh.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Waktu mencapai konversi 90% dan 99%</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menghitung $t_{90} = \ln(10)/k_1$ dan $t_{99} = \ln(100)/k_1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian reaksi orde dua sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa laju proses dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam reaksi orde dua sederhana.</p>
-
+  <p>Pembaca mampu menunjukkan bahwa $t_{99} = 2 t_{90}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam reaksi orde dua sederhana</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Menghitung $t_{90} = \ln(10)/k_1$ dan $t_{99} = \ln(100)/k_1$. Menunjukkan bahwa $t_{99} = 2 t_{90}$. Rujukan bab: [S1] Ch. 2.1, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa laju proses sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada reaksi orde dua sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Menghilangkan 9% terakhir (90% ke 99%) butuh waktu tepat sama dengan menghilangkan 90% pertama!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa laju proses diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa laju proses pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$t_{90\%} = \frac{\ln 10}{k_1} \approx \frac{2,303}{k_1}, \qquad t_{99\%} = 2\,t_{90\%}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa laju proses dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada memeriksa laju proses, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa laju proses yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa laju proses dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $k_1=0,05$/menit, konversi 90% tercapai di $46,1$ menit dan 99% di $92,1$ menit. Latihan: Hitung waktu mencapai konversi 99,9%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini reaksi orde dua sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pelajaran praktis dalam pemurnian dan pembersihan limbah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun neraca" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal reaksi orde dua sederhana untuk dipakai pada bab berikutnya, "Waktu-paruh reaksi". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa laju proses sebagai bahan mentahnya.</p>
+  <p>Mengungkap mahalnya mengejar konversi mendekati 100%.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka sisa 10% selesai dalam 1/9 waktu.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Pembentukan produk orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menghitung $[B](t) = [A]_0(1 - e^{-k_1 t})$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi kekekalan $[A](t) + [B](t) = [A]_0$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghitung $[B](t) = [A]_0(1 - e^{-k_1 t})$. Memverifikasi kekekalan $[A](t) + [B](t) = [A]_0$. Rujukan bab: [S1] Ch. 2.1, [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Produk tumbuh cepat di awal lalu melandai asimtotik mendekati $[A]_0$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$[B](t) = [A]_0(1 - e^{-k_1 t})$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $t=20$ menit dengan $[A]_0=2,0, k_1=0,05$: $[A]=0,7358$ M dan $[B]=1,2642$ M (jumlah tepat $2,0000$ M). Latihan: Kapan $[A](t) = [B](t)$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi reaksi satu arah tak bolak-balik ($A \to B$).</p>
+  <h4>Keterkaitan</h4>
+  <p>Reaksi reversibel dibahas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar kurva produk naik lurus tanpa melandai.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh peluruhan obat (farmakokinetika)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menentukan selang pemberian dosis dari waktu paruh eliminasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan $[C](t) = C_0 e^{-k_e t}$ untuk obat intravena tunggal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menentukan selang pemberian dosis dari waktu paruh eliminasi. Menerapkan $[C](t) = C_0 e^{-k_e t}$ untuk obat intravena tunggal. Rujukan bab: [S1] Ch. 2.1, [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tubuh mengeliminasi banyak obat mengikuti kinetika orde satu dengan $t_{1/2}$ karakteristik tiap senyawa.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$k_e = \frac{\ln 2}{t_{1/2}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Obat dengan $t_{1/2}=6$ jam ($k_e \approx 0,1155$/jam) menyisakan 25% dosis awal setelah 12 jam. Latihan: Berapa sisa persen setelah 18 jam?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi lintas disiplin biomedis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan keuniversalan PD orde satu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh obat hilang total tepat pada $t=t_{1/2}$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Waktu-paruh reaksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan waktu-paruh reaksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian waktu-paruh reaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam waktu-paruh reaksi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu-paruh reaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu-paruh reaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian waktu-paruh reaksi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 11: Reaksi Orde Dua</h2></summary>
+<p><strong>Catatan:</strong> Persamaan non-linier terpisahkan $d[A]/dt = -k_2[A]^2$ dan perlambatan ekor panjang.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Solusi terintegrasi $1/[A] = 1/[A]_0 + k_2 t$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Pemisahan variabel menghasilkan hubungan linier untuk kebalikan konsentrasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian waktu-paruh reaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $[A](t) = [A]_0 / (1 + k_2 [A]_0 t)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam waktu-paruh reaksi</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemisahan variabel menghasilkan hubungan linier untuk kebalikan konsentrasi. Menghitung $[A](t) = [A]_0 / (1 + k_2 [A]_0 t)$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada waktu-paruh reaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Grafik $1/[A]$ terhadap $t$ membentuk garis lurus bergradien positif $k_2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\frac{1}{[A](t)} = \frac{1}{[A]_0} + k_2 t$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu-paruh reaksi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan $[A]_0=2,0$ M dan $k_2=0,05\text{ M}^{-1}\text{menit}^{-1}$: pada $t=20$ menit diperoleh $[A] = 2/(1+2) = 0,6667$ M. Latihan: Hitung $[A]$ di $t=50$ menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu-paruh reaksi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus tipe $2A \to P$ atau $A+B \to P$ dengan $[A]_0=[B]_0$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperlihatkan perilaku non-linier pertama.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa pangkat dua sehingga memakai eksponensial.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Waktu paruh orde dua</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Rumus $t_{1/2} = 1/(k_2 [A]_0)$ berbanding terbalik dengan $[A]_0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian waktu-paruh reaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan setiap paruh berikutnya memakan waktu dua kali lebih lama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam waktu-paruh reaksi</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Rumus $t_{1/2} = 1/(k_2 [A]_0)$ berbanding terbalik dengan $[A]_0$. Membuktikan setiap paruh berikutnya memakan waktu dua kali lebih lama. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu-paruh reaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Konsentrasi awal tinggi membuat reaksi orde dua melesat cepat di awal namun sangat lamban di ekor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$t_{1/2} = \frac{1}{k_2 [A]_0}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu-paruh reaksi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $[A]_0=2,0, k_2=0,05$: dari $2,0$ ke $1,0$ M butuh 10,0 menit, lalu dari $1,0$ ke $0,5$ M butuh 20,0 menit! Latihan: Berapa menit dari $0,5$ ke $0,25$ M?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu-paruh reaksi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kebalikan langsung sifat orde nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan waktu-paruh reaksi dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian waktu-paruh reaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam waktu-paruh reaksi</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu-paruh reaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu-paruh reaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa laju proses</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian waktu-paruh reaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa laju proses dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam waktu-paruh reaksi</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa laju proses dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada waktu-paruh reaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa laju proses bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa laju proses dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu-paruh reaksi diambil kasus yang memuat memeriksa laju proses, lalu memeriksa laju proses dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa laju proses dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa laju proses harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu-paruh reaksi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal waktu-paruh reaksi untuk dipakai pada bab berikutnya, "Tabel laju proses". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan waktu-paruh reaksi dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kunci diagnostik tiga orde di subbab 11.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa laju proses, kekeliruan khas pembaca adalah tertukar antara memeriksa laju proses dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira waktu paruh kedua sama dengan waktu paruh pertama.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Reaksi bimolekular $[A]_0 \neq [B]_0$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Integrasi pecahan parsial untuk $A+B \to P$ tak ekimolar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis persamaan dalam konversi $x$ dan mengenali rasio konsentrasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Integrasi pecahan parsial untuk $A+B \to P$ tak ekimolar. Menulis persamaan dalam konversi $x$ dan mengenali rasio konsentrasi. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila salah satu reaktan jauh berlebih ($[B]_0 \gg [A]_0$), reaksi menyusut menjadi <em>pseudo-first-order</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{1}{[B]_0 - [A]_0}\ln\frac{[A]_0 [B](t)}{[B]_0 [A](t)} = k_2 t$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $[B]_0=10$ M sedangkan $[A]_0=0,1$ M, selama reaksi $[B]$ hampir konstan di 10 M sehingga $k_{\text{eff}} \approx 10k_2$ (orde satu semu). Latihan: Sebutkan syarat kapan $[B]$ boleh dianggap tetap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik penyederhanaan populer di laboratorium kimia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari pecahan parsial panjang saat eksperimen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus $1/[A]$ saat $[A]_0 \neq [B]_0$.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan grafik orde 0, 1, dan 2</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menjajarkan kurva $[A](t)$ mulai dari titik $[A]_0$ dan laju awal sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan kecepatan habis: orde 0 tercepat, orde 1 sedang, orde 2 paling lambat di ekor.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menjajarkan kurva $[A](t)$ mulai dari titik $[A]_0$ dan laju awal sama. Membedakan kecepatan habis: orde 0 tercepat, orde 1 sedang, orde 2 paling lambat di ekor. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $t$ besar, reaksi orde dua memiliki ekor sisa paling panjang dibanding orde 1 dan orde 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$t_{1/2}^{(2)} / t_{1/2}^{(1)}: \; \text{orde 0 } (0,5), \; \text{orde 1 } (1,0), \; \text{orde 2 } (2,0)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $[A]_0=2,0$ dan laju paruh pertama sama (10 menit): paruh kedua adalah 5 menit (orde 0), 10 menit (orde 1), dan 20 menit (orde 2). Latihan: Bandingkan sisa pada $t=20$ menit untuk ketiga orde.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan paling mudah diingat dalam kinetika dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup perbandingan tiga orde tunggal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar rasio waktu paruh antara orde 0 dan orde 2.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh aplikasi pengolahan limbah orde dua</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Reaksi koagulasi atau fotokatalisis tertentu dengan ekor konsentrasi rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung waktu ekstra yang dibutuhkan saat konsentrasi mendekati baku mutu.</p>
+  <h4>Poin bahasan</h4>
+  <p>Reaksi koagulasi atau fotokatalisis tertentu dengan ekor konsentrasi rendah. Menghitung waktu ekstra yang dibutuhkan saat konsentrasi mendekati baku mutu. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena peluruhan melambat drastis di konsentrasi rendah, waktu reaktor membesar tajam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$t_{90\%} = \frac{9}{k_2 [A]_0}, \qquad t_{99\%} = \frac{99}{k_2 [A]_0}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Konversi 90% butuh 90 menit ($9/0,1$), namun menembus 99% butuh <strong>990 menit</strong> (11× lebih lama!). Latihan: Bandingkan rasio $t_{99}/t_{90}$ terhadap orde 1 (2×).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Wawasan biaya besar untuk pemurnian limbah sangat encer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan dampak matematis pangkat dua.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menaikkan konversi 90% ke 99% hanya butuh dua kali lipat waktu.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Tabel laju proses</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui kolom proses; Kolom bentuk laju; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel laju proses sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom proses</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom proses secara tepat dalam rangkaian tabel laju proses. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom proses dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom proses dalam tabel laju proses</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom proses sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (kolom proses) diurai lebih dulu, sebab kekeliruan pada tabel laju proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom proses diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom proses pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom proses dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada kolom proses, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom proses yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom proses dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel laju proses dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom bentuk laju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom proses meletakkan bekal bagi seluruh rangkaian tabel laju proses. Ke depan, hasilnya diteruskan ke "Kolom bentuk laju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom proses sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 12: Reaksi Seri $A \to B \to C$</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis profil konsentrasi zat antara (<em>intermediate</em>) $B$ untuk memaksimalkan hasil.</p>
 
   <details>
-  <summary><h3>B. Kolom bentuk laju</h3></summary>
-
+  <summary><h3>A. Sistem persamaan reaksi berantai</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Tiga PD terkopel: $A'=-k_A A$, $B'=k_A A - k_B B$, $C'=k_B B$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bentuk laju secara tepat dalam rangkaian tabel laju proses. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom bentuk laju dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan kekekalan total $[A]+[B]+[C]=[A]_0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom bentuk laju dalam tabel laju proses</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Tiga PD terkopel: $A'=-k_A A$, $B'=k_A A - k_B B$, $C'=k_B B$. Membuktikan kekekalan total $[A]+[B]+[C]=[A]_0$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom bentuk laju dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Istilah penyusunnya — kolom bentuk laju — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel laju proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Zat antara $B$ dibentuk dari $A$ sekaligus dikonsumsi menjadi $C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom bentuk laju bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom bentuk laju dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$[A] + [B] + [C] = [A]_0$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel laju proses diambil kasus yang memuat kolom bentuk laju, lalu kolom bentuk laju dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom bentuk laju dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom bentuk laju harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Saat $A$ habis ($[A] \to 0$) dan $B$ terkonversi penuh, seluruh massa awal berpindah ke produk akhir $C$. Latihan: Verifikasi jumlah ketiga ruas kanan PD sama dengan 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel laju proses. Ruang subbab sebelumnya ("Kolom proses") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Identik secara matematis dengan tangki seri Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom proses" sebagai bekal masuk; tanpa bekal itu, kolom bentuk laju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel laju proses dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel laju proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel laju proses</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel laju proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel laju proses. Ruang subbab sebelumnya ("Kolom bentuk laju") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bentuk laju" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <p>Memanfaatkan kembali rumus analitik yang sama.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pengisian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel laju proses. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa suku negatif $-k_B[B]$ pada persamaan $[B]'$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Waktu puncak zat antara $t_{\max}$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Mencari waktu optimal menghentikan reaksi untuk memanen $B$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel laju proses. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $t_{\max} = \frac{\ln(k_A/k_B)}{k_A - k_B}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel laju proses</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mencari waktu optimal menghentikan reaksi untuk memanen $B$. Menghitung $t_{\max} = \frac{\ln(k_A/k_B)}{k_A - k_B}$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel laju proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai $t_{\max}$ bergantung hanya pada $k_A$ dan $k_B$, tidak bergantung pada $[A]_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$t_{\max} = \frac{\ln(k_A / k_B)}{k_A - k_B}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel laju proses yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $k_A=0,1$ dan $k_B=0,05$/menit, puncak $B$ terjadi tepat di $t_{\max} = 13,86$ menit. Latihan: Tentukan $t_{\max}$ jika nilai $k_A$ dan $k_B$ ditukar ($0,05$ dan $0,1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel laju proses. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wajib dihentikan tepat waktu jika $B$ adalah produk utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mirip Bab 7.C namun berorientasi optimasi panen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan $k_A-k_B$ yang menyebabkan galat besar pada $\ln$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Konsentrasi puncak $[B]_{\max}$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Evaluasi rendemen maksimum produk antara $B$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel laju proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan rendemen saat $k_A \gg k_B$ vs $k_A \ll k_B$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tabel laju proses</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Evaluasi rendemen maksimum produk antara $B$. Membandingkan rendemen saat $k_A \gg k_B$ vs $k_A \ll k_B$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel laju proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Semakin besar rasio $k_A / k_B$, semakin tinggi puncak panen $B$ sebelum terkikis menjadi $C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$[B]_{\max} = [A]_0 \left(\frac{k_B}{k_A}\right)^{k_B / (k_A - k_B)}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel laju proses diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $k_A=0,1, k_B=0,05, [A]_0=1,0$: $[B]_{\max} = 0,5^1 = 0,500$ M (rendemen 50%!). Latihan: Hitung $[B]_{\max}$ jika $k_A=1,0, k_B=0,1$ ($\approx 77\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel laju proses. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pelajaran dasar optimasi selektivitas di industri kimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel laju proses untuk dipakai pada bab berikutnya, "Kesalahan umum model termal kimia". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel laju proses dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kaitkan dengan katalis selektif.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menaikkan suhu yang mempercepat keduanya otomatis menaikkan panen $B$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Aproksimasi keadaan tunak semu (SSA)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Saat $k_B \gg k_A$, $[B]$ sangat kecil dan hampir konstan ($d[B]/dt \approx 0$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyederhanakan $[B] \approx (k_A/k_B)[A]$ sehingga $d[C]/dt \approx k_A[A]$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Saat $k_B \gg k_A$, $[B]$ sangat kecil dan hampir konstan ($d[B]/dt \approx 0$). Menyederhanakan $[B] \approx (k_A/k_B)[A]$ sehingga $d[C]/dt \approx k_A[A]$. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat tahap kedua jauh lebih cepat dari pertama, reaksi total dikendalikan sepenuhnya oleh $k_A$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{d[B]}{dt} \approx 0 \implies [B] \approx \frac{k_A}{k_B}[A]$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $k_A=0,01$ dan $k_B=1,0$, puncak $B$ tidak pernah melebihi 1% dari $[A]_0$ dan produk $C$ tumbuh seperti reaksi orde satu $k_A$. Latihan: Kapan SSA tidak sah dipakai?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik penyederhanaan kunci pada kimia fisik dan biokimia.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jangan digunakan tepat di sekitar $t=0$.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan SSA saat $k_A$ dan $k_B$ hampir setara.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kasus batas $k_A = k_B$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menangani titik singgung tanpa pembagian nol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggunakan $[B](t) = [A]_0 k t\,e^{-kt}$ dan $[B]_{\max} = [A]_0/e \approx 0,368[A]_0$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menangani titik singgung tanpa pembagian nol. Menggunakan $[B](t) = [A]_0 k t\,e^{-kt}$ dan $[B]_{\max} = [A]_0/e \approx 0,368[A]_0$. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila kedua laju sama persis, rendemen maksimum produk antara tepat $1/e \approx 36,8\%$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$[B]_{\max} = \frac{[A]_0}{e} \approx 0,368\,[A]_0$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $k_A=k_B=0,1$/menit dan $[A]_0=2,0$ M, puncak terjadi di $t=10$ menit sebesar $0,736$ M. Latihan: Cek kesamaan dengan Bab 7.B.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup kasus reaksi seri secara lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan masuk reaksi reversibel Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghitung $\ln(1)/0$ dengan rumus umum.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Kesalahan umum model termal kimia</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui salah tanda selisih suhu; Lupa laju aliran masuk; Salah orde reaksi; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum model termal kimia sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Salah tanda selisih suhu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda selisih suhu secara tepat dalam rangkaian kesalahan umum model termal kimia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah tanda selisih suhu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tanda selisih suhu dalam kesalahan umum model termal kimia</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tanda selisih suhu sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (salah tanda selisih suhu) diurai lebih dulu, sebab kekeliruan pada kesalahan umum model termal kimia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah tanda selisih suhu diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah tanda selisih suhu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tanda selisih suhu dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada salah tanda selisih suhu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah tanda selisih suhu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah tanda selisih suhu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model termal kimia. Ruang subbab berikutnya ("Lupa laju aliran masuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah tanda selisih suhu meletakkan bekal bagi seluruh rangkaian kesalahan umum model termal kimia. Ke depan, hasilnya diteruskan ke "Lupa laju aliran masuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah tanda selisih suhu sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 13: Reaksi Reversibel dan Paralel</h2></summary>
+<p><strong>Catatan:</strong> Kesetimbangan dinamis $A \rightleftharpoons B$ serta persaingan jalur $A \to B$ vs $A \to C$.</p>
 
   <details>
-  <summary><h3>B. Lupa laju aliran masuk</h3></summary>
-
+  <summary><h3>A. Reaksi reversibel orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Sistem $A' = -k_f A + k_r B$ dengan kekekalan $A+B=A_0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa laju aliran masuk secara tepat dalam rangkaian kesalahan umum model termal kimia. Pada akhir subbab, pembaca sanggup membedakan lupa laju aliran masuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum model termal kimia.</p>
-
+  <p>Pembaca mampu menurunkan konstanta laju relaksasi efektif $k_{\text{eff}} = k_f + k_r$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa laju aliran masuk dalam kesalahan umum model termal kimia</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sistem $A' = -k_f A + k_r B$ dengan kekekalan $A+B=A_0$. Menurunkan konstanta laju relaksasi efektif $k_{\text{eff}} = k_f + k_r$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa laju aliran masuk sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — lupa laju aliran masuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum model termal kimia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Reaksi bolak-balik mendekati kesetimbangan lebih cepat karena kedua laju $k_f$ dan $k_r$ bekerja bersamaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa laju aliran masuk diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa laju aliran masuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$[A](t) = [A]_{\text{eq}} + ([A]_0 - [A]_{\text{eq}})e^{-(k_f + k_r)t}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa laju aliran masuk dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada lupa laju aliran masuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa laju aliran masuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa laju aliran masuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan $k_f=0,06, k_r=0,04$/menit dan $[A]_0=1,0$ M: $k_{\text{eff}}=0,10$/menit dan $[A]_{\text{eq}} = 0,4$ M ($K=k_f/k_r=1,5$). Latihan: Hitung $[B]_{\text{eq}}$ dan waktu mencapai 0,5 M.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum model termal kimia. Ruang subbab sebelumnya ("Salah tanda selisih suhu") dan subbab berikutnya ("Salah orde reaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dasar termodinamika kesetimbangan kimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda selisih suhu" sebagai bekal masuk; tanpa bekal itu, lupa laju aliran masuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah orde reaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa laju aliran masuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah orde reaksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah orde reaksi secara tepat dalam rangkaian kesalahan umum model termal kimia. Pada akhir subbab, pembaca sanggup membedakan salah orde reaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum model termal kimia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah orde reaksi dalam kesalahan umum model termal kimia</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah orde reaksi, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (salah orde reaksi) diurai lebih dulu, sebab kekeliruan pada kesalahan umum model termal kimia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah orde reaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah orde reaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum model termal kimia yang memuat salah orde reaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada salah orde reaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah orde reaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah orde reaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model termal kimia. Ruang subbab sebelumnya ("Lupa laju aliran masuk") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa laju aliran masuk" sebagai bekal masuk; tanpa bekal itu, salah orde reaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum model termal kimia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum model termal kimia</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model termal kimia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum model termal kimia diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum model termal kimia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah orde reaksi") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah orde reaksi" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum model termal kimia dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Struktur kembali identik dengan pendinginan Newton.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap laju pendekatan adalah $k_f - k_r$ alih-alih $k_f + k_r$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
+  <summary><h3>B. Konstanta kesetimbangan $K = k_f / k_r$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menghubungkan kinetika (laju) dengan termodinamika (posisi akhir).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian kesalahan umum model termal kimia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun neraca — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $K = [B]_{\text{eq}} / [A]_{\text{eq}}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam kesalahan umum model termal kimia</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Menghubungkan kinetika (laju) dengan termodinamika (posisi akhir). Menghitung $K = [B]_{\text{eq}} / [A]_{\text{eq}}$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun neraca dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun neraca — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum model termal kimia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saat kesetimbangan tercapai, laju maju tepat sama dengan laju mundur ($k_f[A]_{\text{eq}} = k_r[B]_{\text{eq}}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun neraca bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun neraca dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$K = \frac{k_f}{k_r} = \frac{[B]_{\text{eq}}}{[A]_{\text{eq}}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum model termal kimia diambil kasus yang memuat latihan menyusun neraca, lalu latihan menyusun neraca dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun neraca dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun neraca harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada contoh 13.A, $[B]_{\text{eq}}=0,6$ M dan $[A]_{\text{eq}}=0,4$ M sehingga $K=1,5$. Latihan: Apa dampak katalis terhadap nilai $K$ vs $k_{\text{eff}}$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum model termal kimia. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Katalis mempercepat $k_f$ dan $k_r$ sama rata tanpa menggeser $K$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum model termal kimia dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjembatani PD dengan termodinamika.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun neraca, kekeliruan khas pembaca adalah tertukar antara latihan menyusun neraca dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira katalis dapat menaikkan konversi kesetimbangan.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Reaksi paralel (kompetitif)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Sistem $A' = -(k_1 + k_2)A$, $B' = k_1 A$, $C' = k_2 A$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian kesalahan umum model termal kimia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa laju proses tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung rasio produk $[B]/[C] = k_1/k_2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam kesalahan umum model termal kimia</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sistem $A' = -(k_1 + k_2)A$, $B' = k_1 A$, $C' = k_2 A$. Menghitung rasio produk $[B]/[C] = k_1/k_2$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa laju proses, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — memeriksa laju proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model termal kimia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Seluruh masa lalu konsentrasi tidak memengaruhi rasio hasil bila kedua jalur berorde sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa laju proses.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa laju proses, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\frac{[B](t)}{[C](t)} = \frac{k_1}{k_2} \quad (\text{bila } [B]_0=[C]_0=0)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum model termal kimia yang memuat memeriksa laju proses: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada memeriksa laju proses baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa laju proses diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa laju proses, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila $k_1=0,08$ (produk diinginkan) dan $k_2=0,02$ (sampingan), selektivitas ke $B$ selalu tetap 80% sepanjang waktu. Latihan: Hitung waktu paruh berkurangnya $A$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model termal kimia. Ruang subbab sebelumnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dasar optimasi katalis selektif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun neraca" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum model termal kimia untuk dipakai pada bab berikutnya, "Latihan pendinginan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dapat langsung dibandingkan dengan reaksi seri Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung rasio hanya setelah $t$ tak hingga.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Selektivitas pada orde berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Ketika produk diinginkan berorde 1 ($k_1 A$) dan sampingan berorde 2 ($k_2 A^2$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan strategi menjaga konsentrasi $[A]$ tetap rendah agar selektivitas tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ketika produk diinginkan berorde 1 ($k_1 A$) dan sampingan berorde 2 ($k_2 A^2$). Menentukan strategi menjaga konsentrasi $[A]$ tetap rendah agar selektivitas tinggi. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio laju $r_1/r_2 = k_1/(k_2[A])$ membesar saat $[A]$ dijaga rendah.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{r_1}{r_2} = \frac{k_1}{k_2 [A]}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menurunkan $[A]$ dari 1,0 M ke 0,1 M langsung menaikkan rasio laju pembentukan produk diinginkan sebesar <strong>10 kali lipat</strong>! Latihan: Mengapa reaktor CSTR lebih unggul untuk kasus ini?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pelajaran penting rekayasa proses industri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kinetika ke pilihan jenis reaktor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu memulai reaksi dengan konsentrasi reaktan setinggi mungkin.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan pola kinetika gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Membedakan ciri kurva seri, reversibel, dan paralel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu pemetaan skema $\to$ perilaku $[A], [B], [C]$ di $t \to \infty$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Membedakan ciri kurva seri, reversibel, dan paralel. Pemetaan skema $\to$ perilaku $[A], [B], [C]$ di $t \to \infty$. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada seri, $B$ punya puncak; pada reversibel, $A$ berhenti di atas nol; pada paralel, $B/C$ konstan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Seri: } B_{\max}; \; \text{Reversibel: } A_{\text{eq}} \gt 0; \; \text{Paralel: } B/C = k_1/k_2$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan sekali melihat data $A$ berhenti mendatar di 0,4 M tanpa habis, analis langsung menduga reaksi reversibel. Latihan: Bagaimana membedakan paralel dari seri lewat kurva $[B](t)$?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup blok jaringan reaksi orde satu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan masuk Bab 14 (Arrhenius &amp; CSTR).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan reaksi macet padahal sudah mencapai kesetimbangan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan pendinginan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui soal suhu awal berbeda; Soal lingkungan berubah; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan pendinginan sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 14: Persamaan Arrhenius dan Reaktor Kontinu</h2></summary>
+<p><strong>Catatan:</strong> Pengaruh suhu terhadap $k(T)$ dan penggabungan neraca massa dengan kinetika.</p>
 
   <details>
-  <summary><h3>A. Soal suhu awal berbeda</h3></summary>
-
+  <summary><h3>A. Persamaan Arrhenius $k(T) = A e^{-E_a/(RT)}$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menghitung lonjakan laju reaksi akibat kenaikan suhu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal suhu awal berbeda secara tepat dalam rangkaian latihan pendinginan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal suhu awal berbeda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menentukan rasio $k(T_2)/k(T_1)$ dari energi aktivasi $E_a$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal suhu awal berbeda dalam latihan pendinginan</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Menghitung lonjakan laju reaksi akibat kenaikan suhu. Menentukan rasio $k(T_2)/k(T_1)$ dari energi aktivasi $E_a$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal suhu awal berbeda sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — soal suhu awal berbeda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pendinginan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Energi aktivasi $E_a$ menentukan seberapa peka laju reaksi terhadap kenaikan suhu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal suhu awal berbeda diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal suhu awal berbeda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\ln\left(\frac{k_2}{k_1}\right) = -\frac{E_a}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal suhu awal berbeda dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada soal suhu awal berbeda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal suhu awal berbeda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal suhu awal berbeda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $E_a=50$ kJ/mol ($R=8,314$ J/mol·K), menaikkan suhu dari $298$ K ($25^\circ$C) ke $308$ K ($35^\circ$C) menggandakan $k$ sekitar $1,93\times$! Latihan: Cek mengapa suhu wajib dalam Kelvin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pendinginan. Ruang subbab berikutnya ("Soal lingkungan berubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aturan praktis: naik $10^\circ$C sering menggandakan laju reaksi sekitar 2×.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal suhu awal berbeda meletakkan bekal bagi seluruh rangkaian latihan pendinginan. Ke depan, hasilnya diteruskan ke "Soal lingkungan berubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal suhu awal berbeda sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 1–4 (termal) dengan Bab 8–13 (kimia).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal suhu awal berbeda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pendinginan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan suhu Celsius langsung ke persamaan Arrhenius.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal lingkungan berubah</h3></summary>
-
+  <summary><h3>B. Menentukan $E_a$ dari plot Arrhenius</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Kemiringan grafik $\ln k$ terhadap $1/T$ adalah $-E_a/R$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lingkungan berubah secara tepat dalam rangkaian latihan pendinginan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal lingkungan berubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengekstrak energi aktivasi dari minimal dua percobaan berbeda suhu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lingkungan berubah dalam latihan pendinginan</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kemiringan grafik $\ln k$ terhadap $1/T$ adalah $-E_a/R$. Mengekstrak energi aktivasi dari minimal dua percobaan berbeda suhu. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal lingkungan berubah, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — soal lingkungan berubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pendinginan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Plot $\ln k$ vs $1/T$ melinearkan persamaan Arrhenius eksponensial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal lingkungan berubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal lingkungan berubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\ln k = \ln A - \frac{E_a}{R} \cdot \frac{1}{T}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan pendinginan yang memuat soal lingkungan berubah: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada soal lingkungan berubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal lingkungan berubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal lingkungan berubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila kemiringan terukur $-6.000$ K, maka $E_a = 6.000 \times 8,314 \approx 49,9$ kJ/mol. Latihan: Hitung $E_a$ bila kemiringan $-8.500$ K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pendinginan. Ruang subbab sebelumnya ("Soal suhu awal berbeda") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memastikan satuan $E_a$ selaras (kJ/mol vs J/mol).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal suhu awal berbeda" sebagai bekal masuk; tanpa bekal itu, soal lingkungan berubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan pendinginan. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan pendinginan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan pendinginan</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pendinginan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pendinginan. Ruang subbab sebelumnya ("Soal lingkungan berubah") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lingkungan berubah" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Terhubung ke teknik linearisasi Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pendinginan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggambar $\ln k$ terhadap $T$ bukan $1/T$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>C. Reaktor CSTR orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menggabungkan tangki campuran (Bab 5) dengan reaksi orde satu (Bab 10).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan pendinginan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan konversi tunak $X = \frac{k\tau}{1 + k\tau}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan pendinginan</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Menggabungkan tangki campuran (Bab 5) dengan reaksi orde satu (Bab 10). Menurunkan konversi tunak $X = \frac{k\tau}{1 + k\tau}$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pendinginan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada reaktor kontinu bervolume tetap, aliran dan reaksi berlangsung serentak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$V\frac{d[A]}{dt} = r([A]_{\text{in}} - [A]) - k V [A]$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan pendinginan yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $\tau=20$ menit dan $k=0,05$/menit ($k\tau=1$), konversi tunak CSTR adalah $X = 1/(1+1) = 50\%$ (bandingkan <em>batch</em> di 20 menit: $63,2\%$). Latihan: Hitung $\tau$ agar konversi CSTR mencapai 90% ($k\tau=9$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pendinginan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sintesis langsung Bab 5 dan Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sangat penting bagi industri proses.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan konversi CSTR sama dengan reaktor batch pada waktu tinggal sama.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>D. Mengapa suhu bisa memicu <em>thermal runaway</em></h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Umpan balik positif antara reaksi eksotermik dan hukum Arrhenius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian latihan pendinginan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa laju proses dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memahami secara kualitatif bahwa panas reaksi menaikkan $T$, menaikkan $k$, lalu menaikkan panas makin cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam latihan pendinginan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Umpan balik positif antara reaksi eksotermik dan hukum Arrhenius. Memahami secara kualitatif bahwa panas reaksi menaikkan $T$, menaikkan $k$, lalu menaikkan panas makin cepat. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa laju proses sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa laju proses — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pendinginan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika kapasitas pendinginan Newton $hA(T-T_a)$ kalah dari pembangkitan panas eksponensial, suhu melonjak liar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa laju proses diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa laju proses pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$Q_{\text{panas}}(T) = (-\Delta H) k(T) V [A] \;\text{vs}\; Q_{\text{dingin}}(T) = hA(T - T_a)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa laju proses dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada memeriksa laju proses, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa laju proses yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa laju proses dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Kurva S pembangkitan panas memotong garis lurus pendinginan di 1 atau 3 titik; titik tengah bersifat tak stabil! Latihan: Apa dua cara rekayasa mencegah <em>runaway</em>?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pendinginan. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengantar keselamatan proses kimia.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan pendinginan untuk dipakai pada bab berikutnya, "Latihan kinetika". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa laju proses sebagai bahan mentahnya.</p>
+  <p>Menghubungkan seluruh tema Buku 40.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kenaikan suhu kecil selalu teredam aman oleh pendingin.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Ringkasan kopel termal–kimia</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Peta hubungan antara suhu, laju, dan aliran massa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun urutan pemodelan lengkap: neraca massa $\to$ laju Arrhenius $\to$ neraca energi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Peta hubungan antara suhu, laju, dan aliran massa. Menyusun urutan pemodelan lengkap: neraca massa $\to$ laju Arrhenius $\to$ neraca energi. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga persamaan kopel inilah fondasi simulasi reaktor kimia industri.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Neraca massa} + \text{Arrhenius} + \text{Neraca panas}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dalam desain reaktor nyata, menaikkan suhu reaktor $10^\circ$C memangkas volume CSTR hampir separuh namun menaikkan risiko reaksi samping. Latihan: Tentukan data minimum untuk menyusun model kopel sederhana.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup pengembangan analitik utama.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membuka jalan ke metode numerik Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan reaksi eksoterm tetap isotermal tanpa pendingin memadai.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan kinetika</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui soal orde satu; Soal orde dua; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan kinetika sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal orde satu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal orde satu secara tepat dalam rangkaian latihan kinetika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal orde satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal orde satu dalam latihan kinetika</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal orde satu dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (soal orde satu) diurai lebih dulu, sebab kekeliruan pada latihan kinetika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal orde satu bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal orde satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kinetika diambil kasus yang memuat soal orde satu, lalu soal orde satu dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal orde satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal orde satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kinetika. Ruang subbab berikutnya ("Soal orde dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal orde satu meletakkan bekal bagi seluruh rangkaian latihan kinetika. Ke depan, hasilnya diteruskan ke "Soal orde dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan kinetika dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 15: Metode Numerik untuk Model Termal dan Kimia</h2></summary>
+<p><strong>Catatan:</strong> Menyelesaikan model non-linier (orde 2, radiasi $T^4$, Arrhenius) secara numerik.</p>
 
   <details>
-  <summary><h3>B. Soal orde dua</h3></summary>
-
+  <summary><h3>A. Metode Euler pada pendinginan Newton</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menulis $T_{n+1} = T_n - k\Delta t(T_n - T_a)$ dan menguji galat langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal orde dua secara tepat dalam rangkaian latihan kinetika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal orde dua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung 2 langkah awal dan syarat kestabilan $k\Delta t \lt 2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal orde dua dalam latihan kinetika</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Menulis $T_{n+1} = T_n - k\Delta t(T_n - T_a)$ dan menguji galat langkah. Menghitung 2 langkah awal dan syarat kestabilan $k\Delta t \lt 2$. Rujukan bab: [S1] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal orde dua dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — soal orde dua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kinetika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Langkah terlalu besar membuat suhu berosilasi melewati $T_a$ secara tidak fisik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal orde dua bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal orde dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$T_{n+1} = T_n - k\Delta t(T_n - T_a), \qquad \text{stabil bila } k\Delta t \lt 2$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kinetika diambil kasus yang memuat soal orde dua, lalu soal orde dua dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal orde dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal orde dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $T_0=90, T_a=25, k=0,0619$ dan $\Delta t=1$ menit, langkah 1 memberi $T_1 = 90 - 0,0619(65) \approx 85,98^\circ$C (eksak $86,10^\circ$C). Latihan: Apa terjadi jika $\Delta t=35$ menit ($k\Delta t \gt 2$)?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kinetika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal orde satu") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cocok untuk validasi cepat dengan kalkulator.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal orde satu" sebagai bekal masuk; tanpa bekal itu, soal orde dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan kinetika dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan kinetika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan kinetika</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan kinetika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kinetika diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan kinetika. Ruang subbab sebelumnya ("Soal orde dua") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal orde dua" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan kinetika dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Untuk akurasi tinggi pakai RK4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan langkah melebihi batas kestabilan $1/k$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>B. RK4 untuk reaksi seri dan radiasi $T^4$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menjaga akurasi tinggi pada sistem non-linier tanpa solusi tertutup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan kinetika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan algoritma RK4 pada $T' = -k_r(T^4 - T_a^4)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan kinetika</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Menjaga akurasi tinggi pada sistem non-linier tanpa solusi tertutup. Menerapkan algoritma RK4 pada $T' = -k_r(T^4 - T_a^4)$. Rujukan bab: [S1] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan kinetika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>RK4 menyelesaikan hampir semua model kimia dan termal rumit dalam hitungan milidetik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$T_{n+1} = T_n + \frac{\Delta t}{6}(k_1 + 2k_2 + 2k_3 + k_4)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kinetika diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk pendinginan suhu tinggi ($1.000$ K ke $300$ K), RK4 dengan $\Delta t=1$ s menghasilkan galat di bawah $0,01$ K. Latihan: Mengapa solusi eksak radiasi $T^4$ sulit dibalik ke $T(t)$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kinetika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar komputasi ilmiah praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan kinetika dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan kinetika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan kinetika</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada latihan kinetika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan kinetika yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan kinetika. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan kinetika untuk dipakai pada bab berikutnya, "Soal cerita kopi yang mendingin". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung dengan Buku 39 Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba menggunakan faktor pengintegrasi pada suku $T^4$.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Menangani kekakuan (<em>stiffness</em>) reaksi kimia</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Saat $k_B \gg k_A$ ($k_B/k_A = 10^4$), solver eksplisit melambat drastis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih metode implisit (<code>BDF</code>/<code>Radau</code>) untuk sistem reaksi cepat–lambat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Saat $k_B \gg k_A$ ($k_B/k_A = 10^4$), solver eksplisit melambat drastis. Memilih metode implisit (<code>BDF</code>/<code>Radau</code>) untuk sistem reaksi cepat–lambat. Rujukan bab: [S1] Ch. 8.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbedaan skala waktu ribuan kali membuat metode eksplisit membuang langkah sangat kecil meski reaksi total berlangsung lambat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Rasio kaku} = \frac{k_{\text{cepat}}}{k_{\text{lambat}}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $k_A=0,01$ dan $k_B=100$, rasio kekakuan $10^4$; solver <code>Radau</code> selesai dalam 20 langkah sementara Euler butuh ratusan ribu langkah! Latihan: Hitung rasio kekakuan pada contoh SSA Bab 12.D.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sangat penting pada simulasi pembakaran dan atmosfer.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dikenalkan di SciPy <code>solve_ivp(..., method='Radau')</code>.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap <code>RK45</code> selalu pilihan terbaik untuk semua reaksi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Cek kekekalan massa dan positifitas numerik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Memastikan $[A]+[B]+[C]=[A]_0$ dan tidak ada konsentrasi negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit hasil solver di akhir simulasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Memastikan $[A]+[B]+[C]=[A]_0$ dan tidak ada konsentrasi negatif. Mengaudit hasil solver di akhir simulasi. Rujukan bab: [S1] Ch. 8.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengecekan kekekalan massa menjamin persamaan diferensial yang dikodekan bebas salah tanda.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\max_n |[A]_n + [B]_n + [C]_n - [A]_0| \lt 10^{-6}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila hasil simulasi memberi jumlah $1,05$ M padahal $[A]_0=1,0$ M, berarti ada salah tanda atau faktor koefisien pada kode PD. Latihan: Sebutkan batas positifitas untuk metode Euler.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengaman wajib setiap kode simulasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga keandalan laporan teknik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan grafik konsentrasi negatif sebagai 'galat kecil'.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Validasi dengan solusi analitik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menguji solver terhadap kasus eksak Newton dan reaksi orde satu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung galat relatif di beberapa titik waktu.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menguji solver terhadap kasus eksak Newton dan reaksi orde satu. Menghitung galat relatif di beberapa titik waktu. Rujukan bab: [S1] Ch. 8.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kode numerik dianggap sah hanya setelah lolos uji banding terhadap minimal satu kasus analitik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Galat relatif} = \frac{|y_{\text{num}} - y_{\text{eksak}}|}{y_{\text{eksak}}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji kode terhadap $T(20)=43,85^\circ$C (Newton); bila selisih $\lt 0,001^\circ$C, kode aman dipakai ke model radiasi $T^4$. Latihan: Tulis satu kasus uji analitik untuk reaksi orde dua.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup blok komputasi numerik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Disiplin riset terapan baku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memercayai hasil simulasi non-linier tanpa uji awal.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal cerita kopi yang mendingin</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui membaca data; Menyelesaikan; Menafsirkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita kopi yang mendingin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita kopi yang mendingin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita kopi yang mendingin</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kopi yang mendingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kopi yang mendingin. Ruang subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita kopi yang mendingin. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 16: Perluasan Non-Linier Ringkas</h2></summary>
+<p><strong>Catatan:</strong> Sekilas mengenai radiasi Stefan–Boltzmann dan kinetika enzim Michaelis–Menten.</p>
 
   <details>
-  <summary><h3>B. Menyelesaikan</h3></summary>
-
+  <summary><h3>A. Radiasi Stefan–Boltzmann</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Laju pendinginan $dT/dt = -\frac{\varepsilon\sigma A}{mc}(T^4 - T_a^4)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian soal cerita kopi yang mendingin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyelesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu melinearkan $T^4 - T_a^4 \approx 4T_a^3(T-T_a)$ untuk selisih suhu kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam soal cerita kopi yang mendingin</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Laju pendinginan $dT/dt = -\frac{\varepsilon\sigma A}{mc}(T^4 - T_a^4)$. Melinearkan $T^4 - T_a^4 \approx 4T_a^3(T-T_a)$ untuk selisih suhu kecil. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyelesaikan, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kopi yang mendingin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk $|T - T_a| \ll T_a$, hukum radiasi menyusut kembali ke hukum pendinginan Newton.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyelesaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyelesaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$T^4 - T_a^4 \approx 4 T_a^3 (T - T_a) \quad (|T-T_a| \ll T_a)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kopi yang mendingin yang memuat menyelesaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada menyelesaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyelesaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyelesaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Di $T_a=300$ K dan $T=310$ K: nilai eksak $310^4 - 300^4 = 1,135\times 10^9$, sedangkan aproksimasi linear $4(300^3)(10)=1,08\times 10^9$ (galat hanya 4,8%!). Latihan: Cek galat bila $T=600$ K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita kopi yang mendingin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjelaskan secara matematis mengapa Newton akurat di suhu ruang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Jembatan ke teori transfer panas lanjut.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyelesaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melinearkan radiasi pada benda membara $1.200$ K.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menafsirkan</h3></summary>
-
+  <summary><h3>B. Kinetika enzim Michaelis–Menten</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Transisi halus dari orde satu (rendah) ke orde nol (jenuh).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan secara tepat dalam rangkaian soal cerita kopi yang mendingin. Pada akhir subbab, pembaca sanggup membedakan menafsirkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita kopi yang mendingin.</p>
-
+  <p>Pembaca mampu menghitung laju $v = V_{\max}[S]/(K_m + [S])$ di tiga titik acuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan dalam soal cerita kopi yang mendingin</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Transisi halus dari orde satu (rendah) ke orde nol (jenuh). Menghitung laju $v = V_{\max}[S]/(K_m + [S])$ di tiga titik acuan. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menafsirkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menafsirkan) diurai lebih dulu, sebab kekeliruan pada soal cerita kopi yang mendingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tepat ketika $[S]=K_m$, laju reaksi bernilai separuh laju maksimum ($v = V_{\max}/2$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menafsirkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menafsirkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$v = \frac{V_{\max} [S]}{K_m + [S]}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kopi yang mendingin yang memuat menafsirkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada menafsirkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menafsirkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menafsirkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika $V_{\max}=10\,\mu$M/s dan $K_m=2\,\mu$M: pada $[S]=0,2$ laju $0,91$ (orde 1); pada $[S]=2$ laju $5,0$; pada $[S]=20$ laju $9,09$ (orde 0). Latihan: Hitung laju di $[S]=100\,\mu$M.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kopi yang mendingin. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aplikasi biokimia paling ikonik dari PD orde satu non-linier.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita kopi yang mendingin. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita kopi yang mendingin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita kopi yang mendingin</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita kopi yang mendingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kopi yang mendingin yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kopi yang mendingin. Ruang subbab sebelumnya ("Menafsirkan") dan subbab berikutnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun neraca", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun neraca</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun neraca secara tepat dalam rangkaian soal cerita kopi yang mendingin. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun neraca dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita kopi yang mendingin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun neraca dalam soal cerita kopi yang mendingin</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun neraca sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — latihan menyusun neraca — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita kopi yang mendingin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun neraca diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun neraca pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun neraca dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada latihan menyusun neraca, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun neraca yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun neraca dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita kopi yang mendingin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan menyusun neraca kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun neraca sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan Bab 9 dan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun neraca rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita kopi yang mendingin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira $K_m$ bersatuan waktu alih-alih konsentrasi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>C. Plot Lineweaver–Burk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Linearisasi $1/v = (K_m/V_{\max})(1/[S]) + 1/V_{\max}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian soal cerita kopi yang mendingin. Pada akhir subbab, pembaca sanggup membedakan memeriksa laju proses dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita kopi yang mendingin.</p>
-
+  <p>Pembaca mampu membaca $V_{\max}$ dari titik potong sumbu-$y$ dan $K_m$ dari sumbu-$x$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam soal cerita kopi yang mendingin</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Linearisasi $1/v = (K_m/V_{\max})(1/[S]) + 1/V_{\max}$. Membaca $V_{\max}$ dari titik potong sumbu-$y$ dan $K_m$ dari sumbu-$x$. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa laju proses, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada soal cerita kopi yang mendingin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Transformasi kebalikan ganda mengubah kurva hiperbolik menjadi garis lurus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa laju proses.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa laju proses, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\frac{1}{v} = \frac{K_m}{V_{\max}}\frac{1}{[S]} + \frac{1}{V_{\max}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kopi yang mendingin yang memuat memeriksa laju proses: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada memeriksa laju proses baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa laju proses diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa laju proses, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika perpotongan $y$ bernilai $0,1$ ($V_{\max}=10$) dan perpotongan $x$ bernilai $-0,5$ ($K_m=2$), kedua parameter langsung teridentifikasi. Latihan: Sebutkan kelemahan regresi pada data $[S]$ sangat kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita kopi yang mendingin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun neraca") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bias galat meningkat di $[S]$ kecil; regresi non-linier modern lebih akurat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun neraca" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita kopi yang mendingin untuk dipakai pada bab berikutnya, "Menaksir waktu proses". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi teknik linearisasi buku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa tanda negatif saat membaca $-1/K_m$ di sumbu-$x$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Bandingkan pertumbuhan logistik dan autokatalitik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Persamaan $y' = ky(1 - y/M)$ muncul pada reaksi autokatalitik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan bentuk kurva-S dengan konsentrasi produk yang mempercepat reaksinya sendiri.</p>
+  <h4>Poin bahasan</h4>
+  <p>Persamaan $y' = ky(1 - y/M)$ muncul pada reaksi autokatalitik. Menghubungkan bentuk kurva-S dengan konsentrasi produk yang mempercepat reaksinya sendiri. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada reaksi autokatalitik, laju memuncak tepat saat $y = M/2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\frac{dy}{dt} = k y (M - y)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kurva produk awalnya naik lamban, melonjak tajam di tengah ($y=M/2$), lalu melandai menuju $M$. Latihan: Tunjukkan kesamaan bentuknya dengan model populasi logistik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar konseptual lintas disiplin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok non-linier ringkas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap laju maksimum reaksi autokatalitik terjadi di $t=0$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kapan memakai solusi numerik langsung</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Kriteria praktis meninggalkan manipulasi aljabar analitik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih RK4/BDF ketika variabel tak dapat dipisahkan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kriteria praktis meninggalkan manipulasi aljabar analitik. Memilih RK4/BDF ketika variabel tak dapat dipisahkan. Rujukan bab: [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Usaha aljabar rumit tidak sepadan ketika solver numerik tervalidasi memberi hasil akurat dalam sekejap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Gunakan numerik bila PD non-linier tak terpisah atau berdimensi } \ge 3$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Model kopel reaktor non-isotermal (massa + panas + Arrhenius) hampir selalu diselesaikan numerik di industri. Latihan: Sebutkan satu alasan tetap mempelajari kasus analitik sederhana.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga keseimbangan intuisi analitik dan komputasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menuju validasi eksperimen Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji dimensi pada persamaan non-linier.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Menaksir waktu proses</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir waktu proses sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 17: Kalibrasi dan Validasi Data Eksperimen</h2></summary>
+<p><strong>Catatan:</strong> Memastikan model termal dan kimia sesuai dengan pengukuran laboratorium nyata.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Mengukur kurva pendinginan di laboratorium</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Mencatat suhu tiap 1–2 menit serta suhu ruang konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir waktu proses. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir waktu proses.</p>
-
+  <p>Pembaca mampu mengolah tabel data menjadi grafik semilog untuk mendapatkan $k$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir waktu proses</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Mencatat suhu tiap 1–2 menit serta suhu ruang konstan. Mengolah tabel data menjadi grafik semilog untuk mendapatkan $k$. Rujukan bab: [S1] Ch. 2, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir waktu proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Data eksperimen selalu memuat derau kecil sehingga beberapa titik lebih baik dari dua titik saja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$k = -\text{slope}\big(\ln(T - T_a) \text{ vs } t\big)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu proses diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari 6 titik pengukuran selama 10 menit, kemiringan rata-rata memberikan $k$ jauh lebih stabil dibanding hanya memakai titik awal dan akhir. Latihan: Sebutkan cara mencegah penguapan berlebih saat percobaan air panas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu proses. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Termasuk identifikasi penyimpangan penguapan di suhu tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir waktu proses. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir waktu proses dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terhubung ke Bab 3.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaduk tidak merata sehingga suhu sensor tidak mewakili rata-rata cairan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Menguji residual model ($e_i = y_i - \hat{y}_i$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Mengecek apakah selisih tersebar acak di sekitar nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir waktu proses. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir waktu proses.</p>
-
+  <p>Pembaca mampu membedakan derau acak dari bias model yang salah orde.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir waktu proses</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Mengecek apakah selisih tersebar acak di sekitar nol. Membedakan derau acak dari bias model yang salah orde. Rujukan bab: [S1] Ch. 2, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir waktu proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pola melengkung sistematis pada residual menandakan asumsi model (mis. orde 1) perlu direvisi ke orde 2 atau radiasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$e_i = y_{i,\text{ukur}} - y_{i,\text{model}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir waktu proses yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila residual berurutan $[+0,3, -0,2, +0,1, -0,1]$, model cocok; bila $[+2, +1, -1, -2, -1, +2]$, model salah bentuk kurva. Latihan: Nilai apakah nilai $R^2=0,98$ cukup tanpa memeriksa residual?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir waktu proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Praktik statistik dasar dalam validasi model.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Meningkatkan rigor ilmiah laporan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya melirik angka $R^2$ tanpa mengecek grafik sisa.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Uji galat persentase (<em>MAPE</em> / <em>RMSE</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Merangkum ketepatan model dalam satu angka terstandar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir waktu proses. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $RMSE = \sqrt{\frac{1}{n}\sum (y_i - \hat{y}_i)^2}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir waktu proses</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Merangkum ketepatan model dalam satu angka terstandar. Menghitung $RMSE = \sqrt{\frac{1}{n}\sum (y_i - \hat{y}_i)^2}$. Rujukan bab: [S1] Ch. 2, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir waktu proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>RMSE mempertahankan satuan asli data ($^\circ$C atau M) sehingga mudah ditafsirkan langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\text{RMSE} = \sqrt{\frac{1}{n}\sum_{i=1}^n (y_i - \hat{y}_i)^2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu proses diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk prediksi suhu dengan galat $[+0,5, -0,5, +0,2, -0,2]^\circ$C, $\text{RMSE} = \sqrt{0,58/4} \approx 0,38^\circ$C — sangat akurat! Latihan: Hitung RMSE bila satu titik meleset $2,0^\circ$C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu proses. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menunjukkan kepekaan RMSE terhadap pencilan (<em>outlier</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir waktu proses dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Standar laporan validasi rekayasa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus pencilan secara diam-diam tanpa penjelasan fisik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Menaksir parameter kinetika dari data</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menguji kecocokan orde 0, 1, dan 2 pada satu dataset reaksi yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir waktu proses. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir waktu proses.</p>
-
+  <p>Pembaca mampu memilih model dengan RMSE terkecil dan residual paling acak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir waktu proses</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Menguji kecocokan orde 0, 1, dan 2 pada satu dataset reaksi yang sama. Memilih model dengan RMSE terkecil dan residual paling acak. Rujukan bab: [S1] Ch. 2, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir waktu proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Prinsip parsimoni: pilih orde paling sederhana yang sudah menjelaskan seluruh data dalam batas derau ukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\text{Pilih orde} = \arg\min_{n \in \{0,1,2\}} \text{RMSE}_n$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir waktu proses yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila orde 1 memberi $R^2=0,998$ dan RMSE $=0,01$ M sedangkan orde 2 memberi $R^2=0,965$, orde 1 langsung menang telak. Latihan: Mengapa data terbatas hingga konversi 30% sulit membedakan ketiga orde?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir waktu proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa laju proses") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wawasan eksperimen penting agar pengukuran mencapai konversi minimal 70%.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa laju proses", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup celah bias eksperimen.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil kesimpulan orde dari data terlalu pendek.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa laju proses</h3></summary>
-
+  <summary><h3>E. Format tabel pelaporan validasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Merangkum parameter, satuan, $R^2$, RMSE, dan batas berlaku model.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa laju proses secara tepat dalam rangkaian menaksir waktu proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa laju proses tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyajikan hasil analisis termal/kimia agar siap diaudit ulang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa laju proses dalam menaksir waktu proses</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Merangkum parameter, satuan, $R^2$, RMSE, dan batas berlaku model. Menyajikan hasil analisis termal/kimia agar siap diaudit ulang. Rujukan bab: [S1] Ch. 2, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa laju proses sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (memeriksa laju proses) diurai lebih dulu, sebab kekeliruan pada menaksir waktu proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Batas berlaku wajib dicantumkan agar model tidak dipakai di luar rentang suhu atau konsentrasi ujinya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa laju proses diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa laju proses pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\text{Laporan valid} = (\text{parameter}, \text{satuan}, \text{RMSE}, \text{domain uji})$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa laju proses dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa laju proses, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa laju proses yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa laju proses dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tuliskan: *$k=0,0619\text{ menit}^{-1}$, RMSE $=0,38^\circ$C, sah untuk $25$–$90^\circ$C*. Latihan: Susun baris yang sama untuk percobaan reaksi orde satu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu proses. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup blok validasi eksperimen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa laju proses kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir waktu proses untuk dipakai pada bab berikutnya, "Kajian kasus reaktor tangki berpengaduk". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa laju proses sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan pembaca masuk studi kasus terpadu Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan parameter hasil fit tanpa rentang suhu pengujian.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus reaktor tangki berpengaduk</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui membaca data; Menyelesaikan; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus reaktor tangki berpengaduk sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus reaktor tangki berpengaduk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus reaktor tangki berpengaduk</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus reaktor tangki berpengaduk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus reaktor tangki berpengaduk yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus reaktor tangki berpengaduk dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus reaktor tangki berpengaduk. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 18: Studi Kasus Terpadu Termal, Campuran, dan Kinetika</h2></summary>
+<p><strong>Catatan:</strong> Tiga perhitungan lengkap terverifikasi Python dalam satu bab sintesis akhir.</p>
 
   <details>
-  <summary><h3>B. Menyelesaikan</h3></summary>
-
+  <summary><h3>A. Kasus 1: Pendinginan Newton terverifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Merekap $T_0=90^\circ$C, $T_a=25^\circ$C, $T(10)=60^\circ$C.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian kajian kasus reaktor tangki berpengaduk. Pada akhir subbab, pembaca sanggup membedakan menyelesaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus reaktor tangki berpengaduk.</p>
-
+  <p>Pembaca mampu menghitung $k, t_{1/2}, T(20),$ dan waktu mencapai $40^\circ$C.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam kajian kasus reaktor tangki berpengaduk</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Merekap $T_0=90^\circ$C, $T_a=25^\circ$C, $T(10)=60^\circ$C. Menghitung $k, t_{1/2}, T(20),$ dan waktu mencapai $40^\circ$C. Rujukan bab: [S1] Ch. 2, [S2] Ch. 1.5, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus reaktor tangki berpengaduk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Satu dataset sederhana memvalidasi seluruh rumus Bab 1–3 secara konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$k=0,0619\text{ /menit}, \quad t_{1/2}=11,20\text{ mnt}, \quad T(20)=43,85^\circ\text{C}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus reaktor tangki berpengaduk diambil kasus yang memuat menyelesaikan, lalu menyelesaikan dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hasil terverifikasi Python: waktu mencapai $40^\circ$C tepat $23,69$ menit. Latihan: Verifikasi substitusi balik $T(23,69) = 40,0^\circ$C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus reaktor tangki berpengaduk. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Seluruh angka disinkronkan dari keluaran skrip Python.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus reaktor tangki berpengaduk dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membuktikan kesatuan model orde satu.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan, kekeliruan khas pembaca adalah tertukar antara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan $k$ terlalu dini sebelum substitusi akhir.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Kasus 2: Tangki campuran 100 L</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Merekap $V=100$ L, $r=5$ L/menit, $c_{\text{in}}=0,5$ kg/L, $Q_0=10$ kg.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus reaktor tangki berpengaduk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\tau, Q_{\text{eq}}, Q(20),$ dan waktu mencapai 40 kg.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus reaktor tangki berpengaduk</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Merekap $V=100$ L, $r=5$ L/menit, $c_{\text{in}}=0,5$ kg/L, $Q_0=10$ kg. Menghitung $\tau, Q_{\text{eq}}, Q(20),$ dan waktu mencapai 40 kg. Rujukan bab: [S1] Ch. 2, [S2] Ch. 1.5, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus reaktor tangki berpengaduk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pola eksponensial yang sama persis muncul di masalah neraca massa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\tau=20\text{ mnt}, \quad Q_{\text{eq}}=50\text{ kg}, \quad Q(20)=35,28\text{ kg}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tangki mencapai 40 kg garam tepat pada $t=27,73$ menit. Latihan: Hitung konsentrasi akhir saat $t=60$ menit ($3\tau$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus reaktor tangki berpengaduk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dapat dibandingkan langsung dengan kasus 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus reaktor tangki berpengaduk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus reaktor tangki berpengaduk</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus reaktor tangki berpengaduk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus reaktor tangki berpengaduk diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus reaktor tangki berpengaduk. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus reaktor tangki berpengaduk dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan kekuatan analogi lintas bidang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah memakai $Q_0$ sebagai $Q_{\text{eq}}$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Kasus 3: Perbandingan orde 0, 1, dan 2</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menjajarkan ketiga orde mulai dari $[A]_0=2,0$ M.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus reaktor tangki berpengaduk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membandingkan waktu paruh pertama dan sisa di $t=20$ menit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus reaktor tangki berpengaduk</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menjajarkan ketiga orde mulai dari $[A]_0=2,0$ M. Membandingkan waktu paruh pertama dan sisa di $t=20$ menit. Rujukan bab: [S1] Ch. 2, [S2] Ch. 1.5, [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus reaktor tangki berpengaduk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Perbandingan berdampingan memperjelas perbedaan bentuk ekor tiap orde reaksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$t=20\text{ mnt}: \; [A]_0=0,00\text{ M}; \; [A]_1=0,736\text{ M}; \; [A]_2=0,667\text{ M}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus reaktor tangki berpengaduk diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Waktu paruh pertama: orde 0 (10,0 mnt), orde 1 (13,86 mnt), orde 2 (10,0 mnt). Latihan: Hitung konversi $X$ masing-masing di $t=20$ menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus reaktor tangki berpengaduk. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Semua nilai diverifikasi langsung oleh Python.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 09. Aplikasi Klasik Persamaan Diferensial. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus reaktor tangki berpengaduk dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sintesis penuh Bab 9–11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan satuan $k_0, k_1, k_2$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Kasus 4: Reaksi seri $A \to B \to C$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Merekap $k_A=0,1, k_B=0,05$/menit dengan $[A]_0=1,0$ M.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $t_{\max}$ dan $[B]_{\max}$ untuk mengoptimalkan panen.</p>
+  <h4>Poin bahasan</h4>
+  <p>Merekap $k_A=0,1, k_B=0,05$/menit dengan $[A]_0=1,0$ M. Menghitung $t_{\max}$ dan $[B]_{\max}$ untuk mengoptimalkan panen. Rujukan bab: [S1] Ch. 2, [S2] Ch. 1.5, [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menghentikan reaksi di waktu tepat memaksimalkan perolehan produk antara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$t_{\max} = 13,86\text{ mnt}, \qquad [B]_{\max} = 0,500\text{ M}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $t_{\max}$, sisa $[A]=0,250$ M dan $[C]=0,250$ M (total tepat 1,000 M!). Latihan: Cek jumlah massa di $t=30$ menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyatuan sempurna dengan tangki seri Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung optimasi proses kimia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan reaksi berjalan terlalu lama hingga $B$ habis.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Analogi terpadu lintas ketiga kasus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menunjukkan satu persamaan $y' + ky = b$ menaungi termal, campuran, dan orde 1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuat tabel pemetaan simbol $(y, k, b, y_{\text{eq}})$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan satu persamaan $y' + ky = b$ menaungi termal, campuran, dan orde 1. Membuat tabel pemetaan simbol $(y, k, b, y_{\text{eq}})$. Rujukan bab: [S1] Ch. 2, [S2] Ch. 1.5, [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menguasai satu pola matematis tunggal membuka solusi bagi puluhan aplikasi sains dan teknik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$y(t) = y_{\text{eq}} + (y_0 - y_{\text{eq}}) e^{-kt}, \qquad y_{\text{eq}} = \frac{b}{k}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada termal: $(T, k, kT_a, T_a)$; pada tangki: $(Q, r/V, rc_{\text{in}}, Vc_{\text{in}})$; pada reaksi reversibel: $(A, k_f+k_r, k_r A_0, A_{\text{eq}})$. Latihan: Tambahkan baris untuk rangkaian RC Buku 39!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Puncak wawasan penyatuan konsep buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan menuju Buku 41 (gerak berhambatan linier).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal empat rumus terpisah tanpa menyadari kesamaannya.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Daftar periksa akhir Buku 40</h3></summary>
+  <p><strong>Catatan:</strong> Fokus F: Menutup Buku 40 dan mempersiapkan transisi ke Buku 41.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu verifikasi tanda laju, satuan, kekekalan massa/energi, dan domain fisik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menutup Buku 40 dan mempersiapkan transisi ke Buku 41. Verifikasi tanda laju, satuan, kekekalan massa/energi, dan domain fisik. Rujukan bab: [S1] Ch. 2, [S2] Ch. 1.5, [S3] Ch. 17.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa akhir menjaga ketelitian setiap model termal maupun kimiawi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Buku 40 tuntas} \implies \text{lanjut ke Buku 41 (Gerak dengan Hambatan)}.$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seluruh 4 studi kasus telah diverifikasi otomatis Python tanpa selisih. Latihan: Simpan lembar analogi terpadu $y'+ky=b$ sebagai acuan cepat lintas mata kuliah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup tuntas kajian termal, campuran, dan kinetika.</p>
+  <h4>Keterkaitan</h4>
+  <p>Siap melanjutkan ke Buku 41.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan uji batas waktu fisik ($V \gt 0$ atau $[A] \ge 0$).</p>
   </details>
 
 </details>
