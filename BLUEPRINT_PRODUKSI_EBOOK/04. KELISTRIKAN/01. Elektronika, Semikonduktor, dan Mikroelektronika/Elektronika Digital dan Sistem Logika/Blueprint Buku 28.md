@@ -33,7 +33,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rangkaian kombinasional: Y(t) hanya ditentukan vektor masukan saat ini X(t). Rangkaian sekuensial: Y(t) = f(X(t), Q(t)) dengan Q(t) sebagai variabel keadaan internal (present state) berdimensi 1 bit untuk satu sel memori.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi dua skenario masukan yang sama: (1) X = (0,0) setelah riwayat S=1 harus menghasilkan Q=1; (2) X = (0,0) setelah riwayat R=1 harus menghasilkan Q=0. Uji mengapa fungsi Boolean kombinasional murni tidak mungkin memetakan X=(0,0) ke dua keluaran berbeda secara simultan. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
+  <p>Evaluasi dua skenario masukan yang sama: (1) X = (0,0) setelah riwayat S=1 harus menghasilkan Q=1; (2) X = (0,0) setelah riwayat R=1 harus menghasilkan Q=0. Uji mengapa fungsi Boolean kombinasional murni tidak mungkin memetakan X=(0,0) ke dua keluaran berbeda secara simultan. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: rancang tabel kebenaran untuk tombol sesaat (momentary push button) pengendali lampu. Tunjukkan kontradiksi saat kedua tombol dilepas (0,0) bila tidak ada variabel keadaan Q. Latihan: klasifikasikan lima rangkaian (adder, multiplexer, sakelar lampu toggle, debouncer, pembagi frekuensi) ke dalam kombinasional atau sekuensial beserta alasannya.</p>
   <h4>Batas Cakupan</h4>
@@ -41,7 +41,7 @@
   <h4>Keterkaitan</h4>
   <p>Prasyarat: gerbang dasar AND, OR, NOT, NAND, dan NOR dari Buku 26. Dilanjutkan ke Subbab 1.B tentang konsep umpan balik bistabil sebagai mekanisme penyimpanan fisik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyangka bahwa delay propagasi gerbang combinational sudah cukup disebut memori fungsional, padahal tanpa lintasan umpan balik tertutup nilai lama segera hilang begitu masukan berubah.</p>
+  <p>Menyangka bahwa delay propagasi gerbang kombinasional sudah cukup disebut memori fungsional, padahal tanpa lintasan umpan balik tertutup nilai lama segera hilang begitu masukan berubah.</p>
   </details>
   <details>
   <summary><h3>B. Prinsip umpan balik positif dan elemen bistabil</h3></summary>
@@ -56,9 +56,9 @@
     <li>perbedaan antara keadaan stabil (Q=0 atau Q=1) dengan keadaan tidak stabil transisi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Prinsip umpan balik positif dan elemen bistabil meliputi: Pasangan inverter cross-coupled; konsep umpan balik regeneratif positif; dua titik kesetimbangan stabil pada rel tegangan logika GND dan VCC. Rujukan kuantitatif dan satuan mengikuti konvensi perbedaan antara keadaan stabil (Q=0 atau Q=1) dengan keadaan tidak stabil transisi.</p>
+  <p>Elemen bistabil memiliki dua keadaan stabil terpisah, yaitu logika 0 (rendah) dan logika 1 (tinggi), dengan ambang transisi tegangan di antara keduanya. Variabel Q(t) menyatakan keadaan keluaran kini dan Qbar(t) menyatakan komplemen logikanya (Qbar = NOT(Q)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika keluaran inverter 1 adalah Q = NOT(Qbar) dan keluaran inverter 2 adalah Qbar = NOT(Q), maka sistem memenuhi Q = NOT(NOT(Q)) = Q. Dua solusi tetap (fixed point) biner yang konsisten adalah (Q, Qbar) = (0, 1) dan (1, 0). Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
+  <p>Jika keluaran inverter 1 adalah Q = NOT(Qbar) dan keluaran inverter 2 adalah Qbar = NOT(Q), maka sistem memenuhi Q = NOT(NOT(Q)) = Q. Dua solusi tetap (fixed point) biner yang konsisten adalah (Q, Qbar) = (0, 1) dan (1, 0). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri iterasi logika untuk gangguan awal kecil: mulai dari asumsi V_Q = 0,2 V (rendah) menuju inverter 2 menghasilkan Qbar tinggi mendekati 5,0 V, lalu umpan balik ke inverter 1 menekan V_Q makin dekat ke 0 V (regenerasi). Latihan: gambarkan kurva transfer tegangan (VTC) dua inverter identik 5 V CMOS dan tandai dua titik perpotongan stabil.</p>
   <h4>Batas Cakupan</h4>
@@ -82,9 +82,9 @@
     <li>konsep transisi keadaan 0 ke 0, 0 ke 1, 1 ke 0, dan 1 ke 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Konsep keadaan saat ini (Q) dan keadaan berikutnya (Q+) meliputi: Keadaan saat ini Q atau Q(t); keadaan berikutnya Q+ atau Q(t+1); keluaran komplementer Qbar (notasi Q dengan garis atas). Rujukan kuantitatif dan satuan mengikuti konvensi konsep transisi keadaan 0 ke 0, 0 ke 1, 1 ke 0, dan 1 ke 1.</p>
+  <p>Topologi cross-coupled menghubungkan keluaran satu gerbang pembalik ke masukan gerbang pasangan. Titik stabil Q = 0 dan Q = 1 merepresentasikan minimum potensial listrik, sedangkan titik ekuilibrium tengah VM berada pada daerah penguatan linear gerbang CMOS.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Notasi baku: Q(t+1) = f(masukan saat t, Q(t)). Pada diagram waktu digital, t menyatakan indeks sebelum pulsa aktif dan t+1 menyatakan indeks sesudah transisi keluaran menetap melampaui waktu propagasi t_pd (Mano &amp; Ciletti, 2018). Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
+  <p>Notasi baku: Q(t+1) = f(masukan saat t, Q(t)). Pada diagram waktu digital, t menyatakan indeks sebelum pulsa aktif dan t+1 menyatakan indeks sesudah transisi keluaran menetap melampaui waktu propagasi t_pd (Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan urutan transisi Q(t) = 0, 1, 1, 0 pada empat siklus waktu diskrit: tentukan nilai Q(t+1) pada setiap langkah beserta jenis aksinya (tahan 0, set 0 ke 1, tahan 1, reset 1 ke 0). Latihan: susun daftar empat kemungkinan transisi biner (0 ke 0, 0 ke 1, 1 ke 0, 1 ke 1) dan beri label fungsional masing-masing.</p>
   <h4>Batas Cakupan</h4>
@@ -107,9 +107,9 @@
     <li>konvensi penamaan IEEE Std 91 dan Harris &amp; Harris (2007)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Taksonomi dasar: latch level-sensitive versus flip-flop edge-triggered meliputi: Latch (pemicu level atau transparan selama sinyal enable aktif); flip-flop (pemicu tepi naik rising edge atau tepi turun falling edge); perbedaan respon terhadap perubahan sinyal data D saat clock bertahan HIGH. Rujukan kuantitatif dan satuan mengikuti konvensi konvensi penamaan IEEE Std 91 dan Harris &amp; Harris (2007).</p>
+  <p>Latch adalah elemen penyimpan peka level (level-sensitive) dengan pin kendali aktif EN (enable). Flip-flop adalah elemen penyimpan peka tepi (edge-triggered) dengan pemicu tepi naik (rising edge, 0→1) atau tepi turun (falling edge, 1→0) pada sinyal CLK.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kriteria klasifikasi: pada latch aktif-HIGH, jika EN = 1 maka Q(t) mengikuti masukan secara kontinu (transparan); pada flip-flop edge-triggered, Q hanya berubah pada tepi transisi clock (0 ke 1 untuk rising edge, 1 ke 0 untuk falling edge) sesuai simbol segitiga dinamis. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
+  <p>Kriteria klasifikasi: pada latch aktif-HIGH, jika EN = 1 maka Q(t) mengikuti masukan secara kontinu (transparan); pada flip-flop edge-triggered, Q hanya berubah pada tepi transisi clock (0 ke 1 untuk rising edge, 1 ke 0 untuk falling edge) sesuai simbol segitiga dinamis. (Rujukan: IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan keluaran Q dari D latch dan D flip-flop rising-edge saat CLK = 1 selama 40 ns dan sinyal D berubah 0 → 1 → 0 di tengah jendela CLK HIGH: D latch akan meloloskan pulsa sempit ke Q, sedangkan D flip-flop menahan nilai saat tepi naik terjadi. Latihan: identifikasi tiga simbol skematik berbeda (tanpa segitiga, segitiga polos, segitiga dengan bubble).</p>
   <h4>Batas Cakupan</h4>
@@ -132,9 +132,9 @@
     <li>penamaan pin IC keluarga 74LS/74HC (Texas Instruments, 1988, 2021)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Standar simbol logika IEEE Std 91 dan konvensi dokumen buku meliputi: Simbol segitiga input clock (dynamic input indicator); lingkaran kecil (inversion bubble) untuk input aktif-LOW seperti PREbar, CLRbar, Sbar, Rbar; garis miring atau tanda apostrof dalam teks datar. Rujukan kuantitatif dan satuan mengikuti konvensi penamaan pin IC keluarga 74LS/74HC (Texas Instruments, 1988, 2021).</p>
+  <p>Notasi IEEE Std 91/91a membedakan pemicu dinamis melalui simbol segitiga pada masukan CLK dari pemicu level statis. Lingkaran gelembung (bubble) pada pin menyatakan aktif-rendah (active-LOW), seperti CLRbar atau PREbar, dalam satuan logika biner tak berdimensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konvensi penulisan dalam buku ini: sinyal aktif-LOW ditandai akhiran 'bar' atau garis atas pada gambar skematik (misal Sbar, Rbar, PREbar, CLRbar); tepi naik ditulis CLK naik (panah ke atas) dan tepi turun ditulis CLK turun (panah ke bawah). Sumber acuan: IEEE Std 91/91a-1984 dan datasheet Texas Instruments SCLS094F (2021). Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
+  <p>Konvensi penulisan dalam buku ini: sinyal aktif-LOW ditandai akhiran 'bar' atau garis atas pada gambar skematik (misal Sbar, Rbar, PREbar, CLRbar); tepi naik ditulis CLK naik (panah ke atas) dan tepi turun ditulis CLK turun (panah ke bawah). Sumber acuan: IEEE Std 91/91a-1984 dan datasheet Texas Instruments SCLS094F (2021). (Rujukan: IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Terjemahkan simbol IC SN74HC74 dengan label PREbar, CLRbar, D, CLK (segitiga tanpa bubble), Q, dan Qbar menjadi deskripsi fungsional satu paragraf yang akurat. Latihan: ubah spesifikasi lisan flip-flop aktif tepi turun dengan reset asinkron aktif-LOW menjadi daftar pin lengkap beserta notasi bubble-nya.</p>
   <h4>Batas Cakupan</h4>
@@ -163,9 +163,9 @@
     <li>topologi NOR-2 dengan masukan S dan Q menghasilkan Qbar (Mano &amp; Ciletti, 2018)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Topologi dan mekanisme kerja SR latch NOR meliputi: Input Set (S) aktif-HIGH; input Reset (R) aktif-HIGH; keluaran Q dan Qbar. Rujukan kuantitatif dan satuan mengikuti konvensi topologi NOR-2 dengan masukan S dan Q menghasilkan Qbar (Mano &amp; Ciletti, 2018).</p>
+  <p>SR latch berbasis NOR memakai dua gerbang NOR dua masukan dengan variabel Set (S), Reset (R), serta keluaran Q dan Qbar. Kedua masukan bersifat aktif-tinggi (active-HIGH): S = 1 mengeset Q = 1, sedangkan R = 1 mereset Q = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan aljabar pasangan NOR: Q+ = NOR(R, Qbar) = NOT(R + Qbar) dan Qbar+ = NOR(S, Q) = NOT(S + Q). Saat R = 1, Q+ dipaksa menjadi 0; saat S = 1, Qbar+ dipaksa menjadi 0 sehingga Q+ = 1. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Persamaan aljabar pasangan NOR: Q+ = NOR(R, Qbar) = NOT(R + Qbar) dan Qbar+ = NOR(S, Q) = NOT(S + Q). Saat R = 1, Q+ dipaksa menjadi 0; saat S = 1, Qbar+ dipaksa menjadi 0 sehingga Q+ = 1. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri langkah demi langkah saat kondisi awal Q = 0, Qbar = 1 lalu S diubah ke 1 (R = 0): NOR-2 menerima (1,0) menghasilkan Qbar = 0; umpan balik ke NOR-1 memberi (0,0) menghasilkan Q = 1. Latihan: buktikan kondisi stabil ketika S kembali ke 0 (R = 0).</p>
   <h4>Batas Cakupan</h4>
@@ -188,9 +188,9 @@
     <li>kendala operasional S R = 0 (Harris &amp; Harris, 2007)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik dan persamaan keadaan berikutnya Q+ meliputi: Tiga variabel masukan peta (S, R, Q); kolom Q+; tanda X atau larangan (indeterminate/forbidden) pada S = R = 1. Rujukan kuantitatif dan satuan mengikuti konvensi kendala operasional S R = 0 (Harris &amp; Harris, 2007).</p>
+  <p>Persamaan keadaan berikutnya ditulis Q(t+1) atau Q+ sebagai fungsi dari S, R, dan keadaan kini Q(t). Keadaan HOLD mempertahankan Q+ = Q(t), sedangkan kondisi larangan terjadi ketika S · R = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan karakteristik tereduksi: Q+ = S + (NOT(R) · Q) dengan kendala wajib S · R = 0. Keadaan S=0, R=0 mempertahankan Q; S=0, R=1 menghasilkan 0; S=1, R=0 menghasilkan 1. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Persamaan karakteristik tereduksi: Q+ = S + (NOT(R) · Q) dengan kendala wajib S · R = 0. Keadaan S=0, R=0 mempertahankan Q; S=0, R=1 menghasilkan 0; S=1, R=0 menghasilkan 1. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun peta Karnaugh 3 variabel (S, R, Q) dengan memasukkan don't-care pada sel S=1, R=1 (minterm 6 dan 7). Kelompokkan pasangan untuk mendapatkan Q+ = S + R'Q. Latihan: uji persamaan tersebut pada keenam kombinasi sah (S,R,Q) dan cocokkan dengan simulasi tabel.</p>
   <h4>Batas Cakupan</h4>
@@ -213,9 +213,9 @@
     <li>pengaruh perbedaan delay propagasi t_pd1 dan t_pd2</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis kondisi terlarang S = R = 1 dan transisi menuju (0, 0) meliputi: Kondisi terlarang (invalid/forbidden state) S = 1, R = 1; pelanggaran relasi Q = NOT(Qbar) menjadi Q = Qbar = 0; balapan gerbang (race) saat S dan R turun dari 1 ke 0 secara serentak. Rujukan kuantitatif dan satuan mengikuti konvensi pengaruh perbedaan delay propagasi t_pd1 dan t_pd2.</p>
+  <p>Persamaan karakteristik adalah bentuk aljabar Boolean ringkas Q+ = f(S, R, Q). Eksitasi masukan merupakan pasangan nilai (S, R) yang diperlukan untuk memindahkan keluaran dari Q(t) menuju target Q(t+1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika t_pd(NOR-1) kurang dari t_pd(NOR-2) saat S, R turun serentak 1 → 0, NOR-1 lebih dahulu naik ke Q = 1 sehingga mengunci NOR-2 di Qbar = 0. Sebaliknya, jika t_pd(NOR-2) kurang dari t_pd(NOR-1), hasil akhir stabil pada Q = 0, Qbar = 1. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Jika t_pd(NOR-1) kurang dari t_pd(NOR-2) saat S, R turun serentak 1 → 0, NOR-1 lebih dahulu naik ke Q = 1 sehingga mengunci NOR-2 di Qbar = 0. Sebaliknya, jika t_pd(NOR-2) kurang dari t_pd(NOR-1), hasil akhir stabil pada Q = 0, Qbar = 1. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji kasus numerik: t_pd1 = 9 ns dan t_pd2 = 12 ns, keduanya berawal dari Q=0, Qbar=0 saat S=R=1, lalu S dan R jatuh ke 0 pada t = 0 ns. Pada t = 9 ns, Q menjadi 1; sinyal itu tiba di input NOR-2 pada t = 9 ns sehingga Qbar tertahan di 0. Latihan: ulangi jika t_pd1 = 14 ns dan t_pd2 = 8 ns.</p>
   <h4>Batas Cakupan</h4>
@@ -238,9 +238,9 @@
     <li>perubahan Q yang terjadi asinkron terhadap sinyal acuan apa pun</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis diagram waktu SR latch NOR dengan glitch dan pulsa sempit meliputi: Waktu propagasi gerbang tunggal t_pd (sekitar 9–15 ns pada SN74LS02 / SN74HC02); durasi pulsa minimum t_w(min); efek pulsa R singkat yang menginterupsi S. Rujukan kuantitatif dan satuan mengikuti konvensi perubahan Q yang terjadi asinkron terhadap sinyal acuan apa pun.</p>
+  <p>Diagram pewaktuan (timing diagram) memetakan level tegangan logika (V) terhadap waktu (t dalam ns). Waktu tunda propagasi t_pd menyatakan selisih waktu antara perubahan 50% masukan S/R dan perubahan 50% keluaran Q atau Qbar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Keluaran Q(t) dihitung ulang setiap kali ada tepi masukan S atau R ditambah keterlambatan propagasi 1 atau 2 tingkat gerbang: respon langsung dari R ke Q membutuhkan 1×t_pd, sedangkan dari S ke Q melalui Qbar membutuhkan 2×t_pd (Mano &amp; Ciletti, 2018). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Keluaran Q(t) dihitung ulang setiap kali ada tepi masukan S atau R ditambah keterlambatan propagasi 1 atau 2 tingkat gerbang: respon langsung dari R ke Q membutuhkan 1×t_pd, sedangkan dari S ke Q melalui Qbar membutuhkan 2×t_pd (Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan pulsa S = 1 pada t = 10–30 ns dan R = 1 pada t = 50–70 ns, kondisi awal Q = 0, serta t_pd = 10 ns per gerbang NOR. Tentukan kapan Q naik (sekitar t = 30 ns karena 2×t_pd) dan kapan Q turun (t = 60 ns karena 1×t_pd). Latihan: selesaikan deret 6 transisi pulsa dengan kasus S dan R bertumpang tindih 5 ns.</p>
   <h4>Batas Cakupan</h4>
@@ -263,9 +263,9 @@
     <li>indikator LED dengan resistor seri 330 Ohm</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Contoh implementasi praktis dengan IC gerbang NOR SN74LS02 / SN74HC02 meliputi: IC SN74LS02 (quad 2-input NOR, VCC = 5 V) atau SN74HC02 (VCC = 2–6 V); resistor pull-down 10 kOhm pada input S dan R agar tidak mengambang (floating); kapasitor decoupling 100 nF pada pin daya VCC-GND. Rujukan kuantitatif dan satuan mengikuti konvensi indikator LED dengan resistor seri 330 Ohm.</p>
+  <p>Kondisi terlarang (invalid state) adalah kombinasi S = R = 1 yang melanggar syarat saling komplemen Q ≠ Qbar. Transisi balapan (race) muncul saat kedua masukan kembali ke (0,0) secara bersamaan dengan perbedaan tunda Δt_pd.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Arus LED pada VCC = 5 V dan V_F = 2,0 V dengan V_OL = 0,35 V: I_LED = (5 - 2,0 - 0,35) / 330 ≈ 8,0 mA (batas aman I_OL SN74LS02 adalah 8 mA). Untuk input mengambang TTL, pull-down tidak boleh terlalu besar agar tegangan rendah tetap ≤ 0,8 V (batas I_IL = -0,4 mA → R ≤ 2 kOhm untuk LS-TTL, atau 10 kOhm untuk CMOS HC). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Arus LED pada VCC = 5 V dan V_F = 2,0 V dengan V_OL = 0,35 V: I_LED = (5 - 2,0 - 0,35) / 330 ≈ 8,0 mA (batas aman I_OL SN74LS02 adalah 8 mA). Untuk input mengambang TTL, pull-down tidak boleh terlalu besar agar tegangan rendah tetap ≤ 0,8 V (batas I_IL = -0,4 mA → R ≤ 2 kOhm untuk LS-TTL, atau 10 kOhm untuk CMOS HC). (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung nilai resistor pull-down maksimum untuk input S pada SN74LS02 bila V_IL(max) = 0,8 V dan I_IL(max) = 0,4 mA: R_max = 0,8 / 0,0004 = 2.000 Ohm (gunakan 1 kOhm atau 1,5 kOhm agar aman). Bandingkan dengan SN74HC02 (I_I = 1 uA) yang leluasa memakai 10 kOhm. Latihan: rancang skema pin lengkap memakai gerbang 1 dan 2 dari SN74HC02.</p>
   <h4>Batas Cakupan</h4>
@@ -293,9 +293,9 @@
     <li>sifat dominan input 0 pada gerbang NAND (Mano &amp; Ciletti, 2018)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Topologi SbarRbar latch berbasis gerbang NAND silang meliputi: Input Sbar (Set aktif-LOW) dan Rbar (Reset aktif-LOW); NAND-1 menerima Sbar dan Qbar menghasilkan Q; NAND-2 menerima Rbar dan Q menghasilkan Qbar. Rujukan kuantitatif dan satuan mengikuti konvensi sifat dominan input 0 pada gerbang NAND (Mano &amp; Ciletti, 2018).</p>
+  <p>SR latch berbasis NAND memakai dua gerbang NAND dua masukan dengan masukan aktif-rendah Sbar dan Rbar (disebut juga S' dan R'). Nilai diam (hold) tercapai ketika Sbar = Rbar = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan aljabar: Q+ = NAND(Sbar, Qbar) = NOT(Sbar · Qbar) dan Qbar+ = NAND(Rbar, Q) = NOT(Rbar · Q). Nilai Sbar = 0 memaksa Q+ = 1; nilai Rbar = 0 memaksa Qbar+ = 1 sehingga Q+ = 0 (ketika Sbar = 1). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Persamaan aljabar: Q+ = NAND(Sbar, Qbar) = NOT(Sbar · Qbar) dan Qbar+ = NAND(Rbar, Q) = NOT(Rbar · Q). Nilai Sbar = 0 memaksa Q+ = 1; nilai Rbar = 0 memaksa Qbar+ = 1 sehingga Q+ = 0 (ketika Sbar = 1). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri saat kondisi awal Q = 0, Qbar = 1, lalu Sbar turun ke 0 (Rbar = 1): NAND-1 menerima (0,1) menghasilkan Q = 1; lalu NAND-2 menerima (1,1) menghasilkan Qbar = 0. Latihan: buktikan apa yang terjadi ketika Sbar kembali ke 1 (HOLD).</p>
   <h4>Batas Cakupan</h4>
@@ -318,9 +318,9 @@
     <li>kondisi terlarang: Sbar = 0, Rbar = 0 → Q = Qbar = 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik aktif-LOW dan persamaan Q+ meliputi: Kondisi HOLD: Sbar = 1, Rbar = 1; kondisi SET: Sbar = 0, Rbar = 1 → Q = 1; kondisi RESET: Sbar = 1, Rbar = 0 → Q = 0. Rujukan kuantitatif dan satuan mengikuti konvensi kondisi terlarang: Sbar = 0, Rbar = 0 → Q = Qbar = 1.</p>
+  <p>Kondisi Set aktif saat Sbar = 0, Rbar = 1 sehingga Q = 1; Reset aktif saat Sbar = 1, Rbar = 0 sehingga Q = 0. Kondisi tak sah muncul bila Sbar = Rbar = 0 yang memaksa Q = Qbar = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dengan S = NOT(Sbar) dan R = NOT(Rbar), persamaan tereduksi menjadi Q+ = NOT(Sbar) + Rbar · Q, dengan syarat sah NOT(Sbar) · NOT(Rbar) = 0 (artinya Sbar dan Rbar tidak boleh sama-sama bernilai 0). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Dengan S = NOT(Sbar) dan R = NOT(Rbar), persamaan tereduksi menjadi Q+ = NOT(Sbar) + Rbar · Q, dengan syarat sah NOT(Sbar) · NOT(Rbar) = 0 (artinya Sbar dan Rbar tidak boleh sama-sama bernilai 0). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bangun tabel kebenaran 8 baris (Sbar, Rbar, Q → Q+) dan tunjukkan dua baris terlarang (0,0,0) serta (0,0,1). Konfirmasi bahwa pada (1,1,0) hasilnya 0 dan (1,1,1) hasilnya 1. Latihan: ubah ekspresi Q+ = Sbar' + Rbar·Q menjadi bentuk kanonik SOP.</p>
   <h4>Batas Cakupan</h4>
@@ -342,9 +342,9 @@
     <li>hubungan input (S, R) aktif-HIGH dengan (Sbar, Rbar) aktif-LOW</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Kesetaraan dualitas De Morgan antara latch NOR dan NAND meliputi: Hukum De Morgan: NOT(A + B) = NOT(A) · NOT(B) dan NOT(A · B) = NOT(A) + NOT(B); simbol gerbang bubbled-OR ekuivalen dengan NAND; hubungan input (S, R) aktif-HIGH dengan (Sbar, Rbar) aktif-LOW.</p>
+  <p>Hukum De Morgan menyatakan NOT(A · B) = NOT(A) + NOT(B) dan NOT(A + B) = NOT(A) · NOT(B). Gerbang bubble-input OR secara logika identik dengan gerbang NAND standar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika Sbar = NOT(S) dan Rbar = NOT(R), maka Q+ = NOT(Sbar · Qbar) = NOT(Sbar) + NOT(Qbar) = S + Q (untuk kondisi perantara), dan bentuk keseluruhan mempertahankan tabel kebenaran IDENTIK dengan NOR latch aktif-HIGH (Harris &amp; Harris, 2007). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Jika Sbar = NOT(S) dan Rbar = NOT(R), maka Q+ = NOT(Sbar · Qbar) = NOT(Sbar) + NOT(Qbar) = S + Qbar' ; mensubstitusikan gerbang kedua Qbar = NOT(Rbar · Q) menghasilkan Q+ = S + Rbar · Q = S + NOT(R) · Q (dengan syarat S · R = 0), yang persis identik dengan tabel kebenaran SR latch NOR aktif-HIGH (Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan dengan substitusi aljabar bahwa mengubah gerbang NAND menjadi bentuk bubble-input OR langsung menunjukkan fungsi Set/Reset aktif-LOW. Latihan: gambarkan skematik konversi SR latch aktif-HIGH memakai 1 IC SN74HC00 (4 gerbang NAND: 2 sebagai inverter input, 2 sebagai latch inti).</p>
   <h4>Batas Cakupan</h4>
@@ -367,9 +367,9 @@
     <li>lomba sinyal saat keduanya naik serentak ke 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis diagram waktu SbarRbar latch dan kondisi transisi (0, 0) ke (1, 1) meliputi: Pulsa aktif-LOW (negatif); latensi propagasi langsung Sbar → Q (1×t_pd) berbanding Rbar → Qbar → Q (2×t_pd); keadaan sementara Q = Qbar = 1 saat Sbar = Rbar = 0. Rujukan kuantitatif dan satuan mengikuti konvensi lomba sinyal saat keduanya naik serentak ke 1.</p>
+  <p>Contact bounce adalah pantulan mekanis kontak sakelar SPDT berdurasi beberapa ms (typ 1–10 ms). Rangkaian debouncer SPDT menggunakan dua resistor pull-up dan satu SbarRbar latch untuk menghasilkan transisi bersih bebas pulsa ganda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Asumsikan t_pd = 8 ns per gerbang NAND (kelas SN74HC00 pada 5 V): respon SET pada Q terjadi 8 ns setelah Sbar turun ke 0, sedangkan respon RESET pada Q terjadi 16 ns setelah Rbar turun ke 0 (melalui Qbar terlebih dahulu). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Asumsikan t_pd = 8 ns per gerbang NAND (kelas SN74HC00 pada 5 V): respon SET pada Q terjadi 8 ns setelah Sbar turun ke 0, sedangkan respon RESET pada Q terjadi 16 ns setelah Rbar turun ke 0 (melalui Qbar terlebih dahulu). (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan kondisi awal Q = 1, Qbar = 0, Sbar = Rbar = 1. Pada t = 10 ns, Rbar turun menjadi 0 selama 40 ns lalu kembali ke 1. Tentukan waktu berubahnya Qbar (18 ns) dan Q (26 ns). Latihan: gambarkan diagram waktu jika Sbar dan Rbar sama-sama 0 pada t = 80–100 ns lalu naik serentak.</p>
   <h4>Batas Cakupan</h4>
@@ -391,9 +391,9 @@
     <li>konsistensi dengan pin PREbar/CLRbar IC standar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pemilihan antara latch NOR dan latch NAND dalam desain rangkaian meliputi: Keunggulan NAND dalam jumlah transistor CMOS (area lebih kecil pada IC); kecocokan input aktif-LOW dengan konfigurasi resistor pull-up + sakelar ke GND (lebih tahan derau EMI); konsistensi dengan pin PREbar/CLRbar IC standar.</p>
+  <p>Pin keluaran Q menyatakan nilai tersimpan utama dan Qbar adalah komplemennya. Pada implementasi TTL/CMOS nyata, margin derau statis (NM_H, NM_L dalam V) dan batas waktu tunda t_pd menentukan keandalan latch terhadap derau catu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Matriks keputusan 4 kriteria: (1) polaritas sinyal kendali dari modul sebelumnya, (2) ketersediaan gerbang sisa pada PCB (74HC00 vs 74HC02), (3) kebutuhan input aktif-LOW pada tombol fisik, (4) kompatibilitas ke blok gated latch (Bab 4). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Matriks keputusan 4 kriteria: (1) polaritas sinyal kendali dari modul sebelumnya, (2) ketersediaan gerbang sisa pada PCB (74HC00 vs 74HC02), (3) kebutuhan input aktif-LOW pada tombol fisik, (4) kompatibilitas ke blok gated latch (Bab 4). (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Studi kasus: sebuah PCB memiliki 2 gerbang NAND kosong pada IC 74HC00 dan satu sakelar SPDT menuju ground. Pilih topologi SbarRbar latch NAND agar nol penambahan IC baru dan komponen pull-up standar 10 kOhm. Latihan: evaluasilah kasus kedua di mana sinyal kontrol berasal dari komparator aktif-HIGH.</p>
   <h4>Batas Cakupan</h4>
@@ -420,9 +420,9 @@
     <li>perbedaan fungsional antara mode terkunci (EN = 0) dan mode terbuka/transparan (EN = 1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Kebutuhan sinyal kontrol enable dan struktur gated SR latch meliputi: Input Enable (EN atau C/G); arsitektur dua gerbang NAND (atau AND) pengontrol di depan inti SbarRbar latch (atau NOR latch); perbedaan fungsional antara mode terkunci (EN = 0) dan mode terbuka/transparan (EN = 1).</p>
+  <p>Gated SR latch menambahkan dua gerbang NAND atau AND di depan SR latch bersama pin enable (EN atau G). Selama EN = 0, perubahan S dan R diabaikan; selama EN = 1, gerbang masukan terbuka penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk gated SR latch berbasis 4 gerbang NAND: Sbar_int = NAND(S, EN) dan Rbar_int = NAND(R, EN). Jika EN = 0, maka Sbar_int = Rbar_int = 1 sehingga inti latch selalu dalam mode HOLD terlepas dari perubahan S dan R (Mano &amp; Ciletti, 2018). Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Untuk gated SR latch berbasis 4 gerbang NAND: Sbar_int = NAND(S, EN) dan Rbar_int = NAND(R, EN). Jika EN = 0, maka Sbar_int = Rbar_int = 1 sehingga inti latch selalu dalam mode HOLD terlepas dari perubahan S dan R (Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan keluaran Sbar_int dan Rbar_int untuk semua 4 kombinasi (S, R) saat EN = 0 (hasil selalu 1,1 → HOLD) dan saat EN = 1 (hasil Sbar_int = NOT(S), Rbar_int = NOT(R) → aktif-HIGH). Latihan: rancang varian menggunakan 2 gerbang AND di depan inti SR latch NOR.</p>
   <h4>Batas Cakupan</h4>
@@ -445,9 +445,9 @@
     <li>notasi X (don't care) pada tabel fungsi datasheet</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik dan persamaan keadaan gated SR latch meliputi: Mode HOLD paksa saat EN = 0 (don't care X pada S dan R); mode operasional normal saat EN = 1; kondisi terlarang EN = 1, S = 1, R = 1. Rujukan kuantitatif dan satuan mengikuti konvensi notasi X (don't care) pada tabel fungsi datasheet.</p>
+  <p>Sifat transparan (transparency) berarti setiap perubahan masukan S atau R langsung memengaruhi Q selama jendela EN = 1. Durasi jendela dinyatakan oleh lebar pulsa aktif t_W(EN) dalam satuan ns.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan karakteristik: Q+ = (EN · S) + (NOT(EN) + NOT(R)) · Q, atau ditulis bersyarat: jika EN = 0 maka Q+ = Q; jika EN = 1 maka Q+ = S + NOT(R) · Q dengan syarat S · R = 0. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Persamaan karakteristik: Q+ = (EN · S) + (NOT(EN) + NOT(R)) · Q, atau ditulis bersyarat: jika EN = 0 maka Q+ = Q; jika EN = 1 maka Q+ = S + NOT(R) · Q dengan syarat S · R = 0. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Evaluasi kasus EN = 1, S = 1, R = 1 lalu EN turun menjadi 0 secara mendadak (sementara S dan R tetap 1): kedua input inti NAND Sbar_int dan Rbar_int melonjak dari (0,0) ke (1,1) serentak, memicu balapan keluaran yang tidak deterministik. Latihan: lengkapi tabel kebenaran 16 baris menjadi tabel ringkas 5 baris.</p>
   <h4>Batas Cakupan</h4>
@@ -469,9 +469,9 @@
     <li>perbedaan waktu propagasi jalur S ke Q versus EN ke Q</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Masalah transparansi level dan kerentanan terhadap glitch saat EN = 1 meliputi: Jendela transparansi (transparency window) sebesar lebar pulsa EN tinggi t_w(EN); glitch kombinasional akibat beda jalur propagasi gerbang hulu; perbedaan waktu propagasi jalur S ke Q versus EN ke Q.</p>
+  <p>Pin enable (EN) pada gated latch dapat dikendalikan oleh sinyal kendali sistem atau clock lambat. Frekuensi penggerak f dinyatakan dalam Hz, dengan siklus kerja (duty cycle) D = t_HIGH / T × 100%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlah gerbang pada jalur EN → Q sama dengan jalur S → Q yaitu 3 tingkat gerbang NAND (atau 2 tingkat sebelum Qbar → 3 tingkat ke Q). Jika t_pd tiap gerbang 10 ns, delay total t_pd(EN→Q) ≈ 20–30 ns. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Jumlah gerbang pada jalur EN → Q sama dengan jalur S → Q yaitu 3 tingkat gerbang NAND (atau 2 tingkat sebelum Qbar → 3 tingkat ke Q). Jika t_pd tiap gerbang 10 ns, delay total t_pd(EN→Q) ≈ 20–30 ns. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan pulsa EN = 1 selama t = 20–80 ns, kondisi awal Q = 0, S = 0, R = 0. Pada t = 40 ns muncul glitch positif sempit pada S selebar 18 ns. Tunjukkan bahwa Q akan berbalik ke 1 dan tetap terkunci 1 bahkan setelah glitch hilang dan EN turun ke 0! Latihan: tentukan lebar glitch minimum yang mampu memicu latch.</p>
   <h4>Batas Cakupan</h4>
@@ -493,9 +493,9 @@
     <li>perubahan keluaran Q yang terjadi berkali-kali dalam satu periode EN = 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis diagram waktu gated SR latch dengan urutan pulsa EN meliputi: Batas awal dan akhir jendela sampling EN; propagasi dua fase (gerbang kendali lalu inti latch); perubahan keluaran Q yang terjadi berkali-kali dalam satu periode EN = 1.</p>
+  <p>Tabel karakteristik terkompresi merangkum perilaku Q+ memakai simbol don't-care (X) saat EN = 0. Notasi Q_0 atau Q(t) menandakan nilai memori tepat sebelum perubahan sinyal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Urutan evaluasi per segmen waktu: (1) identifikasi interval EN = 1, (2) di dalam interval tersebut terapkan aturan SR latch aktif-HIGH dengan penundaan propagasi, (3) di luar interval tahan nilai Q terakhir sebelum EN turun ke 0. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Urutan evaluasi per segmen waktu: (1) identifikasi interval EN = 1, (2) di dalam interval tersebut terapkan aturan SR latch aktif-HIGH dengan penundaan propagasi, (3) di luar interval tahan nilai Q terakhir sebelum EN turun ke 0. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun tabel kronologis 8 langkah waktu untuk sinyal EN aktif pada [10,50] ns dan [90,130] ns, sementara S berdenyut pada [0,20] ns dan R berdenyut pada [35,45] ns serta [70,80] ns. Tunjukkan mengapa pulsa R pada [70,80] ns sama sekali diabaikan. Latihan: gambar gelombang Q untuk sinyal S/R berbeda.</p>
   <h4>Batas Cakupan</h4>
@@ -517,9 +517,9 @@
     <li>pengujian empat mode fungsi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Implementasi 1 paket IC SN74HC00 dan pengamatan logika meliputi: IC quad 2-input NAND SN74HC00 (PDIP-14, pin 14 VCC, pin 7 GND); alokasi gerbang 1 &amp; 2 sebagai pengendali EN, gerbang 3 &amp; 4 sebagai inti SbarRbar latch; pengujian empat mode fungsi.</p>
+  <p>Waktu tunda jalur kendali t_pd(EN→Q) mengukur lama respons keluaran terhadap pengaktifan EN, sedangkan t_pd(S/R→Q) mengukur respons terhadap perubahan data saat EN sudah HIGH.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemetaan pin: G1 (pin 1=S, pin 2=EN, pin 3=Sbar_int); G2 (pin 4=R, pin 5=EN, pin 6=Rbar_int); G3 (pin 9=Sbar_int, pin 10=Qbar, pin 8=Q); G4 (pin 12=Rbar_int, pin 13=Q, pin 11=Qbar). Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Pemetaan pin: G1 (pin 1=S, pin 2=EN, pin 3=Sbar_int); G2 (pin 4=R, pin 5=EN, pin 6=Rbar_int); G3 (pin 9=Sbar_int, pin 10=Qbar, pin 8=Q); G4 (pin 12=Rbar_int, pin 13=Q, pin 11=Qbar). (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun prosedur uji 5 langkah: (1) EN=0 ubah S,R pastikan Q tidak berubah; (2) EN=1, S=1, R=0 pastikan Q=1; (3) EN=0 lepas S ke 0 pastikan Q tetap 1; (4) EN=1, S=0, R=1 pastikan Q=0; (5) ukur tegangan V_OH dan V_OL. Latihan: hitung total konsumsi arus statis maksimum SN74HC00 pada VCC=5 V (data keluarga HC mikroampere).</p>
   <h4>Batas Cakupan</h4>
@@ -547,9 +547,9 @@
     <li>eliminasi total kondisi terlarang S=R=1 serta kondisi HOLD eksplisit saat EN=1 (Harris &amp; Harris, 2007)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Eliminasi kondisi terlarang melalui input tunggal Data (D) meliputi: Input Data (D); input Enable/Gate (EN atau LE); penghubung inverter dari D ke terminal R. Rujukan kuantitatif dan satuan mengikuti konvensi eliminasi total kondisi terlarang S=R=1 serta kondisi HOLD eksplisit saat EN=1 (Harris &amp; Harris, 2007).</p>
+  <p>D latch (data atau transparent latch) mengganti pasangan (S, R) dengan satu masukan data D melalui inverter internal sehingga R = NOT(D). Arsitektur ini mengeliminasi kondisi terlarang S = R = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari Q+ = S + NOT(R) · Q dengan S = D dan R = NOT(D), diperoleh Q+ = D + D · Q = D (saat EN = 1). Saat EN = 0, kedua input inti NAND bernilai 1 sehingga Q+ = Q. Rujukan: (Harris &amp; Harris, 2007; Nexperia, 2024).</p>
+  <p>Dari Q+ = S + NOT(R) · Q dengan S = D dan R = NOT(D), diperoleh Q+ = D + D · Q = D (saat EN = 1). Saat EN = 0, kedua input inti NAND bernilai 1 sehingga Q+ = Q. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan secara aljabar Boolean bahwa S · R = D · NOT(D) = 0 selalu terpenuhi sehingga keadaan terlarang secara struktural mustahil terjadi (selama inverter memiliki delay yang wajar). Latihan: rancang variasi 4 gerbang NAND murni di mana inverter dibuat dari satu gerbang NAND pengendali kedua yang menerima Sbar_int dan EN.</p>
   <h4>Batas Cakupan</h4>
@@ -567,15 +567,14 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mode HOLD (EN = 0, D = X → Q+ = Q)</li>
-    <li>mode transparan (EN = 1, D = 0 → Q+ = 0</li>
-    <li>EN = 1, D = 1 → Q+ = 1)</li>
+    <li>mode transparan (EN = 1, D = 0 → Q+ = 0 dan EN = 1, D = 1 → Q+ = 1)</li>
     <li>perbedaan t_pd(D→Q) dan t_pd(EN→Q)</li>
     <li>spesifikasi khas IC latch modern seperti SN74HC373 / SN74HC573</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik dan analisis jalur delay internal D latch meliputi: Mode HOLD (EN = 0, D = X → Q+ = Q); mode transparan (EN = 1, D = 0 → Q+ = 0; EN = 1, D = 1 → Q+ = 1). Rujukan kuantitatif dan satuan mengikuti konvensi spesifikasi khas IC latch modern seperti SN74HC373 / SN74HC573.</p>
+  <p>Mode HOLD terjadi saat EN = 0 (Q+ = Q), sedangkan mode transparan terjadi saat EN = 1 (Q+ = D). Parameter t_pd(D→Q) dan t_pd(EN→Q) dinyatakan dalam ns pada kapasitas beban C_L (pF).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan karakteristik lengkap: Q+ = (EN · D) + (NOT(EN) · Q). Jika t_pd_inv = 7 ns dan t_pd_nand = 8 ns, jalur D → Q melalui Qbar dapat mencapai 4 tingkat gerbang (~31 ns), sementara EN → Q lebih pendek (~24 ns). Rujukan: (Harris &amp; Harris, 2007; Nexperia, 2024).</p>
+  <p>Persamaan karakteristik lengkap: Q+ = (EN · D) + (NOT(EN) · Q). Jika t_pd_inv = 7 ns dan t_pd_nand = 8 ns, jalur D → Q melalui Qbar dapat mencapai 4 tingkat gerbang (~31 ns), sementara EN → Q lebih pendek (~24 ns). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung selisih waktu propagasi dari D menuju Q saat D berubah 0 → 1 dibanding saat D berubah 1 → 0 pada arsitektur 4-NAND + 1-inverter. Latihan: susun tabel kebenaran 8 baris (EN, D, Q → Q+) dan konfirmasi lewat peta Karnaugh.</p>
   <h4>Batas Cakupan</h4>
@@ -597,9 +596,9 @@
     <li>osilasi tidak terkendali pada jalur Qbar → D</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Sifat transparan dan bahaya race-through dalam jalur umpan balik meliputi: Sifat transparan saat EN = 1; fenomena race-through (sinyal memutari loop umpan balik berkali-kali selama satu pulsa EN aktif); osilasi tidak terkendali pada jalur Qbar → D.</p>
+  <p>Race-through adalah fenomena tembusnya perubahan sinyal D melalui beberapa latch transparan berturut-turut dalam satu fase enable yang sama. Masalah ini muncul ketika tunda jalur lebih kecil daripada lebar jendela aktif t_W.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat terjadinya osilasi race-through: lebar pulsa aktif t_w(EN) lebih dari t_pd(D→Qbar). Karena pulsa clock sistem umumnya jauh lebih lebar daripada satu t_pd latch, keluaran Q akan bolak-balik (toggle) berulang kali dalam satu siklus clock. Rujukan: (Harris &amp; Harris, 2007; Nexperia, 2024).</p>
+  <p>Syarat terjadinya osilasi race-through: lebar pulsa aktif t_w(EN) lebih dari t_pd(D→Qbar). Karena pulsa clock sistem umumnya jauh lebih lebar daripada satu t_pd latch, keluaran Q akan bolak-balik (toggle) berulang kali dalam satu siklus clock. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji numerik: sebuah D latch memiliki t_pd(D→Qbar) = 15 ns dan input Qbar disambung langsung ke D. Jika diberi pulsa EN = 1 selebar 100 ns, berapa kali kira-kira Q berubah keadaan? Taksiran kasar: floor(100 / 15) ≈ 6 transisi (tidak menentu saat EN turun). Latihan: tentukan syarat lebar pulsa maksimum agar hanya terjadi 1 kali toggle (praktis sulit dijamin).</p>
   <h4>Batas Cakupan</h4>
@@ -622,9 +621,9 @@
     <li>keadaan EN = 0 (TG-1 mati, TG-2 hidup mengunci Q) (Harris &amp; Harris, 2007)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Implementasi D latch berbasis CMOS transmission gate meliputi: Transmission gate (pasangan paralel NMOS dan PMOS); inverter umpan balik; keadaan EN = 1 (TG-1 terbuka/ON meneruskan D, TG-2 mati/OFF memutus loop). Rujukan kuantitatif dan satuan mengikuti konvensi keadaan EN = 0 (TG-1 mati, TG-2 hidup mengunci Q) (Harris &amp; Harris, 2007).</p>
+  <p>Lebar pulsa enable minimum t_W(min) merupakan durasi minimum sinyal EN harus tetap aktif (ns) agar perubahan data internal sempat mengunci secara stabil sebelum EN kembali LOW.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Penghematan transistor: topologi gerbang logika klasik membutuhkan sekitar 20 transistor, sedangkan D latch transmission gate hanya butuh sekitar 8–10 transistor (termasuk inverter pembalik EN) dengan delay lebih rendah dan konsumsi daya statis mikroampere. Rujukan: (Harris &amp; Harris, 2007; Nexperia, 2024).</p>
+  <p>Penghematan transistor: topologi gerbang logika klasik membutuhkan sekitar 20 transistor, sedangkan D latch transmission gate hanya butuh sekitar 8–10 transistor (termasuk inverter pembalik EN) dengan delay lebih rendah dan konsumsi daya statis mikroampere. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri jalur sinyal saat EN = 1 (ENbar = 0) dan D = 1: TG-1 menghantarkan logika 1 ke node internal X, inverter pertama menghasilkan Qbar = 0, inverter kedua menghasilkan Q = 1; sementara TG-2 terbuka sehingga tidak terjadi konflik tegangan (contention). Latihan: gambarkan keadaan kedua TG saat EN turun ke 0.</p>
   <h4>Batas Cakupan</h4>
@@ -647,9 +646,9 @@
     <li>perbandingan daya dengan flip-flop</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Penggunaan sah D latch dalam desain digital (time borrowing &amp; buffer alamat) meliputi: Konsep demultipleksing bus alamat-data (misal sinyal ALE pada mikrokontroler klasik); penahanan nilai sementara saat bus berpindah fase; konsep singkat time borrowing antar tahap logika. Rujukan kuantitatif dan satuan mengikuti konvensi perbandingan daya dengan flip-flop.</p>
+  <p>Waktu setup (t_su) adalah selang waktu minimum data D harus stabil sebelum EN ditutup (ns), sedangkan waktu hold (t_h) adalah selang waktu minimum D tetap stabil setelah EN ditutup (ns).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dalam demultipleksing bus: saat ALE = 1, D latch transparan meloloskan alamat A0–A7; sebelum bus berganti menjadi data D0–D7, ALE turun ke 0 untuk mengunci alamat selama sisa siklus baca/tulis. Rujukan: (Harris &amp; Harris, 2007; Nexperia, 2024).</p>
+  <p>Dalam demultipleksing bus: saat ALE = 1, D latch transparan meloloskan alamat A0–A7; sebelum bus berganti menjadi data D0–D7, ALE turun ke 0 untuk mengunci alamat selama sisa siklus baca/tulis. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Analisis urutan waktu siklus baca memori: t = 0–50 ns bus berisi alamat, ALE = 1 (t = 10–40 ns), t = 50–100 ns bus berisi data. Verifikasi bahwa data pada t = 50–100 ns tidak merusak alamat yang sudah dikunci oleh D latch. Latihan: identifikasi apakah sinyal tulis SRAM lebih cocok dikendalikan latch transparan atau flip-flop tepi.</p>
   <h4>Batas Cakupan</h4>
@@ -678,9 +677,9 @@
     <li>waktu naik t_r (10% ke 90%) dan waktu turun t_f (90% ke 10%)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Karakteristik sinyal clock digital dan parameter dasar gelombang meliputi: Periode clock T (detik/ns); frekuensi f = 1/T (Hz/MHz); lebar pulsa tinggi t_H dan rendah t_L. Rujukan kuantitatif dan satuan mengikuti konvensi waktu naik t_r (10% ke 90%) dan waktu turun t_f (90% ke 10%).</p>
+  <p>Master-slave flip-flop merangkai dua gated latch secara seri: tahap master (depan) dan tahap slave (belakang) yang menerima sinyal clock berlawanan fase (CLK dan NOT(CLK)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan dasar: f = 1 / T, T = t_H + t_L, D_c = (t_H / T) × 100%. Standar datasheet CMOS seperti SN74HC74 (Texas Instruments, 2021) mensyaratkan t_r dan t_f maksimum (misal ~500 ns pada VCC = 4,5 V) agar transisi tidak memicu osilasi ganda. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <p>Persamaan dasar: f = 1 / T, T = t_H + t_L, D_c = (t_H / T) × 100%. Standar datasheet CMOS seperti SN74HC74 (Texas Instruments, 2021) mensyaratkan t_r dan t_f maksimum (misal ~500 ns pada VCC = 4,5 V) agar transisi tidak memicu osilasi ganda.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung periode, t_H, dan t_L untuk sinyal clock 25 MHz dengan duty cycle 40%: T = 1/(25×10^6) = 40 ns, t_H = 0,4 × 40 = 16 ns, t_L = 24 ns. Latihan: tentukan frekuensi maksimum yang masih aman bila t_H(min) = t_L(min) = 16 ns pada duty cycle 50% (T_min = 32 ns → 31,25 MHz).</p>
   <h4>Batas Cakupan</h4>
@@ -702,9 +701,9 @@
     <li>jendela sampling sangat sempit di sekitar ambang tegangan V_T (~VCC/2 untuk CMOS, ~1,4 V untuk TTL)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pemicuan tepi naik (rising edge) versus tepi turun (falling edge) meliputi: Positive-edge-triggered (rising edge, 0 ke 1, ditandai panah atas); negative-edge-triggered (falling edge, 1 ke 0, ditandai bubble + panah bawah); jendela sampling sangat sempit di sekitar ambang tegangan V_T (~VCC/2 untuk CMOS, ~1,4 V untuk TTL).</p>
+  <p>Pada tepi aktif clock, hubungan dari master ke slave tertutup tepat saat jalur masukan ke master dibuka (atau sebaliknya). Prinsip isolasi ini memisahkan pembacaan masukan dari pembaruan keluaran Q.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Keluaran Q hanya berubah mengikuti persamaan karakteristik tepat setelah kejadian tepi aktif (CLK naik atau turun) ditambah t_pd(CLK→Q). Di luar transisi tepi tersebut, perubahan pada masukan D, J, K, atau T sepenuhnya diabaikan. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <p>Keluaran Q hanya berubah mengikuti persamaan karakteristik tepat setelah kejadian tepi aktif (CLK naik atau turun) ditambah t_pd(CLK→Q). Di luar transisi tepi tersebut, perubahan pada masukan D, J, K, atau T sepenuhnya diabaikan. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan keluaran dua D flip-flop (satu rising-edge seperti SN74HC74 dan satu falling-edge) yang diberi sinyal clock 1 MHz yang sama dan sinyal data D yang berubah di pertengahan fase HIGH dan LOW. Tunjukkan bahwa keluaran keduanya bergeser setengah periode (500 ns). Latihan: gambarkan simbol IEEE Std 91 untuk keduanya.</p>
   <h4>Batas Cakupan</h4>
@@ -727,9 +726,9 @@
     <li>kelemahan metode RC pada CMOS modern (tidak disarankan untuk sinyal lambat)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Mekanisme pembangkitan pulsa tepi: jaringan RC versus delay gerbang (pulse-narrowing) meliputi: Rangkaian edge detector (AND antara CLK dan NOT(CLK_delayed)); lebar pulsa sempit t_pulse ≈ t_pd(inverter); perbedaan terhadap rangkaian diferensiator RC pasif. Rujukan kuantitatif dan satuan mengikuti konvensi kelemahan metode RC pada CMOS modern (tidak disarankan untuk sinyal lambat).</p>
+  <p>Rangkaian edge detector RC memakai kapasitor (C dalam pF) dan resistor (R dalam Ω) dengan konstanta waktu τ = R × C (ns) untuk mengubah tepi clock lambat menjadi pulsa pemicu sempit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk gerbang AND 2-masukan dengan input A = CLK dan B = NOT(CLK) yang dilewatkan rantai 3 inverter (delay 3×t_pd): saat CLK naik 0 → 1, input B masih bertahan 1 selama 3×t_pd sehingga keluaran menghasilkan pulsa positif berdurasi ≈ 3×t_pd (Mano &amp; Ciletti, 2018). Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <p>Untuk gerbang AND 2-masukan dengan input A = CLK dan B = NOT(CLK) yang dilewatkan rantai 3 inverter (delay 3×t_pd): saat CLK naik 0 → 1, input B masih bertahan 1 selama 3×t_pd sehingga keluaran menghasilkan pulsa positif berdurasi ≈ 3×t_pd (Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung lebar pulsa pemicu yang dihasilkan jika tiap inverter memiliki t_pd = 6 ns dan digunakan 3 inverter: t_pulse ≈ 18 ns. Evaluasi apakah pulsa 18 ns terlalu sempit jika latch di belakangnya membutuhkan t_w(min) = 20 ns. Latihan: gambarkan versi deteksi tepi turun (menggunakan gerbang NOR atau AND dengan input CLK terinversi).</p>
   <h4>Batas Cakupan</h4>
@@ -752,9 +751,9 @@
     <li>arti fisik pengisian kapasitansi node internal sebelum sakelar/gerbang ditutup</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Konsep jendela aperture: pengantar setup time dan hold time meliputi: Waktu persiapan (setup time, t_su); waktu tahan (hold time, t_h); jendela aperture sampling total = t_su + t_h. Rujukan kuantitatif dan satuan mengikuti konvensi arti fisik pengisian kapasitansi node internal sebelum sakelar/gerbang ditutup.</p>
+  <p>Flip-flop pemicu tepi positif (positive-edge-triggered) hanya mencuplik data pada transisi CLK 0→1 (simbol segitiga polos). Pemicu tepi negatif (negative-edge-triggered) mencuplik pada transisi 1→0 (simbol bubble + segitiga).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jendela aperture berada di rentang [t_edge - t_su, t_edge + t_h]. Contoh nilai terukur SN74LS74A: t_su = 20 ns, t_h = 5 ns → jendela terlarang perubahan data total selebar 25 ns (Texas Instruments, 1988). Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <p>Jendela aperture berada di rentang [t_edge - t_su, t_edge + t_h]. Contoh nilai terukur SN74LS74A: t_su = 20 ns, t_h = 5 ns → jendela terlarang perubahan data total selebar 25 ns (Texas Instruments, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika tepi naik clock tiba tepat pada t = 100 ns dan IC adalah SN74LS74A (t_su=20 ns, t_h=5 ns), tentukan interval waktu di mana input D dilarang berubah: [80 ns, 105 ns]. Ulangi untuk SN74S74 (t_su=3 ns, t_h=2 ns): [97 ns, 102 ns]. Latihan: interpretasikan arti t_h = 0 ns pada SN74HC74 (4,5 V, 25 °C).</p>
   <h4>Batas Cakupan</h4>
@@ -777,9 +776,9 @@
     <li>solusi buffer Schmitt trigger seperti SN74HC14</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Efek rise/fall time lambat, ringing, dan false triggering pada input clock meliputi: Waktu transisi lambat (slow edge) yang menyebabkan osilasi di sekitar ambang V_T; ringing/overshoot akibat kabel jumper panjang; double-clocking pada sinyal mekanis (contact bounce). Rujukan kuantitatif dan satuan mengikuti konvensi solusi buffer Schmitt trigger seperti SN74HC14.</p>
+  <p>Transisi asinkron adalah perubahan keluaran yang tidak menunggu tepi clock. Sebaliknya, operasi sinkron hanya memperbarui Q tepat setelah tepi aktif CLK memenuhi waktu t_pd(CLK→Q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Histeresis Schmitt trigger delta_V_T = V_T+ - V_T-. Pada SN74HC14 (VCC = 4,5 V), ambang positif dan negatif terpisah ratusan milivolt sehingga derau kecil pada lereng clock lambat tidak menghasilkan tepi tambahan. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <p>Histeresis Schmitt trigger delta_V_T = V_T+ - V_T-. Pada SN74HC14 (VCC = 4,5 V), ambang positif dan negatif terpisah ratusan milivolt sehingga derau kecil pada lereng clock lambat tidak menghasilkan tepi tambahan. (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah sinyal sinus 1 kHz (t_r sangat lambat, ~300 us) disambung langsung ke pin CLK SN74HC74 yang mensyaratkan t_r(max) = 500 ns. Jelaskan mengapa flip-flop dapat menghitung beberapa kali dalam satu siklus, dan tunjukkan perbaikan dengan menyisipkan gerbang SN74HC14 di depannya. Latihan: rancang checklist inspeksi sinyal clock di osiloskop.</p>
   <h4>Batas Cakupan</h4>
@@ -802,9 +801,9 @@
     <li>identifikasi perubahan D yang diabaikan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Latihan membaca dan memprediksi diagram waktu flip-flop pemicu tepi meliputi: Metode garis vertikal bantu di setiap tepi aktif; pengecekan kondisi D sesaat sebelum tepi naik; penambahan offset propagasi t_pd pada gambar keluaran. Rujukan kuantitatif dan satuan mengikuti konvensi identifikasi perubahan D yang diabaikan.</p>
+  <p>Pembacaan diagram waktu (waveform) menandai garis vertikal pada setiap tepi aktif CLK (0→1 atau 1→0) dan mengevaluasi level masukan D tepat di sebelah kiri tepi tersebut untuk memprediksi keluaran Q setelah tunda t_pd.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 langkah: (1) tarik garis vertikal putus-putus pada setiap tepi aktif clock, (2) baca nilai D di sebelah kiri garis (sepanjang t_su), (3) pindahkan nilai tersebut ke Q dimulai pada t_edge + t_pd, (4) tarik garis datar mendatar hingga garis tepi aktif berikutnya. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <p>Prosedur 4 langkah: (1) tarik garis vertikal putus-putus pada setiap tepi aktif clock, (2) baca nilai D di sebelah kiri garis (sepanjang t_su), (3) pindahkan nilai tersebut ke Q dimulai pada t_edge + t_pd, (4) tarik garis datar mendatar hingga garis tepi aktif berikutnya. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan clock periodik 20 ns (tepi naik pada 10, 30, 50, 70, 90 ns), t_pd = 5 ns, Q awal = 0, dan perubahan D acak di 5, 18, 25, 42, 68, 72 ns. Tentukan nilai Q setelah tiap tepi naik (pada t = 15, 35, 55, 75, 95 ns). Latihan: kerjakan ulang untuk flip-flop pemicu tepi turun.</p>
   <h4>Batas Cakupan</h4>
@@ -831,9 +830,9 @@
     <li>sifat isolasi penuh karena Master dan Slave tidak pernah aktif bersamaan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Prinsip dua tahap seri: latch Master dan latch Slave meliputi: Tahap Master (menerima input eksternal, diaktifkan CLK); tahap Slave (menggerakkan keluaran Q/Qbar, diaktifkan NOT(CLK)); sifat isolasi penuh karena Master dan Slave tidak pernah aktif bersamaan.</p>
+  <p>Struktur classic 6-NAND membentuk D flip-flop tepi positif memakai tiga pasangan SR latch saling mengunci. Seluruh jalur kendali hanya mengandalkan gerbang logika murni tanpa kapasitor analog.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada konfigurasi Master-Slave D flip-flop (negative-edge): saat CLK = 1, Master transparan dan Slave terkunci (mempertahankan Q lama). Saat CLK turun 1 → 0, Master terkunci tepat terlebih dahulu lalu Slave menjadi transparan menampilkan data yang tersimpan di Master (Harris &amp; Harris, 2007). Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 1988).</p>
+  <p>Pada konfigurasi Master-Slave D flip-flop (negative-edge): saat CLK = 1, Master transparan dan Slave terkunci (mempertahankan Q lama). Saat CLK turun 1 → 0, Master terkunci tepat terlebih dahulu lalu Slave menjadi transparan menampilkan data yang tersimpan di Master (Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri data D = 1 yang berubah menjadi 0 sebelum tepi turun CLK: selama CLK = 1, Q_master mengikuti 1 → 0, sementara Q_slave (Q) tidak bergerak sama sekali. Begitu CLK turun ke 0, Q berubah ke 0. Latihan: modifikasi inverter clock untuk menghasilkan positive-edge-triggered D flip-flop.</p>
   <h4>Batas Cakupan</h4>
@@ -856,9 +855,9 @@
     <li>skema non-overlapping clock dalam desain IC</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis waktu internal dan peran inverter clock pada Master-Slave meliputi: CLK dan CLKbar komplementer; waktu tunda inverter t_pd(inv); risiko sesaat saat CLK dan CLKbar sama-sama HIGH selama durasi t_pd(inv). Rujukan kuantitatif dan satuan mengikuti konvensi skema non-overlapping clock dalam desain IC.</p>
+  <p>Persamaan karakteristik D flip-flop tepi adalah Q+ = D tepat pada tepi aktif CLK. Di luar jendela tepi aktif, perubahan nilai D tidak mengubah Q sampai tepi aktif berikutnya tiba.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada D flip-flop Master-Slave berbasis transmission gate: untuk menghindari kebocoran data (shoot-through) saat CLK naik/turun, delay jalur inverter harus lebih kecil daripada delay propagasi tahap Master t_pd(Master) sehingga data baru tidak sempat menembus ke Slave. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 1988).</p>
+  <p>Pada D flip-flop Master-Slave berbasis transmission gate: untuk menghindari kebocoran data (shoot-through) saat CLK naik/turun, delay jalur inverter harus lebih kecil daripada delay propagasi tahap Master t_pd(Master) sehingga data baru tidak sempat menembus ke Slave. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji kasus: t_pd(inv) = 10 ns dan t_pd(Master) = 6 ns. Pada saat tepi turun terjadi, Slave sempat terbuka selama jendela overlap 4 ns sementara Master belum terkunci penuh, memicu kegagalan hold. Hitung t_pd(inv) maksimum agar aman (&lt; 6 ns). Latihan: bandingkan jumlah gerbang Master-Slave CMOS vs gerbang NAND.</p>
   <h4>Batas Cakupan</h4>
@@ -880,9 +879,9 @@
     <li>fenomena zeros-catching</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Master-Slave SR dan JK Flip-Flop serta fenomena ones-catching meliputi: Perbedaan pulse-triggered (Master-Slave klasik) vs pure edge-triggered (SN74LS76A); fenomena ones-catching (ketika J=1 sesaat saat CLK=1 sementara Q=0 maka Master langsung mengunci 1 dan tidak dapat turun lagi sampai Q berubah); fenomena zeros-catching.</p>
+  <p>Operasi pembalikan keadaan pada 6-NAND dibedakan menjadi tiga fase clock: CLK = 0 (persiapan), tepi naik 0→1 (penguncian), dan CLK = 1 (isolasi terhadap perubahan D selanjutnya).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Karena Master pada JK tipe pulse-triggered menggunakan umpan balik dari keluaran Slave Qbar ke gerbang input J (J·Qbar·CLK) dan Q ke gerbang K (K·Q·CLK): jika Q=0 dan muncul glitch J=1 selebar ≥ t_w(glitch) saat CLK=1, Master ter-SET ke 1. Meski J kembali ke 0 sebelum CLK turun, nilai 1 tetap terkunci di Master dan dipindahkan ke Q saat CLK turun (Texas Instruments, 1988). Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 1988).</p>
+  <p>Karena Master pada JK tipe pulse-triggered menggunakan umpan balik dari keluaran Slave Qbar ke gerbang input J (J·Qbar·CLK) dan Q ke gerbang K (K·Q·CLK): jika Q=0 dan muncul glitch J=1 selebar ≥ t_w(glitch) saat CLK=1, Master ter-SET ke 1. Meski J kembali ke 0 sebelum CLK turun, nilai 1 tetap terkunci di Master dan dipindahkan ke Q saat CLK turun (Texas Instruments, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri skenario konkret: kondisi awal Q = 0, J = 0, K = 0. CLK naik ke 1 pada t = 0–50 ns. Pada t = 15 ns muncul glitch positif J = 1 selama 8 ns. Tunjukkan bahwa saat CLK turun di t = 50 ns, Q berubah menjadi 1 padahal saat t = 50 ns nilai J = 0! Latihan: susun skenario zeros-catching untuk kondisi awal Q = 1.</p>
   <h4>Batas Cakupan</h4>
@@ -904,9 +903,9 @@
     <li>parameter perbandingan t_su, t_h, t_pd, dan sensitivitas clock slope</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perbandingan Master-Slave CMOS transmission gate versus arsitektur 6-NAND meliputi: Arsitektur CMOS TG Master-Slave (sekitar 16–20 transistor untuk D flip-flop dasar tanpa preset/clear); arsitektur 6-NAND edge-triggered (dipakai pada SN74LS74A/SN74HC74); parameter perbandingan t_su, t_h, t_pd, dan sensitivitas clock slope.</p>
+  <p>Jalur kritis setup t_su(min) ditentukan oleh selisih tunda antar-gerbang masukan terhadap jalur penguncian clock (satuan ns). Hold time t_h ditentukan agar sinyal lama tidak terhapus sebelum penguncian selesai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada arsitektur CMOS TG: D hanya perlu stabil terhadap tepi penutupan TG Master (t_su kecil, sensitif terhadap overlap clock). Pada arsitektur 6-NAND (Bab 8): tiga pasangan SR latch saling mengunci saat tepi naik sehingga tahan penuh terhadap ones-catching dan tidak butuh clock non-overlapping. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 1988).</p>
+  <p>Pada arsitektur CMOS TG: D hanya perlu stabil terhadap tepi penutupan TG Master (t_su kecil, sensitif terhadap overlap clock). Pada arsitektur 6-NAND (Bab 8): tiga pasangan SR latch saling mengunci saat tepi naik sehingga tahan penuh terhadap ones-catching dan tidak butuh clock non-overlapping. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun tabel perbandingan 4 kolom (Parameter, CMOS TG Master-Slave, 6-NAND Edge-Triggered, Pulse-Triggered JK Lama) untuk aspek: jumlah gerbang/transistor, kerentanan ones-catching, kebutuhan non-overlapping clock, dan kesesuaian untuk IC diskrit 74xx. Latihan: pilih arsitektur terbaik untuk register prosesor VLSI vs rangkaian PCB TTL.</p>
   <h4>Batas Cakupan</h4>
@@ -928,9 +927,9 @@
     <li>pemisahan waktu berubahnya Q_master (saat CLK aktif Master) dan Q_slave (saat transisi CLK tepi aktif)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pemodelan diagram waktu dua node internal (Q_master dan Q_slave) meliputi: Node tersembunyi Q_master (internal); keluaran teramati Q_slave (Q); pemisahan waktu berubahnya Q_master (saat CLK aktif Master) dan Q_slave (saat transisi CLK tepi aktif).</p>
+  <p>Keluaran komplemen Qbar tersedia langsung dari simpul latch keluaran tanpa perlu inverter tambahan eksternal, dengan selisih tunda propagasi t_PLH dan t_PHL khas dalam orde nanodetik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan pelacakan ganda: buat dua baris gelombang terpisah, satu untuk Q_master dan satu untuk Q_slave. Saat fase Master aktif, Q_master mengikuti input sementara Q_slave ditahan datar. Saat tepi transfer terjadi, salin nilai akhir Q_master ke Q_slave ditambah t_pd(Slave). Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 1988).</p>
+  <p>Aturan pelacakan ganda: buat dua baris gelombang terpisah, satu untuk Q_master dan satu untuk Q_slave. Saat fase Master aktif, Q_master mengikuti input sementara Q_slave ditahan datar. Saat tepi transfer terjadi, salin nilai akhir Q_master ke Q_slave ditambah t_pd(Slave). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan rangkaian D Master-Slave negative-edge (CLK tinggi pada [10,40] ns dan [60,90] ns). D berubah 0 → 1 pada t=20 ns, 1 → 0 pada t=35 ns, dan 0 → 1 pada t=75 ns. Gambar gelombang Q_master dan Q_slave lengkap serta buktikan nilai Q_slave pada t=45 ns (0) dan t=95 ns (1). Latihan: lakukan hal yang sama untuk varian JK Master-Slave dengan satu glitch J.</p>
   <h4>Batas Cakupan</h4>
@@ -958,9 +957,9 @@
     <li>mekanisme penguncian input begitu CLK naik ke 1 (Mano &amp; Ciletti, 2018)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Topologi 6 gerbang NAND positive-edge-triggered D flip-flop meliputi: Pasangan latch masukan atas (mengontrol Sbar_out); pasangan latch masukan bawah (mengontrol Rbar_out); pasangan latch keluaran SbarRbar (menghasilkan Q dan Qbar). Rujukan kuantitatif dan satuan mengikuti konvensi mekanisme penguncian input begitu CLK naik ke 1 (Mano &amp; Ciletti, 2018).</p>
+  <p>Simbol standar D flip-flop memuat pin data (D), clock (CLK), keluaran (Q, Qbar), serta opsi kendali asinkron preset (PREbar) dan clear (CLRbar). Garis atau sufiks bar menandakan logika aktif-rendah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Saat CLK = 0: kedua gerbang input mengunci Sbar_out = 1 dan Rbar_out = 1 (HOLD pada output), sementara data D telah mengkondisikan simpul internal. Saat CLK naik 0 → 1: tepat satu dari Sbar_out atau Rbar_out turun ke 0 berdasarkan nilai D sebelum tepi naik, lalu mengunci jalur input sehingga perubahan D setelahnya ditolak sepenuhnya. Rujukan: (Texas Instruments, 2021; Texas Instruments, 1988).</p>
+  <p>Saat CLK = 0: kedua gerbang input mengunci Sbar_out = 1 dan Rbar_out = 1 (HOLD pada output), sementara data D telah mengkondisikan simpul internal. Saat CLK naik 0 → 1: tepat satu dari Sbar_out atau Rbar_out turun ke 0 berdasarkan nilai D sebelum tepi naik, lalu mengunci jalur input sehingga perubahan D setelahnya ditolak sepenuhnya. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri dua kondisi: (1) D = 1 sebelum CLK naik → Sbar_out turun ke 0, memaksa Q = 1; lalu ubah D ke 0 saat CLK tetap 1 dan buktikan Sbar_out serta Rbar_out tidak berubah. (2) D = 0 sebelum CLK naik → Rbar_out turun ke 0, memaksa Q = 0. Latihan: beri label jalur umpan balik pengunci di skematik 6-NAND.</p>
   <h4>Batas Cakupan</h4>
@@ -983,9 +982,9 @@
     <li>sifat delay satu siklus clock (unit delay operator z^-1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik, tabel kebenaran, dan persamaan D flip-flop meliputi: Simbol panah atas (rising edge) pada CLK; status tidak ada tepi (CLK = 0, CLK = 1, atau tepi turun → HOLD); persamaan karakteristik paling sederhana Q+ = D. Rujukan kuantitatif dan satuan mengikuti konvensi sifat delay satu siklus clock (unit delay operator z^-1).</p>
+  <p>Pin PREbar (active-LOW) memaksa Q = 1 seketika tanpa menunggu CLK, sedangkan CLRbar (active-LOW) memaksa Q = 0. Kondisi PREbar = CLRbar = 0 merupakan kondisi larangan sementara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan karakteristik: Q(t+1) = D(t) pada setiap tepi naik CLK. Secara fungsional, sebuah D flip-flop dapat dipandang sebagai elemen penunda sinyal digital sebesar tepat 1 periode clock T (register 1 bit). Rujukan: (Texas Instruments, 2021; Texas Instruments, 1988).</p>
+  <p>Persamaan karakteristik: Q(t+1) = D(t) pada setiap tepi naik CLK. Secara fungsional, sebuah D flip-flop dapat dipandang sebagai elemen penunda sinyal digital sebesar tepat 1 periode clock T (register 1 bit). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan aliran data serial D = 1, 0, 1, 1, 0 yang disampel oleh D flip-flop pada 5 tepi naik clock berurutan. Tulis urutan keluaran Q beserta selisih waktunya terhadap D. Latihan: rangkai 3 D flip-flop secara kaskade (Q0 → D1, Q1 → D2) untuk menunda sinyal selama 3 siklus clock dan verifikasi isi masing-masing pada siklus ke-4.</p>
   <h4>Batas Cakupan</h4>
@@ -1003,15 +1002,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Paket PDIP-14 / SOIC-14</li>
-    <li>dua unit D flip-flop independen dalam satu IC (kanal 1: CLR1 pin 1, D1 pin 2, CLK1 pin 3, PRE1 pin 4, Q1 pin 5, Q1bar pin 6</li>
-    <li>GND pin 7</li>
-    <li>VCC pin 14)</li>
+    <li>dua unit D flip-flop independen dalam satu IC (kanal 1: CLR1 pin 1, D1 pin 2, CLK1 pin 3, PRE1 pin 4, Q1 pin 5, Q1bar pin 6, serta GND pin 7 dan VCC pin 14)</li>
     <li>perbandingan SN74HC74 (CMOS) vs SN74LS74A (LS-TTL)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Bedah datasheet: SN74HC74 (Rev. F, 2021) dan SN74LS74A (SDLS119, 1988) meliputi: Paket PDIP-14 / SOIC-14; dua unit D flip-flop independen dalam satu IC (kanal 1: CLR1 pin 1, D1 pin 2, CLK1 pin 3, PRE1 pin 4, Q1 pin 5, Q1bar pin 6; GND pin 7. Rujukan kuantitatif dan satuan mengikuti konvensi perbandingan SN74HC74 (CMOS) vs SN74LS74A (LS-TTL).</p>
+  <p>IC SN74HC74 (CMOS) dan SN74LS74A (LS-TTL) mengemas dua D flip-flop tepi positif independen dalam paket 14-pin (PDIP-14/SOIC-14). Parameter arus statis I_CC dinyatakan dalam µA (HC) atau mA (LS).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Data terverifikasi: SN74LS74A (VCC = 4,75–5,25 V, 5 V, 25 °C, R_L=2 kOhm, C_L=15 pF): t_su = 20 ns min, t_h = 5 ns min, t_PLH = 13 ns typ / 25 ns max, t_PHL = 25 ns typ / 40 ns max, f_max = 25 MHz min / 33 MHz typ, I_CC = 4 mA typ / 8 mA max. SN74HC74 (VCC = 4,5 V, 25 °C, C_L=50 pF): t_su = 20 ns min, t_h = 0 ns min, t_pd = 20 ns typ / 35 ns max, f_max = 31 MHz min / 50 MHz typ, I_CC = 4 uA max (25 °C) / 40 uA max (-40 s.d. +85 °C) (Texas Instruments, 1988, 2021). Rujukan: (Texas Instruments, 2021; Texas Instruments, 1988).</p>
+  <p>Data terverifikasi: SN74LS74A (VCC = 4,75–5,25 V, 5 V, 25 °C, R_L=2 kOhm, C_L=15 pF): t_su = 20 ns min, t_h = 5 ns min, t_PLH = 13 ns typ / 25 ns max, t_PHL = 25 ns typ / 40 ns max, f_max = 25 MHz min / 33 MHz typ, I_CC = 4 mA typ / 8 mA max. SN74HC74 (VCC = 4,5 V, 25 °C, C_L=50 pF): t_su = 20 ns min, t_h = 0 ns min, t_pd = 20 ns typ / 35 ns max, f_max = 31 MHz min / 50 MHz typ, I_CC = 4 uA max (25 °C) / 40 uA max (-40 s.d. +85 °C) (Texas Instruments, 1988, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan daya diam (quiescent) kedua IC pada VCC = 5 V: SN74LS74A = 5 V × 4 mA = 20 mW (typ), sedangkan SN74HC74 ≤ 5 V × 4 uA = 0,02 mW (1.000 kali lebih hemat saat diam). Latihan: tentukan apakah SN74HC74 boleh dipakai pada sistem baterai 3,3 V (ya, rentang 2–6 V) sedangkan SN74LS74A tidak boleh (wajib 4,75–5,25 V).</p>
   <h4>Batas Cakupan</h4>
@@ -1034,9 +1031,9 @@
     <li>konvensi desain sinkron FPGA/ASIC</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada D flip-flop dengan sinyal Enable (EN) berbasis multiplexer 2:1 meliputi: Multiplexer 2:1 di depan input D; input EN memilih antara Q lama (EN = 0) dan D_in baru (EN = 1); bahaya clock gating (menghubungkan CLK melalui gerbang AND). Rujukan kuantitatif dan satuan mengikuti konvensi konvensi desain sinkron FPGA/ASIC.</p>
+  <p>Muxed D flip-flop menambahkan multiplexer 2:1 di depan pin D dengan sinyal pemilih EN (enable). Saat EN = 0 keluaran Q diumpan balik kembali (hold); saat EN = 1 data eksternal D_in dimuat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan input D internal: D_ff = (NOT(EN) · Q) + (EN · D_in). Sehingga saat tepi naik CLK tiba: Q+ = Q jika EN = 0, dan Q+ = D_in jika EN = 1. Clock tetap terhubung langsung ke pin CLK semua flip-flop (Harris &amp; Harris, 2007). Rujukan: (Texas Instruments, 2021; Texas Instruments, 1988).</p>
+  <p>Persamaan input D internal: D_ff = (NOT(EN) · Q) + (EN · D_in). Sehingga saat tepi naik CLK tiba: Q+ = Q jika EN = 0, dan Q+ = D_in jika EN = 1. Clock tetap terhubung langsung ke pin CLK semua flip-flop (Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Rancang rangkaian memakai 1 D flip-flop dan 1 multiplexer 2:1 (atau 2 AND + 1 OR + 1 NOT). Verifikasi tabel kebenaran untuk (EN, D_in, Q) = (0,1,0) → Q+ = 0 dan (1,0,1) → Q+ = 0. Latihan: jelaskan mengapa menonaktifkan CLK memakai gerbang AND (CLK_gated = CLK · EN) berbahaya dan menyebabkan glitch serta clock skew.</p>
   <h4>Batas Cakupan</h4>
@@ -1060,9 +1057,9 @@
     <li>batasan jalur kritis t_pd + t_su ≤ T_clk</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Konfigurasi feedback Qbar ke D untuk pembagi frekuensi bagi-dua (divide-by-2) meliputi: Sambungan umpan balik Qbar → D; perubahan Q setiap tepi naik CLK; frekuensi keluaran f_out = f_clk / 2. Rujukan kuantitatif dan satuan mengikuti konvensi batasan jalur kritis t_pd + t_su ≤ T_clk.</p>
+  <p>Sambungan pembagi frekuensi bagi-dua mengikat Qbar langsung ke D. Frekuensi keluaran menjadi f_out = f_CLK / 2 (Hz) dengan siklus kerja ideal 50% tanpa bergantung pada siklus kerja sinyal clock masukan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika D = Qbar, maka pada setiap tepi naik CLK: Q(t+1) = NOT(Q(t)). Periode keluaran T_out = 2 × T_clk sehingga f_out = f_clk / 2. Syarat operasi: T_clk ≥ t_pd(CLK→Qbar) + t_su + t_skew. Rujukan: (Texas Instruments, 2021; Texas Instruments, 1988).</p>
+  <p>Jika D = Qbar, maka pada setiap tepi naik CLK: Q(t+1) = NOT(Q(t)). Periode keluaran T_out = 2 × T_clk sehingga f_out = f_clk / 2. Syarat operasi: T_clk ≥ t_pd(CLK→Qbar) + t_su + t_skew. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji batas maksimum pada SN74LS74A (t_PHL max = 40 ns, t_su = 20 ns, t_skew = 0 ns): T_clk(min) = 40 + 20 = 60 ns → f_clk(max) ≈ 16,67 MHz untuk kasus terburuk semua-suhu di atas kertas (datasheet menguji tipikal lebih tinggi). Jika input 10 Hz clock masuk ke pin 3, Q (pin 5) bergetar pada 5 Hz dengan duty cycle persis 50%. Latihan: hitung f_out untuk 3 D flip-flop bagi-dua yang dihubungkan kaskade.</p>
   <h4>Batas Cakupan</h4>
@@ -1089,9 +1086,9 @@
     <li>empat mode operasi sah: 00 (HOLD), 01 (RESET), 10 (SET), 11 (TOGGLE) (Mano &amp; Ciletti, 2018)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Evolusi dari SR ke JK flip-flop melalui umpan balik Q dan Qbar meliputi: Input J (analog Set) dan K (analog Reset); umpan balik Qbar ke gerbang input J dan Q ke gerbang input K; empat mode operasi sah: 00 (HOLD), 01 (RESET), 10 (SET), 11 (TOGGLE) (Mano &amp; Ciletti, 2018).</p>
+  <p>JK flip-flop memiliki dua masukan sinkron J (set) dan K (reset) yang menghilangkan kondisi terlarang pada SR flip-flop. Empat kombinasi (J, K) menghasilkan mode hold (0,0), reset (0,1), set (1,0), dan toggle (1,1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan kendali masukan menuju inti SR: S_int = J · Qbar dan R_int = K · Q. Jika J = 1 dan K = 1, maka (S_int, R_int) = (Qbar, Q), sehingga tidak mungkin bernilai (1,1) secara bersamaan dan memaksa Q+ = NOT(Q). Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <p>Aturan kendali masukan menuju inti SR: S_int = J · Qbar dan R_int = K · Q. Jika J = 1 dan K = 1, maka (S_int, R_int) = (Qbar, Q), sehingga tidak mungkin bernilai (1,1) secara bersamaan dan memaksa Q+ = NOT(Q). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi keempat kasus (J,K) = (0,0), (0,1), (1,0), (1,1) untuk kedua kondisi awal Q = 0 dan Q = 1. Buktikan hasil J=K=1 selalu membalik Q menjadi Qbar. Latihan: gambarkan skematik konversi sebuah D flip-flop menjadi JK flip-flop dengan gerbang AND, NOT, dan OR.</p>
   <h4>Batas Cakupan</h4>
@@ -1114,9 +1111,9 @@
     <li>persamaan karakteristik baku JK flip-flop</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik dan persamaan keadaan Q+ = J Qbar + Kbar Q meliputi: Delapan kombinasi (J, K, Q); kolom Q+; identifikasi pola minterm Q+. Rujukan kuantitatif dan satuan mengikuti konvensi persamaan karakteristik baku JK flip-flop.</p>
+  <p>Persamaan karakteristik JK flip-flop adalah Q+ = J · Qbar + NOT(K) · Q. Mode toggle didefinisikan sebagai pembalikan keadaan keluaran Q+ = NOT(Q) pada setiap tepi aktif clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan karakteristik JK flip-flop: Q+ = (J · NOT(Q)) + (NOT(K) · Q), berlaku tepat pada tepi aktif clock. Pada (J,K)=(1,1), persamaan menyederhana menjadi Q+ = NOT(Q) (toggle). Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <p>Persamaan karakteristik JK flip-flop: Q+ = (J · NOT(Q)) + (NOT(K) · Q), berlaku tepat pada tepi aktif clock. Pada (J,K)=(1,1), persamaan menyederhana menjadi Q+ = NOT(Q) (toggle). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Masukkan semua 8 baris (J,K,Q → Q+) ke peta Karnaugh 3 variabel: minterm Q+ = 1 berada pada m1(001), m4(100), m5(101), m6(110). Kelompokkan (m4,m6) = J·Qbar dan (m1,m5) = Kbar·Q. Latihan: uji persamaan pada kondisi J=1, K=0, Q=1 untuk memastikan hasilnya tetap 1.</p>
   <h4>Batas Cakupan</h4>
@@ -1139,9 +1136,9 @@
     <li>pin kontrol asinkron aktif-LOW PREbar dan CLRbar (Texas Instruments, 1988)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Studi datasheet IC SN74LS76A (Dual Negative-Edge-Triggered JK Flip-Flop) meliputi: Paket PDIP-16 SN74LS76AN; dual JK flip-flop pemicu tepi turun (falling edge); pin daya di tengah (VCC pin 5, GND pin 13 — bukan pin 16 dan 8!). Rujukan kuantitatif dan satuan mengikuti konvensi pin kontrol asinkron aktif-LOW PREbar dan CLRbar (Texas Instruments, 1988).</p>
+  <p>Race-around condition adalah osilasi bolak-balik keluaran Q di dalam satu pulsa clock lebar saat J = K = 1 pada latch/flip-flop berpemicu level. Kondisi ini terjadi bila lebar pulsa t_W melampaui t_pd,ff.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Spesifikasi SN74LS76A (SDLS121, March 1988, VCC = 5 V, 25 °C, R_L = 2 kOhm, C_L = 15 pF): t_su(J,K) = 20 ns min, t_h(J,K) = 0 ns min, t_w(PRE/CLR) = 25 ns min, t_PLH/t_PHL = 15 ns typ / 20 ns max, f_max = 30 MHz min / 45 MHz typ, I_CC = 4 mA typ / 6 mA max. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <p>Spesifikasi SN74LS76A (SDLS121, March 1988, VCC = 5 V, 25 °C, R_L = 2 kOhm, C_L = 15 pF): t_su(J,K) = 20 ns min, t_h(J,K) = 0 ns min, t_w(PRE/CLR) = 25 ns min, t_PLH/t_PHL = 15 ns typ / 20 ns max, f_max = 30 MHz min / 45 MHz typ, I_CC = 4 mA typ / 6 mA max. (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Periksa tata letak kabel breadboard pada PDIP-16 SN74LS76AN: kanal 1 menggunakan CLK1(1), PREbar1(2), CLRbar1(3), J1(4), K1(16), Q1(15), Q1bar(14); VCC(5), GND(13). Latihan: rancang uji toggle pada 10 Hz clock (J1=K1=+5 V) dan hitung frekuensi keluaran (5 Hz, periode 200 ms).</p>
   <h4>Batas Cakupan</h4>
@@ -1164,9 +1161,9 @@
     <li>perbedaan respon terhadap tepi naik (diabaikan)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis diagram waktu JK flip-flop dengan transisi campuran 4 mode meliputi: Pengecekan nilai (J,K) tepat sebelum tepi turun aktif; penerapan tabel karakteristik 4 mode; contoh urutan HOLD → SET → TOGGLE → RESET → TOGGLE. Rujukan kuantitatif dan satuan mengikuti konvensi perbedaan respon terhadap tepi naik (diabaikan).</p>
+  <p>Master-slave JK flip-flop (misalnya seri 7476 klasik) mengatasi race-around dengan menahan pembaruan keluaran slave hingga tepi turun clock. One's catching adalah cacat ketika pulsa glitch singkat saat CLK = 1 ikut terperangkap di master.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pembacaan SN74LS76A: tandai setiap tepi turun CLK (1 → 0). Evaluasi nilai (J, K) selama 20 ns sebelum tepi tersebut (t_su = 20 ns) dan perbarui Q sebesar 15–20 ns setelah tepi turun. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <p>Prosedur pembacaan SN74LS76A: tandai setiap tepi turun CLK (1 → 0). Evaluasi nilai (J, K) selama 20 ns sebelum tepi tersebut (t_su = 20 ns) dan perbarui Q sebesar 15–20 ns setelah tepi turun. (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan Q awal = 0 pada SN74LS76A. Pada 5 tepi turun berturut-turut, pasangan (J,K) adalah: (0,0), (1,0), (1,1), (1,1), (0,1). Tentukan deret nilai Q sesudah tiap tepi: 0, 1, 0, 1, 0. Latihan: tambahkan pulsa perubahan J pada saat tepi naik dan buktikan tidak ada pengaruh pada Q.</p>
   <h4>Batas Cakupan</h4>
@@ -1188,9 +1185,9 @@
     <li>cara synthesizer memetakan JK menjadi LUT + D-FF</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Relevansi JK flip-flop di era desain diskrit versus FPGA modern meliputi: Efisiensi gerbang JK pada desain counter klasik berbasis IC 74LS76A/74HC109; keterbatasan ketersediaan sel JK primitif pada arsitektur FPGA modern (LUT + D-FF); cara synthesizer memetakan JK menjadi LUT + D-FF.</p>
+  <p>JK flip-flop tepi modern (seperti SN74LS76A/74HC107) hanya mencuplik masukan J dan K selama jendela sempit t_su–t_h di sekitar tepi aktif clock, sehingga bebas dari masalah one's catching.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Implementasi JK di dalam FPGA membutuhkan 1 D-FF + 1 buah LUT 3-masukan untuk menghitung D = J·Qbar + Kbar·Q. Sementara dalam perakitan PCB diskrit, satu paket IC 74LS76A sudah mencakup umpan balik toggle tanpa tambahan gerbang luar. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <p>Implementasi JK di dalam FPGA membutuhkan 1 D-FF + 1 buah LUT 3-masukan untuk menghitung D = J·Qbar + Kbar·Q. Sementara dalam perakitan PCB diskrit, satu paket IC 74LS76A sudah mencakup umpan balik toggle tanpa tambahan gerbang luar. (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan jumlah IC untuk membuat pembagi frekuensi 2-bit modulo-4: memakai SN74LS76A cukup 1 IC (2 JK flip-flop), memakai SN74LS74A juga cukup 1 IC (2 D flip-flop), tetapi untuk counter sinkron 3-bit dengan kontrol arah, JK kadang menyederhanakan gerbang kombinasional eksternal. Latihan: nilai kelayakan JK pada modul praktikum mahasiswa versus proyek mikrokontroler/FPGA.</p>
   <h4>Batas Cakupan</h4>
@@ -1217,9 +1214,9 @@
     <li>ketaksamaan pemicu osilasi t_w(CLK) lebih dari t_pd(FF)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Asal-usul fisik fenomena race-around saat J = K = 1 dan CLK = 1 meliputi: JK latch transparan (level-sensitive, bukan edge-triggered); umpan balik Qbar → J dan Q → K selama CLK = 1; ketaksamaan pemicu osilasi t_w(CLK) lebih dari t_pd(FF).</p>
+  <p>Konversi dasar antar-flip-flop memanfaatkan logika kombinasional tambahan di depan masukan D, J, K, atau T sehingga persamaan karakteristik sumber tepat menyamai target.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kondisi race-around terjadi bila ketiga syarat terpenuhi sekaligus: (1) J = 1 dan K = 1, (2) CLK = 1 aktif level, dan (3) lebar pulsa tinggi clock t_w(CLK) lebih besar daripada waktu propagasi internal flip-flop t_pd(FF), yaitu t_w(CLK) lebih dari t_pd(FF) (Mano &amp; Ciletti, 2018). Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 1988).</p>
+  <p>Kondisi race-around terjadi bila ketiga syarat terpenuhi sekaligus: (1) J = 1 dan K = 1, (2) CLK = 1 aktif level, dan (3) lebar pulsa tinggi clock t_w(CLK) lebih besar daripada waktu propagasi internal flip-flop t_pd(FF), yaitu t_w(CLK) lebih dari t_pd(FF) (Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah JK latch ideal memiliki t_pd = 12 ns dan diberi clock 10 MHz dengan duty cycle 50% (t_w = 50 ns). Karena 50 ns lebih dari 12 ns, sinyal akan membalik sekitar floor(50/12) = 4 kali selama satu pulsa HIGH. Nilai akhir Q saat CLK turun sangat bergantung pada suhu dan variasi kecil t_pd. Latihan: hitung frekuensi maksimum teoritis agar t_w ≤ t_pd (tidak realistis di lapangan).</p>
   <h4>Batas Cakupan</h4>
@@ -1241,9 +1238,9 @@
     <li>ketidakstabilan jika clock terlalu sempit (gagal toggle) atau terlalu lebar (toggle ganda)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Analisis batas t_w(CLK) kurang dari t_pd(FF) dan ketidakpraktisannya meliputi: Toleransi fabrikasi silikon (Process-Voltage-Temperature / PVT); sebaran t_pd min vs max (bisa berbeda 3× lipat); ketidakstabilan jika clock terlalu sempit (gagal toggle) atau terlalu lebar (toggle ganda).</p>
+  <p>Rangkaian JK dari D flip-flop menerapkan persamaan D = J · Qbar + NOT(K) · Q memakai dua gerbang AND, satu gerbang NOT, dan satu gerbang OR di depan pin D.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jendela pulsa yang diharapkan secara teoritis adalah t_w(min_operasional) ≤ t_w(CLK) kurang dari t_pd(FF,min). Pada kenyataannya untuk keluarga IC diskrit, t_pd(min) sering lebih kecil daripada lebar pulsa minimum yang dibutuhkan latch untuk stabil, sehingga rentang tersebut kosong. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 1988).</p>
+  <p>Jendela pulsa yang diharapkan secara teoritis adalah t_w(min_operasional) ≤ t_w(CLK) kurang dari t_pd(FF,min). Pada kenyataannya untuk keluarga IC diskrit, t_pd(min) sering lebih kecil daripada lebar pulsa minimum yang dibutuhkan latch untuk stabil, sehingga rentang tersebut kosong. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji numerik hipotetis: jika t_pd(typ) = 20 ns namun rentang PVT menyebabkan t_pd(min) = 8 ns dan t_pd(max) = 32 ns, sementara latch butuh pulsa minimal 12 ns untuk berubah mantap. Buktikan tidak ada satu pun angka t_w(CLK) tetap yang selalu memenuhi 12 ≤ t_w kurang dari 8. Latihan: jelaskan konsekuensi saat rangkaian dibawa dari ruang ber-AC (20 °C) ke panel industri (60 °C).</p>
   <h4>Batas Cakupan</h4>
@@ -1266,9 +1263,9 @@
     <li>sisa kelemahan berupa ones-catching (merujuk Bab 7.C)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Solusi pertama: Master-Slave JK Flip-Flop dan batasannya meliputi: Umpan balik ke gerbang J/K diambil dari keluaran Slave (bukan Master); pembekuan nilai Q_slave selama CLK = 1; transfer tunggal ke Q_slave saat CLK turun. Rujukan kuantitatif dan satuan mengikuti konvensi sisa kelemahan berupa ones-catching (merujuk Bab 7.C).</p>
+  <p>Rangkaian D dari JK flip-flop cukup mengikat J = D dan K = NOT(D) melalui satu inverter tunggal. Dengan demikian kondisi (0,0) dan (1,1) tidak pernah muncul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Karena Q_slave ditahan konstan sepanjang pulsa CLK = 1, pasangan (J·Qbar_slave, K·Q_slave) bernilai tetap dan tidak bisa berbalik arah berulang kali. Jadi meskipun t_w(CLK) = 1 detik, Master hanya toggle maksimum 1 kali per siklus clock. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 1988).</p>
+  <p>Karena Q_slave ditahan konstan sepanjang pulsa CLK = 1, pasangan (J·Qbar_slave, K·Q_slave) bernilai tetap dan tidak bisa berbalik arah berulang kali. Jadi meskipun t_w(CLK) = 1 detik, Master hanya toggle maksimum 1 kali per siklus clock. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri skenario J = K = 1, Q_slave awal = 0, CLK = 1 selama 10 ms. Master menerima (1·1, 1·0) = (1,0) sehingga Q_master menjadi 1 dan bertahan 1 selama 10 ms penuh. Baru saat CLK turun ke 0, Q_slave berpindah ke 1. Latihan: jelaskan mengapa J=K=1 pada Master-Slave tetap aman dari race-around meski clock sangat lambat (0,5 Hz).</p>
   <h4>Batas Cakupan</h4>
@@ -1290,9 +1287,9 @@
     <li>kepatuhan cukup pada jendela sempit t_su (20 ns) dan t_h (0 ns) di sekitar tepi turun (Texas Instruments, 1988)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Solusi kedua: True Edge-Triggered JK Flip-Flop (SN74LS76A) meliputi: Deteksi transisi tepi turun clock (falling edge); penghilangan kewajiban menahan J dan K sepanjang setengah periode HIGH; kepatuhan cukup pada jendela sempit t_su (20 ns) dan t_h (0 ns) di sekitar tepi turun (Texas Instruments, 1988).</p>
+  <p>SR flip-flop sinkron dari D flip-flop dibentuk lewat persamaan D = S + NOT(R) · Q dengan batasan desain S · R = 0. Keadaan terlarang (1,1) tetap wajib dicegah di sisi rangkaian penggerak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada SN74LS76A, selama CLK tinggi maupun rendah, perubahan J dan K termasuk glitch berulang kali tidak dapat mengubah keluaran Q maupun status internal selama J dan K telah stabil minimal 20 ns sebelum tepi turun CLK tiba. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 1988).</p>
+  <p>Pada SN74LS76A, selama CLK tinggi maupun rendah, perubahan J dan K termasuk glitch berulang kali tidak dapat mengubah keluaran Q maupun status internal selama J dan K telah stabil minimal 20 ns sebelum tepi turun CLK tiba. (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan SN7476 (pulse-triggered) vs SN74LS76A (edge-triggered): sebuah glitch J = 1 muncul pada t = 15 ns di tengah pulsa CLK HIGH (lebar 100 ns) lalu kembali ke 0 di t = 25 ns. Pada SN7476 keluaran Q ikut berubah ke 1 di t = 100 ns, sedangkan pada SN74LS76A keluaran Q tetap 0. Latihan: rangkum 3 syarat yang harus diperiksa saat mengganti 7476 dengan 74LS76A di PCB lama.</p>
   <h4>Batas Cakupan</h4>
@@ -1314,9 +1311,9 @@
     <li>pengecekan decoupling 100 nF dan ground bounce</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Deteksi gejala osilasi tak terduga dan verifikasi perbaikan di laboratorium meliputi: Pengecekan apakah IC adalah latch vs pulse-triggered vs edge-triggered; inspeksi tepi clock di osiloskop dengan mode single-shot; pengecekan decoupling 100 nF dan ground bounce.</p>
+  <p>Tabel eksitasi (excitation table) membalik arah tabel kebenaran: untuk setiap transisi keadaan Q(t) → Q(t+1), ia mencatat nilai masukan wajib (0, 1, atau don't-care X).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi berurutan: (1) pastikan akhiran kode IC pada bodi chip (misal 'LS76A' vs '76'), (2) ukur t_r/t_f sinyal clock (pastikan kurang dari 50 ns untuk TTL cepat), (3) pasang pemicu tunggal osiloskop pada tepi turun CLK dan cari pantulan/ringing di atas V_IL(max) = 0,8 V, (4) uji frekuensi 1 Hz dan 1 MHz untuk memastikan perbandingan tetap persis ÷2. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 1988).</p>
+  <p>Langkah verifikasi berurutan: (1) pastikan akhiran kode IC pada bodi chip (misal 'LS76A' vs '76'), (2) ukur t_r/t_f sinyal clock (pastikan kurang dari 50 ns untuk TTL cepat), (3) pasang pemicu tunggal osiloskop pada tepi turun CLK dan cari pantulan/ringing di atas V_IL(max) = 0,8 V, (4) uji frekuensi 1 Hz dan 1 MHz untuk memastikan perbandingan tetap persis ÷2. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Kasus: sebuah rangkaian pembagi frekuensi dengan tombol manual sesekali melompat 2 atau 4 kali per klik. Tunjukkan apakah itu race-around internal atau contact bounce tombol eksternal (gunakan osiloskop single-shot pada pin CLK untuk membuktikannya). Latihan: tulis tabel diagnosis 4 gejala umum beserta akar masalahnya.</p>
   <h4>Batas Cakupan</h4>
@@ -1344,9 +1341,9 @@
     <li>dua mode operasi saja: T = 0 (HOLD) dan T = 1 (TOGGLE) (Mano &amp; Ciletti, 2018)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Konstruksi T flip-flop dari JK dan D flip-flop meliputi: Input Toggle (T); sambungan T = J = K pada JK flip-flop; persamaan D = T XOR Q pada D flip-flop. Rujukan kuantitatif dan satuan mengikuti konvensi dua mode operasi saja: T = 0 (HOLD) dan T = 1 (TOGGLE) (Mano &amp; Ciletti, 2018).</p>
+  <p>T flip-flop (toggle flip-flop) mempunyai satu masukan sinkron T. Nilai T = 0 mempertahankan keadaan (hold: Q+ = Q), sedangkan T = 1 membalik keadaan (toggle: Q+ = NOT(Q)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari Q+ = J·NOT(Q) + NOT(K)·Q dengan substitusi J = K = T, diperoleh persamaan karakteristik T flip-flop: Q+ = T·NOT(Q) + NOT(T)·Q = T XOR Q. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Dari Q+ = J·NOT(Q) + NOT(K)·Q dengan substitusi J = K = T, diperoleh persamaan karakteristik T flip-flop: Q+ = T·NOT(Q) + NOT(T)·Q = T XOR Q. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan bahwa ketika T = 0, Q+ = 0 XOR Q = Q (tahan); ketika T = 1, Q+ = 1 XOR Q = NOT(Q) (balik). Latihan: gambar dua skematik berbeda untuk membentuk 1 T flip-flop, pertama dari SN74LS76A (nol gerbang tambahan) dan kedua dari SN74HC74 + 1 gerbang XOR SN74HC86.</p>
   <h4>Batas Cakupan</h4>
@@ -1368,9 +1365,9 @@
     <li>pembacaan T hanya pada tepi aktif clock</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Tabel karakteristik, tabel eksitasi, dan diagram waktu T flip-flop meliputi: Tabel karakteristik 4 baris (T, Q → Q+); sifat simetris perubahan keadaan (T = 1 bila Q != Q+, T = 0 bila Q = Q+); pembacaan T hanya pada tepi aktif clock.</p>
+  <p>Persamaan karakteristik T flip-flop adalah Q+ = T XOR Q = T · Qbar + NOT(T) · Q. Pembentukan dari D flip-flop memakai satu gerbang XOR, sedangkan dari JK flip-flop cukup menyatukan J = K = T.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan transisi balik (eksitasi): T = Q(t) XOR Q(t+1). Contoh: untuk berpindah 0 → 1 atau 1 → 0 dibutuhkan T = 1; untuk mempertahankan 0 → 0 atau 1 → 1 dibutuhkan T = 0. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Aturan transisi balik (eksitasi): T = Q(t) XOR Q(t+1). Contoh: untuk berpindah 0 → 1 atau 1 → 0 dibutuhkan T = 1; untuk mempertahankan 0 → 0 atau 1 → 1 dibutuhkan T = 0. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan T flip-flop rising-edge dengan Q awal = 0 dan deret input T pada 6 tepi naik berturut-turut: 1, 1, 0, 1, 0, 1. Tentukan deret keluaran Q: 1, 0, 0, 1, 1, 0. Latihan: gambar diagram waktu lengkap dengan menandai saat Q bertahan meskipun ada pulsa T di antara dua tepi naik.</p>
   <h4>Batas Cakupan</h4>
@@ -1393,9 +1390,9 @@
     <li>sifat penyamarataan duty cycle menjadi 50% pada tiap tingkat</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pembagi frekuensi biner bertingkat (÷2, ÷4, ÷8, ..., ÷2^n) meliputi: Tahap pembagi bagi-2 tunggal; kaskade asinkron (keluaran Q_i menggerakkan CLK_{i+1}); rasio pembagian total 2^n. Rujukan kuantitatif dan satuan mengikuti konvensi sifat penyamarataan duty cycle menjadi 50% pada tiap tingkat.</p>
+  <p>Kaskade n tahap T flip-flop dengan T = 1 membentuk pembagi frekuensi biner modulo 2^n. Frekuensi pada tahap ke-n adalah f_n = f_in / 2^n (Hz) dengan periode T_n = 2^n × T_in (s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika frekuensi clock masukan adalah f_in dan digunakan n tahap T flip-flop (T = 1), maka frekuensi keluaran tahap ke-n adalah f_n = f_in / 2^n dan periodenya T_n = 2^n · T_in. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Jika frekuensi clock masukan adalah f_in dan digunakan n tahap T flip-flop (T = 1), maka frekuensi keluaran tahap ke-n adalah f_n = f_in / 2^n dan periodenya T_n = 2^n · T_in. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah osilator kristal menghasilkan 32.768 Hz (standar jam digital). Berapa tahap T flip-flop yang dibutuhkan untuk memperoleh pulsa akurat 1 Hz? Penyelesaian: 2^n = 32.768 → n = log2(32.768) = 15 tahap. Latihan: hitung frekuensi tiap tahap dari Q0 hingga Q4 bila f_in = 16 MHz.</p>
   <h4>Batas Cakupan</h4>
@@ -1417,9 +1414,9 @@
     <li>glitch sesaat pada keluaran decoder kombinasi yang membaca semua bit serentak</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Efek kumulatif propagation delay (ripple delay) pada rantai pembagi asinkron meliputi: Ripple delay t_total = n × t_pd; pergeseran fase antara Q0, Q1, ..., Q_{n-1}; glitch sesaat pada keluaran decoder kombinasi yang membaca semua bit serentak.</p>
+  <p>Peralihan nilai pada T flip-flop bertingkat berlangsung secara berurutan (ripple) dengan tunda kumulatif n × t_pd(ff), atau serentak (sinkron) bila semua clock digabung melalui logika enable.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada kaskade asinkron n flip-flop identik dengan t_pd per tahap, waktu penundaan terburuk dari tepi CLK_in sampai bit tertinggi Q_{n-1} stabil adalah t_ripple = n · t_pd. Syarat agar seluruh bit stabil dalam satu periode clock masukan: T_clk ≥ n · t_pd + t_decode. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Pada kaskade asinkron n flip-flop identik dengan t_pd per tahap, waktu penundaan terburuk dari tepi CLK_in sampai bit tertinggi Q_{n-1} stabil adalah t_ripple = n · t_pd. Syarat agar seluruh bit stabil dalam satu periode clock masukan: T_clk ≥ n · t_pd + t_decode. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung delay kumulatif pada rantai 4 buah SN74LS76A (t_pd max = 20 ns per flip-flop): t_ripple = 4 × 20 = 80 ns. Jika seluruh bit harus selesai stabil sebelum tepi clock berikutnya tiba, frekuensi maksimumnya turun dari 50 MHz (satu tahap) menjadi 1/80 ns = 12,5 MHz. Latihan: ulangi perhitungan untuk 8 tahap menggunakan SN74HC74 (t_pd max = 35 ns).</p>
   <h4>Batas Cakupan</h4>
@@ -1442,9 +1439,9 @@
     <li>penggunaan LED indikator atau driver beban transistor di keluaran Q</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Penerapan T flip-flop pada pengendali tombol tunggal (push-on push-off) meliputi: Tombol sesaat (momentary push button); kebutuhan debouncing di depan input CLK; sambungan T = 1 (atau J = K = VCC). Rujukan kuantitatif dan satuan mengikuti konvensi penggunaan LED indikator atau driver beban transistor di keluaran Q.</p>
+  <p>Antarmuka tombol tunggal memakai debouncer, satu T flip-flop (atau D/JK terkonfigurasi toggle), dan penggerak transistor (NPN/MOSFET) yang dihitung lewat arus basis I_B = (V_OH - V_BE) / R_B (A).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur sinyal: Tombol → Rangkaian Debouncer → Pin CLK T flip-flop (T = 1) → Q → Driver Transistor/MOSFET → Beban. Setiap penekanan bersih membalik status Q (0→1→0). Pin CLRbar dipakai untuk memastikan lampu selalu mati (Q=0) saat daya baru menyala (Power-On Reset RC). Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Alur sinyal: Tombol → Rangkaian Debouncer → Pin CLK T flip-flop (T = 1) → Q → Driver Transistor/MOSFET → Beban. Setiap penekanan bersih membalik status Q (0→1→0). Pin CLRbar dipakai untuk memastikan lampu selalu mati (Q=0) saat daya baru menyala (Power-On Reset RC). (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung arus basis transistor NPN 2N2222 bila keluaran Q dari SN74HC74 (VCC=5 V, V_OH ≈ 4,9 V) menggerakkan beban LED 15 mA melalui R_B = 4,7 kOhm: I_B = (4,9 - 0,7) / 4.700 ≈ 0,89 mA (cukup untuk saturasi pada beta_forced ~17). Latihan: rancang nilai R-C pada pin CLRbar untuk pulsa reset awal ~50 ms saat daya dinyalakan.</p>
   <h4>Batas Cakupan</h4>
@@ -1452,7 +1449,7 @@
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Subbab 11.D. Menutup Bab 11 dan mengantar ke sintesis tabel karakteristik &amp; eksitasi lengkap pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghubungkan relay induktif atau beban LED berarus lebih dari 20 mA langsung ke pin Q IC SN74HC74 (batas arus keluaran kontinu hanya +-4 mA pada 5 V).</p>
+  <p>Menghubungkan relay induktif atau beban LED berarus lebih dari 20 mA langsung ke pin Q IC SN74HC74 (arus keluaran rated untuk spesifikasi V_OH/V_OL hanya ±4 mA pada 4,5 V, sedangkan batas kontinu maksimum absolut pin I_O adalah ±25 mA).</p>
   </details>
 </details>
 
@@ -1471,9 +1468,9 @@
     <li>kolom ringkas Q(t+1) sebagai fungsi masukan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perbandingan sejajar tabel karakteristik SR, D, JK, dan T meliputi: Masukan kontrol masing-masing jenis; kondisi HOLD, RESET, SET, TOGGLE, dan TERLARANG; kolom ringkas Q(t+1) sebagai fungsi masukan.</p>
+  <p>Matriks perbandingan flip-flop menyejajarkan SR, D, JK, dan T menurut jumlah pin masukan, persamaan karakteristik, keberadaan keadaan larangan, dan kecocokan arsitektur ASIC/FPGA.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ringkasan persamaan: SR: Q+ = S + Rbar·Q (syarat S·R=0); D: Q+ = D; JK: Q+ = J·Qbar + Kbar·Q; T: Q+ = T XOR Q (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Ringkasan persamaan: SR: Q+ = S + Rbar·Q (syarat S·R=0); D: Q+ = D; JK: Q+ = J·Qbar + Kbar·Q; T: Q+ = T XOR Q (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan nilai Q = 1 dan pasangan masukan bernilai (1,0) untuk SR/JK atau 1 untuk D/T: hitung Q+ masing-masing (SR=1, D=1, JK=1, T=0). Latihan: ulangi untuk Q = 1 dan masukan (0,1) atau 0.</p>
   <h4>Batas Cakupan</h4>
@@ -1495,9 +1492,9 @@
     <li>penggunaan simbol don't care (X) yang sangat menyederhanakan rangkaian kombinasional</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Penyusunan tabel eksitasi dari tabel karakteristik meliputi: Definisi tabel eksitasi (excitation table); empat transisi wajib (0→0, 0→1, 1→0, 1→1); penggunaan simbol don't care (X) yang sangat menyederhanakan rangkaian kombinasional.</p>
+  <p>Tabel eksitasi gabungan merangkum empat transisi (0→0, 0→1, 1→0, 1→1) bagi keempat tipe flip-flop sekaligus. Simbol X (don't-care) menyederhanakan rangkaian gerbang hasil peta Karnaugh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tabel eksitasi baku: Transisi 0→0: SR=(0,X), D=0, JK=(0,X), T=0. Transisi 0→1: SR=(1,0), D=1, JK=(1,X), T=1. Transisi 1→0: SR=(0,1), D=0, JK=(X,1), T=1. Transisi 1→1: SR=(X,0), D=1, JK=(X,0), T=0. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Tabel eksitasi baku: Transisi 0→0: SR=(0,X), D=0, JK=(0,X), T=0. Transisi 0→1: SR=(1,0), D=1, JK=(1,X), T=1. Transisi 1→0: SR=(0,1), D=0, JK=(X,1), T=1. Transisi 1→1: SR=(X,0), D=1, JK=(X,0), T=0. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan mengapa pada transisi 0→1 nilai K pada JK adalah X (don't care): baik (J,K)=(1,0) maupun (1,1) sama-sama mengubah Q=0 menjadi Q+=1. Latihan: turunkan pula keempat baris don't care untuk SR flip-flop.</p>
   <h4>Batas Cakupan</h4>
@@ -1519,9 +1516,9 @@
     <li>diagram blok rangkaian dengan umpan balik kombinasional</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Persamaan masukan (input equations) dan persamaan keadaan (state equations) meliputi: Persamaan masukan flip-flop (flip-flop input equations); persamaan keadaan (state equation); diagram blok rangkaian dengan umpan balik kombinasional.</p>
+  <p>Luas gerbang tambahan (gate overhead) diukur dalam jumlah gerbang dasar atau ekivalen transistor (GE) yang diperlukan untuk membentuk fungsi enable, hold, atau toggle di depan pin D/JK.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah derivasi: (1) baca gerbang kombinasional yang menggerakkan setiap input flip-flop (misal D_A = A·X + B·X), (2) substitusikan ke persamaan karakteristik (untuk D: A(t+1) = D_A), (3) bentuk persamaan keadaan penuh. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Langkah derivasi: (1) baca gerbang kombinasional yang menggerakkan setiap input flip-flop (misal D_A = A·X + B·X), (2) substitusikan ke persamaan karakteristik (untuk D: A(t+1) = D_A), (3) bentuk persamaan keadaan penuh. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan sebuah JK flip-flop dengan J = X·Ybar dan K = Xbar + Y. Substitusikan ke Q+ = J·Qbar + Kbar·Q sehingga diperoleh Q+ = X·Ybar·Qbar + X·Ybar·Q = X·Ybar! Analisis mengapa flip-flop ini ternyata berperilaku seperti D flip-flop sederhana dengan D = X·Ybar. Latihan: kerjakan kasus dua flip-flop A dan B saling terhubung.</p>
   <h4>Batas Cakupan</h4>
@@ -1545,9 +1542,9 @@
     <li>pengecekan keteraturan seluruh 2^(n+m) baris</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pembentukan tabel keadaan (state table) untuk 1 dan 2 flip-flop meliputi: Present state (Q atau A,B); input eksternal (X); next state (Q+ atau A+,B+). Rujukan kuantitatif dan satuan mengikuti konvensi pengecekan keteraturan seluruh 2^(n+m) baris.</p>
+  <p>Sintesis persamaan Boolean memakai metode peta Karnaugh (K-map) 3 atau 4 peubah yang menempatkan masukan flip-flop sebagai fungsi dari keadaan kini Q dan masukan kendali eksternal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlah baris state table biner adalah 2^(n+m), di mana n adalah jumlah flip-flop dan m adalah jumlah masukan eksternal. Untuk 2 flip-flop dan 1 masukan, dibutuhkan 2^3 = 8 baris evaluasi. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Jumlah baris state table biner adalah 2^(n+m), di mana n adalah jumlah flip-flop dan m adalah jumlah masukan eksternal. Untuk 2 flip-flop dan 1 masukan, dibutuhkan 2^3 = 8 baris evaluasi. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun state table 8 baris untuk rangkaian 2 D flip-flop dengan A+ = A·X + B·X dan B+ = NOT(A)·X. Identifikasi keadaan mana saja yang menuju (0,0) saat X = 0 (reset sinkron). Latihan: verifikasi isi tabel dengan mensimulasikan urutan input X = 1, 1, 0, 1 dari keadaan awal (0,0).</p>
   <h4>Batas Cakupan</h4>
@@ -1570,9 +1567,9 @@
     <li>konsep self-loop saat keadaan bertahan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pengantar diagram keadaan (state diagram) 1-bit dan 2-bit meliputi: Simpul lingkaran (state, misal 0 dan 1 atau 00, 01, 10, 11); panah berarah (transisi pada tepi aktif clock); label X atau X/Y pada panah. Rujukan kuantitatif dan satuan mengikuti konvensi konsep self-loop saat keadaan bertahan.</p>
+  <p>Kriteria seleksi flip-flop mempertimbangkan kompleksitas logika kendali, kerentanan terhadap glitch, ketersediaan paket IC di pasaran, serta batas frekuensi kerja f_max (MHz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Setiap simpul memiliki tepat 2^m panah keluar (satu untuk setiap kombinasi input eksternal). Pastikan tidak ada simpul tanpa panah keluar atau dua panah keluar dengan label input yang persis sama. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Setiap simpul memiliki tepat 2^m panah keluar (satu untuk setiap kombinasi input eksternal). Pastikan tidak ada simpul tanpa panah keluar atau dua panah keluar dengan label input yang persis sama. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Gambar state diagram 2-simpul (0 dan 1) untuk sebuah JK flip-flop yang berfungsi sebagai toggle terkendali (J=K=EN): pada simpul 0, label EN=0 berputar ke diri sendiri dan EN=1 menuju simpul 1; pada simpul 1, label EN=0 berputar ke diri sendiri dan EN=1 menuju simpul 0. Latihan: gambar state diagram untuk D flip-flop.</p>
   <h4>Batas Cakupan</h4>
@@ -1593,9 +1590,9 @@
     <li>verifikasi urutan transisi terhadap deret pulsa clock</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Latihan terpadu: dari persamaan ke tabel, diagram, dan gelombang waktu meliputi: Pemeriksaan silang (cross-check) antara prediksi persamaan Q+ dan pembacaan graf; verifikasi urutan transisi terhadap deret pulsa clock.</p>
+  <p>Representasi terpadu sistem sekuensial menghubungkan empat wujud setara: persamaan karakteristik Q+ = f(input, Q), tabel transisi/eksitasi, diagram keadaan (lingkaran + panah), serta diagram gelombang pewaktuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur validasi: (1) bangun state table dari skematik, (2) gambar state diagram dari state table, (3) simulasikan 6 siklus input pada state diagram dan catat urutan Q, (4) hitung ulang Q dari persamaan karakteristik langsung — kedua urutan wajib identik. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <p>Prosedur validasi: (1) bangun state table dari skematik, (2) gambar state diagram dari state table, (3) simulasikan 6 siklus input pada state diagram dan catat urutan Q, (4) hitung ulang Q dari persamaan karakteristik langsung — kedua urutan wajib identik. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan rangkaian T flip-flop dengan T = X + Qbar (kondisi awal Q = 0) dan deret X = 0, 1, 0, 0, 1, 1. Prediksi deret Q menggunakan state diagram maupun persamaan T XOR Q = (X+Qbar) XOR Q. Buktikan keduanya memberi Q+ = 1 pada saat Q = 0 dan Q+ = Xbar saat Q = 1. Latihan: rancang variasi dengan keluaran tambahan Y = Q·X.</p>
   <h4>Batas Cakupan</h4>
@@ -1623,9 +1620,9 @@
     <li>minimisasi K-map</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Prosedur umum 4 langkah konversi flip-flop meliputi: Target FF (masukan yang diinginkan); Sumber FF (IC yang tersedia secara fisik); tabel konversi gabungan (masukan target, Q → Q+ → masukan sumber). Rujukan kuantitatif dan satuan mengikuti konvensi minimisasi K-map.</p>
+  <p>Clock edge adalah momen transisi biner sinyal clock antara LOW dan HIGH. Waktu naik t_r dan waktu turun t_f umumnya diukur dari 10% hingga 90% amplitudo puncak VCC (dalam ns).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Algoritma 4 langkah (Mano &amp; Ciletti, 2018): (1) tulis tabel karakteristik target FF (masukan target, Q → Q+); (2) tempelkan kolom masukan sumber FF berdasarkan tabel eksitasi sumber untuk transisi Q → Q+; (3) sederhanakan setiap masukan sumber menggunakan peta Karnaugh dalam variabel (masukan target, Q); (4) gambar skematik hasil. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Algoritma 4 langkah (Mano &amp; Ciletti, 2018): (1) tulis tabel karakteristik target FF (masukan target, Q → Q+); (2) tempelkan kolom masukan sumber FF berdasarkan tabel eksitasi sumber untuk transisi Q → Q+; (3) sederhanakan setiap masukan sumber menggunakan peta Karnaugh dalam variabel (masukan target, Q); (4) gambar skematik hasil.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Terapkan kerangka 4 langkah untuk daftar semua 12 pasangan konversi yang mungkin di antara {SR, D, JK, T}. Identifikasi mana yang tidak membutuhkan gerbang luar sama sekali (misal JK ke T dengan J=K=T, JK ke D dengan J=D dan K=Dbar). Latihan: susun tabel referensi ukuran minimal gerbang luar.</p>
   <h4>Batas Cakupan</h4>
@@ -1648,9 +1645,9 @@
     <li>kesesuaian tinggi pada implementasi FPGA</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Mengubah D Flip-Flop menjadi JK, T, dan SR Flip-Flop meliputi: D menjadi JK (D = J·Qbar + Kbar·Q); D menjadi T (D = T XOR Q); D menjadi SR (D = S + Rbar·Q dengan syarat S·R = 0). Rujukan kuantitatif dan satuan mengikuti konvensi kesesuaian tinggi pada implementasi FPGA.</p>
+  <p>Periode clock T = 1 / f (detik atau ns) tersusun atas durasi tinggi t_HIGH dan durasi rendah t_LOW. Batas kecepatan tepi (input transition rate Δt/Δv) dinyatakan dalam ns/V pada datasheet CMOS.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan hasil: (1) D_from_JK = J·Qbar + Kbar·Q (2 AND, 1 OR, 1 NOT bila Qbar tak tersedia); (2) D_from_T = T XOR Q (1 gerbang XOR); (3) D_from_SR = S + Rbar·Q (1 AND, 1 OR, 1 NOT). Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Persamaan hasil: (1) D_from_JK = J·Qbar + Kbar·Q (2 AND, 1 OR, 1 NOT bila Qbar tak tersedia); (2) D_from_T = T XOR Q (1 gerbang XOR); (3) D_from_SR = S + Rbar·Q (1 AND, 1 OR, 1 NOT). (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi rangkaian D menjadi JK: uji 4 kombinasi (J,K) saat Q=0 → D = J; saat Q=1 → D = Kbar. Cocokkan dengan perilaku JK pada (1,1): saat Q=0, D=1 (set), saat Q=1, D=0 (reset) → toggle. Latihan: rancang D menjadi SR memakai K-map dengan menaruh don't-care X pada S=R=1.</p>
   <h4>Batas Cakupan</h4>
@@ -1672,9 +1669,9 @@
     <li>JK menjadi SR (sambung langsung J = S, K = R dengan larangan S=R=1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Mengubah JK Flip-Flop menjadi D, T, dan SR Flip-Flop meliputi: JK menjadi T (sambung langsung J = K = T); JK menjadi D (J = D, K = NOT(D)); JK menjadi SR (sambung langsung J = S, K = R dengan larangan S=R=1).</p>
+  <p>Flip-flop positif-tepi dipicu pada transisi 0→1, sedangkan negatif-tepi pada 1→0. Sinyal clock terbalik memiliki beda fase 180° terhadap clock referensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pemanfaatan kolom don't-care X pada tabel eksitasi JK: menghasilkan J = D, K = NOT(D) (hanya 1 inverter); J = K = T (0 gerbang tambahan); J = S, K = R (0 gerbang tambahan selama S·R = 0). Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Pemanfaatan kolom don't-care X pada tabel eksitasi JK: menghasilkan J = D, K = NOT(D) (hanya 1 inverter); J = K = T (0 gerbang tambahan); J = S, K = R (0 gerbang tambahan selama S·R = 0). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Buktikan melalui K-map 3 variabel (D, Q → J, K) bahwa kelompok yang mencakup minterm 1 dan don't care menghasilkan J = D dan K = Dbar. Latihan: gambarkan skematik mengubah IC SN74LS76A (kanal 1) menjadi D flip-flop menggunakan satu inverter dari SN74LS04.</p>
   <h4>Batas Cakupan</h4>
@@ -1698,9 +1695,9 @@
     <li>SR menjadi JK (S = J·Qbar, R = K·Q)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Mengubah SR dan T Flip-Flop menjadi jenis lain meliputi: T menjadi D (T = D XOR Q); T menjadi JK (T = J·Qbar + K·Q); SR menjadi D (S = D, R = NOT(D)). Rujukan kuantitatif dan satuan mengikuti konvensi SR menjadi JK (S = J·Qbar, R = K·Q).</p>
+  <p>Clock skew (t_skew dalam ns) adalah selisih waktu kedatangan tepi clock yang sama pada dua pin CLK flip-flop berbeda akibat perbedaan panjang kabel PCB atau tunda buffer.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Dari tabel konversi T → JK: (J,K,Q)=(1,0,0) → T=1; (1,1,0) → T=1; (0,1,1) → T=1; (1,1,1) → T=1. Peta Karnaugh menghasilkan T = J·Qbar + K·Q (perhatikan K bukan Kbar pada suku kedua!). Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Dari tabel konversi T → JK: (J,K,Q)=(1,0,0) → T=1; (1,1,0) → T=1; (0,1,1) → T=1; (1,1,1) → T=1. Peta Karnaugh menghasilkan T = J·Qbar + K·Q (perhatikan K bukan Kbar pada suku kedua!). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji persamaan T = J·Qbar + K·Q pada kasus (J,K)=(1,1): T = Qbar + Q = 1 (selalu toggle). Uji pada (J,K)=(0,0): T = 0 (selalu hold). Uji pada (J,K)=(1,0) dan Q=1: T = 0 (tahan 1). Latihan: buktikan S = T·Qbar dan R = T·Q tidak pernah sama-sama bernilai 1 untuk konversi SR menjadi T.</p>
   <h4>Batas Cakupan</h4>
@@ -1722,9 +1719,9 @@
     <li>konsumsi arus tambahan dan luas PCB</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Evaluasi penalti timing dan biaya gerbang akibat konversi meliputi: Biaya tambahan satu paket gerbang (misal SN74HC00/HC86); penalti setup time efektif t_su(eff) = t_su(FF) + t_pd(comb); konsumsi arus tambahan dan luas PCB.</p>
+  <p>Jitter adalah variasi acak waktu kedatangan tepi clock terhadap posisi idealnya (ps atau ns RMS). Dalam anggaran waktu, jitter mengurangi periode clock efektif T_eff = T - t_jitter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bila rangkaian D menjadi JK memakai gerbang 2×t_pd(comb) (AND + OR), maka periode clock minimum naik dari T_min = t_pd(FF) + t_su menjadi T_min = t_pd(FF) + t_pd(AND) + t_pd(OR) + t_su. Rujukan: (Mano &amp; Ciletti, 2018).</p>
+  <p>Bila rangkaian D menjadi JK memakai gerbang 2×t_pd(comb) (AND + OR), maka periode clock minimum naik dari T_min = t_pd(FF) + t_su menjadi T_min = t_pd(FF) + t_pd(AND) + t_pd(OR) + t_su. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung penurunan frekuensi maksimum pada SN74HC74 (t_pd max = 35 ns, t_su = 20 ns) bila diubah menjadi T flip-flop dengan gerbang XOR SN74HC86 (t_pd max = 25 ns): tanpa konversi f_max teoritis = 1/55 ns ≈ 18,2 MHz; dengan XOR f_max teoritis = 1/80 ns = 12,5 MHz (turun ~31%). Latihan: tentukan kapan lebih ekonomis memakai IC dual JK asli dibanding dual D + gerbang luar.</p>
   <h4>Batas Cakupan</h4>
@@ -1752,9 +1749,9 @@
     <li>keadaan diam normal keduanya HIGH (1,1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Fungsi asinkron PREbar dan CLRbar serta prioritas atas sinyal clock meliputi: Input Preset/Set asinkron aktif-LOW (PREbar); input Clear/Reset asinkron aktif-LOW (CLRbar); sifat segera (immediate effect) tanpa menunggu tepi clock. Rujukan kuantitatif dan satuan mengikuti konvensi keadaan diam normal keduanya HIGH (1,1).</p>
+  <p>Waktu setup (t_su dalam ns) adalah interval minimum sebelum tepi aktif clock di mana sinyal data D wajib stabil. Pelanggaran t_su terjadi saat data berubah di dalam jendela sebelum tepi clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada SN74HC74 dan SN74LS74A: PREbar=0, CLRbar=1 → Q=1, Qbar=0 seketika (setelah t_pd(PRE→Q)). PREbar=1, CLRbar=0 → Q=0, Qbar=1 seketika. PREbar=1, CLRbar=1 → operasi sinkron normal mengikuti CLK dan D (Texas Instruments, 1988, 2021). Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Pada SN74HC74 dan SN74LS74A: PREbar=0, CLRbar=1 → Q=1, Qbar=0 seketika (setelah t_pd(PRE→Q)). PREbar=1, CLRbar=0 → Q=0, Qbar=1 seketika. PREbar=1, CLRbar=1 → operasi sinkron normal mengikuti CLK dan D (Texas Instruments, 1988, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri tabel fungsi penuh SN74LS74A: tunjukkan apa yang terjadi bila CLK naik sementara CLRbar = 0 (hasil tetap Q = 0 karena CLRbar mendominasi). Latihan: gambarkan skematik internal modifikasi 6-NAND dengan menyuntikkan PREbar dan CLRbar langsung ke latch keluaran.</p>
   <h4>Batas Cakupan</h4>
@@ -1776,9 +1773,9 @@
     <li>risiko race antar keduanya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Kondisi terlarang asinkron PREbar = CLRbar = 0 dan pemulihannya meliputi: Pelanggaran komplemen Q = Qbar = 1 pada kedua IC 7474 dan 74LS76A; catatan datasheet bahwa kondisi ini tidak stabil (non-stable state) — tidak bertahan saat PREbar dan CLRbar kembali ke HIGH; risiko race antar keduanya.</p>
+  <p>Waktu hold (t_h dalam ns) adalah interval minimum setelah tepi aktif clock di mana sinyal data D tetap wajib stabil. Jendela aperture (ketidakpastian) total berukuran t_su + t_h.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tabel fungsi resmi TI SN74LS74A: untuk PREbar = L dan CLRbar = L, Q = H dan Qbar = H (non-stable). Bila keduanya dilepas ke H secara serentak, keluaran akhir tidak dapat dipastikan sebelum tepi clock aktif berikutnya tiba. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Tabel fungsi resmi TI SN74LS74A: untuk PREbar = L dan CLRbar = L, Q = H dan Qbar = H (non-stable). Bila keduanya dilepas ke H secara serentak, keluaran akhir tidak dapat dipastikan sebelum tepi clock aktif berikutnya tiba. (Rujukan: TI SDLS119, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji skenario tombol manual SET (PREbar) dan RESET (CLRbar) ditekan bersamaan selama 100 ms lalu dilepas hampir bersamaan (selisih 5 ns). Jelaskan mengapa hasil Q bergantung pada tombol mana yang paling akhir dilepas ke HIGH. Latihan: rancang perlindungan dengan dua gerbang untuk mencegah keduanya aktif bersamaan bila diperlukan.</p>
   <h4>Batas Cakupan</h4>
@@ -1800,9 +1797,9 @@
     <li>removal time (t_rem, jarak minimum setelah tepi aktif clock sebelum reset boleh dilepas)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Parameter waktu asinkron: minimum pulse width, recovery time, dan removal time meliputi: Lebar pulsa minimum aktif t_w(PRE/CLR); recovery time (t_rec, jarak minimum antara dilepasnya reset ke tepi aktif clock berikutnya); removal time (t_rem, jarak minimum setelah tepi aktif clock sebelum reset boleh dilepas).</p>
+  <p>Pertidaksamaan setup pada lintasan sinkron adalah T_clk ≥ t_pd,ff(max) + t_pd,comb(max) + t_su + t_skew. Ketimpangan ini menentukan batas atas frekuensi kerja f_max = 1 / T_min (Hz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Contoh angka datasheet TI SN74LS76A (SDLS121): t_w(PRE/CLR LOW) = 25 ns min; inactive clear before falling CLK = 20 ns min; inactive preset before falling CLK = 25 ns min. Pada SN74LS74A: t_w(PRE/CLR LOW) = 25 ns min. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Contoh angka datasheet TI SN74LS76A (SDLS121): t_w(PRE/CLR LOW) = 25 ns min; inactive clear before falling CLK = 20 ns min; inactive preset before falling CLK = 25 ns min. Pada SN74LS74A: t_w(PRE/CLR LOW) = 25 ns min. (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika tepi naik clock pada SN74LS76A (falling-edge aktif) terjadi pada t = 100 ns, dan pin CLRbar sedang aktif LOW, kapan selambat-lambatnya CLRbar harus sudah naik kembali ke HIGH agar tepi t = 100 ns bekerja normal? Jawab: t ≤ 100 - 20 = 80 ns. Latihan: hitung ulang untuk pelepasan PREbar (t ≤ 75 ns).</p>
   <h4>Batas Cakupan</h4>
@@ -1823,9 +1820,9 @@
     <li>reset sinkron (kebal glitch di antara tepi clock, mudah dianalisis timing statis, butuh clock aktif agar reset terjadi)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perbandingan reset asinkron versus reset sinkron dalam sistem digital meliputi: Reset asinkron (bekerja meski clock mati, butuh kontrol pelepasan/synchronizer, rentan glitch pada jalur reset); reset sinkron (kebal glitch di antara tepi clock, mudah dianalisis timing statis, butuh clock aktif agar reset terjadi).</p>
+  <p>Pertidaksamaan hold pada lintasan sinkron adalah t_pd,ff(min) + t_pd,comb(min) ≥ t_h + t_skew. Perbaikan pelanggaran hold tidak bisa dilakukan dengan menurunkan frekuensi clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Matriks keputusan 4 aspek: (1) respons saat clock berhenti/mati (asinkron unggul), (2) kekebalan terhadap glitch jalur reset (sinkron unggul), (3) beban gerbang tambahan (asinkron internal pada 7474 vs mux/AND pada sinkron), (4) pelepasan reset aman (deassertion). Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Matriks keputusan 4 aspek: (1) respons saat clock berhenti/mati (asinkron unggul), (2) kekebalan terhadap glitch jalur reset (sinkron unggul), (3) beban gerbang tambahan (asinkron internal pada 7474 vs mux/AND pada sinkron), (4) pelepasan reset aman (deassertion). (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Kasus: sebuah mesin industri membutuhkan sakelar darurat yang mematikan aktuator seketika bahkan bila osilator clock rusak. Tentukan jenis reset yang wajib dipakai (asinkron) dan jelaskan pengamanan RC/Schmitt trigger pada jalurnya. Latihan: rancang sebuah D flip-flop dengan reset sinkron aktif-LOW memakai SN74HC74 + 1 gerbang AND.</p>
   <h4>Batas Cakupan</h4>
@@ -1848,9 +1845,9 @@
     <li>dioda paralel resistor untuk pengosongan cepat saat daya dimatikan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perancangan rangkaian Power-On Reset (POR) RC sederhana untuk inisialisasi meliputi: Rangkaian seri R (ke VCC) dan C (ke GND) dengan titik tengah ke pin CLRbar; konstanta waktu tau = R × C; waktu tegangan mencapai ambang HIGH V_IH. Rujukan kuantitatif dan satuan mengikuti konvensi dioda paralel resistor untuk pengosongan cepat saat daya dimatikan.</p>
+  <p>Clock-to-Q delay (t_pd atau t_CLK→Q) dibedakan menjadi t_PLH (transisi 0→1) dan t_PHL (transisi 1→0). Nilai minimum (t_cd, contamination delay) digunakan untuk memeriksa syarat hold.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk catu VCC = 5 V dan ambang input CMOS V_IH ≈ 0,7·VCC (3,5 V) atau TTL V_IH = 2,0 V: tegangan kapasitor naik mengikuti V_C(t) = VCC · (1 - exp(-t/(R·C))). Untuk mencapai 3,5 V (70% VCC), dibutuhkan t ≈ 1,204 · R · C. Untuk mencapai 2,0 V (40% VCC), dibutuhkan t ≈ 0,511 · R · C. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Untuk catu VCC = 5 V dan ambang input CMOS V_IH ≈ 0,7·VCC (3,5 V) atau TTL V_IH = 2,0 V: tegangan kapasitor naik mengikuti V_C(t) = VCC · (1 - exp(-t/(R·C))). Untuk mencapai 3,5 V (70% VCC), dibutuhkan t ≈ 1,204 · R · C. Untuk mencapai 2,0 V (40% VCC), dibutuhkan t ≈ 0,511 · R · C. (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung durasi reset aktif-LOW pada SN74HC74 (VCC = 5 V, V_IH = 3,5 V) jika dipilih R = 10 kOhm dan C = 1 uF: tau = 10 ms → t_reset ≈ 1,204 × 10 ms ≈ 12,0 ms. Tambahkan catatan bahwa rise time lambat ini idealnya dilewatkan Schmitt trigger SN74HC14 sebelum masuk pin CLRbar. Latihan: hitung ulang untuk R = 47 kOhm dan C = 100 nF.</p>
   <h4>Batas Cakupan</h4>
@@ -1878,9 +1875,9 @@
     <li>gejala pelanggaran setup (data baru terlambat tiba sehingga nilai lama yang tertangkap atau keluaran gagal menetap)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Definisi presisi setup time (t_su) dan kondisi pelanggarannya meliputi: Waktu persiapan minimum t_su; titik referensi pengukuran tegangan (TTL 1,3 V atau 1,5 V; CMOS 50% VCC). Rujukan kuantitatif dan satuan mengikuti konvensi gejala pelanggaran setup (data baru terlambat tiba sehingga nilai lama yang tertangkap atau keluaran gagal menetap).</p>
+  <p>Waktu tunda propagasi maksimum (t_pd max) mewakili lintasan terpanjang untuk uji setup, sedangkan tunda kontaminasi minimum (t_cd min) mewakili lintasan tercepat untuk uji hold.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan patuh setup pada satu flip-flop: t_edge - t_data_stable ≥ t_su. Jika data tiba lebih lambat daripada t_edge - t_su, maka slack setup bernilai negatif (setup violation). Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Aturan patuh setup pada satu flip-flop: t_edge - t_data_stable ≥ t_su. Jika data tiba lebih lambat daripada t_edge - t_su, maka slack setup bernilai negatif (setup violation). (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada SN74LS74A (t_su = 20 ns), sebuah tepi naik CLK terjadi pada t = 50 ns. Data D baru stabil dari 0 ke 1 pada t = 35 ns. Hitung waktu tersedia sebelum tepi: 50 - 35 = 15 ns. Karena 15 ns kurang dari 20 ns, terjadi pelanggaran setup sebesar 5 ns (slack = -5 ns). Latihan: tentukan batas paling lambat D harus stabil (t ≤ 30 ns).</p>
   <h4>Batas Cakupan</h4>
@@ -1902,9 +1899,9 @@
     <li>perbandingan sifat independen terhadap periode T_clk (berbeda dari setup!)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Definisi presisi hold time (t_h) dan mengapa t_h tidak bergantung frekuensi clock meliputi: Waktu tahan minimum t_h; makna fisik t_h = 0 ns (seperti pada SN74HC74 pada 4,5 V, 25 °C); perbandingan sifat independen terhadap periode T_clk (berbeda dari setup!).</p>
+  <p>Derating termal dan tegangan menggambarkan pergeseran nilai t_pd ketika suhu sambungan T_J naik atau tegangan suplai VCC turun dari kondisi nominal uji (25 °C, 5,0 V).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan patuh hold: t_data_change_after_edge - t_edge ≥ t_h. Pada jalur antar dua flip-flop (FF1 → FF2) tanpa delay logika besar: t_cd(FF1) + t_cd(comb) ≥ t_h(FF2) + t_skew. Perhatikan variabel T_clk TIDAK muncul dalam ketaksamaan ini! Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Aturan patuh hold: t_data_change_after_edge - t_edge ≥ t_h. Pada jalur antar dua flip-flop (FF1 → FF2) tanpa delay logika besar: t_cd(FF1) + t_cd(comb) ≥ t_h(FF2) + t_skew. Perhatikan variabel T_clk TIDAK muncul dalam ketaksamaan ini! (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dua SN74LS74A (t_h = 5 ns) dihubungkan seri (Q1 langsung ke D2). Jika diuji dengan clock sangat lambat (1 Hz) namun ada clock skew positif sehingga CLK2 tiba 8 ns lebih lambat dari CLK1, sementara t_cd(FF1) = 10 ns: periksa 10 ≥ 5 + 8 (10 ≥ 13 → SALAH!). Pelanggaran hold terjadi sebesar 3 ns bahkan pada clock 1 Hz! Latihan: berapa delay buffer minimum yang diperlukan untuk menyelamatkan jalur tersebut?</p>
   <h4>Batas Cakupan</h4>
@@ -1927,9 +1924,9 @@
     <li>contamination delay t_cd (waktu tercepat output mulai berubah setelah tepi clock)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Propagation delay (t_PLH, t_PHL) dan contamination delay (t_cd) meliputi: t_PLH (transisi keluaran LOW ke HIGH); t_PHL (transisi keluaran HIGH ke LOW); t_pd = max(t_PLH, t_PHL). Rujukan kuantitatif dan satuan mengikuti konvensi contamination delay t_cd (waktu tercepat output mulai berubah setelah tepi clock).</p>
+  <p>Slack waktu setup (Slack_su = T_clk - t_arrival - t_su) dan slack hold (Slack_h = t_cd_total - t_h - t_skew) mengukur cadangan keamanan pewaktuan dalam satuan ns (wajib ≥ 0 ns).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perbedaan asimetris khas TTL: SN74LS74A memiliki t_PLH = 13 ns typ / 25 ns max dan t_PHL = 25 ns typ / 40 ns max (Texas Instruments, 1988). Jadi t_pd(worst-case) = 40 ns. Pada SN74HC74 (4,5 V, 25 °C, C_L=50 pF), pabrikan melaporkan satu angka gabungan t_pd = 20 ns typ / 35 ns max. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Perbedaan asimetris khas TTL: SN74LS74A memiliki t_PLH = 13 ns typ / 25 ns max dan t_PHL = 25 ns typ / 40 ns max (Texas Instruments, 1988). Jadi t_pd(worst-case) = 40 ns. Pada SN74HC74 (4,5 V, 25 °C, C_L=50 pF), pabrikan melaporkan satu angka gabungan t_pd = 20 ns typ / 35 ns max.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah sinyal 0 → 1 → 0 melewati 3 tahap D flip-flop SN74LS74A (masing-masing t_PLH max = 25 ns, t_PHL max = 40 ns). Hitung waktu respon terburuk saat keluaran terakhir berubah dari HIGH ke LOW (40 ns per tahap jika perubahan berurutan tepi clock, atau 40 ns dari tepi terakhir). Latihan: jelaskan mengapa datasheet jarang mencantumkan angka minimum t_cd secara eksplisit pada seri 74LS lama (biasanya diambil konservatif 0 atau estimasi lab).</p>
   <h4>Batas Cakupan</h4>
@@ -1951,9 +1948,9 @@
     <li>peningkatan t_pd akibat beban kapasitif C_L lebih besar (breadboard/kabel panjang)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pengaruh tegangan catu (VCC), suhu (T_A), dan kapasitansi beban (C_L) pada timing meliputi: Ketergantungan t_pd terhadap VCC pada CMOS (misal SN74HC74 pada 2 V jauh lebih lambat dibanding 4,5 V atau 6 V); derating suhu (-40 °C s.d. +85 °C vs 25 °C); peningkatan t_pd akibat beban kapasitif C_L lebih besar (breadboard/kabel panjang).</p>
+  <p>Pengaturan duty cycle memastikan lebar pulsa minimum HIGH (t_W,H) dan LOW (t_W,L) selalu melampaui batas datasheet agar flip-flop internal sempat mengunci penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada SN74HC74 (Texas Instruments, 2021): di 4,5 V dan 25 °C, t_pd max = 35 ns dan f_max min = 31 MHz; namun pada rentang suhu penuh -40 s.d. +85 °C (4,5 V), t_pd max naik menjadi 44 ns dan f_max min turun menjadi 25 MHz, sedangkan t_su naik dari 20 ns ke 25 ns! Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Pada SN74HC74 (Texas Instruments, 2021): di 4,5 V dan 25 °C, t_pd max = 35 ns dan f_max min = 31 MHz; namun pada rentang suhu penuh -40 s.d. +85 °C (4,5 V), t_pd max naik menjadi 44 ns dan f_max min turun menjadi 25 MHz, sedangkan t_su naik dari 20 ns ke 25 ns!</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan margin waktu bila rangkaian SN74HC74 yang dirancang tepat batas 31 MHz di ruang ber-AC (25 °C) dipasang di dalam kotak panel outdoor bersuhu 75 °C (batas f_max turun ke 25 MHz): rangkaian mengalami pelanggaran setup sebesar ~6–10 ns dan gagal beroperasi. Latihan: rangkum aturan derating aman 20% untuk desain laboratorium ke lapangan.</p>
   <h4>Batas Cakupan</h4>
@@ -1976,9 +1973,9 @@
     <li>revisi dokumen datasheet</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Latihan membaca seksi Timing Requirements &amp; Switching Characteristics datasheet meliputi: Seksi 6.6 Timing Requirements (f_clock, t_w, t_su, t_h); Seksi 6.7 Switching Characteristics (t_pd, t_t); catatan kaki kondisi uji (C_L, R_L, V_CC, T_A). Rujukan kuantitatif dan satuan mengikuti konvensi revisi dokumen datasheet.</p>
+  <p>Analisis lintasan terpanjang pada rangkaian kaskade menjumlahkan t_pd semua IC dan tunda kabel PCB (umumnya ~5–7 ns/m pada FR-4) sebelum menguji margin terhadap T_clk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur verifikasi 5 langkah: (1) periksa nomor revisi dokumen dan seri tepat (misal SN74HC74 vs SN74HCT74), (2) pilih kolom tegangan VCC terdekat, (3) baca kolom -40 s.d. +85 °C (bukan hanya 25 °C), (4) catat beban kapasitif uji C_L, (5) pisahkan batasan input (Timing Requirements) dari respon output (Switching Characteristics). Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021).</p>
+  <p>Prosedur verifikasi 5 langkah: (1) periksa nomor revisi dokumen dan seri tepat (misal SN74HC74 vs SN74HCT74), (2) pilih kolom tegangan VCC terdekat, (3) baca kolom -40 s.d. +85 °C (bukan hanya 25 °C), (4) catat beban kapasitif uji C_L, (5) pisahkan batasan input (Timing Requirements) dari respon output (Switching Characteristics). (Rujukan: TI SCLS169G, 2022).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Susun kartu ringkasan parameter resmi untuk 2 IC berbeda (SN74LS74A dan SN74HC74 pada 4,5 V) mencakup: V_CC, T_A, t_su(min), t_h(min), t_w(min), t_pd(max), dan f_max(min). Latihan: verifikasi apakah satu sinyal clock 20 MHz duty cycle 50% (t_H=25 ns) memenuhi seluruh Timing Requirements SN74LS74A (t_w min = 25 ns → tepat di ambang batas tanpa margin!).</p>
   <h4>Batas Cakupan</h4>
@@ -2006,9 +2003,9 @@
     <li>clock skew (t_skew = t_CLK2 - t_CLK1)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Model jalur register-ke-register dengan logika kombinasional meliputi: Flip-flop peluncur (FF1); logika kombinasional perantara (t_pd(comb) maks dan t_cd(comb) min); flip-flop penangkap (FF2). Rujukan kuantitatif dan satuan mengikuti konvensi clock skew (t_skew = t_CLK2 - t_CLK1).</p>
+  <p>Rangkaian preset/clear asinkron langsung mengendalikan latch keluaran tanpa bergantung pada clock. Waktu pemulihan (recovery time, t_rec dalam ns) adalah jarak minimum sebelum tepi clock setelah sinyal reset dilepas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu kedatangan data maksimum (arrival time): t_arr(max) = t_pd(FF1) + t_pd(comb). Waktu yang diwajibkan (required time) agar setup aman: t_req = T_clk + t_skew - t_su(FF2) (Harris &amp; Harris, 2007). Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2021).</p>
+  <p>Waktu kedatangan data maksimum (arrival time): t_arr(max) = t_pd(FF1) + t_pd(comb). Waktu yang diwajibkan (required time) agar setup aman: t_req = T_clk + t_skew - t_su(FF2) (Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Gambaran sistem: FF1 meluncurkan data pada t = 0 ns (t_pd = 20 ns), melewati tiga gerbang kombinasional (masing-masing 10 ns → total 30 ns), dan masuk ke D milik FF2 (t_su = 15 ns). Hitung waktu kedatangan data (50 ns) dan periode clock minimum tanpa skew (50 + 15 = 65 ns). Latihan: beri label seluruh komponen pada skematik blok.</p>
   <h4>Batas Cakupan</h4>
@@ -2030,9 +2027,9 @@
     <li>hubungan f_max = 1 / T_min</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Derivasi persamaan periode minimum (T_min) dan frekuensi maksimum (f_max) meliputi: Setup constraint: T_clk ≥ t_pd(FF) + t_pd(comb) + t_su - t_skew; Hold constraint: t_cd(FF) + t_cd(comb) ≥ t_h + t_skew; hubungan f_max = 1 / T_min.</p>
+  <p>Waktu pelepasan (removal time, t_rem dalam ns) menyatakan batas waktu sinyal reset asinkron wajib tetap tidak aktif sesudah tepi aktif clock berlalu agar tidak memicu konflik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk kasus terburuk tanpa skew positif menguntungkan (skew = 0 atau negatif terhadap setup): T_min = t_pd(FF1) + t_pd(comb) + t_su(FF2) + |t_skew|; sehingga f_max = 1 / T_min. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2021).</p>
+  <p>Untuk kasus terburuk tanpa skew positif menguntungkan (skew = 0 atau negatif terhadap setup): T_min = t_pd(FF1) + t_pd(comb) + t_su(FF2) + |t_skew|; sehingga f_max = 1 / T_min. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung f_max sistem berbasis SN74HC74 (-40 s.d. +85 °C, 4,5 V: t_pd max = 44 ns, t_su = 25 ns) dengan logika kombinasional 3 gerbang NAND (total 36 ns) dan ketidakpastian skew 5 ns (negatif): T_min = 44 + 36 + 25 + 5 = 110 ns → f_max = 1/(110×10^-9) ≈ 9,09 MHz. Bandingkan dengan angka datasheet f_max satu IC (25 MHz)! Latihan: hitung ulang jika jumlah gerbang dikurangi menjadi 1 gerbang (12 ns).</p>
   <h4>Batas Cakupan</h4>
@@ -2054,9 +2051,9 @@
     <li>nilai slack ≥ 0 berarti LULUS</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perhitungan setup slack dan hold slack pada multi-jalur meliputi: Setup slack S_setup = T_clk - (t_pd(FF) + t_pd(comb) + t_su - t_skew); Hold slack S_hold = (t_cd(FF) + t_cd(comb)) - (t_h + t_skew); nilai slack ≥ 0 berarti LULUS.</p>
+  <p>Reset sinkron diumpankan melalui gerbang logika ke pin D (misalnya D = D_in · NOT(RST)) sehingga keluaran baru kembali ke 0 tepat pada tepi aktif clock berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jalur kritis adalah jalur dengan S_setup paling kecil (atau paling negatif). Jalur terpendek adalah jalur dengan S_hold paling kecil (atau paling negatif). Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2021).</p>
+  <p>Jalur kritis adalah jalur dengan S_setup paling kecil (atau paling negatif). Jalur terpendek adalah jalur dengan S_hold paling kecil (atau paling negatif). (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah rangkaian 10 MHz (T_clk = 100 ns, skew = 0, t_pd(FF) = 20 ns, t_cd(FF) = 5 ns, t_su = 15 ns, t_h = 5 ns) memiliki dua cabang: Jalur A (t_pd(comb)=70 ns, t_cd(comb)=40 ns) dan Jalur B (t_pd(comb)=10 ns, t_cd(comb)=0 ns). Hitung: Jalur A → S_setup = 100 - (20+70+15) = -5 ns (GAGAL setup!), Jalur B → S_hold = (5+0) - 5 = 0 ns (batas kritis hold!). Latihan: modifikasi agar kedua slack minimal +5 ns.</p>
   <h4>Batas Cakupan</h4>
@@ -2078,9 +2075,9 @@
     <li>penyisipan register perantara (pipelining) dengan konsekuensi penambahan latensi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Strategi perbaikan pelanggaran setup (pipelining &amp; simplifikasi logika) meliputi: Pengurangan kedalaman gerbang (logic restructuring); penggunaan keluarga IC lebih cepat (misal dari LS ke S atau HC ke AHC/AC); penyisipan register perantara (pipelining) dengan konsekuensi penambahan latensi.</p>
+  <p>Rangkaian Power-On Reset (POR) RC menghubungkan resistor R (Ω) dan kapasitor C (F) dengan konstanta waktu τ = R × C (ms) ke Schmitt trigger untuk menahan CLRbar LOW saat VCC baru naik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada pipelining: membagi satu jalur kombinasional t_pd(comb) = 60 ns menjadi dua tahap masing-masing 30 ns memangkas T_min hampir setengahnya (menaikkan f_max mendekati 2× lipat), tetapi menambah latensi total dari 1 menjadi 2 siklus clock. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2021).</p>
+  <p>Pada pipelining: membagi satu jalur kombinasional t_pd(comb) = 60 ns menjadi dua tahap masing-masing 30 ns memangkas T_min hampir setengahnya (menaikkan f_max mendekati 2× lipat), tetapi menambah latensi total dari 1 menjadi 2 siklus clock. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada contoh Jalur A (Subbab 16.C, T_min = 105 ns → gagal di 10 MHz), sisipkan 1 D flip-flop pipeline tepat di tengah logika 70 ns (menjadi 35 ns + 35 ns). Hitung T_min baru: 20 + 35 + 15 = 70 ns → S_setup baru = 100 - 70 = +30 ns (LULUS!). Latihan: bandingkan trade-off antara pipelining (tetap 10 MHz) vs menurunkan clock ke 8 MHz.</p>
   <h4>Batas Cakupan</h4>
@@ -2102,9 +2099,9 @@
     <li>memastikan tidak menimbulkan pelanggaran setup baru</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Strategi perbaikan pelanggaran hold dan mitigasi clock skew meliputi: Penyeimbangan panjang jalur clock (star routing / zero-skew); penyisipan delay kecil (pasangan inverter / buffer) pada jalur terpendek (short path); memastikan tidak menimbulkan pelanggaran setup baru.</p>
+  <p>Asynchronous assertion, synchronous deassertion menggabungkan pengaktifan reset instan dengan pelepasan reset tersinkronisasi tepi clock guna mencegah pelanggaran t_rec pada multi-flip-flop.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan perbaikan hold aman: tambahkan t_delay pada jalur data sebesar S_hold_kekurangan + margin, lalu verifikasi ulang bahwa t_pd(jalur_terpendek) + t_delay tetap jauh di bawah batas setup (T_clk - t_pd(FF) - t_su). Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2021).</p>
+  <p>Aturan perbaikan hold aman: tambahkan t_delay pada jalur data sebesar S_hold_kekurangan + margin, lalu verifikasi ulang bahwa t_pd(jalur_terpendek) + t_delay tetap jauh di bawah batas setup (T_clk - t_pd(FF) - t_su). (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Kasus: jalur langsung FF1 → FF2 mengalami hold violation sebesar 3 ns (t_cd(FF)=10 ns, t_h=5 ns, t_skew=+8 ns), namun memiliki setup slack +60 ns. Sisipkan 1 buffer dengan t_cd = 6 ns, t_pd = 10 ns. Hitung S_hold baru = (10+6)-(5+8) = +3 ns (LULUS) dan S_setup baru = 60 - 10 = +50 ns (LULUS). Latihan: evaluasi kapan perbaikan routing clock lebih baik daripada menambah buffer.</p>
   <h4>Batas Cakupan</h4>
@@ -2126,9 +2123,9 @@
     <li>dokumen keputusan desain</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Studi kasus terpadu: verifikasi timing sistem pembagi &amp; shifter 3 flip-flop meliputi: Audit tabel jalur semua koneksi (FF1→FF2, FF2→FF3, FF3→FF1); perbandingan kecepatan teoritis vs target clock 10 MHz dan 20 MHz; dokumen keputusan desain.</p>
+  <p>Verifikasi timing sistem multi-flip-flop memeriksa dua pertidaksamaan utama secara serentak: margin setup (Slack_su ≥ 0 ns) pada jalur terpanjang dan margin hold (Slack_h ≥ 0 ns) pada jalur terpendek dengan memperhitungkan clock skew.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Format tabel audit 5 kolom: Jalur | t_pd(total)+t_su | S_setup (@10 MHz) | t_cd(total) | S_hold. Seluruh baris wajib bernilai slack ≥ 0 agar rancangan dinyatakan sah. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2021).</p>
+  <p>Format tabel audit 5 kolom: Jalur | t_pd(total)+t_su | S_setup (@10 MHz) | t_cd(total) | S_hold. Seluruh baris wajib bernilai slack ≥ 0 agar rancangan dinyatakan sah. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Gunakan IC SN74LS74A (t_pd max = 40 ns, t_cd est = 10 ns, t_su = 20 ns, t_h = 5 ns) dengan logika umpan balik 1 gerbang NAND SN74LS00 (t_pd max = 15 ns, t_cd = 3 ns) dan asumsi skew terburuk +-2 ns. Buktikan apakah sistem berjalan aman pada 10 MHz (T=100 ns → T_min=40+15+20+2=77 ns → LULUS!) atau 15 MHz (T=66,7 ns → GAGAL setup!). Latihan: cari frekuensi aman tertinggi.</p>
   <h4>Batas Cakupan</h4>
@@ -2150,16 +2147,15 @@
   <p>Menganalisis kecocokan antarmuka tegangan ketika mencampur keluarga TTL (LS/S) dengan CMOS (HC/HCT).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rentang VCC (LS/S/HCT: 4,75–5,25 V</li>
-    <li>HC: 2–6 V)</li>
-    <li>ambang TTL/HCT (V_IH ≥ 2,0 V, V_IL ≤ 0,8 V)</li>
+    <li>Rentang VCC (LS/S/HCT: 4,75–5,25 V dan HC: 2–6 V)</li>
+    <li>ambang TTL/HCT (V_IH ≥ 2,0 V dan V_IL ≤ 0,8 V)</li>
     <li>ambang CMOS HC (~70%/30% VCC yaitu ~3,15 V / 1,35 V pada 4,5 V)</li>
     <li>margin derau statis</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perbandingan tegangan suplai dan ambang logika (V_IH, V_IL, V_OH, V_OL) meliputi: Rentang VCC (LS/S/HCT: 4,75–5,25 V; HC: 2–6 V); ambang TTL/HCT (V_IH ≥ 2,0 V, V_IL ≤ 0,8 V). Rujukan kuantitatif dan satuan mengikuti konvensi margin derau statis.</p>
+  <p>Keluarga TTL (LS/S) dan CMOS kompatibel TTL (HCT) memakai ambang V_IH ≥ 2,0 V dan V_IL ≤ 0,8 V, sedangkan CMOS murni (HC) memakai V_IH ≈ 0,7·VCC dan V_IL ≈ 0,3·VCC pada rentang VCC 2–6 V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat koneksi langsung aman dari penggerak ke penerima: V_OH(min, penggerak) ≥ V_IH(min, penerima) DAN V_OL(max, penggerak) ≤ V_IL(max, penerima). Cek TTL ke HC (5 V): V_OH(min) = 2,7 V kurang dari V_IH(min) ≈ 3,15–3,5 V → TIDAK AMAN! (Texas Instruments, 1988, 2021). Rujukan: (Texas Instruments, 2021; Texas Instruments, 2022; Nexperia, 2024).</p>
+  <p>Syarat koneksi langsung aman dari penggerak ke penerima: V_OH(min, penggerak) ≥ V_IH(min, penerima) DAN V_OL(max, penggerak) ≤ V_IL(max, penerima). Cek TTL ke HC (5 V): V_OH(min) = 2,7 V kurang dari V_IH(min) ≈ 3,15–3,5 V → TIDAK AMAN! (Texas Instruments, 1988, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung margin derau tinggi (NM_H = V_OH,min - V_IH,min) untuk tiga pasangan: (1) SN74LS74A → SN74LS74A: 2,7 - 2,0 = +0,7 V (aman); (2) SN74LS74A → SN74HC74 (pada 4,5 V): 2,7 - 3,15 = -0,45 V (GAGAL!); (3) SN74LS74A → SN74HCT74: 2,7 - 2,0 = +0,7 V (aman!). Latihan: buktikan mengapa arah sebaliknya (HC 5 V ke LS 5 V) aman secara tegangan.</p>
   <h4>Batas Cakupan</h4>
@@ -2180,9 +2176,9 @@
     <li>daya dinamis switching P_dyn = C_L · V_CC^2 · f</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Perbandingan kecepatan (t_pd, f_max) dan konsumsi daya diam (I_CC) meliputi: Perbandingan t_pd, t_su, t_h, f_max, dan I_CC dari datasheet resmi TI/Nexperia; daya dinamis switching P_dyn = C_L · V_CC^2 · f.</p>
+  <p>Daya diam (statis) dihitung sebagai P_stat = VCC × I_CC (mW). Daya dinamis CMOS tumbuh menurut P_dyn = (C_pd + C_L) × VCC^2 × f (mW), dengan C_pd adalah kapasitansi disipasi internal (pF).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Data terverifikasi: SN74LS74A (I_CC 4 mA typ / 8 mA max, f_max 25 MHz min / 33 MHz typ, t_pd max 40 ns); SN74S74 (I_CC 15 mA typ / 25 mA max per flip-flop, t_su 3 ns min, t_h 2 ns min); SN74HC74 (4,5 V, 25 °C: I_CC 4 uA max, 40 uA max suhu penuh, f_max 31 MHz min / 50 MHz typ, t_pd max 35 ns); SN74HCT74 (I_CC 4 uA max / 40 uA max) (Texas Instruments, 1988, 2021, 2022). Rujukan: (Texas Instruments, 2021; Texas Instruments, 2022; Nexperia, 2024).</p>
+  <p>Data terverifikasi: SN74LS74A (I_CC 4 mA typ / 8 mA max, f_max 25 MHz min / 33 MHz typ, t_pd max 40 ns); SN74S74 (I_CC 15 mA typ / 25 mA max per flip-flop, t_su 3 ns min, t_h 2 ns min); SN74HC74 (4,5 V, 25 °C: I_CC 4 uA max, 40 uA max suhu penuh, f_max 31 MHz min / 50 MHz typ, t_pd max 35 ns); SN74HCT74 (I_CC 4 uA max / 40 uA max) (Texas Instruments, 1988, 2021, 2022).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung total daya statis papan berisi 10 paket dual D flip-flop pada 5 V: dengan SN74LS74A = 10 × 5 V × 4 mA = 200 mW (typ); dengan SN74HC74 = 10 × 5 V × 4 uA = 0,2 mW (max, 25 °C). Latihan: hitung tambahan daya dinamis 1 kanal SN74HC74 yang beralih pada 10 MHz dengan C_L = 50 pF (P = 50 pF × 25 × 10^7 = 12,5 mW).</p>
   <h4>Batas Cakupan</h4>
@@ -2204,9 +2200,9 @@
     <li>aturan perhitungan fan-out</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Kemampuan drive arus (I_OH, I_OL) dan perhitungan fan-out meliputi: Arus sumber I_OH (tanda minus keluar chip) dan arus serap I_OL (masuk chip); beban arus TTL I_IL (-0,4 mA untuk LS) vs arus bocor CMOS (1 uA); aturan perhitungan fan-out.</p>
+  <p>Margin derau tinggi didefinisikan NM_H = V_OH(min) - V_IH(min), dan margin derau rendah NM_L = V_IL(max) - V_OL(max), keduanya dalam satuan volt (V).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Fan-out = min(floor(|I_OH,max / I_IH,max|), floor(|I_OL,max / I_IL,max|)). Pada SN74LS74A: I_OL = 8 mA, I_IL = 0,4 mA → fan-out = 8 / 0,4 = 20 beban LS standar. Pada SN74HC74 (5 V): I_O = +-4 mA → dapat menggerakkan hingga 10 beban LSTTL (4 / 0,4 = 10) (Texas Instruments, 1988, 2021). Rujukan: (Texas Instruments, 2021; Texas Instruments, 2022; Nexperia, 2024).</p>
+  <p>Fan-out = min(floor(|I_OH,max / I_IH,max|), floor(|I_OL,max / I_IL,max|)). Pada SN74LS74A: I_OL = 8 mA, I_IL = 0,4 mA → fan-out = 8 / 0,4 = 20 beban LS standar. Pada SN74HC74 (5 V): I_O = +-4 mA → dapat menggerakkan hingga 10 beban LSTTL (4 / 0,4 = 10) (Texas Instruments, 1988, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hitung berapa maksimum input SN74LS74A (I_IL = 0,4 mA) yang dapat dikendalikan oleh 1 output Q SN74HC74 (I_OL = 4 mA pada 5 V): 4 / 0,4 = 10 input. Bagaimana jika disambungkan ke 15 input SN74HC74 lain (I_I = 1 uA)? Arus statis hanya 15 uA (sangat aman), namun beban kapasitif (15 × ~5 pF) akan memperlambat t_pd. Latihan: cek arus input tinggi I_IH SN74S74 bila digerakkan oleh output SN74HC74.</p>
   <h4>Batas Cakupan</h4>
@@ -2228,9 +2224,9 @@
     <li>aturan tidak pernah menghubungkan langsung pin output tak terpakai ke VCC/GND</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Penanganan pin yang tidak terpakai dan teknik decoupling catu daya meliputi: Aturan pin input tak terpakai pada flip-flop kedua dalam paket dual; kewajiban kapasitor keramik decoupling 100 nF sedekat mungkin dengan pin VCC-GND; aturan tidak pernah menghubungkan langsung pin output tak terpakai ke VCC/GND.</p>
+  <p>Kapasitansi beban total C_L (pF) adalah jumlah kapasitansi masukan semua gerbang tujuan (C_in) ditambah kapasitansi parasitik jalur PCB dan probe ukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Praktik baku SN74HC74 / SN74LS74A kanal tak terpakai: D dan CLK hubungkan ke GND (atau VCC); PREbar dan CLRbar hubungkan ke VCC (atau melalui resistor 1 kOhm–10 kOhm); keluaran Q dan Qbar biarkan TERBUKA (open/no-connect). Rujukan: (Texas Instruments, 2021; Texas Instruments, 2022; Nexperia, 2024).</p>
+  <p>Praktik baku SN74HC74 / SN74LS74A kanal tak terpakai: D dan CLK hubungkan ke GND (atau VCC); PREbar dan CLRbar hubungkan ke VCC (atau melalui resistor 1 kOhm–10 kOhm); keluaran Q dan Qbar biarkan TERBUKA (open/no-connect). (Rujukan: TI SDLS119, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebutkan 3 akibat jika pin input CMOS HC dibiarkan mengambang: (1) tegangan melayang di tengah ambang sehingga NMOS dan PMOS konduksi bersamaan (arus bocor tinggi &amp; IC panas), (2) osilasi liar yang memicu derau ke kanal sebelah, (3) kegagalan uji EMC/ESD. Latihan: periksa skematik board contoh untuk menemukan 4 kesalahan terminasi pin.</p>
   <h4>Batas Cakupan</h4>
@@ -2250,9 +2246,9 @@
     <li>Empat skenario umum: sistem baterai 3,3 V, antarmuka TTL lama 5 V, pembelajaran laboratorium breadboard, dan pencacah frekuensi tinggi TTL</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Matriks pemilihan cepat keluarga IC flip-flop untuk proyek nyata meliputi: Empat skenario umum: sistem baterai 3,3 V, antarmuka TTL lama 5 V, pembelajaran laboratorium breadboard, dan pencacah frekuensi tinggi TTL.</p>
+  <p>Kapasitor decoupling keramik 100 nF (0,1 µF) dipasang di antara pin VCC dan GND setiap IC untuk memasok lonjakan arus switching ΔI dalam orde nanodetik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan ringkas: (1) proyek 3,3 V / baterai hemat daya → SN74HC74 (2–6 V); (2) upgrade hemat daya pada papan TTL 5 V → SN74HCT74; (3) praktikum JK dual klasik → SN74LS76A; (4) jalur TTL cepat 5 V yang siap konsumsi daya tinggi → SN74S74. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2022; Nexperia, 2024).</p>
+  <p>Aturan ringkas: (1) proyek 3,3 V / baterai hemat daya → SN74HC74 (2–6 V); (2) upgrade hemat daya pada papan TTL 5 V → SN74HCT74; (3) praktikum JK dual klasik → SN74LS76A; (4) jalur TTL cepat 5 V yang siap konsumsi daya tinggi → SN74S74. (Rujukan: TI SCLS169G, 2022).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan 3 kasus proyek: (a) sensor portabel 3,6 V Li-ion, (b) perbaikan papan arcade klasik berbasis TTL 5 V, (c) pembagi clock 10 MHz dari mikrokontroler 5 V dengan tombol reset manual. Tentukan IC terbaik untuk masing-masing beserta alasan parameter spesifiknya. Latihan: tambahkan pertimbangan ketersediaan paket PDIP-14 vs SOIC-14.</p>
   <h4>Batas Cakupan</h4>
@@ -2279,9 +2275,9 @@
     <li>inti SbarRbar latch NAND</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Debouncer sakelar mekanis SPDT berbasis SbarRbar latch NAND meliputi: Sakelar Single-Pole Double-Throw (SPDT: kontak NO, NC, Common ke GND); dua resistor pull-up R (10 kOhm CMOS atau 1–2 kOhm LS-TTL); inti SbarRbar latch NAND.</p>
+  <p>Register geser SISO sederhana merangkai beberapa flip-flop D secara seri (Q_k → D_(k+1)) untuk menunda atau memindahkan aliran bit sebesar n siklus clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Begitu lengan sakelar lepas dari NC, lengan mengambang di tengah selama beberapa ms (Sbar=1, Rbar=1 → latch HOLD mempertahankan nilai lama). Saat pertama kali menyentuh NO (Sbar=0), latch langsung berpindah dan terkunci meskipun kontak memantul berulang kali di NO. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2021).</p>
+  <p>Begitu lengan sakelar lepas dari NC, lengan mengambang di tengah selama beberapa ms (Sbar=1, Rbar=1 → latch HOLD mempertahankan nilai lama). Saat pertama kali menyentuh NO (Sbar=0), latch langsung berpindah dan terkunci meskipun kontak memantul berulang kali di NO. (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bandingkan keluaran tombol SPDT tanpa debouncer (menghasilkan 8 pulsa acak dalam 4 ms yang membuat counter melompat dari 0 ke 8) dengan keluaran setelah melewati debouncer SbarRbar NAND (tepat 1 transisi bersih). Latihan: hitung arus yang mengalir melalui resistor pull-up 10 kOhm saat sakelar terhubung ke GND pada VCC = 5 V (I = 0,5 mA).</p>
   <h4>Batas Cakupan</h4>
@@ -2298,14 +2294,13 @@
   <p>Merancang rangkaian sinkron yang menghasilkan pulsa selebar persis 1 siklus clock setiap kali sinyal masukan berubah dari 0 ke 1.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dua D flip-flop kaskade (FF1 menangkap sinyal masukan X → Q1</li>
-    <li>FF2 menunda satu siklus lagi → Q2)</li>
+    <li>Dua D flip-flop kaskade (FF1 menangkap masukan X → Q1, lalu FF2 menunda satu siklus → Q2)</li>
     <li>gerbang AND dengan keluaran P = Q1 · NOT(Q2)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Detektor tepi sinkron (rising-edge pulse detector) dengan 2 D flip-flop meliputi: Dua D flip-flop kaskade (FF1 menangkap sinyal masukan X → Q1; FF2 menunda satu siklus lagi → Q2); gerbang AND dengan keluaran P = Q1 · NOT(Q2).</p>
+  <p>Detektor tepi sinkron (pulse generator) memanfaatkan dua D flip-flop kaskade dan satu gerbang AND (P = Q1 · NOT(Q2)) untuk membangkitkan pulsa tunggal selebar tepat 1 periode clock T_clk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ketika X naik 0 → 1: pada tepi clock pertama, Q1 = 1 sementara Q2 masih 0 → keluaran P = 1 · NOT(0) = 1. Pada tepi clock kedua, Q2 menjadi 1 → keluaran P = 1 · NOT(1) = 0. Lebar pulsa P tepat 1 periode clock T_clk. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2021).</p>
+  <p>Ketika X naik 0 → 1: pada tepi clock pertama, Q1 = 1 sementara Q2 masih 0 → keluaran P = 1 · NOT(0) = 1. Pada tepi clock kedua, Q2 menjadi 1 → keluaran P = 1 · NOT(1) = 0. Lebar pulsa P tepat 1 periode clock T_clk. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Uji pada sinyal X yang ditahan HIGH selama 5 siklus clock: buktikan bahwa P hanya bernilai 1 tepat satu siklus saja, lalu kembali ke 0 sampai X turun ke 0 dan naik lagi. Latihan: modifikasi gerbang AND untuk mendeteksi tepi turun (P_fall = NOT(Q1) · Q2) dan kedua tepi sekaligus (P_both = Q1 XOR Q2).</p>
   <h4>Batas Cakupan</h4>
@@ -2327,13 +2322,13 @@
     <li>perbandingan dengan IC counter khusus</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Pembagi frekuensi bertingkat untuk pewaktuan LED dan buzzer 1 Hz meliputi: Pembagi bagi-4 dari 1 IC SN74HC74 (2 D flip-flop kaskade Q1bar→D1, Q1→CLK2, Q2bar→D2); duty cycle tepat 50%; perbandingan dengan IC counter khusus.</p>
+  <p>Blok prescaler fisik menyusun pinout IC dual D flip-flop (SN74HC74), resistor pembatas arus LED, dan antarmuka buzzer tegangan rendah di papan uji breadboard/PCB.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio pembagian total pada 1 paket SN74HC74 = 2 × 2 = 4. Untuk dua paket SN74HC74 (4 D flip-flop) = 2^4 = 16. Frekuensi keluaran f_out = f_in / 2^n. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2021).</p>
+  <p>Rasio pembagian total pada 1 paket SN74HC74 = 2 × 2 = 4. Untuk dua paket SN74HC74 (4 D flip-flop) = 2^4 = 16. Frekuensi keluaran f_out = f_in / 2^n. (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Diberikan clock input 16 Hz dari timer 555: setelah 4 tahap D flip-flop (2 IC SN74HC74), diperoleh keluaran 1 Hz bersih ber-duty cycle 50% (0,5 s HIGH, 0,5 s LOW) meskipun duty cycle timer 555 awalnya 65%. Latihan: rancang skema pin lengkap dua SN74HC74 beserta resistor LED dan kapasitor bypass.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas perancangan timer 555 analog secara terperinci (merujuk cabang Elektronika Analog).</p>
+  <p>Berfokus pada perakitan fisik IC SN74HC74 serta antarmuka LED dan buzzer di papan uji; penurunan rumus pembagian f_in / 2^n sudah dituntaskan pada Subbab 11.C. Perancangan timer 555 analog merujuk cabang Elektronika Analog.</p>
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Subbab 18.B dan Bab 11.C. Dilanjutkan ke Subbab 18.D tentang register penahan data 2-bit sederhana.</p>
   <h4>Kesalahan umum</h4>
@@ -2352,9 +2347,9 @@
     <li>perbedaan terhadap mode transparan latch</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Register penahan data (data latch) dan buffer bus 2-bit meliputi: Sambungan clock paralel (CLK1 = CLK2 = LOAD); pin D1 dan D2 sebagai masukan paralel; pin Q1 dan Q2 sebagai keluaran tersimpan. Rujukan kuantitatif dan satuan mengikuti konvensi perbedaan terhadap mode transparan latch.</p>
+  <p>Register penahan kata 2-bit mengikat dua D flip-flop pada satu sinyal clock bersama dan satu kontrol enable agar pasangan bit data ditangkap secara serentak tanpa skew antar-kanal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Saat sinyal LOAD naik (tepi aktif), kedua nilai (D1, D2) disampel serentak dan terkunci pada (Q1, Q2) sepanjang sisa waktu hingga tepi naik LOAD berikutnya tiba. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2021).</p>
+  <p>Saat sinyal LOAD naik (tepi aktif), kedua nilai (D1, D2) disampel serentak dan terkunci pada (Q1, Q2) sepanjang sisa waktu hingga tepi naik LOAD berikutnya tiba. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Studi kasus: menangkap status 2 sensor batas (limit switch) secara tepat ketika mesin melewati tanda indeks optik (sinyal LOAD). Buktikan bahwa getaran atau perubahan sensor setelah tepi naik LOAD tidak merusak nilai terbekukan. Latihan: perluas konsep menjadi buffer 4-bit memakai 2 IC SN74HC74.</p>
   <h4>Batas Cakupan</h4>
@@ -2376,9 +2371,9 @@
     <li>nilai keluaran Q menyatakan arah (CW = 1, CCW = 0)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Detektor arah putaran quadrature encoder sederhana (1×) berbasis D flip-flop meliputi: Sinyal quadrature A dan B (beda fasa 90°); A dihubungkan ke CLK dan B dihubungkan ke D pada 1 buah D flip-flop; nilai keluaran Q menyatakan arah (CW = 1, CCW = 0).</p>
+  <p>Pencocokan fasa sinyal dilakukan dengan melewatkan satu jalur cepat melalui flip-flop penyangga ekstra sehingga selisih tunda terhadap jalur lambat mendekati 0 siklus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika A mendahului B sebesar 90°, pada setiap tepi naik A nilai B selalu 0 (atau 1 tergantung konvensi). Jika arah putaran berbalik sehingga B mendahului A, tepat saat A naik nilai B justru bernilai kebalikannya. Dengan demikian Q = DIR secara langsung! Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2021).</p>
+  <p>Jika A mendahului B sebesar 90°, pada setiap tepi naik A nilai B selalu 0 (atau 1 tergantung konvensi). Jika arah putaran berbalik sehingga B mendahului A, tepat saat A naik nilai B justru bernilai kebalikannya. Dengan demikian Q = DIR secara langsung! (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Telusuri diagram gelombang: (1) CW: A naik saat B = 0 → Q terkunci 0; (2) CCW: A naik saat B = 1 → Q terkunci 1. Tambahkan debouncing/Schmitt trigger SN74HC14 pada kedua sinyal mekanis encoder agar tidak salah baca. Latihan: tunjukkan apa yang terjadi jika motor berhenti dan bergetar di dekat tepi A.</p>
   <h4>Batas Cakupan</h4>
@@ -2405,9 +2400,9 @@
     <li>pengukuran delta-t pada titik ambang 50% (CMOS) atau 1,4 V (TTL)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Teknik pengukuran parameter waktu (t_pd, t_su, t_h) dengan osiloskop dual-channel meliputi: Probe pasif 10× terkompensasi (kapasitansi beban jauh lebih kecil ~10–15 pF dibanding probe 1×); kawat ground pendek (ground spring); pengukuran delta-t pada titik ambang 50% (CMOS) atau 1,4 V (TTL).</p>
+  <p>Pengujian meja (bench test) SR latch memakai catu daya 5,0 V DC ±5%, sakelar SPDT, resistor pull-up 10 kΩ, dan osiloskop dua kanal untuk menangkap pantulan kontak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Setup t_pd: Kanal 1 pada pin CLK, Kanal 2 pada pin Q. Pasang kursor horizontal pada 50% amplitudo, kursor vertikal pada tepi CLK dan tepi Q yang bersesuaian. Selisih waktu adalah t_pd terukur (bandingkan terhadap spesifikasi max datasheet pada suhu ruang). Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021; Nexperia, 2024).</p>
+  <p>Setup t_pd: Kanal 1 pada pin CLK, Kanal 2 pada pin Q. Pasang kursor horizontal pada 50% amplitudo, kursor vertikal pada tepi CLK dan tepi Q yang bersesuaian. Selisih waktu adalah t_pd terukur (bandingkan terhadap spesifikasi max datasheet pada suhu ruang). (Rujukan: Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh data lab SN74HC74 (VCC = 5 V, beban probe 12 pF): t_pd terukur ≈ 14 ns (lebih cepat dari 20 ns typ pada 50 pF karena beban kapasitif lebih ringan). Hitung estimasi waktu naik sinyal t_r jika bandwidth osiloskop 100 MHz (t_r_scope ≈ 0,35/100 MHz = 3,5 ns). Latihan: rangkai rumus koreksi t_r_aktual = sqrt(t_r_ukur^2 - t_r_scope^2).</p>
   <h4>Batas Cakupan</h4>
@@ -2427,9 +2422,9 @@
     <li>Enam gejala klasik: Q macet di 0/1, toggle ganda per pulsa, tidak merespon sama sekali, IC cepat panas, hasil berbeda antar-IC, dan sinyal derau tinggi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Matriks diagnosis kesalahan rangkaian flip-flop di breadboard meliputi: Enam gejala klasik: Q macet di 0/1, toggle ganda per pulsa, tidak merespon sama sekali, IC cepat panas, hasil berbeda antar-IC, dan sinyal derau tinggi.</p>
+  <p>Pengukuran t_su dan t_h pada SN74HC74 membandingkan waktu transisi pin D terhadap tepi naik pin CLK memakai probe tegangan 10× (kapasitansi tipikal ≤ 15 pF).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah isolasi sistematis: (1) ukur VCC langsung di pin daya IC (jangan hanya di rel breadboard), (2) cek tegangan pin PREbar dan CLRbar (wajib HIGH saat operasi normal), (3) cek sinyal CLK di osiloskop untuk bounce/ringing, (4) cek pin input tak terpakai, (5) konfirmasi jenis paket dan pinout (terutama SN74LS76A VCC=5, GND=13). Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021; Nexperia, 2024).</p>
+  <p>Langkah isolasi sistematis: (1) ukur VCC langsung di pin daya IC (jangan hanya di rel breadboard), (2) cek tegangan pin PREbar dan CLRbar (wajib HIGH saat operasi normal), (3) cek sinyal CLK di osiloskop untuk bounce/ringing, (4) cek pin input tak terpakai, (5) konfirmasi jenis paket dan pinout (terutama SN74LS76A VCC=5, GND=13). (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Skenario: mahasiswa merakit SN74LS76A sebagai pembagi ÷2 namun LED mati total dan multimeter menunjukkan VCC = 0,8 V (drop besar). Dugaan utama: catu daya terbalik atau pin VCC=16/GND=8 terpasang karena kebiasaan IC lain. Latihan: lengkapi tabel diagnosis 6 baris untuk semua gejala yang tercantum.</p>
   <h4>Batas Cakupan</h4>
@@ -2449,9 +2444,9 @@
     <li>Alat &amp; bahan: SN74HC00, sakelar SPDT, tombol SPST, resistor 10 kOhm (×2), 330 Ohm (×2), LED (×2), kapasitor 100 nF, osiloskop 2-kanal, catu 5 V</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Modul Praktikum 1: Konstruksi SR Latch NOR/NAND dan Uji Debouncer Sakelar meliputi: Alat &amp; bahan: SN74HC00, sakelar SPDT, tombol SPST, resistor 10 kOhm (×2), 330 Ohm (×2), LED (×2), kapasitor 100 nF, osiloskop 2-kanal, catu 5 V.</p>
+  <p>Analisis kesalahan breadboard memeriksa empat titik utama: kontinuitas VCC/GND, potensi pin CMOS mengambang, kebenaran polaritas aktif-rendah (/CLR, /PRE), dan kualitas decoupling.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur 4 tahap: (1) rakit SbarRbar latch dari 2 gerbang NAND, (2) verifikasi 4 kombinasi input (1,1), (0,1), (1,0), dan catat perilaku terlarang (0,0), (3) hubungkan sakelar SPDT, (4) tangkap sinyal bouncing sebelum latch (CH1) dan sinyal bersih sesudah latch (CH2) dengan osiloskop mode single-shot. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021; Nexperia, 2024).</p>
+  <p>Prosedur 4 tahap: (1) rakit SbarRbar latch dari 2 gerbang NAND, (2) verifikasi 4 kombinasi input (1,1), (0,1), (1,0), dan catat perilaku terlarang (0,0), (3) hubungkan sakelar SPDT, (4) tangkap sinyal bouncing sebelum latch (CH1) dan sinyal bersih sesudah latch (CH2) dengan osiloskop mode single-shot. (Rujukan: Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Target hasil pengamatan: durasi bouncing sakelar mentah terukur pada CH1 (umumnya 0,5–8 ms) dengan beberapa pulsa bolak-balik, sementara CH2 hanya menampilkan 1 tepi bersih. Latihan laporan: hitung arus LED dan jelaskan mengapa kondisi terlarang (0,0) tidak boleh terjadi pada sakelar SPDT.</p>
   <h4>Batas Cakupan</h4>
@@ -2471,9 +2466,9 @@
     <li>Alat &amp; bahan: SN74HC74, SN74LS76A, generator sinyal (10 Hz–1 MHz gelombang kotak 0–5 V), osiloskop 2-kanal, kapasitor 100 nF (×2), resistor 1 kOhm/10 kOhm</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Modul Praktikum 2: Uji D Flip-Flop (SN74HC74), JK Flip-Flop (SN74LS76A), dan Pembagi ÷4 meliputi: Alat &amp; bahan: SN74HC74, SN74LS76A, generator sinyal (10 Hz–1 MHz gelombang kotak 0–5 V), osiloskop 2-kanal, kapasitor 100 nF (×2), resistor 1 kOhm/10 kOhm.</p>
+  <p>Verifikasi konsumsi arus membandingkan arus diam (I_CC statis dalam µA/mA) terhadap arus aktif saat clock dinyalakan pada frekuensi uji f (Hz hingga MHz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) rangkai pembagi ÷2 dengan SN74HC74 (Qbar→D, pin PREbar/CLRbar ke VCC), amati tepi naik CLK vs perubahan Q, (2) rangkai ÷2 dengan SN74LS76A (VCC pin 5, GND pin 13, J=K=VCC), amati tepi turun CLK vs perubahan Q, (3) kaskade kedua kanal menjadi ÷4 dan ukur t_pd tiap tahap pada frekuensi 1 MHz. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021; Nexperia, 2024).</p>
+  <p>Prosedur: (1) rangkai pembagi ÷2 dengan SN74HC74 (Qbar→D, pin PREbar/CLRbar ke VCC), amati tepi naik CLK vs perubahan Q, (2) rangkai ÷2 dengan SN74LS76A (VCC pin 5, GND pin 13, J=K=VCC), amati tepi turun CLK vs perubahan Q, (3) kaskade kedua kanal menjadi ÷4 dan ukur t_pd tiap tahap pada frekuensi 1 MHz. (Rujukan: TI SDLS121, 1988).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Target verifikasi: pada input 1 MHz (periode 1 us), keluaran tahap 1 adalah 500 kHz (duty cycle 50%) dan tahap 2 adalah 250 kHz. Selisih fase awal mengonfirmasi respon rising-edge (HC74) vs falling-edge (LS76A). Latihan: uji penekanan singkat pin CLRbar saat clock berjalan dan catat bahwa Q langsung turun ke 0 tanpa menunggu tepi clock.</p>
   <h4>Batas Cakupan</h4>
@@ -2491,14 +2486,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Alat &amp; bahan: SN74HC00, SN74HC14, SN74HC74, R=10 kOhm, C=1 uF, sakelar SPDT, LED+330 Ohm, catu 5 V</li>
-    <li>daftar pustaka primer rujukan penuh</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Istilah dan notasi inti pada Modul Praktikum 3: Pengujian Power-On Reset, T-Flip-Flop Toggle, dan Evaluasi Akhir meliputi: Alat &amp; bahan: SN74HC00, SN74HC14, SN74HC74, R=10 kOhm, C=1 uF, sakelar SPDT, LED+330 Ohm, catu 5 V; daftar pustaka primer rujukan penuh.</p>
+  <p>Rubrik keberterimaan praktikum menetapkan ambang kuantitatif lulus untuk uji penyalaan berulang (power-cycle), uji toggle bersih tanpa bounce, serta batas arus diam terukur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur integrasi: (1) rangkai Power-On Reset RC (tau = 10 ms) → Schmitt trigger SN74HC14 → pin CLRbar, (2) rangkai debouncer SPDT → pin CLK, (3) konfigurasi D = Qbar pada SN74HC74 untuk aksi toggle, (4) uji menyalakan/mematikan daya 10 kali berturut-turut untuk memverifikasi Q selalu mulai di 0, (5) tekan tombol 20 kali dan verifikasi status LED berganti tepat 20 kali tanpa gagal. Rujukan: (Texas Instruments, 1988; Texas Instruments, 2021; Nexperia, 2024).</p>
+  <p>Prosedur integrasi: (1) rangkai Power-On Reset RC (tau = 10 ms) → Schmitt trigger SN74HC14 → pin CLRbar, (2) rangkai debouncer SPDT → pin CLK, (3) konfigurasi D = Qbar pada SN74HC74 untuk aksi toggle, (4) uji menyalakan/mematikan daya 10 kali berturut-turut untuk memverifikasi Q selalu mulai di 0, (5) tekan tombol 20 kali dan verifikasi status LED berganti tepat 20 kali tanpa gagal. (Rujukan: TI SCLS094F, 2021).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rubrik keberhasilan: 10/10 start-up selalu Q=0, 20/20 penekanan tombol tepat toggle 1 kali, dan konsumsi arus diam terukur di bawah 1 mA (dengan LED mati). Daftar pustaka kunci yang digunakan lintas buku: Mano &amp; Ciletti (2018) Digital Design (6th ed., Pearson); Harris &amp; Harris (2007) Digital Design and Computer Architecture (Elsevier); Texas Instruments SN74HC74 (SCLS094F, 2021), SN74HCT74 (SCLS169G, 2022), SN74LS74A (SDLS119, 1988), SN74LS76A (SDLS121, 1988); Nexperia 74HC74/74HCT74 (Rev. 9, 2024); IEEE Std 91/91a-1984.</p>
+  <p>Rubrik keberhasilan: 10/10 start-up selalu Q=0, 20/20 penekanan tombol tepat toggle 1 kali, dan konsumsi arus diam terukur di bawah 1 mA (dengan LED mati). Pertanyaan reflektif penutup: (1) mengapa kapasitor decoupling 100 nF tetap wajib meski arus diam CMOS kurang dari 4 µA; (2) bagaimana cara memastikan sistem tidak pernah masuk ke keadaan menyala saat power-on tanpa bergantung pada tombol reset manual.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup seluruh rangkaian Buku 28. Materi lanjutan (metastability, synchronizer CDC, counter sinkron penuh, dan FSM berbasis HDL) dialihkan ke buku selanjutnya dan rumpun Desain IC Digital, VLSI, dan FPGA.</p>
   <h4>Keterkaitan</h4>
