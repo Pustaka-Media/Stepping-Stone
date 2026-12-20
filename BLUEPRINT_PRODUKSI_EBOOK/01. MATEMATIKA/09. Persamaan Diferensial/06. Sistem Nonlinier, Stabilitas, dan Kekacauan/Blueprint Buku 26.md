@@ -1,4352 +1,1371 @@
 <h1>Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal</h1>
 
 <h2>Daftar Bab Buku 26</h2>
-
-<p><strong>Batas Cakupan:</strong> kekacauan deterministik — peta logistik, lintasan periode-ganda, atraktor Lorenz, serta sensitivitas terhadap kondisi awal; pintu masuk bifurkasinya menjadi milik Buku 25, stabilitas sistem linier menjadi milik Buku 21, analisis deret waktu serta peramalan statistiknya menjadi milik cabang Statistika.</p>
+<p><strong>Batas Cakupan:</strong> kekacauan deterministik: peta logistik, lintasan periode-ganda, atraktor Lorenz, serta sensitivitas terhadap kondisi awal; pintu masuk bifurkasinya menjadi milik Buku 25, stabilitas sistem linier menjadi milik Buku 21, analisis deret waktu serta peramalan statistiknya menjadi milik cabang Statistika.</p>
+<ol>
+<li>Bab 1: Gagasan kekacauan deterministik</li>
+<li>Bab 2: Peta logistik</li>
+<li>Bab 3: Periode ganda pada peta logistik</li>
+<li>Bab 4: Ambang menuju kekacauan</li>
+<li>Bab 5: Sensitivitas terhadap kondisi awal</li>
+<li>Bab 6: Ukuran pemisahan lintasan</li>
+<li>Bab 7: Atraktor sistem Lorenz</li>
+<li>Bab 8: Bentuk atraktor aneh</li>
+<li>Bab 9: Potret fase sistem tiga peubah</li>
+<li>Bab 10: Tafsiran kekacauan pada model</li>
+<li>Bab 11: Batas ramalan jangka panjang</li>
+<li>Bab 12: Tabel lintasan peta logistik</li>
+<li>Bab 13: Kesalahan umum kekacauan</li>
+<li>Bab 14: Latihan iterasi peta</li>
+<li>Bab 15: Latihan sensitivitas awal</li>
+<li>Bab 16: Soal cerita ramalan cuaca sederhana</li>
+<li>Bab 17: Menaksir horizon ramalan</li>
+<li>Bab 18: Kajian kasus model mangsa pemangsa kacau</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan kekacauan deterministik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui aturan pasti hasil tak terduga; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan kekacauan deterministik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Aturan pasti hasil tak terduga</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aturan pasti hasil tak terduga secara tepat dalam rangkaian gagasan kekacauan deterministik. Pada akhir subbab, pembaca sanggup membedakan aturan pasti hasil tak terduga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan kekacauan deterministik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok aturan pasti hasil tak terduga dalam gagasan kekacauan deterministik</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aturan pasti hasil tak terduga, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — aturan pasti hasil tak terduga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan kekacauan deterministik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aturan pasti hasil tak terduga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aturan pasti hasil tak terduga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan kekacauan deterministik yang memuat aturan pasti hasil tak terduga: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada aturan pasti hasil tak terduga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aturan pasti hasil tak terduga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aturan pasti hasil tak terduga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan kekacauan deterministik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aturan pasti hasil tak terduga meletakkan bekal bagi seluruh rangkaian gagasan kekacauan deterministik. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aturan pasti hasil tak terduga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan kekacauan deterministik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan kekacauan deterministik</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan kekacauan deterministik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan kekacauan deterministik. Ruang subbab sebelumnya ("Aturan pasti hasil tak terduga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Aturan pasti hasil tak terduga" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan kekacauan deterministik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan kekacauan deterministik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan kekacauan deterministik</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan kekacauan deterministik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan kekacauan deterministik diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan kekacauan deterministik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan kekacauan deterministik dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan kekacauan deterministik. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan kekacauan deterministik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan kekacauan deterministik</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan kekacauan deterministik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan kekacauan deterministik yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan kekacauan deterministik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian gagasan kekacauan deterministik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan mengulang peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam gagasan kekacauan deterministik</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan mengulang peta sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — latihan mengulang peta — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan kekacauan deterministik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan mengulang peta diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan mengulang peta pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan mengulang peta dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada latihan mengulang peta, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan mengulang peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan mengulang peta dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan kekacauan deterministik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan mengulang peta sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan mengulang peta rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan kekacauan deterministik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian gagasan kekacauan deterministik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam gagasan kekacauan deterministik</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa selisih lintasan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan kekacauan deterministik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa selisih lintasan bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa selisih lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan kekacauan deterministik diambil kasus yang memuat memeriksa selisih lintasan, lalu memeriksa selisih lintasan dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa selisih lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa selisih lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan kekacauan deterministik. Ruang subbab sebelumnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mengulang peta" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan kekacauan deterministik untuk dipakai pada bab berikutnya, "Peta logistik". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan kekacauan deterministik dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 1 memperkenalkan kekacauan deterministik (chaos): perilaku aperiodik jangka panjang pada sistem deterministik yang menunjukkan ketergantungan peka terhadap kondisi awal.</p>
+<details>
+<summary><h3>A. Aturan pasti hasil tak terduga</h3></summary>
+<p><strong>Catatan:</strong> Memahami bahwa ketidakpastian jangka panjang dapat lahir dari persamaan tanpa unsur acak sedikit pun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyebut tiga syarat utama kekacauan deterministik (aperiodik, deterministik, peka terhadap kondisi awal).</p>
+<h4>Poin bahasan</h4><p>Sistem iterasi x_{n+1} = f(x_n) atau aliran ODE kontinu dx/dt = F(x) tanpa suku derau (noise).</p>
+<h4>Definisi &amp; notasi</h4><p>Deterministik berarti satu titik awal menentukan secara tunggal satu lintasan; namun perbedaan awal amat kecil membesar eksponensial.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat: (1) tidak ada derau acak; (2) lintasan terbatas tidak pernah berulang persis; (3) dua titik awal berdekatan cepat memisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Peta logistik x_{n+1} = 4 x_n (1 - x_n) sangat sederhana, tetapi dari x_0 = 0,2 dan x_0 = 0,2001 hasilnya tampak sama di awal lalu tak berkorelasi setelah sekitar 12 langkah! Latihan: Apakah lemparan dadu acak termasuk kekacauan deterministik? Kunci: Dalam pemodelan peluang murni dadu dimodelkan stokastik, bukan sistem deterministik berdimensi rendah.</p>
+<h4>Batas Cakupan</h4><p>Konsep dasar pembeda chaos deterministik dari derau acak.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 1 menuju contoh numerik pemisahan lintasan di Subbab B. Sumber: Strogatz (2024), Ch. 9.0 &amp; 10.0.</p>
+<h4>Kesalahan umum</h4><p>Mengira 'kacau' berarti tidak memiliki rumus atau mengikuti peluang acak.</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menjalankan 5 iterasi peta logistik x_{n+1} = 4 x_n (1 - x_n) dari dua titik awal berbeda x_0 = 0,20 dan y_0 = 0,21.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melihat secara langsung selisih |x_n - y_n| yang membesar dari 0,01 menjadi jauh lebih besar.</p>
+<h4>Poin bahasan</h4><p>f(x) = 4x(1 - x) pada domain [0, 1].</p>
+<h4>Definisi &amp; notasi</h4><p>Peta logistik dengan r = 4 bersifat kacau penuh di seluruh selang [0, 1].</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_n dan y_n secara berurutan untuk n = 1, 2, 3, 4 serta catat selisih mutlak d_n = |x_n - y_n|.</p>
+<h4>Contoh &amp; latihan</h4><p>n=0: x=0,2000, y=0,2100 (d=0,0100). n=1: x=0,6400, y=0,6636 (d=0,0236). n=2: x=0,9216, y=0,8929 (d=0,0287). n=3: x=0,2890, y=0,3825 (d=0,0935). n=4: x=0,8219, y=0,9448 (d=0,1229)! Dalam 4 langkah saja selisih berlipat lebih dari 12 kali! Latihan: Hitung x_1 bila x_0 = 0,5! Kunci: 4(0,5)(0,5) = 1,0, lalu x_2 = 0,0 (titik tetap nol!).</p>
+<h4>Batas Cakupan</h4><p>Demonstrasi numerik pemisahan lintasan awal.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Membulatkan angka antara terlalu kasar (1 desimal) sehingga selisih lenyap.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi batas fisik [0, 1] untuk setiap suku iterasi peta logistik dengan 0 &lt;= r &lt;= 4.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendeteksi salah hitung jika ada suku x_n yang keluar di bawah 0 atau di atas 1.</p>
+<h4>Poin bahasan</h4><p>Nilai maksimum f(x) = r x (1 - x) tercapai di x = 0,5 dengan f_maks = r / 4.</p>
+<h4>Definisi &amp; notasi</h4><p>Selama 0 &lt;= r &lt;= 4 dan x_0 in [0, 1], seluruh lintasan dijamin tetap berada di dalam [0, 1].</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek apakah 0 &lt;= x_n &lt;= 1 pada setiap langkah dan pastikan x_{n+1} = 0 bila x_n = 0 atau x_n = 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 4, f_maks = 4/4 = 1. Bila seorang siswa mendapat x_3 = 1,12, pasti ada salah aritmetika pada langkah sebelumnya! Latihan: Berapa nilai maksimum x_n bila r = 3,2? Kunci: f_maks = 3,2 / 4 = 0,8.</p>
+<h4>Batas Cakupan</h4><p>Audit batas domain [0, 1] pada peta logistik.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan kualitatif di Subbab D. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan tanda kurung saat menghitung 4 x (1 - x).</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan tiga sifat yang harus dibedakan: periodik (berulang), kuasi-periodik, dan kacau (aperiodik &amp; peka awal).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa tidak semua gerak tak beraturan otomatis kacau.</p>
+<h4>Poin bahasan</h4><p>Periodik-p: x_{n+p} = x_n untuk suatu bilangan bulat p &gt;= 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada peta logistik r = 4, sebagian titik awal khusus (seperti x_0 = 0,5 -&gt; 1 -&gt; 0 -&gt; 0) justru menuju titik tetap, namun hampir semua titik lain kacau.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah deret berulang tetap, konvergen, atau terus bergerak tak beraturan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 4: dari x_0 = 0,75 didapat x_1 = 4(0,75)(0,25) = 0,75 (titik tetap tak stabil!). Namun geser sedikit ke x_0 = 0,7501, lintasan langsung lari menjauh menuju perilaku kacau. Latihan: Apakah titik tetap x* = 0,75 pada r = 4 stabil? Kunci: f'(x) = 4(1 - 2x) -&gt; f'(0,75) = 4(-0,5) = -2 (|f'| = 2 &gt; 1, tak stabil!).</p>
+<h4>Batas Cakupan</h4><p>Klasifikasi titik tetap tak stabil di dalam rezim kacau.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan r = 4 tidak kacau hanya karena kebetulan memilih x_0 = 0,5 atau x_0 = 0,75.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih 4 langkah iterasi peta logistik r = 3,6 dari x_0 = 0,50.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung iterasi berturut-turut dengan ketelitian 4 desimal.</p>
+<h4>Poin bahasan</h4><p>x_{n+1} = 3,6 x_n (1 - x_n).</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai r = 3,6 sudah melewati ambang kekacauan r_inf ≈ 3,56995.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung produk x_n(1 - x_n) terlebih dulu baru kalikan 3,6.</p>
+<h4>Contoh &amp; latihan</h4><p>x_0 = 0,5000. x_1 = 3,6(0,2500) = 0,9000. x_2 = 3,6(0,9000)(0,1000) = 0,3240. x_3 = 3,6(0,3240)(0,6760) = 0,7885. Latihan: Hitung x_4 hingga 4 desimal! Kunci: 3,6(0,7885)(0,2115) = 3,6(0,16676775) = 0,6004.</p>
+<h4>Batas Cakupan</h4><p>Latihan iterasi manual di dalam rezim kacau.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab F. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Mengalikan r dengan x_n dua kali.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa rasio pertumbuhan selisih d_{n+1} / d_n terhadap nilai turunan lokal |f'(x_n)|.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghubungkan pembesaran kesalahan awal langsung ke besarnya kemiringan peta.</p>
+<h4>Poin bahasan</h4><p>Untuk d_n kecil: d_{n+1} ≈ |f'(x_n)| d_n.</p>
+<h4>Definisi &amp; notasi</h4><p>Saat |f'(x_n)| &gt; 1 kesalahan membesar (ekspansi); saat |f'(x_n)| &lt; 1 kesalahan menyusut (kontraksi).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan d_1 / d_0 pada Subbab B dengan |f'(0,20)| = |4(1 - 0,4)| = 2,4.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Subbab B: d_1 / d_0 = 0,0236 / 0,0100 = 2,36, sangat dekat dengan |f'(0,20)| = 2,40! Latihan: Mengapa d_1 / d_0 sedikit berbeda dari 2,40? Kunci: Karena d_0 = 0,01 masih cukup besar sehingga suku orde dua -4 d_0^2 ikut terasa (tepatnya 2,40 - 4(0,01) = 2,36!).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 1 menuju anatomi peta logistik di Bab 2.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 1 menuju struktur lengkap peta logistik di Bab 2. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Mengira selisih lintasan selalu membesar di setiap satu langkah tunggal pada rezim kacau.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Peta logistik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui bentuk peta satu dimensi; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta logistik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bentuk peta satu dimensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk peta satu dimensi secara tepat dalam rangkaian peta logistik. Pada akhir subbab, pembaca sanggup membedakan bentuk peta satu dimensi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peta logistik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bentuk peta satu dimensi dalam peta logistik</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk peta satu dimensi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — bentuk peta satu dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta logistik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk peta satu dimensi diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bentuk peta satu dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk peta satu dimensi dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada bentuk peta satu dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk peta satu dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk peta satu dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta logistik. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk peta satu dimensi meletakkan bekal bagi seluruh rangkaian peta logistik. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk peta satu dimensi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian peta logistik. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peta logistik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam peta logistik</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta logistik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta logistik yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta logistik. Ruang subbab sebelumnya ("Bentuk peta satu dimensi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk peta satu dimensi" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian peta logistik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam peta logistik</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta logistik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta logistik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta logistik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian peta logistik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam peta logistik</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta logistik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta logistik yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta logistik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian peta logistik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa selisih lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam peta logistik</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa selisih lintasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (memeriksa selisih lintasan) diurai lebih dulu, sebab kekeliruan pada peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa selisih lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa selisih lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta logistik yang memuat memeriksa selisih lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa selisih lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa selisih lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa selisih lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta logistik. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta logistik untuk dipakai pada bab berikutnya, "Periode ganda pada peta logistik". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 2 membedah peta logistik x_{n+1} = r x_n (1 - x_n) sebagai model diskret satu dimensi paling terkenal untuk memahami titik tetap, kestabilan, dan diagram sarang laba-laba (cobweb).</p>
+<details>
+<summary><h3>A. Bentuk peta satu dimensi</h3></summary>
+<p><strong>Catatan:</strong> Memahami rumus titik tetap x* dan syarat kestabilan linier |f'(x*)| &lt; 1 pada peta logistik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan dua titik tetap x*_1 = 0 dan x*_2 = 1 - 1/r beserta rentang kestabilannya.</p>
+<h4>Poin bahasan</h4><p>x* = r x* (1 - x*) -&gt; x*_1 = 0, x*_2 = 1 - 1/r; f'(x) = r(1 - 2x).</p>
+<h4>Definisi &amp; notasi</h4><p>Titik tetap x* stabil jika |f'(x*)| &lt; 1 (menarik secara lokal) dan tak stabil jika |f'(x*)| &gt; 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi f'(0) = r dan f'(1 - 1/r) = 2 - r untuk tiap nilai r in [0, 4].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk 0 &lt;= r &lt; 1: x*_1 = 0 stabil. Untuk 1 &lt; r &lt; 3: x*_1 = 0 tak stabil, dan x*_2 = 1 - 1/r memenuhi |2 - r| &lt; 1 sehingga stabil! Tepat di r = 3, f'(x*_2) = -1 (ambang periode-ganda pertama!). Latihan: Berapa posisi x*_2 dan nilai f'(x*_2) saat r = 2,5? Kunci: x*_2 = 1 - 1/2,5 = 0,60; f'(0,60) = 2 - 2,5 = -0,5 (stabil berosilasi!).</p>
+<h4>Batas Cakupan</h4><p>Analisis aljabar titik tetap dan kestabilan peta 1D.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 2 menuju contoh kasus cobweb di Subbab B. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Memakai syarat ODE f'(x*) &lt; 0 untuk peta diskret alih-alih |f'(x*)| &lt; 1.</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menelusuri konvergensi berosilasi menuju x* = 0,6 pada r = 2,5 dari titik awal x_0 = 0,4.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan arti f'(x*) = -0,5 (negatif namun mutlak &lt; 1) lewat angka iterasi nyata.</p>
+<h4>Poin bahasan</h4><p>x_{n+1} = 2,5 x_n (1 - x_n); x* = 0,6.</p>
+<h4>Definisi &amp; notasi</h4><p>Nilai f'(x*) negatif memaksa lintasan melompat kiri-kanan melewati x*, sementara |f'| &lt; 1 memastikan jaraknya menyusut setengah tiap langkah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung 4 iterasi berturut-turut dan catat tanda serta besar simpangan e_n = x_n - 0,6.</p>
+<h4>Contoh &amp; latihan</h4><p>n=0: 0,400 (e=-0,200). n=1: 0,600 (e=0 tepat di sini!). Coba dari x_0 = 0,500 (e=-0,100): n=1 -&gt; 2,5(0,25) = 0,625 (e=+0,025); n=2 -&gt; 2,5(0,625)(0,375) = 0,5859 (e=-0,0141); n=3 -&gt; 0,6066 (e=+0,0066). Tanda berganti (+, -, +) dan besar menyusut mendekati setengahnya tiap langkah! Latihan: Jika x_0 = 0,8, berapa x_1? Kunci: 2,5(0,8)(0,2) = 0,4.</p>
+<h4>Batas Cakupan</h4><p>Konvergensi spiral/zig-zag pada f'(x*) negatif.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Menyangka tanda negatif f'(x*) selalu berarti stabil monoton seperti ODE.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi ambang r = 1 (transkritikal diskret) dan r = 3 (bifurkasi flip/periode-ganda).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan perlintasan eigenvalue f' = +1 dari f' = -1.</p>
+<h4>Poin bahasan</h4><p>f'(x*) = +1 di r = 1; f'(x*) = -1 di r = 3.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada peta 1D, menembus -1 selalu membalik arah setiap iterasi sehingga melahirkan siklus periode-2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung f'(x*_1) di r = 1 dan f'(x*_2) di r = 3.</p>
+<h4>Contoh &amp; latihan</h4><p>Di r = 1: f'(0) = +1 (x*_2 lahir dan mengambil kestabilan dari 0). Di r = 3: x*_2 = 2/3 dan f'(2/3) = 2 - 3 = -1 (stabilitas hilang ke siklus 2 titik). Latihan: Berapa f'(x*_2) saat r = 3,2? Kunci: 2 - 3,2 = -1,2 (|f'| = 1,2 &gt; 1, sehingga x*_2 = 0,6875 tak stabil!).</p>
+<h4>Batas Cakupan</h4><p>Pembedaan bifurkasi f' = +1 vs f' = -1 pada peta diskret.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan di Subbab D. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik tetap x*_2 = 1 - 1/r tetap stabil hingga r = 4.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Merangkum peta jalan (roadmap) perubahan kualitatif peta logistik dari r = 0 hingga r = 4.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyebutkan empat rezim utama: punah, titik tetap stabil, periode-ganda, dan kekacauan.</p>
+<h4>Poin bahasan</h4><p>0-1: punah. 1-3: titik tetap stabil. 3-3,56995: kaskade periode-ganda. 3,56995-4: kacau (berjendela periodik).</p>
+<h4>Definisi &amp; notasi</h4><p>Bahkan di dalam zona kacau r &gt; 3,57, tetap terdapat jendela periodik kecil seperti jendela periode-3 di r ≈ 3,83.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai batas r = 1, r = 3, r = 3,57, dan r = 4 pada garis parameter.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika seorang peneliti mengukur r = 2,8 pada model serangga tahunan, sistem diprediksi tenang menuju x* = 1 - 1/2,8 = 0,643. Jika r = 3,83, muncul osilasi periode-3 yang stabil! Latihan: Mengapa r = 3,83 menjadi penemuan penting dalam teori chaos? Kunci: Karena menurut teorema Li-Yorke, 'periode tiga mengimplikasikan adanya kekacauan'.</p>
+<h4>Batas Cakupan</h4><p>Peta jalan lengkap empat rezim peta logistik.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab E. Sumber: Strogatz (2024), Ch. 10.2 &amp; 10.5.</p>
+<h4>Kesalahan umum</h4><p>Mengira seluruh wilayah r &gt; 3,57 murni kacau tanpa jendela periodik.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan peluruhan selisih |x_n - y_n| pada r = 2,5 (konvergen) terhadap pertumbuhannya pada r = 4 (kacau).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan perilaku atraktor titik tetap dari atraktor kacau lewat selisih dua lintasan.</p>
+<h4>Poin bahasan</h4><p>r = 2,5: d_n -&gt; 0. r = 4: d_n tumbuh tak teratur hingga skala selang [0, 1].</p>
+<h4>Definisi &amp; notasi</h4><p>Di dalam zona stabil (1 &lt; r &lt; 3), kesalahan awal sekecil apa pun akan terhapus seiring waktu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai d_0 dan d_3 pada r = 2,5 dan r = 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 2,5 dari x_0 = 0,50 dan y_0 = 0,51 (d_0 = 0,01): x_1 = 0,6250, y_1 = 0,6248 (d_1 = 0,0002, langsung menciut 50 kali lipat!). Bandingkan dengan r = 4 di Bab 1B saat d_4 melonjak ke 0,1229. Latihan: Apa penyebab d_1 menciut begitu cepat di dekat x = 0,5 pada r = 2,5? Kunci: Karena f'(0,5) = 0 (kemiringan datar di puncak parabola).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 2 menuju periode ganda pada peta logistik di Bab 3.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 2 menuju mekanisme periode ganda di Bab 3. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan sensitivitas sesaat di satu langkah dengan kekacauan jangka panjang.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Periode ganda pada peta logistik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan periode ganda pada peta logistik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian periode ganda pada peta logistik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam periode ganda pada peta logistik</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada periode ganda pada peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi periode ganda pada peta logistik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini periode ganda pada peta logistik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian periode ganda pada peta logistik. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan periode ganda pada peta logistik dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian periode ganda pada peta logistik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam periode ganda pada peta logistik</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada periode ganda pada peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini periode ganda pada peta logistik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian periode ganda pada peta logistik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam periode ganda pada peta logistik</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di periode ganda pada peta logistik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang periode ganda pada peta logistik yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam periode ganda pada peta logistik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian periode ganda pada peta logistik. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam periode ganda pada peta logistik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam periode ganda pada peta logistik</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada periode ganda pada peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam periode ganda pada peta logistik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian periode ganda pada peta logistik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan mengulang peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam periode ganda pada peta logistik</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mengulang peta, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (latihan mengulang peta) diurai lebih dulu, sebab kekeliruan pada periode ganda pada peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mengulang peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mengulang peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang periode ganda pada peta logistik yang memuat latihan mengulang peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada latihan mengulang peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mengulang peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mengulang peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam periode ganda pada peta logistik. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal periode ganda pada peta logistik untuk dipakai pada bab berikutnya, "Ambang menuju kekacauan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 3 menganalisis lahirnya siklus periode-2 pada r = 3 menggunakan peta iterasi kedua f^2(x) = f(f(x)) serta pengulangan kaskade periode-ganda (4, 8, 16, ...).</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menghitung secara eksak dua titik siklus periode-2 pada peta logistik untuk r = 3,2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memakai rumus tertutup p, q = ((r + 1) +/- sqrt((r - 3)(r + 1))) / (2r).</p>
+<h4>Poin bahasan</h4><p>Siklus periode-2 memenuhi f(p) = q dan f(q) = p dengan p != q.</p>
+<h4>Definisi &amp; notasi</h4><p>Dua titik ini merupakan akar tambahan dari persamaan kuadrat hasil membagi f(f(x)) - x dengan f(x) - x.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan r = 3,2 ke dalam rumus p dan q lalu verifikasi f(p) = q.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = 3,2: r + 1 = 4,2; (r - 3)(r + 1) = (0,2)(4,2) = 0,84; sqrt(0,84) ≈ 0,9165. Maka p = (4,2 + 0,9165)/6,4 = 0,7995 dan q = (4,2 - 0,9165)/6,4 = 0,5130! Uji balik: f(0,5130) = 3,2(0,5130)(0,4870) = 0,7995 (tepat cocok!). Latihan: Cek apakah p dan q bertemu di r = 3! Kunci: Saat r = 3, sqrt((3-3)(4)) = 0 sehingga p = q = 4/6 = 2/3.</p>
+<h4>Batas Cakupan</h4><p>Rumus eksak dan verifikasi siklus periode-2.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 3 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa bahwa siklus periode-2 baru ada secara riil saat r &gt; 3.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa kestabilan siklus periode-2 menggunakan aturan rantai (f^2)'(p) = f'(p) f'(q).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan ambang kestabilan siklus periode-2 di r = 1 + sqrt(6) ≈ 3,4495.</p>
+<h4>Poin bahasan</h4><p>Turunan pengali siklus: lambda_2 = f'(p) f'(q) = 4 + 2r - r^2.</p>
+<h4>Definisi &amp; notasi</h4><p>Siklus periode-2 stabil selama |4 + 2r - r^2| &lt; 1, yaitu 3 &lt; r &lt; 1 + sqrt(6) ≈ 3,4495.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi 4 + 2r - r^2 pada r = 3,2 dan r = 3,5.</p>
+<h4>Contoh &amp; latihan</h4><p>Di r = 3,2: lambda_2 = 4 + 6,4 - 10,24 = +0,16 (|0,16| &lt; 1, SANGAT stabil!). Di r = 3,4495: 4 + 2r - r^2 = -1 -&gt; r^2 - 2r - 5 = 0 -&gt; r = 1 + sqrt(6)! Di r = 3,5: lambda_2 = 4 + 7 - 12,25 = -1,25 (tak stabil, lahir periode-4!). Latihan: Di r berapa lambda_2 = 0 (siklus paling stabil / superstable)? Kunci: 4 + 2r - r^2 = 0 -&gt; r = 1 + sqrt(5) ≈ 3,2361 (tepat saat salah satu titik siklus berada di x = 0,5!).</p>
+<h4>Batas Cakupan</h4><p>Penurunan eksak batas periode-2 ke periode-4.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Hanya mengecek |f'(p)| &lt; 1 tanpa mengalikannya dengan |f'(q)|.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan konsep kaskade periode-ganda (period-doubling cascade) yang memendek secara geometris.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa jarak antar-ambang r_1, r_2, r_3 makin sempit dengan cepat.</p>
+<h4>Poin bahasan</h4><p>r_1 = 3,0000 (1-&gt;2); r_2 = 3,4495 (2-&gt;4); r_3 ≈ 3,5441 (4-&gt;8); r_4 ≈ 3,5644 (8-&gt;16); r_inf ≈ 3,56995.</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio penyempitan selang (r_n - r_{n-1}) / (r_{n+1} - r_n) konvergen ke konstanta Feigenbaum delta ≈ 4,6692!</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung lebar selang Delta_1 = r_2 - r_1 dan Delta_2 = r_3 - r_2 lalu cari rasionya.</p>
+<h4>Contoh &amp; latihan</h4><p>Delta_1 = 3,4495 - 3,0000 = 0,4495. Delta_2 = 3,5441 - 3,4495 = 0,0946. Rasio Delta_1 / Delta_2 = 0,4495 / 0,0946 ≈ 4,75 (sudah sangat dekat ke konstanta universal Feigenbaum 4,6692!). Latihan: Taksir kasar r_4 memakai delta = 4,6692 dari Delta_2 = 0,0946! Kunci: Delta_3 ≈ 0,0946 / 4,6692 ≈ 0,0203 -&gt; r_4 ≈ 3,5441 + 0,0203 = 3,5644!</p>
+<h4>Batas Cakupan</h4><p>Universalitas Feigenbaum pada laju pemendekan selang.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 10.6.</p>
+<h4>Kesalahan umum</h4><p>Mengira selang parameter antar-penggandaan periode bernilai tetap.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyusun tabel jejak periode-ganda: n | Periode | Ambang r_n | Lebar Delta_n | Rasio.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyajikan bukti kuantitatif konvergensi ke titik akumulasi r_inf ≈ 3,56995.</p>
+<h4>Poin bahasan</h4><p>Lima kolom ringkasan kaskade periode-ganda.</p>
+<h4>Definisi &amp; notasi</h4><p>Format tabel membuat percepatan tak hingga (infinite cascade) di rentang r terbatas terlihat jelas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi baris n = 1 sampai n = 4 lengkap dengan selisih dan rasio berturutan.</p>
+<h4>Contoh &amp; latihan</h4><p>Baris 1 (P=2, r=3,0000); Baris 2 (P=4, r=3,4495, Delta=0,4495); Baris 3 (P=8, r=3,5441, Delta=0,0946, rasio=4,75); Baris 4 (P=16, r=3,5644, Delta=0,0203, rasio=4,66). Latihan: Ke mana jumlah periode menuju saat r mendekati 3,56995 dari kiri? Kunci: Menuju tak terhingga (2^k -&gt; inf).</p>
+<h4>Batas Cakupan</h4><p>Dokumentasi tabel kaskade Feigenbaum.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.6.</p>
+<h4>Kesalahan umum</h4><p>Salah menganggap r_inf = 4 sebagai batas akhir periode-ganda.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih pengecekan iterasi periode-2 pada r = 3,2 dari titik awal x_0 = 0,50 hingga terlihat dua nilai bergantian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengamati secara manual bagaimana lintasan cepat terkunci pada {0,5130; 0,7995}.</p>
+<h4>Poin bahasan</h4><p>x_{n+1} = 3,2 x_n (1 - x_n).</p>
+<h4>Definisi &amp; notasi</h4><p>Karena lambda_2 = 0,16 sangat kecil di r = 3,2, konvergensi ke siklus periode-2 berlangsung amat cepat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_1 sampai x_4 lalu bandingkan x_2 terhadap x_4.</p>
+<h4>Contoh &amp; latihan</h4><p>x_0 = 0,5000. x_1 = 3,2(0,25) = 0,8000. x_2 = 3,2(0,8)(0,2) = 0,5120. x_3 = 3,2(0,512)(0,488) = 0,7995. x_4 = 3,2(0,7995)(0,2005) = 0,5130! Dalam 4 langkah saja sudah terkunci di {0,5130; 0,7995}! Latihan: Prediksi x_5 dan x_6! Kunci: x_5 ≈ 0,7995 dan x_6 ≈ 0,5130.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 3 menuju ambang kekacauan di Bab 4.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 3 menuju ambang menuju kekacauan di Bab 4. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Berhenti di x_2 tanpa melihat bahwa x_3 dan x_4 mulai mengulang x_1 dan x_2.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Ambang menuju kekacauan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ambang menuju kekacauan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ambang menuju kekacauan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ambang menuju kekacauan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ambang menuju kekacauan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ambang menuju kekacauan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian ambang menuju kekacauan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ambang menuju kekacauan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ambang menuju kekacauan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ambang menuju kekacauan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ambang menuju kekacauan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ambang menuju kekacauan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ambang menuju kekacauan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ambang menuju kekacauan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ambang menuju kekacauan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ambang menuju kekacauan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ambang menuju kekacauan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ambang menuju kekacauan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ambang menuju kekacauan dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ambang menuju kekacauan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ambang menuju kekacauan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada ambang menuju kekacauan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ambang menuju kekacauan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ambang menuju kekacauan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian ambang menuju kekacauan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan mengulang peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam ambang menuju kekacauan</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan mengulang peta sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (latihan mengulang peta) diurai lebih dulu, sebab kekeliruan pada ambang menuju kekacauan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan mengulang peta diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan mengulang peta pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan mengulang peta dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada latihan mengulang peta, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan mengulang peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan mengulang peta dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ambang menuju kekacauan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan mengulang peta sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian ambang menuju kekacauan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa selisih lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam ambang menuju kekacauan</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa selisih lintasan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ambang menuju kekacauan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa selisih lintasan bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa selisih lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ambang menuju kekacauan diambil kasus yang memuat memeriksa selisih lintasan, lalu memeriksa selisih lintasan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa selisih lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa selisih lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ambang menuju kekacauan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mengulang peta" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ambang menuju kekacauan untuk dipakai pada bab berikutnya, "Sensitivitas terhadap kondisi awal". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ambang menuju kekacauan dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa selisih lintasan, kekeliruan khas pembaca adalah tertukar antara memeriksa selisih lintasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 4 mempelajari transisi dari kaskade periode-ganda menuju kekacauan di titik akumulasi r_inf ≈ 3,56995 serta konsep universalitas kelas peta unimodal.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan ambang transisi menuju kekacauan pada peta logistik (r_inf ≈ 3,56995) dengan peta sinus x_{n+1} = r sin(pi x_n).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali bahwa nilai r_inf bergantung pada rumus, namun konstanta delta ≈ 4,6692 bersifat universal.</p>
+<h4>Poin bahasan</h4><p>Peta logistik: r x (1 - x). Peta sinus: r sin(pi x) (r in [0, 1]).</p>
+<h4>Definisi &amp; notasi</h4><p>Semua peta 1D dengan satu puncak kuadratik (smooth unimodal map) berbagi konstanta Feigenbaum delta ≈ 4,6692.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat lokasi ambang (berbeda) vs laju penyempitan rasio (identik).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada peta logistik r_inf ≈ 3,56995, sedangkan pada peta sinus r_inf ≈ 0,8655. Meskipun nilai ambangnya berbeda jauh, rasio penyempitan selang periode-ganda keduanya tetap menuju delta ≈ 4,6692! Latihan: Apa yang membedakan kelas peta tenda (tent map) yang berpuncak tajam dari peta logistik? Kunci: Puncak tajam (tidak terdiferensialkan) tidak memiliki kaskade periode-ganda Feigenbaum kuadratik.</p>
+<h4>Batas Cakupan</h4><p>Konsep universalitas metrik pada transisi menuju kekacauan.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 4 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 10.6.</p>
+<h4>Kesalahan umum</h4><p>Mengira angka 3,56995 berlaku universal untuk semua model selain peta logistik.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi taksiran batas atas r_inf menggunakan deret geometri dengan rasio 1 / delta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menaksir titik akumulasi kekacauan dari tiga ambang periode-ganda pertama.</p>
+<h4>Poin bahasan</h4><p>r_inf ≈ r_2 + Delta_2 * (delta / (delta - 1)).</p>
+<h4>Definisi &amp; notasi</h4><p>Rumus jumlah deret geometri tak hingga memberi perkiraan tajam r_inf hanya dari r_1, r_2, dan r_3.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan r_2 = 3,4495, Delta_2 = 0,0946, dan delta = 4,6692.</p>
+<h4>Contoh &amp; latihan</h4><p>Faktor deret: 4,6692 / 3,6692 = 1,2725. Maka r_inf ≈ 3,4495 + 0,0946(1,2725) = 3,4495 + 0,1204 = 3,5699! Sangat dekat dengan nilai eksak 3,56995! Latihan: Berapa selisih taksiran ini terhadap nilai eksak? Kunci: Hanya sekitar 0,00005 (kesalahan relatif 0,0014%!).</p>
+<h4>Batas Cakupan</h4><p>Taksiran deret geometri titik akumulasi r_inf.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 10.6.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan delta - 1 di pembilang alih-alih penyebut saat menjumlahkan deret geometri.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan makna praktis kemunculan jendela periodik (misal periode-3 di r ≈ 3,83) di tengah lautan kekacauan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan bahwa peta orbit di atas r_inf bukan murni seragam tanpa struktur.</p>
+<h4>Poin bahasan</h4><p>Jendela periode-3 muncul lewat bifurkasi tangen (saddle-node pada f^3) di r = 1 + sqrt(8) ≈ 3,8284.</p>
+<h4>Definisi &amp; notasi</h4><p>Saat r sedikit di bawah 3,8284, lintasan mengalami intermitensi (lama tenang dekat periode-3 lalu meledak kacau).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai batas r = 3,56995 (awal chaos), r = 3,8284 (jendela periode-3), dan r = 4 (batas atas domain).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = 3,82: sistem memperlihatkan fase tenang hampir periodik-3 yang sesekali diselingi semburan acak (intermittency). Begitu r = 3,83, osilasi periode-3 menjadi atraktor stabil! Latihan: Berapa nilai desimal 1 + sqrt(8)? Kunci: 1 + 2,8284 = 3,8284.</p>
+<h4>Batas Cakupan</h4><p>Struktur jendela periodik dan intermitensi.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Mengira begitu r melewati 3,57 semua parameter hingga 4 tidak mungkin memiliki siklus stabil.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat tonggak parameter peta logistik: r = 1, 3, 3,4495, 3,5441, 3,56995, 3,8284, dan 4,0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki garis waktu parameter lengkap untuk menafsirkan diagram orbit.</p>
+<h4>Poin bahasan</h4><p>7 nilai tonggak parameter baku.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketujuh nilai ini membentuk kerangka acuan setiap kali membaca diagram bifurkasi peta logistik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis setiap tonggak lengkap dengan peristiwa dinamik yang terjadi tepat di sana.</p>
+<h4>Contoh &amp; latihan</h4><p>r=1 (transkritikal), r=3 (periode-2), r=3,4495 (periode-4), r=3,5441 (periode-8), r=3,56995 (ambang chaos r_inf), r=3,8284 (jendela periode-3), r=4 (chaos penuh di [0, 1]). Latihan: Di antara tonggak mana siklus periode-4 stabil ditemukan? Kunci: Di antara r = 3,4495 dan r = 3,5441.</p>
+<h4>Batas Cakupan</h4><p>Linimasa parameter peta logistik.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa membedakan ambang munculnya periode-2 (3,0) dari ambang chaos (3,57).</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih pengecekan 4 langkah iterasi di dalam jendela periode-3 pada r = 3,83 dari x_0 = 0,50.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat memverifikasi secara manual munculnya pola hampir berulang setiap 3 langkah.</p>
+<h4>Poin bahasan</h4><p>x_{n+1} = 3,83 x_n (1 - x_n).</p>
+<h4>Definisi &amp; notasi</h4><p>Di r = 3,83, salah satu titik atraktor periode-3 terletak tepat dekat x = 0,5.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_1, x_2, x_3, x_4 dari x_0 = 0,5000.</p>
+<h4>Contoh &amp; latihan</h4><p>x_0 = 0,5000. x_1 = 3,83(0,25) = 0,9575. x_2 = 3,83(0,9575)(0,0425) = 0,1559. x_3 = 3,83(0,1559)(0,8441) = 0,5040! Perhatikan x_3 = 0,5040 hampir kembali persis ke x_0 = 0,5000! Latihan: Hitung x_4 dan bandingkan dengan x_1 = 0,9575! Kunci: 3,83(0,5040)(0,4960) = 0,9574 (sangat dekat!).</p>
+<h4>Batas Cakupan</h4><p>Verifikasi manual siklus periode-3 di r = 3,83.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab F. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Membulatkan 0,0425 menjadi 0,04 sehingga siklus tampak jauh dari 0,5.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa bahwa pada r = 3,83 dua titik dekat di sekitar 0,5 tetap saling mendekat ke siklus periode-3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca membuktikan perbedaan jendela periodik stabil dari zona kacau di sebelahnya.</p>
+<h4>Poin bahasan</h4><p>Selisih |x_3 - x_0| pada r = 3,83 menyempit menuju 0 setelah beberapa siklus.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada r = 3,83, kemiringan rata-rata f^3 memenuhi |(f^3)'| &lt; 1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan |x_4 - x_1| terhadap |x_3 - x_0| pada Subbab E.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Subbab E: |x_3 - x_0| = |0,5040 - 0,5000| = 0,0040. Setelah 1 langkah lagi: |x_4 - x_1| = |0,9574 - 0,9575| = 0,0001 (turun drastis!). Latihan: Mengapa selisih langsung mengecil tajam dari x_0 ke x_1? Kunci: Karena x_0 = 0,5 berada tepat di puncak parabola yang kemiringannya 0.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 4 menuju sensitivitas kondisi awal di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 4 menuju sensitivitas kondisi awal di Bab 5. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Mengira r = 3,83 selalu memisahkan dua lintasan hanya karena angkanya &gt; 3,57.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Sensitivitas terhadap kondisi awal</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui dua titik awal berdekatan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sensitivitas terhadap kondisi awal sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua titik awal berdekatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua titik awal berdekatan secara tepat dalam rangkaian sensitivitas terhadap kondisi awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua titik awal berdekatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua titik awal berdekatan dalam sensitivitas terhadap kondisi awal</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua titik awal berdekatan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — dua titik awal berdekatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sensitivitas terhadap kondisi awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua titik awal berdekatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua titik awal berdekatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sensitivitas terhadap kondisi awal yang memuat dua titik awal berdekatan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada dua titik awal berdekatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua titik awal berdekatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua titik awal berdekatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sensitivitas terhadap kondisi awal. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua titik awal berdekatan meletakkan bekal bagi seluruh rangkaian sensitivitas terhadap kondisi awal. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian sensitivitas terhadap kondisi awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam sensitivitas terhadap kondisi awal</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sensitivitas terhadap kondisi awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sensitivitas terhadap kondisi awal yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sensitivitas terhadap kondisi awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua titik awal berdekatan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua titik awal berdekatan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sensitivitas terhadap kondisi awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam sensitivitas terhadap kondisi awal</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada sensitivitas terhadap kondisi awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sensitivitas terhadap kondisi awal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sensitivitas terhadap kondisi awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam sensitivitas terhadap kondisi awal</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sensitivitas terhadap kondisi awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sensitivitas terhadap kondisi awal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian sensitivitas terhadap kondisi awal. Pada akhir subbab, pembaca sanggup membedakan memeriksa selisih lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sensitivitas terhadap kondisi awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam sensitivitas terhadap kondisi awal</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa selisih lintasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sensitivitas terhadap kondisi awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa selisih lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa selisih lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sensitivitas terhadap kondisi awal yang memuat memeriksa selisih lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada memeriksa selisih lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa selisih lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa selisih lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sensitivitas terhadap kondisi awal. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sensitivitas terhadap kondisi awal untuk dipakai pada bab berikutnya, "Ukuran pemisahan lintasan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa selisih lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 5 memfokuskan pembahasan pada efek kupu-kupu (butterfly effect): pertumbuhan eksponensial selisih dua lintasan yang bermula sangat berdekatan.</p>
+<details>
+<summary><h3>A. Dua titik awal berdekatan</h3></summary>
+<p><strong>Catatan:</strong> Merumuskan model pertumbuhan selisih eksponensial |delta_n| ≈ |delta_0| e^{lambda n}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan stabil (lambda &lt; 0), netral (lambda = 0), dan peka kondisi awal (lambda &gt; 0).</p>
+<h4>Poin bahasan</h4><p>delta_n = x_n - y_n; |delta_n| ≈ |delta_0| e^{lambda n} (untuk |delta_n| masih kecil dibanding ukuran atraktor).</p>
+<h4>Definisi &amp; notasi</h4><p>Pertumbuhan eksponensial hanya berlaku pada fase awal sebelum selisih jenuh mencapai skala atraktor (misal ~1 pada [0, 1]).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah ln(|delta_n| / |delta_0|) tumbuh hampir linier terhadap n.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada peta logistik r = 4, nilai eksponen Lyapunov diketahui eksak lambda = ln(2) ≈ 0,6931 per iterasi! Artinya selisih awal rata-rata berlipat dua setiap satu langkah (e^{ln 2} = 2). Latihan: Berapa kali lipat selisih awal berpotensi membesar dalam 10 langkah pada r = 4? Kunci: 2^10 = 1.024 kali lipat!</p>
+<h4>Batas Cakupan</h4><p>Model pertumbuhan eksponensial selisih lintasan.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 5 menuju contoh kasus peta doubling/tent di Subbab B. Sumber: Strogatz (2024), Ch. 9.3 &amp; 10.5.</p>
+<h4>Kesalahan umum</h4><p>Mengira |delta_n| tumbuh eksponensial selamanya melampaui batas [0, 1].</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menganalisis peta penggandaan sudut (doubling map) x_{n+1} = 2 x_n mod 1 untuk melihat penggandaan galat tepat 2x per langkah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung hilangnya 1 bit ketelitian di setiap iterasi peta 2x mod 1.</p>
+<h4>Poin bahasan</h4><p>x_{n+1} = 2 x_n mod 1; |f'(x)| = 2 di semua titik.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap kali angka dikalikan 2, satu digit biner paling kanan hilang dan ketidakpastian awal menjadi 2 kali lebih besar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan 4 iterasi untuk x_0 = 0,100 dan y_0 = 0,110 (delta_0 = 0,010).</p>
+<h4>Contoh &amp; latihan</h4><p>n=0: d=0,010. n=1: x=0,200, y=0,220 (d=0,020). n=2: x=0,400, y=0,440 (d=0,040). n=3: x=0,800, y=0,880 (d=0,080). n=4: x=0,600, y=0,760 (d=0,160)! Tepat berlipat dua di setiap langkah! Latihan: Pada langkah ke berapa d_n pertama kali melebihi 0,5? Kunci: n = 6 (0,01 x 64 = 0,64 &gt; 0,5).</p>
+<h4>Batas Cakupan</h4><p>Model mainan paling jernih untuk efek kupu-kupu.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Lupa mengambil sisa mod 1 saat 2 x_n &gt;= 1.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa batas saturasi selisih agar tidak salah menaksir laju pertumbuhan setelah selisih menembus skala atraktor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan fase eksponensial awal dari fase saturasi acak.</p>
+<h4>Poin bahasan</h4><p>Syarat fase linier/eksponensial: |delta_n| &lt;&lt; lebar atraktor (misal &lt; 0,1 pada [0, 1]).</p>
+<h4>Definisi &amp; notasi</h4><p>Setelah |delta_n| mencapai ~0,3-0,5, kedua lintasan sudah tersebar independen dan rata-rata jaraknya berhenti naik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hentikan pengukuran kemiringan pertumbuhan begitu |delta_n| melampaui 0,1.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika |delta_0| = 10^{-6} dan lambda = ln(2), fase eksponensial berlangsung hingga sekitar 10^{-6} * 2^n ≈ 0,1 -&gt; n ≈ 16 langkah. Setelah langkah ke-17, jarak hanya naik-turun acak di sekitar 0,33. Latihan: Mengapa mengukur lambda dari langkah n = 50 memberi nilai salah mendekati 0? Kunci: Karena pada n = 50 kedua lintasan sudah jenuh (terbatas oleh ukuran [0, 1]).</p>
+<h4>Batas Cakupan</h4><p>Pemisahan fase eksponensial vs fase saturasi.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menarik garis regresi pertumbuhan selisih melintasi titik saturasi.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan implikasi hilangnya ketelitian desimal akibat sensitivitas awal (contoh: galat 10^{-15} tetap lenyap dalam ~50 langkah).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menunjukkan bahwa menambah presisi komputer tidak mampu mengatasi kekacauan jangka panjang.</p>
+<h4>Poin bahasan</h4><p>Jumlah langkah sebelum galat mencapai skala 1: n_pred ≈ ln(1 / |delta_0|) / lambda.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena ketergantungan pada |delta_0| bersifat LOGARITMIK, memperkecil galat awal 1.000 kali lipat hanya memperpanjang ramalan secara aditif!</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan n_pred untuk |delta_0| = 10^{-3} dan |delta_0| = 10^{-6} pada lambda = ln(2).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk |delta_0| = 10^{-3}: n_pred ≈ 3 ln(10) / ln(2) ≈ 9,97 ≈ 10 langkah. Untuk |delta_0| = 10^{-6} (1.000x lebih teliti!): n_pred ≈ 19,93 ≈ 20 langkah (cuma tambah 10 langkah!). Latihan: Jika ketelitian ditingkatkan ke 10^{-12}, berapa total langkah ramalan? Kunci: 40 langkah (tambah 20 langkah lagi).</p>
+<h4>Batas Cakupan</h4><p>Batas logaritmik peningkatan ketelitian awal.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab E. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira memperbaiki alat ukur 1.000 kali lebih teliti membuat ramalan tahan 1.000 kali lebih lama.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi rasio d_n / d_{n-1} pada sistem linier tak stabil (x_{n+1} = 2 x_n tanpa mod 1) vs sistem kacau (terbatas).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan ketidakstabilan biasa (meledak ke tak terhingga) dari kekacauan (tetap terbatas).</p>
+<h4>Poin bahasan</h4><p>Linier tak stabil: peka awal TETAPI tidak terbatas (x_n -&gt; inf). Kacau: peka awal DAN terbatas.</p>
+<h4>Definisi &amp; notasi</h4><p>Keduanya memiliki lambda &gt; 0, tetapi hanya sistem terbatas dengan lipatan (folding) yang disebut kacau.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek apakah lintasan tetap berada di dalam kotak batas untuk n besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada x_{n+1} = 2x_n (tanpa mod 1), selisih membesar 2x tiap langkah tetapi x_n melaju menuju tak terhingga. Pada 2x_n mod 1, operasi mod 1 melipat lintasan kembali ke [0, 1] sehingga tercipta kekacauan sejati! Latihan: Sebutkan dua mekanisme geometris utama pembentuk chaos! Kunci: Peregangan (stretching) dan pelipatan (folding).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 5 menuju ukuran pemisahan lintasan (Lyapunov) di Bab 6.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 5 menuju perhitungan eksponen Lyapunov di Bab 6. Sumber: Strogatz (2024), Ch. 9.3 &amp; 10.5.</p>
+<h4>Kesalahan umum</h4><p>Menyebut sistem linier x_{n+1} = 2x_n sebagai sistem kacau.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Ukuran pemisahan lintasan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ukuran pemisahan lintasan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ukuran pemisahan lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ukuran pemisahan lintasan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada ukuran pemisahan lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ukuran pemisahan lintasan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran pemisahan lintasan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian ukuran pemisahan lintasan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ukuran pemisahan lintasan dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ukuran pemisahan lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ukuran pemisahan lintasan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada ukuran pemisahan lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ukuran pemisahan lintasan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran pemisahan lintasan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ukuran pemisahan lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ukuran pemisahan lintasan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran pemisahan lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran pemisahan lintasan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ukuran pemisahan lintasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ukuran pemisahan lintasan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ukuran pemisahan lintasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ukuran pemisahan lintasan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada ukuran pemisahan lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ukuran pemisahan lintasan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran pemisahan lintasan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ukuran pemisahan lintasan dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian ukuran pemisahan lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan mengulang peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam ukuran pemisahan lintasan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan mengulang peta sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (latihan mengulang peta) diurai lebih dulu, sebab kekeliruan pada ukuran pemisahan lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan mengulang peta diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan mengulang peta pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan mengulang peta dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada latihan mengulang peta, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan mengulang peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan mengulang peta dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ukuran pemisahan lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ukuran pemisahan lintasan untuk dipakai pada bab berikutnya, "Atraktor sistem Lorenz". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan mengulang peta sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 6 memperkenalkan eksponen Lyapunov lambda sebagai ukuran rata-rata laju pemisahan atau penyatuan dua lintasan berdekatan di sepanjang atraktor.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menghitung eksponen Lyapunov peta diskret 1D memakai rumus rata-rata logaritma kemiringan: lambda = (1/N) sum ln |f'(x_i)|.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan rumus ini pada titik tetap, siklus periode-2, dan peta tent/logistik.</p>
+<h4>Poin bahasan</h4><p>lambda = lim_{N -&gt; inf} (1/N) sum_{i=0}^{N-1} ln |f'(x_i)|.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk peta logistik: lambda &lt; 0 (titik tetap/siklus stabil), lambda = 0 (titik bifurkasi/superkritis), lambda &gt; 0 (kacau).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung |f'(x_i)| di tiap titik orbit, ambil ln-nya, lalu rata-ratakan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada siklus periode-2 stabil r = 3,2 (Bab 3B): f'(p) f'(q) = 0,16. Maka lambda = (1/2) (ln|f'(p)| + ln|f'(q)|) = (1/2) ln(0,16) = (1/2)(-1,8326) = -0,9163 &lt; 0 (stabil!). Latihan: Berapa nilai lambda pada r = 3 saat f'(2/3) = -1? Kunci: ln|-1| = ln(1) = 0 (tepat di titik bifurkasi!).</p>
+<h4>Batas Cakupan</h4><p>Perhitungan eksponen Lyapunov pada titik tetap dan siklus.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 6 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Lupa mengambil nilai mutlak |f'(x_i)| sebelum menghitung logaritma natural ln.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi tanda eksponen Lyapunov sebagai pembeda objektif antara gerak periodik dan kacau.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa kasus khusus siklus superstabil (lambda = -tak terhingga karena salah satu titik jatuh di x = 0,5).</p>
+<h4>Poin bahasan</h4><p>Pada peta logistik, f'(0,5) = 0 -&gt; ln|0| = -inf.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila lambda = -inf, itu berarti orbit sangat cepat menarik titik di sekitarnya (bukan error rumus!).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek apakah salah satu titik orbit menyentuh puncak parabola x = 0,5.</p>
+<h4>Contoh &amp; latihan</h4><p>Di r = 2,0: titik tetap x* = 1 - 1/2 = 0,5; f'(0,5) = 0 -&gt; lambda = -inf! Ini menandakan konvergensi kuadratik sangat cepat menuju 0,5. Latihan: Apa tanda lambda pada r = 3,83 (jendela periode-3)? Kunci: Negatif (lambda &lt; 0), karena di sana terdapat siklus periode-3 yang stabil!</p>
+<h4>Batas Cakupan</h4><p>Uji konsistensi nilai ekstrem dan tanda lambda.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ada bug pembagian nol saat melihat lambda = -inf di r = 2.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menghubungkan eksponen Lyapunov positif ke waktu Lyapunov T_L = 1 / lambda sebagai skala waktu pemisahan faktor e ≈ 2,718.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerjemahkan angka abstrak lambda ke lama waktu ramalan yang mudah dipahami.</p>
+<h4>Poin bahasan</h4><p>T_L = 1 / lambda (dalam satuan langkah atau waktu).</p>
+<h4>Definisi &amp; notasi</h4><p>Semakin besar lambda, semakin pendek waktu Lyapunov dan semakin cepat ramalan menjadi tidak berguna.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil kebalikan dari lambda positif untuk memperoleh T_L.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada sistem cuaca dengan lambda = 0,25 / hari: T_L = 1 / 0,25 = 4 hari (selisih awal membesar 2,72x tiap 4 hari). Pada peta logistik r = 4 (lambda = ln 2 ≈ 0,693): T_L = 1,44 langkah. Latihan: Jika lambda = 0,10 / tahun, berapa waktu yang dibutuhkan agar galat membesar faktor e^3 ≈ 20 kali? Kunci: 3 / 0,10 = 30 tahun.</p>
+<h4>Batas Cakupan</h4><p>Interpretasi fisik waktu Lyapunov T_L.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menulis waktu Lyapunov sebagai lambda alih-alih 1 / lambda.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat estimasi Lyapunov lengkap dengan: Model | Parameter r | Jumlah langkah N | lambda | T_L | Interpretasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan klasifikasi kestabilan atraktor secara baku.</p>
+<h4>Poin bahasan</h4><p>Enam kolom ringkasan eksponen Lyapunov.</p>
+<h4>Definisi &amp; notasi</h4><p>Sertakan nilai N karena estimasi numerik lambda pada orbit kacau konvergen agak lambat (~1/sqrt(N)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi keenam kolom dan pisahkan kasus periodik (lambda &lt;= 0) dari kacau (lambda &gt; 0).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Peta logistik | r = 4,0 | eksak | lambda = +0,693 | T_L = 1,44 langkah | Kacau penuh. Peta logistik | r = 3,2 | eksak | lambda = -0,916 | tidak berlaku | Siklus periode-2 stabil. Latihan: Mengapa T_L tidak relevan ditulis untuk lambda = -0,916? Kunci: Karena galat menyusut menuju nol, bukan membesar.</p>
+<h4>Batas Cakupan</h4><p>Standar pelaporan eksponen Lyapunov.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Melaporkan angka lambda tanpa tanda plus/minus yang jelas.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Menaksir lambda secara manual dari 4 langkah iterasi peta logistik r = 4 pada Subbab 1B (x = 0,2000; 0,6400; 0,9216; 0,2890).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil menghitung rata-rata (1/4) sum ln|4(1 - 2x_i)|.</p>
+<h4>Poin bahasan</h4><p>f'(x) = 4(1 - 2x).</p>
+<h4>Definisi &amp; notasi</h4><p>Sampel 4 titik memberi perkiraan kasar di sekitar nilai eksak ln(2) ≈ 0,693.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung |f'(x_i)| untuk keempat titik, ambil ln, jumlahkan, lalu bagi 4.</p>
+<h4>Contoh &amp; latihan</h4><p>|f'(0,2000)| = 2,400 (ln = +0,875). |f'(0,6400)| = 1,120 (ln = +0,113). |f'(0,9216)| = 3,373 (ln = +1,216). |f'(0,2890)| = 1,688 (ln = +0,524). Rata-rata = (0,875 + 0,113 + 1,216 + 0,524) / 4 = 2,728 / 4 = +0,682! Luar biasa dekat dengan eksak 0,693! Latihan: Apa tanda lambda taksiran ini? Kunci: Positif (+0,682 &gt; 0), menegaskan perilaku kacau.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 6 menuju sistem Lorenz tiga dimensi di Bab 7.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 6 menuju atraktor sistem Lorenz di Bab 7. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Menghitung ln(rata-rata |f'|) alih-alih rata-rata(ln |f'|).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Atraktor sistem Lorenz</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan atraktor sistem Lorenz sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian atraktor sistem Lorenz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam atraktor sistem Lorenz</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di atraktor sistem Lorenz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini atraktor sistem Lorenz dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian atraktor sistem Lorenz. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian atraktor sistem Lorenz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam atraktor sistem Lorenz</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada atraktor sistem Lorenz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi atraktor sistem Lorenz diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam atraktor sistem Lorenz. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan atraktor sistem Lorenz dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian atraktor sistem Lorenz. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam atraktor sistem Lorenz.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam atraktor sistem Lorenz</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di atraktor sistem Lorenz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang atraktor sistem Lorenz yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam atraktor sistem Lorenz. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian atraktor sistem Lorenz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam atraktor sistem Lorenz</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di atraktor sistem Lorenz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi atraktor sistem Lorenz diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam atraktor sistem Lorenz. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan atraktor sistem Lorenz dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian atraktor sistem Lorenz. Pada akhir subbab, pembaca sanggup membedakan latihan mengulang peta dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam atraktor sistem Lorenz.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam atraktor sistem Lorenz</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mengulang peta dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (latihan mengulang peta) diurai lebih dulu, sebab kekeliruan pada atraktor sistem Lorenz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mengulang peta bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mengulang peta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi atraktor sistem Lorenz diambil kasus yang memuat latihan mengulang peta, lalu latihan mengulang peta dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mengulang peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mengulang peta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini atraktor sistem Lorenz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan atraktor sistem Lorenz dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian atraktor sistem Lorenz. Pada akhir subbab, pembaca sanggup membedakan memeriksa selisih lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam atraktor sistem Lorenz.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam atraktor sistem Lorenz</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih lintasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam atraktor sistem Lorenz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih lintasan diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih lintasan dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada memeriksa selisih lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini atraktor sistem Lorenz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mengulang peta" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal atraktor sistem Lorenz untuk dipakai pada bab berikutnya, "Bentuk atraktor aneh". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 7 beralih dari peta diskret 1D ke sistem ODE kontinu 3D paling ikonik dalam teori kekacauan: persamaan konveksi atmosfer Lorenz (1963).</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Mengenali ketiga persamaan diferensial Lorenz, arti parameter sigma, r, dan b, serta nilai klasik sigma = 10, b = 8/3, r = 28.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ketiga titik setimbang Lorenz untuk r &gt; 1.</p>
+<h4>Poin bahasan</h4><p>dx/dt = sigma(y - x); dy/dt = r x - y - x z; dz/dt = x y - b z.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk r &lt;= 1 hanya ada titik asal (0, 0, 0). Untuk r &gt; 1 lahir dua titik setimbang simetris C+ dan C- di (+/- sqrt(b(r-1)), +/- sqrt(b(r-1)), r-1).</p>
+<h4>Rumus &amp; prosedur</h4><p>Setel dx/dt = dy/dt = dz/dt = 0; dari y = x diperoleh x(r - 1 - z) = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada nilai klasik sigma = 10, b = 8/3, r = 28: r - 1 = 27; b(r - 1) = (8/3)(27) = 72; sqrt(72) = 6 sqrt(2) ≈ 8,485! Jadi C+ = (+8,485; +8,485; 27) dan C- = (-8,485; -8,485; 27). Latihan: Hitung koordinat C+ dan C- saat r = 4 dan b = 8/3! Kunci: b(r-1) = (8/3)(3) = 8 -&gt; (+/- 2 sqrt(2); +/- 2 sqrt(2); 3).</p>
+<h4>Batas Cakupan</h4><p>Perumusan dan titik setimbang sistem Lorenz.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 7 menuju pemeriksaan sifat kontraksi volume di Subbab B. Sumber: Strogatz (2024), Ch. 9.2.</p>
+<h4>Kesalahan umum</h4><p>Salah mengingat posisi z pada C+ dan C- sebagai r alih-alih r - 1.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi sifat disipatif (penyusutan volume ruang fase) sistem Lorenz lewat divergensi medan vektor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung div F = -(sigma + 1 + b) dan menyimpulkan volume selalu menyusut menuju nol.</p>
+<h4>Poin bahasan</h4><p>div F = d(dx/dt)/dx + d(dy/dt)/dy + d(dz/dt)/dz = -sigma - 1 - b.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena div F &lt; 0 konstan di seluruh ruang 3D, tidak mungkin ada titik tolak murni atau siklus/torus yang mengisi volume 3D.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jumlah ketiga turunan parsial diagonal lalu evaluasi V(t) = V(0) e^{div(F) t}.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada parameter klasik (sigma = 10, b = 8/3): div F = -(10 + 1 + 8/3) = -41/3 ≈ -13,67! Volume ruang fase menyusut sebesar e^{-13,67} ≈ 1,16 x 10^{-6} kali dalam hanya 1 satuan waktu! Latihan: Jika V(0) = 1, kira-kira berapa volume tersisa pada t = 0,5? Kunci: e^{-6,833} ≈ 0,00108.</p>
+<h4>Batas Cakupan</h4><p>Pembuktian disipasi volume (volume contraction) Lorenz.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 9.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira sistem kacau Lorenz harus melestarikan volume seperti sistem Hamiltonian.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan ambang Hopf subkritis r_H pada titik C+ dan C- di mana semua titik setimbang menjadi tak stabil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung r_H = sigma(sigma + b + 3) / (sigma - b - 1) ≈ 24,74 untuk parameter klasik.</p>
+<h4>Poin bahasan</h4><p>r_H = sigma(sigma + b + 3) / (sigma - b - 1), valid bila sigma &gt; b + 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk r &gt; 24,74, baik titik asal (0,0,0) maupun kedua mata kupu-kupu C+/C- semuanya tak stabil!</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan sigma = 10 dan b = 8/3 ke rumus r_H.</p>
+<h4>Contoh &amp; latihan</h4><p>Pembilang: 10(10 + 8/3 + 3) = 10(47/3) = 470/3. Penyebut: 10 - 8/3 - 1 = 19/3. Maka r_H = 470 / 19 ≈ 24,74! Oleh karena itulah nilai klasik r = 28 (&gt; 24,74) menghasilkan gerak bolak-balik tak berujung di antara dua sayap atraktor. Latihan: Berapa nilai r_H jika sigma = 10 dan b = 2? Kunci: 10(15) / (10 - 2 - 1) = 150 / 7 ≈ 21,43.</p>
+<h4>Batas Cakupan</h4><p>Ambang bifurkasi Hopf subkritis sistem Lorenz.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira kekacauan Lorenz mulai tepat di r = 1 saat C+ dan C- baru lahir.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyusun tabel ringkasan rezim parameter Lorenz (b = 8/3, sigma = 10) untuk r &lt; 1, 1 &lt; r &lt; 24,74, dan r &gt; 24,74.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki peta transisi lengkap menuju atraktor aneh kupu-kupu.</p>
+<h4>Poin bahasan</h4><p>r in [0, 1]: asal stabil. r in (1, 13,926): C+/C- stabil. r in (13,926, 24,74): transien kacau. r &gt; 24,74: atraktor aneh.</p>
+<h4>Definisi &amp; notasi</h4><p>Rentang sempit 24,06 &lt; r &lt; 24,74 bahkan memperlihatkan bistabilitas antara C+/C- stabil dan atraktor aneh!</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat batas r = 1, r = 24,74, dan titik uji r = 28 dalam satu ringkasan terurut.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 0,5: semua aliran mati ke (0,0,0). Pada r = 10: aliran melingkar tenang menuju C+ atau C-. Pada r = 28: aliran mengorbit atraktor aneh berbentuk dua sayap kupu-kupu tanpa pernah berulang! Latihan: Ke mana lintasan menuju bila r = 28 dan dimulai tepat di (0, 0, 10)? Kunci: Karena dx/dt = dy/dt = 0 pada sumbu z, ia turun lurus menuju (0, 0, 0) (pengecualian himpunan bervolume nol!).</p>
+<h4>Batas Cakupan</h4><p>Peta rezim perilaku sistem Lorenz.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Melupakan invariansi sumbu z pada sistem Lorenz.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih satu langkah metode Euler sederhana (dt = 0,01) pada sistem Lorenz dari (1, 1, 1) dengan sigma=10, b=8/3, r=28.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung arah kecepatan awal dan posisi satu langkah sesudahnya.</p>
+<h4>Poin bahasan</h4><p>x_1 = x_0 + dt * dx/dt; y_1 = y_0 + dt * dy/dt; z_1 = z_0 + dt * dz/dt.</p>
+<h4>Definisi &amp; notasi</h4><p>Satu langkah manual mengonkretkan cara komputer mengintegralkan atraktor Lorenz.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung dx/dt, dy/dt, dz/dt di (1, 1, 1), kalikan 0,01, lalu tambahkan ke (1, 1, 1).</p>
+<h4>Contoh &amp; latihan</h4><p>Di (1, 1, 1): dx/dt = 10(1 - 1) = 0; dy/dt = 28(1) - 1 - 1 = 26; dz/dt = 1(1) - 8/3 = -1,667. Dengan dt = 0,01: x_1 = 1,000; y_1 = 1,260; z_1 = 0,983! Latihan: Hitung dx/dt pada langkah berikutnya di (1,000; 1,260; 0,983)! Kunci: 10(1,260 - 1,000) = +2,60 (x mulai tertarik naik mengikuti y!).</p>
+<h4>Batas Cakupan</h4><p>Integrasi satu langkah manual ODE Lorenz.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab F. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menghitung dz/dt sebagai x*y + b*z (salah tanda pada -bz).</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa simetri cermin (x, y, z) -&gt; (-x, -y, z) sistem Lorenz terhadap dua sayap kupu-kupu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan secara aljabar bahwa kedua sayap atraktor Lorenz simetris.</p>
+<h4>Poin bahasan</h4><p>Substitusi x -&gt; -x, y -&gt; -y, z -&gt; z meninggalkan ketiga persamaan tak berubah.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika (x(t), y(t), z(t)) adalah solusi, maka (-x(t), -y(t), z(t)) juga merupakan solusi yang sah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa tanda setiap ruas kiri dan kanan di ketiga persamaan di bawah transformasi tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>dx/dt -&gt; -dx/dt dan sigma(-y - (-x)) = -sigma(y - x) (cocok!). dy/dt -&gt; -dy/dt dan r(-x) - (-y) - (-x)z = -(rx - y - xz) (cocok!). dz/dt -&gt; dz/dt dan (-x)(-y) - bz = xy - bz (cocok!). Latihan: Apakah z -&gt; -z juga merupakan simetri Lorenz? Kunci: Tidak, karena suku -xz berubah tanda menjadi +xz.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 7 menuju bentuk atraktor aneh di Bab 8.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 7 menuju sifat geometri atraktor aneh di Bab 8. Sumber: Strogatz (2024), Ch. 9.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira sistem Lorenz simetris terhadap bidang z = 0.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Bentuk atraktor aneh</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bentuk atraktor aneh sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bentuk atraktor aneh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bentuk atraktor aneh</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk atraktor aneh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bentuk atraktor aneh. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian bentuk atraktor aneh. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bentuk atraktor aneh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bentuk atraktor aneh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bentuk atraktor aneh</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada bentuk atraktor aneh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk atraktor aneh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bentuk atraktor aneh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bentuk atraktor aneh</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk atraktor aneh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk atraktor aneh diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk atraktor aneh. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bentuk atraktor aneh dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bentuk atraktor aneh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam bentuk atraktor aneh</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada bentuk atraktor aneh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk atraktor aneh yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bentuk atraktor aneh. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian bentuk atraktor aneh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa selisih lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam bentuk atraktor aneh</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa selisih lintasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk atraktor aneh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa selisih lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa selisih lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk atraktor aneh yang memuat memeriksa selisih lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada memeriksa selisih lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa selisih lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa selisih lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk atraktor aneh. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bentuk atraktor aneh untuk dipakai pada bab berikutnya, "Potret fase sistem tiga peubah". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa selisih lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 8 menjelaskan karakteristik geometris atraktor aneh (strange attractor): himpunan penarik bervolume nol dengan dimensi fraktal di antara 2 dan 3.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan empat jenis atraktor dalam ruang 3D: titik (dimensi 0), siklus batas (dimensi 1), torus (dimensi 2), dan atraktor Lorenz (dimensi ≈ 2,06).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan atraktor biasa berdimensi bulat dari atraktor aneh berdimensi pecahan (fraktal).</p>
+<h4>Poin bahasan</h4><p>Dimensi kotak (box-counting): N(eps) ~ (1/eps)^D -&gt; D = lim ln N(eps) / ln(1/eps).</p>
+<h4>Definisi &amp; notasi</h4><p>Dimensi fraktal atraktor Lorenz sekitar 2,06 muncul akibat penumpukan berlapis-lapis lembaran tipis seperti adonan kue.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai dimensi D keempat atraktor beserta sifat periodisitas geraknya.</p>
+<h4>Contoh &amp; latihan</h4><p>Titik tetap (D=0, diam); siklus batas (D=1, periodik); torus 2D (D=2, kuasi-periodik); Lorenz (D ≈ 2,06, kacau dan memiliki struktur mirip himpunan Cantor di arah tegak lurus lembaran!). Latihan: Mengapa dimensi atraktor Lorenz tidak mungkin tepat 3? Kunci: Karena div F = -13,67 &lt; 0 memaksa volumenya tepat nol.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan dimensi keempat kelas atraktor.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 8 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 9.3 &amp; 11.4.</p>
+<h4>Kesalahan umum</h4><p>Menganggap semua atraktor di ruang 3D pasti memiliki dimensi 3.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi struktur fraktal sederhana lewat himpunan Cantor sepertiga tengah (dimensi D = ln 2 / ln 3 ≈ 0,631).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung dimensi keserupaan diri (self-similarity dimension) D = ln(N) / ln(s).</p>
+<h4>Poin bahasan</h4><p>D = ln(jumlah salinan kecil N) / ln(faktor skala pembesaran s).</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap penampang melintang atraktor aneh memperlihatkan celah berlapis serupa himpunan Cantor.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung rasio logaritma untuk himpunan Cantor dan segitiga Sierpinski sebagai pembanding.</p>
+<h4>Contoh &amp; latihan</h4><p>Himpunan Cantor: dibagi 3, tersisa 2 bagian -&gt; D = ln(2)/ln(3) ≈ 0,6309 (kurang dari 1!). Segitiga Sierpinski: dibagi 2 tiap sisi, tersisa 3 segitiga -&gt; D = ln(3)/ln(2) ≈ 1,5850 (antara 1 dan 2!). Latihan: Berapa panjang total himpunan Cantor? Kunci: 1 - (1/3 + 2/9 + 4/27 + ...) = 1 - 1 = 0!</p>
+<h4>Batas Cakupan</h4><p>Perhitungan dimensi fraktal keserupaan diri.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 11.2.</p>
+<h4>Kesalahan umum</h4><p>Menghitung D = ln(s) / ln(N) (terbalik pembilang dan penyebutnya).</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan bagaimana dua sifat tampak bertentangan (tarikan global ke atraktor vs tolakan lokal antar-lintasan) hidup berdampingan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mekanisme 'regang lalu lipat' di atas permukaan bervolume nol.</p>
+<h4>Poin bahasan</h4><p>Secara global: menarik (volume V -&gt; 0). Secara lokal di permukaan: meregang (lambda_1 &gt; 0).</p>
+<h4>Definisi &amp; notasi</h4><p>Kombinasi penarikan dan peregangan memaksa permukaan melipat berulang kali tanpa pernah saling memotong (dijamin ketunggalan ODE).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ringkas tiga tanda Lyapunov untuk atraktor kacau 3D: (+, 0, -).</p>
+<h4>Contoh &amp; latihan</h4><p>Spektrum Lyapunov atraktor Lorenz klasik: lambda_1 ≈ +0,906 (regangan), lambda_2 = 0 (arah sepanjang lintasan), lambda_3 ≈ -14,57 (penyusutan tajam!). Cek jumlah: 0,906 + 0 - 14,57 = -13,667 = div F! Latihan: Mengapa satu eksponen Lyapunov pada setiap atraktor kontinu non-titik wajib bernilai 0? Kunci: Karena pergeseran tepat sepanjang arah gerak aliran tidak memisah maupun menyatukan.</p>
+<h4>Batas Cakupan</h4><p>Spektrum Lyapunov (+, 0, -) dan cek jumlah = div F.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyangka ketiga eksponen Lyapunov Lorenz semuanya harus positif.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat identitas geometris atraktor aneh menggunakan dimensi, volume, jumlah eksponen positif, dan spektrum Lyapunov.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki format kartu ringkas perbandingan atraktor.</p>
+<h4>Poin bahasan</h4><p>Kartu: Nama | D | Volume | Spektrum Lyapunov | Sifat.</p>
+<h4>Definisi &amp; notasi</h4><p>Mengecek jumlah lambda_1 + lambda_2 + lambda_3 = div F adalah audit silang numerik paling tajam!</p>
+<h4>Rumus &amp; prosedur</h4><p>Tampilkan keempat atribut berdampingan untuk siklus batas vs atraktor Lorenz.</p>
+<h4>Contoh &amp; latihan</h4><p>Siklus batas 3D: D=1 | Vol=0 | (0, -, -) | Periodik. Atraktor Lorenz: D ≈ 2,06 | Vol=0 | (+0,91, 0, -14,57) | Kacau. Latihan: Jika ada spektrum (+0,2, +0,1, -0,8), sistem itu bervolume menyusut atau mengembang? Kunci: Menyusut (jumlah = -0,5 &lt; 0), disebut hyperchaos (dua arah regang!).</p>
+<h4>Batas Cakupan</h4><p>Format dokumentasi spektrum atraktor.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab E. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa bahwa jumlah spektrum Lyapunov sama dengan divergensi rata-rata.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa konsekuensi ketunggalan solusi ODE: dua lintasan di atas atraktor aneh tidak pernah benar-benar berpotongan di ruang 3D.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu meluruskan ilusi visual proyeksi 2D (x, z) yang tampak bersilangan.</p>
+<h4>Poin bahasan</h4><p>Proyeksi 2D dapat memotong diri sendiri, tetapi lintasan 3D penuh di (x, y, z) tidak pernah berpotongan.</p>
+<h4>Definisi &amp; notasi</h4><p>Persilangan pada gambar kupu-kupu Lorenz di kertas terjadi semata karena koordinat y tertekan datar.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa nilai koordinat ketiga (y) pada titik yang tampak bersilangan pada proyeksi (x, z).</p>
+<h4>Contoh &amp; latihan</h4><p>Di proyeksi (x, z) dua kurva tampak bertemu seperti angka 8; bila dilihat nilai y-nya, satu melintas di y &gt; 0 (menuju kanan) dan satunya di y &lt; 0 (menuju kiri) tanpa pernah bersentuhan! Latihan: Mengapa teorema Poincare-Bendixson melarang adanya atraktor aneh pada sistem ODE otonom 2D? Kunci: Karena kurva 2D tidak bisa menyeberang di atas kurva lain tanpa melanggar ketunggalan solusi.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 8 menuju potret fase 3 peubah di Bab 9.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 8 menuju potret fase sistem tiga peubah di Bab 9. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira garis bersilangan pada gambar 2D atraktor Lorenz melanggar teorema ketunggalan ODE.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Potret fase sistem tiga peubah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan potret fase sistem tiga peubah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian potret fase sistem tiga peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam potret fase sistem tiga peubah</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada potret fase sistem tiga peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini potret fase sistem tiga peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian potret fase sistem tiga peubah. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian potret fase sistem tiga peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam potret fase sistem tiga peubah</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di potret fase sistem tiga peubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam potret fase sistem tiga peubah. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian potret fase sistem tiga peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam potret fase sistem tiga peubah</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di potret fase sistem tiga peubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang potret fase sistem tiga peubah yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam potret fase sistem tiga peubah. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian potret fase sistem tiga peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam potret fase sistem tiga peubah</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam potret fase sistem tiga peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam potret fase sistem tiga peubah. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian potret fase sistem tiga peubah. Pada akhir subbab, pembaca sanggup membedakan latihan mengulang peta dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam potret fase sistem tiga peubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam potret fase sistem tiga peubah</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mengulang peta, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — latihan mengulang peta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam potret fase sistem tiga peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mengulang peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mengulang peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang potret fase sistem tiga peubah yang memuat latihan mengulang peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada latihan mengulang peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mengulang peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mengulang peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam potret fase sistem tiga peubah. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal potret fase sistem tiga peubah untuk dipakai pada bab berikutnya, "Tafsiran kekacauan pada model". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 9 memandu pembaca membaca dan memproyeksikan potret fase 3D (bidang xy, xz, yz serta penampang Poincare) agar perilaku sistem tiga peubah mudah dipahami.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan tiga proyeksi ortogonal utama atraktor Lorenz: bidang (x, y), (x, z), dan (y, z).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih bidang proyeksi terbaik untuk menampakkan struktur dua sayap kupu-kupu.</p>
+<h4>Poin bahasan</h4><p>Proyeksi (x, z): paling ikonik menampilkan dua sayap simetris di atas z = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada proyeksi (x, y), dua sayap sedikit tumpang tindih; pada (x, z), keduanya terbuka simetris di kiri dan kanan sumbu z.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi letak dua titik C+ dan C- pada masing-masing dari ketiga bidang proyeksi.</p>
+<h4>Contoh &amp; latihan</h4><p>C+ = (+8,49; +8,49; 27) dan C- = (-8,49; -8,49; 27). Di bidang (x, z): keduanya berada pada (+8,49; 27) dan (-8,49; 27) terpisah bersih 16,97 satuan! Di bidang (x, y): keduanya di kuadran I dan III. Latihan: Di bidang (x, y), berapa jarak lurus antara proyeksi C+ dan C-? Kunci: sqrt(16,97^2 + 16,97^2) = 24 satuan!</p>
+<h4>Batas Cakupan</h4><p>Pemilihan bidang proyeksi optimal sistem 3D.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 9 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan dua titik sama-sama berimpit hanya karena kebetulan segaris dari satu sudut pandang.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memperkenalkan penampang Poincare (bidang potong melintang, misal z = 27) untuk mereduksi dinamika 3D ke peta diskret 2D/1D.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mencatat urutan titik perpotongan ke atas (dz/dt &gt; 0) atau ke bawah (dz/dt &lt; 0) pada bidang potong.</p>
+<h4>Poin bahasan</h4><p>Penampang Poincare S = {(x, y, z) | z = 27, dz/dt &lt; 0}.</p>
+<h4>Definisi &amp; notasi</h4><p>Aturan satu arah (misal hanya dz/dt &lt; 0) wajib dijaga agar penampang menjadi pemetaan P yang konsisten.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat titik setiap kali kurva menembus bidang z = 27 dari atas ke bawah.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika suatu atraktor berupa siklus batas sederhana, penampang Poincare hanya menghasilkan 1 titik diam. Bila torus kuasi-periodik, muncul lingkaran tertutup titik. Bila atraktor Lorenz kacau, muncul pita titik tipis terstruktur! Latihan: Apa yang terlihat pada penampang Poincare jika suatu siklus periode-2 menembus bidang dua kali searah? Kunci: Tepat 2 titik yang bergantian.</p>
+<h4>Batas Cakupan</h4><p>Reduksi dimensi via penampang Poincare.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 8.7 &amp; 9.4.</p>
+<h4>Kesalahan umum</h4><p>Mencampur perpotongan arah naik (dz/dt &gt; 0) dan turun (dz/dt &lt; 0) pada satu peta Poincare.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan peta puncak Lorenz (Lorenz return map): memplot z_{n+1} terhadap z_n dari deret puncak lokal z(t).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melihat bagaimana sistem 3D kontinu direduksi menjadi peta 1D mirip peta tenda yang miring tajam!</p>
+<h4>Poin bahasan</h4><p>Peta puncak: z_{n+1} = g(z_n), dengan z_n adalah nilai maksimum lokal ke-n variabel z(t).</p>
+<h4>Definisi &amp; notasi</h4><p>Karena kemiringan |g'(z)| &gt; 1 di hampir seluruh domain puncak Lorenz, terbukti tidak ada siklus batas stabil pada r = 28!</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil semua titik puncak z(t) (saat dz/dt = 0 dan d^2z/dt^2 &lt; 0), lalu pasangkan (z_n, z_{n+1}).</p>
+<h4>Contoh &amp; latihan</h4><p>Hasil klasik Lorenz (1963) menunjukkan pasangan (z_n, z_{n+1}) nyaris jatuh tepat pada satu kurva lancip tunggal berbentuk huruf V terbalik! Latihan: Mengapa kemiringan |g'(z)| &gt; 1 di mana-mana memustahilkan siklus batas stabil? Kunci: Karena setiap titik tetap z* memenuhi |g'(z*)| &gt; 1 sehingga selalu tak stabil.</p>
+<h4>Batas Cakupan</h4><p>Peta pengembalian Lorenz (Lorenz map) ke 1D.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.4.</p>
+<h4>Kesalahan umum</h4><p>Mengira peta puncak Lorenz hanya berlaku pada sistem diskret seperti peta logistik.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat ringkasan potret fase 3D mencakup domain batas (trapping region), titik setimbang, proyeksi utama, dan penampang Poincare.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terbiasa menyajikan anatomi sistem 3D secara terstruktur dan lengkap.</p>
+<h4>Poin bahasan</h4><p>Empat komponen kartu potret fase 3D.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk sistem Lorenz, seluruh lintasan akhirnya memasuki sebuah elipsoid pembatas tertutup (trapping region).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan keempat komponen dalam satu paragraf atau blok catatan terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Sistem Lorenz (r=28): Trapping region berupa elipsoid terbatas; 3 titik setimbang tak stabil (0,0,0), C+, C-; proyeksi terbaik (x, z); peta puncak z_{n+1} berbentuk tenda tajam dengan |g'| &gt; 1. Latihan: Sebutkan 1 informasi yang hilang bila kita hanya melihat deret waktu x(t) tanpa potret fase 3D! Kunci: Geometri perpindahan antar dua sayap dan struktur lapisan atraktor.</p>
+<h4>Batas Cakupan</h4><p>Standar dokumentasi potret fase 3D.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 9.2-9.4.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan verifikasi arah perpotongan saat melaporkan penampang Poincare.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih pembacaan 3 pasangan berurutan pada peta puncak z_{n+1} untuk menentukan apakah puncak berikutnya naik atau turun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan garis diagonal z_{n+1} = z_n sebagai pembanding cepat pada grafik return map.</p>
+<h4>Poin bahasan</h4><p>Jika titik (z_n, z_{n+1}) di atas garis diagonal -&gt; z_{n+1} &gt; z_n (puncak naik). Di bawah -&gt; puncak turun.</p>
+<h4>Definisi &amp; notasi</h4><p>Sama seperti cobweb peta logistik, perpotongan kurva dengan garis diagonal menandai siklus periode-1 tak stabil!</p>
+<h4>Rumus &amp; prosedur</h4><p>Diberikan 4 puncak lokal berurutan z = [31, 38, 43, 33]: bentuk 3 pasangan (z_n, z_{n+1}) dan tandai terhadap diagonal.</p>
+<h4>Contoh &amp; latihan</h4><p>Pasangan 1: (31, 38) -&gt; di atas diagonal (naik +7). Pasangan 2: (38, 43) -&gt; di atas diagonal (naik +5). Pasangan 3: (43, 33) -&gt; di bawah diagonal (turun -10, melompat ke sayap yang lain!). Latihan: Puncak mana yang paling dekat memicu perpindahan sayap? Kunci: Puncak tinggi z = 43 yang melampaui ambang puncak tenda.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 9 menuju tafsiran kekacauan pada model di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 9 menuju tafsiran kekacauan pada model terapan di Bab 10. Sumber: Strogatz (2024), Ch. 9.4.</p>
+<h4>Kesalahan umum</h4><p>Lupa menarik garis identitas z_{n+1} = z_n saat membaca return map.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Tafsiran kekacauan pada model</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran kekacauan pada model sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran kekacauan pada model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran kekacauan pada model</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran kekacauan pada model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran kekacauan pada model yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran kekacauan pada model. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran kekacauan pada model. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran kekacauan pada model. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran kekacauan pada model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran kekacauan pada model</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran kekacauan pada model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran kekacauan pada model yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran kekacauan pada model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran kekacauan pada model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran kekacauan pada model</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada tafsiran kekacauan pada model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran kekacauan pada model diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran kekacauan pada model. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran kekacauan pada model dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran kekacauan pada model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran kekacauan pada model</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran kekacauan pada model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran kekacauan pada model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian tafsiran kekacauan pada model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mengulang peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam tafsiran kekacauan pada model</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mengulang peta, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (latihan mengulang peta) diurai lebih dulu, sebab kekeliruan pada tafsiran kekacauan pada model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mengulang peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mengulang peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran kekacauan pada model yang memuat latihan mengulang peta: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada latihan mengulang peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mengulang peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mengulang peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran kekacauan pada model. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian tafsiran kekacauan pada model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam tafsiran kekacauan pada model</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih lintasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran kekacauan pada model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih lintasan diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih lintasan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada memeriksa selisih lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran kekacauan pada model. Ruang subbab sebelumnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mengulang peta" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran kekacauan pada model untuk dipakai pada bab berikutnya, "Batas ramalan jangka panjang". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 10 menjelaskan cara menafsirkan munculnya perilaku kacau dalam model fisika, biologi, dan ekologi tanpa salah mengiranya sebagai galat program atau derau acak murni.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menafsirkan fluktuasi tajam tak berulang pada model populasi serangga tahunan x_{n+1} = r x_n (1 - x_n) dengan r = 3,9.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan ledakan dan kejatuhan populasi akibat kekacauan intrinsik dari faktor cuaca luar.</p>
+<h4>Poin bahasan</h4><p>Pada r = 3,9, sistem tanpa gangguan luar pun dapat anjlok dari x = 0,975 ke x = 0,095 hanya dalam 1 musim!</p>
+<h4>Definisi &amp; notasi</h4><p>Keberadaan kekacauan memperingatkan peneliti agar tidak terburu-buru menyalahkan bencana luar atas fluktuasi drastis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung dua iterasi berturutan dari x_0 = 0,50 pada r = 3,9 untuk menyaksikan anjlokan 1 musim.</p>
+<h4>Contoh &amp; latihan</h4><p>x_0 = 0,5000. x_1 = 3,9(0,25) = 0,9750 (ledakan populasi hampir penuh!). x_2 = 3,9(0,9750)(0,0250) = 0,0951 (anjlok lebih dari 90% dalam 1 tahun tanpa ada hama atau kemarau!). Latihan: Berapa x_3 sesudahnya? Kunci: 3,9(0,0951)(0,9049) = 0,3356 (pulih kembali ke sepertiga daya dukung).</p>
+<h4>Batas Cakupan</h4><p>Tafsiran ekologis fluktuasi drastis deterministik.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 10 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Langsung menuduh perubahan iklim atau bug kode saat melihat anjlokan 90% pada r = 3,9.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa apakah deret tampak acak tersebut benar-benar memiliki struktur deterministik melalui plot (x_n, x_{n+1}).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan derau acak sejati (awan titik menyebar rata) dari kekacauan deterministik (titik jatuh di satu kurva mulus).</p>
+<h4>Poin bahasan</h4><p>Plot lag-1: pasangkan setiap x_n di sumbu horizontal dan x_{n+1} di sumbu vertikal.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika data berasal dari generator acak murni, bidang (x_n, x_{n+1}) terisi penuh secara merata. Jika dari peta logistik, semua titik menempel tepat pada parabola!</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji tiga pasangan berurutan (x_n, x_{n+1}) untuk memeriksa apakah keduanya membentuk kurva teratur.</p>
+<h4>Contoh &amp; latihan</h4><p>Pasangan Subbab A: (0,500; 0,975), (0,975; 0,095), (0,095; 0,336) semuanya tepat jatuh pada parabola y = 3,9 x (1 - x). Tidak ada penyebaran acak di luar kurva! Latihan: Apa yang akan terlihat di plot (x_n, x_{n+1}) jika deret berasal dari lemparan koin acak? Kunci: Hanya 4 titik sudut yang semuanya terisi merata.</p>
+<h4>Batas Cakupan</h4><p>Uji diagnostik plot lag-1 (chaos vs derau acak).</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 9.4.</p>
+<h4>Kesalahan umum</h4><p>Hanya melihat grafik waktu x_n terhadap n lalu menyimpulkan 'ini derau acak'.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan batas model: perilaku kacau pada model sederhana menuntut pengujian stabilitas numerik dan analisis kepekaan parameter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan ramalan jangka pendek (masih andal) dari ramalan statistik jangka panjang (rata-rata, sebaran).</p>
+<h4>Poin bahasan</h4><p>Ramalan titik individual gagal di t &gt;&gt; T_L; ramalan sifat statistik (sebaran atraktor) tetap stabil!</p>
+<h4>Definisi &amp; notasi</h4><p>Pada cuaca, kita tidak bisa meramal hujan tepat 30 hari dari sekarang, namun kita tetap bisa meramal iklim/musim rata-rata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pisahkan pertanyaan ramalan menjadi 'jangka pendek presisi' vs 'statistik jangka panjang'.</p>
+<h4>Contoh &amp; latihan</h4><p>Meski lintasan x_n pada r = 4 tidak dapat diramal setelah 15 langkah, distribusi titiknya dalam jangka panjang selalu mengikuti sebaran tetap (arcsine distribution) dengan rata-rata tepat 0,50! Latihan: Mengapa rata-rata iklim dapat diprediksi meski cuaca harian bersifat kacau? Kunci: Karena atraktor itu sendiri tetap stabil terhadap perubahan kondisi awal.</p>
+<h4>Batas Cakupan</h4><p>Stabilitas statistik atraktor meski lintasan tak terduga.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.3 &amp; 10.3.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan bahwa kekacauan membuat ilmu pengetahuan tidak dapat meramal apa pun sama sekali.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat dua jenis keluaran model kacau secara terpisah: horizon prediksi deterministik vs ringkasan statistik atraktor.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca tidak mencampuradukkan ketidakpastian titik tunggal dengan stabilitas rata-rata jangka panjang.</p>
+<h4>Poin bahasan</h4><p>Format catatan: Horizon T_L | Rentang [min, maks] | Rata-rata jangka panjang | Bentuk plot lag-1.</p>
+<h4>Definisi &amp; notasi</h4><p>Pencatatan ganda mencegah klaim berlebihan pada ramalan titik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi keempat metrik pada laporan analisis model kacau.</p>
+<h4>Contoh &amp; latihan</h4><p>Peta logistik r = 4: T_L = 1,44 langkah | Rentang penuh [0, 1] | Rata-rata = 0,50 | Plot lag-1: parabola sempurna. Latihan: Sebutkan 1 hal yang wajib diuji bila seorang rekan menyatakan 'data ini murni acak'! Kunci: Gambar plot lag-1 (x_n, x_{n+1}) untuk memeriksa ada tidaknya kurva deterministik.</p>
+<h4>Batas Cakupan</h4><p>Standar pelaporan model berpotensi kacau.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Menyajikan ramalan titik langkah ke-50 dari model kacau tanpa menyebut horizon T_L.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih pengecekan nilai rata-rata dari 4 iterasi Subbab 10A lalu memeriksa jaraknya terhadap batas domain [0, 1].</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terbiasa menghitung ringkasan dasar deret kacau sambil memverifikasi kurva lag-1.</p>
+<h4>Poin bahasan</h4><p>Deret: [0,5000; 0,9750; 0,0951; 0,3356].</p>
+<h4>Definisi &amp; notasi</h4><p>Pada deret pendek 4 titik, rata-rata sampel masih bisa berfluktuasi cukup jauh dari rata-rata jangka panjang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung rata-rata dan rentang (maks - min) keempat nilai tersebut.</p>
+<h4>Contoh &amp; latihan</h4><p>Jumlah = 1,9057; rata-rata = 1,9057 / 4 = 0,4764; rentang = 0,9750 - 0,0951 = 0,8799! Latihan: Hitung x_4 pada r = 3,9 dari x_3 = 0,3356 dan cek apakah jatuh tepat di parabola! Kunci: 3,9(0,3356)(0,6644) = 0,8696.</p>
+<h4>Batas Cakupan</h4><p>Latihan ringkasan statistik dasar pada deret kacau.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab F. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Mengira rata-rata 4 titik sudah tepat sama dengan rata-rata jangka panjang.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa sensitivitas model r = 3,9 terhadap selisih kecil parameter (r = 3,9 vs r = 3,901) bukan hanya kondisi awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca menyadari bahwa galat pengukuran parameter juga memisahkan lintasan secara eksponensial di zona kacau.</p>
+<h4>Poin bahasan</h4><p>Uji dua parameter berdekatan r_1 = 3,900 dan r_2 = 3,901 dari titik awal sama x_0 = 0,5000.</p>
+<h4>Definisi &amp; notasi</h4><p>Sensitivitas terhadap parameter bekerja mirip sensitivitas kondisi awal: setelah 1 langkah muncul selisih x_1 - y_1 yang lalu membesar eksponensial.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_1, y_1 dan x_2, y_2 lalu lihat rasio pembesaran selisihnya.</p>
+<h4>Contoh &amp; latihan</h4><p>x_0 = y_0 = 0,5000. n=1: x_1 = 0,97500, y_1 = 0,97525 (d_1 = 0,00025). n=2: x_2 = 0,09506, y_2 = 0,09416 (d_2 = 0,00090, membesar 3,6 kali hanya dalam 1 langkah!). Latihan: Mengapa d_2 tumbuh begitu cepat di dekat x_1 = 0,975? Kunci: Karena |f'(0,975)| = 3,9 |1 - 1,95| = 3,705 (kemiringan sangat curam!).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 10 menuju batas ramalan jangka panjang di Bab 11.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 10 menuju perhitungan batas ramalan jangka panjang di Bab 11. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Hanya mengecek kepekaan terhadap x_0 sambil menganggap ketidakpastian parameter r aman.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Batas ramalan jangka panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas ramalan jangka panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian batas ramalan jangka panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam batas ramalan jangka panjang</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada batas ramalan jangka panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas ramalan jangka panjang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas ramalan jangka panjang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian batas ramalan jangka panjang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian batas ramalan jangka panjang. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas ramalan jangka panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam batas ramalan jangka panjang</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas ramalan jangka panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas ramalan jangka panjang diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas ramalan jangka panjang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan batas ramalan jangka panjang dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian batas ramalan jangka panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam batas ramalan jangka panjang</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada batas ramalan jangka panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas ramalan jangka panjang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian batas ramalan jangka panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam batas ramalan jangka panjang</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas ramalan jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas ramalan jangka panjang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas ramalan jangka panjang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan batas ramalan jangka panjang dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian batas ramalan jangka panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa selisih lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam batas ramalan jangka panjang</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih lintasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas ramalan jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih lintasan diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih lintasan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa selisih lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas ramalan jangka panjang. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas ramalan jangka panjang untuk dipakai pada bab berikutnya, "Tabel lintasan peta logistik". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 11 merumuskan secara kuantitatif batas waktu prediktabilitas (horizon ramalan) berdasarkan galat pengukuran awal, ambang toleransi, dan eksponen Lyapunov.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menghitung horizon ramalan t_H untuk sistem dengan galat awal delta_0 = 10^{-4}, toleransi galat maksimum Delta = 0,1, dan lambda = 0,5/hari.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerapkan rumus t_H = (1 / lambda) ln(Delta / delta_0).</p>
+<h4>Poin bahasan</h4><p>delta_0 e^{lambda t_H} = Delta -&gt; t_H = (1 / lambda) ln(Delta / delta_0).</p>
+<h4>Definisi &amp; notasi</h4><p>Di luar t_H, ramalan titik individu memiliki peluang meleset melampaui toleransi yang diterima.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung rasio Delta / delta_0, ambil ln, lalu bagi lambda.</p>
+<h4>Contoh &amp; latihan</h4><p>Delta / delta_0 = 0,1 / 0,0001 = 1.000. ln(1.000) ≈ 6,9078. Maka t_H = 6,9078 / 0,5 = 13,82 hari (sekitar 2 minggu!). Latihan: Bila toleransi diperbesar dari 0,1 menjadi 0,2, berapa tambahan waktu ramalan? Kunci: ln(2) / 0,5 = 1,39 hari saja (total 15,20 hari).</p>
+<h4>Batas Cakupan</h4><p>Rumus eksak horizon ramalan deterministik.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 11 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Memakai logaritma basis 10 (log10) alih-alih logaritma natural (ln) pada rumus e^{lambda t}.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi kembali nilai t_H dengan menyubstitusi balik ke delta_0 e^{lambda t_H}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan satuan waktu lambda dan t_H konsisten (misal keduanya per hari).</p>
+<h4>Poin bahasan</h4><p>Uji balik: delta_0 * exp(lambda * t_H) == Delta.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan paling umum dalam t_H adalah salah satuan (lambda per detik dicampur dengan t_H dalam menit).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung exp(0,5 * 13,82) lalu kalikan 0,0001.</p>
+<h4>Contoh &amp; latihan</h4><p>exp(6,91) = 1.002,2. Dikalikan 0,0001 = 0,1002 ≈ 0,1 (cocok!). Latihan: Jika lambda = 0,5 / jam tetapi orang ingin t_H dalam hari, bagaimana caranya? Kunci: Konversi lambda = 12 / hari atau bagi hasil jam dengan 24.</p>
+<h4>Batas Cakupan</h4><p>Audit satuan dan uji balik rumus t_H.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mencampur satuan jam dan hari antara lambda dan t_H.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan metode alternatif mengatasi batas t_H: peramalan ansambel (ensemble forecasting).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa menjalankan banyak lintasan dari titik awal sedikit berbeda menghasilkan peluang yang jauh lebih jujur.</p>
+<h4>Poin bahasan</h4><p>Ansambel: bangkitkan M kondisi awal di dalam bola ketidakpastian delta_0 lalu amati sebaran hasil di waktu t.</p>
+<h4>Definisi &amp; notasi</h4><p>Saat t &lt; t_H semua anggota ansambel mengumpul rapat (keyakinan tinggi); saat t &gt; t_H mereka menyebar menutupi seluruh atraktor (keyakinan rendah).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan lebar sebaran ansambel pada t = 3 hari vs t = 20 hari.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam prakiraan cuaca modern, lembaga meteorologi menulis 'peluang hujan 70%' alih-alih 'pasti hujan', berdasarkan berapa dari M = 50 simulasi ansambel yang menghasilkan hujan. Latihan: Apa arti praktis jika 25 dari 50 anggota ansambel hujan dan 25 cerah? Kunci: Sistem sudah melampaui horizon prediktabilitas titik untuk lokasi tersebut.</p>
+<h4>Batas Cakupan</h4><p>Konsep ensemble forecasting sebagai solusi praktis chaos.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Melaporkan rata-rata ansambel sebagai angka pasti saat anggota ansambel tersebar lebar.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mendokumentasikan analisis batas ramalan dengan format: Sistem | lambda | delta_0 | Delta | t_H | Strategi Ansambel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki format komunikasi batas prediktabilitas yang siap dipakai di laporan.</p>
+<h4>Poin bahasan</h4><p>Enam kolom ringkas prediktabilitas.</p>
+<h4>Definisi &amp; notasi</h4><p>Selalu sebutkan asumsi galat awal delta_0 agar pembaca tahu apa yang menentukan nilai t_H.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi keenam kolom menggunakan kasus cuaca Subbab A.</p>
+<h4>Contoh &amp; latihan</h4><p>Sistem: Model Cuaca Sederhana | lambda = 0,5/hari | delta_0 = 10^{-4} | Delta = 0,1 | t_H = 13,8 hari | Ansambel: wajib untuk t &gt; 7 hari. Latihan: Berapa nilai t_H bila galat awal diperkecil menjadi 10^{-6}? Kunci: ln(10^5) / 0,5 = 11,5129 / 0,5 = 23,03 hari.</p>
+<h4>Batas Cakupan</h4><p>Format laporan batas prediktabilitas.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab E. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyebut horizon ramalan tetap '14 hari' tanpa menyertakan asumsi delta_0 dan Delta.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan pertumbuhan galat eksponensial pada sistem kacau (t_H logaritmik) melawan sistem non-kacau linier (t_H polinomial/tak terhingga).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menunjukkan secara numerik keuntungan perbaikan sensor 10x pada dua kelas sistem.</p>
+<h4>Poin bahasan</h4><p>Kacau: tambah waktu tetap (ln 10)/lambda. Non-kacau stabil: galat menyusut menuju nol.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada sistem stabil, memperbaiki akurasi awal bahkan tidak mengubah tujuan akhir lintasan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung tambahan hari t_H tiap kali delta_0 diperkecil 10 kali lipat pada lambda = 0,5/hari.</p>
+<h4>Contoh &amp; latihan</h4><p>Tambahan = ln(10) / 0,5 = 2,3026 / 0,5 = +4,61 hari setiap 10x perbaikan sensor! Dari 10^{-2} (4,6 hari) -&gt; 10^{-3} (9,2 hari) -&gt; 10^{-4} (13,8 hari). Latihan: Berapa perbaikan akurasi awal untuk menambah 13,8 hari lagi? Kunci: 1.000 kali lebih teliti (menjadi 10^{-7})!</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 11 menuju tabel lintasan peta logistik di Bab 12.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 11 menuju tabel lintasan peta logistik di Bab 12. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menganggap tambahan hari ramalan dari perbaikan sensor terus membesar secara berlipat.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Tabel lintasan peta logistik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui kolom nilai parameter; Kolom perilaku; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel lintasan peta logistik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom nilai parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom nilai parameter secara tepat dalam rangkaian tabel lintasan peta logistik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom nilai parameter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom nilai parameter dalam tabel lintasan peta logistik</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom nilai parameter dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — kolom nilai parameter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel lintasan peta logistik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom nilai parameter bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom nilai parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel lintasan peta logistik diambil kasus yang memuat kolom nilai parameter, lalu kolom nilai parameter dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom nilai parameter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom nilai parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel lintasan peta logistik. Ruang subbab berikutnya ("Kolom perilaku") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom nilai parameter meletakkan bekal bagi seluruh rangkaian tabel lintasan peta logistik. Ke depan, hasilnya diteruskan ke "Kolom perilaku", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel lintasan peta logistik dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom perilaku</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom perilaku secara tepat dalam rangkaian tabel lintasan peta logistik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom perilaku tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom perilaku dalam tabel lintasan peta logistik</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom perilaku dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — kolom perilaku — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel lintasan peta logistik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom perilaku bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom perilaku dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel lintasan peta logistik diambil kasus yang memuat kolom perilaku, lalu kolom perilaku dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom perilaku dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom perilaku harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel lintasan peta logistik. Ruang subbab sebelumnya ("Kolom nilai parameter") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom nilai parameter" sebagai bekal masuk; tanpa bekal itu, kolom perilaku kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel lintasan peta logistik dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel lintasan peta logistik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel lintasan peta logistik</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel lintasan peta logistik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel lintasan peta logistik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom perilaku") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom perilaku" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel lintasan peta logistik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel lintasan peta logistik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel lintasan peta logistik</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel lintasan peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel lintasan peta logistik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel lintasan peta logistik. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel lintasan peta logistik. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel lintasan peta logistik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tabel lintasan peta logistik</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada tabel lintasan peta logistik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel lintasan peta logistik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel lintasan peta logistik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel lintasan peta logistik untuk dipakai pada bab berikutnya, "Kesalahan umum kekacauan". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel lintasan peta logistik dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 12 merangkum perilaku seluruh rezim parameter peta logistik dalam satu tabel referensi terstruktur lengkap dengan kolom parameter, perilaku, dan contoh pengisian.</p>
+<details>
+<summary><h3>A. Kolom nilai parameter</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan pembagian selang parameter r dari 0 hingga 4 secara rapat tanpa tumpang tindih maupun celah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membagi [0, 4] menjadi enam selang utama yang mewakili semua transisi kualitatif.</p>
+<h4>Poin bahasan</h4><p>[0, 1), [1, 3), [3, 3,4495), [3,4495, 3,5441), [3,5441, 3,56995), dan [3,56995, 4].</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap titik batas merupakan titik bifurkasi nyata (transkritikal, flip/periode-ganda, atau akumulasi r_inf).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun selang secara berurutan menaik dari 0 sampai 4 dan pastikan batas kanan baris k sama dengan batas kiri baris k+1.</p>
+<h4>Contoh &amp; latihan</h4><p>Selang 1: 0 &lt;= r &lt; 1; Selang 2: 1 &lt;= r &lt; 3; Selang 3: 3 &lt; r &lt; 3,4495; Selang 4: 3,4495 &lt; r &lt; 3,5441; Selang 5: 3,5441 &lt; r &lt; 3,56995; Selang 6: 3,56995 &lt;= r &lt;= 4. Latihan: Di selang mana r = 3,50 berada? Kunci: Selang 4 (siklus periode-4 stabil!).</p>
+<h4>Batas Cakupan</h4><p>Struktur kolom selang parameter tanpa celah.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 12 menuju kolom perilaku di Subbab B. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis rentang [1, 3] dan [3, 4] sehingga seluruh kaskade periode-ganda tersembunyi.</p>
+</details>
+<details>
+<summary><h3>B. Kolom perilaku</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan deskripsi singkat, tanda Lyapunov, dan jumlah titik atraktor untuk setiap baris selang parameter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghubungkan setiap selang dengan ciri atraktor dan tanda lambda.</p>
+<h4>Poin bahasan</h4><p>Punah (lambda&lt;0), Titik tetap stabil (lambda&lt;0), Periode-2 (lambda&lt;0), Periode-4 (lambda&lt;0), Periode-8.. (lambda&lt;=0), Kacau berjendela (umumnya lambda&gt;0).</p>
+<h4>Definisi &amp; notasi</h4><p>Menambahkan catatan khusus 'jendela periode-3 di r ≈ 3,83' pada baris terakhir mencegah salah tafsir.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pasangkan setiap selang dari Subbab A dengan perilaku, jumlah titik atraktor, dan tanda lambda.</p>
+<h4>Contoh &amp; latihan</h4><p>Selang 2 (1&lt;r&lt;3): 1 titik tetap x*=1-1/r, lambda&lt;0. Selang 3 (3&lt;r&lt;3,4495): siklus 2 titik, lambda&lt;0. Selang 6: atraktor kacau (diselingi jendela periodik stabil), lambda&gt;0 hampir di semua r. Latihan: Pada selang mana f'(x*_2) negatif namun |f'| &lt; 1? Kunci: Pada 2 &lt; r &lt; 3 (konvergensi zig-zag menuju titik tetap!).</p>
+<h4>Batas Cakupan</h4><p>Pengisian kolom perilaku dan tanda Lyapunov.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju contoh pengisian lengkap di Subbab C. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis 'lambda &gt; 0 di semua titik [3,57; 4]' tanpa menyebut pengecualian jendela periodik.</p>
+</details>
+<details>
+<summary><h3>C. Contoh pengisian</h3></summary>
+<p><strong>Catatan:</strong> Mengisi satu sampel numerik (r_uji, x_0, perilaku jangka panjang) ke dalam masing-masing dari keenam baris tabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terlatih memverifikasi klasifikasi tiap selang dengan perhitungan nyata.</p>
+<h4>Poin bahasan</h4><p>Titik uji: r = 0,5; 2,5; 3,2; 3,5; 3,55; 3,9.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap baris harus memiliki contoh nilai r uji yang benar-benar jatuh di dalam selangnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Masukkan satu nilai r uji per baris dan cantumkan titik atraktornya.</p>
+<h4>Contoh &amp; latihan</h4><p>r=0,5 -&gt; menuju 0. r=2,5 -&gt; menuju 0,600. r=3,2 -&gt; {0,513; 0,800}. r=3,5 -&gt; siklus 4 titik {0,383; 0,827; 0,501; 0,875}. r=3,9 -&gt; kacau di sekitar [0,09; 0,975]. Latihan: Pada r = 3,5, cek satu langkah dari 0,501! Kunci: 3,5(0,501)(0,499) = 0,875 (cocok!).</p>
+<h4>Batas Cakupan</h4><p>Contoh pengisian penuh enam baris tabel.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan nilai r = 3,6 pada baris periode-4.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi keakuratan siklus 4 titik pada r = 3,5 dengan menghitung satu putaran penuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek kebenaran tabel dengan uji iterasi balik.</p>
+<h4>Poin bahasan</h4><p>x_0 = 0,5009 -&gt; x_1 -&gt; x_2 -&gt; x_3 -&gt; x_4 ≈ 0,5009.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesesuaian putaran 4 langkah membuktikan titik tersebut benar anggota atraktor periode-4.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung 4 langkah iterasi r = 3,5 dari 0,5009.</p>
+<h4>Contoh &amp; latihan</h4><p>x_0=0,5009 -&gt; x_1=0,8750 -&gt; x_2=3,5(0,8750)(0,1250)=0,3828 -&gt; x_3=3,5(0,3828)(0,6172)=0,8269 -&gt; x_4=3,5(0,8269)(0,1731)=0,5009! Cocok hingga 4 desimal! Latihan: Hitung f'(0,5009) untuk melihat mengapa siklus ini sangat stabil! Kunci: 3,5(1 - 1,0018) = -0,0063 (sangat dekat 0, nyaris superstabil!).</p>
+<h4>Batas Cakupan</h4><p>Verifikasi tertutup siklus periode-4.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab E. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Mempercayai angka tabel tanpa melakukan minimal satu uji iterasi balik.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyimpan tabel lintasan lengkap sebagai lembar rujukan sebelum masuk ke kesalahan umum dan latihan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki referensi cepat peta logistik untuk seluruh sisa buku.</p>
+<h4>Poin bahasan</h4><p>Lengkapi dengan catatan nilai r_inf ≈ 3,56995 dan r_periode3 ≈ 3,8284.</p>
+<h4>Definisi &amp; notasi</h4><p>Satu tabel yang akurat menghemat waktu saat menyelesaikan soal campuran di Bab 14.</p>
+<h4>Rumus &amp; prosedur</h4><p>Arsipkan keenam baris lengkap bersama contoh nilai uji masing-masing.</p>
+<h4>Contoh &amp; latihan</h4><p>Catatan kaki tabel: 'Batas presisi r = 3,5: empat titik atraktor {0,3828; 0,5009; 0,8269; 0,8750}. Transisi ke periode-8 terjadi di r ≈ 3,5441.' Latihan: Sebutkan 1 perbedaan antara r = 3,5 dan r = 3,55! Kunci: r = 3,5 berperiode 4 sedangkan r = 3,55 berperiode 8.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 12 menuju kesalahan umum kekacauan di Bab 13.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 12 menuju kesalahan umum analisis kekacauan di Bab 13. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa memperbarui catatan saat angka r digeser melewati 3,5441.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Kesalahan umum kekacauan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui menyimpulkan kacau dari satu lintasan; Salah menghitung iterasi; Mengabaikan pembulatan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum kekacauan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menyimpulkan kacau dari satu lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan kacau dari satu lintasan secara tepat dalam rangkaian kesalahan umum kekacauan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan kacau dari satu lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan kacau dari satu lintasan dalam kesalahan umum kekacauan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan kacau dari satu lintasan dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — menyimpulkan kacau dari satu lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum kekacauan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan kacau dari satu lintasan bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan kacau dari satu lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum kekacauan diambil kasus yang memuat menyimpulkan kacau dari satu lintasan, lalu menyimpulkan kacau dari satu lintasan dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan kacau dari satu lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan kacau dari satu lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kekacauan. Ruang subbab berikutnya ("Salah menghitung iterasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyimpulkan kacau dari satu lintasan meletakkan bekal bagi seluruh rangkaian kesalahan umum kekacauan. Ke depan, hasilnya diteruskan ke "Salah menghitung iterasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum kekacauan dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah menghitung iterasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung iterasi secara tepat dalam rangkaian kesalahan umum kekacauan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah menghitung iterasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menghitung iterasi dalam kesalahan umum kekacauan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menghitung iterasi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (salah menghitung iterasi) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kekacauan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menghitung iterasi diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah menghitung iterasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menghitung iterasi dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada salah menghitung iterasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menghitung iterasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menghitung iterasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kekacauan. Ruang subbab sebelumnya ("Menyimpulkan kacau dari satu lintasan") dan subbab berikutnya ("Mengabaikan pembulatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan kacau dari satu lintasan" sebagai bekal masuk; tanpa bekal itu, salah menghitung iterasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan pembulatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menghitung iterasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menghitung iterasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum kekacauan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengabaikan pembulatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan pembulatan secara tepat dalam rangkaian kesalahan umum kekacauan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengabaikan pembulatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan pembulatan dalam kesalahan umum kekacauan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengabaikan pembulatan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — mengabaikan pembulatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum kekacauan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengabaikan pembulatan diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengabaikan pembulatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengabaikan pembulatan dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada mengabaikan pembulatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengabaikan pembulatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengabaikan pembulatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum kekacauan. Ruang subbab sebelumnya ("Salah menghitung iterasi") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung iterasi" sebagai bekal masuk; tanpa bekal itu, mengabaikan pembulatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengabaikan pembulatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengabaikan pembulatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum kekacauan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum kekacauan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum kekacauan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum kekacauan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum kekacauan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengabaikan pembulatan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan pembulatan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian kesalahan umum kekacauan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan mengulang peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam kesalahan umum kekacauan</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan mengulang peta dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — latihan mengulang peta — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum kekacauan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan mengulang peta bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan mengulang peta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum kekacauan diambil kasus yang memuat latihan mengulang peta, lalu latihan mengulang peta dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan mengulang peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan mengulang peta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum kekacauan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum kekacauan dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian kesalahan umum kekacauan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam kesalahan umum kekacauan</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa selisih lintasan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum kekacauan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa selisih lintasan bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa selisih lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum kekacauan diambil kasus yang memuat memeriksa selisih lintasan, lalu memeriksa selisih lintasan dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa selisih lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa selisih lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kekacauan. Ruang subbab sebelumnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mengulang peta" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum kekacauan untuk dipakai pada bab berikutnya, "Latihan iterasi peta". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum kekacauan dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa selisih lintasan, kekeliruan khas pembaca adalah tertukar antara memeriksa selisih lintasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 13 membedah tiga kekeliruan paling sering muncul dalam analisis kekacauan: menyimpulkan kacau dari satu lintasan, salah hitung iterasi, dan mengabaikan pembulatan.</p>
+<details>
+<summary><h3>A. Menyimpulkan kacau dari satu lintasan</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan bahaya menyimpulkan perilaku kacau hanya karena satu grafik waktu tampak acak pada 20 langkah awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan gerak transien panjang (long transient) dari atraktor kacau sejati.</p>
+<h4>Poin bahasan</h4><p>Wajib membuang transien awal (burn-in) dan menguji &gt;= 2 kondisi awal berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>Di dekat batas bifurkasi seperti r = 3,00 atau r = 3,449, lintasan membutuhkan puluhan langkah sebelum akhirnya tenang di titik tetap/siklus!</p>
+<h4>Rumus &amp; prosedur</h4><p>Buang 50-100 iterasi awal sebelum memeriksa periodisitas dan tanda Lyapunov.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 3,001, jika mulai dari x_0 = 0,20, lintasan masih bergoyang lebar selama belasan langkah sebelum akhirnya tenang di sekitar periode-2. Bila hanya memplot 15 langkah awal, tampak seperti kacau! Latihan: Apa dua syarat tambahan sebelum suatu deret boleh dicap kacau? Kunci: (1) Perilaku aperiodik bertahan setelah transien dibuang; (2) eksponen Lyapunov &gt; 0.</p>
+<h4>Batas Cakupan</h4><p>Pemisahan gerak transien dari kekacauan sejati.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 13 menuju kesalahan hitung iterasi di Subbab B. Sumber: Strogatz (2024), Ch. 10.1-10.3.</p>
+<h4>Kesalahan umum</h4><p>Menilai sifat jangka panjang dari 10-20 langkah pertama saja.</p>
+</details>
+<details>
+<summary><h3>B. Salah menghitung iterasi</h3></summary>
+<p><strong>Catatan:</strong> Mengidentifikasi kesalahan urutan operasi saat menjalankan peta logistik atau peta 2x mod 1 secara manual.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mencegah salah substitusi nilai x_{n-1} alih-alih x_n atau lupa kurung (1 - x_n).</p>
+<h4>Poin bahasan</h4><p>Kesalahan klasik: menulis r * x_n - x_n^2 (lupa mengalikan r pada suku x_n^2!).</p>
+<h4>Definisi &amp; notasi</h4><p>Satu kekeliruan aritmetika pada langkah ke-2 langsung mengubah seluruh lintasan selanjutnya di rezim kacau.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu hitung dalam bentuk terfaktor r * [x_n * (1 - x_n)] dan verifikasi domain [0, 1].</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = 4, x = 0,5: rumus benar 4 * 0,5 * 0,5 = 1,0. Rumus salah (4*0,5 - 0,5^2) = 2 - 0,25 = 1,75 (langsung ketahuan salah karena &gt; 1!). Latihan: Apa indikator tercepat bahwa satu langkah iterasi peta logistik salah hitung? Kunci: Hasil keluar dari selang [0, 1].</p>
+<h4>Batas Cakupan</h4><p>Pencegahan kesalahan aljabar pada iterasi manual.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju bahaya pembulatan di Subbab C. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Menjabarkan r x (1 - x) menjadi r x - x^2.</p>
+</details>
+<details>
+<summary><h3>C. Mengabaikan pembulatan</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan bagaimana pembulatan 2-3 desimal memicu divergensi besar atau menciptakan siklus palsu di komputer maupun hitungan tangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memahami bahwa pembulatan bertindak tepat seperti gangguan kondisi awal delta_0.</p>
+<h4>Poin bahasan</h4><p>Galat pembulatan 0,001 pada peta r = 4 membesar 2^n x 0,001 sehingga menghancurkan ketepatan dalam 10 langkah!</p>
+<h4>Definisi &amp; notasi</h4><p>Pada aritmetika terbatas (floating point), bahkan dua program yang berbeda urutan perkaliannya: r*x*(1-x) vs r*x - r*x*x akan menghasilkan lintasan berbeda!</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan minimal 4 desimal (manual) atau double precision 64-bit (komputer) dan hindari pembulatan antara.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 4, x_0 = 0,2: hitung eksak memberi x_4 = 0,8219. Jika di setiap langkah dibulatkan ke 2 desimal (0,64 -&gt; 0,92 -&gt; 0,29 -&gt; 0,82, lalu x_5 = 0,59 vs eksak 0,5855), pergeseran cepat melebar di x_6 dan x_7! Latihan: Mengapa di komputer r = 4 pada x_0 = 0,2 dengan presisi 10^{-15} pun akan meleset setelah sekitar 50 langkah? Kunci: Karena 2^50 * 10^{-15} ≈ 1,1 &gt; 1.</p>
+<h4>Batas Cakupan</h4><p>Dampak nyata galat pembulatan pada sistem kacau.</p>
+<h4>Keterkaitan</h4><p>Menuju cara memperbaiki kesalahan di Subbab D. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Membulatkan hasil antara peta logistik ke 1 atau 2 desimal.</p>
+</details>
+<details>
+<summary><h3>D. Cara memperbaiki</h3></summary>
+<p><strong>Catatan:</strong> Menyusun ceklis 3 langkah memperbaiki kejanggalan hasil simulasi kekacauan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan keandalan kesimpulan analisis dengan uji presisi ganda.</p>
+<h4>Poin bahasan</h4><p>Ceklis: (1) uji domain [0, 1]; (2) bandingkan hasil r*x*(1-x) dengan r*x - r*x^2; (3) uji dua presisi berbeda (4 desimal vs 6 desimal).</p>
+<h4>Definisi &amp; notasi</h4><p>Langkah (3) langsung menunjukkan tepat sampai iterasi ke berapa angka hasil dapat dipercaya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan kedua perhitungan paralel dan tandai langkah terakhir tempat selisih &lt; 0,01.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika hasil presisi 4 desimal dan 6 desimal sepakat sampai n = 8 lalu berpisah di n = 9, maka laporkan hanya n = 0..8 sebagai ramalan titik yang andal! Latihan: Apa yang harus dilakukan bila seseorang hanya butuh sifat statistik (seperti rata-rata)? Kunci: Gunakan N besar (misal 1.000 langkah setelah burn-in) karena rata-rata tetap stabil meski titik individu berpisah.</p>
+<h4>Batas Cakupan</h4><p>Prosedur validasi numerik sistem kacau.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan uji sensitivitas pembulatan sebelum melaporkan angka iterasi panjang.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih perbandingan langsung antara r = 3,8 tanpa pembulatan antara (4 desimal) vs dibulatkan 2 desimal dari x_0 = 0,40.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca menyaksikan sendiri lahirnya perbedaan besar akibat pembulatan hanya dalam 3 langkah.</p>
+<h4>Poin bahasan</h4><p>x_{n+1} = 3,8 x_n (1 - x_n).</p>
+<h4>Definisi &amp; notasi</h4><p>Efek pembulatan di langkah awal bertindak sebagai delta_0 yang membesar di langkah-langkah berikut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung jalur A (4 desimal) dan jalur B (bulatkan 2 desimal tiap langkah) untuk n = 1, 2, 3.</p>
+<h4>Contoh &amp; latihan</h4><p>Jalur A: x_1=0,9120, x_2=0,3050, x_3=0,8055. Jalur B: x_1=0,91, x_2=3,8(0,91)(0,09)=0,31, x_3=3,8(0,31)(0,69)=0,81. Selisih sudah muncul 0,005 di n=3 dan langsung melebar pada n=4! Latihan: Hitung x_4 untuk Jalur A (0,8055) vs Jalur B (0,81)! Kunci: A: 0,5953; B: 0,5848 (selisih melompat lebih dari 0,010!).</p>
+<h4>Batas Cakupan</h4><p>Eksperimen langsung dampak pembulatan.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab F. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira selisih 0,002 di langkah pertama tidak akan pernah tumbuh menjadi lebih dari 0,01.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa apakah dua lintasan dengan bentuk aljabar setara (r x(1-x) vs r x - r x^2) memisah setelah banyak langkah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mengenal konsep shadowing lemma secara intuitif pada komputasi numerik.</p>
+<h4>Poin bahasan</h4><p>Meskipun lintasan numerik berpisah dari lintasan eksak, lintasan numerik tetap dekat (shadowed) dengan suatu lintasan sejati lain.</p>
+<h4>Definisi &amp; notasi</h4><p>Inilah alasan ilmiah mengapa grafik atraktor Lorenz di komputer tetap sangat dipercaya secara geometris dan statistik!</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat bahwa sifat statistik (rata-rata, dimensi, lambda) tetap sahih meskipun posisi titik akhir bergeser.</p>
+<h4>Contoh &amp; latihan</h4><p>Dua komputer berbeda bisa menghasilkan posisi x_{100} berbeda pada r = 4, namun keduanya sama-sama memberi lambda ≈ 0,693 dan histogram berbentuk U yang identik! Latihan: Apakah hasil statistik jangka panjang batal gara-gara selisih pembulatan? Kunci: Tidak, karena atraktor tetap dibayangi oleh orbit sejati.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 13 menuju paket latihan iterasi peta di Bab 14.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 13 menuju paket latihan iterasi peta di Bab 14. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Membuang seluruh hasil simulasi atraktor hanya karena dua komputer berbeda di titik ke-100.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan iterasi peta</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui soal parameter kecil; Soal parameter sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan iterasi peta sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal parameter kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal parameter kecil secara tepat dalam rangkaian latihan iterasi peta. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal parameter kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal parameter kecil dalam latihan iterasi peta</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal parameter kecil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — soal parameter kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan iterasi peta. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal parameter kecil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal parameter kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal parameter kecil dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada soal parameter kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal parameter kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal parameter kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan iterasi peta. Ruang subbab berikutnya ("Soal parameter sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal parameter kecil meletakkan bekal bagi seluruh rangkaian latihan iterasi peta. Ke depan, hasilnya diteruskan ke "Soal parameter sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal parameter kecil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal parameter kecil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan iterasi peta. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal parameter sedang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal parameter sedang secara tepat dalam rangkaian latihan iterasi peta. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal parameter sedang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal parameter sedang dalam latihan iterasi peta</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal parameter sedang sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — soal parameter sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan iterasi peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal parameter sedang diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal parameter sedang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal parameter sedang dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada soal parameter sedang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal parameter sedang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal parameter sedang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan iterasi peta. Ruang subbab sebelumnya ("Soal parameter kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal parameter kecil" sebagai bekal masuk; tanpa bekal itu, soal parameter sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal parameter sedang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan iterasi peta. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan iterasi peta.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan iterasi peta</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan iterasi peta umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan iterasi peta diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan iterasi peta. Ruang subbab sebelumnya ("Soal parameter sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal parameter sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan iterasi peta dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan iterasi peta. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan iterasi peta</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan iterasi peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan iterasi peta diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan iterasi peta. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan iterasi peta dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian latihan iterasi peta. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa selisih lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam latihan iterasi peta</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa selisih lintasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan iterasi peta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa selisih lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa selisih lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan iterasi peta yang memuat memeriksa selisih lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa selisih lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa selisih lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa selisih lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan iterasi peta. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan iterasi peta untuk dipakai pada bab berikutnya, "Latihan sensitivitas awal". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa selisih lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 14 menyajikan latihan terstruktur menghitung iterasi peta logistik pada parameter kecil, sedang, soal campuran, dan pembahasan lengkap.</p>
+<details>
+<summary><h3>A. Soal parameter kecil</h3></summary>
+<p><strong>Catatan:</strong> Tiga soal menentukan titik tetap dan 3 iterasi awal untuk r = 0,8 dan r = 1,8.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil membuktikan konvergensi menuju punah (r &lt; 1) maupun titik tetap positif (1 &lt; r &lt; 2).</p>
+<h4>Poin bahasan</h4><p>Soal 1: r = 0,8, x_0 = 0,5. Soal 2: r = 1,8, x_0 = 0,2.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada 1 &lt; r &lt; 2, f'(x*_2) = 2 - r &gt; 0 sehingga konvergensi berlangsung monoton (tanpa bolak-balik).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x*_2 = 1 - 1/r, f'(x*_2), lalu 3 langkah iterasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal 1 (r=0,8): x_1=0,2000; x_2=0,1280; x_3=0,0893 (menuju x*=0!). Latihan: Hitung x_1, x_2, x_3 dan x*_2 untuk Soal 2 (r=1,8, x_0=0,2)! Kunci: x*_2 = 4/9 ≈ 0,4444; x_1 = 0,2880; x_2 = 0,3691; x_3 = 0,4192 (naik monoton menuju 0,4444!).</p>
+<h4>Batas Cakupan</h4><p>Latihan parameter kecil dengan konvergensi monoton.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 14 menuju soal parameter sedang di Subbab B. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Mencari titik tetap kedua positif pada r = 0,8.</p>
+</details>
+<details>
+<summary><h3>B. Soal parameter sedang</h3></summary>
+<p><strong>Catatan:</strong> Latihan pada r = 2,8 (osilasi teredam menuju titik tetap) dan r = 3,3 (siklus periode-2 stabil).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan tanda f'(x*) negatif (stabil) dari f'(x*) &lt; -1 (melahirkan periode-2).</p>
+<h4>Poin bahasan</h4><p>Soal 1: r = 2,8 (cari x*_2 &amp; f'(x*_2)). Soal 2: r = 3,3 (hitung p dan q).</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan rumus tertutup p, q = ((r+1) +/- sqrt((r-3)(r+1))) / (2r) untuk r = 3,3.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi x*_2, f'(x*_2), lalu bila |f'| &gt; 1 lanjutkan mencari p dan q.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal 1 (r=2,8): x*_2 = 1 - 1/2,8 = 9/14 ≈ 0,6429; f' = 2 - 2,8 = -0,8 (stabil berosilasi!). Latihan: Hitung p dan q untuk r = 3,3! Kunci: r+1=4,3; sqrt(0,3*4,3)=sqrt(1,29) ≈ 1,1358; p = (4,3+1,1358)/6,6 = 0,8236 dan q = (4,3-1,1358)/6,6 = 0,4794!</p>
+<h4>Batas Cakupan</h4><p>Latihan parameter sedang transisi ke periode-2.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa membagi 2r = 6,6 pada rumus p dan q.</p>
+</details>
+<details>
+<summary><h3>C. Soal campuran</h3></summary>
+<p><strong>Catatan:</strong> Menentukan perilaku jangka panjang tanpa menghitung panjang untuk r = 0,5; 2,0; 3,2; 3,5; 3,83; dan 4,0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil mengklasifikasi parameter secara cepat menggunakan peta tonggak Bab 12.</p>
+<h4>Poin bahasan</h4><p>Enam nilai parameter kunci.</p>
+<h4>Definisi &amp; notasi</h4><p>Klasifikasi instan sangat berguna sebelum memutuskan apakah simulasi panjang perlu dijalankan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan tiap nilai r dengan interval pada tabel Bab 12.</p>
+<h4>Contoh &amp; latihan</h4><p>r=0,5 (punah); r=2,0 (titik tetap superstabil x*=0,5); r=3,2 (periode-2); r=3,5 (periode-4); r=3,83 (jendela periode-3); r=4,0 (kacau penuh). Latihan: Manakah dari keenam nilai itu yang memiliki eksponen Lyapunov positif? Kunci: Hanya r = 4,0.</p>
+<h4>Batas Cakupan</h4><p>Latihan klasifikasi cepat rezim parameter.</p>
+<h4>Keterkaitan</h4><p>Menuju pembahasan lengkap di Subbab D. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Menjawab r = 3,83 sebagai kacau penuh.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan</h3></summary>
+<p><strong>Catatan:</strong> Pembahasan uji balik lengkap atas titik siklus periode-2 di Subbab 14B (r = 3,3).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi f(p) = q, f(q) = p, serta lambda_2 = 4 + 2r - r^2.</p>
+<h4>Poin bahasan</h4><p>Uji balik pada p = 0,8236 dan q = 0,4794 di r = 3,3.</p>
+<h4>Definisi &amp; notasi</h4><p>Uji balik menangkap kesalahan akar kuadrat atau pembagian 2r secara instan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung f(0,8236) dan f(0,4794) serta cek kestabilan siklus lambda_2.</p>
+<h4>Contoh &amp; latihan</h4><p>f(0,8236) = 3,3(0,8236)(0,1764) = 0,4794 = q (cocok!). f(0,4794) = 3,3(0,4794)(0,5206) = 0,8236 = p (cocok!). Kestabilan: lambda_2 = 4 + 6,6 - 10,89 = -0,29 (|lambda_2| &lt; 1 -&gt; STABIL!). Latihan: Apa arti tanda negatif pada lambda_2 = -0,29? Kunci: Lintasan menuju siklus periode-2 sambil melompat silih berganti di sekitar p dan q.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi tertutup dan stabilitas siklus periode-2.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab E. Sumber: Strogatz (2024), Ch. 10.2.</p>
+<h4>Kesalahan umum</h4><p>Tidak menjalankan uji balik f(p) = q pada jawaban rumus kuadrat.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa peluruhan selisih |x_n - 0,4444| pada Soal 14A (r = 1,8) terhadap faktor pengali f'(0,4444) = +0,2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mengonfirmasi bahwa kesalahan menyusut 5 kali lipat tiap langkah di dekat titik tetap.</p>
+<h4>Poin bahasan</h4><p>f'(x*_2) = 2 - 1,8 = +0,2.</p>
+<h4>Definisi &amp; notasi</h4><p>Rasio penyusutan jarak e_{n+1}/e_n semakin dekat dengan +0,2 seiring x_n mendekati 0,4444.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung rasio e_3 / e_2 dari data Soal 2 Subbab 14A.</p>
+<h4>Contoh &amp; latihan</h4><p>e_2 = 0,3691 - 0,4444 = -0,0753; e_3 = 0,4192 - 0,4444 = -0,0252. Rasio e_3 / e_2 = 0,33 (masih terpengaruh suku kuadratik, lalu akan mendekati 0,20 di langkah 4 dan 5!). Latihan: Hitung perkiraan e_4 menggunakan e_4 ≈ 0,20 * (-0,0252)! Kunci: -0,0050 -&gt; x_4 ≈ 0,4394.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 14 menuju latihan sensitivitas awal di Bab 15.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 14 menuju paket latihan sensitivitas awal di Bab 15. Sumber: Strogatz (2024), Ch. 10.1.</p>
+<h4>Kesalahan umum</h4><p>Mengira rasio e_1/e_0 harus sudah persis sama dengan f'(x*) meski x_0 jauh dari x*.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Latihan sensitivitas awal</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui soal dua titik dekat; Soal tiga titik; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan sensitivitas awal sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal dua titik dekat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua titik dekat secara tepat dalam rangkaian latihan sensitivitas awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua titik dekat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua titik dekat dalam latihan sensitivitas awal</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal dua titik dekat sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (soal dua titik dekat) diurai lebih dulu, sebab kekeliruan pada latihan sensitivitas awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal dua titik dekat diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal dua titik dekat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal dua titik dekat dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada soal dua titik dekat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal dua titik dekat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal dua titik dekat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan sensitivitas awal. Ruang subbab berikutnya ("Soal tiga titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua titik dekat meletakkan bekal bagi seluruh rangkaian latihan sensitivitas awal. Ke depan, hasilnya diteruskan ke "Soal tiga titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal dua titik dekat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal tiga titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga titik secara tepat dalam rangkaian latihan sensitivitas awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal tiga titik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tiga titik dalam latihan sensitivitas awal</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tiga titik, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — soal tiga titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan sensitivitas awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tiga titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tiga titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan sensitivitas awal yang memuat soal tiga titik: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada soal tiga titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tiga titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tiga titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan sensitivitas awal. Ruang subbab sebelumnya ("Soal dua titik dekat") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua titik dekat" sebagai bekal masuk; tanpa bekal itu, soal tiga titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal tiga titik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan sensitivitas awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan sensitivitas awal</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan sensitivitas awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan sensitivitas awal. Ruang subbab sebelumnya ("Soal tiga titik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga titik" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan sensitivitas awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan sensitivitas awal</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan sensitivitas awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan sensitivitas awal yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan sensitivitas awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan sensitivitas awal. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan sensitivitas awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan sensitivitas awal</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan sensitivitas awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan sensitivitas awal diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan sensitivitas awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan sensitivitas awal untuk dipakai pada bab berikutnya, "Soal cerita ramalan cuaca sederhana". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan sensitivitas awal dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 15 melatih pembaca menghitung perbandingan dua dan tiga lintasan berdekatan, membaca laju divergensi, serta menyajikan tabel selisih yang rapi.</p>
+<details>
+<summary><h3>A. Soal dua titik dekat</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan dua lintasan peta tenda x_{n+1} = 2 min(x_n, 1 - x_n) dari x_0 = 0,150 dan y_0 = 0,152.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menghitung penggandaan selisih eksak 2x per langkah pada peta tenda.</p>
+<h4>Poin bahasan</h4><p>Peta tenda: f(x) = 2x untuk x &lt;= 0,5; f(x) = 2(1 - x) untuk x &gt; 0,5.</p>
+<h4>Definisi &amp; notasi</h4><p>Peta tenda memiliki |f'(x)| = 2 di seluruh domain (kecuali puncak 0,5), sehingga lambda = ln(2) eksak.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan 4 iterasi untuk x_0 = 0,150 dan y_0 = 0,152 lalu hitung d_n = |x_n - y_n|.</p>
+<h4>Contoh &amp; latihan</h4><p>n=0: 0,150 vs 0,152 (d=0,002). n=1: 0,300 vs 0,304 (d=0,004). n=2: 0,600 vs 0,608 (d=0,008). n=3: 0,800 vs 0,784 (d=0,016). n=4: 0,400 vs 0,432 (d=0,032)! Tepat 2x di setiap langkah! Latihan: Berapa d_6 jika kedua titik tidak menyeberangi puncak 0,5? Kunci: 0,002 x 64 = 0,128.</p>
+<h4>Batas Cakupan</h4><p>Demonstrasi eksak penggandaan selisih pada peta tenda.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 15 menuju soal tiga titik di Subbab B. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Lupa membalik 2(1 - x) saat x melewati 0,5.</p>
+</details>
+<details>
+<summary><h3>B. Soal tiga titik</h3></summary>
+<p><strong>Catatan:</strong> Melacak tiga titik awal berjarak sama (0,20; 0,21; 0,22) pada peta logistik r = 4 selama 3 langkah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mengamati bahwa jarak dua pasangan bertetangga tidak selalu tumbuh sama besar di tiap langkah.</p>
+<h4>Poin bahasan</h4><p>x_0 = 0,20, y_0 = 0,21, z_0 = 0,22; f(x) = 4x(1 - x).</p>
+<h4>Definisi &amp; notasi</h4><p>Karena |f'(x)| berubah-ubah di sepanjang parabola, pertumbuhan galat bersifat lokal tak seragam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung langkah n = 1 dan n = 2 untuk ketiga titik lalu bandingkan d_{xy} dan d_{yz}.</p>
+<h4>Contoh &amp; latihan</h4><p>n=1: x=0,6400, y=0,6636, z=0,6864 (d_{xy}=0,0236; d_{yz}=0,0228). n=2: x=0,9216, y=0,8929, z=0,8610 (d_{xy}=0,0287; d_{yz}=0,0319!). Perhatikan d_{yz} kini menyalip d_{xy}! Latihan: Berapa selisih total |z_2 - x_2| dibanding |z_0 - x_0| = 0,02? Kunci: 0,9216 - 0,8610 = 0,0606 (tumbuh 3,03x dalam 2 langkah!).</p>
+<h4>Batas Cakupan</h4><p>Perilaku lokal tak seragam pada tiga titik awal.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Strogatz (2024), Ch. 10.3.</p>
+<h4>Kesalahan umum</h4><p>Menganggap pasangan bertetangga berjarak sama akan selalu berpisah sama cepat.</p>
+</details>
+<details>
+<summary><h3>C. Soal campuran</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan sepasang titik (0,40; 0,41) pada r = 2,0 (stabil superstabil) vs r = 4,0 (kacau penuh).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan secara langsung penyusutan kuadratik vs pertumbuhan eksponensial.</p>
+<h4>Poin bahasan</h4><p>Uji dua nilai r pada d_0 = 0,01.</p>
+<h4>Definisi &amp; notasi</h4><p>Langkah pertama dari x = 0,40 langsung menyingkap besarnya perbedaan laju peregangan antar-rezim.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_1, y_1 dan rasio d_1 / d_0 untuk kedua nilai r.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 2,0: x_1 = 0,4800, y_1 = 0,4838 -&gt; d_1 = 0,0038 (menyusut menjadi 38%!). Pada r = 4,0: x_1 = 0,9600, y_1 = 0,9676 -&gt; d_1 = 0,0076 (berbeda 2x lipat lebih besar dari r=2,0, lalu akan meledak di n=2!). Latihan: Hitung x_2 dan y_2 pada r = 4,0! Kunci: x_2 = 0,1536, y_2 = 0,1254 -&gt; d_2 = 0,0282 (melonjak 3,7x!).</p>
+<h4>Batas Cakupan</h4><p>Perbandingan kontras sensitivitas antar-rezim.</p>
+<h4>Keterkaitan</h4><p>Menuju pembahasan di Subbab D. Sumber: Strogatz (2024), Ch. 10.1 &amp; 10.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira r = 4 selalu memiliki d_1 &gt; d_0 (padahal dekat puncak 0,5, d_1 tetap bisa kecil!).</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan</h3></summary>
+<p><strong>Catatan:</strong> Membahas fenomena sesaat pada Subbab 15C: mengapa pada r = 4 dari (0,40; 0,41) nilai d_1 = 0,0076 justru lebih kecil dari d_0 = 0,01?</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memahami perbedaan kemiringan lokal |f'(0,405)| &lt; 1 vs rata-rata global lambda = ln 2 &gt; 0.</p>
+<h4>Poin bahasan</h4><p>f'(0,405) = 4(1 - 0,81) = +0,76 &lt; 1!</p>
+<h4>Definisi &amp; notasi</h4><p>Satu langkah di dekat puncak parabola x = 0,5 selalu mengompres selisih; kekacauan ditentukan oleh rata-rata jangka panjang!</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan d_1 / d_0 = 0,76 tepat dengan nilai f'(0,405) = 0,76.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada titik tengah 0,405: kemiringan 4(1 - 2(0,405)) = 0,76, sehingga d_1 ≈ 0,76 * 0,01 = 0,0076 (eksak!). Namun langkah berikutnya melempar keduanya ke x ≈ 0,96 tempat |f'(0,96)| = 3,68 sehingga d_2 langsung meledak! Latihan: Berapa jarak rata-rata setelah puncak x = 0,5 dilewati? Kunci: Eksponensial naik mengikuti faktor rata-rata 2 per langkah.</p>
+<h4>Batas Cakupan</h4><p>Pembedaan kontraksi lokal vs ekspansi global.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab E. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan r = 4 tidak kacau hanya gara-gara d_1 &lt; d_0 di dekat x = 0,5.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyusun tabel jejak selisih lintasan: n | x_n | y_n | d_n | d_n/d_{n-1} | ln(d_n/d_0)/n.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki format tabel praktis untuk mendokumentasikan eksponen Lyapunov empiris.</p>
+<h4>Poin bahasan</h4><p>Kolom keenam merupakan taksiran langsung lambda dari pemisahan dua titik.</p>
+<h4>Definisi &amp; notasi</h4><p>Selalu hentikan kolom keenam sebelum d_n mencapai saturasi (~0,1 pada domain [0, 1]).</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi untuk peta tenda Subbab 15A pada n = 1 sampai n = 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Peta tenda: d_n/d_{n-1} selalu tepat 2,000, sehingga ln(d_n/d_0)/n = ln(2) = +0,6931 di setiap baris! Latihan: Apa yang akan terjadi pada kolom keenam jika n diteruskan sampai n = 50? Kunci: Nilai akan turun mendekati 0 karena d_n tidak bisa melewati 1.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 15 menuju soal cerita ramalan cuaca sederhana di Bab 16.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 15 menuju soal cerita ramalan cuaca di Bab 16. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan data pasca-saturasi ke dalam perhitungan rata-rata lambda.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Soal cerita ramalan cuaca sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui membaca model; Mengiterasi; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita ramalan cuaca sederhana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca model</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca model secara tepat dalam rangkaian soal cerita ramalan cuaca sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca model dalam soal cerita ramalan cuaca sederhana</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca model sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — membaca model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita ramalan cuaca sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca model diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca model dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada membaca model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita ramalan cuaca sederhana. Ruang subbab berikutnya ("Mengiterasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca model meletakkan bekal bagi seluruh rangkaian soal cerita ramalan cuaca sederhana. Ke depan, hasilnya diteruskan ke "Mengiterasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita ramalan cuaca sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mengiterasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengiterasi secara tepat dalam rangkaian soal cerita ramalan cuaca sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengiterasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengiterasi dalam soal cerita ramalan cuaca sederhana</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengiterasi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — mengiterasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita ramalan cuaca sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengiterasi diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengiterasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengiterasi dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada mengiterasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengiterasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengiterasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita ramalan cuaca sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca model" sebagai bekal masuk; tanpa bekal itu, mengiterasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengiterasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita ramalan cuaca sederhana. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita ramalan cuaca sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita ramalan cuaca sederhana</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita ramalan cuaca sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita ramalan cuaca sederhana yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita ramalan cuaca sederhana. Ruang subbab sebelumnya ("Mengiterasi") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengiterasi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita ramalan cuaca sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita ramalan cuaca sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita ramalan cuaca sederhana</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita ramalan cuaca sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita ramalan cuaca sederhana yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita ramalan cuaca sederhana. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan mengulang peta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan mengulang peta</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan mengulang peta secara tepat dalam rangkaian soal cerita ramalan cuaca sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan mengulang peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan mengulang peta dalam soal cerita ramalan cuaca sederhana</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan mengulang peta, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (latihan mengulang peta) diurai lebih dulu, sebab kekeliruan pada soal cerita ramalan cuaca sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan mengulang peta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan mengulang peta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita ramalan cuaca sederhana yang memuat latihan mengulang peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada latihan mengulang peta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan mengulang peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan mengulang peta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita ramalan cuaca sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan mengulang peta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan mengulang peta ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian soal cerita ramalan cuaca sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam soal cerita ramalan cuaca sederhana</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih lintasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (memeriksa selisih lintasan) diurai lebih dulu, sebab kekeliruan pada soal cerita ramalan cuaca sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih lintasan diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih lintasan dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa selisih lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita ramalan cuaca sederhana. Ruang subbab sebelumnya ("Latihan mengulang peta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan mengulang peta" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita ramalan cuaca sederhana untuk dipakai pada bab berikutnya, "Menaksir horizon ramalan". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 16 menerapkan konsep kekacauan dan batas ramalan pada soal cerita atmosfer: memodelkan suhu harian ternormalisasi dengan peta diskret berparameter kacau.</p>
+<details>
+<summary><h3>A. Membaca model</h3></summary>
+<p><strong>Catatan:</strong> Menerjemahkan indeks anomali suhu harian T_n in [0, 1] yang mengikuti model mainan T_{n+1} = 3,8 T_n (1 - T_n) dengan ketidakpastian sensor +/- 0,005.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali variabel keadaan, parameter model, dan galat pengukuran awal delta_0.</p>
+<h4>Poin bahasan</h4><p>T_0 = 0,250; T'_0 = 0,255 (delta_0 = 0,005); toleransi keputusan operasional Delta = 0,10.</p>
+<h4>Definisi &amp; notasi</h4><p>Toleransi operasional Delta = 0,10 menandai batas saat prakiraan suhu tidak lagi berguna untuk perencanaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat T_0, T'_0, r = 3,8, delta_0 = 0,005, dan Delta = 0,10 sebelum mulai mengiterasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Model mainan ini memperlihatkan bagaimana ketidakpastian sensor sekecil 0,5% dapat membuat dua prakiraan cuaca berpisah jauh dalam hitungan hari. Latihan: Berapa rasio toleransi terhadap galat awal Delta / delta_0? Kunci: 0,10 / 0,005 = 20 kali lipat.</p>
+<h4>Batas Cakupan</h4><p>Perumusan masalah ramalan cuaca mainan.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 16 menuju iterasi manual di Subbab B. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan ketidakpastian sensor 0,005 saat menyusun prakiraan multi-hari.</p>
+</details>
+<details>
+<summary><h3>B. Mengiterasi</h3></summary>
+<p><strong>Catatan:</strong> Menjalankan 5 hari iterasi paralel untuk skenario A (T_0 = 0,250) dan skenario B (T'_0 = 0,255).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melacak kapan selisih |T_n - T'_n| menembus ambang operasional 0,10.</p>
+<h4>Poin bahasan</h4><p>T_{n+1} = 3,8 T_n (1 - T_n).</p>
+<h4>Definisi &amp; notasi</h4><p>Menjalankan dua skenario paralel sekaligus adalah bentuk paling sederhana dari ensemble forecasting (M = 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung T_n, T'_n, dan d_n untuk n = 1, 2, 3, 4, 5.</p>
+<h4>Contoh &amp; latihan</h4><p>n=0: 0,2500 vs 0,2550 (d=0,0050). n=1: 0,7125 vs 0,7219 (d=0,0094). n=2: 0,7784 vs 0,7628 (d=0,0156). n=3: 0,6553 vs 0,6876 (d=0,0323). n=4: 0,8584 vs 0,8164 (d=0,0420). n=5: 0,4619 vs 0,5696 (d=0,1077 &gt; 0,10!). Latihan: Pada hari ke berapa prakiraan pertama kali melewati ambang 0,10? Kunci: Hari ke-5 (d_5 = 0,1077)!</p>
+<h4>Batas Cakupan</h4><p>Simulasi paralel dua anggota ansambel selama 5 hari.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan operasional di Subbab C. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Membulatkan nilai antara terlalu dini sehingga d_5 tidak akurat.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan kebijakan rilis prakiraan: andal untuk Hari 1-3 (d &lt; 0,04), waspada di Hari 4, dan hanya berbasis peluang/rata-rata mulai Hari 5.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengubah data selisih numerik menjadi rekomendasi komunikasi risiko yang praktis.</p>
+<h4>Poin bahasan</h4><p>Hari 1-3: d_n &lt;= 0,032; Hari 4: d_4 = 0,042; Hari 5: d_5 = 0,108 (&gt; Delta).</p>
+<h4>Definisi &amp; notasi</h4><p>Batas prediktabilitas bukan berarti Hari 1-3 tidak berguna; justru kita tahu persis seberapa jauh prakiraan bisa dipercaya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kelompokkan hasil menjadi zona hijau (d &lt; 0,03), kuning (0,03-0,10), dan merah (&gt; 0,10).</p>
+<h4>Contoh &amp; latihan</h4><p>Kesimpulan operasional: Untuk perencanaan logistik yang menuntut selisih &lt; 0,10, prakiraan titik hanya sah dipakai hingga Hari ke-4. Mulai Hari ke-5, wajib beralih ke kisaran statistik ansambel! Latihan: Mengapa Hari ke-1 dan ke-2 masih sangat andal? Kunci: Karena selisih d_1 = 0,009 dan d_2 = 0,016 masih jauh di bawah toleransi 0,10.</p>
+<h4>Batas Cakupan</h4><p>Rekomendasi batas hari prakiraan operasional.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan kewajaran di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyajikan ramalan titik Hari ke-5 sebagai angka pasti tunggal.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan hasil empiris t_H = 5 hari terhadap perkiraan teoritis rumus Lyapunov (lambda ≈ 0,43 untuk r = 3,8).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi kecocokan iterasi manual dengan rumus eksponensial.</p>
+<h4>Poin bahasan</h4><p>t_H_teori ≈ ln(20) / 0,43 = 2,9957 / 0,43 ≈ 6,97 hari (fluktuasi lokal bisa lebih cepat!).</p>
+<h4>Definisi &amp; notasi</h4><p>Selisih antara 5 hari (lokal) dan 7 hari (rata-rata global) wajar karena nilai d_n bergantung pada kemiringan titik awal spesifik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung laju pertumbuhan efektif dari n = 0 ke n = 5: ln(0,1077 / 0,0050) / 5.</p>
+<h4>Contoh &amp; latihan</h4><p>Laju lokal 5 hari: ln(21,54) / 5 = 3,07 / 5 = 0,614 / hari (lebih besar dari rata-rata global 0,43 karena kebetulan melewati segmen curam!). Latihan: Apa pelajaran dari fakta bahwa laju lokal bisa &gt; global? Kunci: Dalam risiko nyata, horizon prediksi konservatif selalu lebih pendek daripada rata-rata global.</p>
+<h4>Batas Cakupan</h4><p>Uji silang hasil iterasi terhadap rumus Lyapunov.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan mengulang peta di Subbab E. Sumber: Strogatz (2024), Ch. 10.5.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ada salah hitung hanya karena t_H lokal 5 hari lebih pendek dari 7 hari.</p>
+</details>
+<details>
+<summary><h3>E. Latihan mengulang peta</h3></summary>
+<p><strong>Catatan:</strong> Melatih pengecekan nilai tengah ansambel T_0 = 0,2525 sebagai anggota ke-3 pada hari ke-1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca melihat bagaimana penambahan anggota ansambel memperkaya informasi ketidakpastian.</p>
+<h4>Poin bahasan</h4><p>Anggota ketiga: T''_0 = 0,2525.</p>
+<h4>Definisi &amp; notasi</h4><p>Menambah anggota di antara dua batas awal membantu melihat kelengkungan penyebaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung T''_1 = 3,8(0,2525)(0,7475) dan bandingkan terhadap rata-rata (T_1 + T'_1)/2.</p>
+<h4>Contoh &amp; latihan</h4><p>T''_1 = 3,8(0,18874375) = 0,7172. Rata-rata T_1 dan T'_1 adalah (0,7125 + 0,7219)/2 = 0,7172 (nyaris identik pada langkah 1!). Latihan: Pada hari ke-5, apakah rata-rata kedua titik (0,4619 + 0,5696)/2 = 0,5158 selalu sama dengan titik tengah T''_5? Kunci: Tidak, karena nonlinieritas parabola membuat rata-rata keluaran berbeda dari keluaran rata-rata.</p>
+<h4>Batas Cakupan</h4><p>Sifat non-linier rata-rata ansambel (Jensen gap).</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab F. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira f(rata-rata awal) selalu tepat sama dengan rata-rata(f(tiap anggota)) pada sistem nonlinier.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa apakah perbaikan sensor menjadi 10x lebih presisi (delta_0 = 0,0005) benar memperpanjang horizon menjadi sekitar 10 hari.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca membuktikan hukum logaritmik penambahan hari pada soal cerita cuaca.</p>
+<h4>Poin bahasan</h4><p>Tambahan hari ≈ ln(10) / 0,43 ≈ 5,35 hari.</p>
+<h4>Definisi &amp; notasi</h4><p>Sekalipun sensor 10x lebih mahal dan akurat, tambahan waktu ramalan hanya bersifat aditif (sekitar 5 hari).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan estimasi teoritis lama (7 hari) vs baru (12,3 hari).</p>
+<h4>Contoh &amp; latihan</h4><p>t_H(delta_0 = 0,0005) ≈ ln(0,10 / 0,0005) / 0,43 = ln(200) / 0,43 = 5,298 / 0,43 = 12,3 hari! Latihan: Mengapa prakiraan cuaca akurat 30 hari ke depan nyaris mustahil secara deterministik? Kunci: Karena membutuhkan akurasi sensor luar biasa kecil (sekitar e^{-13} ≈ 2 x 10^{-6}!).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 16 menuju penaksiran horizon ramalan di Bab 17.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 16 menuju penaksiran horizon ramalan di Bab 17. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengharapkan sensor 10x lebih presisi memberikan prakiraan 10x lebih lama.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Menaksir horizon ramalan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir horizon ramalan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir horizon ramalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir horizon ramalan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir horizon ramalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir horizon ramalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir horizon ramalan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pembanding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir horizon ramalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir horizon ramalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir horizon ramalan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir horizon ramalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir horizon ramalan yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir horizon ramalan. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kewajaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir horizon ramalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir horizon ramalan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir horizon ramalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir horizon ramalan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir horizon ramalan. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir horizon ramalan dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir horizon ramalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir horizon ramalan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir horizon ramalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir horizon ramalan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir horizon ramalan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa selisih lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir horizon ramalan dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa selisih lintasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih lintasan secara tepat dalam rangkaian menaksir horizon ramalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih lintasan dalam menaksir horizon ramalan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih lintasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa selisih lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir horizon ramalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih lintasan diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih lintasan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada memeriksa selisih lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir horizon ramalan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir horizon ramalan untuk dipakai pada bab berikutnya, "Kajian kasus model mangsa pemangsa kacau". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih lintasan sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 17 menyajikan panduan praktis menaksir horizon ramalan t_H untuk berbagai kelas sistem (fisika, atmosfer, ekologi) lengkap dengan uji kewajaran.</p>
+<details>
+<summary><h3>A. Contoh pembanding</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan tiga sistem nyata secara berdampingan: cuaca (lambda ~ 0,4/hari), planet tata surya (lambda ~ 10^{-7}/tahun), dan osilator laboratorium (lambda ~ 1,5/detik).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung skala waktu t_H dari tiga rentang skala yang berbeda jauh.</p>
+<h4>Poin bahasan</h4><p>t_H = (1 / lambda) ln(Delta / delta_0), asumsi rasio Delta / delta_0 = 1.000 (ln 1.000 ≈ 6,91).</p>
+<h4>Definisi &amp; notasi</h4><p>Perbedaan skala waktu t_H mencerminkan rentang nilai lambda yang dapat berbeda belasan orde besaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung t_H = 6,91 / lambda untuk ketiga sistem dengan satuan waktu masing-masing.</p>
+<h4>Contoh &amp; latihan</h4><p>Cuaca: 6,91 / 0,4 ≈ 17 hari. Osilator lab: 6,91 / 1,5 ≈ 4,6 detik. Tata surya: 6,91 / 10^{-7} ≈ 69 juta tahun! Latihan: Mengapa kita menyebut tata surya 'tampak teratur' meski sebenarnya kacau lemah? Kunci: Karena horizon ramalannya puluhan juta tahun, jauh melampaui umur peradaban manusia.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan horizon ramalan lintas skala.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 17 menuju pemeriksaan kewajaran di Subbab B. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira sistem yang tampak teratur selama 100 tahun pasti memiliki lambda &lt;= 0.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa kewajaran</h3></summary>
+<p><strong>Catatan:</strong> Menguji apakah angka t_H masuk akal secara fisik dengan membandingkan terhadap waktu Lyapunov T_L = 1 / lambda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memakai aturan praktis t_H ≈ 7 T_L (untuk rasio 1.000) atau t_H ≈ 14 T_L (untuk rasio 1.000.000).</p>
+<h4>Poin bahasan</h4><p>t_H = T_L * ln(Delta / delta_0).</p>
+<h4>Definisi &amp; notasi</h4><p>Aturan praktis ini menangkap salah pencet kalkulator atau salah orde desimal dalam hitungan detik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bagi angka t_H yang diperoleh dengan T_L dan cek apakah hasilnya sama dengan ln(Delta / delta_0).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk rasio 10^4 (ln = 9,21): jika T_L = 2 detik, maka t_H wajib sekitar 18,4 detik. Jika seorang analis mendapat 184 detik, langsung ketahuan salah tempat koma 10x! Latihan: Berapa faktor kelipatan T_L bila rasio Delta / delta_0 = e^5 ≈ 148? Kunci: Tepat 5 T_L.</p>
+<h4>Batas Cakupan</h4><p>Aturan jempol pemeriksaan kewajaran t_H.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Tidak melakukan cek silang t_H / T_L sebelum menulis laporan.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan batas bawah dan batas atas horizon ramalan ketika nilai lambda sendiri memiliki ketidakpastian (misal lambda = 0,4 +/- 0,1/hari).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung selang t_H yang jujur (paling pesimistis memakai lambda terbesar!).</p>
+<h4>Poin bahasan</h4><p>t_H_min = ln(Delta/delta_0) / lambda_maks; t_H_maks = ln(Delta/delta_0) / lambda_min.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena lambda ada di penyebut, ketidakpastian 25% pada lambda menghasilkan selang t_H yang tidak simetris!</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan lambda = 0,5 (pesimistis) dan lambda = 0,3 (optimistis) untuk rasio 1.000.</p>
+<h4>Contoh &amp; latihan</h4><p>t_H_min = 6,91 / 0,5 = 13,8 hari; t_H_tengah = 6,91 / 0,4 = 17,3 hari; t_H_maks = 6,91 / 0,3 = 23,0 hari! Rentangnya tidak simetris (-3,5 hari vs +5,7 hari). Latihan: Nilai mana yang sebaiknya dipakai untuk menetapkan batas keamanan peringatan dini? Kunci: Nilai pesimistis t_H_min = 13,8 hari.</p>
+<h4>Batas Cakupan</h4><p>Selang ketidakpastian horizon ramalan.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira selang t_H selalu simetris di sekitar nilai tengah.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat ringkasan horizon ramalan dengan format: Sistem | lambda (selang) | T_L | t_H_min | t_H_tengah | t_H_maks.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca dapat menyajikan taksiran horizon secara lengkap dan defensif.</p>
+<h4>Poin bahasan</h4><p>Enam kolom baku dokumentasi t_H.</p>
+<h4>Definisi &amp; notasi</h4><p>Selalu cantumkan pula rasio Delta / delta_0 yang diasumsikan pada catatan kaki tabel.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lengkapi baris untuk model cuaca Subbab C.</p>
+<h4>Contoh &amp; latihan</h4><p>Cuaca (rasio 1.000) | lambda = 0,4 [0,3-0,5]/hari | T_L = 2,5 hari | t_H_min = 13,8 | tengah = 17,3 | maks = 23,0 hari. Latihan: Sebutkan 1 tindakan yang wajib dilakukan untuk t &gt; t_H_min! Kunci: Beralih dari prakiraan titik ke prakiraan probabilistik ansambel.</p>
+<h4>Batas Cakupan</h4><p>Format baku laporan horizon ramalan.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan selisih lintasan di Subbab E. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyembunyikan asumsi rasio Delta / delta_0 di luar tabel.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa selisih lintasan</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi kembali bahwa ketika t = t_H_min pada laju lambda_maks, selisih tepat mencapai Delta.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memastikan tidak ada kesalahan pembulatan atau salah arah batas bawah/atas.</p>
+<h4>Poin bahasan</h4><p>Uji: delta_0 * exp(lambda_maks * t_H_min) == Delta.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan menukar lambda_min dengan lambda_maks langsung terbongkar oleh uji balik ini.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung 0,001 * exp(0,5 * 13,82).</p>
+<h4>Contoh &amp; latihan</h4><p>exp(6,91) = 1.002 -&gt; 0,001 * 1.002 ≈ 1,00 (cocok dengan rasio Delta/delta_0 = 1.000!). Latihan: Apa yang terjadi jika secara keliru memakai t_H_maks = 23,0 pada lambda_maks = 0,5? Kunci: exp(11,5) ≈ 98.715 (melampaui batas toleransi hampir 100 kali lipat!).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 17 menuju kajian kasus model mangsa pemangsa kacau di Bab 18.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 17 menuju kajian kasus model mangsa pemangsa kacau di Bab 18. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Salah memasangkan lambda_min dengan t_H_min.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus model mangsa pemangsa kacau</h2></summary>
+<p><strong>Catatan:</strong> Bab 18 menutup Buku 26 dengan satu kajian kasus terpadu: rantai makanan 3 tingkat (tumbuhan-herbivora-karnivora) dalam sistem ODE tiga peubah yang mampu menghasilkan kekacauan.</p>
+<details>
+<summary><h3>A. Membaca data</h3></summary>
+<p><strong>Catatan:</strong> Memahami mengapa model mangsa-pemangsa 2 spesies (Lotka-Volterra/Rosenzweig-MacArthur) hanya sanggup menghasilkan titik atau siklus batas, sedangkan rantai 3 tingkat (x, y, z) dapat kacau.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mengaitkan syarat dimensi minimal 3 untuk kekacauan kontinu (teorema Poincare-Bendixson) dengan kasus ekologi.</p>
+<h4>Poin bahasan</h4><p>x = sumber daya/tumbuhan, y = herbivora, z = karnivora puncak (3 persamaan otonom kontinu).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada rantai makanan 3 tingkat (seperti model Hastings-Powell), kopling dua osilator dengan frekuensi berbeda memunculkan atraktor aneh berbentuk cangkir teh (teacup attractor).</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi ketiga peubah keadaan, parameter interaksi, serta alasan mengapa dimensi 2 tidak cukup.</p>
+<h4>Contoh &amp; latihan</h4><p>Rantai 3 tingkat memantau x(t) (mangsa dasar), y(t) (pemangsa menengah), dan z(t) (pemangsa puncak) dengan respon fungsional Holling tipe II. Karena berada di ruang 3D dan volume menyusut, perilaku kacau menjadi mungkin! Latihan: Mengapa model Lotka-Volterra 2 spesies tidak pernah menghasilkan atraktor aneh? Kunci: Karena berada di bidang 2D otonom sehingga dilarang oleh teorema Poincare-Bendixson.</p>
+<h4>Batas Cakupan</h4><p>Perumusan kasus terpadu ekologi tiga tingkat.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 18 menuju analisis tanda Lyapunov dan horizon di Subbab B. Sumber: Strogatz (2024), Ch. 7.3 &amp; 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mencari atraktor aneh di dalam model mangsa-pemangsa otonom 2D.</p>
+</details>
+<details>
+<summary><h3>B. Menganalisis</h3></summary>
+<p><strong>Catatan:</strong> Menganalisis dua data simulasi hasil integrasi rantai 3 tingkat: spektrum Lyapunov (+0,018; 0; -0,45) dan galat survei biomassa delta_0 = 2% (Delta = 20%).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung waktu Lyapunov T_L, horizon ramalan t_H, dan memeriksa disipasi volume dari spektrum Lyapunov.</p>
+<h4>Poin bahasan</h4><p>lambda_1 = +0,018 / hari; lambda_2 = 0; lambda_3 = -0,45 / hari.</p>
+<h4>Definisi &amp; notasi</h4><p>Jumlah ketiga eksponen = -0,432 &lt; 0 memastikan sistem bersifat disipatif (atraktor bervolume nol).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung T_L = 1 / lambda_1 dan t_H = ln(0,20 / 0,02) / lambda_1.</p>
+<h4>Contoh &amp; latihan</h4><p>T_L = 1 / 0,018 = 55,6 hari. Rasio Delta / delta_0 = 20% / 2% = 10 -&gt; ln(10) = 2,3026. Maka horizon ramalan t_H = 2,3026 / 0,018 = 127,9 hari (sekitar 4,3 bulan!). Latihan: Bila survei lapangan hanya teliti delta_0 = 5%, berapa sisa horizon ramalan t_H? Kunci: ln(20/5) / 0,018 = ln(4) / 0,018 = 1,3863 / 0,018 = 77,0 hari (2,5 bulan!).</p>
+<h4>Batas Cakupan</h4><p>Perhitungan kuantitatif spektrum dan horizon ekosistem.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan ekologis di Subbab C. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan sistem tidak kacau hanya karena nilai lambda_1 = +0,018 terlihat sangat kecil.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan strategi pengelolaan taman nasional: ramalan populasi titik hanya valid &lt; 4 bulan, sedangkan evaluasi tahunan wajib memakai rata-rata dan rentang persentil ansambel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan pengelolaan ekosistem kacau vs ekosistem stabil.</p>
+<h4>Poin bahasan</h4><p>Jangka pendek (&lt; 77-128 hari): ramalan titik sah. Jangka panjang (&gt; 6 bulan): pantau rentang statistik &amp; risiko batas bawah kepunahan.</p>
+<h4>Definisi &amp; notasi</h4><p>Ledakan atau penurunan herbivora yang drastis selama setahun dapat berasal dari dinamika kacau alami, bukan selalu akibat perburuan liar!</p>
+<h4>Rumus &amp; prosedur</h4><p>Padukan nilai t_H dengan siklus pemantauan survei bulanan/triwulanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengelola disarankan tidak panik memangkas predator puncak saat y(t) turun tajam dalam 1 musim; periksa dulu apakah nilai masih berada di dalam rentang historis atraktor cangkir teh! Latihan: Mengapa survei tiap 3 bulan pas dengan t_H = 77-128 hari? Kunci: Karena pembaruan data sebelum t_H terlampaui mengatur ulang delta_0 kembali kecil.</p>
+<h4>Batas Cakupan</h4><p>Aplikasi manajemen risiko ekologis berbasis t_H.</p>
+<h4>Keterkaitan</h4><p>Menuju penyusunan laporan akhir di Subbab D. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Membuat rencana tetap 5 tahunan berbasis satu lintasan titik tunggal.</p>
+</details>
+<details>
+<summary><h3>D. Menyusun laporan</h3></summary>
+<p><strong>Catatan:</strong> Menulis laporan ringkas satu paragraf lengkap berisi jenis sistem, spektrum Lyapunov, t_H, dan rekomendasi pemantauan berkala.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merangkum kajian kasus kekacauan 3D menjadi rekomendasi kebijakan yang jelas.</p>
+<h4>Poin bahasan</h4><p>Komponen wajib: dimensi &amp; disipasi, spektrum (+, 0, -), t_H (dengan asumsi delta_0 &amp; Delta), jadwal pemantauan.</p>
+<h4>Definisi &amp; notasi</h4><p>Laporan yang jujur mencantumkan batas prediktabilitas sehingga menghindari klaim berlebihan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rangkai keempat komponen ke dalam satu paragraf padat Bahasa Indonesia baku.</p>
+<h4>Contoh &amp; latihan</h4><p>Laporan: 'Model rantai makanan 3 tingkat bersifat disipatif (jumlah spektrum Lyapunov -0,432/hari &lt; 0) namun kacau dengan lambda_1 = +0,018/hari (T_L = 55,6 hari). Untuk toleransi 20%, horizon ramalan titik adalah 128 hari pada galat survei 2% dan menyusut ke 77 hari pada galat 5%. Direkomendasikan pembaruan survei triwulanan (90 hari) untuk mereset kondisi awal serta penggunaan ansambel untuk proyeksi tahunan.' Latihan: Sebutkan 1 data tambahan yang perlu dicatat pada proyeksi tahunan! Kunci: Peluang populasi jatuh di bawah ambang kepunahan minimum.</p>
+<h4>Batas Cakupan</h4><p>Komunikasi hasil kajian kekacauan ekologi.</p>
+<h4>Keterkaitan</h4><p>Menutup dengan rangkuman akhir Buku 26 di Subbab E. Sumber: Strogatz (2024), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Menyembunyikan nilai galat survei awal delta_0 dari rekomendasi jadwal survei.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Merangkum seluruh konsep inti Buku 26 (peta logistik, periode-ganda Feigenbaum, efek kupu-kupu, Lyapunov, Lorenz, atraktor aneh, dan horizon t_H).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki peta ringkas kekacauan deterministik sebagai bekal masuk ke Buku 27 (Osilator Van der Pol).</p>
+<h4>Poin bahasan</h4><p>Tiga angka emas: r_inf ≈ 3,56995; delta Feigenbaum ≈ 4,6692; t_H = ln(Delta/delta_0)/lambda.</p>
+<h4>Definisi &amp; notasi</h4><p>Buku 26 menuntaskan perilaku aperiodik tak linier; Buku 27 akan mendalami osilator tak linier Van der Pol dan metode rata-rata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan tabel lintasan Bab 12 dan rumus t_H Bab 11 sebagai referensi utama.</p>
+<h4>Contoh &amp; latihan</h4><p>Ringkasan akhir Buku 26: Deterministik + terbatas + peka awal (lambda &gt; 0) = kacau; peta 1D bisa kacau (logistik r&gt;3,57), sedangkan ODE kontinu otonom wajib &gt;= 3D (Lorenz, rantai makanan 3 tingkat). Latihan: Sebutkan satu sifat yang tetap dapat diramal pada sistem kacau di luar horizon t_H! Kunci: Sifat statistik jangka panjang (rata-rata, rentang, dan dimensi atraktor).</p>
+<h4>Batas Cakupan</h4><p>Penutup seluruh rangkaian Bab 1 hingga Bab 18 Buku 26.</p>
+<h4>Keterkaitan</h4><p>Menutup Buku 26 dan mengantar ke Buku 27 (Osilator Van der Pol dan Pendekatan Rata-rata). Sumber: Strogatz (2024), Ch. 9 &amp; 10; Boyce &amp; DiPrima (2017), Ch. 9.</p>
+<h4>Kesalahan umum</h4><p>Menyangka semua osilator tak linier seperti Van der Pol otomatis bersifat kacau tanpa gaya luar.</p>
+</details>
+</details>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kekacauan Dinamik dan Atraktor: Logistik, Lorenz, dan Sensitivitas Awal" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus model mangsa pemangsa kacau sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus model mangsa pemangsa kacau. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus model mangsa pemangsa kacau.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus model mangsa pemangsa kacau</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus model mangsa pemangsa kacau, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus model mangsa pemangsa kacau yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus model mangsa pemangsa kacau dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus model mangsa pemangsa kacau. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus model mangsa pemangsa kacau. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menganalisis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus model mangsa pemangsa kacau</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menganalisis dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus model mangsa pemangsa kacau. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menganalisis bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menganalisis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus model mangsa pemangsa kacau diambil kasus yang memuat menganalisis, lalu menganalisis dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menganalisis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menganalisis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus model mangsa pemangsa kacau. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus model mangsa pemangsa kacau dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menganalisis, kekeliruan khas pembaca adalah tertukar antara menganalisis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus model mangsa pemangsa kacau. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus model mangsa pemangsa kacau</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus model mangsa pemangsa kacau, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus model mangsa pemangsa kacau yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus model mangsa pemangsa kacau. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus model mangsa pemangsa kacau. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus model mangsa pemangsa kacau.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus model mangsa pemangsa kacau</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus model mangsa pemangsa kacau umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus model mangsa pemangsa kacau diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus model mangsa pemangsa kacau. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus model mangsa pemangsa kacau dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus model mangsa pemangsa kacau. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus model mangsa pemangsa kacau</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus model mangsa pemangsa kacau, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus model mangsa pemangsa kacau diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus model mangsa pemangsa kacau. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus model mangsa pemangsa kacau dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan buku teks sistem dinamik nonlinier, persamaan diferensial, dan kekacauan yang dipetakan sesuai topik pada Bab 1 hingga Bab 18.</p>
+<ul>
+<li>Strogatz, S. H. (2024). <em>Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering</em> (3rd ed., Ch. 9 Lorenz Equations &amp; Ch. 10 One-Dimensional Maps). CRC Press / Chapman &amp; Hall.</li>
+<li>Boyce, W. E., &amp; DiPrima, R. C. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (Ch. 9 Nonlinear Differential Equations and Stability). Wiley.</li>
+</ul>
 </details>
