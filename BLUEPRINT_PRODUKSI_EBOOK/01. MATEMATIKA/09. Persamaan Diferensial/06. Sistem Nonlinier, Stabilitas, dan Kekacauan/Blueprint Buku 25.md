@@ -124,13 +124,13 @@
 </details>
 <details>
 <summary><h3>B. Contoh kasus</h3></summary>
-<p><strong>Catatan:</strong> Menganalisis bifurkasi saddle-node pada model transendental dx/dt = r - x + e^{-x}.</p>
+<p><strong>Catatan:</strong> Menganalisis bifurkasi saddle-node pada model transendental dx/dt = r + x - e^x (sebagai kontras terhadap r - x + e^{-x} yang tidak berbifurkasi).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu mencari nilai kritis r_c dari garis singgung kurva eksponensial.</p>
-<h4>Poin bahasan</h4><p>f(x; r) = r - x + e^{-x}; f'(x) = -1 - e^{-x}.</p>
+<h4>Poin bahasan</h4><p>f(x; r) = r + x - e^x; f'(x) = 1 - e^x.</p>
 <h4>Definisi &amp; notasi</h4><p>Bila f'(x) tidak pernah nol, tidak ada saddle-node. Untuk melihat lipatan, gunakan f(x; r) = r + x - e^x.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada f(x; r) = r + x - e^x: setel f'(x) = 1 - e^x = 0 -&gt; x_c = 0; substitusi ke f(0; r_c) = 0.</p>
-<h4>Contoh &amp; latihan</h4><p>Dari f'(x) = 1 - e^x = 0 didapat x_c = 0. Substitusi ke r_c + 0 - e^0 = 0 menghasilkan r_c = 1. Uji d^2f/dx^2 = -e^0 = -1 &lt; 0 dan df/dr = +1 &gt; 0 (berlawanan tanda). Maka dua titik setimbang lahir untuk r &gt; 1! Latihan: Berapa banyak titik setimbang saat r = 0 dan r = 2? Kunci: Saat r = 0 tidak ada akar; saat r = 2 ada dua akar (satu negatif stabil, satu positif tak stabil; cek tanda f di x=0: f(0)=1&gt;0, f(-3)=-1-e^{-3}&lt;0, f(2)=4-e^2&lt;0).</p>
+<h4>Contoh &amp; latihan</h4><p>Dari f'(x) = 1 - e^x = 0 didapat x_c = 0. Substitusi ke r_c + 0 - e^0 = 0 menghasilkan r_c = 1. Uji d^2f/dx^2 = -e^0 = -1 &lt; 0 dan df/dr = +1 &gt; 0 (berlawanan tanda). Maka dua titik setimbang lahir untuk r &gt; 1! Latihan: Berapa banyak titik setimbang saat r = 0 dan r = 2? Kunci: Saat r = 0 tidak ada akar; saat r = 2 ada dua akar (satu negatif tak stabil dengan f' &gt; 0, satu positif stabil dengan f' &lt; 0; verifikasi tanda f: f(-3)=-1-e^{-3}&lt;0, f(0)=1&gt;0, f(2)=4-e^2&lt;0).</p>
 <h4>Batas Cakupan</h4><p>Contoh saddle-node non-polinomial dengan fungsi eksponensial.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 3.1.</p>
 <h4>Kesalahan umum</h4><p>Mengira saddle-node hanya dapat terjadi pada persamaan kuadrat murni.</p>
@@ -283,7 +283,7 @@
 <h4>Poin bahasan</h4><p>Cabang non-nol memenuhi r + x^2 - x^4 = 0, yaitu x^2 = (1 +/- sqrt(1 + 4r)) / 2.</p>
 <h4>Definisi &amp; notasi</h4><p>Diskriminan 1 + 4r = 0 memberikan r_s = -1/4 = -0,25 sebagai tempat lahirnya dua pasangan titik setimbang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Evaluasi jumlah titik setimbang untuk r &lt; -0,25, -0,25 &lt; r &lt; 0, dan r &gt; 0.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk r = -0,2: x^2 = (1 +/- sqrt(0,2))/2 ≈ 0,724 dan 0,276 -&gt; ada 5 titik setimbang (0 stabil, +/-0,525 tak stabil, +/-0,851 stabil)! Untuk r &gt; 0 hanya tersisa 3 titik (0 tak stabil, +/- cabang luar stabil). Latihan: Pada rentang r berapa terjadi bistabilitas antara x=0 dan cabang luar? Kunci: Pada -0,25 &lt; r &lt; 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = -0,2: x^2 = (1 +/- sqrt(0,2))/2 ≈ 0,724 dan 0,276 -&gt; ada 5 titik setimbang (0 stabil, +/-0,526 tak stabil, +/-0,851 stabil)! Untuk r &gt; 0 hanya tersisa 3 titik (0 tak stabil, +/- cabang luar stabil). Latihan: Pada rentang r berapa terjadi bistabilitas antara x=0 dan cabang luar? Kunci: Pada -0,25 &lt; r &lt; 0.</p>
 <h4>Batas Cakupan</h4><p>Bistabilitas dan histeresis pada garpu subkritis orde lima.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan kestabilan di Subbab D. Sumber: Strogatz (2024), Ch. 3.4.</p>
 <h4>Kesalahan umum</h4><p>Mengira sistem kembali ke x=0 segera begitu r diturunkan sedikit di bawah 0.</p>
@@ -1009,7 +1009,7 @@
 <h4>Poin bahasan</h4><p>Soal 1: dx/dt = r + x^2 - 2x. Soal 2: dx/dt = r - x^2 + 6x. Soal 3: dx/dt = r + x - ln(x+1) (x &gt; -1).</p>
 <h4>Definisi &amp; notasi</h4><p>Ketiganya merupakan variasi saddle-node dengan pergeseran pusat maupun fungsi non-polinomial.</p>
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan f' = 0 -&gt; x_c, substitusi ke f = 0 -&gt; r_c, lalu uji nilai f pada satu sisi r_c.</p>
-<h4>Contoh &amp; latihan</h4><p>Penyelesaian Soal 1: f' = 2x - 2 = 0 -&gt; x_c = 1; r_c + 1 - 2 = 0 -&gt; r_c = 1. Untuk r &lt; 1 muncul dua akar! Latihan: Selesaikan Soal 2 dan Soal 3 secara mandiri sebelum membuka Subbab D! Kunci: Soal 2: x_c = 3, r_c = -9 (dua akar di r &gt; -9). Soal 3: f' = 1 - 1/(x+1) = 0 -&gt; x_c = 0, r_c = 0 (dua akar di r &gt; 0).</p>
+<h4>Contoh &amp; latihan</h4><p>Penyelesaian Soal 1: f' = 2x - 2 = 0 -&gt; x_c = 1; r_c + 1 - 2 = 0 -&gt; r_c = 1. Untuk r &lt; 1 muncul dua akar! Latihan: Selesaikan Soal 2 dan Soal 3 secara mandiri sebelum membuka Subbab D! Kunci: Soal 2: x_c = 3, r_c = -9 (dua akar di r &gt; -9). Soal 3: f' = 1 - 1/(x+1) = 0 -&gt; x_c = 0, r_c = 0 (dua akar di r &lt; 0).</p>
 <h4>Batas Cakupan</h4><p>Latihan dasar saddle-node satu parameter.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 14 menuju soal dua parameter di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
 <h4>Kesalahan umum</h4><p>Lupa memeriksa domain x &gt; -1 pada fungsi logaritma Soal 3.</p>
@@ -1048,7 +1048,7 @@
 <h4>Poin bahasan</h4><p>Verifikasi: f(x_c; r_c) = 0, f'(x_c; r_c) = 0, f''(x_c) != 0, f_r(x_c; r_c) != 0.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada Soal 3 (ln), f''(x) = 1/(x+1)^2 = +1 &gt; 0 di x_c = 0 sehingga kurva berbentuk mangkuk terbuka ke atas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa kedua sisi r_c untuk memastikan jumlah akar berubah tepat dari 0 ke 2.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada Soal 3 saat r = 0: f(x) = x - ln(x+1) &gt;= 0 (hanya nol di x = 0). Saat r = -0,1: f(0) = -0,1 &lt; 0 sedangkan f(-0,5) ≈ +0,19 &gt; 0 dan f(1) ≈ +0,21 &gt; 0 -&gt; jadi 2 akar lahir untuk r &lt; 0! Catatan koreksi penting: bila fungsi adalah r + x - ln(x+1), dua akar lahir pada r &lt; 0 (karena f_r=+1 dan f''=+1 sama tanda!). Latihan: Mengapa uji numerik di r = -0,1 sangat penting? Kunci: Untuk menangkap kesalahan tanda sisi kemunculan dua akar dengan segera.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Soal 3 saat r = 0: f(x) = x - ln(x+1) &gt;= 0 (hanya nol di x = 0). Saat r = -0,1: f(0) = -0,1 &lt; 0 sedangkan f(-0,5) ≈ +0,09 &gt; 0 dan f(1) ≈ +0,21 &gt; 0 -&gt; jadi 2 akar lahir untuk r &lt; 0! Catatan koreksi penting: bila fungsi adalah r + x - ln(x+1), dua akar lahir pada r &lt; 0 (karena f_r=+1 dan f''=+1 sama tanda!). Latihan: Mengapa uji numerik di r = -0,1 sangat penting? Kunci: Untuk menangkap kesalahan tanda sisi kemunculan dua akar dengan segera.</p>
 <h4>Batas Cakupan</h4><p>Koreksi teliti arah sisi dua akar via uji numerik.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 3.1.</p>
 <h4>Kesalahan umum</h4><p>Melewatkan uji numerik di satu titik sampel sehingga keliru tanda &gt; atau &lt; untuk sisi dua akar.</p>
