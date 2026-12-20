@@ -839,7 +839,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: misalkan $\omega_1 = 2\text{ rad/s}$ dan $\omega_2 = 2{,}2\text{ rad/s}$. Maka pembawa $\omega_{\text{avg}} = 2{,}1\text{ rad/s}$ dan selubung $\omega_{\text{beat}} = 0{,}1\text{ rad/s}$. Di $t = \pi / 0{,}2 \approx 15{,}7\text{ s}$, $\cos(0{,}1 t) = 0$ sehingga massa 1 diam sementara massa 2 berayun maksimum! Latihan: tulis bentuk selubung untuk $x(t) = \frac{1}{2}(\cos t + \cos 1{,}2t)$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interpretasi trigonometri solusi tertutup tanpa analisis numerik energi penuh.</p>
   <h4>Keterkaitan</h4><p>Memperluas hasil mode normal Bab 7B ke fenomena fisika klasik dua pendulum/pegas terkopel.</p>
-  <h4>Kesalahan umum</h4><p>Menulis periode layangan sebagai $2\pi/(\omega_2 - \omega_1)$ tanpa memperhatikan bahwa puncak selubung muncul baik pada $+1$ maupun $-1$.</p>
+  <h4>Kesalahan umum</h4><p>Menulis periode layangan sebagai $2\pi/\omega_{\text{beat}} = 4\pi/(\omega_2 - \omega_1)$ tanpa memperhatikan bahwa puncak selubung muncul baik pada $+1$ maupun $-1$, atau menyamakan waktu transfer energi satu arah $t_{\text{tr}} = \pi/(\omega_2 - \omega_1)$ dengan satu periode layangan penuh.</p>
   </details>
 
   <details>
