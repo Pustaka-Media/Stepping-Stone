@@ -2,5511 +2,2872 @@
 
 <h2>Daftar Bab Buku 07</h2>
 
-<p><strong>Batas Cakupan:</strong> Animasi 3D (keyframe, interpolation, rigging: skeleton, bone, skinning; weight paint); aplikasi (game, film, iklan). TIDAK membahas karakter detail (dibahas di Buku 08)</p>
+<p><strong>Batas Cakupan:</strong> Animasi 3D (keyframe, interpolation, Graph Editor/F-Curve, Euler/Gimbal Lock/Quaternion, prinsip gerak mekanis dasar, rigging: skeleton, armature, bone roll, FK/IK, solver analitik &amp; iteratif, constraints, space switching, driver, skinning LBS &amp; DQS, weight painting, corrective shape keys dasar &amp; helper bones, baking, serta ekspor glTF/FBX untuk game, film, dan iklan). <strong>Di luar cakupan:</strong> siklus jalan/lari karakter &amp; animasi wajah/lip sync (Buku 08), simulasi kain/rambut/rigid body/fluida (Buku 09), motion capture &amp; retargeting (Buku 10), serta rendering/pencahayaan Cycles/Eevee/Lumen (Buku 11).</p>
+
+<p><strong>Standar Produksi:</strong> 18 bab, 91 subbab, Bahasa Indonesia penuh, contoh numerik terverifikasi pada setiap subbab, serta rujukan buku teks dan spesifikasi resmi.</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</h2></summary>
+<summary><h2>Bab 1: Ruang Lingkup Animasi 3D, Laju Frame, dan Pipa Waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab pembuka ini memetakan batas bahasan Animasi 3D: Keyframe dan Rigging pada bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia. Pembaca membangun kerangka waktu diskrit berbasis FPS, membedakan evaluasi waktu di film, iklan, dan game real-time, lalu menetapkan posisi buku ini terhadap animasi karakter detail (Buku 08), simulasi fisika (Buku 09), motion capture (Buku 10), dan rendering (Buku 11).</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Peta Cakupan Keyframe dan Rigging terhadap Buku Terkait</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memisahkan materi inti keyframe serta rigging dari materi buku tetangga agar rancangan proyek tidak melebar ke luar batas teknis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Pilar animasi transformasi mencakup keyframe, interpolasi, Graph Editor/F-Curve, serta rotasi Euler dan Quaternion.</li>
+    <li>Pilar rigging mencakup hierarki skeleton/armature, bone roll, FK, IK, constraints, space switching, dan driver.</li>
+    <li>Pilar deformasi mencakup skinning Linear Blend Skinning (LBS), Dual Quaternion Skinning (DQS), weight painting, serta corrective shape keys dasar.</li>
+    <li>Di luar cakupan: walk/run cycle karakter dan lip sync wajah (Buku 08), simulasi kain/rambut/fluida (Buku 09), motion capture (Buku 10), serta rendering/pencahayaan (Buku 11).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah tim iklan produk membutuhkan animasi lengan robot membuka kemasan selama 4 detik lalu merender pantulan logam. Tugas memetakan keyframe engsel, membangun IK lengan, dan melukis bobot kabel masuk cakupan Buku 07; pengaturan ray tracing shader logam dialihkan ke Buku 11. Latihan: klasifikasikan 6 tugas berikut ke Buku 07 atau buku tetangga: (1) perbaikan gimbal lock bahu, (2) simulasi selendang tertiup angin, (3) ekspor glTF 30 FPS, (4) siklus lari dua kaki, (5) pembuatan pole vector siku, dan (6) retargeting data BVH.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi pijakan seluruh Bab 2–Bab 18 serta antarmuka teknis ke Buku 08 dan Buku 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur simulasi dinamika atau ekspresi wajah penuh ke tahap rigging dasar sehingga anggaran waktu dan jumlah node rig membengkak sebelum transformasi utama stabil.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Laju Frame (FPS), Timecode, dan Konversi Waktu ke Frame</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengonversi durasi detik menjadi indeks frame eksak serta memahami implikasi laju 24, 25, 30, dan 60 FPS pada penjadwalan keyframe.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Laju 24 FPS lazim di film bioskop; 25 FPS di siaran PAL; 30 FPS di iklan/video web; 60 FPS di game kompetitif.</li>
+    <li>Rumus konversi dasar: nomor_frame = frame_awal + (t * FPS) untuk t dalam detik, dengan indeks awal 0 atau 1 sesuai standar DCC.</li>
+    <li>Perbedaan indeks frame awal 0 (engine game seperti glTF/Unity tertentu) dan frame awal 1 (Blender/Maya) dapat menggeser durasi 1 frame bila tidak disepakati.</li>
+    <li>Konversi antar-FPS memerlukan resampling kurva atau penyesuaian kunci pada sub-frame agar tempo gerak tidak memendek atau memanjang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Klip iklan berdurasi 3,5 detik pada 24 FPS dimulai dari frame 1. Jumlah total frame penuh adalah 3,5 * 24 = 84 frame, sehingga rentang frame adalah 1 sampai 84 (bila indeks mulai 0 maka 0 sampai 83). Jika klip yang sama diekspor ke game 60 FPS, keyframe di frame 13 (t = 12/24 = 0,5 detik) berpindah ke t = 0,5 * 60 = 30, yaitu frame 31 (basis 1). Latihan: hitung frame tujuan (basis 1) di 30 FPS dan 60 FPS untuk ketukan 1,25 detik dan 2,4 detik dari proyek 24 FPS.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menentukan sumbu waktu t pada Bab 3 (keyframe), Bab 4 (interpolasi), dan Bab 17 (baking serta ekspor glTF/FBX).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap 1 detik pada 24 FPS sama dengan frame 1 ke frame 24 padahal selisihnya hanya 23 interval (23/24 = 0,958 detik); satu siklus detik penuh berakhir di frame 25 (basis 1) untuk loop yang mulus.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Evaluasi Waktu Kontinu vs Sampling Diskrit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan penyimpanan waktu kontinu (detik/kurva) dari sampling diskrit (frame tetap) beserta dampak motion aliasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Representasi kontinu mengevaluasi fungsi f(t) pada sembarang nilai real t, ideal untuk perubahan delta time pada mesin game.</li>
+    <li>Sampling diskrit mengambil nilai pada titik t_k = k / FPS, digunakan saat ekspor baked animation dan pemutaran film.</li>
+    <li>Menurut batas Nyquist, frekuensi gerak di atas FPS / 2 tampak bergetar atau berbalik arah (wagon-wheel effect).</li>
+    <li>Sub-stepping atau interpolasi runtime mengatasi perbedaan antara laju pembaruan fisika/animasi dan laju render layar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah baling-baling berputar 15 putaran per detik (15 Hz) direkam pada 24 FPS (batas Nyquist = 12 Hz). Dalam satu frame (1/24 detik), baling-baling berputar 15/24 = 0,625 putaran (225 derajat), yang tampak sebagai rotasi mundur -135 derajat per frame (-9 Hz). Agar gerak terbaca searah tanpa aliasing sudut ekstrem, laju putar harus &lt;= 12 Hz atau FPS dinaikkan di atas 30 FPS. Latihan: hitung sudut tempuh per frame dan sudut tampak aliasing jika roda berputar 20 Hz pada 30 FPS.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar pemilihan laju baking pada Bab 17 dan pembacaan F-Curve pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengekspor baked animation pada 12 FPS untuk ayunan pedang cepat sehingga gerak di mesin 60 FPS terasa patah meski runtime sudah melakukan lerp antarsampel.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Frame-Rate Independence dan Delta Time di Game Real-Time</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung kemajuan waktu animasi yang konsisten pada perangkat dengan laju render berbeda memakai delta time.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pembaruan waktu memakai akumulasi t += dt, bukan penambahan tetap t += 1/60.</li>
+    <li>Waktu ternormalisasi u = clamp((t - t0) / (t1 - t0), 0, 1) memisahkan durasi klip dari laju layar.</li>
+    <li>Peluruhan eksponensial untuk blending halus memakai faktor 1 - exp(-lambda * dt), bukan faktor konstanta per frame.</li>
+    <li>Lonjakan dt (frame spike) saat pindah tab atau beban GPU berat perlu dibatasi (clamping) agar tidak melompati event keyframe.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah animasi membuka pintu berdurasi 0,8 detik. Pada perangkat A (60 FPS, dt = 1/60 = 0,0167 detik), setelah 18 frame nilai t = 18 * 0,0167 = 0,30 detik dan u = 0,30 / 0,8 = 0,375. Pada perangkat B (30 FPS, dt = 1/30 = 0,0333 detik), setelah 9 frame nilai t = 9 * 0,0333 = 0,30 detik dan u tetap 0,375. Latihan: hitung nilai faktor lerp frame-rate independent 1 - exp(-6 * dt) untuk dt = 1/60 dan dt = 1/30, lalu buktikan bahwa 2 langkah di 60 FPS setara dengan 1 langkah di 30 FPS.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menghubungkan teori kurva Bab 4 dengan eksekusi glTF di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus p = lerp(p, target, 0.1) setiap frame; pada 120 FPS objek bergerak dua kali lebih cepat daripada pada 60 FPS.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Standar Penamaan, Satuan Dunia, dan Disiplin Skala</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging.</p>
+  <p>Pembaca mampu menetapkan konvensi satuan meter, sumbu atas (+Y atau +Z), serta penamaan node sebelum memulai rigging.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Blender memakai sumbu atas +Z (right-handed), sedangkan glTF dan banyak engine game memakai +Y up (right-handed) atau +Y up left-handed.</li>
+    <li>Satuan panjang standar pipeline 3D modern adalah 1 unit = 1 meter untuk menjaga konsistensi solver IK dan fisika.</li>
+    <li>Skala objek dan armature wajib diterapkan (apply scale menjadi 1,1,1) sebelum skinning agar matriks deformasi tidak terdistorsi.</li>
+    <li>Konvensi penamaan simetris (.L/.R atau _L/_R) mengaktifkan pencerminan pose, weight painting, dan otomasi skrip audit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah objek produk memiliki dimensi tinggi 0,25 m di CAD namun diimpor sebagai 25 unit (sentimeter) ke DCC berskala meter. Faktor koreksi skala adalah 0,01. Jika tinggi pintu 2,0 m diimpor tanpa apply scale (scale = 0,01), jarak IK target 1,8 m di ruang lokal akan terbaca 180 unit sebelum konversi. Latihan: rancang matriks transformasi pemetaan sumbu dari Blender (+X kanan, +Y depan, +Z atas) ke glTF (+X kanan, +Y atas, -Z depan) dan terapkan ke titik (2, 5, 3).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: animasi 3D: Keyframe dan Rigging untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Prasyarat langsung bagi Bab 2 (transformasi matriks), Bab 8 (rest pose), dan Bab 17 (ekspor glTF/FBX).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan non-uniform scale (misalnya 1, 2, 1) pada parent armature sehingga anak tulang mengalami shear saat berotasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h2></summary>
+<summary><h2>Bab 2: Transformasi 3D, Sistem Koordinat, dan Hierarki Matriks</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Salah tafsir yang lazim mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini meletakkan fondasi aljabar linear animasi 3D: vektor, titik, koordinat homogen 4x4, urutan perkalian TRS, serta propagasi matriks lokal ke dunia di sepanjang pohon parent-child. Semua perilaku keyframe, constraint, dan skinning bertumpu pada persamaan bab ini.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>A. Koordinat Homogen 4x4 untuk Translasi, Rotasi, dan Skala</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu menulis matriks translasi T, rotasi R, dan skala S dalam bentuk 4x4 homogen dan menerapkannya pada titik maupun vektor arah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok hubungan dasar animasi 3D (keyframe pada subbab ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Titik ditulis dengan komponen keempat w = 1 sehingga terpengaruh translasi; vektor arah memakai w = 0 sehingga bebas translasi.</li>
+    <li>Matriks translasi T(tx, ty, tz) menyimpan pergeseran pada kolom keempat (konvensi vektor kolom).</li>
+    <li>Matriks rotasi R adalah matriks ortogonal (R^T * R = I dan det(R) = +1) sehingga menjaga panjang vektor dan sudut.</li>
+    <li>Matriks skala diagonal S(sx, sy, sz) memperbesar atau memperkecil sumbu lokal; skala negatif membalik orientasi normal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diberikan titik P = (2, 1, 0, 1)^T dan vektor arah V = (2, 1, 0, 0)^T. Dengan translasi T(5, -2, 3), hasil T * P = (7, -1, 3, 1)^T, sedangkan T * V = (2, 1, 0, 0)^T tidak berubah. Jika S(2, 3, 1) diterapkan lebih dahulu lalu T(5, -2, 3), maka S * P = (4, 3, 0, 1)^T dan T * S * P = (9, 1, 3, 1)^T. Latihan: hitung matriks T * S untuk titik (1, -1, 4, 1)^T dan bandingkan dengan urutan terbalik S * T.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dipakai langsung dalam penurunan forward kinematics (Bab 10) dan Linear Blend Skinning (Bab 13).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan w = 1 saat mentransformasikan vektor normal atau arah tulang sehingga ikut tergeser oleh nilai translasi matriks.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>B. Urutan Perkalian TRS dan Sifat Non-Komutatif Matriks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membuktikan secara numerik mengapa urutan M = T * R * S berbeda dari S * R * T atau R * T * S.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung animasi 3D (keyframe pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pada konvensi vektor kolom (M * p), transformasi paling kanan dieksekusi lebih dahulu terhadap titik p.</li>
+    <li>Urutan standar TRS berarti titik diskalakan di ruang lokal, diputar di sekitar pivot lokal, lalu digeser ke posisi dunia.</li>
+    <li>Urutan R * T mengorbitkan objek mengelilingi titik asal dunia pada radius sepanjang vektor T.</li>
+    <li>Non-uniform scale di atas rotasi memicu kemiringan (shearing) pada objek anak karena sumbu skala induk tidak sejajar dengan sumbu anak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ambil titik P = (1, 0, 0, 1)^T, translasi T(3, 0, 0), dan rotasi Rz(90 derajat) yang memetakan (x, y) ke (-y, x). Dengan M1 = T * Rz: Rz * P = (0, 1, 0, 1)^T, lalu T memberi (3, 1, 0, 1)^T. Dengan M2 = Rz * T: T * P = (4, 0, 0, 1)^T, lalu Rz memberi (0, 4, 0, 1)^T. Jarak Euclidean kedua hasil adalah sqrt((3-0)^2 + (1-4)^2) = sqrt(18) = 4,243 unit. Latihan: ulangi perhitungan untuk P = (0, 2, 0, 1)^T dengan Rx(90 derajat) dan T(0, 0, 4).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Salah tafsir yang lazim mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai animasi 3D (keyframe dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjelaskan perilaku orbit pivot di Bab 3 dan jebakan non-uniform scale di Bab 8 serta Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengekstrak sudut rotasi dari matriks yang mengandung shear akibat skala tak seragam induk lalu menerapkannya langsung ke channel rotasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>C. Ruang Lokal, Ruang Induk (Parent), dan Ruang Dunia</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan koordinat Local, Parent, dan World serta menghitung konversi antar-ruang dengan invers matriks.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang animasi 3D (keyframe dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Channel keyframe (location, rotation, scale) sebuah objek atau tulang disimpan relatif terhadap ruang induk (Parent Space).</li>
+    <li>Matriks dunia diperoleh melalui perkalian berantai W_child = W_parent * L_child.</li>
+    <li>Untuk memindahkan objek ke posisi dunia target W_target tanpa mengubah induk, matriks lokal barunya adalah L_child = inv(W_parent) * W_target.</li>
+    <li>Konsep ini menjadi dasar matematika space switching dan constraint Child Of di rigor produksi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tulang bahu (parent) berada di posisi dunia (2, 4, 0) tanpa rotasi (W_parent = T(2, 4, 0)). Target posisi dunia untuk siku (child) adalah W_target = T(5, 3, 1). Invers W_parent adalah T(-2, -4, 0). Jadi L_child = T(-2, -4, 0) * T(5, 3, 1) = T(3, -1, 1). Latihan: jika parent berotasi Rz(90 derajat) di posisi (2, 4, 0), hitung invers W_parent (gunakan R^T dan -R^T * t) lalu temukan L_child untuk target dunia (5, 4, 1).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Fondasi utama hierarki skeleton (Bab 8), IK target (Bab 11), dan space switching (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin nilai translasi World Space langsung ke channel lokal objek berinduk sehingga posisinya terlempar sebesar offset dan rotasi induk.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>D. Normal Matrix dan Inverse-Transpose untuk Deformasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu menjelaskan mengapa vektor normal permukaan ditransformasikan oleh (M_3x3^-1)^T alih-alih matriks M_3x3 biasa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam animasi 3D (keyframe dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Vektor singgung (tangent) u ditransformasikan oleh M_3x3, sedangkan normal n wajib mempertahankan syarat ortogonalitas n^T * u = 0.</li>
+    <li>Jika skala tak seragam S(2, 1, 1) dipakai langsung pada n = (1, 1, 0), normal ikut memanjang di sumbu X dan tidak lagi tegak lurus permukaan.</li>
+    <li>Dengan N = (M_3x3^-1)^T, hasil n' = N * n tetap memenuhi (n')^T * (M_3x3 * u) = n^T * M^-1 * M * u = 0.</li>
+    <li>Untuk transformasi rigid murni (rotasi dan translasi saja), N = R sehingga tidak memerlukan invers matriks.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem skinning mengikat mesh ke rig lewat bobot verteks pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bidang miring memiliki vektor singgung u = (1, -1, 0)^T dan normal n = (1, 1, 0)^T (uji: n^T * u = 0). Terapkan skala S = diag(2, 1, 1). Vektor singgung baru u' = S * u = (2, -1, 0)^T. Jika salah memakai S pada n, diperoleh (2, 1, 0)^T dengan dot product 2*2 + (-1)*1 = 3 != 0. Dengan inverse-transpose N = diag(0.5, 1, 1), diperoleh n' = (0.5, 1, 0)^T dengan dot product 2*0.5 + (-1)*1 = 0 (setelah normalisasi: (0.447, 0.894, 0)). Latihan: hitung normal baru untuk S = diag(3, 1, 2) dan n = (1, 1, 1)^T.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjaga keabsahan arah shading ketika mesh dideformasi oleh bone scaling di Bab 13 dan Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan matriks skinning LBS secara langsung pada normal tanpa normalisasi atau inverse-transpose saat tulang memakai squash-and-stretch.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pivot Point, Offset Transform, dan Zero-Out Pose</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang node offset agar kontroler animasi memiliki nilai kanal istirahat (0, 0, 0) tanpa kehilangan orientasi dunia.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Pivot point adalah pusat rotasi dan skala lokal; pintu membutuhkan pivot di engsel, bukan di pusat geometri.</li>
+    <li>Pola hierarchy Offset Group / Rest Transform memisahkan transformasi posisi awal dari channel animasi kontroler.</li>
+    <li>Saat animator mereset rig (Alt+G/Alt+R/Alt+S di Blender atau reset ke 0 di Maya), objek kembali tepat ke rest pose.</li>
+    <li>Dalam glTF dan format game, node hierarki tambahan menambah sedikit biaya CPU namun mempermudah penyesuaian rig.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kontroler tuas mesin dipasang pada posisi dunia (4, 1.5, -2) dengan sudut awal miring Rx = 30 derajat. Bila disimpan langsung di kontroler, nilai reset 0 akan melompatkan tuas ke (0, 0, 0) datar. Dengan parent Offset pada T(4, 1.5, -2) * Rx(30 derajat) dan child Control pada L = I, nilai kanal animasi bersih: lokasi (0, 0, 0), rotasi (0, 0, 0), skala (1, 1, 1). Rotasi ayun +15 derajat cukup mengisi Rx = 15. Latihan: rancang pasangan matriks Offset dan Control untuk engsel jendela selebar 1,2 m yang bertumpu di tepi kiri x = -0,6 m.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami animasi 3D (keyframe, interpolation, rigging: skeleton, bone untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mendasari konsep Rest Pose vs Pose Mode pada Bab 8 dan orientasi sendi pada Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganimasikan tuas langsung dari transformasi dunia tak ter-offset sehingga nilai kurva F-Curve sulit dibaca, dicerminkan, atau direset.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h2></summary>
+<summary><h2>Bab 3: Keyframe, Blocking, Timing, dan Spacing</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah; Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini menghubungkan prinsip klasik animasi tradisional dengan struktur data keyframe digital. Fokusnya adalah penempatan pose ekstrem, breakdown, in-between, pemisahan timing vs spacing, serta disiplin blocking agar alur kerja produksi cepat direvisi.</p>
 
   <details>
-  <summary><h3>A. Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pose Key, Extreme, Breakdown, dan In-Between</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil animasi 3D (keyframe dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menyusun hierarki peran keyframe sehingga jumlah kunci minimal mampu menghasilkan gerak yang terbaca jelas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian animasi 3D (keyframe dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Key pose mendefinisikan momen penceritaan atau perubahan keadaan paling penting.</li>
+    <li>Extreme menandai titik terjauh sebuah lintasan (puncak lompatan atau titik terbawah pantulan).</li>
+    <li>Breakdown mengatur bagaimana tubuh atau objek berpindah dari satu extreme ke extreme berikutnya (busur gerak, urutan ayunan).</li>
+    <li>In-between adalah frame pengisi di antara key/breakdown yang sering dihasilkan interpolasi komputer atau dipoles manual.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada ayunan bandul selama 2 detik (24 FPS, frame 1–49): key/extreme kiri di frame 1 (-40 derajat), extreme kanan di frame 25 (+40 derajat), kembali ke kiri di frame 49 (-40 derajat). Dua breakdown berada di frame 13 (0 derajat, melaju ke kanan) dan frame 37 (0 derajat, melaju ke kiri). Dengan hanya 5 pose berlabel tersebut, seluruh 44 frame sisanya dapat dievaluasi oleh interpolasi kurva (Bab 4). Latihan: tentukan posisi frame key, extreme, dan breakdown untuk piston yang turun cepat (0,3 detik), diam (0,2 detik), lalu naik lambat (0,5 detik) pada 30 FPS.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok hubungan dasar animasi 3D (keyframe pada subbab ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi bahasa perencanaan visual sebelum membuat kurva di Bab 4 dan Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Meletakkan keyframe di setiap 2 frame sejak tahap blocking sehingga revisi timing sutradara memaksa animator menghapus puluhan kunci.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah</h3></summary>
+  <summary><h3>B. Perbedaan Timing dan Spacing dalam Angka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu membedakan timing (kapan pose terjadi) dari spacing (seberapa jauh objek berpindah per frame).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme animasi 3D (keyframe dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Timing adalah jumlah frame atau detik antar-event kunci; ia menentukan tempo, ritme, dan berat semu.</li>
+    <li>Spacing adalah jarak perubahan posisi atau sudut di antara dua frame berurutan; ia menentukan akselerasi dan deselerasi.</li>
+    <li>Dua klip dengan timing identik (misalnya 12 frame) dapat terasa sangat berbeda: linear terasa mekanis, ease-out terasa berat.</li>
+    <li>Pola spacing divisualisasikan pada chart timing tradisional atau motion path / onion skin di viewport 3D.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah balok bergeser dari x = 0 ke x = 10 m dalam 5 interval (frame 1 ke 6). Spacing linear memberi posisi [0, 2, 4, 6, 8, 10] dengan delta tetap 2 m/frame. Spacing slow-out kuadratik (x = 10 * u^2) memberi posisi pada u = [0, 0.2, 0.4, 0.6, 0.8, 1.0]: [0, 0.4, 1.6, 3.6, 6.4, 10.0] m dengan delta [0.4, 1.2, 2.0, 2.8, 3.6] m/frame. Timing sama-sama 5 frame, namun nuansa percepatannya kontras. Latihan: hitung daftar posisi dan delta per frame untuk slow-in x = 10 * (1 - (1 - u)^2).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Diterjemahkan ke fungsi easing pada Bab 4 dan manipulasi handle tangen di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyamakan jarak tempuh tinggi dengan timing lambat tanpa mengatur ulang spacing sehingga gerakan tampak melayang (floaty).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata</h3></summary>
+  <summary><h3>C. Stepped Blocking vs Spline Polish</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu menjalankan alur kerja bertahap dari mode stepped (constant) menuju spline (Bezier/auto) tanpa kehilangan kontrol.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan animasi 3D (keyframe dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Mode stepped menahan nilai keyframe konstan sampai kunci berikutnya sehingga pose dan timing dievaluasi bersih tanpa gangguan interpolasi.</li>
+    <li>Proses spline polish mengaktifkan kurva halus, kemudian membersihkan overshoot, drifting, dan frame mati.</li>
+    <li>Prinsip posing-on-twos (kunci di frame ganjil setiap 2 frame) lazim dipakai untuk gaya film/iklan terstilasi.</li>
+    <li>Dalam produksi game, animasi aksi cepat sering memakai stepped blocking singkat lalu langsung beralih ke linear/spline untuk uji responsivitas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dalam klip 1 detik (24 FPS), animator menaruh 4 pose blocking di frame 1, 7, 13, dan 19 dengan interpolasi Constant (stepped). Durasi tahan tiap pose adalah 6 frame (0,25 detik). Setelah disetujui, mode diubah ke Bezier dan ditambah 2 breakdown di frame 10 dan 16 agar lintasan membentuk busur. Total kunci naik hanya dari 4 menjadi 6, bukan 24. Latihan: identifikasi bagian klip pintu otomatis yang harus tetap memakai stepped selama blocking dan mana yang langsung siap masuk spline.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dukungan langsung untuk mode interpolasi Constant dan Bezier pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tweening menginterpolasi gerak antar keyframe, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langsung menyalakan auto-spline di awal pengerjaan sehingga tubuh/objek berayun tak sengaja saat pose diam (floating hold).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>D. Struktur Data Track, Channel, dan Keyframe</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu merancang struktur data animasi (time, value, interpolation, in/out tangent) untuk penyimpanan memori efisien.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang animasi 3D (keyframe dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Satu animasi terdiri atas banyak channel (misalnya location.x, rotation.y, scale.z).</li>
+    <li>Setiap keyframe menyimpan pasangan (t, v) serta metadata tangen masuk/keluar dan tipe interpolasi.</li>
+    <li>Pencarian sampel saat runtime memanfaatkan binary search O(log n) atau cursor hint O(1) untuk pemutaran berurutan.</li>
+    <li>Dalam glTF 2.0, array input menyimpan timestamp float32 terurut naik, sedangkan output menyimpan nilai vektor/quaternion.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sebuah klip 5 detik (30 FPS = 151 frame) memiliki 10 tulang. Bila setiap tulang menyimpan Translation (3 float), Rotation Quaternion (4 float), dan Scale (3 float) = 10 float (40 byte) per frame, data baked mentah membutuhkan 151 * 10 * 40 = 60.400 byte (~59 KB) ditambah array waktu 151 * 4 = 604 byte (total ~61.004 byte). Jika dikompresi ke 10 keyframe sparse saja, data turun menjadi 10 * 10 * 40 + 40 = 4.040 byte (hemat 93,4%). Latihan: hitung ukuran memori untuk 60 tulang, 30 FPS, durasi 12 detik.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menentukan efisiensi format ekspor dan ukuran buffer memori pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan channel statis (scale 1,1,1 yang tidak pernah berubah) pada setiap tulang dan setiap frame di ratusan klip game.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penanganan Moving Hold dan Eliminasi Drifting</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan tahanan pose mati (dead hold) dari moving hold serta mengunci nilai kanal saat kontak.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Dead hold memiliki nilai persis sama di dua keyframe berurutan sehingga gerak berhenti mendadak dan terasa kaku di layar.</li>
+    <li>Moving hold mempertahankan variasi posisi/rotasi sangat kecil (1–3%) searah momentum agar subjek tetap terasa hidup.</li>
+    <li>Overshoot tak disengaja akibat tangen Bezier otomatis dapat membuat bagian objek mundur atau menembus lantai (drifting).</li>
+    <li>Penggunaan tangen datar (flat/clamped) atau pemotongan nilai linear pada kontak mencegah penetrasi geometri.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tuas mekanis mencapai batas sudut 60 derajat di frame 20 dan harus bertahan hingga frame 36 sebelum kembali. Pada dead hold: frame 20 = 60,0 derajat, frame 36 = 60,0 derajat (tanpa getaran). Pada moving hold bermomentum: frame 20 = 60,0 derajat, frame 24 = 61,2 derajat (overshoot 2%), frame 36 = 60,3 derajat. Perubahan sudut kecil 0,9 derajat dalam 12 frame memberi kesan pegas mekanis tanpa merusak batas. Latihan: gambarkan posisi nilai untuk pintu baja yang memantul 1,5 derajat setelah menutup rapat di frame 15.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone untuk dipakai pada bab berikutnya, "Keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Diterapkan pada penyetelan tangen di Bab 5 dan prinsip follow-through mekanis di Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan dua keyframe bernilai 0 di antara dua keyframe besar memakai tangen auto-smooth sehingga kurva melesat ke bawah 0.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 4: Kurva Interpolasi: Constant, Linear, Bezier, Hermite, dan Spline</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah; Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini membedah matematika interpolasi di balik perangkat lunak 3D dan engine game. Pembaca menghitung sendiri hasil Constant, Linear, Smoothstep, Kubik Bezier, Hermite, serta Catmull-Rom untuk memahami trade-off antara akurasi, kehalusan kecepatan, dan risiko overshoot.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>A. Interpolasi Constant (Step) dan Linear (Lerp)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu menghitung nilai antara dari fungsi Step dan Lerp beserta batas turunan pertama (kecepatan) yang diskontinu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar animasi 3D (keyframe pada subbab ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Step menahan nilai p0 untuk seluruh 0 &lt;= u &lt; 1 dan melompat ke p1 tepat saat u = 1.</li>
+    <li>Lerp didefinisikan sebagai P(u) = (1 - u) * p0 + u * p1 dengan kecepatan konstan p1 - p0.</li>
+    <li>Lerp selalu berada dalam convex hull antara p0 dan p1 sehingga mustahil mengalami overshoot.</li>
+    <li>Titik sambungan dua segmen Lerp dengan kemiringan berbeda menghasilkan patahan kecepatan mendadak (hanya kontinu C0).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Diketahui keyframe p0 = 10 di t0 = 0 s dan p1 = 50 di t1 = 2 s. Pada t = 0,5 s, nilai u = 0,5 / 2 = 0,25. Dengan Step: P(0,5) = 10. Dengan Lerp: P(0,5) = 0,75 * 10 + 0,25 * 50 = 7,5 + 12,5 = 20. Kecepatan segmen konstan (50 - 10) / 2 = 20 unit/s. Latihan: hitung P(t) pada t = 1,2 s jika p0 = -15 dan p1 = 35 dengan durasi 2 s memakai Step dan Lerp.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar komparasi dengan kurva kubik di subbab berikutnya dan sampler STEP/LINEAR pada glTF (Bab 17).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai Lerp untuk ayunan kamera atau pintu iklan yang membutuhkan perlambatan di awal dan akhir sehingga gerak tampak robotik.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah</h3></summary>
+  <summary><h3>B. Easing Polinomial: Smoothstep dan Smootherstep</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu menurunkan dan mengevaluasi fungsi easing polinomial untuk menghasilkan akselerasi lembut tanpa parameter tangen tambahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme animasi 3D (keyframe dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Smoothstep: S(u) = 3u^2 - 2u^3, memiliki turunan nol di u = 0 dan u = 1 (kemiringan awal/akhir nol).</li>
+    <li>Smootherstep (Perlin): S2(u) = 6u^5 - 15u^4 + 10u^3, menjamin turunan pertama dan kedua nol di kedua ujung.</li>
+    <li>Polinomial easing mudah dievaluasi di GPU shader dan skrip runtime tanpa menyimpan handle tangen.</li>
+    <li>Keduanya bersifat monoton naik pada [0, 1] sehingga bebas overshoot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Evaluasi pada u = 0,25 untuk transisi dari p0 = 0 ke p1 = 100. Linear: 25,0. Smoothstep: 3(0,0625) - 2(0,015625) = 0,1875 - 0,03125 = 0,15625 -&gt; posisi 15,625. Smootherstep: 6(0,0009765625) - 15(0,00390625) + 10(0,015625) = 0,005859 - 0,058594 + 0,15625 = 0,103516 -&gt; posisi 10,352. Pada u = 0,5 semua bernilai 50. Latihan: hitung nilai Smoothstep dan Smootherstep pada u = 0,75 lalu periksa sifat simetri S(1 - u) = 1 - S(u).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Alternatif ringan bagi Bezier saat menganimasikan nilai skalar melalui driver (Bab 12).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, kekeliruan khas pembaca adalah tertukar antara animasi 3D (keyframe dan interpolation, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menginput u di luar rentang [0, 1] tanpa clamping sehingga polinomial kubik/kuintik melaju liar ke tak hingga.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>C. Kurva Kubik Bezier 1D (Channel Waktu-Nilai) dan 2D/3D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu menghitung titik kurva Bezier kubik dari empat titik kontrol serta membedakan Bezier parametrik dari F-Curve 1D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait animasi 3D (keyframe dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Rumus Bernstein: B(s) = (1-s)^3 P0 + 3(1-s)^2 s P1 + 3(1-s) s^2 P2 + s^3 P3 untuk s dalam [0, 1].</li>
+    <li>Dalam Graph Editor, P0 dan P3 adalah keyframe, sedangkan P1 dan P2 adalah posisi handle kanan P0 dan handle kiri P3.</li>
+    <li>Untuk F-Curve (sumbu X adalah waktu), pencarian nilai s dari waktu target t memerlukan inversi X(s) = t (misalnya Newton-Raphson atau bisection).</li>
+    <li>Handle yang melewati waktu keyframe tetangga membuat kurva melipat mundur dalam waktu (bukan fungsi tunggal).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung kurva Bezier dengan P0 = 0, P1 = 0, P2 = 100, P3 = 100 pada s = 0,5. Bobot Bernstein di s = 0,5 adalah [0,125, 0,375, 0,375, 0,125]. Jadi B(0,5) = 0 + 0 + 37,5 + 12,5 = 50. Jika P1 diubah menjadi 40 dan P2 menjadi 120 (overshoot handle), B(0,5) = 0 + 0,375*40 + 0,375*120 + 12,5 = 15 + 45 + 12,5 = 72,5. Latihan: hitung B(0,25) untuk P0=0, P1=20, P2=110, P3=100 dan identifikasi apakah nilai berada di luar [0, 100].</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Langsung digunakan pada manipulasi handle di Graph Editor (Bab 5).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap parameter kurva s selalu sama dengan waktu ternormalisasi u padahal handle horizontal tidak merata membuat kecepatan non-linear.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>D. Kurva Kubik Hermite dan Spesifikasi glTF CUBICSPLINE</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu mengevaluasi kurva Hermite memakai pasangan nilai dan tangen (p0, m0, p1, m1) sesuai format glTF 2.0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang animasi 3D (keyframe dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Basis Hermite: H00(u)=2u^3-3u^2+1, H10(u)=u^3-2u^2+u, H01(u)=-2u^3+3u^2, H11(u)=u^3-u^2.</li>
+    <li>Persamaan: P(u) = H00*p0 + H10*td*m0 + H01*p1 + H11*td*m1, dengan td = t1 - t0 (detik) menskalakan turunan terhadap waktu.</li>
+    <li>glTF 2.0 menyimpan tiga nilai per keyframe dalam mode CUBICSPLINE: [inTangent, value, outTangent].</li>
+    <li>Kesalahan mengalikan atau melupakan faktor td saat konversi Bezier ke Hermite merusak kelengkungan saat interval tidak seragam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diketahui t0 = 0, t1 = 2 s (td = 2 s), p0 = 0, p1 = 10, tangen awal m0 = 0, tangen akhir m1 = 0. Pada u = 0,5: H00=0,5, H10=0,125, H01=0,5, H11=-0,125. Nilai P(0,5) = 0,5*0 + 0 + 0,5*10 + 0 = 5. Sekarang ubah m0 = 10 dan m1 = 0: P(0,5) = 0,125 * 2 * 10 + 0,5 * 10 = 2,5 + 5 = 7,5. Latihan: hitung P(0,5) bila td = 0,5 s, p0 = 4, p1 = 12, m0 = 8, m1 = -4.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Sintesis sementara mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Format wajib bagi ekspor kurva non-linear ke glTF 2.0 pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan tangen m0 dan m1 dengan durasi segmen td ketika mengimplementasikan decoder CUBICSPLINE glTF.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>E. Spline Catmull-Rom, TCB, dan Mitigasi Overshoot</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung tangen otomatis Catmull-Rom serta menjelaskan risiko lonjakan (overshoot) pada loncatan interval tajam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai animasi 3D (keyframe dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tangen Catmull-Rom seragam pada titik k dihitung dari tetangganya: m_k = (p_{k+1} - p_{k-1}) / 2.</li>
+    <li>Bentuk tak seragam (centripetal, alpha = 0,5) mencegah munculnya loop atau cusp saat jarak waktu/nilai sangat timpang.</li>
+    <li>Spline TCB (Kochanek-Bartels) menambah kontrol Tension, Continuity, dan Bias untuk membentuk ketegangan kurva.</li>
+    <li>Alternatif bebas overshoot adalah interpolasi monotonik (Fritsch-Carlson / auto-clamped handles di Blender).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diberikan 4 titik nilai berjarak waktu sama: p0 = 0, p1 = 0, p2 = 10, p3 = 10. Tangen Catmull-Rom di p1 adalah m1 = (10 - 0) / 2 = 5, dan di p2 adalah m2 = (10 - 0) / 2 = 5. Evaluasi Hermite segmen [p1, p2] pada u = 0,25 (H00=0,84375, H10=0,140625, H01=0,15625, H11=-0,046875): P(0,25) = 0 + 0,140625*5 + 0,15625*10 - 0,046875*5 = 0,703 + 1,5625 - 0,234 = 2,031. Untuk p0=0, p1=0, p2=1, p3=100, m2 = 50 memicu overshoot parah di atas 1. Latihan: hitung nilai di u = 0,5 pada segmen p1=0, p2=1 dengan m1=0,5 dan m2=50.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi (game, film, iklan)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar algoritma Auto Clamped handle pada Graph Editor (Bab 5).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan Catmull-Rom seragam untuk jalur kaki yang berhenti menempel lantai sehingga telapak kaki tenggelam di bawah y = 0.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Contoh penerapan gagasan aplikasi (game, film, iklan)</h2></summary>
+<summary><h2>Bab 5: Graph Editor, F-Curve, dan Kontinuitas C0–C2</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (game, film, iklan); Salah tafsir yang lazim mengenai aplikasi (game, film, iklan); Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini menerjemahkan persamaan kurva menjadi keterampilan membaca serta menyunting F-Curve di Graph Editor. Pembaca menguji kontinuitas C0, C1, dan C2, mengontrol jenis tangen, mendiagnosis lonjakan akselerasi (pop), serta mengolah siklus perulangan dan noise.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Membaca Kurva Posisi, Kecepatan, dan Akselerasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (game, film, iklan).</p>
+  <p>Pembaca mampu menerjemahkan kemiringan (turunan pertama) dan kelengkungan (turunan kedua) F-Curve menjadi fenomena gerak nyata di layar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi (game dalam contoh penerapan gagasan aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Posisi adalah nilai vertikal kurva f(t); garis datar berarti objek diam terhadap channel tersebut.</li>
+    <li>Kecepatan adalah kemiringan tangen f'(t); kurva curam berarti cepat, perubahan tanda kemiringan berarti berbalik arah.</li>
+    <li>Akselerasi adalah kelengkungan f''(t); perubahan tajam pada sudut kurva terasa sebagai sentakan (jerk).</li>
+    <li>Membaca kurva secara terpisah per sumbu (X, Y, Z) mempercepat isolasi bug drift dibanding hanya menonton viewport.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Grafik posisi Y sebuah lift menunjukkan kenaikan dari 0 m ke 6 m pada t = 0–3 s, datar di 6 m pada t = 3–5 s, lalu turun ke 0 m pada t = 5–7 s. Kecepatan rata-rata naik = +2 m/s, diam = 0 m/s, turun = -3 m/s. Bila segmen turun memakai tangen curam di t = 5 s lalu datar di t = 7 s, benturan berhenti terasa lembut namun awal turun terasa mengentak. Latihan: tentukan rentang waktu dengan kecepatan negatif tertinggi dan titik balik akselerasi pada fungsi f(t) = t^3 - 6t^2 + 9t untuk t in [0, 4].</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (game, film, iklan). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan aplikasi (game, film, iklan)</li>
-    <li>Pokok hubungan dasar aplikasi (game pada subbab ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Prasyarat inspeksi kualitas kurva pada Bab 7 dan optimasi kurva pada Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (game, film, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motion capture merekam gerak aktor nyata); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengevaluasi kehalusan animasi hanya dari garis viewport (motion path) tanpa membuka kurva kecepatan untuk menemukan patahan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>B. Kontinuitas Geometris dan Parametris (C0, C1, C2)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memeriksa syarat kontinuitas C0 (posisi), C1 (kecepatan), dan C2 (akselerasi) di titik sambung dua segmen kurva.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (game dalam contoh penerapan gagasan aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>C0: nilai kiri dan kanan sama, f_-(t) = f_+(t); gagal C0 menimbulkan lompatan teleportasi.</li>
+    <li>C1: turunan pertama sama, f'_-(t) = f'_+(t); gagal C1 menimbulkan patahan sudut kecepatan mendadak (pop).</li>
+    <li>C2: turunan kedua sama, f''_-(t) = f''_+(t); dibutuhkan untuk gerak kamera iklan dan transisi kecepatan halus.</li>
+    <li>G1 hanya menyamakan arah tangen (bukan besar vektornya), sedangkan C1 menyamakan arah dan magnitudo.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua segmen bersambung di t = 1: kiri f1(t) = 2t^2 dan kanan f2(t) = 4t - 2. Uji C0: f1(1) = 2, f2(1) = 2 (lulus). Uji C1: f1'(1) = 4(1) = 4, f2'(1) = 4 (lulus). Uji C2: f1''(1) = 4, f2''(1) = 0 (gagal C2, terjadi perubahan percepatan mendadak 4 unit/s^2). Latihan: tentukan konstanta a dan b agar f2(t) = a(t-1)^2 + b(t-1) + 2 memenuhi C0, C1, dan C2 dengan f1(t) = 2t^2 di t = 1.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi (game, film, iklan) dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi metrik audit kelancaran transisi klip dan kamera pada Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap dua kurva sudah mulus hanya karena posisi titik keyframe terhubung rapat (C0) padahal kemiringan tangennya patah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>C. Tipe Handle Tangen: Aligned, Free, Vector, Auto, dan Auto Clamped</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memilih tipe handle tangen yang tepat untuk gerak benturan tajam, tahanan datar, dan kurva mulus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (game dalam contoh penerapan gagasan aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Aligned mengunci dua handle segaris agar C1 selalu terjaga sambil tetap mengizinkan panjang berbeda.</li>
+    <li>Free memisahkan arah kedua handle untuk mematahkan kecepatan (ideal pada pantulan bola di lantai).</li>
+    <li>Vector mengarah tepat ke keyframe tetangga untuk segmen lurus lokal tanpa mengubah tipe interpolasi global.</li>
+    <li>Auto Clamped menjaga kurva mulus sekaligus mendatar otomatis pada puncak/lembah untuk mencegah overshoot.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada bola memantul vertikal, ketinggian Y bernilai 4 m (frame 1), 0 m (frame 13), dan 2,5 m (frame 25). Jika frame 13 memakai handle Aligned datar, bola seolah berhenti melayang di lantai sebelum naik. Dengan handle Free, tangen masuk diarahkan turun tajam (kemiringan -0,67 m/frame) dan tangen keluar naik tajam (+0,42 m/frame) sehingga kontak lantai tajam dan meyakinkan. Latihan: sebutkan tipe handle terbaik untuk (a) pintu mengenai kusen, (b) puncak loncatan, dan (c) gerak konveyor tetap.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi (game, film, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Diterapkan langsung pada latihan mekanis Bab 7 dan penyuntingan pose Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai handle Free di puncak lintasan gravitasi (apeks) sehingga bola tampak berbelok patah di udara.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>D. Ekstrapolasi, Siklus Loop (Cycle), dan Seamless Seam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membuat perulangan gerak mulus tanpa jeda satu frame dengan menyamakan nilai serta tangen ujung siklus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (game dalam contoh penerapan gagasan aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Syarat loop sempurna: nilai frame awal = nilai frame akhir DAN tangen keluar frame awal = tangen masuk frame akhir.</li>
+    <li>Jika siklus berdurasi N interval (misalnya frame 1–25 untuk 24 FPS), pemutaran loop dijalankan pada rentang 1–24 agar frame 1 tidak tampil dua kali.</li>
+    <li>Mode Cycle with Offset menambahkan selisih nilai akhir-awal tiap putaran (berguna untuk roda berputar atau konveyor).</li>
+    <li>Mode Constant extrapolation menghentikan nilai di ujung kurva, sedangkan Linear meneruskan laju terakhir tanpa henti.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Roda gigi berputar 360 derajat dalam 24 frame. Keyframe 1 = 0 derajat (tangen keluar +15 deg/frame), keyframe 25 = 360 derajat (tangen masuk +15 deg/frame). Dengan mode Cycle with Offset, di frame 49 nilainya otomatis 720 derajat dan di frame 73 bernilai 1080 derajat. Jika diekspor sebagai loop, rentang ekspor adalah frame 1–24 (nilai frame 24 = 345 derajat, jarak ke 0/360 tepat 15 derajat). Latihan: hitung besar sudut pada frame 20 dan frame 50 bila periode 30 frame dengan putaran 180 derajat per siklus.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjamin siklus kipas, piston, dan idle prop mulus sebelum diekspor di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengekspor frame 1 sampai 25 sebagai loop sehingga nilai 0 derajat dan 360 derajat muncul berurutan dan menimbulkan jeda mikro (hitch).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Layering Kurva, Noise Prosedural, dan Simplifikasi Kunci</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan kurva utama dengan variasi mikro prosedural serta mereduksi kunci berlebih tanpa merusak siluet.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Layering animasi memisahkan gerak utama (base layer) dari getaran mesin atau goyangan tangan (additive layer).</li>
+    <li>Modifier Noise F-Curve menambahkan osilasi parametrik (amplitude, scale, phase) yang dapat dibekukan (bake) sebelum ekspor game.</li>
+    <li>Penyederhanaan kurva (Ramer-Douglas-Peucker / decimate keyframes) menghapus titik yang penyimpangannya di bawah toleransi epsilon.</li>
+    <li>Pembersihan kurva menjaga ukuran berkas glTF/FBX tetap kecil sekaligus memudahkan revisi manual.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kurva baked memiliki 5 titik berurutan (t, v): (0, 0), (1, 1.02), (2, 1.99), (3, 3.01), (4, 4.00). Garis lurus antara titik awal (0, 0) dan akhir (4, 4.00) adalah v = t. Penyimpangan maksimum titik tengah masing-masing: |1,02-1| = 0,02; |1,99-2| = 0,01; |3,01-3| = 0,01. Dengan toleransi epsilon = 0,05, ketiga kunci tengah aman dihapus sehingga 5 kunci terkompresi menjadi 2 kunci (pengurangan 60%). Latihan: uji apakah titik (2, 2,08) bertahan atau terhapus pada toleransi epsilon = 0,05.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi (game, film, iklan) dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi teknik kompresi utama sebelum pengemasan aset game pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan modifier noise non-destruktif tanpa baking ke mesin game karena format ekspor seperti glTF tidak membaca modifier DCC.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h2></summary>
+<summary><h2>Bab 6: Rotasi 3D: Euler, Gimbal Lock, dan Quaternion</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini; Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah; Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata; Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini membahas salah satu sumber bug paling terkenal dalam animasi 3D: orientasi spasial. Pembaca membedakan konvensi urutan Euler, membuktikan munculnya gimbal lock melalui matriks, menghitung konversi axis-angle ke quaternion, serta menjalankan interpolasi SLERP.</p>
 
   <details>
-  <summary><h3>A. Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Sudut Euler, Urutan Sumbu (XYZ vs ZYX), dan Kelemahan Interpolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil animasi 3D (keyframe dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memilih urutan rotasi Euler yang sesuai arah gerak dominan sebuah sendi serta mengenali efek ayunan tak wajar saat interpolasi kanal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian animasi 3D (keyframe dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Rotasi Euler menyusun orientasi dari tiga rotasi sumbu berurutan (misalnya XYZ, ZXY, atau YXZ).</li>
+    <li>Ada 12 konvensi Euler (6 Tait-Bryan berlainan sumbu dan 6 Proper Euler mengulang sumbu).</li>
+    <li>Urutan terbaik meletakkan sumbu utama gerak di paling luar (paling dekat ke parent) atau paling dalam sesuai peran sendi agar sumbu tengah jarang mendekati +-90 derajat.</li>
+    <li>Interpolasi linear tiap kanal Euler secara terpisah sering menghasilkan lintasan busur melengkung aneh (euler wobble).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada urutan intrinsik YXZ (umum di kamera FPS dan kepala): Yaw (Y) paling luar, Pitch (X) di tengah, Roll (Z) paling dalam. Untuk rotasi Y = 90 derajat, X = 0, Z = 0, arah pandang awal (0, 0, -1) berputar ke (-1, 0, 0). Bila Y dan Z ditukar ke urutan ZXY, sudut yang sama memberi arah pandang berbeda karena sumbu lokal berubah setelah rotasi pertama. Latihan: tentukan urutan Euler terbaik bagi leher kamera tripod yang dominan menoleh kiri-kanan (yaw) dan menunduk-menengadah (pitch) hingga +-60 derajat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Ken Shoemake (1985), Animating Rotation with Quaternion Curves (SIGGRAPH 1985), https://www.engr.colostate.edu/ECE481A2/Readings/Rotation_Animation.pdf.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ke depan, hasilnya diteruskan ke "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme animasi 3D (keyframe dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar pemilihan rotation order setiap tulang pada Bab 9 (bone roll dan orientasi sendi).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, kekeliruan khas pembaca adalah tertukar antara animasi 3D (keyframe dan interpolation, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan seluruh tulang memakai urutan XYZ bawaan meski gerak utamanya berada pada sumbu X sehingga sumbu Y/Z mudah bertabrakan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata</h3></summary>
+  <summary><h3>B. Analisis Gimbal Lock: Kehilangan Satu Derajat Kebebasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membuktikan secara matematis bahwa rotasi sumbu tengah +-90 derajat menyatukan sumbu luar dan sumbu dalam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan animasi 3D (keyframe dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pada urutan XYZ (R = Rz * Ry * Rx), ketika sudut tengah beta (Y) bernilai +90 derajat, sumbu lokal X dan sumbu global Z sejajar.</li>
+    <li>Perubahan sudut alpha (X) dan gamma (Z) hanya menghasilkan rotasi pada bidang yang sama (hanya selisih alpha - gamma yang berarti).</li>
+    <li>Akibat praktisnya, animator kehilangan satu derajat kebebasan (tinggal 2 DOF) dan objek tersentak saat mencoba berputar tegak lurus.</li>
+    <li>Gimbal lock tidak hanya muncul di 90 derajat tepat; pada sudut 80–89 derajat kontrol sudah terasa sangat tidak sensitif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Substitusikan beta = +90 derajat (cos beta = 0, sin beta = 1) ke matriks R = Rz(g) * Ry(90) * Rx(a). Baris pertama menjadi [0, sin(a-g), cos(a-g)], baris kedua [0, cos(a-g), -sin(a-g)], baris ketiga [-1, 0, 0]. Pasangan (a=30, g=10) dan (a=50, g=30) sama-sama memiliki a - g = 20 derajat sehingga menghasilkan matriks identik persis. Latihan: buktikan bahwa pada beta = -90 derajat, matriks hanya bergantung pada penjumlahan a + g.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mendasari alasan penggunaan quaternion pada tulang bahu, pinggul, dan ekspor game (Bab 17).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira gimbal lock adalah bug perangkat lunak DCC, padahal ia adalah sifat topologis inheren dari koordinat tiga sudut Euler.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>C. Aljabar Quaternion Unit dan Konversi Axis-Angle</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil animasi 3D (keyframe dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membangun quaternion unit dari sumbu-sudut, menghitung perkalian Hamilton, dan memutar vektor 3D dengan q * v * q^-1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait animasi 3D (keyframe dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Quaternion q = (w, x, y, z) mewakili rotasi sudut theta mengitari sumbu satuan n = (nx, ny, nz) melalui q = [cos(theta/2), n * sin(theta/2)].</li>
+    <li>Quaternion unit memiliki norma ||q|| = sqrt(w^2 + x^2 + y^2 + z^2) = 1 sehingga inversnya cukup konjugat q* = (w, -x, -y, -z).</li>
+    <li>Sifat double cover: q dan -q merepresentasikan orientasi 3D fisik yang sama persis.</li>
+    <li>Rotasi titik v dihitung via v' = q * (0, v) * q* (hemat memori: hanya 4 float vs 9 float matriks 3x3).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bangun quaternion untuk rotasi 90 derajat mengitari sumbu Z (0, 0, 1). Setengah sudut = 45 derajat; cos(45) = sin(45) = 0,7071. Maka q = (0,7071, 0, 0, 0,7071). Uji norma: 0,7071^2 + 0,7071^2 = 0,5 + 0,5 = 1,0. Terapkan pada vektor v = (1, 0, 0): v' = q * (0, 1, 0, 0) * q* = (0, 0, 1, 0), yaitu (0, 1, 0). Latihan: bentuk quaternion untuk rotasi 120 derajat mengitari sumbu (1, 1, 1)/sqrt(3) lalu periksa normanya.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Ken Shoemake (1985), Animating Rotation with Quaternion Curves (SIGGRAPH 1985), https://www.engr.colostate.edu/ECE481A2/Readings/Rotation_Animation.pdf.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan animasi 3D (keyframe dalam besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone untuk dipakai pada bab berikutnya, "Keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Fondasi Dual Quaternion Skinning (Bab 14) dan kanal rotasi glTF (Bab 17).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, kekeliruan khas pembaca adalah tertukar antara animasi 3D (keyframe dan interpolation, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyimpan atau menggabungkan quaternion tanpa menormalisasi ulang (drift norma) sehingga objek perlahan berubah skala atau terdistorsi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Interpolasi Quaternion: NLERP vs SLERP dan Jalur Terpendek</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung hasil NLERP dan SLERP serta menerapkan uji dot product negatif untuk mencegah putaran panjang 360 derajat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>SLERP (Spherical Linear Interpolation) menjaga kecepatan sudut konstan sepanjang busur lingkaran besar di bola satuan S^3.</li>
+    <li>Rumus: SLERP(q0, q1, u) = [sin((1-u)theta)/sin(theta)] * q0 + [sin(u*theta)/sin(theta)] * q1, dengan cos(theta) = q0 . q1.</li>
+    <li>Jika q0 . q1 &lt; 0, balik tanda q1 menjadi -q1 sebelum interpolasi agar mengambil jalur terpendek (sudut &lt;= 180 derajat).</li>
+    <li>NLERP (Normalized Lerp) lebih murah secara komputasi dan bersifat komutatif pada blending banyak pose, tetapi kecepatan sudut sedikit berfluktuasi di sudut besar.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ambil q0 = (1, 0, 0, 0) (0 derajat) dan q1 = (0,7071, 0, 0, 0,7071) (90 derajat sumbu Z). Dot product = 0,7071 -&gt; theta = acos(0,7071) = 45 derajat (sin 45 = 0,7071). Pada u = 0,5: bobot SLERP masing-masing sin(22,5)/sin(45) = 0,3827 / 0,7071 = 0,5412. Hasil SLERP = (0,9239, 0, 0, 0,3827), tepat rotasi 45 derajat. Latihan: hitung hasil NLERP pada u = 0,25 untuk q0 dan q1 yang sama lalu bandingkan sudutnya dengan SLERP (22,5 derajat).</p>
+
+  <h4>Sumber utama</h4>
+  <p>Ken Shoemake (1985), Animating Rotation with Quaternion Curves (SIGGRAPH 1985), https://www.engr.colostate.edu/ECE481A2/Readings/Rotation_Animation.pdf.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi algoritma utama blending rotasi tulang di engine game dan format glTF 2.0 (Bab 17).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan negasi q1 saat dot(q0, q1) &lt; 0 sehingga lengan karakter berputar 300 derajat ke belakang alih-alih menempuh 60 derajat ke depan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Euler Filter, Unwrapping, dan Trade-Off Kurva F-Curve</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih kapan memakai Euler (untuk editing di Graph Editor) dan kapan memakai Quaternion (untuk sendi bola dan runtime).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Euler menampilkan 3 kurva intuitif dan mendukung putaran penuh di atas 360 derajat (misalnya baling-baling 720 derajat).</li>
+    <li>Quaternion bebas gimbal lock namun 4 komponennya (w, x, y, z) saling terkait dan sulit diedit manual di Graph Editor.</li>
+    <li>Euler Filter memperbaiki lonjakan +-180 derajat (wrapping flip) hasil baking dari solver IK atau konversi quaternion.</li>
+    <li>Strategi hibrida produksi: animator mengedit Euler di DCC untuk kontrol kurva tajam, lalu pipeline membekukan ke Quaternion untuk ekspor game.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah baling-baling dikonversi dari Quaternion ke Euler pada frame 12 (sudut +175 derajat) dan frame 13 (-175 derajat). Selisih mentah adalah -350 derajat (tampak berbalik arah cepat). Euler Filter mendeteksi lompatan &gt; 180 derajat lalu menambahkan +360 derajat ke frame 13 menjadi +185 derajat sehingga selisih sebenarnya +10 derajat/frame. Latihan: terapkan aturan unwrap pada deret sudut [150, 170, -170, -150, -130].</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menutup jembatan konversi rotasi sebelum masuk ke prinsip gerak (Bab 7) dan baking (Bab 17).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai mode Quaternion untuk roda berputar lebih dari 180 derajat per segmen keyframe sehingga roda berbalik arah ke jalur terpendek.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 7: Prinsip Gerak Mekanis Dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (game, film, iklan); Bukti, data, dan contoh pendukung aplikasi (game, film, iklan); Pertanyaan terbuka terkait aplikasi (game, film, iklan); Sejarah singkat pemahaman tentang aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini menerjemahkan prinsip animasi klasik ke parameter numerik untuk objek mekanis dan prop sederhana sebelum membahas rig karakter penuh. Fokusnya adalah menjaga volume pada squash-and-stretch, menggeser fase pada follow-through, menjaga busur gerak, serta menyusun antisipasi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>A. Squash and Stretch dengan Pelestarian Volume</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini.</p>
+  <p>Pembaca mampu menghitung faktor skala sumbu X, Y, dan Z agar deformasi squash-and-stretch mempertahankan volume objek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar aplikasi (game pada subbab ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Pelestarian volume pada skala tiga sumbu menuntut syarat sx * sy * sz = 1.</li>
+    <li>Jika sumbu regang utama adalah Y dengan faktor sy, maka kedua sumbu melintang seragam dihitung via sx = sz = 1 / sqrt(sy).</li>
+    <li>Untuk objek kaku seperti balok logam atau roda gigi, squash-and-stretch dihindari agar keabsahan material tetap terjaga.</li>
+    <li>Pada bola karet atau produk iklan terstilasi, deformasi puncak diterapkan tepat saat kecepatan terbesar atau momen tumbukan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah bola karet memiliki volume dasar 1 unit. Saat menumbuk lantai, tinggi Y dimampatkan menjadi sy = 0,64. Agar volume tetap 1, faktor skala X dan Z harus sx = sz = 1 / sqrt(0,64) = 1 / 0,8 = 1,25. Uji: 1,25 * 0,64 * 1,25 = 1,00. Saat melesat naik dengan regangan sy = 1,44, skala melintang menjadi 1 / sqrt(1,44) = 1 / 1,2 = 0,8333. Latihan: hitung sx dan sz untuk sy = 0,81 dan sy = 1,21 serta verifikasi perkalian ketiganya.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi aturan deformasi skala yang aman sebelum dihubungkan ke tulang pada Bab 8 dan Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (game, film, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengecilkan skala Y menjadi 0,5 tanpa memperbesar X dan Z sehingga bola tampak menyusut kehilangan setengah massanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>B. Anticipation, Action, dan Follow-Through Berbasis Frame</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membagi durasi total sebuah aksi menjadi fase antisipasi, aksi utama, serta tindak lanjut yang proporsional.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (game pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Antisipasi menggerakkan objek berlawanan arah sesaat sebelum aksi utama untuk mempersiapkan mata penonton dan memberi kesan massa.</li>
+    <li>Aksi utama menempuh lintasan terbesar dalam waktu relatif singkat (energi kinetik puncak).</li>
+    <li>Follow-through dan overshoot melanjutkan momentum melewati titik henti sebelum meredam ke pose akhir.</li>
+    <li>Untuk interaksi game responsif, fase antisipasi sering dipangkas menjadi 1–3 frame agar kontrol pemain tidak terasa lamban.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah piston melontarkan kotak dengan total anggaran 24 frame (30 FPS = 0,8 detik). Pembagian fase: antisipasi tarik mundur 5 frame (20,8%), aksi dorong maju 4 frame (16,7%), overshoot &amp; pantulan kecil 6 frame (25,0%), dan settle diam 9 frame (37,5%). Jarak dorong utama +1,2 m, tarik antisipasi -0,15 m (12,5% jarak utama), overshoot +0,08 m (6,7%). Latihan: susun jadwal frame untuk animasi tombol pegas ditekan berdurasi 0,6 detik pada 60 FPS.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (game dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (game dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (game, film, iklan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (game dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Memanfaatkan penguasaan moving hold dan tangen pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (game, film, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemetaan UV menentukan letak tekstur pada model, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memberi antisipasi 12 frame pada serangan cepat dalam game aksi sehingga input pemain terasa terlambat dan tidak responsif.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>C. Overlapping Action dan Pergeseran Fase (Phase Offset)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menciptakan gerak berantai yang alami pada antena, kabel, atau rantai mekanis dengan menggeser waktu keyframe antar-sendi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (game dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Segmen pangkal memimpin gerak, sedangkan segmen anak tertinggal beberapa frame akibat inersia.</li>
+    <li>Offset fase seragam (misalnya +2 frame per tulang) cepat dibuat pada F-Curve dan langsung menghasilkan efek cambuk lembut.</li>
+    <li>Amplitudo sudut biasanya sedikit berkurang atau membesar terkendali di ujung rantai sesuai kekakuan bahan.</li>
+    <li>Untuk siklus loop, pergeseran fase wajib dibungkus (modulo periode siklus) agar ujung kurva tetap tersambung rapi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tiga ruas antena berputar dengan fungsi sinus amplitudo 20 derajat dan periode 24 frame. Offset per ruas adalah 3 frame (45 derajat fase). Pada frame 6: ruas 1 berada di sudut 20*sin(90 deg) = +20,0 derajat; ruas 2 tertinggal 3 frame (frame efektif 3) = 20*sin(45 deg) = +14,1 derajat; ruas 3 (frame efektif 0) = 0,0 derajat. Latihan: hitung sudut ketiga ruas tersebut pada frame 12 dan frame 18.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Konsep ini kelak diotomasi oleh hierarki skeleton Bab 8 dan constraint Copy Rotation bertunda (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganimasikan seluruh ruas rantai dengan puncak keyframe di frame yang persis sama sehingga terlihat seperti batang kayu kaku.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Arcs (Busur Gerak) dan Diagnosis Lintasan Kaku</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa motion path untuk memastikan ujung lengan atau prop mengikuti lintasan lengkung, bukan garis patah segitiga.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Rotasi di sekitar sendi secara alami membentuk busur lingkaran; gerak lurus hanya terjadi pada mekanisme rel/piston.</li>
+    <li>Interpolasi linear posisi Cartesian pada ujung kontroler IK sering memotong tali busur (chord) sehingga lengan terlihat memendek di tengah gerak.</li>
+    <li>Penambahan 1–2 breakdown pose di tengah lintasan memulihkan kelengkungan busur tanpa perlu mengubah timing.</li>
+    <li>Pengecekan arc dilakukan baik dari kamera utama (screen space) maupun tampilan ortografis 3D.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah lengan berpanjang R = 1,0 m berayun dari sudut 0 derajat ke 90 derajat. Posisi awal (1, 0) dan akhir (0, 1). Pada u = 0,5, lintasan busur sebenarnya berada di (cos 45, sin 45) = (0,7071, 0,7071) berjarak 1,0 m dari bahu. Jika kontroler IK digerakkan linear, titik tengah jatuh di (0,5, 0,5) berjarak sqrt(0,5) = 0,7071 m — lengan menyusut 29,3% di tengah gerak! Latihan: hitung persentase pemendekan pada interpolasi linear untuk ayunan 120 derajat.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan aplikasi (game, film, iklan) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjelaskan keunggulan FK untuk ayunan melengkung dibanding IK linear pada Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengandalkan dua keyframe IK pada ayunan tangan lebar sehingga siku menekuk masuk ke badan di frame tengah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Slow-In, Slow-Out, dan Balistik Gravitasi Parabola</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memodelkan gerak jatuh bebas dan pantulan elastis memakai persamaan kinematika gravitasi eksak.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Lintasan proyektil di bawah gravitasi konstan g mengikuti y(t) = y0 + v0*t - 0,5*g*t^2.</li>
+    <li>Nilai gravitasi standar dunia nyata g = 9,81 m/s^2; dalam film/game nilai ini sering dipercepat (15–25 m/s^2) agar terasa lebih dinamis.</li>
+    <li>Setiap pantulan bola memiliki koefisien restitusi e = sqrt(h_baru / h_lama) yang mengurangi tinggi dan durasi pantulan berikutnya.</li>
+    <li>Pada Graph Editor, kurva parabola pantulan membentuk lengkungan cembung di udara dan sudut tajam berbentuk V di titik kontak lantai.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bola dijatuhkan dari y0 = 4,905 m (v0 = 0) dengan g = 9,81 m/s^2. Waktu menyentuh tanah: t = sqrt(2 * 4,905 / 9,81) = 1,0 detik (24 frame pada 24 FPS). Dengan koefisien restitusi e = 0,7, tinggi pantulan pertama adalah h1 = e^2 * h0 = 0,49 * 4,905 = 2,403 m, dan durasi udara pantulan pertama t1 = e * (2 * 1,0) = 1,4 detik (33,6 frame). Latihan: hitung tinggi h2 dan durasi t2 pada pantulan kedua serta posisi y pada t = 0,5 detik saat jatuh pertama.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menerapkan pembacaan kurva percepatan dari Bab 5 ke simulasi keyframe manual sebelum beralih ke rigid body (Buku 09).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar setiap pantulan bola dengan lebar timing yang sama meski tingginya makin rendah sehingga gravitasi tampak melemah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata</h2></summary>
+<summary><h2>Bab 8: Arsitektur Skeleton, Armature, dan Rest Pose</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah; Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini memindahkan fokus dari objek tunggal ke kerangka deformasi (skeleton/armature). Pembaca merancang struktur pohon tulang, membedakan rest pose dari pose mode, mengatur posisi root bone, serta memisahkan tulang deformasi dari tulang kontrol.</p>
 
   <details>
-  <summary><h3>A. Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Anatomi Tulang (Head, Tail, Length) dan Pohon Hierarki</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memodelkan sebuah tulang sebagai segmen berarah dengan head, tail, dan roll beserta hubungan parent-child bertipe Connected vs Keep Offset.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian animasi 3D (keyframe dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Setiap tulang memiliki pangkal (head), ujung (tail), panjang vektor ||tail - head||, serta orientasi rotasi lokal (roll).</li>
+    <li>Relasi Connected memaksa head anak menempel tepat di tail induk (translasi lokal terkunci).</li>
+    <li>Relasi Keep Offset mengizinkan celah spasial sambil tetap mewariskan rotasi dan skala induk (berguna untuk tulang bahu, mata, atau kontroler IK).</li>
+    <li>Skeleton membentuk pohon asiklik berarah (DAG tanpa siklus); siklus parent-child memicu dependency cycle yang merusak evaluasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tulang UpperArm memiliki head (0,2, 0, 1,4) dan tail (0,5, 0, 1,4), sehingga panjangnya L1 = 0,3 m. Tulang Forearm Connected memiliki head otomatis di (0,5, 0, 1,4) dan tail di (0,75, 0, 1,4) dengan panjang L2 = 0,25 m. Jika UpperArm diputar 90 derajat ke atas di sumbu Y, tail UpperArm dan head Forearm berpindah bersama ke (0,2, 0, 1,7). Latihan: hitung posisi tail Forearm dalam koordinat dunia bila UpperArm diputar 90 derajat ke atas dan Forearm tidak berputar secara lokal.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata</li>
-    <li>Pokok hubungan dasar animasi 3D (keyframe pada subbab ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Ruang subbab sebelumnya ("Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian animasi 3D (keyframe, interpolation, rigging: skeleton, bone dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar geometri untuk penetapan sumbu lokal Bab 9 dan solver IK 2-tulang Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, kekeliruan khas pembaca adalah tertukar antara animasi 3D (keyframe dan interpolation, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membangun tulang tanpa memvalidasi arah head-to-tail sehingga ujung lengan dan poros sendi terbalik saat skinning.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah</h3></summary>
+  <summary><h3>B. Peran Root Bone dan Pemisahan Motion Dunia vs Lokal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil animasi 3D (keyframe dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menempatkan root bone di titik asal dunia (0, 0, 0) untuk mengelola posisi keseluruhan rig, tabrakan game, dan root motion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme animasi 3D (keyframe dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Root bone diletakkan datar di lantai (0, 0, 0) sebagai induk tertinggi seluruh hierarki deformasi.</li>
+    <li>Pelvis/Hips menjadi anak root bone (Keep Offset) agar pinggul bebas naik-turun dan bergoyang saat root tetap di lantai.</li>
+    <li>Di mesin game, pemisahan root memungkinkan opsi in-place animation (root diam) maupun root motion (root menggeser kapsul karakter).</li>
+    <li>Menempatkan root di pusat geometri pinggul menyulitkan penempatan kaki di permukaan lantai yang presisi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Karakter berjalan maju 2,0 m sepanjang sumbu depan (-Z di glTF) dalam 1 detik. Pada mode root motion, root berpindah dari (0, 0, 0) ke (0, 0, -2,0) sementara hips hanya mengayun naik-turun +-0,04 m relatif terhadap root. Pada mode in-place, root tetap di (0, 0, 0) dan kecepatan 2,0 m/s dikendalikan kode mesin game. Latihan: gambar pohon minimal 5 tulang dari Root ke kedua kaki dan identifikasi mana yang Connected dan mana yang Keep Offset.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi syarat kompatibilitas rig dengan sistem kapsul fisika saat ekspor ke game pada Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menempatkan tulang deformasi pinggul sebagai root teratas sehingga saat karakter miring atau jatuh, seluruh referensi lantai ikut miring.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>C. Rest Pose (Bind Pose) vs Pose Mode dan T-Pose vs A-Pose</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan T-Pose dan A-Pose sebagai bind pose beserta dampaknya pada deformasi bahu dan panggul.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung animasi 3D (keyframe pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Rest pose (bind pose) adalah konfigurasi tulang saat mesh pertama kali diikat; transformasi kulit diukur sebagai selisih dari posisi ini.</li>
+    <li>T-Pose merentangkan lengan 90 derajat mendatar sehingga sumbu X/Y/Z mudah disejajarkan secara matematis untuk rigging otomatis.</li>
+    <li>A-Pose menurunkan lengan sekitar 30–45 derajat agar lipatan bahu dekat posisi alami dan mengurangi distorsi ekstrem saat lengan diturunkan.</li>
+    <li>Perubahan rest pose setelah weight painting memerlukan re-bind atau pembaruan inverse bind matrix.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah karakter diikat pada T-Pose (lengan 0 derajat horizontal). Saat berdiri santai (lengan turun 75 derajat), sudut deformasi bahu adalah 75 derajat. Jika karakter diikat pada A-Pose (lengan turun 40 derajat), sudut deformasi saat berdiri santai hanya 35 derajat dan saat diangkat horizontal ke atas hanya 40 derajat — deviasi maksimum berkurang hampir separuh (46,7%). Latihan: tentukan bind pose terbaik untuk (a) karakter mecha berlengan silinder dan (b) karakter baju berlengan panjang untuk iklan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi input langsung Inverse Bind Matrix pada algoritma skinning Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganimasikan pose karakter lalu tidak sengaja menekan Apply Pose as Rest Pose di tengah produksi tanpa mengikat ulang mesh.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>D. Pemisahan Layer: Deform (DEF), Mechanism (MCH), dan Control (CTL)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil animasi 3D (keyframe dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mengorganisasi rig ke dalam tiga lapisan fungsional agar animator hanya menyentuh kontroler yang aman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata</li>
-    <li>Pokok kegagalan model animasi 3D (keyframe pada subbab ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tulang DEF (Deform) adalah satu-satunya tulang yang membawa bobot vertex mesh dan diekspor ke mesin game.</li>
+    <li>Tulang MCH (Mechanism) menjalankan tugas internal seperti solver IK, space switching, dan twist helper tanpa diekspor atau diedit animator.</li>
+    <li>Tulang CTL (Control) adalah gagang visual (custom shape) yang dianimasikan dan diberi keyframe oleh animator.</li>
+    <li>Pemisahan ini membuat baking game bersih (hanya DEF yang dibake) sekaligus mencegah animator merusak constraint internal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sebuah rig lengan lengkap memiliki 3 tulang DEF (Upper, Lower, Hand), 6 tulang MCH (rantai FK, rantai IK, twist), dan 5 tulang CTL (FK3, IK_Hand, Pole). Total internal 14 tulang. Saat ekspor glTF ke game mobile, opsi 'Deform Bones Only' memangkas tulang dari 14 menjadi 3 tulang (hemat 78,6% node tulang dan biaya skinning matrix di GPU). Latihan: hitung penghematan jumlah matriks skinning jika rig penuh memiliki 180 tulang total dan 65 tulang DEF.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi arsitektur standar rigging Bab 10–Bab 12 dan ekspor bersih Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengikat bobot mesh langsung ke tulang kontrol IK/FK sehingga saat animator mengganti ruang kontrol, geometri ikut hancur atau melompat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Segmentasi Tulang Deformasi dan Twist Bone Dasar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecah satu tulang panjang menjadi beberapa segmen untuk mendistribusikan rotasi puntir (twist) di lengan bawah atau paha.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Memutar pergelangan tangan 90 derajat tanpa twist bone membuat seluruh puntiran menumpuk di satu titik sendi sehingga mesh mengerut (candy-wrapper).</li>
+    <li>Membagi forearm menjadi 2 atau 3 segmen twist memungkinkan distribusi sudut bertahap (misalnya 33%, 66%, 100%).</li>
+    <li>Sudut puntir diukur pada sumbu memanjang tulang (biasanya sumbu Y lokal di Blender).</li>
+    <li>Twist bone tetap memakai parent-child linear tanpa merusak panjang atau IK solver dua tulang.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pergelangan tangan diputar pronasi sebesar 90 derajat mengitari sumbu Y tulang lengan bawah. Dengan 1 tulang tunggal, cincin vertex di dekat pergelangan berputar 90 derajat sementara cincin dekat siku 0 derajat (gradien ekstrem). Dengan 3 twist bone (T1, T2, T3), distribusi sudut menjadi: T1 = 30 derajat, T2 = 60 derajat, T3 = 90 derajat; tegangan puntir per segmen turun 66,7%. Latihan: hitung distribusi sudut per segmen jika lengan bawah memakai 4 twist bone untuk rotasi 120 derajat.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi (game, film, iklan)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada sistem nyata dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Berperan besar mengurangi artefak Linear Blend Skinning pada Bab 13 sebelum perlu memakai DQS (Bab 14).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan bobot mesh 100% ke satu tulang lengan bawah meski rig sudah memiliki twist bone karena lupa memperbarui vertex group.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pendalaman: aplikasi (game, film, iklan)</h2></summary>
+<summary><h2>Bab 9: Orientasi Sendi, Bone Roll, dan Sumbu Lokal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (game, film, iklan); Mekanisme aplikasi (game, film, iklan) langkah demi langkah; Penerapan aplikasi (game, film, iklan) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini mengupas masalah paling halus namun menentukan dalam rigging: konsistensi arah sumbu lokal (bone roll / joint orient). Orientasi yang rapi menjamin pencerminan pose simetris, tekukan engsel satu sumbu, dan pencegahan gimbal flip di seluruh rantai tulang.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konvensi Sumbu Lokal Tulang dan Primary/Secondary Axis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menetapkan konvensi sumbu memanjang (primary) dan sumbu tekuk (secondary) yang seragam pada seluruh rig.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi (game dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Di Blender, sumbu +Y lokal selalu memanjang dari head menuju tail; X dan Z ditentukan oleh nilai bone roll.</li>
+    <li>Di Maya/Unreal, sumbu +X lazim dipakai sebagai primary axis memanjang tulang.</li>
+    <li>Menyelaraskan satu sumbu tekuk utama (misalnya +X untuk fleksi siku dan lutut) memudahkan pembacaan satu kurva di Graph Editor.</li>
+    <li>Ketidakkonsistenan roll antar-segmen membuat rotasi bersama pada banyak tulang (misalnya menggulung jari) bergerak berantakan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah rantai 3 ruas jari memiliki sumbu +Y menuju ujung jari. Jika seluruh ruas memiliki sumbu +X sejajar ke samping kanan telapak, perintah rotasi lokal Rx = +45 derajat pada ketiganya langsung menekuk jari secara rapi membentuk genggaman. Bila ruas kedua memiliki roll melenceng 90 derajat, perintah yang sama menekuk ruas kedua ke samping. Latihan: tentukan orientasi sumbu primary, bend, dan side untuk lengan kanan dan lengan kiri agar pencerminan pose berjalan konsisten.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (game, film, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok hubungan dasar aplikasi (game pada subbab ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi (game, film, iklan) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (game, film, iklan) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (game, film, iklan) dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Prasyarat langsung bagi penentuan sudut pole vector IK (Bab 11) dan kurva rapi (Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membangun tulang dengan arah roll acak hasil duplikasi lalu mengoreksinya dengan rotasi Pose Mode alih-alih mengedit bone roll di Edit Mode.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi (game, film, iklan) langkah demi langkah</h3></summary>
+  <summary><h3>B. Menghitung Bone Roll dari Vektor Normal Bidang Tekuk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menurunkan basis ortonormal 3x3 sebuah tulang memakai cross product dari arah tulang dan vektor bidang acuan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi (game dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Vektor primary y_hat = normalize(tail - head).</li>
+    <li>Pilih vektor acuan bidang tekuk u (misalnya arah sumbu global +Z atau normal bidang siku).</li>
+    <li>Hitung sumbu samping x_hat = normalize(cross(y_hat, u)) dan sumbu depan z_hat = normalize(cross(x_hat, y_hat)).</li>
+    <li>Jika y_hat hampir sejajar dengan u (|dot(y_hat, u)| mendekati 1), pilih vektor acuan cadangan agar cross product tidak menjadi vektor nol.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tulang vertikal berdiri dari head (0, 0, 0) ke tail (0, 0, 1), sehingga y_hat = (0, 0, 1). Ambil vektor acuan u = (0, -1, 0) (arah depan). Maka x_hat = cross((0,0,1), (0,-1,0)) = (1, 0, 0). Lalu z_hat = cross((1,0,0), (0,0,1)) = (0, -1, 0). Matriks orientasi kolom [x_hat, y_hat, z_hat] adalah ortogonal dengan determinan +1. Latihan: hitung basis ortonormal (x_hat, y_hat, z_hat) untuk tulang miring dari (0, 0, 0) ke (1, 0, 1) dengan acuan u = (0, 1, 0).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") dan subbab berikutnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (game, film, iklan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (game, film, iklan) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Algoritma geometris di balik fitur Recalculate Roll otomatis pada DCC.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan kondisi kolinear antara arah tulang dan vektor acuan sehingga hasil cross product menghasilkan NaN atau roll tak terduga.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan aplikasi (game, film, iklan) pada kasus nyata</h3></summary>
+  <summary><h3>C. Simetri Kiri-Kanan (.L/.R) dan Perilaku Pencerminan Pose</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memverifikasi apakah bone roll kiri dan kanan benar-benar simetris agar fitur Copy/Paste Flipped Pose bekerja akurat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi (game dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pencerminan sumbu X membalik tanda translasi X serta tanda dua komponen rotasi yang tidak melintasi bidang cermin YZ.</li>
+    <li>Untuk roll simetris standar: bila sisi kiri memiliki roll +alpha, sisi kanan umumnya memiliki roll -alpha (atau di-symmetrize lewat tool DCC).</li>
+    <li>Kesalahan roll sebesar 180 derajat pada salah satu sisi menyebabkan tangan kanan menekuk ke belakang saat pose kiri di-paste flipped.</li>
+    <li>Uji simetri paling cepat adalah memutar kedua bahu +30 derajat di sumbu lokal X lalu memeriksa apakah kedua lengan terangkat setara.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada karakter menghadap -Y (bidang cermin YZ), UpperArm.L memiliki bone roll +18 derajat dan pose lokal (Rx=+40, Ry=0, Rz=+15). Setelah Paste Flipped ke UpperArm.R (roll -18 derajat), rotasi yang dicerminkan membalik Rz menjadi -15 dan Ry menjadi -0 sementara Rx tetap +40 (karena sumbu X menunjuk ke luar kedua sisi secara simetris). Latihan: uji apa yang terjadi jika UpperArm.R tidak sengaja memiliki roll +18 derajat alih-alih -18 derajat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (game, film, iklan) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (game, film, iklan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (game, film, iklan) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mempercepat tahap blocking (Bab 3) dan memastikan weight painting mirror (Bab 15) akurat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengubah bone roll pada sisi kiri setelah animasi dibuat tanpa memperbarui sisi kanan sehingga kedua sisi keluar dari keselarasan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>D. Joint Orient, Pre-Rotation, dan Pemilihan Rotation Order</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memetakan kombinasi Joint Orient (rest) dengan Rotation Order agar tulang bebas gimbal flip pada rentang kerja normalnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (game dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Joint orient (atau rest matrix tulang di Blender) memutar kerangka referensi sendi ke posisi 0 sebelum channel animasi dievaluasi.</li>
+    <li>Rotation order menentukan urutan rotasi Euler yang paling jauh dari titik gimbal lock +-90 derajat untuk anatomi sendi tersebut.</li>
+    <li>Tulang lengan/paha umumnya memakai urutan dengan sumbu ayun utama di luar dan sumbu puntir (Y di Blender) di dalam atau tengah sesuai gerakan dominan.</li>
+    <li>Tulang tulang belakang (spine) dan leher (neck) sering memilih urutan YXZ/ZXY agar tekukan depan-belakang dan putaran kiri-kanan tidak saling mengunci.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tulang bahu sering diangkat 90 derajat ke depan/samping, namun jarang melakukan putaran roll 90 derajat pada sumbu depan-belakang secara bersamaan dengan sudut ekstrem. Bila memakai urutan Euler XYZ dengan sumbu tengah Y (puntir lengan), putaran pronasi penuh 90 derajat langsung mengunci gimbal. Mengubah sumbu puntir ke posisi paling dalam (atau menggunakan Quaternion) menghilangkan masalah tersebut. Latihan: pilih urutan Euler paling aman untuk pergelangan kaki yang dominan fleksi-ekstensi (Rx) dan jarang roll samping (Rz).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (game, film, iklan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (game, film, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menerapkan pembuktian gimbal lock Bab 6 langsung ke struktur sendi Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyamakan urutan Euler tulang panggul, bahu, dan jari menjadi XYZ tanpa menguji rentang gerak ekstremnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>E. Audit Pre-Rig: Skala, Orientasi, dan Pembersihan Bone Transform</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi (game, film, iklan).</p>
+  <p>Pembaca mampu menjalankan daftar periksa pra-skinning untuk menangkap error bone roll, skala, dan offset yang tersembunyi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (game dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Periksa skala armature bernilai tepat (1, 1, 1) dan lokasi/rotasi objek armature bersih di (0, 0, 0).</li>
+    <li>Tampilkan axes lokal seluruh tulang di viewport dan pastikan sumbu tekuk semua sendi searah.</li>
+    <li>Uji putar setiap engsel satu sumbu (siku, lutut, jari) lalu cek apakah menekuk di bidang yang benar tanpa miring.</li>
+    <li>Pastikan tidak ada bone dengan panjang mendekati nol (&lt; 0,001 m) yang memicu pembagian nol pada solver IK atau skinning.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari audit 24 tulang lengan dan tangan, ditemukan 2 masalah: skala objek armature (1, 1, 1,05) dan panjang tulang ujung jari 0,0004 m. Dampak skala 1,05 membuat semua keyframe lokasi di sumbu Z meleset +5% saat diekspor ke glTF. Perbaikan: terapkan Apply Scale menjadi (1, 1, 1) dan panjangkan ujung tulang jari menjadi 0,02 m sebelum proses skinning. Latihan: susun checklist 5 langkah verifikasi cepat sebelum menekan tombol Parent With Automatic Weights.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mencegah bug merambat ke solver IK (Bab 11) dan audit final rig (Bab 18).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian pendalaman: aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (game dalam pendalaman: aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (game, film, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung melakukan weight painting berjam-jam di atas armature yang sumbu dan skalanya belum bersih.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h2></summary>
+<summary><h2>Bab 10: Forward Kinematics (FK) vs Inverse Kinematics (IK)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah; Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini membandingkan dua paradigma pengendalian rantai tulang: Forward Kinematics (FK) yang menghitung posisi ujung dari sudut tiap sendi, dan Inverse Kinematics (IK) yang mencari sudut sendi dari posisi target ujung. Pembaca memilih pendekatan terbaik per tugas animasi dan membangun arsitektur FK/IK switching.</p>
 
   <details>
-  <summary><h3>A. Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah</h3></summary>
+  <summary><h3>A. Persamaan Forward Kinematics pada Rantai Planar 2-Tulang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu menghitung posisi siku dan ujung tangan (end-effector) dari panjang tulang dan sudut sendi memakai trigonometri dasar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme animasi 3D (keyframe dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Dalam FK, sudut sendi (theta1, theta2) menjadi input bebas dan posisi ujung (x, y) dihitung langsung secara deterministik.</li>
+    <li>Posisi siku: x1 = L1*cos(theta1), y1 = L1*sin(theta1).</li>
+    <li>Posisi ujung tangan: x2 = x1 + L2*cos(theta1 + theta2), y2 = y1 + L2*sin(theta1 + theta2).</li>
+    <li>FK bersifat selalu memiliki satu solusi unik, biaya komputasi sangat murah, dan bebas singularitas atau lompatan (pop).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diketahui panjang lengan atas L1 = 0,30 m dan lengan bawah L2 = 0,25 m. Sudut bahu theta1 = 30 derajat, sudut lokal siku theta2 = 60 derajat (total sudut global L2 = 90 derajat). Posisi siku: x1 = 0,30*cos(30) = 0,2598 m, y1 = 0,30*sin(30) = 0,1500 m. Posisi tangan: x2 = 0,2598 + 0,25*cos(90) = 0,2598 m, y2 = 0,1500 + 0,25*sin(90) = 0,4000 m. Latihan: hitung posisi siku dan tangan jika theta1 = 45 derajat dan theta2 = -45 derajat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab berikutnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar perhitungan invers untuk solver analitik 2-tulang pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap theta2 adalah sudut global terhadap sumbu X dunia padahal dalam hierarki parent-child ia adalah sudut relatif terhadap tulang induk.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>B. Konsep Inverse Kinematics dan Ruang Jangkauan (Workspace)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menentukan apakah suatu target IK berada dalam jangkauan fisik rantai tulang atau di luar batas singularitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait animasi 3D (keyframe dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>IK menyelesaikan masalah invers: diberikan posisi target (x, y), temukan sudut sendi (theta1, theta2) yang menempatkan ujung tepat di target.</li>
+    <li>Untuk rantai 2-tulang dengan panjang L1 dan L2, jarak jangkauan valid d memenuhi |L1 - L2| &lt;= d &lt;= L1 + L2.</li>
+    <li>Jika d &gt; L1 + L2 (overextension), rantai meregang lurus di batas luar dan berisiko tersentak (IK pop).</li>
+    <li>Jika sebuah rantai memiliki lebih dari 2 sendi planar atau banyak DOF, solusi IK bersifat tidak unik (redundant) sehingga butuh constraint tambahan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lengan memiliki L1 = 0,35 m dan L2 = 0,30 m. Jangkauan maksimum = 0,35 + 0,30 = 0,65 m; jangkauan minimum = |0,35 - 0,30| = 0,05 m. Target A di (0,4, 0,3) berjarak d = sqrt(0,16 + 0,09) = 0,50 m (valid). Target B di (0,6, 0,4) berjarak d = sqrt(0,36 + 0,16) = 0,721 m (melebihi batas 0,65 m sebesar 0,071 m). Latihan: hitung jarak jangkauan minimum dan maksimum serta status validitas target (0,02, 0,01) untuk lengan tersebut.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme animasi 3D (keyframe, interpolation, rigging: skeleton, bone langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang animasi 3D (keyframe dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan animasi 3D (keyframe dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menentukan syarat clamping dan soft IK untuk mencegah sendi meletup di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menarik kontroler IK melampaui panjang total tulang tanpa membatasi jarak sehingga lutut/siku patah lurus mendadak.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>C. Perbandingan Praktis FK vs IK untuk Lengan, Kaki, dan Mekanis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu memilih mode FK atau IK berdasarkan kebutuhan interaksi kontak lingkungan vs lintasan ayunan bebas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam animasi 3D (keyframe dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>FK unggul untuk ayunan bebas (lengan mengayun saat berjalan, ekor, rambut) karena menghasilkan busur alami secara otomatis.</li>
+    <li>IK unggul untuk titik tumpu terkunci (kaki menempel tanah, tangan memegang gagang pintu atau stir mobil).</li>
+    <li>Menggunakan IK untuk ayunan tangan lebar sering memaksa animator membuat banyak breakdown manual agar lintasan tidak memotong badan.</li>
+    <li>Menggunakan FK untuk kaki menapak tanah menyulitkan pencegahan selip kaki (foot sliding) saat pinggul bergerak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah adegan iklan menampilkan tangan meraih cangkir di meja, mengangkatnya, lalu mengayun santai di udara. Tahap 1 (meraih &amp; memegang cangkir diam di meja): gunakan IK agar telapak terkunci tepat di gagang walau bahu ikut condong. Tahap 2 (ayunan bebas setelah meletakkan cangkir): beralih ke FK agar bahu bergerak dalam busur mulus. Latihan: pilih FK atau IK beserta alasannya untuk (a) ekskavator menggali tanah, (b) sayap burung mengepak, dan (c) kaki menaiki tangga.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Sintesis sementara mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mendasari alasan hampir seluruh rig produksi menyediakan kedua sistem sekaligus (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganimasikan kaki yang menumpu lantai memakai FK penuh sehingga telapak kaki terus bergeser (sliding) setiap kali pinggul diturunkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>D. Arsitektur Tiga Rantai (FK, IK, dan Result/Deform) serta Blending</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu merancang sistem switching FK/IK menggunakan tiga rantai paralel dan constraint Copy Transforms berbasis faktor pengaruh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai animasi 3D (keyframe dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (animasi 3D (keyframe; interpolation; rigging: skeleton) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Rantai FK hanya dikendalikan animator secara rotasi; rantai IK hanya dikendalikan solver IK target dan pole vector.</li>
+    <li>Rantai ketiga (DEF/Result) tidak dianimasikan langsung, melainkan membaca campuran kedua rantai lewat constraint Copy Transforms.</li>
+    <li>Properti kustom float IK_FK_Switch dalam [0, 1] mengatur bobot Copy Transforms (0 = FK penuh, 1 = IK penuh).</li>
+    <li>Animasi transisi nilai 0 ke 1 selama 1 frame (snap) atau 4–8 frame (blend) wajib memperhatikan posisi kedua rantai agar tidak terjadi loncatan visual.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada satu frame, tulang lengan DEF memiliki rotasi FK = 20 derajat dan rotasi IK = 80 derajat. Jika nilai blend faktor alpha = 0,25 (mendekati FK), interpolasi sudut linear menghasilkan (1 - 0,25)*20 + 0,25*80 = 15 + 20 = 35 derajat. Jika beralih instan dari 0 ke 1 dalam 1 frame tanpa menyamakan pose (snapping), lengan melompat 60 derajat seketika. Latihan: hitung matriks bobot untuk alpha = 0,0, 0,5, dan 1,0 beserta perubahan sudut tiap frame pada transisi 4 frame.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Implementasi praktis memakai constraint dan custom property driver dibahas rinci di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan Copy Transforms hanya ke salah satu tulang pangkal tanpa menerapkannya pada seluruh rantai (Upper, Lower, Hand).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. FK/IK Matching (Snapping) Tanpa Lompatan Visual</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung langkah matematis penyelarasan pose IK ke FK dan FK ke IK tepat sebelum perpindahan mode.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Snap FK to IK: salin matriks orientasi dunia dari setiap tulang IK ke tulang FK sepadan, lalu set IK_FK_Switch ke 0.</li>
+    <li>Snap IK to FK: letakkan IK target di posisi dunia pergelangan FK dan letakkan pole vector pada perpanjangan normal bidang bahu-siku-tangan FK.</li>
+    <li>Setelah snapping, kedua rantai bertumpuk tepat di satu ruang sehingga perubahan switch 0 &lt;-&gt; 1 tidak menimbulkan pergeseran 1 piksel pun.</li>
+    <li>Untuk ekspor game, seluruh proses switching ini dibekukan (bake) menjadi keyframe tunggal pada tulang DEF.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebelum tangan melepaskan gagang pintu di frame 40, posisi FK adalah 0 sementara IK aktif (switch = 1) dengan pose dunia siku (0,3, 0,2, 1,2) dan tangan (0,5, 0,1, 1,0). Di frame 39 (saat switch masih 1), skrip Snap FK-to-IK menyalin transformasi dunia tersebut ke tulang FK dan menaruh keyframe FK. Di frame 40, switch diturunkan ke 0: lengan tidak bergeser sedikit pun, siap diayunkan dengan FK di frame 41. Latihan: jelaskan ke mana pole vector diletakkan saat melakukan Snap IK-to-FK pada lutut yang menekuk ke depan.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar animasi 3D (keyframe, interpolation, rigging: skeleton, bone untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang weight paint)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi fitur wajib rig siap produksi pada studi kasus akhir Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan pole vector sembarangan di belakang siku saat melakukan Snap IK-to-FK sehingga siku terpelintir 180 derajat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang weight paint)</h2></summary>
+<summary><h2>Bab 11: Solver IK: Analitik 2-Tulang, Pole Vector, CCD, dan FABRIK</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian weight paint) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung weight paint); Batas keabsahan dan kegagalan model weight paint); Salah tafsir yang lazim mengenai weight paint). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang weight paint) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini membedah cara kerja mesin solver IK di balik layar: hukum kosinus untuk solver analitik 2-tulang, orientasi bidang tekuk melalui pole vector, serta dua solver iteratif populer untuk rantai multi-sendi (CCD dan FABRIK).</p>
 
   <details>
-  <summary><h3>A. Pengertian weight paint) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Solver Analitik 2-Tulang Menggunakan Hukum Kosinus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Pada akhir subbab, pembaca sanggup membedakan weight paint) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang weight paint).</p>
+  <p>Pembaca mampu menghitung sudut bahu dan siku secara eksak dalam waktu konstan O(1) memakai hukum kosinus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian weight paint) dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — weight paint) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang weight paint). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Misalkan jarak dari pangkal bahu ke target adalah d = clamp(||target - root||, |L1 - L2| + eps, L1 + L2 - eps).</li>
+    <li>Sudut dalam siku beta memenuhi cos(beta) = (L1^2 + L2^2 - d^2) / (2 * L1 * L2); sudut tekuk lokal adalah pi - beta.</li>
+    <li>Sudut koreksi bahu alpha memenuhi cos(alpha) = (L1^2 + d^2 - L2^2) / (2 * L1 * d).</li>
+    <li>Clamping nilai argumen acos ke rentang [-1, 1] wajib dilakukan agar galat floating-point tidak memicu nilai NaN.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui L1 = 3, L2 = 4, dan target berada tepat di (5, 0) sehingga jarak d = 5 (segitiga siku-siku 3-4-5). Uji sudut siku: cos(beta) = (9 + 16 - 25) / (2*3*4) = 0 -&gt; beta = 90 derajat (tekuk siku lokal 90 derajat). Uji sudut bahu: cos(alpha) = (9 + 25 - 16) / (2*3*5) = 18 / 30 = 0,6 -&gt; alpha = 53,13 derajat. Latihan: hitung sudut siku dan bahu untuk L1 = 0,4 m, L2 = 0,4 m, dan jarak target d = 0,6 m.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang weight paint) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, weight paint) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang weight paint). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang weight paint) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weight paint) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung weight paint) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti weight paint) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (weight paint)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang weight paint) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur weight paint) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi weight paint) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus weight paint) dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada weight paint), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data weight paint) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang weight paint) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang weight paint). Ruang subbab sebelumnya ("Pengertian weight paint) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian weight paint) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil weight paint) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weight paint) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Pokok kegagalan model weight paint) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti weight paint) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur weight paint) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi weight paint) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus weight paint) dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada weight paint), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data weight paint) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang weight paint) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang weight paint). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung weight paint)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil weight paint) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Pada akhir subbab, pembaca sanggup membedakan weight paint) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang weight paint).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai weight paint) dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — weight paint) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang weight paint). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang weight paint). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model weight paint)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang weight paint) dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Algoritma inti yang dipakai engine game modern untuk foot IK dan arm IK cepat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada weight paint), kekeliruan khas pembaca adalah tertukar antara weight paint) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa melakukan clamping nilai argumen acos ke [-1, 1] sehingga nilai 1,0000001 saat tangan lurus penuh menghasilkan NaN.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan weight paint)</h3></summary>
+  <summary><h3>B. Pole Vector dan Pengendalian Bidang Tekuk (Swivel Angle)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Pada akhir subbab, pembaca sanggup membedakan weight paint) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang weight paint).</p>
+  <p>Pembaca mampu mencegah siku atau lutut terpelintir (flip) dengan mendefinisikan bidang tekuk menggunakan pole vector.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan weight paint) dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (weight paint)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang weight paint) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Pole vector adalah titik acuan eksternal yang menentukan ke arah mana sendi tengah (siku/lutut) menghadap.</li>
+    <li>Secara geometris, bidang tekuk dibangun dari tiga titik: root, target, dan pole target.</li>
+    <li>Jika garis root-target menembus tepat lokasi pole target, normal bidang menjadi nol (singularitas flip).</li>
+    <li>Penempatan pole vector yang aman berjarak sekitar 1–2 panjang lengan di arah tekuk alami sendi (depan untuk lutut, belakang untuk siku).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem pemetaan UV menentukan letak tekstur pada model sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Lutut berada di bidang vertikal. Root pinggul di (0, 0, 1,0), target kaki di (0, 0, 0,1), sehingga sumbu tulang v = (0, 0, -0,9). Pole vector diletakkan di depan (0, -0,8, 0,55). Jika pergelangan kaki diangkat tinggi ke (0, -0,8, 0,55) hingga sejajar pole vector, bidang tekuk hilang dan lutut mendadak berputar 180 derajat ke belakang. Latihan: tentukan jarak aman dan posisi pole vector relatif terhadap pinggul dan kaki ketika karakter menendang ke depan setinggi pinggang.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang weight paint). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai weight paint)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang weight paint) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Sangat erat dengan keselarasan sumbu bone roll yang disiapkan di Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada weight paint), kekeliruan khas pembaca adalah tertukar antara weight paint) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menempatkan pole vector terlalu dekat dengan lutut (misalnya 0,1 m) sehingga saat lutut menekuk tajam ia melewati titik pole dan membalik.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam weight paint)</h3></summary>
+  <summary><h3>C. IK Pop, Soft IK, dan Batas Peregangan (Stretch Factor)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Pada akhir subbab, pembaca sanggup membedakan weight paint) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang weight paint).</p>
+  <p>Pembaca mampu merancang pelunakan kurva jarak (Soft IK) untuk menghilangkan sentakan saat lengan hampir lurus penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam weight paint) dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>IK pop terjadi karena saat target melaju dengan kecepatan tetap mendekati L1 + L2, kecepatan sudut siku menuju tak hingga.</li>
+    <li>Soft IK mulai meredam jarak efektif d pada zona ambang (misalnya 90–100% dari L1 + L2) memakai fungsi peluruhan eksponensial.</li>
+    <li>Alternatif kartun/iklan adalah stretchy IK yang membolehkan skala tulang memanjang saat target &gt; L1 + L2.</li>
+    <li>Pada rigging realistis tanpa stretch, menjaga bahu tetap bergerak 2–3 cm mengikuti target mencegah lutut mengunci kaku.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Panjang total lengan L = L1 + L2 = 0,60 m, dengan zona pelunakan Soft IK mulai pada d_soft = 0,54 m (sisa zona 0,06 m). Rumus eksponensial sederhana: d_eff = d_soft + delta * (1 - exp(-(d - d_soft) / delta)) untuk d &gt; d_soft, dengan delta = 0,06. Bila target tepat di d = 0,60 m, d_eff = 0,54 + 0,06*(1 - e^-1) = 0,54 + 0,0379 = 0,5779 m (sisa sedikit tekuk alami, bebas pop). Latihan: hitung d_eff ketika d = 0,66 m.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang weight paint). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan weight paint)") dan subbab berikutnya ("Sintesis sementara mengenai weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang weight paint) dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Memperbaiki masalah singularitas ujung jangkauan yang dibahas pada Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan stretchy IK pada rig mekanis besi atau karakter realistis saat ekspor game tanpa menormalkan skala tulang.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai weight paint)</h3></summary>
+  <summary><h3>D. Solver Iteratif CCD (Cyclic Coordinate Descent)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian salah tafsir yang lazim tentang weight paint). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weight paint) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menjalankan langkah iterasi CCD dari sendi paling ujung menuju root untuk mendekati posisi target pada rantai multi-sendi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai weight paint) dalam salah tafsir yang lazim tentang weight paint)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (weight paint)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang weight paint) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>CCD memproses satu sendi per langkah, dimulai dari sendi terdekat ke end-effector dan mundur hingga root.</li>
+    <li>Pada tiap sendi i, hitung vektor v_eff = end - joint_i dan v_tar = target - joint_i, lalu putar sendi i sebesar sudut antara keduanya.</li>
+    <li>Batasan sudut (hinge limit atau cone limit) dapat disisipkan langsung setelah tiap langkah rotasi sendi.</li>
+    <li>Kelemahan CCD: sendi ujung cenderung menekuk berlebihan di iterasi awal, menghasilkan lengkungan kurang alami tanpa pembobotan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Rantai 2-tulang datar: J0=(0,0), J1=(1,0), end=(2,0), target=(0,2). Iterasi 1 langkah A (di J1): v_eff=(1,0), v_tar=(-1,2). Sudut atan2(2,-1) = 116,57 derajat. Putar J1 sebesar +116,57 derajat -&gt; end baru ada di (1 + cos 116,57, sin 116,57) = (0,5528, 0,8944). Langkah B (di J0): arahkan J0 agar end baru menuju (0,2). Jarak ke target turun drastis hanya dalam 1 siklus! Latihan: hitung sudut rotasi langkah B di J0 untuk konfigurasi tersebut.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Alternatif umum solver rantai panjang seperti tentakel, lengan robot 6-DOF, dan ekor.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang CCD tanpa batas iterasi maksimum atau toleransi epsilon sehingga terjadi loop berlebih saat target berada di luar jangkauan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Solver Iteratif FABRIK (Forward And Backward Reaching IK)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengeksekusi satu siklus penuh FABRIK (fase mundur dan fase maju) untuk mencapai posisi target dengan konvergensi cepat.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>FABRIK bekerja langsung pada posisi titik sendi 3D tanpa perhitungan sudut/matriks rumit pada setiap iterasi.</li>
+    <li>Fase Backward (ujung ke pangkal): letakkan ujung di target, lalu tarik tiap sendi sebelumnya agar tetap berjarak L_i dari anak.</li>
+    <li>Fase Forward (pangkal ke ujung): kunci pangkal kembali di root asal, lalu dorong tiap sendi anak sejauh L_i dari induk.</li>
+    <li>FABRIK umumnya konvergen jauh lebih mulus dan cepat daripada CCD dengan biaya per iterasi O(n).</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang weight paint). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rantai 2 segmen: L1 = 2, L2 = 2, P0=(0,0), P1=(2,0), P2=(4,0), target=(2,2). Backward: P2'=(2,2). Arah P1 ke P2' adalah (0, 2) -&gt; satuan (0,1); jadi P1' = P2' - 2*(0,1) = (2,0). Arah P0 ke P1' adalah (2,0) -&gt; satuan (1,0); P0' = (0,0). Forward: kunci P0''=(0,0). P1'' tetap (2,0), P2'' tetap (2,2). Error akhir = 0,0 tepat dalam 1 iterasi! Latihan: jalankan 1 siklus penuh FABRIK untuk P0=(0,0), P1=(1,0), P2=(2,0), target=(1, 1,5).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang weight paint) untuk dipakai pada bab berikutnya, "Mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang weight paint) dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Standar efisien bagi tulang ekor panjang, selang mekanis, atau lengan karakter di game real-time.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan konversi akhir dari posisi titik hasil FABRIK ke rotasi lokal tulang saat mengikat kembali ke hierarki skeleton.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h2></summary>
+<summary><h2>Bab 12: Constraints, Space Switching, dan Driver</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata; Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone; Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini berisi 6 subbab yang merangkai perilaku otomatis di dalam rig. Pembaca mempelajari jenis constraint transformasi, pola space switching tanpa loncatan (Child Of), penggunaan driver berbasis ekspresi matematika, serta pencegahan dependency cycle.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>A. Constraint Transformasi Dasar (Copy Location, Rotation, Scale, Transforms)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan ruang evaluasi World Space vs Local Space pada constraint penyalinan transformasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok hubungan dasar animasi 3D (keyframe pada subbab ini</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Copy Location/Rotation/Scale menyalin kanal secara terpisah dan menyediakan opsi offset serta pencampuran (Add/Replace).</li>
+    <li>Copy Transforms menyalin posisi, rotasi, dan skala sekaligus dalam satu operasi matriks.</li>
+    <li>Pilihan ruang Owner/Target (World Space vs Local Space vs Pose Space) menentukan apakah pergeseran dihitung dari asal dunia atau dari tulang induk.</li>
+    <li>Mengatur slider Influence dalam [0, 1] memungkinkan transisi halus tanpa memutus hierarki parent-child.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah piston penutup harus mengikuti 50% rotasi pintu agar tetap miring simetris di tengah. Pasang Copy Rotation pada tulang piston dengan target tulang pintu dan Influence = 0,5 (World/Local Space sesuai orientasi). Ketika pintu membuka 80 derajat, piston otomatis miring 40 derajat. Latihan: tentukan constraint dan ruang evaluasi (Local vs World) untuk roda depan dan belakang gerobak yang terhubung satu poros.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab berikutnya ("Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, animasi 3D (keyframe, interpolation, rigging: skeleton, bone meletakkan bekal bagi seluruh rangkaian mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ke depan, hasilnya diteruskan ke "Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mekanisme utama penyatuan rantai FK/IK/DEF dari Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, kekeliruan khas pembaca adalah tertukar antara animasi 3D (keyframe dan interpolation, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengaktifkan Copy Location di World Space ketika karakter akan dipindahkan memakai root bone sehingga objek tertinggal atau berlipat ganda offsetnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata</h3></summary>
+  <summary><h3>B. Constraint Arah dan Batas Gerak (Track To, Damped Track, Limit)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Pada akhir subbab, pembaca sanggup membedakan animasi 3D (keyframe dari interpolation dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
+  <p>Pembaca mampu menjaga arah bidik kamera/piston dengan Damped Track serta membatasi rentang rotasi sendi memakai Limit Rotation.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan animasi 3D (keyframe dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Track To mempertahankan satu sumbu menghadap target sambil menjaga sumbu atas (up axis), namun rentan flip saat target melewati atas kepala.</li>
+    <li>Damped Track selalu mengambil rotasi terpendek (swing-only) untuk mengarahkan satu sumbu ke target sehingga bebas flip atas-bawah.</li>
+    <li>Limit Location/Rotation/Scale memagari rentang mekanis agar siku tidak menekuk terbalik atau piston tidak keluar dari silinder.</li>
+    <li>Urutan evaluasi tumpukan constraint (stack order) sangat memengaruhi hasil akhir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Silinder hidrolik ekskavator dipasang di dua engsel A (pangkal) dan B (ujung lengan). Dua tulang masing-masing ditaruh di A dan B lalu saling diarahkan memakai Damped Track (sumbu +Y menuju ujung lawan). Saat lengan berputar 60 derajat, kedua bagian silinder tetap segaris tepat tanpa memanjang tak wajar. Latihan: hitung batas minimum dan maksimum Limit Rotation lokal siku yang hanya boleh menekuk dari 0 derajat (lurus) hingga 140 derajat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dipakai pada rig mekanis iklan/film dan penyangga piston sebelum baking Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tweening menginterpolasi gerak antar keyframe, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai Limit Rotation pada Local Space padahal orientasi rest bone melenceng sehingga batas sudut tampak tidak simetris.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>C. Constraint Child Of dan Pola Space Switching</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu merancang perpindahan induk dinamis (misalnya pedang pindah dari sarung ke tangan) memakai space switching.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait animasi 3D (keyframe dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: animasi 3D (keyframe, interpolation, rigging: skeleton, bone dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Child Of berfungsi seperti parenting dinamis yang dapat dinyalakan/dimatikan melalui slider Influence.</li>
+    <li>Inverse Matrix di dalam Child Of menyimpan offset awal agar objek tidak melompat saat constraint aktif.</li>
+    <li>Pola Space Switching memakai beberapa tulang dummy ruang (World, Root, Chest, Hand) dan memilih salah satu memakai properti enum/integer.</li>
+    <li>Space switching di luar masa perpindahan harus dijaga agar hanya satu ruang memiliki bobot 1 (atau total bobot 1).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone diambil kasus yang memuat animasi 3D (keyframe, lalu animasi 3D (keyframe, interpolation, rigging: skeleton, bone dikerjakan mengikuti pakem pemetaan UV menentukan letak tekstur pada model sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data animasi 3D (keyframe dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga animasi 3D (keyframe, interpolation, rigging: skeleton, bone harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Karakter mengambil kotak di meja (frame 1–20 di World Space), mengangkatnya (frame 21–60 di Hand Space), lalu menaruhnya kembali di lantai (frame 61+). Rig kotak diberi dua Child Of: ke Hand (Influence 0 di f20, 1 di f21) dan ke World. Pada frame 20–21, transformasi dunia kotak disimpan sementara lalu dikompensasi dengan keyframe lokal agar tidak melompat saat berpindah induk. Latihan: urutkan langkah penempatan keyframe di frame 20 dan frame 21 saat kotak dilepas dari tangan.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai animasi 3D (keyframe — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan animasi 3D (keyframe dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah animasi 3D (keyframe, interpolation, rigging: skeleton, bone, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — animasi 3D (keyframe; interpolation; rigging: skeleton — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks animasi 3D (keyframe, interpolation, rigging: skeleton, bone.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone yang memuat animasi 3D (keyframe: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada animasi 3D (keyframe diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Membangun langsung konsep konversi matriks L_child = inv(W_parent) * W_target dari Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menurunkan Influence Child Of dari 1 ke 0 secara tiba-tiba tanpa mengunci visual transformasi terlebih dahulu sehingga kotak teleport ke titik asal dunia.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam animasi 3D (keyframe, interpolation, rigging: skeleton, bone</h3></summary>
+  <summary><h3>D. Driver Berbasis Ekspresi Matematika dan Kurva Respons</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan animasi 3D (keyframe, interpolation, rigging: skeleton, bone secara tepat dalam rangkaian mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok animasi 3D (keyframe tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghubungkan perubahan satu kanal input ke kanal output lain memakai ekspresi linear, trigonometri, atau kurva kustom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam animasi 3D (keyframe dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone</li>
-    <li>Pokok interpolation pada subbab ini</li>
-    <li>Pokok rigging: skeleton pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — animasi 3D (keyframe; interpolation; rigging: skeleton — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur animasi 3D (keyframe, interpolation, rigging: skeleton, bone diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi animasi 3D (keyframe, interpolation, rigging: skeleton, bone pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Driver menggantikan keyframe manual untuk hubungan deterministik seperti roda menggelinding terhadap jarak tempuh.</li>
+    <li>Hubungan roda tanpa selip: sudut_rad = jarak / radius (atau dalam derajat: (jarak / radius) * 180 / pi).</li>
+    <li>Driver mendukung fungsi pembatas (clamp, min, max) agar output tetap aman saat input melampaui rentang uji.</li>
+    <li>Driver kompleks khusus DCC tidak diekspor langsung ke glTF/FBX dan wajib dibake menjadi keyframe sebelum ekspor game.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus animasi 3D (keyframe dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada animasi 3D (keyframe, interpolation, rigging: skeleton, bone, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Sebuah roda kendaraan memiliki radius r = 0,40 m (keliling 2 * pi * 0,40 = 2,5133 m). Jika mobil bergerak maju d = 5,0265 m sepanjang sumbu X, driver memutar roda sebesar theta = d / r = 5,0265 / 0,40 = 12,566 rad = 720 derajat (tepat 2 putaran penuh). Untuk perpindahan 1,0 m, sudut rotasi adalah 1,0 / 0,40 = 2,5 rad = 143,24 derajat. Latihan: tulis ekspresi driver roda beradius 0,32 m dan hitung sudut putar untuk jarak tempuh 3,2 m.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Otomasi ini menjadi dasar pemicu corrective shape keys di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tanda positif/negatif terbalik pada driver roda sehingga roda berputar mundur saat mobil melaju ke depan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Custom Properties, Rig UI, dan Kontrol Terpusat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengelompokkan kontrol tingkat tinggi (IK/FK switch, follow head, visibility layer) ke dalam custom property pada kontroler utama.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data animasi 3D (keyframe yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang animasi 3D (keyframe, interpolation, rigging: skeleton, bone dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Custom property bertindak sebagai panel kendali terpusat (misalnya pada tulang Root atau Properti Karakter).</li>
+    <li>Menetapkan batas min/max dan nilai default menjaga animator tidak memasukkan angka di luar spesifikasi.</li>
+    <li>Visibility driver menyembunyikan kontroler FK saat mode IK aktif sehingga viewport tetap rapi.</li>
+    <li>Kejelasan nama properti mempercepat alih tangan rig ke animator lain dalam tim produksi.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah rig karakter memiliki properti kustom bertipe float 'Arm_IK_L' (min 0,0, max 1,0, default 1,0). Dua driver membaca nilai ini: (1) Influence Copy Transforms pada DEF menuju IK = var; (2) Hide kontroler FK = (var &gt;= 0,99). Saat animator menggeser 'Arm_IK_L' ke 0,0, kontroler FK otomatis muncul dan menguasai lengan. Latihan: rancang daftar 4 custom property minimal untuk rig tangan robotik industri.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan animasi 3D (keyframe, interpolation, rigging: skeleton, bone" sebagai bekal masuk; tanpa bekal itu, animasi 3D (keyframe, interpolation, rigging: skeleton, bone kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik animasi 3D (keyframe, interpolation, rigging: skeleton, bone untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi (game, film, iklan)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil animasi 3D (keyframe, interpolation, rigging: skeleton, bone sebagai bahan mentahnya.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menyatukan kontrol FK/IK (Bab 10) dan Space Switching (Bab 12.C) dalam satu antarmuka.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebar properti sakelar di belasan tulang berbeda sehingga animator kesulitan mencari lokasi pengaturan switch.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Mendeteksi dan Memutus Dependency Cycle pada Rig</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali gejala siklus evaluasi (getaran satu frame / lag saat scrubbing) dan memutusnya memakai arsitektur satu arah (DAG).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dependency cycle muncul ketika tulang A membaca transformasi tulang B, sementara B bergantung kembali pada A (melalui parent atau constraint).</li>
+    <li>Gejala di viewport: objek tertinggal 1 frame saat playback, bergetar, atau posisinya berubah saat timeline dihentikan lalu diperbarui.</li>
+    <li>Solusi baku: perkenalkan tulang perantara netral (MCH) sehingga aliran data selalu searah dari input ke output.</li>
+    <li>Audit log konsol sistem DCC wajib diperiksa setiap kali menambah constraint baru atau driver antar-tulang.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tulang Target_IK dijadikan anak dari tulang Hand_DEF, padahal solver IK pada Forearm_DEF membaca posisi Target_IK. Rantai siklus terbentuk: Forearm_DEF -&gt; Hand_DEF -&gt; Target_IK -&gt; Forearm_DEF. Saat diputar, tangan selalu tertinggal 1 frame dan terus melayang. Perbaikan: pindahkan parent Target_IK menjadi Root bone sehingga aliran kembali searah: Root -&gt; Target_IK -&gt; Forearm_DEF -&gt; Hand_DEF. Latihan: temukan dan perbaiki siklus pada pasangan constraint Track To timbal balik antara piston A dan piston B.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Prasyarat lulus uji stabilitas evaluasi rig pada audit Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peringatan 'Dependency cycle detected' di konsol karena secara kasatmata rig tampak diam saat frame tidak diputar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Teknik analisis terkait aplikasi (game, film, iklan)</h2></summary>
+<summary><h2>Bab 13: Konsep Skinning dan Linear Blend Skinning (LBS)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui mekanisme aplikasi (game, film, iklan) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (game, film, iklan); Penerapan aplikasi (game, film, iklan) pada kasus nyata; Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini menghubungkan skeleton kaku dengan permukaan mesh berpoligon. Pembaca menurunkan persamaan Linear Blend Skinning (LBS), menghitung Inverse Bind Matrix (IBM), mengelola syarat normalisasi bobot, dan mendiagnosis artefak volume loss klasik (candy-wrapper).</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi (game, film, iklan) langkah demi langkah</h3></summary>
+  <summary><h3>A. Hubungan Mesh, Skeleton, dan Matriks Skinning</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian teknik analisis terkait aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjelaskan alur matematis perpindahan setiap vertex mesh dari posisi rest pose ke posisi terdeformasi melalui pengaruh beberapa tulang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi (game dalam teknik analisis terkait aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Skinning (smooth binding) memetakan setiap vertex v pada mesh ke satu atau lebih tulang beserta bobot pengaruh w_i.</li>
+    <li>Pengaruh maksimum per vertex lazim dibatasi 4 tulang di GPU/glTF agar muat dalam satu atribut vec4 JOINTS_0 dan vec4 WEIGHTS_0.</li>
+    <li>Setiap tulang menyumbangkan transformasi relatif dari rest pose ke pose aktif saat ini.</li>
+    <li>Deformasi dijalankan real-time di vertex shader GPU untuk game atau di CPU evaluator untuk DCC film.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu vertex v di dekat siku dipengaruhi oleh 2 tulang: UpperArm (w1 = 0,65) dan Forearm (w2 = 0,35). Dalam satu frame, UpperArm memindahkan v ke (1,0, 2,0, 0,0) sementara Forearm memindahkannya ke (1,4, 1,6, 0,0). Posisi akhir LBS adalah v' = 0,65*(1,0, 2,0, 0,0) + 0,35*(1,4, 1,6, 0,0) = (0,65+0,49, 1,30+0,56, 0) = (1,14, 1,86, 0,0). Latihan: hitung v' untuk 3 tulang dengan bobot [0,5, 0,3, 0,2] dan posisi target [(0,0,0), (2,0,0), (0,2,0)].</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (game, film, iklan). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Dasar perhitungan shader skinning GPU dan pembandingan dengan DQS pada Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (game, film, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait aplikasi (game, film, iklan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem skinning mengikat mesh ke rig lewat bobot verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengekspor mesh dengan 8 pengaruh tulang per vertex ke engine mobile yang hanya membaca 4 bobot terbesar tanpa renormalisasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>B. Inverse Bind Matrix (IBM) dan Ruang Bind Pose</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian teknik analisis terkait aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menghitung skinning matrix M_skin = W_pose * inv(W_bind) dan memahami mengapa tanpa IBM seluruh mesh melompat berlipat ganda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait aplikasi (game, film, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (game pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Matriks dunia tulang pada bind pose dicatat sebagai B_i; inversnya B_i^-1 memetakan vertex dari ruang dunia mesh ke ruang lokal tulang i.</li>
+    <li>Ketika pose aktif berubah menjadi W_i, matriks skinning tulang i adalah M_i = W_i * B_i^-1.</li>
+    <li>Pada saat rest pose (W_i = B_i), hasil M_i = B_i * B_i^-1 = I sehingga vertex tidak bergeser sama sekali.</li>
+    <li>Dalam glTF 2.0, array matriks ini disimpan sebagai properti inverseBindMatrices di dalam objek skin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tulang lengan berada pada posisi rest pose B = T(2, 0, 0) dan vertex bahu ada di v = (2,5, 0, 0). Maka B^-1 = T(-2, 0, 0), memetakan vertex ke ruang lokal tulang B^-1 * v = (0,5, 0, 0). Jika pada pose aktif tulang bergeser ke W = T(3, 1, 0), maka M_skin * v = W * (0,5, 0, 0) = (3,5, 1, 0). Jika rest pose W = B = T(2, 0, 0), hasil tepat (2,5, 0, 0). Latihan: hitung M_skin * v jika tulang berotasi 90 derajat sumbu Z pada pose aktif di posisi (2, 0, 0).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Mekanisme aplikasi (game, film, iklan) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (game, film, iklan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (game, film, iklan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi (game, film, iklan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian teknik analisis terkait aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (game dalam teknik analisis terkait aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem pemetaan UV menentukan letak tekstur pada model sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi (game, film, iklan) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menghubungkan langsung konsep ruang lokal Bab 2 dan bind pose Bab 8 ke pipeline GPU.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menukar urutan perkalian menjadi B_i^-1 * W_i sehingga transformasi dunia diterapkan dalam ruang yang salah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>C. Syarat Normalisasi Bobot (Sum w_i = 1) dan Batas 4 Pengaruh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian teknik analisis terkait aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membersihkan bobot mentah agar non-negatif, maksimal 4 pengaruh per vertex, dan berjumlah tepat 1,0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (game dalam teknik analisis terkait aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Persamaan LBS merupakan kombinasi afine; jika jumlah bobot sum(w_i) &lt; 1, vertex tertarik menuju titik asal dunia (0, 0, 0).</li>
+    <li>Jika sum(w_i) &gt; 1, vertex terlempar menjauhi rangka dan tampak membesar tidak wajar.</li>
+    <li>Langkah pembersihan: (1) buang bobot di bawah ambang (misalnya &lt; 0,01), (2) ambil 4 terbesar, (3) bagi tiap bobot dengan jumlah totalnya.</li>
+    <li>glTF 2.0 menyimpan bobot terkuantisasi (float32 atau uint8/uint16 ternormalisasi) yang mensyaratkan jumlah tepat 1,0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah vertex memiliki 5 bobot mentah: [0,42, 0,30, 0,18, 0,08, 0,02]. Langkah 1 &amp; 2 memotong 4 terbesar -&gt; [0,42, 0,30, 0,18, 0,08] dengan jumlah = 0,98. Langkah 3 menormalisasi dengan membagi 0,98: [0,4286, 0,3061, 0,1837, 0,0816]. Uji jumlah: 0,4286 + 0,3061 + 0,1837 + 0,0816 = 1,0000. Latihan: bersihkan dan normalisasi vektor bobot [0,50, 0,25, 0,15, 0,05, 0,04, 0,01] menjadi 4 pengaruh.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (game, film, iklan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Wajib dijalankan sebelum ekspor game pada Bab 17 dan selama weight painting Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (game, film, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait aplikasi (game, film, iklan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem skinning mengikat mesh ke rig lewat bobot verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengecat bobot manual dengan fitur Auto Normalize mati sehingga satu area lutut memiliki total bobot 0,7 dan tertarik ke lantai (0,0,0).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>D. Persamaan LBS Lengkap dan Penurunan Volume pada Puntiran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian teknik analisis terkait aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membuktikan secara numerik mengapa kombinasi linear dua matriks rotasi tidak menghasilkan matriks ortogonal murni.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (game dalam teknik analisis terkait aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Rumus LBS: v' = sum_i w_i * M_i * v.</li>
+    <li>Secara umum, rata-rata linear dua matriks rotasi orthogonal R1 dan R2 BUKAN matriks rotasi; determinannya menyusut di bawah 1.</li>
+    <li>Pada puntiran penuh 180 derajat antara dua tulang (w1 = 0,5, w2 = 0,5), matriks hasil R_blend memiliki elemen melintang nol sehingga penampang melingkar runtuh menjadi satu garis (volume = 0).</li>
+    <li>Inilah penyebab matematis artefak candy-wrapper pada pergelangan tangan, bahu, dan pinggang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dua matriks rotasi sumbu Z: R1 = Rz(0) = diag(1, 1, 1) dan R2 = Rz(180) = diag(-1, -1, 1). Pada titik tengah (w1 = 0,5, w2 = 0,5): R_blend = 0,5*R1 + 0,5*R2 = diag(0, 0, 1). Vertex penampang lengan di (0,1, 0,0, 0,5) terdeformasi menjadi (0,0, 0,0, 0,5) — jari-jari lengan runtuh 100%! Pada sudut 90 derajat, cos(45) = 0,7071 sehingga jari-jari menyusut 29,3%. Latihan: hitung jari-jari penampang sisa (penyusutan volume) untuk sudut puntir 60 derajat dan 120 derajat pada bobot 50/50.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Mendasari alasan lahirnya Dual Quaternion Skinning (Bab 14) serta twist bone (Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambah jumlah poligon di pergelangan tangan untuk mencoba memperbaiki kerutan candy-wrapper padahal sumbernya adalah sifat linear LBS.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Biaya Komputasi GPU LBS vs Keunggulan Praktisnya</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menimbang mengapa LBS tetap dominan di industri game meskipun memiliki artefak volume loss.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>LBS hanya membutuhkan 4 perkalian matriks-vektor dan penjumlahan tertimbang per vertex (sangat cepat dan ramah instruksi SIMD/GPU).</li>
+    <li>LBS mendukung bone scaling (squash-and-stretch) secara alami, sedangkan DQS standar hanya untuk transformasi rigid.</li>
+    <li>Kombinasi LBS + twist bone + 1–2 corrective shape keys sering lebih cepat dan lebih mudah dikontrol daripada DQS di pipeline tertentu.</li>
+    <li>Hampir seluruh mesin game dan spesifikasi inti glTF 2.0 mendukung LBS secara native tanpa plugin tambahan.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah karakter game memiliki 15.000 vertex dengan 4 pengaruh tulang per vertex. Total operasi perkalian matriks 4x4 terhadap vektor per frame adalah 15.000 * 4 = 60.000 perkalian mat4*vec4. Jika jumlah pengaruh diperketat menjadi 2 tulang per vertex di area kaku (baju zirah/prop), biaya turun 50% menjadi 30.000 perkalian. Latihan: bandingkan anggaran memori uniform buffer matriks untuk 40 tulang (mat4 = 64 byte) vs 120 tulang.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi (game, film, iklan)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Sumber utama</h4>
+  <p>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi dasar keputusan pemilihan LBS vs DQS pada Bab 14 dan optimasi Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghindari LBS sepenuhnya tanpa mengukur anggaran frame-rate perangkat target atau kebutuhan bone squash-and-stretch.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Besaran dan hubungan kunci pada aplikasi (game, film, iklan)</h2></summary>
+<summary><h2>Bab 14: Dual Quaternion Skinning (DQS) dan Mitigasi Artefak</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aplikasi (game, film, iklan); Batas keabsahan dan kegagalan model aplikasi (game, film, iklan); Sejarah singkat pemahaman tentang aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini memaparkan solusi matematis terhadap penyusutan volume LBS: Dual Quaternion Skinning (DQS) oleh Kavan dkk. (2007). Pembaca mempelajari aljabar bilangan dual, konversi transformasi rigid ke dual quaternion, blending DLB, serta keterbatasannya pada efek bulging dan skala.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konsep Bilangan Dual dan Dual Quaternion Rigid</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu merepresentasikan satu transformasi rigid (rotasi + translasi) sebagai pasangan dual quaternion unit q_r + epsilon * q_d.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi (game dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bilangan dual memakai unit imajiner epsilon dengan sifat epsilon^2 = 0 (epsilon != 0).</li>
+    <li>Bagian real q_r adalah quaternion unit rotasi standar dari Bab 6.</li>
+    <li>Bagian dual q_d menyandikan translasi t = (0, tx, ty, tz) melalui rumus q_d = 0,5 * t * q_r.</li>
+    <li>Memori dual quaternion hanya 8 float (32 byte), tepat separuh ukuran matriks 4x4 (16 float / 64 byte).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Transformasi rigid berupa rotasi identitas q_r = (1, 0, 0, 0) dan translasi t = (0, 4, -2, 6). Bagian dual: q_d = 0,5 * (0, 4, -2, 6) * (1, 0, 0, 0) = (0, 2, -1, 3). Jadi dual quaternion lengkapnya adalah [(1, 0, 0, 0), (0, 2, -1, 3)]. Uji syarat ortogonalitas: dot(q_r, q_d) = 1*0 + 0*2 + 0*(-1) + 0*3 = 0 (valid!). Latihan: hitung q_d jika translasi t = (0, 0, 2, 0) dan rotasi q_r adalah 90 derajat sumbu Z (0,7071, 0, 0, 0,7071).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi (game, film, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (game pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok kegagalan model aplikasi (game pada subbab ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (game dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (game dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Memperluas langsung materi aljabar quaternion dari Bab 6 ke deformasi kulit 3D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (game, film, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tweening menginterpolasi gerak antar keyframe, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengalikan faktor 0,5 pada bagian dual q_d sehingga setiap tulang mentranslasikan mesh sejauh dua kali lipat jarak sebenarnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>B. Dual Quaternion Linear Blending (DLB) dan Antipodal Check</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menjalankan blending DLB serta mengatasi pembalikan tanda double cover (q vs -q) agar tulang tidak melilit terbalik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (game dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Rumus DLB: b = sum(w_i * dq_i), kemudian dinormalisasi dengan membagi seluruh 8 komponen oleh norma bagian real ||b_r||.</li>
+    <li>Karena q dan -q mewakili rotasi yang sama, apabila dot(q_r0, q_ri) &lt; 0, maka seluruh dual quaternion dq_i (baik real maupun dual) wajib dinegasikan.</li>
+    <li>Hasil normalisasi DLB menjamin hasil selalu tetap berupa transformasi rigid murni tanpa penyusutan volume.</li>
+    <li>Hasil DQS pada puntiran 180 derajat mempertahankan 100% jari-jari penampang lengan (bebas candy-wrapper).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lengan bawah berputar 180 derajat dari dq1 = [(1,0,0,0), (0,0,0,0)] ke dq2 = [(0,0,0,1), (0,0,0,0)] dengan bobot 50/50. Dot product bagian real = 0 (&gt;= 0, tanda aman). Penjumlahan b = [(0,5, 0, 0, 0,5), (0,0,0,0)]. Norma ||b_r|| = sqrt(0,25 + 0,25) = 0,7071. Normalisasi menghasilkan b_norm = [(0,7071, 0, 0, 0,7071), (0,0,0,0)], yaitu rotasi tepat 90 derajat tanpa penyusutan 1% pun! Latihan: uji apa yang terjadi jika bobot 50/50 dicampurkan dengan -dq2 tanpa antipodal check.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjawab kelemahan volume collapse LBS yang dibuktikan di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membalik tanda hanya bagian real q_r saat dot product negatif tanpa ikut membalik bagian dual q_d sehingga translasi melonjak salah arah.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>C. Efek Joint Bulging dan Keterbatasan Skala pada DQS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengidentifikasi artefak pembengkakan (bulging) pada tekukan siku/lutut DQS dan memahami keterbatasannya terhadap skala tak seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (game dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Saat siku menekuk tajam (&gt; 90 derajat), DQS mempertahankan radius tetap sehingga sisi luar siku dapat menggelembung menyerupai bantal (bulging).</li>
+    <li>DQS murni hanya mendukung rotasi dan translasi (rigid); ia tidak menangani non-uniform scale seperti squash-and-stretch.</li>
+    <li>Untuk mengatasi bulging di DCC (misalnya opsi Preserve Volume di Blender), bobot DQS sering dicampur dengan LBS atau dikoreksi dengan shape key.</li>
+    <li>Di beberapa engine game, DQS membutuhkan shader khusus sehingga pastikan dukungan platform sebelum menetapkan standar proyek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada tekukan siku 135 derajat, radius lengan atas 0,06 m. Di bawah LBS murni, tebal siku menyusut menjadi ~0,035 m (tampak terjepit). Di bawah DQS murni, jarak vertex luar sedikit membesar menjadi ~0,072 m (+20% bulging). Solusi campuran 60% DQS + 40% LBS menghasilkan tebal ~0,057 m yang mendekati volume anatomi asli. Latihan: identifikasi bagian tubuh mana yang lebih diuntungkan oleh DQS murni vs campuran DQS/LBS.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi landasan perancangan corrective shape key pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalakan Preserve Volume (DQS) di Blender lalu mengira hasil eksport glTF/FBX otomatis terlihat persis sama padahal engine tujuan memakai shader LBS.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi Hibrida: LBS + Twist Bone + DQS Selektif</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih arsitektur skinning hibrida yang sesuai target film, iklan, atau game mobile.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Film/Iklan (render offline): bebas memakai DQS (Preserve Volume) ditambah corrective shape key padat untuk kualitas siluet maksimal.</li>
+    <li>Game PC/Konsol: dapat memakai DQS pada bahu/pinggul atau shader campuran LBS-DQS yang dikontrol per vertex.</li>
+    <li>Game Mobile: umumnya memilih LBS + twist bone ekstra karena shader LBS lebih ringan dan dukungan glTF 2.0 universal.</li>
+    <li>Keputusan skinning wajib diuji pada perangkat sasaran sebelum puluhan aset karakter masuk tahap weight painting.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah tim game menargetkan 60 FPS di ponsel kelas menengah. Pengujian menunjukkan DQS memakai 2,4 ms waktu vertex shader sementara LBS + 2 twist bone memakai 1,1 ms (hemat 54,2%) dengan tampilan puntiran lengan yang sudah layak. Tim menetapkan standar LBS + twist bone untuk seluruh rig mobile. Latihan: susun matriks keputusan pemilihan LBS, DQS, atau LBS+Corrective untuk proyek iklan 4K, game VR, dan game mobile.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada aplikasi (game, film, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menentukan pilihan spesifikasi ekspor shader pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengerjakan weight painting di DCC dengan DQS menyala lalu baru menyadari saat impor akhir bahwa engine game hanya menjalankan LBS.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Konversi Matriks ke Dual Quaternion di Pipeline Runtime</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvalidasi bahwa matriks pose yang akan dikonversi ke DQS bersifat ortonormal dan bebas shear.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan konversi aman: (1) pastikan skala seragam atau pisahkan skala ke pass terpisah, (2) konversi rotasi 3x3 ke quaternion unit, (3) bangun q_d = 0,5 * t * q_r.</li>
+    <li>Skala seragam opsional dapat diaplikasikan ke posisi vertex sebelum masuk ke jalur DQS.</li>
+    <li>Memeriksa determinan rotasi det(R) = +1 mencegah cerminan negatif merusak konversi quaternion.</li>
+    <li>Dalam shader, interpolasi akhir menggunakan DQS kemudian memutar normal dengan q_r agar pencahayaan tetap akurat.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Diketahui matriks pose tulang memiliki det(R) = -1 akibat skala negatif (-1, 1, 1). Konversi langsung ke quaternion gagal karena rotasi kanan murni selalu berdeterminan +1. Solusi: terapkan transformasi cermin pada mesh di Edit Mode sehingga skala kembali (+1, 1, 1) dan det(R) = +1. Latihan: tuliskan 3 langkah validasi cepat pada skrip ekspor sebelum membangun dual quaternion array untuk GPU.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menutup teori deformasi matematis sebelum masuk ke praktik weight painting Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan matriks berisi shear dari skala tak seragam induk langsung ke konverter quaternion sehingga menghasilkan deformasi pecah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</h2></summary>
+<summary><h2>Bab 15: Weight Painting, Topologi Deformasi, dan Cleanup</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (game, film, iklan); Bukti, data, dan contoh pendukung aplikasi (game, film, iklan); Salah tafsir yang lazim mengenai aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini menerjemahkan teori bobot menjadi keterampilan artistik dan teknis: topologi edge loop pada sendi, pemberian bobot awal otomatis, teknik painting halus, transfer bobot antar-lapisan pakaian, dan pembersihan vertex group.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Topologi Mesh Ramah Deformasi (Edge Loop Sendi)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menilai apakah kepadatan dan susunan edge loop di siku, lutut, dan bahu siap menerima deformasi tajam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi (game dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Sendi engsel sederhana membutuhkan minimal 3 edge loop berdekatan agar tekukan tidak memotong volume secara tajam (loop tengah tepat di poros sendi).</li>
+    <li>Penempatan loop dengan jarak tak merata (lebih rapat di tengah engsel) mempertahankan siluet saat ditekuk hingga 120–140 derajat.</li>
+    <li>Dominasi quad (poligon empat sisi) memudahkan distribusi smooth weight dibandingkan segitiga acak atau n-gon.</li>
+    <li>Arah aliran loop bahu mengikuti otot melingkar agar saat lengan terangkat ke atas, lipatan ketiak tidak terpelintir.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua model silinder lengan sama-sama memiliki panjang 0,5 m. Model A hanya memiliki 1 edge loop di siku; saat ditekuk 90 derajat, garis melintang menipis tajam sebesar ~45% sehingga terlihat patah. Model B memiliki 3 loop (siku -0,03 m, poros 0 m, siku +0,03 m) dengan bobot bertahap 85/15, 50/50, 15/85; tekukan 90 derajat membentuk kurva bulat rapi. Latihan: rancang distribusi jarak 5 loop di area lutut karakter berproporsi manusia.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok hubungan dasar aplikasi (game pada subbab ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (game, film, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Prasyarat geometris langsung sebelum melakukan weight painting otomatis maupun manual.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (game, film, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba menutupi kurangnya edge loop sendi dengan mengoleskan blur weight yang lebar sehingga seluruh lengan ikut melengkung lembek.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>B. Binding Awal: Automatic Weights, Envelope, dan Heat Weighting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan).</p>
+  <p>Pembaca mampu memilih metode binding awal yang sesuai jenis aset (organik, mekanis, atau modular).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (game pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Bone Heat (Automatic Weights) menghitung difusi panas dari tiap tulang ke permukaan mesh untuk menghasilkan gradien halus awal.</li>
+    <li>Automatic Weights gagal bila mesh memiliki vertex bertumpuk (non-manifold) atau bagian berongga yang saling menembus.</li>
+    <li>Rigid/Mechanical binding (parenting 100% bobot per bagian ke satu tulang) lebih bersih untuk robot, pintu, dan armor keras.</li>
+    <li>Envelope weights cocok sebagai estimasi cepat pada bentuk silinder kasar namun jarang siap pakai tanpa perbaikan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Aset robotik memiliki 12 komponen terpisah (baut, pelat baja, piston). Mengikatnya dengan Automatic Weights membuat pelat baja melengkung seperti karet saat engsel berputar. Solusinya adalah memilih tiap pelat lalu mengikat 100% bobot ke satu tulang (rigid bind). Sebaliknya, sarung tangan organik menggunakan Automatic Weights lalu dipoles di sela jari. Latihan: jelaskan mengapa pesan 'Bone Heat Weighting: failed to find solution' muncul dan 2 cara mengatasinya.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (game dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Langkah awal operasional sebelum masuk ke penyuntingan bobot manual dan corrective shape key (Bab 16).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (game, film, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem skinning mengikat mesh ke rig lewat bobot verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai Automatic Weights pada benda mekanis kaku atau pada mesh duplikat yang belum dijalankan Merge by Distance.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>C. Teknik Weight Painting: Add, Subtract, Smooth, dan Auto Normalize</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan).</p>
+  <p>Pembaca mampu mengedit bobot menggunakan kuas secara disiplin dengan Auto Normalize aktif dan verifikasi pose ekstrem.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (game dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Selalu aktifkan Auto Normalize agar saat menaikkan bobot satu tulang, bobot tulang lain di vertex tersebut otomatis turun menjaga jumlah = 1,0.</li>
+    <li>Uji bobot sambil menjalankan pose test range of motion (ROM): angkat lengan maksimal, tekuk siku 135 derajat, jongkok penuh.</li>
+    <li>Alat Smooth mengaverasi bobot vertex terhadap tetangga topologi; gunakan tipis agar transisi tidak menyebar melampaui sendi.</li>
+    <li>Koreksi presisi di sudut sempit (jari, ketiak) lebih cepat menggunakan panel angka Vertex Weights dibanding kuas lebar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu vertex di lipatan siku memiliki bobot awal UpperArm = 0,80 dan Forearm = 0,20. Saat animator melukis +0,30 ke Forearm dengan Auto Normalize aktif, bobot Forearm menjadi 0,50 dan bobot UpperArm otomatis diturunkan menjadi 0,50 (jumlah tetap 1,00). Tanpa Auto Normalize, bobot berubah menjadi 0,80 + 0,50 = 1,30 sehingga siku tampak menonjol aneh. Latihan: hitung nilai kedua tulang setelah operasi +0,25 pada Forearm dengan Auto Normalize.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (game dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem pemetaan UV menentukan letak tekstur pada model sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menegakkan langsung syarat normalisasi sum(w_i) = 1 yang diturunkan pada Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan weight painting hanya saat karakter berdiri diam di rest pose sehingga masalah sobek baru ketahuan di tengah produksi animasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>D. Mirror Weight Painting dan Transfer Bobot Pakaian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan).</p>
+  <p>Pembaca mampu menghemat waktu rigging dengan mencerminkan bobot simetris serta menyalin bobot tubuh ke pakaian/aksesoris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (game dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Symmetry/Mirror Weights menyalin bobot dari vertex group .L ke .R menggunakan pemetaan simetri sumbu X dan penamaan pasangan.</li>
+    <li>Data Transfer modifier (Nearest Face Interpolated) menyalin bobot mulus dari tubuh dasar ke jaket, celana, atau baju dalam.</li>
+    <li>Setelah transfer bobot pakaian, lakukan Smooth pass ringan agar kain tidak kaku mengikuti lekukan otot kecil.</li>
+    <li>Untuk kancing atau pelindung bahu keras, kunci bobot ke satu tulang dominan (average per island) agar tidak melar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Setelah selesai melukis bobot lengan kiri (420 vertex), fitur Mirror Weights memetakan seluruh nilai ke lengan kanan dalam &lt; 1 detik dibanding melukis ulang 45 menit. Untuk jaket berisi 3.200 vertex di atas tubuh 5.000 vertex, Data Transfer menyalin bobot awal dalam beberapa detik lalu diselesaikan dengan 10 menit pemolesan kerah dan lengan. Latihan: sebutkan syarat topologi dan penamaan agar mirror bobot berjalan 100% akurat.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menghubungkan konvensi penamaan simetris Bab 1 dan Bab 9 ke kecepatan produksi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan transfer bobot ke kancing logam memakai interpolasi wajah tanpa menguncinya ke satu tulang sehingga kancing tampak memanjang seperti kain.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Cleanup Bobot: Limit Total, Clean Zero, dan Deteksi Stray Weights</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membersihkan bobot liar (stray weights) yang menempel di area jauh dari tulang asalnya.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Stray weight adalah bobot sangat kecil (misalnya 0,02) di kaki kiri yang tidak sengaja terbawa ke tulang tangan kanan.</li>
+    <li>Jalankan Clean (hapus bobot &lt; 0,01), Limit Total (maksimum 4 tulang per vertex), dan Normalize All sebelum ekspor.</li>
+    <li>Uji stres pemisahan: pindahkan seluruh anggota tubuh satu per satu menjauh dari badan untuk menangkap vertex yang tertinggal seperti benang karet.</li>
+    <li>Hapus vertex group kosong atau tulang MCH/CTL yang tidak sengaja memiliki bobot.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Audit menemukan 6 vertex di ujung sepatu memiliki bobot 0,03 dari tulang LowerArm.L akibat sapuan kuas tembus (front-faces-only mati). Saat lengan diayunkan sejauh 1,0 m, ujung sepatu ikut ditarik sebesar 0,03 m sehingga terlihat patah di lantai. Setelah Clean (threshold 0,05) dan Normalize All, sepatu kembali diam 100% stabil. Latihan: susun urutan 3 perintah pembersihan bobot final sebelum ekspor ke format glTF.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aplikasi (game, film, iklan)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Langkah akhir QA deformasi sebelum corrective shape key (Bab 16) dan audit (Bab 18).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengaktifkan opsi X-Ray / Front Faces Only dengan hati-hati sehingga sapuan kuas bagian dada ikut mewarnai punggung belakang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Batas keabsahan uraian tentang aplikasi (game, film, iklan)</h2></summary>
+<summary><h2>Bab 16: Corrective Shape Keys Dasar dan Helper Bones</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi (game, film, iklan); Penerapan aplikasi (game, film, iklan) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi (game, film, iklan); Pertanyaan terbuka terkait aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini fokus pada teknik koreksi tingkat lanjut namun tetap dalam batas rig tubuh dasar (tanpa animasi wajah/lip sync yang dibahas di Buku 08). Pembaca mempelajari corrective shape keys (PSD), helper bones untuk menjaga siluet bahu/pinggul, dan pemicu berbasis driver.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>A. Kapan Membutuhkan Corrective Shape Key (vs Memperbaiki Bobot)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memutuskan kapan suatu cacat deformasi cukup dibereskan lewat weight painting dan kapan membutuhkan shape key korektif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang aplikasi (game, film, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (game pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Selalu optimalkan weight painting, topologi, dan twist bone terlebih dahulu sebelum menambah shape key korektif.</li>
+    <li>Corrective shape key (Pose Space Deformation / PSD) dipakai ketika LBS/DQS secara geometris tidak dapat mempertahankan volume di sudut ekstrem (&gt; 90 derajat).</li>
+    <li>Contoh kasus ideal: lipatan siku yang terlalu pipih, tonjolan otot bahu saat diangkat, atau jepitan selangkangan saat jongkok penuh.</li>
+    <li>Cakupan buku ini terbatas pada koreksi sendi tubuh/mekanis; ekspresi wajah dan lip sync dibahas tuntas di Buku 08.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Siku ditekuk 135 derajat. Setelah dicoba 3 kombinasi weight painting dan 2 twist bone, sisi dalam siku masih saling menembus sebesar 1,2 cm. Solusinya adalah menambah satu corrective shape key 'Elbow_Bend_135_L' yang menggeser vertex dalam siku sedikit ke samping dan ke luar untuk mengembalikan siluet. Latihan: tentukan apakah masalah berikut diperbaiki dengan weight painting, twist bone, atau corrective shape key: (a) sepatu ikut ditarik tangan, (b) pergelangan tangan melintir seperti permen, (c) lipatan ketiak pipih di sudut 110 derajat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (game, film, iklan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi (game, film, iklan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (game dalam batas keabsahan uraian tentang aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (game, film, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (game, film, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (game, film, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi (game, film, iklan) yang memuat aplikasi (game: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada aplikasi (game, film, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (game diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (game, film, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Bekerja sebagai lapisan penyempurnaan di atas skinning Bab 13–Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (game, film, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung membuat puluhan shape key korektif untuk menutupi weight painting yang belum selesai sehingga setiap revisi bobot merusak koreksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>B. Matematika Delta Vector dan Transformasi Pose Space ke Rest Space</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi (game, film, iklan).</p>
+  <p>Pembaca mampu menjelaskan mengapa delta shape key harus disimpan dalam ruang rest pose sebelum melewati tahap skinning.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang aplikasi (game, film, iklan)</li>
-    <li>Pokok kegagalan model aplikasi (game pada subbab ini</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Shape key menyimpan vektor selisih delta_v = v_koreksi - v_dasar untuk tiap vertex yang berubah.</li>
+    <li>Pada alur evaluasi standar, shape key dievaluasi SEBELUM matriks skinning armature.</li>
+    <li>Karena koreksi dipahat saat tulang berada di pose tertekuk, delta pahatan di ruang dunia harus dipetakan balik melalui invers matriks skinning (M_skin^-1) agar hasilnya tepat di rest pose.</li>
+    <li>Alat otomatis seperti 'Add Corrective Shape Key' di DCC menjalankan invers ini di balik layar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di rest pose, sebuah vertex siku berada di v_rest = (0, 0, 0). Saat siku ditekuk 90 derajat (rotasi Rz = 90), vertex perlu digeser ke atas sepanjang +Y dunia sebesar (0, 0,1, 0). Jika delta (0, 0,1, 0) langsung dimasukkan tanpa invers, Rz(90) akan memutar delta tersebut menjadi (-0,1, 0, 0) — salah arah! Dengan mengalikan invers Rz(-90), delta disimpan sebagai (0,1, 0, 0), yang setelah diputar Rz(90) mendarat tepat di (0, 0,1, 0). Latihan: hitung delta tersimpan jika koreksi dunia yang diinginkan adalah (0, 0, 0,2) pada rotasi tulang Rx(90).</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (game, film, iklan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjelaskan urutan tumpukan modifier: Shape Keys -&gt; Armature Skinning.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memahat koreksi langsung ke Basis Shape Key saat pose aktif sehingga rest pose seluruh karakter menjadi bengkok.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>C. Menghubungkan Corrective Shape Key ke Sudut Sendi Memakai Driver</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengatur driver otomatis dengan pemetaan rentang sudut [min, max] menuju bobot shape key [0, 1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (game dalam batas keabsahan uraian tentang aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan Rotational Difference (bukan kanal Euler mentah) agar pembacaan sudut sendi bebas dari masalah gimbal lock.</li>
+    <li>Pemetaan linear terbatas: weight = clamp((angle - start) / (end - start), 0, 1).</li>
+    <li>Untuk efek paling alami, ganti pemetaan linear dengan Smoothstep agar koreksi masuk dan keluar secara lembut.</li>
+    <li>Semua pemicu otomatis diberi nama jelas (misalnya PSD_Knee_L_120) untuk memudahkan proses ekspor game.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Koreksi siku 'Elbow_Bend_120_L' harus mulai aktif pada sudut tekuk 30 derajat (weight = 0) dan mencapai puncak pada 120 derajat (weight = 1). Rentang = 120 - 30 = 90 derajat. Pada tekukan 75 derajat, u = (75 - 30) / 90 = 0,5 -&gt; linear weight = 0,5 (Smoothstep juga 0,5). Pada tekukan 52,5 derajat, u = 0,25 -&gt; linear = 0,25, sedangkan Smoothstep = 3(0,0625) - 2(0,015625) = 0,156. Latihan: hitung weight linear dan Smoothstep pada sudut 15 derajat, 97,5 derajat, dan 135 derajat.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menerapkan fungsi easing Bab 4 dan driver Bab 12 untuk otomasi deformasi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaitkan shape key langsung ke sumbu Euler X tanpa clamping sehingga saat lengan diputar ke belakang, nilai shape key menjadi negatif.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>D. Helper Bones (Corrective Bones) sebagai Alternatif Ramah Game</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menggunakan tulang bantu (helper bone) untuk menjaga volume sendi tanpa memerlukan penyimpanan data vertex morph tambahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (game dalam batas keabsahan uraian tentang aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Helper bone adalah tulang deformasi kecil yang digerakkan oleh constraint/driver untuk mengangkat area otot atau menjaga lipatan siku/lutut.</li>
+    <li>Kelebihannya: tidak menambah memori morph target di berkas game dan bekerja lancar di seluruh renderer yang mendukung LBS.</li>
+    <li>Contoh klasik: tulang pengangkat deltoid bahu, helper bokong/paha, dan tulang penjaga ketebalan siku.</li>
+    <li>Setiap helper bone tetap terhitung dalam batas jumlah tulang aktif GPU dan maksimal 4 pengaruh per vertex.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Satu corrective shape key pada mesh 10.000 vertex dapat menyimpan delta posisi dan normal untuk 600 vertex terpengaruh (~14,4 KB per klip). Sebaliknya, 1 helper bone hanya menambah 1 matriks 4x4 (64 byte) pada rig dan dibake sebagai kanal rotasi/translasi ringan. Untuk game mobile dengan puluhan karakter, helper bone sering menghemat memori VRAM secara signifikan. Latihan: hitung perbandingan memori jika sebuah rig memiliki 12 corrective shape key vs 4 helper bone.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (game, film, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi (game, film, iklan) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Komplementer penting terhadap LBS+twist bone pada Bab 14 dan efisiensi memori Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambah belasan helper bone di satu area kecil sehingga satu vertex melebihi batas 4 pengaruh tulang GPU.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (game, film, iklan)</h3></summary>
+  <summary><h3>E. Ekspor Corrective Shape Key (Morph Target) ke glTF dan FBX</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memverifikasi apakah driver shape key berhasil dibake menjadi kurva morph target yang terbaca di mesin game.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (game dalam batas keabsahan uraian tentang aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>glTF 2.0 menyimpan shape key sebagai morph targets dengan kanal animasi 'weights'.</li>
+    <li>Ekspor ke FBX/glTF tidak mengekspor logika driver DCC; bobot shape key harus dibake per frame atau disambungkan ulang di anim graph engine tujuan.</li>
+    <li>Matikan ekspor normal morph target jika tidak dibutuhkan untuk memangkas ukuran file hingga hampir separuh.</li>
+    <li>Hanya ekspor shape key yang benar-benar aktif dalam klip animasi terkait.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu karakter memiliki 50.000 vertex, tetapi hanya 400 vertex yang bergerak pada corrective shape key bahu. Dalam format sparse accessor glTF 2.0, hanya ke-400 indeks delta yang disimpan (sekitar 400 * 16 byte = 6,4 KB), bukan seluruh 50.000 vertex (600 KB) — penghematan 98,9%! Latihan: jelaskan dua opsi integrasi koreksi bahu di mesin game: (1) baking kanal morph weight di file animasi vs (2) evaluasi ulang driver sudut di animation blueprint engine.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar weight paint)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi jembatan langsung ke optimasi pipeline ekspor pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengekspor file dengan driver shape key yang belum dibake lalu heran mengapa koreksi siku tidak pernah muncul di dalam engine game.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Pertanyaan terbuka seputar weight paint)</h2></summary>
+<summary><h2>Bab 17: Pipeline Produksi Game, Film, Iklan, serta Ekspor glTF/FBX</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui mekanisme weight paint) langkah demi langkah; Pertanyaan terbuka terkait weight paint); Sejarah singkat pemahaman tentang weight paint); Teknik pengukuran yang terkait dengan weight paint). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar weight paint) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab ini menyatukan seluruh komponen animasi dan rig ke dalam alur pengiriman nyata untuk tiga target industri berbeda: game real-time, film/serial, dan iklan produk. Fokus teknisnya adalah baking NLA/constraint, konfigurasi glTF 2.0 dan FBX, serta verifikasi impor ulang.</p>
 
   <details>
-  <summary><h3>A. Mekanisme weight paint) langkah demi langkah</h3></summary>
+  <summary><h3>A. Baking Animasi: Membekukan Constraints, IK, dan Driver</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian pertanyaan terbuka seputar weight paint). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weight paint) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menjalankan baking animasi agar seluruh logika rig kompleks berubah menjadi keyframe TRS sederhana pada tulang deformasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme weight paint) langkah demi langkah dalam pertanyaan terbuka seputar weight paint)</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — weight paint) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar weight paint). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Engine game dan format pertukaran (glTF/FBX) tidak menjalankan constraint IK, Damped Track, Child Of, atau driver spesifik DCC.</li>
+    <li>Proses baking mengevaluasi hasil akhir pose pada setiap frame dan menuliskan keyframe lokasi/rotasi/skala langsung ke tulang DEF.</li>
+    <li>Setelah baking selesai, salin berkas kerja asli terlebih dahulu lalu nonaktifkan/hapus constraint pada versi ekspor (atau ekspor 'Deform Bones Only').</li>
+    <li>Pastikan rentang baking tepat mencakup frame awal–akhir klip dan aktifkan Visual Keying agar transformasi dunia tersimpan akurat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Klip aksi berdurasi 2 detik pada 30 FPS memiliki 60 interval (frame 1–61) dan 40 tulang DEF. Baking menulis 61 * 40 = 2.440 sampel matriks lokal. Jika opsi 'Clear Constraints' dicentang pada file produksi asli alih-alih salinan ekspor, animator kehilangan kontrol IK untuk revisi berikutnya. Latihan: tuliskan 4 langkah aman baking non-destruktif menggunakan NLA Action atau file duplikat ekspor.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar weight paint) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, weight paint) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar weight paint). Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar weight paint) dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menutup ketergantungan pada solver IK (Bab 11) dan constraint/driver (Bab 12).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada weight paint), kekeliruan khas pembaca adalah tertukar antara weight paint) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa mencentang opsi Visual Keying saat baking sehingga yang tersimpan adalah kanal lokal kosong bernilai nol, bukan hasil evaluasi IK.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait weight paint)</h3></summary>
+  <summary><h3>B. Ekspor glTF 2.0: Struktur Skin, Sampler, dan Kuantisasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian pertanyaan terbuka seputar weight paint). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weight paint) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengonfigurasi ekspor glTF 2.0 yang valid dengan sampler tepat (STEP, LINEAR, CUBICSPLINE) dan jumlah node minimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait weight paint) dalam pertanyaan terbuka seputar weight paint)</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti weight paint) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — weight paint) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar weight paint). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur weight paint) diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi weight paint) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>glTF 2.0 memakai sumbu +Y atas, satuan meter, dan mendukung animasi kanal translation (vec3), rotation (vec4 quaternion), scale (vec3), dan weights (morph).</li>
+    <li>Pilih mode sampler LINEAR untuk hasil baking rapat 30/60 FPS, STEP untuk klip patah/UI, atau CUBICSPLINE untuk keyframe sparse dengan tangen Hermite.</li>
+    <li>Aktifkan opsi pembatasan bobot maksimal 4 per vertex serta ekspor hanya tulang deformasi.</li>
+    <li>Format .glb mengemas JSON, buffer biner, dan tekstur ke satu berkas ringkas siap muat web/mobile.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus weight paint) dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada weight paint), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data weight paint) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang weight paint) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada ekspor klip 3 detik (30 FPS = 91 frame) dengan 30 tulang DEF dan sampler LINEAR: kanal rotasi quaternion membutuhkan 91 * 30 * 16 byte = 43.680 byte. Karena skala selalu (1, 1, 1) dan tulang anak bertipe Connected tidak bergeser, membuang kanal scale dan translation statis memangkas data dari ~109 KB menjadi ~44 KB (hemat 59,6%). Latihan: tentukan mode sampler glTF paling hemat untuk pintu gerbang yang diam selama 4 detik lalu terbuka mulus selama 1 detik.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar weight paint) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme weight paint) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme weight paint) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil weight paint) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian pertanyaan terbuka seputar weight paint). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weight paint) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang weight paint) dalam pertanyaan terbuka seputar weight paint)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (weight paint)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar weight paint) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar weight paint). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait weight paint)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar weight paint) dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian pertanyaan terbuka seputar weight paint). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weight paint) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan weight paint) dalam pertanyaan terbuka seputar weight paint)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weight paint), dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weight paint).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weight paint), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar weight paint) yang memuat weight paint): diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada weight paint) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weight paint) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weight paint), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar weight paint). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang weight paint)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Realisasi langsung struktur data Bab 3, interpolasi Hermite Bab 4, dan skinning Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada weight paint) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (graph editor menyetel kurva interpolasi antar bingkai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengekspor ratusan klip animasi dengan seluruh channel skala dan translasi tetap dihidupkan meski tidak pernah berubah sepanjang klip.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam weight paint)</h3></summary>
+  <summary><h3>C. Ekspor FBX: Konvensi Sumbu, Skala, dan Leaf Bones</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian pertanyaan terbuka seputar weight paint). Pada akhir subbab, pembaca sanggup membedakan weight paint) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar weight paint).</p>
+  <p>Pembaca mampu mengatur parameter ekspor FBX agar tidak muncul tulang ekstra (leaf bones), lompatan skala 100x, atau rotasi miring 90 derajat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam weight paint) dalam pertanyaan terbuka seputar weight paint)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — weight paint) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar weight paint). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Banyak engine memakai FBX sebagai format pertukaran lintas-DCC (Blender -&gt; Maya/MotionBuilder/Unreal/Unity).</li>
+    <li>Matikan opsi 'Add Leaf Bones' karena menambahkan tulang ujung kosong yang hanya memboroskan jumlah bone aktif di game.</li>
+    <li>Periksa pengaturan sumbu (misalnya Forward -Z, Up +Y) dan Apply Scalings (FBX All / All Local) agar karakter tidak muncul berukuran 100x lipat atau tertidur miring.</li>
+    <li>Atur Simplify factor kecil (misalnya 0,0) jika ingin menjaga presisi kontak kaki yang ketat, atau 0,5–1,0 untuk memangkas keyframe redundan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Karakter dengan 25 tulang memiliki 5 cabang ujung (kepala, 2 tangan, 2 kaki). Jika 'Add Leaf Bones' dibiarkan aktif, eksportir menambah 5 tulang ujung ekstra menjadi 30 tulang (+20% node kosong). Pada skala satuan, jika DCC mengirim 1 m sebagai 100 cm tanpa Apply Scalings tepat, tinggi karakter 1,8 m terbaca 180 m di scene tujuan. Latihan: sebutkan 3 parameter FBX paling kritis yang wajib dicek saat pertama kali memindahkan rig baru ke engine game.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar weight paint). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan weight paint)") dan subbab berikutnya ("Sintesis sementara mengenai weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar weight paint) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Alternatif standar terhadap glTF 2.0 bagi pipeline Unreal Engine, Unity, dan studio film.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan opsi 'Add Leaf Bones' menyala sehingga struktur nama dan indeks tulang berubah dibandingkan file master.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai weight paint)</h3></summary>
+  <summary><h3>D. Perbedaan Kebutuhan Pipeline: Game vs Film vs Iklan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian pertanyaan terbuka seputar weight paint). Pada akhir subbab, pembaca sanggup membedakan weight paint) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar weight paint).</p>
+  <p>Pembaca mampu menyesuaikan anggaran jumlah tulang, FPS, kompresi kurva, dan strategi deformasi sesuai target media akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai weight paint) dalam pertanyaan terbuka seputar weight paint)</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weight paint), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weight paint).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weight paint), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Game real-time menuntut frame-rate stabil (30/60/120 FPS), batas tulang ketat (sering 30–120 tulang), LBS/twist bone, siklus loop bersih, dan ukuran file terkompresi.</li>
+    <li>Film/serial mengutamakan kualitas siluet dan kemudahan revisi animator (24 FPS, DQS + corrective shape key padat, rig kontrol kaya, format Alembic/USD bila perlu).</li>
+    <li>Iklan produk menuntut presisi gerak kamera dan produk (25/30 FPS, timing tajam untuk durasi 15–30 detik, bebas drift pada kontak permukaan).</li>
+    <li>Menyalin pengaturan game ke film membuat deformasi tampak kasar; menyalin pengaturan film ke game menghancurkan performa GPU.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar weight paint) yang memuat weight paint): diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada weight paint) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Perbandingan target tiga proyek: (1) Game Mobile: 28 tulang DEF, LBS, 30 FPS baked, &lt; 50 KB/klip. (2) Iklan Botol Mekanis: 12 tulang, 30 FPS spline halus C2, skala rig bersih tanpa kompresi. (3) Film Pendek: 140 tulang, DQS + corrective shape key, 24 FPS, rig kontrol penuh dengan caching geometri. Latihan: tentukan batas jumlah tulang, FPS, metode skinning, dan format ekspor untuk sebuah proyek game VR kooperatif.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menghubungkan kembali batas cakupan di Bab 1 ke keputusan teknis produksi nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan arsitektur rig 200 tulang dari proyek film ke puluhan karakter latar belakang (NPC) di dalam game real-time.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Verifikasi Round-Trip (Re-Import Test) dan Deteksi Error</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memvalidasi berkas ekspor dengan mengimpornya kembali ke scene kosong sebelum dikirim ke tim pemrogram atau klien.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weight paint) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weight paint), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Re-import test selalu dilakukan di berkas kosong baru agar referensi material, constraint, atau cache lama tidak menutupi error.</li>
+    <li>Periksa lima parameter: (1) skala dan orientasi sumbu atas, (2) jumlah tulang tepat sesuai target DEF, (3) panjang frame dan FPS sama, (4) posisi kontak lantai bebas selip, (5) tidak ada vertex tertarik ke (0,0,0).</li>
+    <li>Validasi struktur glTF dapat diotomatisasi dengan Khronos glTF Validator untuk mendeteksi bobot tak ternormalisasi atau NaN.</li>
+    <li>Catat checksum, FPS, jumlah tulang, dan daftar klip dalam lembar serah terima aset (asset manifest).</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar weight paint). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berkas karakter_run.glb gagal uji re-import: tinggi karakter tepat 1,75 m (lulus), jumlah tulang 32 (lulus), namun durasi klip 1,0 detik padahal master berdurasi 0,8 detik karena pengaturan FPS ekspor tidak cocok (24 vs 30 FPS -&gt; 24/30 = 0,8). Setelah FPS ekspor diselaraskan ke 30 FPS, durasi kembali tepat 0,8 detik. Latihan: susun lembar uji re-import 6 baris untuk berkas ekspor iklan produk.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar weight paint) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang weight paint)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menjadi gerbang kualitas praktis menuju audit menyeluruh pada Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyerahkan file ekspor ke programmer atau klien tanpa pernah membukanya kembali di scene kosong atau validator.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Batas keabsahan uraian tentang weight paint)</h2></summary>
+<summary><h2>Bab 18: Optimasi Rig, Audit Kualitas, dan Studi Kasus End-to-End</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui batas keabsahan dan kegagalan model weight paint); Salah tafsir yang lazim mengenai weight paint); Sejarah singkat pemahaman tentang weight paint); Teknik pengukuran yang terkait dengan weight paint). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang weight paint) sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab penutup ini merangkum seluruh perjalanan buku melalui teknik optimasi evaluasi rig, rubrik audit teknis-artistik, katalog kesalahan produksi paling mahal, serta satu studi kasus end-to-end rig lengan mekanis industri dari konsep hingga berkas glTF siap pakai.</p>
 
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model weight paint)</h3></summary>
+  <summary><h3>A. Optimasi Evaluasi Rig dan Anggaran Performa Viewport/Game</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian batas keabsahan uraian tentang weight paint). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weight paint) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu meningkatkan FPS viewport DCC dan waktu CPU/GPU runtime dengan memangkas node, modifier, serta ekspresi berlebih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang weight paint)</li>
-    <li>Pokok kegagalan model weight paint) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weight paint), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weight paint).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weight paint), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Dalam DCC, matikan modifier berat (Subdivision Surface, Boolean) atau gunakan proxy low-poly selama proses animasi agar playback mencapai FPS target.</li>
+    <li>Di sisi rig, hindari rantai constraint berlapis panjang atau driver Python kompleks yang dijalankan di setiap evaluasi frame.</li>
+    <li>Pada runtime game, kurangi jumlah tulang aktif pada LOD (Level of Detail) jauh dengan membuang jari/twist bone yang tidak terlihat.</li>
+    <li>Pengurangan pengaruh bobot (maks 2–4 tulang per vertex) mempercepat bandwidth memori shader GPU secara terukur.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang weight paint) yang memuat weight paint): diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada weight paint) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weight paint) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weight paint), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah karakter utama memiliki 65 tulang (LOD0 untuk close-up). Untuk jarak 15 m (LOD1), 30 tulang jari dan 8 twist bone dilebur ke tulang telapak/lengan menjadi 27 tulang (hemat 58,5% evaluasi matriks tulang). Untuk kerumunan 40 NPC di kejauhan, penghematan total mencapai 40 * 38 = 1.520 evaluasi matriks per frame! Latihan: hitung persentase penghematan operasi vertex shader jika satu mesh beralih dari 4 tulang/vertex menjadi 2 tulang/vertex.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang weight paint). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, weight paint) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang weight paint). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian batas keabsahan uraian tentang weight paint). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok weight paint) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai weight paint) dalam batas keabsahan uraian tentang weight paint)</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti weight paint) sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur weight paint) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi weight paint) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus weight paint) dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada weight paint), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data weight paint) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang weight paint) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang weight paint). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model weight paint)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil weight paint) sebagai bahan mentahnya.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menyempurnakan optimasi kurva (Bab 5) dan strategi memori ekspor (Bab 17).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada weight paint) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang weight paint). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemetaan UV menentukan letak tekstur pada model, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganimasikan dengan modifier Subdivision level 3 aktif lalu menurunkan kualitas animasi karena playback tersendat di 7 FPS.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang weight paint)</h3></summary>
+  <summary><h3>B. Rubrik Audit Kualitas Animasi (Timing, Arcs, Kontinuitas, Kontak)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian batas keabsahan uraian tentang weight paint). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weight paint) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menilai kualitas klip animasi secara objektif menggunakan rubrik terukur sebelum dikirim ke tahap review akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang weight paint) dalam batas keabsahan uraian tentang weight paint)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — weight paint) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang weight paint), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Periksa timing &amp; spacing: apakah berat dan ritme terbaca jelas tanpa jeda mati tak disengaja?</li>
+    <li>Periksa arcs: apakah lintasan ujung lengan/prop membentuk busur halus tanpa patahan segitiga?</li>
+    <li>Periksa kontinuitas C0/C1 di Graph Editor: tidak ada teleportasi posisi atau patahan kecepatan (pop) yang tak direncanakan.</li>
+    <li>Periksa kontak dan loop: kaki/tangan tidak menembus lantai (ground penetration) dan batas siklus tidak menghasilkan frame ganda.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Audit klip ayunan lengan robot 60 frame (30 FPS) mencatat: (1) timing &amp; spacing = lulus, (2) arcs = ditemukan pemendekan 18% di frame 30 akibat IK linear (perlu 1 breakdown), (3) kontinuitas C1 = ditemukan lonjakan kecepatan di frame 45 akibat handle Free tak sengaja (perlu diubah ke Aligned), (4) loop = frame 1 dan 61 identik, diekspor rentang 1–60 (lulus). Latihan: gunakan rubrik 4 poin ini untuk mengaudit satu klip pintu otomatis berdurasi 2 detik.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang weight paint) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai weight paint)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang weight paint) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan weight paint)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian batas keabsahan uraian tentang weight paint). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weight paint) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan weight paint) dalam batas keabsahan uraian tentang weight paint)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Istilah penyusunnya — weight paint) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang weight paint). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang weight paint) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang weight paint)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang weight paint) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menyatukan seluruh materi Bab 3–Bab 7 menjadi daftar periksa mutu yang dapat diulang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada weight paint), kekeliruan khas pembaca adalah tertukar antara weight paint) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengandalkan perasaan subjektif saat meninjau animasi tanpa mengecek kurva kecepatan dan titik kontak frame demi frame.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam weight paint)</h3></summary>
+  <summary><h3>C. Rubrik Audit Kualitas Rigging (Hirarki, Roll, Switch, Skinning)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian batas keabsahan uraian tentang weight paint). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil weight paint) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjalankan inspeksi teknis rig secara sistematis untuk mendeteksi cacat tersembunyi sebelum diserahkan ke animator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam weight paint) dalam batas keabsahan uraian tentang weight paint)</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: weight paint) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (weight paint)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang weight paint) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada weight paint) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal weight paint) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Cek Zero-Out: reset semua kontroler mengembalikan rig ke rest pose sempurna dengan skala (1, 1, 1).</li>
+    <li>Cek Konsol &amp; Dependency Cycle: nol peringatan siklus ketergantungan saat scrubbing maju-mundur.</li>
+    <li>Cek ROM (Range of Motion) &amp; Deformasi: semua sendi menekuk pada sumbu benar tanpa candy-wrapper, flipping pole vector, atau stray weight.</li>
+    <li>Cek Ekspor: hanya tulang DEF terikat bobot, total bobot vertex tepat 1,0, dan maksimal 4 pengaruh per vertex.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang weight paint) diambil kasus yang memuat weight paint), lalu weight paint) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data weight paint) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga weight paint) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Audit pra-rilis rig menemukan 2 kegagalan kritis dari 10 item: (1) 1 dependency cycle antara IK pole dan parent kepala, (2) 14 vertex dada memiliki total bobot 0,92 (&lt; 1,0). Keduanya diperbaiki sebelum diserahkan kepada tim 5 animator, mencegah pemborosan waktu perbaikan di seluruh 30 klip animasi produksi. Latihan: buat tabel audit 8 butir dengan kolom Status dan Tindakan Perbaikan untuk rig kaki dua sendi.</p>
 
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang weight paint). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan weight paint)") dan subbab berikutnya ("Sintesis sementara mengenai weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Sumber utama</h4>
+  <p>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai weight paint)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang weight paint) dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Menutup seluruh rangkaian arsitektur rigging Bab 8–Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merilis rig ke banyak animator sebelum menyelesaikan uji stres ROM penuh dan uji re-import ekspor.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai weight paint)</h3></summary>
+  <summary><h3>D. Katalog Bug Mahal di Animasi 3D dan Protokol Troubleshooting</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan weight paint) secara tepat dalam rangkaian batas keabsahan uraian tentang weight paint). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai weight paint) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mendiagnosis gejala visual aneh secara cepat langsung menuju akar masalah matematisnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai weight paint) dalam batas keabsahan uraian tentang weight paint)</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah weight paint), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (weight paint)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang weight paint) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks weight paint).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada weight paint), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gejala 'tangan terpelintir 180 derajat': periksa tanda dot(q0, q1) &lt; 0 pada SLERP (Bab 6), posisi pole vector (Bab 11), atau antipodal check DQS (Bab 14).</li>
+    <li>Gejala 'vertex tertarik ke origin (0,0,0)': periksa bobot tak ternormalisasi sum(w) &lt; 1 atau vertex tanpa bobot (Bab 13 &amp; Bab 15).</li>
+    <li>Gejala 'kaki/objek tersentak atau tertinggal 1 frame': periksa dependency cycle (Bab 12) atau IK pop di jangkauan maksimum (Bab 11).</li>
+    <li>Gejala 'ukuran aset berubah 100x saat impor': periksa skala satuan meter vs cm dan Apply Scale (Bab 1 &amp; Bab 17).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang weight paint) yang memuat weight paint): diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada weight paint) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tim game melaporkan bahwa saat karakter menunduk, bahu kiri mendadak berputar liar ke belakang hanya di frame 18–21. Analisis langkah demi langkah: (1) cek konsol -&gt; nol dependency cycle, (2) cek F-Curve bahu -&gt; sudut Y melewati +89 derajat dengan urutan Euler XYZ -&gt; gimbal lock! (3) Solusi: ubah ke Quaternion atau ganti urutan rotasi dan bake ulang. Latihan: petakan 3 gejala baru (mesh mengembang 2x, jeda 1 frame di loop, siku pipih) ke bab akar masalahnya.</p>
+
+  <h4>Sumber utama</h4>
+  <p>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Rujukan pemecahan masalah cepat lintas-bab (Bab 1 sampai Bab 17).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menebak-nebak perbaikan dengan menghapus keyframe atau mengubah mesh tanpa mengisolasi apakah bug berasal dari kurva, rig, skinning, atau eksportir.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Studi Kasus End-to-End: Rig Lengan Mekanis Industri ke glTF 2.0</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengintegrasikan seluruh konsep Buku 07 dalam satu proyek utuh dari spesifikasi awal hingga berkas .glb tervalidasi.</p>
+
+  <h4>Poin bahasan</h4>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada weight paint) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada weight paint), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tahap 1 (Bab 1–2): Tetapkan skala meter, sumbu +Z up (DCC) ke +Y up (glTF), 30 FPS, dan nama simetris/terstruktur (DEF_, MCH_, CTL_).</li>
+    <li>Tahap 2 (Bab 8–12): Bangun 5 tulang DEF (Base, Shoulder, UpperArm, Forearm, Claw), bone roll sejajar, IK 2-tulang dengan pole vector aman, dan driver bukaan capit.</li>
+    <li>Tahap 3 (Bab 13–15): Gunakan rigid skinning (100% bobot per komponen logam, total 1,0, 1 pengaruh per vertex), bebas distorsi volume.</li>
+    <li>Tahap 4 (Bab 3–7 &amp; Bab 17): Buat klip 4 detik (120 frame) memindahkan balok memakai stepped blocking -&gt; spline polish -&gt; audit C1 -&gt; baking Visual Keying -&gt; ekspor .glb LINEAR -&gt; uji re-import.</li>
   </ul>
 
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang weight paint) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam weight paint)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Proyek lengan robot memiliki L1 = 0,6 m dan L2 = 0,5 m (jangkauan maksimum 1,1 m). Klip 4 detik (frame 1–121, 30 FPS): f1–15 diam/antisipasi, f16–45 turun meraih balok di (0,7, 0,0, 0,2) berjarak d = 0,728 m (valid &lt;= 1,1 m), f46–60 capit menutup (driver 0 -&gt; 1), f61–95 angkat busur halus ke (0,5, 0,4, 0,6), f96–120 lepas &amp; kembali. Setelah baking dan penghapusan kanal scale statis, berkas .glb hanya berisi 5 tulang DEF dan 120 sampel per tulang (~24 KB). Latihan: rancang variasi studi kasus ini untuk lengan kamera iklan dengan tambahan target Damped Track.</p>
 
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam weight paint)" sebagai bekal masuk; tanpa bekal itu, weight paint) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang weight paint) untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi (game, film, iklan)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Sumber utama</h4>
+  <p>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</p>
+
+  <h4>Catatan konteks &amp; kaitan</h4>
+  <p>Puncak integrasi Buku 07 sekaligus jembatan siap pakai menuju animasi karakter penuh (Buku 08).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan salah satu gerbang verifikasi (apply scale, batas jangkauan IK, baking Visual Keying, atau re-import test) saat menuju pengiriman akhir.</p>
 
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 19: Mekanisme di balik aplikasi (game, film, iklan)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui mekanisme aplikasi (game, film, iklan) langkah demi langkah; Penerapan aplikasi (game, film, iklan) pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi (game, film, iklan); Pertanyaan terbuka terkait aplikasi (game, film, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi (game, film, iklan) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme aplikasi (game, film, iklan) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian mekanisme di balik aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (game dalam mekanisme di balik aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (game, film, iklan). Ruang subbab berikutnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (game, film, iklan) meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi (game, film, iklan). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (game, film, iklan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (game, film, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi (game, film, iklan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian mekanisme di balik aplikasi (game, film, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (game dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (game dalam mekanisme di balik aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (game, film, iklan) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (game, film, iklan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (game, film, iklan) dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian mekanisme di balik aplikasi (game, film, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (game dari film dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi (game, film, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (game dalam mekanisme di balik aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (aplikasi (game; film; iklan)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (game, film, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Penerapan aplikasi (game, film, iklan) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (game, film, iklan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (game, film, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (game, film, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (game dan film, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian mekanisme di balik aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (game dalam mekanisme di balik aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (game, film, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi (game; film; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (game, film, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (game, film, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (game, film, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (game, film, iklan) diambil kasus yang memuat aplikasi (game, lalu aplikasi (game, film, iklan) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (game dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (game, film, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (game, film, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian mekanisme di balik aplikasi (game, film, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (game tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (game dalam mekanisme di balik aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi (game, film, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (game, film, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (game, film, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (game, film, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (game, film, iklan) secara tepat dalam rangkaian mekanisme di balik aplikasi (game, film, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (game — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (game dalam mekanisme di balik aplikasi (game, film, iklan)</li>
-    <li>Pokok film pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (game, film, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (game; film; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (game, film, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (game, film, iklan) diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (game, film, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (game dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada aplikasi (game, film, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (game yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (game, film, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi (game, film, iklan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (game, film, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (game, film, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi (game, film, iklan) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (game, film, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Animasi 3D: Keyframe dan Rigging" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: animasi 3D: Keyframe dan Rigging. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Animasi 3D. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-</details>
+<h2>Sumber Utama &amp; Referensi</h2>
+<ul>
+  <li>Rick Parent (2012), Computer Animation: Algorithms and Techniques, edisi ke-3 (Elsevier / Morgan Kaufmann).</li>
+  <li>Richard Williams (2001; rev. 2009), The Animator's Survival Kit (Faber and Faber).</li>
+  <li>Ken Shoemake (1985), Animating Rotation with Quaternion Curves (SIGGRAPH 1985), https://www.engr.colostate.edu/ECE481A2/Readings/Rotation_Animation.pdf.</li>
+  <li>Ladislav Kavan dkk. (2007), Skinning with Dual Quaternions (I3D 2007), https://users.cs.utah.edu/~ladislav/kavan07skinning/kavan07skinning.pdf.</li>
+  <li>Khronos Group, glTF 2.0 Specification (Animation &amp; Skins), https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html.</li>
+  <li>Blender Foundation, Blender Official Manual — Armatures &amp; Skinning, https://docs.blender.org/manual/en/latest/animation/armatures/skinning/parenting.html.</li>
+</ul>
