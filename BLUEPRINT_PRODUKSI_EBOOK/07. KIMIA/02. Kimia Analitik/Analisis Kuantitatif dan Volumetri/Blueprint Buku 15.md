@@ -131,7 +131,7 @@
   <ul>
     <li>Definisi pM = −log[M<sup>n+</sup>]</li>
     <li>Kesamaan pola sigmoidal dengan kurva pH (Buku 13) dan kurva potensial <em>E</em> (Buku 14)</li>
-    <li>PM rendah sebelum TE (logam bebas berlimpah) dan melonjak naik tajam pada TE.</li>
+    <li>pM rendah sebelum TE (logam bebas berlimpah) dan melonjak naik tajam pada TE.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -199,14 +199,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Klaster 1: kimia &amp</li>
-    <li>Kesetimbangan EDTA (Bab 1–3)</li>
-    <li>Klaster 2: kurva &amp</li>
-    <li>Indikator metalokromik (Bab 4–5)</li>
-    <li>Klaster 3: teknik titrasi &amp</li>
-    <li>Masking (Bab 6–10)</li>
-    <li>Klaster 4: aplikasi kesadahan air, logam, dan produk (Bab 11–16)</li>
-    <li>Klaster 5: instrumental, galat, dan QA/QC (Bab 17–19).</li>
+    <li>Klaster 1: Kimia &amp; Kesetimbangan EDTA (Bab 1–3)</li>
+    <li>Klaster 2: Kurva &amp; Indikator Metalokromik (Bab 4–5)</li>
+    <li>Klaster 3: Standardisasi, Teknik Titrasi &amp; Masking (Bab 6–9)</li>
+    <li>Klaster 4: Aplikasi Kesadahan Air, Logam &amp; Produk (Bab 10–16)</li>
+    <li>Klaster 5: Deteksi Instrumental, Galat &amp; QA/QC (Bab 17–19).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -249,11 +246,11 @@
   <ul>
     <li>Empat gugus asam karboksilat dan dua gugus amonium kuarterner</li>
     <li>Nilai p<em>K<sub>a</sub></em> (Harvey 2.1): p<em>K</em><sub>a1</sub> = 0,0</li>
-    <li>P<em>K</em><sub>a2</sub> = 1,5</li>
-    <li>P<em>K</em><sub>a3</sub> = 2,00</li>
-    <li>P<em>K</em><sub>a4</sub> = 2,66</li>
-    <li>P<em>K</em><sub>a5</sub> = 6,16</li>
-    <li>P<em>K</em><sub>a6</sub> = 10,24</li>
+    <li>p<em>K</em><sub>a2</sub> = 1,5</li>
+    <li>p<em>K</em><sub>a3</sub> = 2,00</li>
+    <li>p<em>K</em><sub>a4</sub> = 2,66</li>
+    <li>p<em>K</em><sub>a5</sub> = 6,16</li>
+    <li>p<em>K</em><sub>a6</sub> = 10,24</li>
     <li>Bentuk reagen komersial Na<sub>2</sub>H<sub>2</sub>Y·2H<sub>2</sub>O.</li>
   </ul>
 
@@ -291,9 +288,9 @@
     <li>Definisi <em>α</em><sub>Y4−</sub> = [Y<sup>4−</sup>] / <em>C</em><sub>EDTA</sub></li>
     <li>Neraca massa enam spesies EDTA (H<sub>6</sub>Y<sup>2+</sup> sampai Y<sup>4−</sup>)</li>
     <li>Ketergantungan tajam nilai <em>α</em><sub>Y4−</sub> pada pH (pH 2 ≈ 3,7×10<sup>−14</sup></li>
-    <li>PH 5 ≈ 3,5×10<sup>−7</sup></li>
-    <li>PH 7 ≈ 4,8×10<sup>−4</sup></li>
-    <li>PH 10 ≈ 0,35–0,37).</li>
+    <li>pH 5 ≈ 3,5×10<sup>−7</sup></li>
+    <li>pH 7 ≈ 4,8×10<sup>−4</sup></li>
+    <li>pH 10 ≈ 0,35–0,37).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -784,9 +781,9 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga patokan cepat: pM awal ≈ −log <em>C<sub>M</sub></em></li>
-    <li>PM setengah ekivalen ≈ −log(½<em>C<sub>M</sub></em>)</li>
-    <li>PM tepat TE ≈ ½(log <em>K<sub>f</sub></em>′ − log <em>C</em><sub>MY</sub>)</li>
-    <li>PM pada 2×<em>V</em><sub>TE</sub> ≈ log <em>K<sub>f</sub></em>′.</li>
+    <li>pM setengah ekivalen ≈ −log(½<em>C<sub>M</sub></em>)</li>
+    <li>pM tepat TE ≈ ½(log <em>K<sub>f</sub></em>′ − log <em>C</em><sub>MY</sub>)</li>
+    <li>pM pada 2×<em>V</em><sub>TE</sub> ≈ log <em>K<sub>f</sub></em>′.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1164,7 +1161,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Komposisi umum (APHA): 67,5 g NH<sub>4</sub>Cl + 570 mL NH<sub>4</sub>OH pekat (28%) diencerkan menjadi 1,00 L</li>
-    <li>PH verifikasi 10,0 ± 0,1</li>
+    <li>pH verifikasi 10,0 ± 0,1</li>
     <li>Alternatif buffer bau rendah (etanolamina/borat)</li>
     <li>Penyimpanan tertutup rapat agar NH<sub>3</sub> tidak menguap.</li>
   </ul>
@@ -1227,7 +1224,7 @@
   <p>Menjadi tolok ukur pembanding bagi empat teknik lain di Subbab 7.B–E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memaksakan titrasi langsung pada ion logam berreaksi sangat lambat sehingga melewati titik ekivalen jauh sebelum warna berubah.</p>
+  <p>Memaksakan titrasi langsung pada ion logam bereaksi sangat lambat sehingga melewati titik ekivalen jauh sebelum warna berubah.</p>
 
   <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 17; Harris &amp; Lucy (2020), Bab 12.</p>
   </details>
@@ -1589,7 +1586,7 @@
   <p>Karena ikatan EGTA dengan Ca<sup>2+</sup> hampir satu juta kali lebih kuat dibanding Mg<sup>2+</sup>, Ca<sup>2+</sup> dapat dititrasi langsung pada pH 10 tanpa perlu mengendapkan Mg(OH)<sub>2</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di dalam cairan biologis atau air laut ber-Mg<sup>2+</sup> tinggi, EGTA mampu menetapkan Ca<sup>2+</sup> bebas bebas dari bias ko-presipitasi Mg(OH)<sub>2</sub>. Latihan: Bandingkan selisih log <em>K<sub>f</sub></em> Ca–Mg pada EDTA versus EGTA.</p>
+  <p>Contoh: Di dalam cairan biologis atau air laut ber-Mg<sup>2+</sup> tinggi, EGTA mampu menetapkan Ca<sup>2+</sup> bebas dari bias ko-presipitasi Mg(OH)<sub>2</sub>. Latihan: Bandingkan selisih log <em>K<sub>f</sub></em> Ca–Mg pada EDTA versus EGTA.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya tingkat pengantar; analisis rutin air minum tetap lebih hemat memakai EDTA + NaOH pH 12.</p>
@@ -1894,7 +1891,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai massa atom Ca (40,08) alih-alih CaCO<sub>3</sub> (100,09) saat mengonversi ke mg CaCO<sub>3</sub>/L.</p>
 
-  <p><strong>Sumber:</strong> APHA 2340 C; standar pengolahan air.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 2340 C; USGS Water Science School.</p>
   </details>
 
   <details>
@@ -1930,7 +1927,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyaring sampel air untuk uji kesadahan total menggunakan kertas saring yang mengandung abu kalsium tinggi tanpa pencucian awal.</p>
 
-  <p><strong>Sumber:</strong> APHA 2340 C; panduan sampling air.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 1060 &amp; 2340 C; SNI 6989.59:2008.</p>
   </details>
 
 </details>
@@ -2078,7 +2075,7 @@
   <p>Hanya dipakai jika rasio Ca:Mg sampel terlalu tinggi sehingga warna merah EBT tidak tegas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan konsep titrasi substitusi Bab 7 dengan praktik laboratorium harian.</p>
+  <p>Teori kesetimbangan Mg-EDTA dan log <em>K<sub>f</sub></em> dibahas di Bab 4.D dan standardisasinya di Bab 6.B; subbab ini fokus pada verifikasi operasional dan pemecahan masalah ketajaman titik akhir EBT di laboratorium air.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menambahkan MgSO<sub>4</sub> bebas sebagai pengganti Mg-EDTA tanpa mengoreksi blanko, sehingga hasil kesadahan melambung tinggi.</p>
@@ -2096,8 +2093,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Netralisasi awal sampel asam (pH &lt</li>
-    <li>3) dengan NaOH encer sebelum diberi buffer</li>
+    <li>Netralisasi awal sampel asam (pH &lt; 3) dengan NaOH encer sebelum diberi buffer</li>
     <li>Pengenceran atau perlakuan arang aktif untuk air berwarna cokelat/humat</li>
     <li>Pemanasan dan pengasaman singkat untuk menghilangkan CO<sub>2</sub> bebas berlebih yang memicu pengendapan CaCO<sub>3</sub> saat pH dinaikkan.</li>
   </ul>
@@ -2278,39 +2274,39 @@
   </details>
 
   <details>
-  <summary><h3>E. Kesadahan Karbonat (Sementara) versus Non-Karbonat (Permanen)</h3></summary>
+  <summary><h3>E. Perbandingan Indikator Ca<sup>2+</sup> dan Propagasi Galat Selisih Mg<sup>2+</sup></h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami keterkaitan kesadahan total dengan alkalinitas total untuk merencanakan metode pelunakan air yang tepat.</p>
+  <p>Memilih indikator visual Ca<sup>2+</sup> yang paling tajam pada pH 12 serta mengevaluasi propagasi ketidakpastian ketika kadar Mg<sup>2+</sup> dihitung dari selisih kesadahan total dikurangi kesadahan kalsium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesadahan karbonat (sementara, terkait HCO<sub>3</sub><sup>−</sup>/CO<sub>3</sub><sup>2−</sup>, hilang saat direbus)</li>
-    <li>Kesadahan non-karbonat (permanen, terkait SO<sub>4</sub><sup>2−</sup>/Cl<sup>−</sup>, tidak hilang saat direbus)</li>
-    <li>Aturan perbandingan terhadap alkalinitas total (AT, dari titrasi asam-basa Buku 13).</li>
+    <li>Perbandingan kontras visual dan stabilitas larutan indikator mureksid versus Calcon (Patton-Reeder) pada pH 12–13</li>
+    <li>Risiko ko-presipitasi Ca<sup>2+</sup> pada Mg(OH)<sub>2</sub> bila waktu tunda setelah penambahan NaOH terlalu lama</li>
+    <li>Propagasi galat kuadratis saat rasio molar Ca:Mg sangat ekstrem (&gt; 10:1 atau &lt; 1:5).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika AT &lt; KT: Kesadahan Karbonat = AT, Non-Karbonat = KT − AT; jika AT ≥ KT: Kesadahan Karbonat = KT.</p>
+  <p>Kesadahan Mg = KT − K<sub>Ca</sub>; ketidakpastian gabungan <em>u</em>(Mg) = √[<em>u</em>(KT)<sup>2</sup> + <em>u</em>(K<sub>Ca</sub>)<sup>2</sup>].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pengukuran alkalinitas total (dalam mg CaCO<sub>3</sub>/L) dilakukan terpisah memakai titrasi H<sub>2</sub>SO<sub>4</sub>/HCl hingga pH 4,5 (indikator metil jingga atau BCG-MR).</p>
+  <p>Lakukan perbandingan duplo memakai mureksid (merah muda ke ungu) dan Calcon/Patton-Reeder (merah anggur ke biru murni) pada alikuot yang sama; verifikasi nilai <em>u</em>(Mg) relatif terhadap besarnya selisih KT − K<sub>Ca</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Air baku memiliki kesadahan total 220 mg CaCO<sub>3</sub>/L dan alkalinitas total 150 mg CaCO<sub>3</sub>/L; maka kesadahan karbonatnya 150 mg CaCO<sub>3</sub>/L dan non-karbonatnya 70 mg CaCO<sub>3</sub>/L. Latihan: Tentukan jenis kesadahan bila air memiliki KT = 180 mg CaCO<sub>3</sub>/L dan AT = 210 mg CaCO<sub>3</sub>/L.</p>
+  <p>Contoh: Air kapur memiliki KT = 200 ± 2 mg CaCO<sub>3</sub>/L dan K<sub>Ca</sub> = 190 ± 2 mg CaCO<sub>3</sub>/L; selisih K<sub>Mg</sub> = 10 mg CaCO<sub>3</sub>/L memiliki <em>u</em>(Mg) = √(2<sup>2</sup> + 2<sup>2</sup>) = 2,8 mg CaCO<sub>3</sub>/L (galat relatif 28%). Latihan: Kapan analisis Mg<sup>2+</sup> wajib dialihkan ke AAS/ICP-OES dibanding metode selisih EDTA?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada interpretasi kimia air; prosedur titrasi alkalinitas penuh dibahas di Buku 13.</p>
+  <p>Definisi kesadahan sementara (karbonat) dan permanen (non-karbonat) sudah dibahas tuntas di Bab 10.B; subbab ini khusus mengulas akurasi pemisahan analitik Ca/Mg.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan data titrasi asam-basa (Buku 13) dengan kompleksometri untuk aplikasi pengolahan air Bab 13.</p>
+  <p>Merujuk silang ke Bab 10.B (klasifikasi kesadahan) dan menyiapkan kriteria pemilihan instrumen di Bab 17.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap semua kesadahan air dapat dihilangkan hanya dengan merebus air hingga mendidih.</p>
+  <p>Melaporkan kadar Mg<sup>2+</sup> dari selisih negatif atau sangat kecil tanpa mencantumkan ketidakpastian propagasi dan tanpa memeriksa ulang dengan AAS/ICP-OES.</p>
 
-  <p><strong>Sumber:</strong> USGS Water Science School; APHA 2340 C.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 3500-Ca B; Harvey (2022), Bab 9.3.</p>
   </details>
 
 </details>
@@ -2354,7 +2350,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menganggap air yang jernih secara visual pasti bebas ion pembentuk kerak Ca<sup>2+</sup> dan Mg<sup>2+</sup>.</p>
 
-  <p><strong>Sumber:</strong> Panduan operasional pengolahan air industri; USGS.</p>
+  <p><strong>Sumber:</strong> USGS Water Science School; APHA, AWWA, &amp; WEF (2023), Metode 2340 C.</p>
   </details>
 
   <details>
@@ -2391,7 +2387,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menguji efisiensi resin hanya dari pH keluaran; pertukaran ion Na<sup>+</sup> dengan Ca<sup>2+</sup> praktis tidak mengubah pH air.</p>
 
-  <p><strong>Sumber:</strong> Panduan kendali mutu industri air; APHA 2340 C.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 2340 C; ISO 6059:1984.</p>
   </details>
 
   <details>
@@ -2427,7 +2423,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menambah dosis kapur secara seragam saat hujan lebat tanpa menguji perubahan profil kesadahan air baku.</p>
 
-  <p><strong>Sumber:</strong> Panduan pengolahan air minum kota; APHA 2340 C.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 2340 C; SNI 06-6989.12-2004.</p>
   </details>
 
   <details>
@@ -2463,7 +2459,7 @@
   <h4>Kesalahan umum</h4>
   <p>Hanya menguji kesadahan air umpan dan lupa memantau kenaikan kepekatan Ca<sup>2+</sup> di sisi konsentrat membran.</p>
 
-  <p><strong>Sumber:</strong> Manual operasi RO industri; panduan pengolahan air.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 2340 C; USGS Water Science School.</p>
   </details>
 
   <details>
@@ -2499,7 +2495,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyamakan batas ideal kesadahan kolam renang dengan batas air umpan boiler.</p>
 
-  <p><strong>Sumber:</strong> Standar mutu air fasilitas umum; USGS.</p>
+  <p><strong>Sumber:</strong> USGS Water Science School; Permenkes RI No. 2 Tahun 2023 (Higiene Sanitasi Air).</p>
   </details>
 
 </details>
@@ -2727,7 +2723,7 @@
   <h4>Kesalahan umum</h4>
   <p>Langsung menimbang serbuk tablet lalu menaruhnya dalam buffer pH 10 tanpa pelarutan asam terlebih dahulu.</p>
 
-  <p><strong>Sumber:</strong> Farmakope Indonesia (referensi umum monografi antasid); Harris &amp; Lucy (2020).</p>
+  <p><strong>Sumber:</strong> Farmakope Indonesia Edisi VI (2020); Harris &amp; Lucy (2020), Bab 12.</p>
   </details>
 
   <details>
@@ -2763,7 +2759,7 @@
   <h4>Kesalahan umum</h4>
   <p>Memakai pengabuan pada suhu terlalu tinggi (&gt; 800 °C) yang dapat menimbulkan kehilangan sebagian mineral volatil atau pembentukan kaca fosfat sulit larut.</p>
 
-  <p><strong>Sumber:</strong> AOAC metode pangan umum; Skoog dkk. (2022).</p>
+  <p><strong>Sumber:</strong> AOAC Official Method 945.46 / 984.27; Skoog dkk. (2022), Bab 17.</p>
   </details>
 
   <details>
@@ -2799,7 +2795,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan massa Zn yang terukur adalah massa ZnSO<sub>4</sub>·7H<sub>2</sub>O tanpa mengalikan rasio massa molar garam hidrat terhadap Zn.</p>
 
-  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 12; monografi farmakope umum.</p>
+  <p><strong>Sumber:</strong> Farmakope Indonesia Edisi VI (2020); Harris &amp; Lucy (2020), Bab 12.</p>
   </details>
 
   <details>
@@ -2835,43 +2831,43 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan satuan mg/L dan mEq/L secara tertukar dalam perhitungan pelepasan bets.</p>
 
-  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 12; standar GMP farmasi.</p>
+  <p><strong>Sumber:</strong> Farmakope Indonesia Edisi VI (2020); Harris &amp; Lucy (2020), Bab 12.</p>
   </details>
 
   <details>
-  <summary><h3>E. Penentuan Tidak Langsung Anion Sulfat (SO4^2-) via Ba2+ dan EDTA</h3></summary>
+  <summary><h3>E. Penanganan Matriks Sulfat (SO<sub>4</sub><sup>2−</sup>) pada Air Mineral dan Minuman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan kadar sulfat dalam air atau bahan pangan dengan mengendapkan BaSO<sub>4</sub> lalu mentitrasi kelebihan Ba<sup>2+</sup> memakai EDTA.</p>
+  <p>Mengatasi gangguan matriks pangan, minuman, dan air mineral kemasan—seperti fosfat, karbonat, dan ko-presipitasi kation—saat menerapkan titrasi tidak langsung sulfat dengan BaCl<sub>2</sub> dan EDTA.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penambahan BaCl<sub>2</sub> berlebih terukur pada suasana asam untuk mengendapkan BaSO<sub>4</sub></li>
-    <li>Penyaringan atau titrasi balik Ba<sup>2+</sup> sisa pada pH 10 dengan Mg-EDTA dan EBT</li>
-    <li>Jembatan konseptual menuju titrasi pengendapan (Buku 17).</li>
+    <li>Pengasaman dan pemanasan awal untuk mengusir CO<sub>2</sub> serta mencegah pengendapan BaCO<sub>3</sub> dan Ba<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub></li>
+    <li>Pengendapan BaSO<sub>4</sub> secara perlahan pada kondisi panas guna menekan ko-presipitasi/oklusi ion pengganggu</li>
+    <li>Koreksi blanko reagen dan peniadaan kation pengganggu (Ca<sup>2+</sup>/Mg<sup>2+</sup> bawaan) dengan kolom penukar kation sebelum pengendapan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>BaSO<sub>4</sub>, BaCl<sub>2</sub> berlebih, titrasi tidak langsung sulfat.</p>
+  <p>Oklusi/ko-presipitasi, interferensi fosfat dan karbonat, pra-perlakuan matriks air mineral.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p><em>n</em>(SO<sub>4</sub><sup>2−</sup>) = <em>n</em>(Ba<sup>2+</sup> awal) − <em>n</em>(EDTA titrasi balik).</p>
+  <p>Saring sampel minuman, lewatkan pada resin kation bentuk H<sup>+</sup> bila perlu untuk menghilangkan Ca<sup>2+</sup>/Mg<sup>2+</sup>, asidifikasi dengan HCl hingga pH ~2, didihkan singkat, tambahkan BaCl<sub>2</sub> standar panas tetes demi tetes, dinginkan, lalu lakukan titrasi balik sesuai Bab 7.D.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Metode tidak langsung ini sangat berguna untuk laboratorium yang tidak memiliki spektrofotometer turbidimetri maupun kromatografi ion untuk analisis sulfat cepat. Latihan: Mengapa penambahan Mg-EDTA membantu memperjelas titik akhir saat mentitrasi kelebihan Ba<sup>2+</sup> dengan EBT?</p>
+  <p>Contoh: Pada sampel air mineral berkarbonasi dengan kadar HCO<sub>3</sub><sup>−</sup> tinggi, tanpa pengasaman dan pendidihan awal endapan BaCO<sub>3</sub> ikut terbentuk sehingga kadar sulfat terukur melambung bias positif. Latihan: Mengapa filtrat BaSO<sub>4</sub> sebaiknya segera dititrasi balik dalam larutan buffer pH 10 segar?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Hanya dibahas sebagai ilustrasi aplikasi tidak langsung kompleksometri; titrasi presipitasi murni dibahas di Buku 17.</p>
+  <p>Prinsip dasar dan stoikiometri titrasi tidak langsung sulfat telah dibahas di Bab 7.D; subbab ini berfokus khusus pada penyiapan dan penanganan matriks air mineral serta minuman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani materi kompleksometri (Buku 15) dengan presipitasi (Buku 17).</p>
+  <p>Merujuk langsung ke Bab 7.D (prinsip stoikiometri) dan menjadi jembatan menuju titrasi presipitasi murni di Buku 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan larutan BaCl<sub>2</sub> yang belum distandardisasi terlebih dahulu sehingga selisih titrasi balik tidak akurat.</p>
+  <p>Melewatkan langkah pengusiran CO<sub>2</sub> pada minuman berkarbonasi atau tidak mengoreksi kandungan kation alkali tanah bawaan sampel sebelum titrasi balik.</p>
 
-  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.3; Skoog dkk. (2022), Bab 17.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 4500-SO42-; Skoog dkk. (2022), Bab 17.</p>
   </details>
 
 </details>
@@ -2914,7 +2910,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira filtrasi kertas saring biasa mampu menghilangkan asam humat yang terlarut sempurna.</p>
 
-  <p><strong>Sumber:</strong> APHA 2340 C &amp; 3030 E; panduan analisis lingkungan.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 2340 C &amp; 3030 E; SNI 06-6989.12-2004.</p>
   </details>
 
   <details>
@@ -2987,7 +2983,7 @@
   <h4>Kesalahan umum</h4>
   <p>Membandingkan data kesadahan dari dua musim berbeda tanpa mencatat debit air atau curah hujan saat sampling.</p>
 
-  <p><strong>Sumber:</strong> USGS Water Science School; panduan pemantauan air permukaan.</p>
+  <p><strong>Sumber:</strong> USGS Water Science School; APHA, AWWA, &amp; WEF (2023), Metode 1060 &amp; 2340 C.</p>
   </details>
 
   <details>
@@ -3060,7 +3056,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan koreksi kadar air (basis berat basah versus berat kering) saat melaporkan hasil uji sedimen.</p>
 
-  <p><strong>Sumber:</strong> Panduan uji tanah dan sedimen lingkungan; Harris &amp; Lucy (2020).</p>
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 12; APHA, AWWA, &amp; WEF (2023), Metode 3030 E.</p>
   </details>
 
 </details>
@@ -3210,7 +3206,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mempercayai angka digital autotitrator secara buta tanpa mengecek kurva titrasi maupun sampel kontrol (QC).</p>
 
-  <p><strong>Sumber:</strong> Panduan otomatisasi volumetri modern; Harris &amp; Lucy (2020).</p>
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 12; Skoog dkk. (2022), Bab 17.</p>
   </details>
 
   <details>
@@ -3223,8 +3219,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Keunggulan volumetri EDTA (murah, cepat, akurasi tinggi untuk kadar sedang-tinggi &gt</li>
-    <li>5 mg/L atau %)</li>
+    <li>Keunggulan volumetri EDTA (murah, cepat, akurasi tinggi untuk kadar sedang-tinggi &gt; 5 mg/L atau %)</li>
     <li>Keterbatasan pada logam renik (μg/L atau ppb) dan spesiasi multi-logam bersamaan</li>
     <li>Peran AAS, ICP-OES, dan IC sebagai instrumen pelengkap.</li>
   </ul>
@@ -3339,8 +3334,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Buffer terlalu sedikit untuk sampel asam → pH turun ke bawah 9 → warna merah pudar dan TE terlambat/kabur</li>
-    <li>PH terlalu tinggi (&gt</li>
-    <li>11) saat uji kesadahan total → Mg(OH)<sub>2</sub> mulai mengendap sehingga hasil total terlalu rendah</li>
+    <li>pH terlalu tinggi (&gt; 11) saat uji kesadahan total → Mg(OH)<sub>2</sub> mulai mengendap sehingga hasil total terlalu rendah</li>
     <li>Penyerapan CO<sub>2</sub> udara → kekeruhan putih CaCO<sub>3</sub>.</li>
   </ul>
 
@@ -3375,8 +3369,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Gejala blanko tinggi (&gt</li>
-    <li>0,10 mL EDTA 0,01 M)</li>
+    <li>Gejala blanko tinggi (&gt; 0,10 mL EDTA 0,01 M)</li>
     <li>Sumber kontaminasi: deterjen mengandung ion logam, kerak air keran menempel di dinding gelas, air suling/deionisasi yang sudah jenuh</li>
     <li>Pencegahan: pembilasan asam encer (HNO<sub>3</sub> 1–2%), lalu bilas tuntas dengan air demineralisasi (DM).</li>
   </ul>
@@ -3412,8 +3405,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Daftar cek berurutan: (1) periksa warna indikator &amp</li>
-    <li>Blanko, (2) periksa pH larutan, (3) evaluasi potensi interferensi Fe/Cu/Mn, (4) periksa kebutuhan Mg-EDTA, (5) evaluasi kekeruhan/pengenceran sampel.</li>
+    <li>Daftar cek berurutan: (1) periksa warna indikator &amp; blanko, (2) periksa pH larutan, (3) evaluasi potensi interferensi Fe/Cu/Mn, (4) periksa kebutuhan Mg-EDTA, (5) evaluasi kekeruhan/pengenceran sampel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3456,7 +3448,7 @@
   <ul>
     <li>Risiko uap amonia pekat (iritasi mata/saluran napas, wajib lemari asam)</li>
     <li>Sifat korosif NaOH 1–2 M dan HCl/HNO<sub>3</sub> encer</li>
-    <li>Bahaya toksik akut KCN (tidak boleh dipakai rutin, ganti dengan trietanolamin/Na<sub>2</sub>S/asid askorbat bila memungkinkan)</li>
+    <li>Bahaya toksik akut KCN (tidak boleh dipakai rutin, ganti dengan trietanolamin/Na<sub>2</sub>S/asam askorbat bila memungkinkan)</li>
     <li>APD dasar (jas lab, kacamata keselamatan, sarung tangan nitril).</li>
   </ul>
 
@@ -3478,7 +3470,7 @@
   <h4>Kesalahan umum</h4>
   <p>Membuka botol amonia pekat di meja terbuka tanpa ventilasi memadai.</p>
 
-  <p><strong>Sumber:</strong> SDS standar reagen laboratorium; APHA.</p>
+  <p><strong>Sumber:</strong> OSHA 29 CFR 1910.1200 (Hazard Communication / SDS); APHA, AWWA, &amp; WEF (2023), Metode 2340 C.</p>
   </details>
 
   <details>
@@ -3514,7 +3506,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menuangkan sisa titrasi timbal (Pb) atau tembaga (Cu) ke wastafel biasa bersama air bilasan.</p>
 
-  <p><strong>Sumber:</strong> Prinsip pengelolaan limbah laboratorium kimia; regulasi B3 setempat.</p>
+  <p><strong>Sumber:</strong> PP No. 22 Tahun 2021 (Pengelolaan Limbah B3); OSHA 29 CFR 1910.1200.</p>
   </details>
 
   <details>
@@ -3527,9 +3519,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Frekuensi pengujian blanko metode (target &lt</li>
-    <li>LOQ), duplo sampel (hitung %RPD, umumnya &lt</li>
-    <li>10%), matriks spike (% recovery, umumnya 85–115%), standar cek harian (LCS/CCV), serta bahan acuan bersertifikat (CRM)</li>
+    <li>Frekuensi pengujian blanko metode (target &lt; LOQ), duplo sampel (hitung %RPD, umumnya &lt; 10%), matriks spike (% recovery, umumnya 85–115%), standar cek harian (LCS/CCV), serta bahan acuan bersertifikat (CRM)</li>
     <li>Pembuatan bagan kendali (control chart) sederhana.</li>
   </ul>
 
@@ -3551,7 +3541,7 @@
   <h4>Kesalahan umum</h4>
   <p>Hanya memeriksa akurasi memakai larutan standar Ca<sup>2+</sup> murni tanpa pernah menguji spike pada matriks sampel asli.</p>
 
-  <p><strong>Sumber:</strong> APHA 1020 B; ISO/IEC 17025; SNI 06-6989.12-2004.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 1020 B; ISO/IEC 17025:2017; SNI 06-6989.12-2004.</p>
   </details>
 
   <details>
@@ -3586,7 +3576,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyalin seluruh digit keluaran kalkulator ke laporan resmi tanpa memperhatikan angka penting.</p>
 
-  <p><strong>Sumber:</strong> Harvey (2022), Bab 4; ISO/IEC 17025.</p>
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 4; ISO/IEC 17025:2017.</p>
   </details>
 
   <details>
@@ -3621,7 +3611,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira metode pengendapan argentometri menggunakan indikator metalokromik seperti EBT atau mureksid.</p>
 
-  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.5; Skoog dkk. (2022), Bab 13.</p>
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.5; Skoog dkk. (2022), Bab 17.</p>
   </details>
 
 </details>
@@ -3632,7 +3622,14 @@
   <li>College of Wooster. <em>Analytical Chemistry for CoW</em>, Bab 5.3 (Complexation Titrations — fraksi spesies EDTA dan pKa). LibreTexts: <a href="https://chem.libretexts.org/Courses/College_of_Wooster/Analytical_Chemistry_for_CoW/05%3A_Titrimetric_Methods/5.03%3A_Complexation_Titrations">5.3 Complexation Titrations</a>.</li>
   <li>Harris, D. C., &amp; Lucy, C. A. (2020). <em>Quantitative Chemical Analysis</em> (10th ed.), Bab 12 (EDTA Titrations).</li>
   <li>Skoog, D. A., West, D. M., Holler, F. J., &amp; Crouch, S. R. (2022). <em>Fundamentals of Analytical Chemistry</em> (10th ed.), Bab 17 (Complexation and Precipitation Reactions and Titrations).</li>
-  <li>APHA, AWWA, &amp; WEF. <em>Standard Methods for the Examination of Water and Wastewater</em>, Metode 2340 C (EDTA Titrimetric Method for Hardness) dan 3500-Ca B.</li>
+  <li>APHA, AWWA, &amp; WEF (2023). <em>Standard Methods for the Examination of Water and Wastewater</em> (24th ed.), Metode 1020 B, 1060, 2340 C, 3030 E, 3500-Ca B, dan 4500-SO42-.</li>
   <li>SNI 06-6989.12-2004: Air dan air limbah — Bagian 12: Cara uji kesadahan total kalsium (Ca) dan magnesium (Mg) dengan metode titrimetri.</li>
   <li>ISO 6059:1984: Water quality — Determination of the sum of calcium and magnesium — EDTA titrimetric method.</li>
+  <li>ISO/IEC 17025:2017: General requirements for the competence of testing and calibration laboratories.</li>
+  <li>Kementerian Kesehatan RI (2020). <em>Farmakope Indonesia</em> Edisi VI.</li>
+  <li>AOAC International. <em>Official Methods of Analysis</em> — Method 945.46 &amp; 984.27 (Mineral dalam produk pangan dan susu).</li>
+  <li>U.S. Geological Survey (USGS). <em>Water Science School: Hardness of Water</em>.</li>
+  <li>OSHA 29 CFR 1910.1200 (Hazard Communication Standard / Safety Data Sheet reagen laboratorium).</li>
+  <li>Peraturan Pemerintah RI No. 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup (Pengelolaan Limbah B3).</li>
+  <li>Permenkes RI No. 2 Tahun 2023 tentang Kesehatan Lingkungan (Higiene Sanitasi Air) dan SNI 6989.59:2008 (Metode Pengambilan Contoh Air Limbah).</li>
 </ul>
