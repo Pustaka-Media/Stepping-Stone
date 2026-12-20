@@ -2,4346 +2,1368 @@
 
 <h2>Daftar Bab Buku 37</h2>
 
-<p><strong>Batas Cakupan:</strong> kewellposisan, ketergantungan terhadap data awal-batas, kepekaan, serta stabilitas solusi persamaan parsial; penyelesaian persamaan panas, gelombang, serta Laplace menjadi milik Buku 34–35, stabilitas sistem nonlinier menjadi milik rumpun 06, keberadaan serta keunikan solusi orde satu menjadi milik Buku 02.</p>
+<p><strong>Batas Cakupan:</strong> kewellposisan Hadamard, keberadaan, ketunggalan, ketergantungan kontinu terhadap data awal-batas, domain pengaruh, dan stabilitas solusi persamaan parsial; metode penyelesaian persamaan panas, gelombang, serta Laplace menjadi milik Buku 34–36, dan stabilitas sistem nonlinier menjadi milik rumpun 06.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan masalah yang well-posed</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui ada solusi tunggal dan stabil; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan masalah yang well-posed sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan tiga syarat kewellposisan Hadamard: keberadaan, ketunggalan, dan ketergantungan kontinu pada data.</p>
 
   <details>
   <summary><h3>A. Ada solusi tunggal dan stabil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ada solusi tunggal dan stabil secara tepat dalam rangkaian gagasan masalah yang well-posed. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ada solusi tunggal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ada solusi tunggal dalam gagasan masalah yang well-posed</li>
-    <li>Pokok stabil pada subbab ini</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ada solusi tunggal dan stabil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — ada solusi tunggal; stabil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan masalah yang well-posed. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ada solusi tunggal dan stabil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ada solusi tunggal dan stabil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ada solusi tunggal dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada ada solusi tunggal dan stabil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ada solusi tunggal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ada solusi tunggal dan stabil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan masalah yang well-posed. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ada solusi tunggal dan stabil meletakkan bekal bagi seluruh rangkaian gagasan masalah yang well-posed. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ada solusi tunggal dan stabil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ada solusi tunggal dan stabil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan masalah yang well-posed. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan ada solusi tunggal dan stabil pada bahasan gagasan masalah yang well-posed secara tepat dan terukur (unit 1.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip ada solusi tunggal dan stabil dalam konteks gagasan masalah yang well-posed, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian ada solusi tunggal dan stabil mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik ada solusi tunggal dan stabil, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.1: Uji kepekaan rekonstruksi suhu awal: derau ukur 10⁻³ pada mode n = 10 setelah t = 0,1 detik membesar menjadi 10⁻³ e¹⁰ ≈ 22,03 jika dibalik langsung (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan ada solusi tunggal dan stabil membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Temuan ada solusi tunggal dan stabil mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada ada solusi tunggal dan stabil ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan masalah yang well-posed. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan masalah yang well-posed</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan masalah yang well-posed umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan masalah yang well-posed yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan masalah yang well-posed. Ruang subbab sebelumnya ("Ada solusi tunggal dan stabil") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ada solusi tunggal dan stabil" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir contoh kasus pada bahasan gagasan masalah yang well-posed secara tepat dan terukur (unit 1.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip contoh kasus dalam konteks gagasan masalah yang well-posed, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam contoh kasus adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada gagasan masalah yang well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan contoh kasus terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.2: Pada persamaan difusi dengan sumber Q(x,t) tak terbatas di batas, keberadaan solusi klasik C² dapat gagal sehingga perlu ruang solusi lemah (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Simpulan contoh kasus menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Pada contoh kasus, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan masalah yang well-posed. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan masalah yang well-posed.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan masalah yang well-posed</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan masalah yang well-posed. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan masalah yang well-posed diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan masalah yang well-posed. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan masalah yang well-posed dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan memeriksa hasil pada bahasan gagasan masalah yang well-posed secara tepat dan terukur (unit 1.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip memeriksa hasil dalam konteks gagasan masalah yang well-posed, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi memeriksa hasil diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat gagasan masalah yang well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.3: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa hasil melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di memeriksa hasil: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan masalah yang well-posed. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan masalah yang well-posed</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan masalah yang well-posed. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan masalah yang well-posed yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan masalah yang well-posed. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir menyimpulkan pada bahasan gagasan masalah yang well-posed secara tepat dan terukur (unit 1.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks gagasan masalah yang well-posed, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada menyimpulkan berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.4: Pada persamaan panas maju u_t = u_xx pada (0, π), mode ke-1 meluruh e⁻¹ ≈ 0.3679 sedangkan mode ke-2 meluruh e⁻⁴ ≈ 0.0183 saat t = 1 sehingga stabil (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Hasil menyimpulkan mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyimpulkan ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian gagasan masalah yang well-posed. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menguji syarat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam gagasan masalah yang well-posed</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menguji syarat, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — latihan menguji syarat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan masalah yang well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menguji syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menguji syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan masalah yang well-posed yang memuat latihan menguji syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada latihan menguji syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menguji syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menguji syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan masalah yang well-posed dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menguji syarat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (matriks fundamental exp(At) dan Jordan memberi t e lambda t); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi latihan menguji syarat pada bahasan gagasan masalah yang well-posed secara tepat dan terukur (unit 1.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip latihan menguji syarat dalam konteks gagasan masalah yang well-posed, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam latihan menguji syarat menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik latihan menguji syarat, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.5: Metode energi untuk ketunggalan panas: misalkan w = u₁ − u₂, maka (1/2) d/dt ∫ w² dx = −k ∫ (w_x)² dx ≤ 0 sehingga w = 0 identik bila w(x,0) = 0 (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman latihan menguji syarat menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada latihan menguji syarat.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian gagasan masalah yang well-posed. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kepekaan data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam gagasan masalah yang well-posed</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa kepekaan data) diurai lebih dulu, sebab kekeliruan pada gagasan masalah yang well-posed umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan masalah yang well-posed yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan masalah yang well-posed dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menguji syarat" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan masalah yang well-posed untuk dipakai pada bab berikutnya, "Keberadaan solusi". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kepekaan data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi memeriksa kepekaan data pada bahasan gagasan masalah yang well-posed secara tepat dan terukur (unit 1.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip memeriksa kepekaan data dalam konteks gagasan masalah yang well-posed, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian memeriksa kepekaan data mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan memeriksa kepekaan data di gagasan masalah yang well-posed.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.6: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir memeriksa kepekaan data.</p>
+  <h4>Keterkaitan</h4><p>Hasil memeriksa kepekaan data mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik memeriksa kepekaan data termasuk penalaran keliru.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Keberadaan solusi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keberadaan solusi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas syarat keteraturan data dan ruang fungsi yang menjamin keberadaan solusi klasik maupun lemah.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keberadaan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam keberadaan solusi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keberadaan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keberadaan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian keberadaan solusi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah contoh kasus pada bahasan keberadaan solusi secara tepat dan terukur (unit 2.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip contoh kasus dalam konteks keberadaan solusi, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi contoh kasus menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior keberadaan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan contoh kasus terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.1: Contoh Hadamard pada persamaan Laplace u_xx + u_yy = 0 dengan u(x,0) = 0, u_y(x,0) = (1/n) sin(nx) menghasilkan u_n(x,y) = (1/n²) sin(nx) sinh(ny) yang meledak saat n besar (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Gagasan contoh kasus melanjutkan Bab 1 dan memberi dasar verifikasi bagi langkah uji pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada contoh kasus ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keberadaan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam keberadaan solusi</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada keberadaan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keberadaan solusi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keberadaan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan keberadaan solusi dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan memeriksa hasil pada bahasan keberadaan solusi secara tepat dan terukur (unit 2.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa hasil dalam konteks keberadaan solusi, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian memeriksa hasil mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.2: Metode energi untuk ketunggalan panas: misalkan w = u₁ − u₂, maka (1/2) d/dt ∫ w² dx = −k ∫ (w_x)² dx ≤ 0 sehingga w = 0 identik bila w(x,0) = 0 (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa hasil langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di memeriksa hasil ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keberadaan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam keberadaan solusi</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keberadaan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keberadaan solusi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir menyimpulkan pada bahasan keberadaan solusi secara tepat dan terukur (unit 2.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip menyimpulkan dalam konteks keberadaan solusi, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk menyimpulkan apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada keberadaan solusi (Haberman, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.3: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Temuan menyimpulkan mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keberadaan solusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam keberadaan solusi</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keberadaan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keberadaan solusi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keberadaan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan keberadaan solusi dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis mencatat hasil pada bahasan keberadaan solusi secara tepat dan terukur (unit 2.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip mencatat hasil dalam konteks keberadaan solusi, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi mencatat hasil diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat keberadaan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan mencatat hasil terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.4: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Fokus mencatat hasil berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Hasil mencatat hasil mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan mencatat hasil persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian keberadaan solusi. Pada akhir subbab, pembaca sanggup membedakan memeriksa kepekaan data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keberadaan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam keberadaan solusi</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kepekaan data dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa kepekaan data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keberadaan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kepekaan data bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kepekaan data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keberadaan solusi diambil kasus yang memuat memeriksa kepekaan data, lalu memeriksa kepekaan data dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kepekaan data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kepekaan data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keberadaan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keberadaan solusi untuk dipakai pada bab berikutnya, "Ketunggalan solusi". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan keberadaan solusi dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah memeriksa kepekaan data pada bahasan keberadaan solusi secara tepat dan terukur (unit 2.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa kepekaan data dalam konteks keberadaan solusi, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam memeriksa kepekaan data adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada keberadaan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.5: Jika dua solusi Laplace u₁ dan u₂ memiliki data batas Dirichlet identik pada batas kompak ∂Ω, fungsi selisih w = u₁ − u₂ wajib nol di seluruh Ω (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memeriksa kepekaan data membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Simpulan memeriksa kepekaan data menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di memeriksa kepekaan data: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Ketunggalan solusi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketunggalan solusi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membuktikan ketunggalan solusi persamaan panas, gelombang, dan Laplace lewat metode energi serta prinsip maksimum.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ketunggalan solusi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketunggalan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ketunggalan solusi</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketunggalan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketunggalan solusi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketunggalan solusi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian ketunggalan solusi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ketunggalan solusi dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan contoh kasus pada bahasan ketunggalan solusi secara tepat dan terukur (unit 3.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip contoh kasus dalam konteks ketunggalan solusi, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada contoh kasus menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas ketunggalan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.1: Uji kepekaan rekonstruksi suhu awal: derau ukur 10⁻³ pada mode n = 10 setelah t = 0,1 detik membesar menjadi 10⁻³ e¹⁰ ≈ 22,03 jika dibalik langsung (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Gagasan contoh kasus melanjutkan Bab 2 dan memberi dasar verifikasi bagi langkah uji pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di contoh kasus: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ketunggalan solusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ketunggalan solusi</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketunggalan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketunggalan solusi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketunggalan solusi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir memeriksa hasil pada bahasan ketunggalan solusi secara tepat dan terukur (unit 3.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa hasil dalam konteks ketunggalan solusi, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam memeriksa hasil adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada ketunggalan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.2: Gangguan batas suhu ΔT = 0,5°C pada batang bersuhu tunak memenuhi prinsip maksimum sehingga selisih suhu di seluruh interior tidak melebihi 0,5°C (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Hasil memeriksa hasil mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ketunggalan solusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ketunggalan solusi</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada ketunggalan solusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketunggalan solusi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketunggalan solusi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan menyimpulkan pada bahasan ketunggalan solusi secara tepat dan terukur (unit 3.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip menyimpulkan dalam konteks ketunggalan solusi, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi menyimpulkan diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat ketunggalan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan menyimpulkan di ketunggalan solusi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.3: Prinsip maksimum lemah untuk persamaan panas pada [0,L] × [0,T] menjamin |u₁ − u₂| ≤ max |g₁ − g₂| pada batas parabolik (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Simpulan menyimpulkan menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Pada menyimpulkan, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ketunggalan solusi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketunggalan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ketunggalan solusi</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketunggalan solusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketunggalan solusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji mencatat hasil pada bahasan ketunggalan solusi secara tepat dan terukur (unit 3.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip mencatat hasil dalam konteks ketunggalan solusi, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk mencatat hasil apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada ketunggalan solusi (Evans, 2010).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan mencatat hasil terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.4: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Simpulan mencatat hasil menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Pada mencatat hasil, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian ketunggalan solusi. Pada akhir subbab, pembaca sanggup membedakan latihan menguji syarat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketunggalan solusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam ketunggalan solusi</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menguji syarat, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — latihan menguji syarat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketunggalan solusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menguji syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menguji syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketunggalan solusi yang memuat latihan menguji syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada latihan menguji syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menguji syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menguji syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketunggalan solusi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketunggalan solusi untuk dipakai pada bab berikutnya, "Ketergantungan kontinu pada data". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menguji syarat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan latihan menguji syarat pada bahasan ketunggalan solusi secara tepat dan terukur (unit 3.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip latihan menguji syarat dalam konteks ketunggalan solusi, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi latihan menguji syarat diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat ketunggalan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan latihan menguji syarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.5: Persamaan panas mundur u_t = −u_xx dengan data awal u_n(x,0) = (1/n) sin(nx) tumbuh menjadi u_n(x,t) = (1/n) eⁿ²ᵗ sin(nx); untuk n = 5 dan t = 0,2 faktor tumbuhnya e⁵ ≈ 148.41 (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Fokus latihan menguji syarat berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Gagasan latihan menguji syarat melanjutkan Bab 2 dan memberi dasar verifikasi bagi langkah uji pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di latihan menguji syarat: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Ketergantungan kontinu pada data</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketergantungan kontinu pada data sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengukur ketergantungan kontinu solusi terhadap gangguan kecil pada syarat awal dan syarat batas.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ketergantungan kontinu pada data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ketergantungan kontinu pada data</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketergantungan kontinu pada data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketergantungan kontinu pada data diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketergantungan kontinu pada data. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian ketergantungan kontinu pada data. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ketergantungan kontinu pada data dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi contoh kasus pada bahasan ketergantungan kontinu pada data secara tepat dan terukur (unit 4.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip contoh kasus dalam konteks ketergantungan kontinu pada data, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi contoh kasus diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat ketergantungan kontinu pada data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.1: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Gagasan contoh kasus melanjutkan Bab 3 dan memberi dasar verifikasi bagi langkah uji pada Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Pada contoh kasus, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ketergantungan kontinu pada data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ketergantungan kontinu pada data</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada ketergantungan kontinu pada data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketergantungan kontinu pada data yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketergantungan kontinu pada data. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi memeriksa hasil pada bahasan ketergantungan kontinu pada data secara tepat dan terukur (unit 4.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa hasil dalam konteks ketergantungan kontinu pada data, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk memeriksa hasil apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada ketergantungan kontinu pada data (Boyce et al., 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.2: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa hasil menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di memeriksa hasil ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ketergantungan kontinu pada data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ketergantungan kontinu pada data</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketergantungan kontinu pada data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketergantungan kontinu pada data yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketergantungan kontinu pada data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir menyimpulkan pada bahasan ketergantungan kontinu pada data secara tepat dan terukur (unit 4.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip menyimpulkan dalam konteks ketergantungan kontinu pada data, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi menyimpulkan diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat ketergantungan kontinu pada data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.3: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan menyimpulkan memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyimpulkan ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ketergantungan kontinu pada data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ketergantungan kontinu pada data</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada ketergantungan kontinu pada data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketergantungan kontinu pada data diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketergantungan kontinu pada data. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ketergantungan kontinu pada data dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji mencatat hasil pada bahasan ketergantungan kontinu pada data secara tepat dan terukur (unit 4.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip mencatat hasil dalam konteks ketergantungan kontinu pada data, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam mencatat hasil menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan mencatat hasil di ketergantungan kontinu pada data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.4: Uji kepekaan rekonstruksi suhu awal: derau ukur 10⁻³ pada mode n = 10 setelah t = 0,1 detik membesar menjadi 10⁻³ e¹⁰ ≈ 22,03 jika dibalik langsung (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Simpulan mencatat hasil menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik mencatat hasil termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian ketergantungan kontinu pada data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menguji syarat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam ketergantungan kontinu pada data</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menguji syarat sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — latihan menguji syarat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketergantungan kontinu pada data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menguji syarat diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menguji syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menguji syarat dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada latihan menguji syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menguji syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menguji syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketergantungan kontinu pada data. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menguji syarat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menguji syarat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketergantungan kontinu pada data. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan latihan menguji syarat pada bahasan ketergantungan kontinu pada data secara tepat dan terukur (unit 4.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip latihan menguji syarat dalam konteks ketergantungan kontinu pada data, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian latihan menguji syarat mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan latihan menguji syarat terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.5: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear latihan menguji syarat.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan latihan menguji syarat memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada latihan menguji syarat ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian ketergantungan kontinu pada data. Pada akhir subbab, pembaca sanggup membedakan memeriksa kepekaan data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketergantungan kontinu pada data.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam ketergantungan kontinu pada data</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa kepekaan data) diurai lebih dulu, sebab kekeliruan pada ketergantungan kontinu pada data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketergantungan kontinu pada data yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketergantungan kontinu pada data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menguji syarat" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketergantungan kontinu pada data untuk dipakai pada bab berikutnya, "Contoh masalah tidak well-posed". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi memeriksa kepekaan data pada bahasan ketergantungan kontinu pada data secara tepat dan terukur (unit 4.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa kepekaan data dalam konteks ketergantungan kontinu pada data, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada memeriksa kepekaan data berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan memeriksa kepekaan data di ketergantungan kontinu pada data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.6: Pada persamaan difusi dengan sumber Q(x,t) tak terbatas di batas, keberadaan solusi klasik C² dapat gagal sehingga perlu ruang solusi lemah (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Gagasan memeriksa kepekaan data melanjutkan Bab 3 dan memberi dasar verifikasi bagi langkah uji pada Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di memeriksa kepekaan data: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Contoh masalah tidak well-posed</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui masalah balik; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh masalah tidak well-posed sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menampilkan contoh klasik masalah tidak well-posed seperti persamaan panas mundur dan masalah Cauchy untuk Laplace.</p>
 
   <details>
   <summary><h3>A. Masalah balik</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan masalah balik secara tepat dalam rangkaian contoh masalah tidak well-posed. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil masalah balik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok masalah balik dalam contoh masalah tidak well-posed</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah masalah balik, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — masalah balik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh masalah tidak well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks masalah balik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada masalah balik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh masalah tidak well-posed yang memuat masalah balik: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada masalah balik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada masalah balik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada masalah balik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh masalah tidak well-posed. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, masalah balik meletakkan bekal bagi seluruh rangkaian contoh masalah tidak well-posed. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah masalah balik pada bahasan contoh masalah tidak well-posed secara tepat dan terukur (unit 5.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip masalah balik dalam konteks contoh masalah tidak well-posed, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam masalah balik menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada masalah balik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.1: Prinsip maksimum lemah untuk persamaan panas pada [0,L] × [0,T] menjamin |u₁ − u₂| ≤ max |g₁ − g₂| pada batas parabolik (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Hasil masalah balik mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik masalah balik termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian contoh masalah tidak well-posed. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh masalah tidak well-posed.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam contoh masalah tidak well-posed</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh masalah tidak well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh masalah tidak well-posed. Ruang subbab sebelumnya ("Masalah balik") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Masalah balik" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh masalah tidak well-posed. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan contoh kasus pada bahasan contoh masalah tidak well-posed secara tepat dan terukur (unit 5.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip contoh kasus dalam konteks contoh masalah tidak well-posed, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi contoh kasus menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior contoh masalah tidak well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.2: Pada rumus d′Alembert u(x,t) = [φ(x+ct)+φ(x−ct)]/2 + (1/(2c)) ∫ ψ(s) ds, domain ketergantungan titik (x₀, t₀) adalah segmen [x₀ − ct₀, x₀ + ct₀] (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Kajian contoh kasus melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di contoh kasus: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian contoh masalah tidak well-posed. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh masalah tidak well-posed.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam contoh masalah tidak well-posed</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh masalah tidak well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh masalah tidak well-posed yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh masalah tidak well-posed. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis memeriksa hasil pada bahasan contoh masalah tidak well-posed secara tepat dan terukur (unit 5.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa hasil dalam konteks contoh masalah tidak well-posed, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi memeriksa hasil diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat contoh masalah tidak well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.3: Jika dua solusi Laplace u₁ dan u₂ memiliki data batas Dirichlet identik pada batas kompak ∂Ω, fungsi selisih w = u₁ − u₂ wajib nol di seluruh Ω (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Fokus memeriksa hasil berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Simpulan memeriksa hasil menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada memeriksa hasil ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian contoh masalah tidak well-posed. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam contoh masalah tidak well-posed</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada contoh masalah tidak well-posed umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh masalah tidak well-posed. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh masalah tidak well-posed. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan menyimpulkan pada bahasan contoh masalah tidak well-posed secara tepat dan terukur (unit 5.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip menyimpulkan dalam konteks contoh masalah tidak well-posed, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam menyimpulkan adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada contoh masalah tidak well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik menyimpulkan, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.4: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyimpulkan mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Temuan menyimpulkan mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik menyimpulkan termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian contoh masalah tidak well-posed. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kepekaan data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam contoh masalah tidak well-posed</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa kepekaan data) diurai lebih dulu, sebab kekeliruan pada contoh masalah tidak well-posed umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh masalah tidak well-posed yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh masalah tidak well-posed dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh masalah tidak well-posed untuk dipakai pada bab berikutnya, "Stabilitas solusi panas". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan memeriksa kepekaan data pada bahasan contoh masalah tidak well-posed secara tepat dan terukur (unit 5.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip memeriksa kepekaan data dalam konteks contoh masalah tidak well-posed, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi memeriksa kepekaan data menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior contoh masalah tidak well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.5: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear memeriksa kepekaan data.</p>
+  <h4>Keterkaitan</h4><p>Temuan memeriksa kepekaan data mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada memeriksa kepekaan data.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Stabilitas solusi panas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan stabilitas solusi panas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis stabilitas asimtotik serta peredaman gangguan frekuensi tinggi pada persamaan difusi panas.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian stabilitas solusi panas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam stabilitas solusi panas</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di stabilitas solusi panas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stabilitas solusi panas yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam stabilitas solusi panas. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian stabilitas solusi panas. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan contoh kasus pada bahasan stabilitas solusi panas secara tepat dan terukur (unit 6.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip contoh kasus dalam konteks stabilitas solusi panas, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada contoh kasus menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas stabilitas solusi panas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan contoh kasus terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.1: Metode energi untuk ketunggalan panas: misalkan w = u₁ − u₂, maka (1/2) d/dt ∫ w² dx = −k ∫ (w_x)² dx ≤ 0 sehingga w = 0 identik bila w(x,0) = 0 (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Fokus contoh kasus berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Kajian contoh kasus melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada contoh kasus ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian stabilitas solusi panas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam stabilitas solusi panas</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stabilitas solusi panas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi stabilitas solusi panas diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi panas. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan stabilitas solusi panas dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi memeriksa hasil pada bahasan stabilitas solusi panas secara tepat dan terukur (unit 6.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa hasil dalam konteks stabilitas solusi panas, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi memeriksa hasil menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior stabilitas solusi panas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik memeriksa hasil, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.2: Masalah gelombang tanpa syarat kecepatan awal u_t(x,0) melanggar ketunggalan karena takhingga banyak solusi berbeda dapat berbagi u(x,0) yang sama (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa hasil menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada memeriksa hasil ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian stabilitas solusi panas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam stabilitas solusi panas</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stabilitas solusi panas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi stabilitas solusi panas diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi panas. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan stabilitas solusi panas dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan menyimpulkan pada bahasan stabilitas solusi panas secara tepat dan terukur (unit 6.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip menyimpulkan dalam konteks stabilitas solusi panas, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam menyimpulkan menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.3: Solusi gelombang dengan kecepatan rambat c = 340 m/s tidak merasakan gangguan di titik x = 0 hingga waktu t = |x|/340 detik (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Gagasan menyimpulkan melanjutkan Bab 5 dan memberi dasar verifikasi bagi langkah uji pada Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan menyimpulkan persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian stabilitas solusi panas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam stabilitas solusi panas</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di stabilitas solusi panas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi stabilitas solusi panas diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi panas. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan stabilitas solusi panas dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis mencatat hasil pada bahasan stabilitas solusi panas secara tepat dan terukur (unit 6.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip mencatat hasil dalam konteks stabilitas solusi panas, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada mencatat hasil berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan mencatat hasil di stabilitas solusi panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.4: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Kajian mencatat hasil melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada mencatat hasil ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian stabilitas solusi panas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menguji syarat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam stabilitas solusi panas</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menguji syarat sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — latihan menguji syarat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di stabilitas solusi panas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menguji syarat diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menguji syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menguji syarat dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada latihan menguji syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menguji syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menguji syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi panas. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal stabilitas solusi panas untuk dipakai pada bab berikutnya, "Stabilitas solusi gelombang". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menguji syarat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menguji syarat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam stabilitas solusi panas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Frobenius: selisih bulat memunculkan suku logaritma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan latihan menguji syarat pada bahasan stabilitas solusi panas secara tepat dan terukur (unit 6.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip latihan menguji syarat dalam konteks stabilitas solusi panas, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk latihan menguji syarat apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada stabilitas solusi panas (Strauss, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji latihan menguji syarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.5: Pada persamaan difusi dengan sumber Q(x,t) tak terbatas di batas, keberadaan solusi klasik C² dapat gagal sehingga perlu ruang solusi lemah (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Kajian latihan menguji syarat mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Hasil latihan menguji syarat mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada latihan menguji syarat ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Stabilitas solusi gelombang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan stabilitas solusi gelombang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memeriksa kekekalan energi dan stabilitas solusi gelombang terhadap perturbasi data awal.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian stabilitas solusi gelombang. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam stabilitas solusi gelombang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam stabilitas solusi gelombang</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stabilitas solusi gelombang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stabilitas solusi gelombang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi gelombang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian stabilitas solusi gelombang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi contoh kasus pada bahasan stabilitas solusi gelombang secara tepat dan terukur (unit 7.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip contoh kasus dalam konteks stabilitas solusi gelombang, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk contoh kasus apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada stabilitas solusi gelombang (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.1: Persamaan panas mundur u_t = −u_xx dengan data awal u_n(x,0) = (1/n) sin(nx) tumbuh menjadi u_n(x,t) = (1/n) eⁿ²ᵗ sin(nx); untuk n = 5 dan t = 0,2 faktor tumbuhnya e⁵ ≈ 148.41 (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan contoh kasus membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Kajian contoh kasus melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di contoh kasus ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian stabilitas solusi gelombang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam stabilitas solusi gelombang</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stabilitas solusi gelombang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini stabilitas solusi gelombang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam stabilitas solusi gelombang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji memeriksa hasil pada bahasan stabilitas solusi gelombang secara tepat dan terukur (unit 7.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa hasil dalam konteks stabilitas solusi gelombang, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian memeriksa hasil mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.2: Gangguan batas suhu ΔT = 0,5°C pada batang bersuhu tunak memenuhi prinsip maksimum sehingga selisih suhu di seluruh interior tidak melebihi 0,5°C (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa hasil menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di memeriksa hasil: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian stabilitas solusi gelombang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam stabilitas solusi gelombang</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di stabilitas solusi gelombang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam stabilitas solusi gelombang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam stabilitas solusi gelombang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan menyimpulkan pada bahasan stabilitas solusi gelombang secara tepat dan terukur (unit 7.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip menyimpulkan dalam konteks stabilitas solusi gelombang, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada menyimpulkan menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas stabilitas solusi gelombang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik menyimpulkan, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.3: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyimpulkan membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Simpulan menyimpulkan menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan menyimpulkan persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian stabilitas solusi gelombang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam stabilitas solusi gelombang</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada stabilitas solusi gelombang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stabilitas solusi gelombang yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi gelombang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan mencatat hasil pada bahasan stabilitas solusi gelombang secara tepat dan terukur (unit 7.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks stabilitas solusi gelombang, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi mencatat hasil diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat stabilitas solusi gelombang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.4: Solusi gelombang dengan kecepatan rambat c = 340 m/s tidak merasakan gangguan di titik x = 0 hingga waktu t = |x|/340 detik (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencatat hasil membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Simpulan mencatat hasil menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik mencatat hasil termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian stabilitas solusi gelombang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menguji syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam stabilitas solusi gelombang</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menguji syarat sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (latihan menguji syarat) diurai lebih dulu, sebab kekeliruan pada stabilitas solusi gelombang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menguji syarat diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menguji syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menguji syarat dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada latihan menguji syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menguji syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menguji syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam stabilitas solusi gelombang. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menguji syarat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menguji syarat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam stabilitas solusi gelombang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Frobenius: selisih bulat memunculkan suku logaritma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan latihan menguji syarat pada bahasan stabilitas solusi gelombang secara tepat dan terukur (unit 7.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip latihan menguji syarat dalam konteks stabilitas solusi gelombang, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada latihan menguji syarat menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas stabilitas solusi gelombang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada latihan menguji syarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.5: Masalah gelombang tanpa syarat kecepatan awal u_t(x,0) melanggar ketunggalan karena takhingga banyak solusi berbeda dapat berbagi u(x,0) yang sama (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan latihan menguji syarat.</p>
+  <h4>Keterkaitan</h4><p>Gagasan latihan menguji syarat melanjutkan Bab 6 dan memberi dasar verifikasi bagi langkah uji pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada latihan menguji syarat.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian stabilitas solusi gelombang. Pada akhir subbab, pembaca sanggup membedakan memeriksa kepekaan data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam stabilitas solusi gelombang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam stabilitas solusi gelombang</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa kepekaan data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam stabilitas solusi gelombang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang stabilitas solusi gelombang yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam stabilitas solusi gelombang. Ruang subbab sebelumnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menguji syarat" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal stabilitas solusi gelombang untuk dipakai pada bab berikutnya, "Domain pengaruh dan ketergantungan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji memeriksa kepekaan data pada bahasan stabilitas solusi gelombang secara tepat dan terukur (unit 7.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip memeriksa kepekaan data dalam konteks stabilitas solusi gelombang, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi memeriksa kepekaan data diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat stabilitas solusi gelombang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan memeriksa kepekaan data terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.6: Pada persamaan panas maju u_t = u_xx pada (0, π), mode ke-1 meluruh e⁻¹ ≈ 0.3679 sedangkan mode ke-2 meluruh e⁻⁴ ≈ 0.0183 saat t = 1 sehingga stabil (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir memeriksa kepekaan data.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa kepekaan data langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada memeriksa kepekaan data ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Domain pengaruh dan ketergantungan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan domain pengaruh dan ketergantungan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendefinisikan domain ketergantungan serta domain pengaruh akibat kecepatan rambat hingga pada persamaan gelombang.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian domain pengaruh dan ketergantungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam domain pengaruh dan ketergantungan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada domain pengaruh dan ketergantungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam domain pengaruh dan ketergantungan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian domain pengaruh dan ketergantungan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi contoh kasus pada bahasan domain pengaruh dan ketergantungan secara tepat dan terukur (unit 8.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip contoh kasus dalam konteks domain pengaruh dan ketergantungan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi contoh kasus diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat domain pengaruh dan ketergantungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik contoh kasus, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.1: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Konsep contoh kasus langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik contoh kasus termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian domain pengaruh dan ketergantungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam domain pengaruh dan ketergantungan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam domain pengaruh dan ketergantungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi domain pengaruh dan ketergantungan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam domain pengaruh dan ketergantungan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan domain pengaruh dan ketergantungan dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan memeriksa hasil pada bahasan domain pengaruh dan ketergantungan secara tepat dan terukur (unit 8.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa hasil dalam konteks domain pengaruh dan ketergantungan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk memeriksa hasil apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada domain pengaruh dan ketergantungan (Boyce et al., 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.2: Gangguan batas suhu ΔT = 0,5°C pada batang bersuhu tunak memenuhi prinsip maksimum sehingga selisih suhu di seluruh interior tidak melebihi 0,5°C (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Fokus memeriksa hasil berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa hasil melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik memeriksa hasil termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian domain pengaruh dan ketergantungan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam domain pengaruh dan ketergantungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam domain pengaruh dan ketergantungan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam domain pengaruh dan ketergantungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi domain pengaruh dan ketergantungan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam domain pengaruh dan ketergantungan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan domain pengaruh dan ketergantungan dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi menyimpulkan pada bahasan domain pengaruh dan ketergantungan secara tepat dan terukur (unit 8.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip menyimpulkan dalam konteks domain pengaruh dan ketergantungan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam menyimpulkan adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada domain pengaruh dan ketergantungan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan menyimpulkan di domain pengaruh dan ketergantungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.3: Metode energi untuk ketunggalan panas: misalkan w = u₁ − u₂, maka (1/2) d/dt ∫ w² dx = −k ∫ (w_x)² dx ≤ 0 sehingga w = 0 identik bila w(x,0) = 0 (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Kajian menyimpulkan melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Pada menyimpulkan, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian domain pengaruh dan ketergantungan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam domain pengaruh dan ketergantungan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam domain pengaruh dan ketergantungan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada domain pengaruh dan ketergantungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang domain pengaruh dan ketergantungan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam domain pengaruh dan ketergantungan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir mencatat hasil pada bahasan domain pengaruh dan ketergantungan secara tepat dan terukur (unit 8.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip mencatat hasil dalam konteks domain pengaruh dan ketergantungan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian mencatat hasil mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.4: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Hasil mencatat hasil mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di mencatat hasil ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian domain pengaruh dan ketergantungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kepekaan data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam domain pengaruh dan ketergantungan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kepekaan data dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kepekaan data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di domain pengaruh dan ketergantungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kepekaan data bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kepekaan data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi domain pengaruh dan ketergantungan diambil kasus yang memuat memeriksa kepekaan data, lalu memeriksa kepekaan data dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kepekaan data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kepekaan data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini domain pengaruh dan ketergantungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal domain pengaruh dan ketergantungan untuk dipakai pada bab berikutnya, "Kepekaan terhadap syarat awal". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan domain pengaruh dan ketergantungan dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan memeriksa kepekaan data pada bahasan domain pengaruh dan ketergantungan secara tepat dan terukur (unit 8.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip memeriksa kepekaan data dalam konteks domain pengaruh dan ketergantungan, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada memeriksa kepekaan data berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.5: Jika dua solusi Laplace u₁ dan u₂ memiliki data batas Dirichlet identik pada batas kompak ∂Ω, fungsi selisih w = u₁ − u₂ wajib nol di seluruh Ω (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear memeriksa kepekaan data.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa kepekaan data menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada memeriksa kepekaan data, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Kepekaan terhadap syarat awal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kepekaan terhadap syarat awal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguji kepekaan solusi terhadap perubahan kecil profil awal pada norma maksimum maupun norma energi L².</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kepekaan terhadap syarat awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kepekaan terhadap syarat awal</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepekaan terhadap syarat awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kepekaan terhadap syarat awal. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kepekaan terhadap syarat awal. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi contoh kasus pada bahasan kepekaan terhadap syarat awal secara tepat dan terukur (unit 9.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip contoh kasus dalam konteks kepekaan terhadap syarat awal, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada contoh kasus menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas kepekaan terhadap syarat awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan contoh kasus di kepekaan terhadap syarat awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.1: Pada rumus d′Alembert u(x,t) = [φ(x+ct)+φ(x−ct)]/2 + (1/(2c)) ∫ ψ(s) ds, domain ketergantungan titik (x₀, t₀) adalah segmen [x₀ − ct₀, x₀ + ct₀] (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Kajian contoh kasus mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman contoh kasus menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada contoh kasus, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kepekaan terhadap syarat awal. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kepekaan terhadap syarat awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kepekaan terhadap syarat awal</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepekaan terhadap syarat awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kepekaan terhadap syarat awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir memeriksa hasil pada bahasan kepekaan terhadap syarat awal secara tepat dan terukur (unit 9.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa hasil dalam konteks kepekaan terhadap syarat awal, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada memeriksa hasil berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik memeriksa hasil, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.2: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa hasil mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Simpulan memeriksa hasil menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kepekaan terhadap syarat awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kepekaan terhadap syarat awal</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepekaan terhadap syarat awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kepekaan terhadap syarat awal yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kepekaan terhadap syarat awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan menyimpulkan pada bahasan kepekaan terhadap syarat awal secara tepat dan terukur (unit 9.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip menyimpulkan dalam konteks kepekaan terhadap syarat awal, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi menyimpulkan diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat kepekaan terhadap syarat awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.3: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Fokus menyimpulkan berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Temuan menyimpulkan mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada menyimpulkan ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kepekaan terhadap syarat awal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kepekaan terhadap syarat awal</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepekaan terhadap syarat awal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kepekaan terhadap syarat awal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah mencatat hasil pada bahasan kepekaan terhadap syarat awal secara tepat dan terukur (unit 9.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip mencatat hasil dalam konteks kepekaan terhadap syarat awal, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi mencatat hasil menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior kepekaan terhadap syarat awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.4: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan mencatat hasil memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada mencatat hasil, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian kepekaan terhadap syarat awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menguji syarat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam kepekaan terhadap syarat awal</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menguji syarat sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (latihan menguji syarat) diurai lebih dulu, sebab kekeliruan pada kepekaan terhadap syarat awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menguji syarat diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menguji syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menguji syarat dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada latihan menguji syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menguji syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menguji syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kepekaan terhadap syarat awal. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kepekaan terhadap syarat awal untuk dipakai pada bab berikutnya, "Kepekaan terhadap syarat batas". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menguji syarat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menguji syarat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kepekaan terhadap syarat awal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi latihan menguji syarat pada bahasan kepekaan terhadap syarat awal secara tepat dan terukur (unit 9.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip latihan menguji syarat dalam konteks kepekaan terhadap syarat awal, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam latihan menguji syarat menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada latihan menguji syarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.5: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Kajian latihan menguji syarat mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Simpulan latihan menguji syarat menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Pada latihan menguji syarat, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Kepekaan terhadap syarat batas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kepekaan terhadap syarat batas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyelidiki kepekaan solusi terhadap derau pada nilai batas Dirichlet dan Neumann.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kepekaan terhadap syarat batas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kepekaan terhadap syarat batas</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepekaan terhadap syarat batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kepekaan terhadap syarat batas diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kepekaan terhadap syarat batas. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kepekaan terhadap syarat batas. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kepekaan terhadap syarat batas dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi contoh kasus pada bahasan kepekaan terhadap syarat batas secara tepat dan terukur (unit 10.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip contoh kasus dalam konteks kepekaan terhadap syarat batas, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada contoh kasus berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.1: Pada persamaan difusi dengan sumber Q(x,t) tak terbatas di batas, keberadaan solusi klasik C² dapat gagal sehingga perlu ruang solusi lemah (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Fokus contoh kasus berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan contoh kasus memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada contoh kasus ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kepekaan terhadap syarat batas. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kepekaan terhadap syarat batas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kepekaan terhadap syarat batas</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepekaan terhadap syarat batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kepekaan terhadap syarat batas yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kepekaan terhadap syarat batas. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan memeriksa hasil pada bahasan kepekaan terhadap syarat batas secara tepat dan terukur (unit 10.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip memeriksa hasil dalam konteks kepekaan terhadap syarat batas, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada memeriksa hasil berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.2: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa hasil langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa hasil, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kepekaan terhadap syarat batas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kepekaan terhadap syarat batas</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kepekaan terhadap syarat batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kepekaan terhadap syarat batas yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kepekaan terhadap syarat batas. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan menyimpulkan pada bahasan kepekaan terhadap syarat batas secara tepat dan terukur (unit 10.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks kepekaan terhadap syarat batas, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam menyimpulkan adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada kepekaan terhadap syarat batas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan menyimpulkan di kepekaan terhadap syarat batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.3: Kekekalan energi gelombang: E(t) = (1/2) ∫ (u_t² + c² u_x²) dx bersifat konstan sepanjang waktu untuk ujung terikat homogen (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyimpulkan mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan menyimpulkan memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kepekaan terhadap syarat batas. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kepekaan terhadap syarat batas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kepekaan terhadap syarat batas</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepekaan terhadap syarat batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kepekaan terhadap syarat batas. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir mencatat hasil pada bahasan kepekaan terhadap syarat batas secara tepat dan terukur (unit 10.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip mencatat hasil dalam konteks kepekaan terhadap syarat batas, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada mencatat hasil menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas kepekaan terhadap syarat batas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.4: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan mencatat hasil memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan mencatat hasil persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian kepekaan terhadap syarat batas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menguji syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam kepekaan terhadap syarat batas</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menguji syarat dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan menguji syarat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepekaan terhadap syarat batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menguji syarat bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menguji syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kepekaan terhadap syarat batas diambil kasus yang memuat latihan menguji syarat, lalu latihan menguji syarat dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menguji syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menguji syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kepekaan terhadap syarat batas. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kepekaan terhadap syarat batas dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menguji syarat, kekeliruan khas pembaca adalah tertukar antara latihan menguji syarat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi latihan menguji syarat pada bahasan kepekaan terhadap syarat batas secara tepat dan terukur (unit 10.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip latihan menguji syarat dalam konteks kepekaan terhadap syarat batas, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk latihan menguji syarat apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada kepekaan terhadap syarat batas (Boyce et al., 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek latihan menguji syarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.5: Pada persamaan panas maju u_t = u_xx pada (0, π), mode ke-1 meluruh e⁻¹ ≈ 0.3679 sedangkan mode ke-2 meluruh e⁻⁴ ≈ 0.0183 saat t = 1 sehingga stabil (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Gagasan latihan menguji syarat melanjutkan Bab 9 dan memberi dasar verifikasi bagi langkah uji pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan latihan menguji syarat persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian kepekaan terhadap syarat batas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kepekaan data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam kepekaan terhadap syarat batas</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kepekaan data sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa kepekaan data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kepekaan terhadap syarat batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kepekaan data diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kepekaan data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kepekaan data dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa kepekaan data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kepekaan data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kepekaan data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kepekaan terhadap syarat batas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menguji syarat" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kepekaan terhadap syarat batas untuk dipakai pada bab berikutnya, "Tafsiran kestabilan bagi pemakaian". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kepekaan data sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kepekaan data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kepekaan terhadap syarat batas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan memeriksa kepekaan data pada bahasan kepekaan terhadap syarat batas secara tepat dan terukur (unit 10.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip memeriksa kepekaan data dalam konteks kepekaan terhadap syarat batas, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam memeriksa kepekaan data menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.6: Gangguan batas suhu ΔT = 0,5°C pada batang bersuhu tunak memenuhi prinsip maksimum sehingga selisih suhu di seluruh interior tidak melebihi 0,5°C (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir memeriksa kepekaan data.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa kepekaan data melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada memeriksa kepekaan data, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Tafsiran kestabilan bagi pemakaian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran kestabilan bagi pemakaian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menafsirkan arti stabilitas dan ketidakstabilan bagi keandalan pemodelan rekayasa serta fisika.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran kestabilan bagi pemakaian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran kestabilan bagi pemakaian</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran kestabilan bagi pemakaian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran kestabilan bagi pemakaian diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran kestabilan bagi pemakaian. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran kestabilan bagi pemakaian. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran kestabilan bagi pemakaian dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir contoh kasus pada bahasan tafsiran kestabilan bagi pemakaian secara tepat dan terukur (unit 11.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip contoh kasus dalam konteks tafsiran kestabilan bagi pemakaian, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam contoh kasus menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.1: Masalah gelombang tanpa syarat kecepatan awal u_t(x,0) melanggar ketunggalan karena takhingga banyak solusi berbeda dapat berbagi u(x,0) yang sama (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan contoh kasus memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada contoh kasus, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran kestabilan bagi pemakaian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran kestabilan bagi pemakaian</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran kestabilan bagi pemakaian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran kestabilan bagi pemakaian yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran kestabilan bagi pemakaian. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan memeriksa hasil pada bahasan tafsiran kestabilan bagi pemakaian secara tepat dan terukur (unit 11.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa hasil dalam konteks tafsiran kestabilan bagi pemakaian, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam memeriksa hasil adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada tafsiran kestabilan bagi pemakaian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.2: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa hasil melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada memeriksa hasil ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran kestabilan bagi pemakaian. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran kestabilan bagi pemakaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran kestabilan bagi pemakaian</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran kestabilan bagi pemakaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran kestabilan bagi pemakaian diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran kestabilan bagi pemakaian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran kestabilan bagi pemakaian dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi menyimpulkan pada bahasan tafsiran kestabilan bagi pemakaian secara tepat dan terukur (unit 11.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip menyimpulkan dalam konteks tafsiran kestabilan bagi pemakaian, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada menyimpulkan menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas tafsiran kestabilan bagi pemakaian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan menyimpulkan terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.3: Jika dua solusi Laplace u₁ dan u₂ memiliki data batas Dirichlet identik pada batas kompak ∂Ω, fungsi selisih w = u₁ − u₂ wajib nol di seluruh Ω (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyimpulkan membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Hasil menyimpulkan mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyimpulkan ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran kestabilan bagi pemakaian. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran kestabilan bagi pemakaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran kestabilan bagi pemakaian</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran kestabilan bagi pemakaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran kestabilan bagi pemakaian diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran kestabilan bagi pemakaian. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran kestabilan bagi pemakaian dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi mencatat hasil pada bahasan tafsiran kestabilan bagi pemakaian secara tepat dan terukur (unit 11.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip mencatat hasil dalam konteks tafsiran kestabilan bagi pemakaian, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi mencatat hasil menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior tafsiran kestabilan bagi pemakaian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.4: Solusi gelombang dengan kecepatan rambat c = 340 m/s tidak merasakan gangguan di titik x = 0 hingga waktu t = |x|/340 detik (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencatat hasil membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Konsep mencatat hasil langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan mencatat hasil persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian tafsiran kestabilan bagi pemakaian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kepekaan data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam tafsiran kestabilan bagi pemakaian</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kepekaan data sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa kepekaan data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran kestabilan bagi pemakaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kepekaan data diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kepekaan data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kepekaan data dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada memeriksa kepekaan data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kepekaan data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kepekaan data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran kestabilan bagi pemakaian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran kestabilan bagi pemakaian untuk dipakai pada bab berikutnya, "Tabel uji well-posed". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kepekaan data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir memeriksa kepekaan data pada bahasan tafsiran kestabilan bagi pemakaian secara tepat dan terukur (unit 11.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip memeriksa kepekaan data dalam konteks tafsiran kestabilan bagi pemakaian, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian memeriksa kepekaan data mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.5: Contoh Hadamard pada persamaan Laplace u_xx + u_yy = 0 dengan u(x,0) = 0, u_y(x,0) = (1/n) sin(nx) menghasilkan u_n(x,y) = (1/n²) sin(nx) sinh(ny) yang meledak saat n besar (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa kepekaan data melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa kepekaan data, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Tabel uji well-posed</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui kolom komponen uji; Kolom hasil; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel uji well-posed sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyusun tabel audit kewellposisan lima kolom guna menguji setiap syarat Hadamard secara sistematis.</p>
 
   <details>
   <summary><h3>A. Kolom komponen uji</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom komponen uji secara tepat dalam rangkaian tabel uji well-posed. Pada akhir subbab, pembaca sanggup membedakan kolom komponen uji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel uji well-posed.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom komponen uji dalam tabel uji well-posed</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom komponen uji, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — kolom komponen uji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel uji well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom komponen uji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom komponen uji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel uji well-posed yang memuat kolom komponen uji: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada kolom komponen uji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom komponen uji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom komponen uji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel uji well-posed dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom komponen uji meletakkan bekal bagi seluruh rangkaian tabel uji well-posed. Ke depan, hasilnya diteruskan ke "Kolom hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kolom komponen uji pada bahasan tabel uji well-posed secara tepat dan terukur (unit 12.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip kolom komponen uji dalam konteks tabel uji well-posed, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi kolom komponen uji menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior tabel uji well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji kolom komponen uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.1: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Temuan kolom komponen uji mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan kolom komponen uji persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>B. Kolom hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom hasil secara tepat dalam rangkaian tabel uji well-posed. Pada akhir subbab, pembaca sanggup membedakan kolom hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel uji well-posed.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom hasil dalam tabel uji well-posed</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom hasil dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — kolom hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel uji well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom hasil bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel uji well-posed diambil kasus yang memuat kolom hasil, lalu kolom hasil dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel uji well-posed. Ruang subbab sebelumnya ("Kolom komponen uji") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom komponen uji" sebagai bekal masuk; tanpa bekal itu, kolom hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel uji well-posed dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji kolom hasil pada bahasan tabel uji well-posed secara tepat dan terukur (unit 12.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip kolom hasil dalam konteks tabel uji well-posed, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam kolom hasil menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan kolom hasil terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.2: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan kolom hasil membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Gagasan kolom hasil melanjutkan Bab 11 dan memberi dasar verifikasi bagi langkah uji pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada kolom hasil ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>C. Contoh pengisian</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel uji well-posed. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel uji well-posed</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel uji well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel uji well-posed diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel uji well-posed. Ruang subbab sebelumnya ("Kolom hasil") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom hasil" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel uji well-posed dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji contoh pengisian pada bahasan tabel uji well-posed secara tepat dan terukur (unit 12.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip contoh pengisian dalam konteks tabel uji well-posed, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada contoh pengisian menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas tabel uji well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan contoh pengisian terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.3: Prinsip maksimum lemah untuk persamaan panas pada [0,L] × [0,T] menjamin |u₁ − u₂| ≤ max |g₁ − g₂| pada batas parabolik (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan contoh pengisian.</p>
+  <h4>Keterkaitan</h4><p>Hasil contoh pengisian mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada contoh pengisian, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>D. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel uji well-posed. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel uji well-posed</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel uji well-posed umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel uji well-posed. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan memeriksa hasil pada bahasan tabel uji well-posed secara tepat dan terukur (unit 12.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa hasil dalam konteks tabel uji well-posed, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada memeriksa hasil menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas tabel uji well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.4: Masalah gelombang tanpa syarat kecepatan awal u_t(x,0) melanggar ketunggalan karena takhingga banyak solusi berbeda dapat berbagi u(x,0) yang sama (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa hasil mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan memeriksa hasil memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa hasil, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel uji well-posed. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel uji well-posed.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tabel uji well-posed</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel uji well-posed, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel uji well-posed. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel uji well-posed untuk dipakai pada bab berikutnya, "Kesalahan umum kewellposisan". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi mencatat hasil pada bahasan tabel uji well-posed secara tepat dan terukur (unit 12.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip mencatat hasil dalam konteks tabel uji well-posed, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi mencatat hasil diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat tabel uji well-posed.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.5: Kekekalan energi gelombang: E(t) = (1/2) ∫ (u_t² + c² u_x²) dx bersifat konstan sepanjang waktu untuk ujung terikat homogen (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan mencatat hasil memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di mencatat hasil: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Kesalahan umum kewellposisan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui menguji hanya keberadaan; Mengabaikan kepekaan; Salah menafsirkan stabil; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum kewellposisan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan umum seperti mengabaikan syarat stabilitas atau menyamakan keunikan dengan kewellposisan.</p>
 
   <details>
   <summary><h3>A. Menguji hanya keberadaan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji hanya keberadaan secara tepat dalam rangkaian kesalahan umum kewellposisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menguji hanya keberadaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menguji hanya keberadaan dalam kesalahan umum kewellposisan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji hanya keberadaan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menguji hanya keberadaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum kewellposisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji hanya keberadaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji hanya keberadaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kewellposisan yang memuat menguji hanya keberadaan: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada menguji hanya keberadaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji hanya keberadaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji hanya keberadaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kewellposisan. Ruang subbab berikutnya ("Mengabaikan kepekaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menguji hanya keberadaan meletakkan bekal bagi seluruh rangkaian kesalahan umum kewellposisan. Ke depan, hasilnya diteruskan ke "Mengabaikan kepekaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji hanya keberadaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah menguji hanya keberadaan pada bahasan kesalahan umum kewellposisan secara tepat dan terukur (unit 13.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip menguji hanya keberadaan dalam konteks kesalahan umum kewellposisan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk menguji hanya keberadaan apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada kesalahan umum kewellposisan (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan menguji hanya keberadaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.1: Solusi gelombang dengan kecepatan rambat c = 340 m/s tidak merasakan gangguan di titik x = 0 hingga waktu t = |x|/340 detik (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menguji hanya keberadaan membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Hasil menguji hanya keberadaan mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Pada menguji hanya keberadaan, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>B. Mengabaikan kepekaan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan kepekaan secara tepat dalam rangkaian kesalahan umum kewellposisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengabaikan kepekaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan kepekaan dalam kesalahan umum kewellposisan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengabaikan kepekaan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (mengabaikan kepekaan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kewellposisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengabaikan kepekaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengabaikan kepekaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kewellposisan yang memuat mengabaikan kepekaan: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada mengabaikan kepekaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengabaikan kepekaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengabaikan kepekaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum kewellposisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menguji hanya keberadaan") dan subbab berikutnya ("Salah menafsirkan stabil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji hanya keberadaan" sebagai bekal masuk; tanpa bekal itu, mengabaikan kepekaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menafsirkan stabil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi mengabaikan kepekaan pada bahasan kesalahan umum kewellposisan secara tepat dan terukur (unit 13.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip mengabaikan kepekaan dalam konteks kesalahan umum kewellposisan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada mengabaikan kepekaan menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas kesalahan umum kewellposisan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada mengabaikan kepekaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.2: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan mengabaikan kepekaan.</p>
+  <h4>Keterkaitan</h4><p>Kajian mengabaikan kepekaan melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Pada mengabaikan kepekaan, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>C. Salah menafsirkan stabil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menafsirkan stabil secara tepat dalam rangkaian kesalahan umum kewellposisan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah menafsirkan stabil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menafsirkan stabil dalam kesalahan umum kewellposisan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menafsirkan stabil, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — salah menafsirkan stabil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum kewellposisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menafsirkan stabil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menafsirkan stabil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kewellposisan yang memuat salah menafsirkan stabil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada salah menafsirkan stabil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menafsirkan stabil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menafsirkan stabil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum kewellposisan. Ruang subbab sebelumnya ("Mengabaikan kepekaan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan kepekaan" sebagai bekal masuk; tanpa bekal itu, salah menafsirkan stabil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menafsirkan stabil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan salah menafsirkan stabil pada bahasan kesalahan umum kewellposisan secara tepat dan terukur (unit 13.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip salah menafsirkan stabil dalam konteks kesalahan umum kewellposisan, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada salah menafsirkan stabil berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik salah menafsirkan stabil, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.3: Prinsip maksimum lemah untuk persamaan panas pada [0,L] × [0,T] menjamin |u₁ − u₂| ≤ max |g₁ − g₂| pada batas parabolik (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Konsep salah menafsirkan stabil langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada salah menafsirkan stabil, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>D. Cara memperbaiki</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum kewellposisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum kewellposisan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum kewellposisan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum kewellposisan diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum kewellposisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menafsirkan stabil") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menafsirkan stabil" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum kewellposisan dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan cara memperbaiki pada bahasan kesalahan umum kewellposisan secara tepat dan terukur (unit 13.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip cara memperbaiki dalam konteks kesalahan umum kewellposisan, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi cara memperbaiki menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior kesalahan umum kewellposisan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan cara memperbaiki terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.4: Gangguan batas suhu ΔT = 0,5°C pada batang bersuhu tunak memenuhi prinsip maksimum sehingga selisih suhu di seluruh interior tidak melebihi 0,5°C (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Kajian cara memperbaiki mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Gagasan cara memperbaiki melanjutkan Bab 12 dan memberi dasar verifikasi bagi langkah uji pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di cara memperbaiki ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian kesalahan umum kewellposisan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menguji syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam kesalahan umum kewellposisan</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menguji syarat dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (latihan menguji syarat) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kewellposisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menguji syarat bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menguji syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum kewellposisan diambil kasus yang memuat latihan menguji syarat, lalu latihan menguji syarat dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menguji syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menguji syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum kewellposisan. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum kewellposisan dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menguji syarat, kekeliruan khas pembaca adalah tertukar antara latihan menguji syarat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah latihan menguji syarat pada bahasan kesalahan umum kewellposisan secara tepat dan terukur (unit 13.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip latihan menguji syarat dalam konteks kesalahan umum kewellposisan, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi latihan menguji syarat menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior kesalahan umum kewellposisan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan latihan menguji syarat di kesalahan umum kewellposisan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.5: Masalah gelombang tanpa syarat kecepatan awal u_t(x,0) melanggar ketunggalan karena takhingga banyak solusi berbeda dapat berbagi u(x,0) yang sama (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear latihan menguji syarat.</p>
+  <h4>Keterkaitan</h4><p>Konsep latihan menguji syarat langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik latihan menguji syarat termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian kesalahan umum kewellposisan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kepekaan data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam kesalahan umum kewellposisan</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (memeriksa kepekaan data) diurai lebih dulu, sebab kekeliruan pada kesalahan umum kewellposisan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum kewellposisan yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum kewellposisan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menguji syarat" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum kewellposisan untuk dipakai pada bab berikutnya, "Latihan uji keberadaan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi memeriksa kepekaan data pada bahasan kesalahan umum kewellposisan secara tepat dan terukur (unit 13.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip memeriksa kepekaan data dalam konteks kesalahan umum kewellposisan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian memeriksa kepekaan data mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.6: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa kepekaan data mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan memeriksa kepekaan data memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di memeriksa kepekaan data ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan uji keberadaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui soal panas; Soal gelombang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan uji keberadaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan latihan membuktikan keberadaan dan ketunggalan menggunakan integral energi.</p>
 
   <details>
   <summary><h3>A. Soal panas</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal panas secara tepat dalam rangkaian latihan uji keberadaan. Pada akhir subbab, pembaca sanggup membedakan soal panas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan uji keberadaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal panas dalam latihan uji keberadaan</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal panas dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — soal panas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan uji keberadaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal panas bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal panas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan uji keberadaan diambil kasus yang memuat soal panas, lalu soal panas dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal panas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal panas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji keberadaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal gelombang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal panas meletakkan bekal bagi seluruh rangkaian latihan uji keberadaan. Ke depan, hasilnya diteruskan ke "Soal gelombang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan uji keberadaan dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan soal panas pada bahasan latihan uji keberadaan secara tepat dan terukur (unit 14.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip soal panas dalam konteks latihan uji keberadaan, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada soal panas menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas latihan uji keberadaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada soal panas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.1: Ketergantungan kontinu pada norma L² persamaan panas maju menjamin ‖u₁(·,t) − u₂(·,t)‖₂ ≤ ‖f₁ − f₂‖₂ untuk setiap t taknegatif (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Simpulan soal panas menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada soal panas, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>B. Soal gelombang</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal gelombang secara tepat dalam rangkaian latihan uji keberadaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal gelombang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal gelombang dalam latihan uji keberadaan</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal gelombang sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — soal gelombang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji keberadaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal gelombang diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal gelombang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal gelombang dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada soal gelombang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal gelombang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal gelombang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji keberadaan. Ruang subbab sebelumnya ("Soal panas") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal panas" sebagai bekal masuk; tanpa bekal itu, soal gelombang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal gelombang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan soal gelombang pada bahasan latihan uji keberadaan secara tepat dan terukur (unit 14.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip soal gelombang dalam konteks latihan uji keberadaan, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam soal gelombang adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada latihan uji keberadaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek soal gelombang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.2: Pada rumus d′Alembert u(x,t) = [φ(x+ct)+φ(x−ct)]/2 + (1/(2c)) ∫ ψ(s) ds, domain ketergantungan titik (x₀, t₀) adalah segmen [x₀ − ct₀, x₀ + ct₀] (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan soal gelombang membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Hasil soal gelombang mendukung pengisian tabel uji Hadamard (Bab 12) serta pencegahan kekeliruan pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di soal gelombang ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>C. Soal campuran</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan uji keberadaan. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan uji keberadaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan uji keberadaan</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji keberadaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji keberadaan yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji keberadaan. Ruang subbab sebelumnya ("Soal gelombang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal gelombang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi soal campuran pada bahasan latihan uji keberadaan secara tepat dan terukur (unit 14.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip soal campuran dalam konteks latihan uji keberadaan, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam soal campuran menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan soal campuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.3: Kekekalan energi gelombang: E(t) = (1/2) ∫ (u_t² + c² u_x²) dx bersifat konstan sepanjang waktu untuk ujung terikat homogen (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Gagasan soal campuran melanjutkan Bab 13 dan memberi dasar verifikasi bagi langkah uji pada Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa menyertakan kecepatan awal u_t(x,0) dalam uji ketunggalan soal campuran persamaan gelombang orde dua.</p>
   </details>
 
   <details>
   <summary><h3>D. Pembahasan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan uji keberadaan. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan uji keberadaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan uji keberadaan</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji keberadaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji keberadaan yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan uji keberadaan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir pembahasan pada bahasan latihan uji keberadaan secara tepat dan terukur (unit 14.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip pembahasan dalam konteks latihan uji keberadaan, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk pembahasan apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada latihan uji keberadaan (Haberman, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada pembahasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.4: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan pembahasan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman pembahasan menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada pembahasan ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian latihan uji keberadaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kepekaan data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam latihan uji keberadaan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa kepekaan data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan uji keberadaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji keberadaan yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji keberadaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan uji keberadaan untuk dipakai pada bab berikutnya, "Latihan uji kestabilan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kepekaan data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir memeriksa kepekaan data pada bahasan latihan uji keberadaan secara tepat dan terukur (unit 14.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip memeriksa kepekaan data dalam konteks latihan uji keberadaan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi memeriksa kepekaan data menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior latihan uji keberadaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.5: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa kepekaan data mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Gagasan memeriksa kepekaan data melanjutkan Bab 13 dan memberi dasar verifikasi bagi langkah uji pada Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik memeriksa kepekaan data termasuk penalaran keliru.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Latihan uji kestabilan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui soal data awal; Soal data batas; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan uji kestabilan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pengujian kestabilan dan amplifikasi galat mode Fourier pada persamaan panas maupun gelombang.</p>
 
   <details>
   <summary><h3>A. Soal data awal</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data awal secara tepat dalam rangkaian latihan uji kestabilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal data awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data awal dalam latihan uji kestabilan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal data awal dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — soal data awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan uji kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal data awal bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal data awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan uji kestabilan diambil kasus yang memuat soal data awal, lalu soal data awal dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal data awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal data awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan uji kestabilan. Ruang subbab berikutnya ("Soal data batas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal data awal meletakkan bekal bagi seluruh rangkaian latihan uji kestabilan. Ke depan, hasilnya diteruskan ke "Soal data batas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan uji kestabilan dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan soal data awal pada bahasan latihan uji kestabilan secara tepat dan terukur (unit 15.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip soal data awal dalam konteks latihan uji kestabilan, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam soal data awal adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada latihan uji kestabilan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada soal data awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.1: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan soal data awal membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman soal data awal menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada soal data awal.</p>
   </details>
 
   <details>
   <summary><h3>B. Soal data batas</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data batas secara tepat dalam rangkaian latihan uji kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal data batas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data batas dalam latihan uji kestabilan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data batas, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — soal data batas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data batas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data batas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji kestabilan yang memuat soal data batas: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada soal data batas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data batas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data batas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal data awal") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data awal" sebagai bekal masuk; tanpa bekal itu, soal data batas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan soal data batas pada bahasan latihan uji kestabilan secara tepat dan terukur (unit 15.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip soal data batas dalam konteks latihan uji kestabilan, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian soal data batas mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik soal data batas, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.2: Solusi gelombang dengan kecepatan rambat c = 340 m/s tidak merasakan gangguan di titik x = 0 hingga waktu t = |x|/340 detik (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Fokus soal data batas berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman soal data batas menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di soal data batas ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>C. Soal campuran</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan uji kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan uji kestabilan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan uji kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal data batas") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data batas" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan soal campuran pada bahasan latihan uji kestabilan secara tepat dan terukur (unit 15.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip soal campuran dalam konteks latihan uji kestabilan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi soal campuran diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat latihan uji kestabilan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kestabilan memakai mode Fourier w_n = a_n(t) sin(nπx/L) dan evaluasi apakah faktor pertumbuhan membesar saat n menuju takhingga pada soal campuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.3: Contoh Hadamard pada persamaan Laplace u_xx + u_yy = 0 dengan u(x,0) = 0, u_y(x,0) = (1/n) sin(nx) menghasilkan u_n(x,y) = (1/n²) sin(nx) sinh(ny) yang meledak saat n besar (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir soal campuran.</p>
+  <h4>Keterkaitan</h4><p>Konsep soal campuran langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada soal campuran, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>D. Pembahasan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan uji kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan uji kestabilan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan uji kestabilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan uji kestabilan diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan uji kestabilan dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji pembahasan pada bahasan latihan uji kestabilan secara tepat dan terukur (unit 15.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip pembahasan dalam konteks latihan uji kestabilan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabilitas kontinu dalam pembahasan menuntut setiap toleransi ε memiliki batas δ sehingga gangguan data ≤ δ menjaga selisih solusi ≤ ε.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji pembahasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.4: Batas kepekaan energi gelombang terhadap gangguan kecepatan awal ψ − ψ̃ berlipat sebesar t/(2c) dalam norma maksimum satu dimensi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir pembahasan.</p>
+  <h4>Keterkaitan</h4><p>Temuan pembahasan mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik pembahasan termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan uji kestabilan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan uji kestabilan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan uji kestabilan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji kestabilan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji kestabilan. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan uji kestabilan untuk dipakai pada bab berikutnya, "Soal cerita masalah balik pada pelat". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan mencatat hasil pada bahasan latihan uji kestabilan secara tepat dan terukur (unit 15.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip mencatat hasil dalam konteks latihan uji kestabilan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian mencatat hasil mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.5: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Gagasan mencatat hasil melanjutkan Bab 14 dan memberi dasar verifikasi bagi langkah uji pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada mencatat hasil, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Soal cerita masalah balik pada pelat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui membaca masalah; Menguji; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita masalah balik pada pelat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memodelkan masalah balik penentuan sumber panas pada pelat logam yang sensitif terhadap derau ukur.</p>
 
   <details>
   <summary><h3>A. Membaca masalah</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca masalah secara tepat dalam rangkaian soal cerita masalah balik pada pelat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca masalah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca masalah dalam soal cerita masalah balik pada pelat</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca masalah, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (membaca masalah) diurai lebih dulu, sebab kekeliruan pada soal cerita masalah balik pada pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca masalah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca masalah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita masalah balik pada pelat yang memuat membaca masalah: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada membaca masalah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca masalah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca masalah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita masalah balik pada pelat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menguji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca masalah meletakkan bekal bagi seluruh rangkaian soal cerita masalah balik pada pelat. Ke depan, hasilnya diteruskan ke "Menguji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi membaca masalah pada bahasan soal cerita masalah balik pada pelat secara tepat dan terukur (unit 16.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip membaca masalah dalam konteks soal cerita masalah balik pada pelat, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada membaca masalah berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada membaca masalah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.1: Contoh Hadamard pada persamaan Laplace u_xx + u_yy = 0 dengan u(x,0) = 0, u_y(x,0) = (1/n) sin(nx) menghasilkan u_n(x,y) = (1/n²) sin(nx) sinh(ny) yang meledak saat n besar (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Ketunggalan solusi nonlinear seperti persamaan Burgers berkejut tidak dibahas dalam kerangka linear membaca masalah.</p>
+  <h4>Keterkaitan</h4><p>Simpulan membaca masalah menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di membaca masalah ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>B. Menguji</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji secara tepat dalam rangkaian soal cerita masalah balik pada pelat. Pada akhir subbab, pembaca sanggup membedakan menguji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita masalah balik pada pelat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menguji dalam soal cerita masalah balik pada pelat</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menguji — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita masalah balik pada pelat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita masalah balik pada pelat yang memuat menguji: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada menguji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita masalah balik pada pelat. Ruang subbab sebelumnya ("Membaca masalah") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca masalah" sebagai bekal masuk; tanpa bekal itu, menguji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi menguji pada bahasan soal cerita masalah balik pada pelat secara tepat dan terukur (unit 16.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip menguji dalam konteks soal cerita masalah balik pada pelat, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian menguji mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek menguji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.2: Pada persamaan difusi dengan sumber Q(x,t) tak terbatas di batas, keberadaan solusi klasik C² dapat gagal sehingga perlu ruang solusi lemah (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir menguji.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan menguji memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik menguji termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita masalah balik pada pelat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita masalah balik pada pelat</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita masalah balik pada pelat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita masalah balik pada pelat diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita masalah balik pada pelat. Ruang subbab sebelumnya ("Menguji") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita masalah balik pada pelat dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir menyimpulkan pada bahasan soal cerita masalah balik pada pelat secara tepat dan terukur (unit 16.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks soal cerita masalah balik pada pelat, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain pengaruh pada kajian menyimpulkan mencakup seluruh titik ruang-waktu yang dapat dipengaruhi oleh perubahan data di sekitar satu titik awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan menyimpulkan terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.3: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyimpulkan membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Kajian menyimpulkan melengkapi analisis domain ketergantungan karakteristik gelombang pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di menyimpulkan: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
   <details>
   <summary><h3>D. Memeriksa</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita masalah balik pada pelat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita masalah balik pada pelat</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita masalah balik pada pelat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita masalah balik pada pelat diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita masalah balik pada pelat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menguji syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita masalah balik pada pelat dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan memeriksa pada bahasan soal cerita masalah balik pada pelat secara tepat dan terukur (unit 16.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa dalam konteks soal cerita masalah balik pada pelat, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi memeriksa diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat soal cerita masalah balik pada pelat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji memeriksa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.4: Uji kepekaan rekonstruksi suhu awal: derau ukur 10⁻³ pada mode n = 10 setelah t = 0,1 detik membesar menjadi 10⁻³ e¹⁰ ≈ 22,03 jika dibalik langsung (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memeriksa membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menguji syarat</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menguji syarat secara tepat dalam rangkaian soal cerita masalah balik pada pelat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menguji syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menguji syarat dalam soal cerita masalah balik pada pelat</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menguji syarat, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (latihan menguji syarat) diurai lebih dulu, sebab kekeliruan pada soal cerita masalah balik pada pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menguji syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menguji syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita masalah balik pada pelat yang memuat latihan menguji syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada latihan menguji syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menguji syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menguji syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita masalah balik pada pelat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan menguji syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menguji syarat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi latihan menguji syarat pada bahasan soal cerita masalah balik pada pelat secara tepat dan terukur (unit 16.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip latihan menguji syarat dalam konteks soal cerita masalah balik pada pelat, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi latihan menguji syarat diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat soal cerita masalah balik pada pelat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan latihan menguji syarat di soal cerita masalah balik pada pelat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.5: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Gagasan latihan menguji syarat melanjutkan Bab 15 dan memberi dasar verifikasi bagi langkah uji pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik latihan menguji syarat termasuk penalaran keliru.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian soal cerita masalah balik pada pelat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kepekaan data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam soal cerita masalah balik pada pelat</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan data, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (memeriksa kepekaan data) diurai lebih dulu, sebab kekeliruan pada soal cerita masalah balik pada pelat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita masalah balik pada pelat yang memuat memeriksa kepekaan data: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada memeriksa kepekaan data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita masalah balik pada pelat. Ruang subbab sebelumnya ("Latihan menguji syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menguji syarat" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita masalah balik pada pelat untuk dipakai pada bab berikutnya, "Menaksir batas kepekaan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis memeriksa kepekaan data pada bahasan soal cerita masalah balik pada pelat secara tepat dan terukur (unit 16.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa kepekaan data dalam konteks soal cerita masalah balik pada pelat, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada memeriksa kepekaan data menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas soal cerita masalah balik pada pelat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan persamaan selisih w = u₁ − u₂ dengan w lalu integralkan parsial terhadap ruang untuk memeriksa tanda turunan energi pada memeriksa kepekaan data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.6: Kekekalan energi gelombang: E(t) = (1/2) ∫ (u_t² + c² u_x²) dx bersifat konstan sepanjang waktu untuk ujung terikat homogen (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa kepekaan data menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di memeriksa kepekaan data: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Menaksir batas kepekaan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir batas kepekaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menaksir batas amplifikasi kepekaan galat awal-batas melalui norma L² dan prinsip maksimum.</p>
 
   <details>
   <summary><h3>A. Contoh pembanding</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir batas kepekaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir batas kepekaan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir batas kepekaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir batas kepekaan yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir batas kepekaan. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir batas kepekaan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan contoh pembanding pada bahasan menaksir batas kepekaan secara tepat dan terukur (unit 17.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip contoh pembanding dalam konteks menaksir batas kepekaan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk contoh pembanding apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada menaksir batas kepekaan (Boyce et al., 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji contoh pembanding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.1: Prinsip maksimum lemah untuk persamaan panas pada [0,L] × [0,T] menjamin |u₁ − u₂| ≤ max |g₁ − g₂| pada batas parabolik (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir contoh pembanding.</p>
+  <h4>Keterkaitan</h4><p>Gagasan contoh pembanding melanjutkan Bab 16 dan memberi dasar verifikasi bagi langkah uji pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di contoh pembanding ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir batas kepekaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kewajaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir batas kepekaan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir batas kepekaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir batas kepekaan yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir batas kepekaan. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan memeriksa kewajaran pada bahasan menaksir batas kepekaan secara tepat dan terukur (unit 17.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa kewajaran dalam konteks menaksir batas kepekaan, menautkan intuisi fisis dengan ketepatan matematis (Strauss, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi memeriksa kewajaran menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior menaksir batas kepekaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk masalah balik memeriksa kewajaran, evaluasi faktor amplifikasi eⁿ²ᵀ terhadap tingkat derau pengukuran guna menentukan apakah regularisasi diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.2: Kekekalan energi gelombang: E(t) = (1/2) ∫ (u_t² + c² u_x²) dx bersifat konstan sepanjang waktu untuk ujung terikat homogen (Strauss, 2008).</p>
+  <h4>Batas Cakupan</h4><p>Fokus memeriksa kewajaran berada pada PDP linear klasik orde dua; stabilitas sistem PDB nonlinier dibahas pada rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa kewajaran langsung terpakai dalam latihan ketunggalan energi (Bab 14–15) dan kasus rekonstruksi suhu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan rambat gangguan persamaan panas terbatas seperti gelombang adalah kekeliruan fisis pada memeriksa kewajaran.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir batas kepekaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir batas kepekaan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir batas kepekaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir batas kepekaan. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir batas kepekaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah menyimpulkan pada bahasan menaksir batas kepekaan secara tepat dan terukur (unit 17.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip menyimpulkan dalam konteks menaksir batas kepekaan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada menyimpulkan menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas menaksir batas kepekaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan maksimum mutlak selisih data di batas parabolik guna menerapkan prinsip maksimum pada persoalan menyimpulkan di menaksir batas kepekaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.3: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Simpulan menyimpulkan menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyimpulkan ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir batas kepekaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir batas kepekaan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir batas kepekaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir batas kepekaan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir batas kepekaan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kepekaan data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis mencatat hasil pada bahasan menaksir batas kepekaan secara tepat dan terukur (unit 17.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip mencatat hasil dalam konteks menaksir batas kepekaan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain ketergantungan dalam mencatat hasil adalah himpunan titik data awal yang benar-benar memengaruhi nilai solusi di satu titik (x₀, t₀) pada menaksir batas kepekaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.4: Solusi gelombang dengan kecepatan rambat c = 340 m/s tidak merasakan gangguan di titik x = 0 hingga waktu t = |x|/340 detik (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis syarat kestabilan skema beda hingga CFL untuk komputasi numerik ditangani cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman mencatat hasil menjelaskan mengapa deret pemisahan variabel (Buku 36) dapat diandalkan secara fisis.</p>
+  <h4>Kesalahan umum</h4><p>Pada mencatat hasil, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa kepekaan data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan data secara tepat dalam rangkaian menaksir batas kepekaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kepekaan data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kepekaan data dalam menaksir batas kepekaan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kepekaan data sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — memeriksa kepekaan data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir batas kepekaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kepekaan data diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kepekaan data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kepekaan data dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada memeriksa kepekaan data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kepekaan data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kepekaan data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir batas kepekaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir batas kepekaan untuk dipakai pada bab berikutnya, "Kajian kasus rekonstruksi suhu awal". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kepekaan data sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kepekaan data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir batas kepekaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi memeriksa kepekaan data pada bahasan menaksir batas kepekaan secara tepat dan terukur (unit 17.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa kepekaan data dalam konteks menaksir batas kepekaan, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada memeriksa kepekaan data berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan memeriksa kepekaan data terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.5: Kekekalan energi gelombang: E(t) = (1/2) ∫ (u_t² + c² u_x²) dx bersifat konstan sepanjang waktu untuk ujung terikat homogen (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memeriksa kepekaan data membatasi ruang dimensi pada satu atau dua variabel ruang ditambah waktu.</p>
+  <h4>Keterkaitan</h4><p>Gagasan memeriksa kepekaan data melanjutkan Bab 16 dan memberi dasar verifikasi bagi langkah uji pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa kepekaan data, mengabaikan pemilihan norma (L² vs maksimum) dapat mengaburkan makna batas kepekaan data awal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus rekonstruksi suhu awal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kewellposisan dan Stabilitas Solusi Persamaan Parsial" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 08. Pengantar Persamaan Diferensial Parsial). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus rekonstruksi suhu awal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menutup buku dengan kajian kasus rekonstruksi suhu awal serta alasan perlunya regularisasi data.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus rekonstruksi suhu awal. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus rekonstruksi suhu awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus rekonstruksi suhu awal</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus rekonstruksi suhu awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus rekonstruksi suhu awal yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus rekonstruksi suhu awal. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus rekonstruksi suhu awal. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah membaca data pada bahasan kajian kasus rekonstruksi suhu awal secara tepat dan terukur (unit 18.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip membaca data dalam konteks kajian kasus rekonstruksi suhu awal, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah balik (inverse problem) pada membaca data berupaya memulihkan data awal atau parameter fisik dari pengamatan solusi di waktu kemudian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung interval [x₀ − ct₀, x₀ + ct₀] dari karakteristik x ± ct = konstan untuk memetakan domain pengaruh aspek membaca data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.1: Pada pelat persegi panjang dengan data batas derau frekuensi tinggi, bagian interior pelat meredam derau lebih cepat dibandingkan tepi (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Teori distribusi Sobolev dan keberadaan solusi lemah umum tingkat pascasarjana berada di luar cakupan membaca data.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan membaca data memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan lazim di membaca data: menerapkan metode energi tanpa memeriksa apakah suku batas saat integrasi parsial bernilai nol.</p>
   </details>
 
   <details>
   <summary><h3>B. Menganalisis</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus rekonstruksi suhu awal. Pada akhir subbab, pembaca sanggup membedakan menganalisis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus rekonstruksi suhu awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus rekonstruksi suhu awal</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menganalisis sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus rekonstruksi suhu awal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menganalisis diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menganalisis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menganalisis dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menganalisis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menganalisis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menganalisis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus rekonstruksi suhu awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menganalisis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengkritisi menganalisis pada bahasan kajian kasus rekonstruksi suhu awal secara tepat dan terukur (unit 18.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip menganalisis dalam konteks kajian kasus rekonstruksi suhu awal, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi gelombang pada menganalisis menggabungkan suku kinetik ½∫u_t² dx dan potensial ½c²∫u_x² dx sebagai ukuran stabilitas kajian kasus rekonstruksi suhu awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji menganalisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.2: Perbandingan laju amplifikasi: persamaan panas maju stabil dengan faktor ≤ 1, sedangkan masalah balik panas tidak stabil terhadap derau berapa pun kecilnya (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Teknik eksplisit menyusun deret solusi panas dan gelombang dirujuk kembali ke Buku 34–36.</p>
+  <h4>Keterkaitan</h4><p>Gagasan menganalisis melanjutkan Bab 17 dan memberi dasar verifikasi bagi langkah uji pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada menganalisis, menyimpulkan bahwa semua masalah nilai batas Laplace bersifat well-posed termasuk masalah Cauchy.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus rekonstruksi suhu awal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus rekonstruksi suhu awal</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus rekonstruksi suhu awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus rekonstruksi suhu awal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus rekonstruksi suhu awal. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus rekonstruksi suhu awal dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan menyimpulkan pada bahasan kajian kasus rekonstruksi suhu awal secara tepat dan terukur (unit 18.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks kajian kasus rekonstruksi suhu awal, menautkan intuisi fisis dengan ketepatan matematis (Evans, 2010).</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip maksimum bagi menyimpulkan menyatakan ekstrem fungsi harmonik atau solusi panas dicapai di batas daerah, bukan semata di titik interior kajian kasus rekonstruksi suhu awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga pos secara berurutan: keberadaan solusi, bukti ketunggalan, lalu estimasi norma galat guna merampungkan uji menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.3: Persamaan panas mundur u_t = −u_xx dengan data awal u_n(x,0) = (1/n) sin(nx) tumbuh menjadi u_n(x,t) = (1/n) eⁿ²ᵗ sin(nx); untuk n = 5 dan t = 0,2 faktor tumbuhnya e⁵ ≈ 148.41 (Evans, 2010).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyimpulkan mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Temuan menyimpulkan mendasari perhitungan batas kepekaan kuantitatif (Bab 17) bagi data ukur berderau.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum pada menyimpulkan ialah menganggap bukti ketunggalan otomatis menjamin kestabilan terhadap derau data.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyusun laporan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus rekonstruksi suhu awal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus rekonstruksi suhu awal</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus rekonstruksi suhu awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus rekonstruksi suhu awal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus rekonstruksi suhu awal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi menyusun laporan pada bahasan kajian kasus rekonstruksi suhu awal secara tepat dan terukur (unit 18.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip menyusun laporan dalam konteks kajian kasus rekonstruksi suhu awal, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Norma energi L² bagi menyusun laporan diukur oleh ‖w(·,t)‖₂ = √(∫ |w(x,t)|² dx) guna memantau pertumbuhan atau peluruhan galat kajian kasus rekonstruksi suhu awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai norma maksimum dan norma L² pada data awal serta solusi agar kepekaan menyusun laporan terukur secara kuantitatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.4: Menukar tanda koefisien difusi k dari positif menjadi negatif langsung menghancurkan stabilitas karena semua frekuensi tinggi membesar eksponensial (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyusun laporan mengasumsikan koefisien fisik konstan dan batas daerah mulus sepotong-sepotong.</p>
+  <h4>Keterkaitan</h4><p>Simpulan menyusun laporan menjadi penutup teoretis rumpun 08 sebelum beralih ke aplikasi klasik pada rumpun 09.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyusun laporan ketika memakai persamaan panas mundur seolah stabil hanya karena rumusnya mirip versi maju.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus rekonstruksi suhu awal. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus rekonstruksi suhu awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus rekonstruksi suhu awal</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus rekonstruksi suhu awal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus rekonstruksi suhu awal diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus rekonstruksi suhu awal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Pengantar Persamaan Diferensial Parsial. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus rekonstruksi suhu awal dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis mencatat hasil pada bahasan kajian kasus rekonstruksi suhu awal secara tepat dan terukur (unit 18.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks kajian kasus rekonstruksi suhu awal, menautkan intuisi fisis dengan ketepatan matematis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal-batas disebut well-posed Hadamard untuk mencatat hasil apabila solusinya ada, tunggal, serta bergantung kontinu terhadap data pada kajian kasus rekonstruksi suhu awal (Haberman, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pertidaksamaan energi E(t) ≤ E(0) untuk menyimpulkan bahwa galat awal kecil tidak pernah meledak pada bahasan mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.5: Pada rumus d′Alembert u(x,t) = [φ(x+ct)+φ(x−ct)]/2 + (1/(2c)) ∫ ψ(s) ds, domain ketergantungan titik (x₀, t₀) adalah segmen [x₀ − ct₀, x₀ + ct₀] (Haberman, 2013).</p>
+  <h4>Batas Cakupan</h4><p>Algoritma optimasi regularisasi Tikhonov lanjutan hanya disinggung secara konseptual pada akhir mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan mencatat hasil memperjelas perbedaan sifat peredaman panas (Bab 6) dan kekekalan gelombang (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan keberadaan solusi formal sebagai deret dengan jaminan konvergensi klasik mencatat hasil termasuk penalaran keliru.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2><ul>
+<li>Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (Edisi ke-11). Hoboken, NJ: John Wiley &amp; Sons.</li>
+<li>Evans, L. C. (2010). <em>Partial Differential Equations</em> (Edisi ke-2, Graduate Studies in Mathematics, Vol. 19). Providence, RI: American Mathematical Society.</li>
+<li>Haberman, R. (2013). <em>Applied Partial Differential Equations with Fourier Series and Boundary Value Problems</em> (Edisi ke-5). Boston, MA: Pearson.</li>
+<li>Strauss, W. A. (2008). <em>Partial Differential Equations: An Introduction</em> (Edisi ke-2). Hoboken, NJ: John Wiley &amp; Sons.</li>
+<li>Teschl, G. (2009). <em>Ordinary Differential Equations and Dynamical Systems</em> (Graduate Studies in Mathematics, Vol. 140). Providence, RI: American Mathematical Society.</li>
+</ul>
