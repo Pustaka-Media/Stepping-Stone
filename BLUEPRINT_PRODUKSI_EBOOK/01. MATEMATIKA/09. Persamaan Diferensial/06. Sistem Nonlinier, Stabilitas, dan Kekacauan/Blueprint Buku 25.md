@@ -1,4336 +1,1371 @@
 <h1>Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf</h1>
 
 <h2>Daftar Bab Buku 25</h2>
-
 <p><strong>Batas Cakupan:</strong> bifurkasi saddle-node, transkritikal, serta Hopf beserta diagram perubahan parameter; bifurkasi garis fase orde satu dasarnya menjadi milik Buku 03, siklus batas serta Poincare-Bendixsonnya menjadi milik Buku 24, kekacauan serta sensitivitas syarat awalnya menjadi milik Buku 26.</p>
+<ol>
+<li>Bab 1: Gagasan bifurkasi</li>
+<li>Bab 2: Bifurkasi saddle-node</li>
+<li>Bab 3: Bifurkasi transkritikal</li>
+<li>Bab 4: Bifurkasi garpu</li>
+<li>Bab 5: Bifurkasi Hopf</li>
+<li>Bab 6: Menentukan nilai parameter kritis</li>
+<li>Bab 7: Diagram bifurkasi satu parameter</li>
+<li>Bab 8: Membaca diagram bifurkasi</li>
+<li>Bab 9: Jenis Hopf superkritis dan subkritis</li>
+<li>Bab 10: Bifurkasi pada model berparameter dua</li>
+<li>Bab 11: Tafsiran bifurkasi pada model nyata</li>
+<li>Bab 12: Tabel jenis bifurkasi</li>
+<li>Bab 13: Kesalahan umum bifurkasi</li>
+<li>Bab 14: Latihan saddle-node</li>
+<li>Bab 15: Latihan Hopf</li>
+<li>Bab 16: Soal cerita perubahan perilaku model</li>
+<li>Bab 17: Menaksir ambang parameter</li>
+<li>Bab 18: Kajian kasus ambang populasi panen</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan bifurkasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui perubahan perilaku saat parameter berubah; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan bifurkasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Perubahan perilaku saat parameter berubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perubahan perilaku saat parameter berubah secara tepat dalam rangkaian gagasan bifurkasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perubahan perilaku saat parameter berubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perubahan perilaku saat parameter berubah dalam gagasan bifurkasi</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perubahan perilaku saat parameter berubah dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (perubahan perilaku saat parameter berubah) diurai lebih dulu, sebab kekeliruan pada gagasan bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perubahan perilaku saat parameter berubah bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perubahan perilaku saat parameter berubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bifurkasi diambil kasus yang memuat perubahan perilaku saat parameter berubah, lalu perubahan perilaku saat parameter berubah dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perubahan perilaku saat parameter berubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perubahan perilaku saat parameter berubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bifurkasi. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perubahan perilaku saat parameter berubah meletakkan bekal bagi seluruh rangkaian gagasan bifurkasi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan bifurkasi dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan bifurkasi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan bifurkasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan bifurkasi</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan bifurkasi. Ruang subbab sebelumnya ("Perubahan perilaku saat parameter berubah") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perubahan perilaku saat parameter berubah" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan bifurkasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan bifurkasi</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bifurkasi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bifurkasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan bifurkasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan bifurkasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan bifurkasi</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan bifurkasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bifurkasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan bifurkasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian gagasan bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggeser parameter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam gagasan bifurkasi</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggeser parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — latihan menggeser parameter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggeser parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggeser parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bifurkasi yang memuat latihan menggeser parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada latihan menggeser parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggeser parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggeser parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bifurkasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian gagasan bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa perubahan jenis titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam gagasan bifurkasi</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa perubahan jenis titik dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa perubahan jenis titik bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa perubahan jenis titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bifurkasi diambil kasus yang memuat memeriksa perubahan jenis titik, lalu memeriksa perubahan jenis titik dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa perubahan jenis titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa perubahan jenis titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bifurkasi. Ruang subbab sebelumnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggeser parameter" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan bifurkasi untuk dipakai pada bab berikutnya, "Bifurkasi saddle-node". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan bifurkasi dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa perubahan jenis titik, kekeliruan khas pembaca adalah tertukar antara memeriksa perubahan jenis titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 1 memperkenalkan konsep bifurkasi sebagai perubahan kualitatif struktur potret fase (jumlah atau kestabilan titik setimbang maupun siklus batas) saat parameter kontrol digeser melewati nilai kritis.</p>
+<details>
+<summary><h3>A. Perubahan perilaku saat parameter berubah</h3></summary>
+<p><strong>Catatan:</strong> Memahami definisi perubahan kualitatif (topological nonequivalence) ketika satu parameter riil r berubah terus-menerus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan pergeseran kuantitatif posisi titik setimbang dari peristiwa bifurkasi sejati.</p>
+<h4>Poin bahasan</h4><p>dx/dt = f(x; r); titik setimbang x* memenuhi f(x*; r) = 0; nilai kritis r_c.</p>
+<h4>Definisi &amp; notasi</h4><p>Bifurkasi terjadi di r = r_c apabila potret fase untuk r &lt; r_c tidak ekuivalen secara topologis dengan potret fase untuk r &gt; r_c.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah: (1) cari semua akar f(x; r) = 0; (2) cek tanda f'(x*; r) atau nilai eigen Jacobian; (3) identifikasi nilai r tempat jumlah akar atau tanda bagian riil nilai eigen berubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada dx/dt = -x + r, titik setimbang x* = r hanya bergeser mulus dan f'(x*) = -1 selalu negatif: tidak ada bifurkasi. Sebaliknya, pada dx/dt = r + x^2, untuk r &lt; 0 ada dua titik setimbang, di r = 0 hanya satu, dan untuk r &gt; 0 tidak ada: terjadi bifurkasi di r_c = 0. Latihan: Apakah dx/dt = -2x + 3r mengalami bifurkasi? Kunci: Tidak, karena selalu ada tepat satu titik setimbang stabil x* = 1,5r untuk semua r riil.</p>
+<h4>Batas Cakupan</h4><p>Pengantar konsep bifurkasi satu parameter pada sistem otonom.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 1 menuju contoh klasik model pergeseran parameter di Subbab B. Sumber: Strogatz (2024), Ch. 3.0.</p>
+<h4>Kesalahan umum</h4><p>Mengira setiap perubahan posisi numerik x*(r) otomatis merupakan bifurkasi.</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menelusuri perubahan potret fase dx/dt = r - x^2 saat r digeser dari -1, ke 0, hingga +1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan jumlah titik setimbang dan kestabilannya pada ketiga nilai parameter tersebut.</p>
+<h4>Poin bahasan</h4><p>Akar x* = +/- sqrt(r) untuk r &gt;= 0; turunan f'(x) = -2x.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada r = 0, akar f(x) = 0 dan turunannya f'(x) = 0 terpenuhi serentak (titik setimbang non-hiperbolik).</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan r = -1, 0, +1 ke f(x) = r - x^2 lalu evaluasi tanda f'(x*) di tiap akar.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = -1: -1 - x^2 &lt; 0 selalu, tidak ada titik setimbang. Untuk r = 0: satu titik setengah-stabil x* = 0 (aliran selalu ke kiri). Untuk r = +1: x* = +1 stabil (f'(1) = -2 &lt; 0) dan x* = -1 tak stabil (f'(-1) = +2 &gt; 0). Latihan: Berapa posisi dan kestabilan titik setimbang saat r = 4? Kunci: x* = +2 stabil (f' = -4) dan x* = -2 tak stabil (f' = +4).</p>
+<h4>Batas Cakupan</h4><p>Analisis tiga rezim parameter pada sistem orde satu.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan x* = 0 pada r = 0 sebagai stabil penuh padahal perturbasi negatif menjauh.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi syarat non-hiperbolisitas sebagai penanda wajib munculnya kandidat titik bifurkasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan uji f(x*; r_c) = 0 sekaligus f'(x*; r_c) = 0 untuk menyaring nilai r_c.</p>
+<h4>Poin bahasan</h4><p>Syarat perlu 1D: f(x*; r_c) = 0 dan df/dx(x*; r_c) = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Selama f'(x*; r) tak nol, Teorema Fungsi Implisit menjamin cabang x*(r) tetap tunggal dan kestabilannya tak berubah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung df/dx, selesaikan f = 0 dan df/dx = 0 secara simultan untuk pasangan (x_c, r_c).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada f(x; r) = r - x^2: df/dx = -2x = 0 memberi x_c = 0. Substitusi ke r - x^2 = 0 menghasilkan r_c = 0. Latihan: Tentukan pasangan (x_c, r_c) untuk f(x; r) = r + x^2 - 4x. Kunci: f'(x) = 2x - 4 = 0 -&gt; x_c = 2; r_c + 4 - 8 = 0 -&gt; r_c = 4.</p>
+<h4>Batas Cakupan</h4><p>Uji analitik lokasi kandidat bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Menuju penarikan kesimpulan kualitatif di Subbab D. Sumber: Boyce &amp; DiPrima (2017), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Hanya menyelesaikan f'(x) = 0 tanpa menyubstitusi kembali ke f(x; r) = 0.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Merangkum ciri utama bifurkasi lokal dibandingkan perubahan sistem akibat gangguan kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan titik hiperbolik yang kokoh secara struktural dari titik non-hiperbolik yang rentan berubah.</p>
+<h4>Poin bahasan</h4><p>Hiperbolik: seluruh nilai eigen memenuhi Re(lambda) != 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Titik setimbang hiperbolik mempertahankan sifat kualitatifnya terhadap perubahan parameter yang cukup kecil.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandai setiap titik setimbang sebagai hiperbolik (aman) atau non-hiperbolik (kandidat bifurkasi).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = 1 untuk dx/dt = r - x^2, kedua titik x* = +1 (lambda = -2) dan x* = -1 (lambda = +2) bersifat hiperbolik. Pergeseran kecil r ke 1,05 tidak mengubah jumlah titik maupun jenisnya. Latihan: Mengapa r = 0 disebut tidak kokoh secara struktural? Kunci: Karena pergeseran sekecil -0,001 menghapus titik setimbang sementara +0,001 memecahnya menjadi dua titik.</p>
+<h4>Batas Cakupan</h4><p>Konsep kekokohan struktural (structural stability).</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 3.0.</p>
+<h4>Kesalahan umum</h4><p>Menyebut sistem dengan lambda = 0 tetap hiperbolik.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih pelacakan perubahan jumlah akar dan tanda f'(x*) untuk dx/dt = r + 2x - x^2 saat r berubah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melengkapi kuadrat untuk menemukan r_c dan perilaku di kedua sisi ambang.</p>
+<h4>Poin bahasan</h4><p>r + 2x - x^2 = (r + 1) - (x - 1)^2.</p>
+<h4>Definisi &amp; notasi</h4><p>Bentuk kuadrat sempurna langsung menyingkap sumbu simetri x_c = 1 dan nilai kritis r_c = -1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis ulang f(x; r) dalam bentuk kuadrat sempurna, lalu uji r = r_c - 1, r_c, dan r_c + 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = -2: tidak ada akar. Untuk r = -1: x* = 1 (setengah-stabil). Untuk r = 0: x* = 0 (tak stabil, f' = +2) dan x* = 2 (stabil, f' = -2). Latihan: Berapa posisi dan kestabilan akar pada r = 3? Kunci: (x - 1)^2 = 4 -&gt; x* = 3 (stabil, f' = -4) dan x* = -1 (tak stabil, f' = +4).</p>
+<h4>Batas Cakupan</h4><p>Latihan menggeser parameter dengan pergeseran pusat simetri.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab F. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Salah tanda saat melengkapi kuadrat pada koefisien -x^2.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa apakah dua sisi parameter kritis memang menghasilkan jenis kestabilan atau jumlah titik berbeda.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi kasus pengecualian ketika f'(x_c) = 0 tetapi tidak terjadi bifurkasi.</p>
+<h4>Poin bahasan</h4><p>Contoh pembanding: dx/dt = r - x^3.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada f(x; r) = r - x^3, di (0, 0) memang f = 0 dan f' = 0, tetapi f(x; r) selalu memiliki tepat satu akar riil stabil x* = r^{1/3}.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah akar dan tanda aliran jauh di kiri/kanan pada r &lt; r_c dan r &gt; r_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk dx/dt = r - x^3: pada r = -1 ada satu titik stabil x* = -1; pada r = +1 ada satu titik stabil x* = +1. Karena jumlah dan kestabilannya sama, TIDAK ada bifurkasi! Latihan: Mengapa syarat f' = 0 saja disebut syarat perlu, bukan syarat cukup? Kunci: Karena titik belok monoton seperti r - x^3 memenuhi f = f' = 0 tanpa mengubah struktur potret fase.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 1 menuju bifurkasi saddle-node di Bab 2.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 1 menuju mekanisme lahir-lenyap saddle-node di Bab 2. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Langsung menyimpulkan terjadi bifurkasi hanya dari f = f' = 0 tanpa memeriksa tanda f di sekitar x_c.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Bifurkasi saddle-node</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui dua titik seimbang lahir dan lenyap; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bifurkasi saddle-node sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua titik seimbang lahir dan lenyap</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua titik seimbang lahir dan lenyap secara tepat dalam rangkaian bifurkasi saddle-node. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua titik seimbang lahir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua titik seimbang lahir dalam bifurkasi saddle-node</li>
-    <li>Pokok lenyap pada subbab ini</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua titik seimbang lahir dan lenyap sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — dua titik seimbang lahir; lenyap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi saddle-node. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua titik seimbang lahir dan lenyap diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua titik seimbang lahir dan lenyap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua titik seimbang lahir dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada dua titik seimbang lahir dan lenyap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua titik seimbang lahir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua titik seimbang lahir dan lenyap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi saddle-node. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua titik seimbang lahir dan lenyap meletakkan bekal bagi seluruh rangkaian bifurkasi saddle-node. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua titik seimbang lahir dan lenyap sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada dua titik seimbang lahir dan lenyap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bifurkasi saddle-node. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bifurkasi saddle-node. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bifurkasi saddle-node</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi saddle-node, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi saddle-node diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi saddle-node. Ruang subbab sebelumnya ("Dua titik seimbang lahir dan lenyap") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua titik seimbang lahir dan lenyap" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi saddle-node dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bifurkasi saddle-node. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bifurkasi saddle-node</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi saddle-node, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi saddle-node yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi saddle-node. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bifurkasi saddle-node. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bifurkasi saddle-node</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi saddle-node, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi saddle-node yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi saddle-node. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian bifurkasi saddle-node. Pada akhir subbab, pembaca sanggup membedakan memeriksa perubahan jenis titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bifurkasi saddle-node.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam bifurkasi saddle-node</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa perubahan jenis titik dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi saddle-node. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa perubahan jenis titik bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa perubahan jenis titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi saddle-node diambil kasus yang memuat memeriksa perubahan jenis titik, lalu memeriksa perubahan jenis titik dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa perubahan jenis titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa perubahan jenis titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi saddle-node. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bifurkasi saddle-node untuk dipakai pada bab berikutnya, "Bifurkasi transkritikal". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi saddle-node dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 2 membahas bifurkasi saddle-node (lipatan/fold) sebagai mekanisme paling umum lahir atau lenyapnya sepasang titik setimbang (satu stabil, satu tak stabil) saat parameter melewati r_c.</p>
+<details>
+<summary><h3>A. Dua titik seimbang lahir dan lenyap</h3></summary>
+<p><strong>Catatan:</strong> Mengenali bentuk normal bifurkasi saddle-node dx/dt = r +/- x^2 beserta sifat asimetris terhadap sumbu r.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan dua syarat non-degenerasi saddle-node dan menentukan sisi parameter yang memiliki dua akar.</p>
+<h4>Poin bahasan</h4><p>Bentuk normal: dx/dt = r + x^2 (stabil di -sqrt(-r), tak stabil di +sqrt(-r) untuk r &lt; 0).</p>
+<h4>Definisi &amp; notasi</h4><p>Syarat saddle-node di (x_c, r_c): f = 0, df/dx = 0, df/dr != 0, dan d^2f/dx^2 != 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa tanda df/dr dan d^2f/dx^2: bila tandanya sama, dua akar muncul di r &lt; r_c; bila berlawanan, di r &gt; r_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada f(x; r) = r + x^2: df/dr = +1 &gt; 0 dan d^2f/dx^2 = +2 &gt; 0 (tanda sama), sehingga dua titik setimbang lahir untuk r &lt; 0 (x* = -sqrt(-r) stabil; x* = +sqrt(-r) tak stabil). Pada r &gt; 0 kedua titik lenyap! Latihan: Untuk f(x; r) = r - x^2, di sisi mana dua akar muncul? Kunci: df/dr = +1, d^2f/dx^2 = -2 (berlawanan tanda), sehingga dua akar muncul di r &gt; 0.</p>
+<h4>Batas Cakupan</h4><p>Bentuk normal dan syarat non-degenerasi saddle-node 1D.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 2 menuju contoh kasus model pertumbuhan berpanen di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Tertukar antara syarat saddle-node (df/dr != 0) dan transkritikal (df/dr = 0).</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menganalisis bifurkasi saddle-node pada model transendental dx/dt = r - x + e^{-x}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mencari nilai kritis r_c dari garis singgung kurva eksponensial.</p>
+<h4>Poin bahasan</h4><p>f(x; r) = r - x + e^{-x}; f'(x) = -1 - e^{-x}.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila f'(x) tidak pernah nol, tidak ada saddle-node. Untuk melihat lipatan, gunakan f(x; r) = r + x - e^x.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada f(x; r) = r + x - e^x: setel f'(x) = 1 - e^x = 0 -&gt; x_c = 0; substitusi ke f(0; r_c) = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari f'(x) = 1 - e^x = 0 didapat x_c = 0. Substitusi ke r_c + 0 - e^0 = 0 menghasilkan r_c = 1. Uji d^2f/dx^2 = -e^0 = -1 &lt; 0 dan df/dr = +1 &gt; 0 (berlawanan tanda). Maka dua titik setimbang lahir untuk r &gt; 1! Latihan: Berapa banyak titik setimbang saat r = 0 dan r = 2? Kunci: Saat r = 0 tidak ada akar; saat r = 2 ada dua akar (satu negatif stabil, satu positif tak stabil; cek tanda f di x=0: f(0)=1&gt;0, f(-3)=-1-e^{-3}&lt;0, f(2)=4-e^2&lt;0).</p>
+<h4>Batas Cakupan</h4><p>Contoh saddle-node non-polinomial dengan fungsi eksponensial.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengira saddle-node hanya dapat terjadi pada persamaan kuadrat murni.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi sifat 'hantu titik setimbang' (ghost bottleneck) tepat setelah pasangan titik lenyap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menaksir waktu tunda pelambatan saat parameter baru sedikit melewati r_c.</p>
+<h4>Poin bahasan</h4><p>Pada dx/dt = r + x^2 dengan r &gt; 0 sangat kecil, laju minimum dx/dt = r di x = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Waktu tempuh melintasi leher botol dari -tak terhingga ke +tak terhingga adalah T = pi / sqrt(r).</p>
+<h4>Rumus &amp; prosedur</h4><p>Integralkan dx / (r + x^2) = dt untuk memperoleh penskalaan T sebanding dengan r^{-1/2}.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika r = 0,01 (baru lewat tipis dari r_c = 0), laju gerak di dekat x = 0 sangat lambat sehingga waktu leher botol T = pi / sqrt(0,01) = 10 pi ≈ 31,4 satuan waktu! Latihan: Berapa kali lebih lama waktu leher botol bila r diperkecil dari 0,04 ke 0,01? Kunci: sqrt(0,04 / 0,01) = 2 kali lebih lama.</p>
+<h4>Batas Cakupan</h4><p>Fenomena perlambatan kritis dan ghost bottleneck.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan kestabilan di Subbab D. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengharapkan sistem langsung melompat seketika begitu r sedikit melewati r_c.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan ciri geometris cabang parabola pada diagram bifurkasi saddle-node.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali saddle-node dari cabang yang membalik arah (lipatan) tegak lurus sumbu r.</p>
+<h4>Poin bahasan</h4><p>Pada bidang (r, x*), kurva f(x*; r) = 0 memiliki garis singgung vertikal di (r_c, x_c).</p>
+<h4>Definisi &amp; notasi</h4><p>Tepat di puncak lipatan, satu cabang atas dan satu cabang bawah selalu memiliki kestabilan berlawanan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gambarkan cabang stabil dengan garis padat dan cabang tak stabil dengan garis putus-putus.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk dx/dt = r - x^2: cabang atas x* = +sqrt(r) (stabil, garis padat) dan cabang bawah x* = -sqrt(r) (tak stabil, garis putus-putus) bertemu di puncak lipatan (0, 0) dengan garis singgung vertikal. Latihan: Dapatkah kedua cabang yang bertemu pada saddle-node sama-sama stabil? Kunci: Tidak, karena d^2f/dx^2 != 0 memaksa f'(x*) berganti tanda tepat di puncak lipatan.</p>
+<h4>Batas Cakupan</h4><p>Geometri kurva lipatan pada bidang (r, x*).</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menggambar kedua cabang lipatan sama-sama dengan garis padat.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa kasus saddle-node pada sistem 2D di mana satu nilai eigen menjadi nol sementara lainnya tetap negatif.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengonfirmasi saddle-node 2D lewat pasangan titik simpul stabil (stable node) dan pelana (saddle).</p>
+<h4>Poin bahasan</h4><p>dx/dt = r - x^2; dy/dt = -y.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada r &gt; 0, nilai eigen di (sqrt(r), 0) adalah (-2sqrt(r), -1) (simpul stabil) dan di (-sqrt(r), 0) adalah (+2sqrt(r), -1) (pelana).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung matriks Jacobian 2x2 diagonal, cek nilai eigen di kedua titik, dan pastikan nilai eigen transversal tetap &lt; 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat r = 1: titik (1, 0) memiliki lambda_1 = -2, lambda_2 = -1 (simpul stabil), sedangkan titik (-1, 0) memiliki lambda_1 = +2, lambda_2 = -1 (titik pelana). Itulah asal nama 'saddle-node'! Latihan: Apa jenis titik (1, 0) dan (-1, 0) bila dy/dt = +y? Kunci: (1, 0) menjadi pelana (-2, +1) dan (-1, 0) menjadi simpul tak stabil (+2, +1).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 2 menuju bifurkasi transkritikal di Bab 3.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 2 menuju pertukaran kestabilan transkritikal di Bab 3. Sumber: Strogatz (2024), Ch. 8.1.</p>
+<h4>Kesalahan umum</h4><p>Mengira saddle-node hanya terjadi pada persamaan 1D tanpa pasangan pelana-simpul di 2D.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Bifurkasi transkritikal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui dua titik bertukar kestabilan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bifurkasi transkritikal sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua titik bertukar kestabilan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua titik bertukar kestabilan secara tepat dalam rangkaian bifurkasi transkritikal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua titik bertukar kestabilan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua titik bertukar kestabilan dalam bifurkasi transkritikal</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua titik bertukar kestabilan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (dua titik bertukar kestabilan) diurai lebih dulu, sebab kekeliruan pada bifurkasi transkritikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua titik bertukar kestabilan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua titik bertukar kestabilan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi transkritikal yang memuat dua titik bertukar kestabilan: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada dua titik bertukar kestabilan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua titik bertukar kestabilan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua titik bertukar kestabilan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi transkritikal. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua titik bertukar kestabilan meletakkan bekal bagi seluruh rangkaian bifurkasi transkritikal. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bifurkasi transkritikal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bifurkasi transkritikal</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi transkritikal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi transkritikal yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi transkritikal. Ruang subbab sebelumnya ("Dua titik bertukar kestabilan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua titik bertukar kestabilan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bifurkasi transkritikal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bifurkasi transkritikal</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada bifurkasi transkritikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi transkritikal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi transkritikal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi transkritikal dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bifurkasi transkritikal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bifurkasi transkritikal</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada bifurkasi transkritikal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi transkritikal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi transkritikal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi transkritikal dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bifurkasi transkritikal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam bifurkasi transkritikal</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi transkritikal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi transkritikal yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi transkritikal. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bifurkasi transkritikal untuk dipakai pada bab berikutnya, "Bifurkasi garpu". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 3 menganalisis bifurkasi transkritikal di mana dua cabang titik setimbang selalu ada di kedua sisi parameter kritis, berpotongan di (x_c, r_c), lalu bertukar kestabilan.</p>
+<details>
+<summary><h3>A. Dua titik bertukar kestabilan</h3></summary>
+<p><strong>Catatan:</strong> Mengenali bentuk normal transkritikal dx/dt = rx - x^2 serta ciri bahwa titik setimbang x* = 0 ada untuk semua r.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan perpotongan dua cabang lurus transkritikal dari lipatan parabola saddle-node.</p>
+<h4>Poin bahasan</h4><p>dx/dt = rx - x^2 = x(r - x); akar x*_1 = 0 dan x*_2 = r.</p>
+<h4>Definisi &amp; notasi</h4><p>Syarat transkritikal di (x_c, r_c): f = 0, df/dx = 0, df/dr = 0, d^2f/(dx dr) != 0, dan d^2f/dx^2 != 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi f'(x) = r - 2x pada kedua cabang x*_1 = 0 dan x*_2 = r untuk kedua tanda r.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r &lt; 0: x* = 0 stabil (f'(0) = r &lt; 0) dan x* = r tak stabil (f'(r) = -r &gt; 0). Untuk r &gt; 0: x* = 0 menjadi tak stabil (f'(0) = r &gt; 0) dan x* = r menjadi stabil (f'(r) = -r &lt; 0). Keduanya bertukar kestabilan di r = 0! Latihan: Mengapa x* = 0 tidak pernah lenyap? Kunci: Karena faktor x muncul untuk setiap nilai parameter r.</p>
+<h4>Batas Cakupan</h4><p>Bentuk normal dan mekanisme pertukaran kestabilan.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 3 menuju contoh ambang populasi/laser di Subbab B. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan x* = 0 hilang ketika r berubah tanda dari negatif ke positif.</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menerapkan analisis transkritikal pada model pertumbuhan populasi logistik dengan kematian konstan dN/dt = rN - aN^2 - hN.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan laju pertumbuhan kritis r_c = h sebagai ambang kelangsungan populasi.</p>
+<h4>Poin bahasan</h4><p>dN/dt = (r - h)N - aN^2 = N((r - h) - aN), dengan a &gt; 0, h &gt; 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Titik punah N* = 0 selalu ada; titik lestari N* = (r - h)/a bermakna biologis hanya saat r &gt; h.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis ulang sistem dalam parameter efektif mu = r - h lalu identifikasi r_c = h.</p>
+<h4>Contoh &amp; latihan</h4><p>Misal h = 0,3 dan a = 0,01. Bila r = 0,2 (&lt; 0,3): N* = 0 stabil (populasi menuju punah) dan N* = -10 (non-fisik) tak stabil. Bila r = 0,5 (&gt; 0,3): N* = 0 tak stabil dan N* = 20 stabil! Latihan: Pada r = 0,6, berapa populasi lestari yang stabil? Kunci: N* = (0,6 - 0,3)/0,01 = 30 individu.</p>
+<h4>Batas Cakupan</h4><p>Interpretasi biologis transkritikal pada ambang kepunahan.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 3.3.</p>
+<h4>Kesalahan umum</h4><p>Melupakan syarat non-negatif N &gt;= 0 sehingga menafsirkan cabang N* = -10 sebagai populasi nyata.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi syarat non-degenerasi transkritikal menggunakan turunan silang d^2f/(dx dr).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan transkritikal dari kasus cabang berpotongan tanpa pertukaran kestabilan.</p>
+<h4>Poin bahasan</h4><p>f = 0, df/dx = 0, df/dr = 0, d^2f/(dx dr) != 0, d^2f/dx^2 != 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Syarat df/dr = 0 memaksa cabang x* = x_c bertahan melewati r_c alih-alih lenyap seperti saddle-node.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung keempat turunan parsial di (x_c, r_c) dan periksa nilai tak nolnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk f(x; r) = rx - x^2 di (0, 0): f = 0, f_x = r = 0, f_r = x = 0, f_{xr} = 1 != 0, f_{xx} = -2 != 0. Seluruh syarat transkritikal terpenuhi! Latihan: Cek apakah f(x; r) = x(r^2 - x) memenuhi f_{xr} != 0 di (0, 0). Kunci: f_{xr} = 2r = 0 di r = 0, sehingga bukan transkritikal baku (kestabilan x* = 0 tidak berganti tanda saat r melewati 0).</p>
+<h4>Batas Cakupan</h4><p>Uji turunan parsial pembeda transkritikal sejati.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan kestabilan di Subbab D. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan uji f_{xr} != 0 ketika parameter muncul dalam pangkat genap seperti r^2.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan secara langsung tiga ciri pembeda saddle-node terhadap transkritikal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih klasifikasi yang benar dalam waktu singkat dari bentuk diagram bifurkasi.</p>
+<h4>Poin bahasan</h4><p>Saddle-node: 0 &lt;-&gt; 2 akar, f_r != 0. Transkritikal: 2 &lt;-&gt; 2 akar (salah satunya tetap ada), f_r = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada transkritikal, dua garis cabang saling menyilang membentuk huruf X dan berganti padat/putus-putus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa: (1) apakah jumlah total akar riil berubah? (2) apakah cabang selalu ada di kedua sisi r_c?</p>
+<h4>Contoh &amp; latihan</h4><p>Pada f(x; r) = rx - x^2, untuk r = -2 ada 2 akar (0 dan -2), untuk r = +2 ada 2 akar (0 dan +2): jumlah tidak berubah, hanya stabilitasnya bertukar. Latihan: Jika suatu diagram menampilkan kurva parabola tertutup di r &gt; 0 tanpa titik di r &lt; 0, jenis apa itu? Kunci: Saddle-node.</p>
+<h4>Batas Cakupan</h4><p>Sintesis perbandingan saddle-node vs transkritikal.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab E. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Menyebut perpotongan dua garis berbalik kestabilan sebagai saddle-node.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mendokumentasikan tabel pergeseran rezim transkritikal lengkap dengan kolom r, x*_1, kestabilan 1, x*_2, dan kestabilan 2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil mencatat evolusi dua cabang melintasi r &lt; r_c, r = r_c, dan r &gt; r_c.</p>
+<h4>Poin bahasan</h4><p>Format: Rezim r | Akar 1 (f') | Akar 2 (f') | Catatan Fisis.</p>
+<h4>Definisi &amp; notasi</h4><p>Pencatatan berkolom mempermudah transisi langsung dari aljabar ke sketsa diagram bifurkasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi tiga baris (r &lt; r_c, r = r_c, r &gt; r_c) dan tandai pertukaran tanda f' dengan jelas.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk dN/dt = (r - 0,3)N - 0,01N^2: r &lt; 0,3 -&gt; N*=0 stabil (f'&lt;0), N*&lt;0 tak stabil; r = 0,3 -&gt; titik ganda N*=0; r &gt; 0,3 -&gt; N*=0 tak stabil (f'&gt;0), N*&gt;0 stabil. Latihan: Cabang mana yang relevan untuk model populasi saat r &gt; 0,3? Kunci: Cabang N* = (r - 0,3)/0,01 yang stabil dan positif.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 3 menuju bifurkasi garpu (pitchfork) di Bab 4.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 3 menuju bifurkasi garpu simetris dan tak simetris di Bab 4. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Mencatat kestabilan hanya di satu sisi r_c tanpa menunjukkan pertukarannya.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Bifurkasi garpu</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui simetris dan tak simetris; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bifurkasi garpu sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Simetris dan tak simetris</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simetris dan tak simetris secara tepat dalam rangkaian bifurkasi garpu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simetris — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok simetris dalam bifurkasi garpu</li>
-    <li>Pokok tak simetris pada subbab ini</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simetris dan tak simetris, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — simetris; tak simetris — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi garpu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simetris dan tak simetris.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simetris dan tak simetris, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi garpu yang memuat simetris: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada simetris dan tak simetris baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simetris diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simetris dan tak simetris, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi garpu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simetris dan tak simetris meletakkan bekal bagi seluruh rangkaian bifurkasi garpu. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bifurkasi garpu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bifurkasi garpu</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi garpu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi garpu diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi garpu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Simetris dan tak simetris") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simetris dan tak simetris" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi garpu dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bifurkasi garpu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bifurkasi garpu</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi garpu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi garpu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi garpu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi garpu dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bifurkasi garpu. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bifurkasi garpu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bifurkasi garpu</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi garpu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi garpu diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi garpu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi garpu dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian bifurkasi garpu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggeser parameter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam bifurkasi garpu</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggeser parameter dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — latihan menggeser parameter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi garpu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggeser parameter bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggeser parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi garpu diambil kasus yang memuat latihan menggeser parameter, lalu latihan menggeser parameter dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggeser parameter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggeser parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi garpu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi garpu dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian bifurkasi garpu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa perubahan jenis titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam bifurkasi garpu</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa perubahan jenis titik dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — memeriksa perubahan jenis titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi garpu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa perubahan jenis titik bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa perubahan jenis titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi garpu diambil kasus yang memuat memeriksa perubahan jenis titik, lalu memeriksa perubahan jenis titik dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa perubahan jenis titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa perubahan jenis titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi garpu. Ruang subbab sebelumnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggeser parameter" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bifurkasi garpu untuk dipakai pada bab berikutnya, "Bifurkasi Hopf". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi garpu dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 4 mengupas bifurkasi garpu (pitchfork) superkritis maupun subkritis beserta efek pematahan simetri (imperfect bifurcation) akibat gangguan kecil h.</p>
+<details>
+<summary><h3>A. Simetris dan tak simetris</h3></summary>
+<p><strong>Catatan:</strong> Membedakan bifurkasi garpu superkritis dx/dt = rx - x^3 dari subkritis dx/dt = rx + x^3 serta efek suku gangguan h.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi simetri ganjil f(-x; r) = -f(x; r) sebagai ciri sistem garpu ideal.</p>
+<h4>Poin bahasan</h4><p>Superkritis: dx/dt = rx - x^3. Subkritis: dx/dt = rx + x^3. Tak simetris: dx/dt = h + rx - x^3.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada garpu superkritis, satu titik stabil (x=0) pecah menjadi satu tak stabil (x=0) dan dua cabang stabil baru (+/- sqrt(r)).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek simetri x -&gt; -x; perhatikan tanda koefisien suku x^3 (negatif = superkritis, positif = subkritis).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada dx/dt = rx - x^3 (superkritis): untuk r &lt;= 0 hanya x*=0 stabil; untuk r = 4 ada x*=0 (tak stabil, f'=4) dan x*=+/-2 (stabil, f'=-8). Latihan: Untuk dx/dt = rx + x^3 (subkritis), berapa titik setimbang saat r = -4? Kunci: x*=0 (stabil, f'=-4) dan x*=+/-2 (tak stabil, f'=+8).</p>
+<h4>Batas Cakupan</h4><p>Klasifikasi pitchfork superkritis vs subkritis dan efek h.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 4 menuju contoh kasus transisi simetri di Subbab B. Sumber: Strogatz (2024), Ch. 3.4.</p>
+<h4>Kesalahan umum</h4><p>Tertukar tanda x^3 sehingga mengira +x^3 menghasilkan dua cabang stabil baru.</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menganalisis pematahan simetri (imperfect bifurcation) pada dx/dt = h + rx - x^3 saat h = 0,2 kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menemukan ambang kemunculan dua titik setimbang baru h_c(r) melalui syarat f = f' = 0.</p>
+<h4>Poin bahasan</h4><p>f(x) = h + rx - x^3; f'(x) = r - 3x^2 = 0 -&gt; x = +/- sqrt(r/3).</p>
+<h4>Definisi &amp; notasi</h4><p>Menyubstitusi x = +/- sqrt(r/3) ke f(x) = 0 memberi syarat saddle-node |h| = h_c(r) = (2r/3) sqrt(r/3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung h_c(r) = (2/3^{3/2}) r^{3/2} untuk memisahkan rezim 1 akar dari rezim 3 akar.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = 3: h_c(3) = (2*3/3) * sqrt(1) = 2! Jadi saat h = 0,2 (&lt; 2), tetap ada 3 titik setimbang; namun bila r turun sehingga h_c(r) &lt; 0,2, dua titik saling bertemu lewat saddle-node dan lenyap. Latihan: Hitung h_c untuk r = 12! Kunci: h_c(12) = (24/3) * sqrt(4) = 8 * 2 = 16.</p>
+<h4>Batas Cakupan</h4><p>Kurva kuspa (cusp) pada bidang parameter (r, h).</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Mengira sistem garpu yang diganggu h kecil tetap mengalami bifurkasi garpu sempurna.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa fenomena histeresis dan lompatan tak berbalik pada garpu subkritis yang distabilkan suku -x^5.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ambang saddle-node r_s pada model dx/dt = rx + x^3 - x^5.</p>
+<h4>Poin bahasan</h4><p>Cabang non-nol memenuhi r + x^2 - x^4 = 0, yaitu x^2 = (1 +/- sqrt(1 + 4r)) / 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Diskriminan 1 + 4r = 0 memberikan r_s = -1/4 = -0,25 sebagai tempat lahirnya dua pasangan titik setimbang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi jumlah titik setimbang untuk r &lt; -0,25, -0,25 &lt; r &lt; 0, dan r &gt; 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r = -0,2: x^2 = (1 +/- sqrt(0,2))/2 ≈ 0,724 dan 0,276 -&gt; ada 5 titik setimbang (0 stabil, +/-0,525 tak stabil, +/-0,851 stabil)! Untuk r &gt; 0 hanya tersisa 3 titik (0 tak stabil, +/- cabang luar stabil). Latihan: Pada rentang r berapa terjadi bistabilitas antara x=0 dan cabang luar? Kunci: Pada -0,25 &lt; r &lt; 0.</p>
+<h4>Batas Cakupan</h4><p>Bistabilitas dan histeresis pada garpu subkritis orde lima.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan kestabilan di Subbab D. Sumber: Strogatz (2024), Ch. 3.4.</p>
+<h4>Kesalahan umum</h4><p>Mengira sistem kembali ke x=0 segera begitu r diturunkan sedikit di bawah 0.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan perbedaan dampak praktis antara pitchfork superkritis (transisi mulus) dan subkritis (lompatan mendadak).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali bahaya keruntuhan mendadak dan histeresis pada sistem subkritis.</p>
+<h4>Poin bahasan</h4><p>Superkritis: amplitudo tumbuh mulus proporsional sqrt(r). Subkritis: loncatan langsung ke cabang x^5.</p>
+<h4>Definisi &amp; notasi</h4><p>Sistem superkritis selalu dapat dipulihkan mulus tanpa histeresis dengan menurunkan r kembali melewati r_c.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan apakah titik di r &gt; r_c berada dekat x = 0 atau langsung meloncat jauh.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika r dinaikkan dari -0,1 ke +0,05 pada dx/dt = rx + x^3 - x^5, keadaan langsung meloncat dari 0 ke |x| ≈ 1,02. Untuk mematikannya kembali, r harus diturunkan jauh hingga melewati -0,25! Latihan: Mengapa superkritis disebut bifurkasi 'aman' (soft)? Kunci: Karena amplitudo tumbuh bertahap tanpa loncatan atau histeresis.</p>
+<h4>Batas Cakupan</h4><p>Implikasi rekayasa transisi mulus vs katastrofik.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 3.4.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ambang nyala (r = 0) sama dengan ambang mati (r = -0,25) pada garpu subkritis.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih pelacakan perubahan akar dx/dt = rx - x^3 + x pada beberapa nilai parameter r.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggeser parameter kritis dari r = 0 menjadi r_c = -1 secara tepat.</p>
+<h4>Poin bahasan</h4><p>f(x; r) = (r + 1)x - x^3 = x((r + 1) - x^2).</p>
+<h4>Definisi &amp; notasi</h4><p>Menggabungkan suku linier x menggeser titik bifurkasi garpu ke r_c = -1.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan mu = r + 1 dan terapkan analisis garpu superkritis baku.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat r = -2 (mu = -1): hanya x* = 0 stabil (f' = -1). Saat r = -1 (mu = 0): titik kritis garpu. Saat r = 8 (mu = 9): x* = 0 tak stabil (f' = +9) dan x* = +/-3 stabil (f' = -18). Latihan: Pada r berapa muncul cabang stabil x* = +/-2? Kunci: mu = r + 1 = 4 -&gt; r = 3.</p>
+<h4>Batas Cakupan</h4><p>Latihan pergeseran ambang pitchfork.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab F. Sumber: Strogatz (2024), Ch. 3.4.</p>
+<h4>Kesalahan umum</h4><p>Lupa menggabungkan suku linier +x ke dalam koefisien rx.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi tiga syarat non-degenerasi pitchfork (f_x = 0, f_r = 0, f_{xx} = 0, dan f_{xxx} != 0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan secara aljabar titik garpu dari titik transkritikal.</p>
+<h4>Poin bahasan</h4><p>f_{xx}(x_c, r_c) = 0; f_{xxx} &lt; 0 (superkritis) atau f_{xxx} &gt; 0 (subkritis).</p>
+<h4>Definisi &amp; notasi</h4><p>Hilangnya turunan kedua f_{xx} mencerminkan simetri cermin lokal di sekitar x_c.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung f_x, f_r, f_{xx}, dan f_{xxx} di (0, 0) lalu baca tanda f_{xxx}.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk f(x; r) = rx - x^3 di (0, 0): f_x = 0, f_r = 0, f_{xx} = 0, f_{xr} = 1, dan f_{xxx} = -6 &lt; 0 -&gt; garpu superkritis! Latihan: Nilai f_{xxx} untuk dx/dt = rx + 2x^3? Kunci: f_{xxx} = +12 &gt; 0 (garpu subkritis).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 4 menuju bifurkasi Hopf 2D di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 4 menuju lahirnya siklus batas pada bifurkasi Hopf di Bab 5. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan uji f_{xx} != 0 untuk sistem garpu padahal nilainya harus nol.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 5: Bifurkasi Hopf</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui lahirnya siklus dari titik fokus; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bifurkasi Hopf sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Lahirnya siklus dari titik fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lahirnya siklus dari titik fokus secara tepat dalam rangkaian bifurkasi Hopf. Pada akhir subbab, pembaca sanggup membedakan lahirnya siklus dari titik fokus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bifurkasi Hopf.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lahirnya siklus dari titik fokus dalam bifurkasi Hopf</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lahirnya siklus dari titik fokus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — lahirnya siklus dari titik fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi Hopf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lahirnya siklus dari titik fokus diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lahirnya siklus dari titik fokus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lahirnya siklus dari titik fokus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada lahirnya siklus dari titik fokus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lahirnya siklus dari titik fokus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lahirnya siklus dari titik fokus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi Hopf. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lahirnya siklus dari titik fokus meletakkan bekal bagi seluruh rangkaian bifurkasi Hopf. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lahirnya siklus dari titik fokus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bifurkasi Hopf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bifurkasi Hopf</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi Hopf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi Hopf diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi Hopf. Ruang subbab sebelumnya ("Lahirnya siklus dari titik fokus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lahirnya siklus dari titik fokus" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi Hopf dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bifurkasi Hopf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bifurkasi Hopf</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada bifurkasi Hopf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi Hopf diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi Hopf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi Hopf dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bifurkasi Hopf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bifurkasi Hopf</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi Hopf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi Hopf yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi Hopf. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian bifurkasi Hopf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa perubahan jenis titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam bifurkasi Hopf</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa perubahan jenis titik sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi Hopf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa perubahan jenis titik diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa perubahan jenis titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa perubahan jenis titik dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa perubahan jenis titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa perubahan jenis titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa perubahan jenis titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi Hopf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bifurkasi Hopf untuk dipakai pada bab berikutnya, "Menentukan nilai parameter kritis". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa perubahan jenis titik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa perubahan jenis titik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bifurkasi Hopf. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 5 memperkenalkan bifurkasi Hopf pada sistem planar (2D): sepasang nilai eigen konjugat kompleks melintasi sumbu imajiner sehingga titik fokus berubah kestabilan dan melahirkan siklus batas.</p>
+<details>
+<summary><h3>A. Lahirnya siklus dari titik fokus</h3></summary>
+<p><strong>Catatan:</strong> Memahami syarat nilai eigen konjugat kompleks lambda = alpha(mu) +/- i omega(mu) yang melintasi sumbu imajiner.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menuliskan tiga syarat utama bifurkasi Hopf menggunakan trace dan determinan Jacobian 2x2.</p>
+<h4>Poin bahasan</h4><p>lambda = (tr J +/- sqrt((tr J)^2 - 4 det J)) / 2; di mu_c: tr J = 0, det J &gt; 0, d(tr J)/dmu != 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada mu_c, nilai eigen menjadi murni imajiner +/- i sqrt(det J) sehingga frekuensi lahirnya osilasi adalah omega_0 = sqrt(det J).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cari Jacobian J(x*; mu), selesaikan tr J = 0 untuk mu_c, lalu pastikan det J &gt; 0 di mu_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika tr J = 2mu dan det J = 1 + mu^2: tr J = 0 memberi mu_c = 0. Di mu_c = 0, det J = 1 &gt; 0 dan d(tr J)/dmu = 2 != 0. Nilai eigen melintasi sumbu imajiner di +/- i sehingga lahir siklus batas berfrekuensi omega_0 = 1 rad/s (periode T ≈ 2 pi)! Latihan: Jika det J = 9 di mu_c, berapa periode hampiran siklus batas yang baru lahir? Kunci: omega_0 = 3 -&gt; T ≈ 2 pi / 3 ≈ 2,09.</p>
+<h4>Batas Cakupan</h4><p>Kriteria aljabar Hopf 2D lewat trace dan determinan.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 5 menuju contoh bentuk normal polar di Subbab B. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Menyebut titik tempat lambda = 0 (det J = 0) sebagai bifurkasi Hopf.</p>
+</details>
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menganalisis bentuk normal Hopf superkritis dalam koordinat polar: dr/dt = mu*r - r^3; dtheta/dt = omega.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membaca secara langsung radius dan kestabilan siklus batas yang lahir saat mu &gt; 0.</p>
+<h4>Poin bahasan</h4><p>dr/dt = r(mu - r^2); dtheta/dt = omega &gt; 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena sudut berputar konstan, titik setimbang radial r* = sqrt(mu) untuk mu &gt; 0 merupakan siklus batas lingkaran!</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan akar r &gt;= 0 dari dr/dt = 0 dan periksa tanda d(dr/dt)/dr di r* = 0 dan r* = sqrt(mu).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk mu = -1: hanya r* = 0 (fokus stabil). Untuk mu = 4: r* = 0 menjadi fokus tak stabil (turunan +4) dan lahir siklus batas lingkaran berjari-jari r* = 2 yang stabil (turunan mu - 3r^2 = -8 &lt; 0)! Latihan: Bila omega = 5 dan mu = 9, berapa jari-jari dan periode siklus batasnya? Kunci: r* = 3 dan periode T = 2 pi / 5 ≈ 1,26.</p>
+<h4>Batas Cakupan</h4><p>Bentuk normal polar Hopf superkritis.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa tanda turunan radial sehingga tidak tahu apakah siklus batasnya stabil atau tak stabil.</p>
+</details>
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi syarat transversality d/dmu [Re(lambda(mu))] != 0 agar nilai eigen benar-benar menyeberang sumbu imajiner.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan Hopf sejati dari nilai eigen yang hanya menyentuh sumbu imajiner lalu memantul balik.</p>
+<h4>Poin bahasan</h4><p>d(alpha)/dmu |_{mu=mu_c} != 0, dengan alpha(mu) = tr(J) / 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika alpha(mu) = -mu^2, maka alpha(0) = 0 tetapi alpha'(0) = 0: nilai eigen tidak pernah masuk ke separuh bidang kanan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Turunkan alpha(mu) terhadap mu lalu evaluasi tepat pada mu = mu_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada tr J = 2(mu - 3) dan det J = 4: alpha(mu) = mu - 3, sehingga mu_c = 3 dan alpha'(3) = +1 != 0 (menyeberang sah dari stabil ke tak stabil). Latihan: Apakah tr J = -2(mu - 1)^2, det J = 5 menghasilkan bifurkasi Hopf standar di mu = 1? Kunci: Tidak, karena alpha'(1) = 0 (menyentuh lalu kembali negatif).</p>
+<h4>Batas Cakupan</h4><p>Uji transversality pada kecepatan penyeberangan nilai eigen.</p>
+<h4>Keterkaitan</h4><p>Menuju kesimpulan kualitatif di Subbab D. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan terjadi Hopf hanya dari tr J = 0 dan det J &gt; 0 tanpa mengecek alpha'(mu_c).</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Merangkum ciri khas bifurkasi Hopf: titik setimbang tetap ada dan selalu tunggal di dekat (x_c, mu_c), hanya bertukar jenis fokus dan melahirkan siklus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan lahirnya osilasi pada Hopf dari munculnya titik setimbang baru pada saddle-node.</p>
+<h4>Poin bahasan</h4><p>Hopf: fokus stabil &lt;-&gt; fokus tak stabil + siklus batas (amplitudo r* sebanding sqrt(|mu - mu_c|)).</p>
+<h4>Definisi &amp; notasi</h4><p>Bifurkasi Hopf mustahil terjadi pada sistem 1D karena memerlukan minimal dua nilai eigen konjugat kompleks.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan daftar cek 3 syarat: (1) dimensi &gt;= 2; (2) tr J = 0 &amp; det J &gt; 0; (3) alpha'(mu_c) != 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada osilator kimia (seperti model Brusselator dx/dt = a - (b+1)x + x^2 y; dy/dt = bx - x^2 y), titik setimbang tetap (a, b/a) saat b dinaikkan melewati b_c = 1 + a^2, tetapi fokus berubah tak stabil dan muncul osilasi periodik. Latihan: Untuk a = 2 pada Brusselator, berapa nilai kritis b_c? Kunci: b_c = 1 + 2^2 = 5.</p>
+<h4>Batas Cakupan</h4><p>Aplikasi klasifikasi Hopf pada model reaksi kimia 2D.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 8.3.</p>
+<h4>Kesalahan umum</h4><p>Mencari bifurkasi Hopf pada persamaan diferensial otonom orde satu.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa kelengkapan peralihan dari fokus stabil menjadi fokus tak stabil dengan mengevaluasi nilai eigen di mu_c - eps dan mu_c + eps.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi tanda Re(lambda) dan keutuhan Im(lambda) != 0 di kedua sisi ambang.</p>
+<h4>Poin bahasan</h4><p>Evaluasi alpha(mu_c - eps) &lt; 0 &lt; alpha(mu_c + eps) dan omega &gt; 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika diskriminan Delta = (tr J)^2 - 4 det J tetap negatif di sekitar mu_c, keduanya adalah fokus sejati.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan dua nilai uji di kiri dan kanan mu_c ke dalam tr J dan Delta.</p>
+<h4>Contoh &amp; latihan</h4><p>Misal tr J = mu - 2, det J = 4. Di mu = 1,9: tr J = -0,1, Delta = 0,01 - 16 &lt; 0 -&gt; fokus stabil. Di mu = 2,1: tr J = +0,1, Delta = 0,01 - 16 &lt; 0 -&gt; fokus tak stabil. Latihan: Di mu_c = 2, berapa frekuensi osilasi hampiran? Kunci: sqrt(det J) = sqrt(4) = 2 rad/s.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 5 menuju teknik menentukan nilai parameter kritis di Bab 6.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 5 menuju teknik penentuan nilai kritis di Bab 6. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa mengecek bahwa Delta &lt; 0 saat memverifikasi fokus di sekitar mu_c.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Menentukan nilai parameter kritis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan nilai parameter kritis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menentukan nilai parameter kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menentukan nilai parameter kritis</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menentukan nilai parameter kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan nilai parameter kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menentukan nilai parameter kritis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan nilai parameter kritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menentukan nilai parameter kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menentukan nilai parameter kritis</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menentukan nilai parameter kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan nilai parameter kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menentukan nilai parameter kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menentukan nilai parameter kritis</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan nilai parameter kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan nilai parameter kritis diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan nilai parameter kritis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menentukan nilai parameter kritis dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menentukan nilai parameter kritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menentukan nilai parameter kritis</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan nilai parameter kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan nilai parameter kritis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian menentukan nilai parameter kritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggeser parameter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam menentukan nilai parameter kritis</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggeser parameter dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — latihan menggeser parameter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan nilai parameter kritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggeser parameter bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggeser parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan nilai parameter kritis diambil kasus yang memuat latihan menggeser parameter, lalu latihan menggeser parameter dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggeser parameter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggeser parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan nilai parameter kritis. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan nilai parameter kritis untuk dipakai pada bab berikutnya, "Diagram bifurkasi satu parameter". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menentukan nilai parameter kritis dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 6 merangkum prosedur sistematis menemukan seluruh nilai parameter kritis (saddle-node, transkritikal, garpu, maupun Hopf) dari sistem 1D dan 2D.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menentukan nilai kritis pada model 1D kubik dx/dt = r + 3x - x^3 dengan menyelesaikan f = 0 dan f' = 0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menemukan pasangan titik kritis ganda (x_c, r_c) pada polinomial derajat tiga.</p>
+<h4>Poin bahasan</h4><p>f(x; r) = r + 3x - x^3; f'(x) = 3 - 3x^2 = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Akar f'(x) = 0 menentukan seluruh titik balik potensial tempat lipatan saddle-node terjadi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan f'(x) = 0 untuk x_c terlebih dulu, lalu substitusi setiap x_c ke f(x_c; r_c) = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>f'(x) = 3(1 - x^2) = 0 memberi x_c = +1 dan x_c = -1. Untuk x_c = +1: r_c + 3 - 1 = 0 -&gt; r_c = -2. Untuk x_c = -1: r_c - 3 + 1 = 0 -&gt; r_c = +2! Jadi terdapat dua bifurkasi saddle-node di r = -2 dan r = +2. Latihan: Berapa banyak titik setimbang saat r = 0 dan r = 3? Kunci: r = 0 (di antara -2 dan 2) -&gt; 3 titik; r = 3 (&gt; 2) -&gt; 1 titik.</p>
+<h4>Batas Cakupan</h4><p>Penentuan multi-ambang saddle-node pada polinomial kubik.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 6 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Hanya mengambil satu akar positif x_c = +1 sehingga ambang r_c = +2 terlewat.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi kembali pasangan (x_c, r_c) menggunakan uji f''(x_c) != 0 untuk memastikan tidak ada akar ganda degenerat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menguji jenis lokal di setiap ambang parameter kritis yang ditemukan.</p>
+<h4>Poin bahasan</h4><p>f''(x) = -6x; f''(1) = -6, f''(-1) = +6.</p>
+<h4>Definisi &amp; notasi</h4><p>Tanda f''(x_c) yang berlawanan pada kedua titik balik menandai orientasi dua lipatan saling berhadapan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan setiap x_c ke f''(x) dan df/dr lalu cek syarat saddle-node.</p>
+<h4>Contoh &amp; latihan</h4><p>Di (1, -2): f'' = -6 &lt; 0, f_r = +1 &gt; 0 -&gt; dua akar muncul untuk r &gt; -2. Di (-1, +2): f'' = +6 &gt; 0, f_r = +1 &gt; 0 -&gt; dua akar muncul untuk r &lt; +2. Konsisten dengan 3 akar di (-2, 2)! Latihan: Berapa nilai f(x; 0) di x = +/- 1? Kunci: f(1; 0) = +2 &gt; 0 dan f(-1; 0) = -2 &lt; 0 (mengapit akar x = 0).</p>
+<h4>Batas Cakupan</h4><p>Validasi arah bukaan lipatan di setiap r_c.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Menukar arah dua lipatan sehingga salah menentukan rentang 3 titik setimbang.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menentukan nilai kritis pada sistem 2D menggunakan kurva netral (det J = 0 untuk saddle-node/transkritikal/garpu; tr J = 0, det J &gt; 0 untuk Hopf).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun strategi dua cabang eliminasi untuk sistem planar berparameter mu.</p>
+<h4>Poin bahasan</h4><p>Eliminasi titik setimbang: f_1 = 0, f_2 = 0 -&gt; (x*(mu), y*(mu)), lalu cek det J = 0 dan tr J = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Tipe bifurkasi lokal 2D ditentukan langsung oleh apakah nilai eigen nol (det J = 0) atau imajiner murni (tr J = 0, det J &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung Jacobian di titik setimbang, lalu pisahkan pencarian solusi det J = 0 dan tr J = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada sistem linearisasi J = [[mu - 1, 2], [-3, -mu]]: det J = -mu(mu - 1) + 6 = -mu^2 + mu + 6 = -(mu - 3)(mu + 2) = 0 -&gt; mu = 3 dan -2; tr J = -1 (selalu negatif!). Jadi tidak ada Hopf, hanya bifurkasi eigen nol di mu = -2 dan mu = 3. Latihan: Jika elemen (2,2) diganti +1, di mana tr J = 0? Kunci: tr J = (mu - 1) + 1 = mu = 0 -&gt; kandidat Hopf jika det J &gt; 0.</p>
+<h4>Batas Cakupan</h4><p>Prosedur lengkap pencarian nilai kritis 2D.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Boyce &amp; DiPrima (2017), Ch. 9.3.</p>
+<h4>Kesalahan umum</h4><p>Mengira tr J = 0 otomatis merupakan bifurkasi Hopf meski det J &lt; 0 (titik pelana!).</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat ringkasan nilai kritis secara rapi dalam format: Parameter r_c | Titik (x_c, y_c) | Kondisi Eigen | Jenis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyimpan daftar seluruh ambang parameter sebelum menggambar diagram.</p>
+<h4>Poin bahasan</h4><p>Tabel 4 kolom: r_c | Koordinat Kritis | Tanda Eigen | Jenis Bifurkasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Tabel terurut menaik menurut r_c langsung berfungsi sebagai peta segmen sumbu r.</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutkan seluruh r_c dari terkecil ke terbesar dan verifikasi rezim di antara dua r_c berturutan.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk dx/dt = r + 3x - x^3: baris 1 (r_c = -2, x_c = 1, f'=0 f''=-6, saddle-node kiri); baris 2 (r_c = +2, x_c = -1, f'=0 f''=+6, saddle-node kanan). Latihan: Sebutkan 3 interval rezim yang terbentuk oleh kedua nilai kritis itu! Kunci: r &lt; -2 (1 akar), -2 &lt; r &lt; 2 (3 akar), dan r &gt; 2 (1 akar).</p>
+<h4>Batas Cakupan</h4><p>Dokumentasi terstruktur daftar titik kritis.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Tidak mengurutkan r_c dari kecil ke besar sehingga rentang antar-ambang teracak.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih pencarian nilai kritis pada sistem 1D dx/dt = r - 6x + x^3 dengan tiga langkah baku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menemukan pasangan r_c simetris dan mengidentifikasi rentang 3 titik setimbang.</p>
+<h4>Poin bahasan</h4><p>f'(x) = -6 + 3x^2 = 0 -&gt; x_c = +/- sqrt(2).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada f(x) = r - 6x + x^3, dua nilai kritis selalu berlawanan tanda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_c, substitusi ke f(x_c; r_c) = 0, lalu uji tanda f''(x_c).</p>
+<h4>Contoh &amp; latihan</h4><p>x_c = sqrt(2): r_c - 6 sqrt(2) + 2 sqrt(2) = 0 -&gt; r_c = +4 sqrt(2) ≈ +5,66. x_c = -sqrt(2): r_c = -4 sqrt(2) ≈ -5,66. Latihan: Berapa banyak titik setimbang saat r = 0 dan r = 6? Kunci: r = 0 -&gt; 3 titik setimbang (0, +sqrt(6), -sqrt(6)); r = 6 (&gt; 5,66) -&gt; 1 titik setimbang.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 6 menuju diagram bifurkasi satu parameter di Bab 7.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 6 menuju konstruksi diagram bifurkasi satu parameter di Bab 7. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Salah menghitung (sqrt(2))^3 sebagai 4 sqrt(2) alih-alih 2 sqrt(2).</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Diagram bifurkasi satu parameter</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram bifurkasi satu parameter sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian diagram bifurkasi satu parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam diagram bifurkasi satu parameter</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram bifurkasi satu parameter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram bifurkasi satu parameter diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam diagram bifurkasi satu parameter. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian diagram bifurkasi satu parameter. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan diagram bifurkasi satu parameter dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian diagram bifurkasi satu parameter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam diagram bifurkasi satu parameter</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada diagram bifurkasi satu parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram bifurkasi satu parameter yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagram bifurkasi satu parameter. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian diagram bifurkasi satu parameter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam diagram bifurkasi satu parameter</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram bifurkasi satu parameter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram bifurkasi satu parameter yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam diagram bifurkasi satu parameter. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian diagram bifurkasi satu parameter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam diagram bifurkasi satu parameter</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada diagram bifurkasi satu parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagram bifurkasi satu parameter. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian diagram bifurkasi satu parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggeser parameter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam diagram bifurkasi satu parameter</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggeser parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (latihan menggeser parameter) diurai lebih dulu, sebab kekeliruan pada diagram bifurkasi satu parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggeser parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggeser parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram bifurkasi satu parameter yang memuat latihan menggeser parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada latihan menggeser parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggeser parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggeser parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagram bifurkasi satu parameter. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian diagram bifurkasi satu parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa perubahan jenis titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam diagram bifurkasi satu parameter</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa perubahan jenis titik sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa perubahan jenis titik) diurai lebih dulu, sebab kekeliruan pada diagram bifurkasi satu parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa perubahan jenis titik diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa perubahan jenis titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa perubahan jenis titik dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa perubahan jenis titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa perubahan jenis titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa perubahan jenis titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam diagram bifurkasi satu parameter. Ruang subbab sebelumnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggeser parameter" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram bifurkasi satu parameter untuk dipakai pada bab berikutnya, "Membaca diagram bifurkasi". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa perubahan jenis titik sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 7 mengajarkan langkah menggambar diagram bifurkasi satu parameter pada bidang (r, x*) menggunakan konvensi garis padat (stabil) dan garis putus-putus (tak stabil).</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menggambar diagram bifurkasi lengkap untuk dx/dt = rx - x^3 dari r = -4 hingga r = +4.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menempatkan sumbu r horizontal, sumbu x* vertikal, serta memberi gaya garis yang tepat.</p>
+<h4>Poin bahasan</h4><p>Cabang 1: x* = 0 (stabil untuk r &lt; 0, tak stabil untuk r &gt; 0). Cabang 2 &amp; 3: x* = +/- sqrt(r) untuk r &gt; 0 (stabil).</p>
+<h4>Definisi &amp; notasi</h4><p>Konvensi baku: garis padat = stabil (f' &lt; 0), garis putus-putus = tak stabil (f' &gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>Plot kurva nol f(x*; r) = 0 terlebih dulu, lalu pecah di r_c dan beri kode garis sesuai tanda f'.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk r &lt; 0: sumbu horizontal (x* = 0) digambar padat. Untuk r &gt; 0: sumbu horizontal digambar putus-putus, sedangkan dua lengkungan parabola atas/bawah x* = +/- sqrt(r) digambar padat membentuk garpu terbuka ke kanan. Latihan: Bagaimana tampilan grafik jika f(x; r) = rx + x^3? Kunci: Garpu menghadap ke kiri dengan cabang parabola putus-putus (tak stabil) dan sumbu x*=0 padat di r &lt; 0.</p>
+<h4>Batas Cakupan</h4><p>Konstruksi grafik diagram bifurkasi superkritis.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 7 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 3.4.</p>
+<h4>Kesalahan umum</h4><p>Menaruh variabel keadaan x* di sumbu horizontal dan parameter r di sumbu vertikal tanpa keterangan.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi keabsahan diagram dengan melakukan uji irisan garis vertikal (fixed-r slice test).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan cabang stabil dan tak stabil selalu berselang-seling di sepanjang setiap irisan vertikal.</p>
+<h4>Poin bahasan</h4><p>Pada setiap garis vertikal r = konstan, tanda dx/dt berubah setiap kali melewati titik setimbang sederhana.</p>
+<h4>Definisi &amp; notasi</h4><p>Dua cabang sederhana yang bertetangga vertikal tidak boleh sama-sama stabil tanpa ada cabang tak stabil di antaranya!</p>
+<h4>Rumus &amp; prosedur</h4><p>Tarik satu garis vertikal di setiap rezim r, tandai panah ke atas (f &gt; 0) atau ke bawah (f &lt; 0) di tiap segmen.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada irisan r = 4 untuk dx/dt = rx - x^3: dari bawah ke atas terlihat x* = -2 (padat/stabil), x* = 0 (putus-putus/tak stabil), x* = +2 (padat/stabil). Tanda f di antara titik adalah (+, -, +, -): konsisten berselang-seling! Latihan: Apa tanda kekeliruan bila satu irisan vertikal memotong dua garis padat berurutan? Kunci: Pasti ada cabang tak stabil yang terlewat atau salah label kestabilan.</p>
+<h4>Batas Cakupan</h4><p>Aturan perselingan tanda (alternation rule) pada diagram 1D.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menggambar dua cabang stabil bertetangga langsung pada satu garis vertikal r.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan keuntungan menyatakan r sebagai fungsi eksplisit dari x* ketika f(x; r) = 0 sulit diselesaikan untuk x.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memanfaatkan trik inversi r = g(x) pada diagram kurva-S kubik.</p>
+<h4>Poin bahasan</h4><p>Dari r + 3x - x^3 = 0, isolasi r = x^3 - 3x.</p>
+<h4>Definisi &amp; notasi</h4><p>Memplot (r(x), x) dengan x sebagai parameter bebas jauh lebih mudah daripada memecahkan persamaan kubik!</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih beberapa titik x = -2, -1, 0, 1, 2, hitung r = x^3 - 3x, lalu hubungkan secara mulus.</p>
+<h4>Contoh &amp; latihan</h4><p>Tabel titik untuk r = x^3 - 3x: x=-2 -&gt; r=-2; x=-1 -&gt; r=+2 (titik balik kanan); x=0 -&gt; r=0; x=1 -&gt; r=-2 (titik balik kiri); x=2 -&gt; r=+2. Dari f' = 3 - 3x^2: cabang |x| &gt; 1 padat (stabil), cabang |x| &lt; 1 putus-putus (tak stabil). Latihan: Hitung koordinat titik cabang saat x = 3! Kunci: r = 27 - 9 = 18, stabil (f' = -24 &lt; 0).</p>
+<h4>Batas Cakupan</h4><p>Trik parametrik r = g(x) untuk menggambar kurva-S.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Memaksa mencari rumus eksplisit x(r) padahal r(x) jauh lebih sederhana.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Melengkapi diagram dengan keterangan sumbu, panah arah aliran, label koordinat r_c, dan legenda gaya garis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun diagram bifurkasi yang langsung terbaca mandiri tanpa teks panjang.</p>
+<h4>Poin bahasan</h4><p>Elemen wajib: sumbu r, sumbu x*, koordinat (r_c, x_c), garis padat/putus-putus, panah aliran.</p>
+<h4>Definisi &amp; notasi</h4><p>Legenda yang jelas mencegah pembaca tertukar antara kurva keadaan dan kurva batas wilayah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek kelima elemen wajib setiap selesai membuat sketsa diagram bifurkasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Diagram r = x^3 - 3x wajib menandai puncak lipatan (-2, 1) dan (+2, -1), memberi panah ke atas di sebelah kanan kurva dan panah ke bawah di kiri kurva, serta legenda 'Padat: stabil; Putus-putus: tak stabil'. Latihan: Di mana tanda panah mengarah pada (r, x) = (0, 2)? Kunci: f(2; 0) = 6 - 8 = -2 &lt; 0 (panah turun menuju x* = sqrt(3) ≈ 1,73).</p>
+<h4>Batas Cakupan</h4><p>Standar anotasi diagram bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Melupakan arah panah aliran f(x; r) di luar cabang kurva.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih pelacakan lintasan keadaan saat r digeser bolak-balik melintasi kurva-S r = x^3 - 3x.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi lompatan atas dan lompatan bawah (siklus histeresis).</p>
+<h4>Poin bahasan</h4><p>Lompatan atas di r = +2 (dari x = -1 ke x = +2); lompatan bawah di r = -2 (dari x = +1 ke x = -2).</p>
+<h4>Definisi &amp; notasi</h4><p>Keadaan melompat ke cabang stabil lain begitu titik setimbang yang ditempatinya hilang lewat saddle-node.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ikuti cabang padat saat r naik hingga ujung lipatan, lalu lompat vertikal mengikuti panah ke cabang padat lain.</p>
+<h4>Contoh &amp; latihan</h4><p>Mulai dari r = -3 (cabang bawah, x &lt; -1). Geser r naik melewati -2 (tetap di bawah!) hingga mencapai r = +2 (x = -1). Di r = +2,01, keadaan melompat ke cabang atas x ≈ +2! Bila r kemudian diturunkan kembali, ia bertahan di atas sampai r = -2 baru jatuh ke x ≈ -2. Latihan: Berapa lebar pita histeresis dalam satuan r? Kunci: 2 - (-2) = 4 satuan.</p>
+<h4>Batas Cakupan</h4><p>Pembacaan siklus histeresis pada diagram kurva-S.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab F. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Mengira keadaan melompat kembali di r = 0 alih-alih di lipatan r = -2.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa bahwa tepat di setiap titik balik kurva-S, turunan dr/dx sama dengan nol.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengonfirmasi hubungan matematis dr/dx = 0 dengan f'(x) = 0 di lipatan saddle-node.</p>
+<h4>Poin bahasan</h4><p>Diferensiasi implisit f(x; r(x)) = 0 memberi f_x + f_r (dr/dx) = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Selama f_r != 0, maka dr/dx = 0 tepat jika dan hanya jika f_x = 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Turunkan r = g(x) terhadap x dan cocokkan akarnya dengan daftar r_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r = x^3 - 3x: dr/dx = 3x^2 - 3 = 0 -&gt; x = +/- 1, tepat cocok dengan f_x = 3 - 3x^2 = 0! Latihan: Mengapa di titik garpu transkritikal dr/dx tidak selalu nol? Kunci: Karena di sana f_r = 0 sehingga rumus -f_x / f_r berbentuk 0/0.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 7 menuju keterampilan membaca diagram bifurkasi di Bab 8.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 7 menuju interpretasi diagram bifurkasi di Bab 8. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menganggap dr/dx = 0 juga harus berlaku pada titik potong transkritikal.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Membaca diagram bifurkasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca diagram bifurkasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian membaca diagram bifurkasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam membaca diagram bifurkasi</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada membaca diagram bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca diagram bifurkasi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca diagram bifurkasi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian membaca diagram bifurkasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan membaca diagram bifurkasi dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membaca diagram bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam membaca diagram bifurkasi</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca diagram bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca diagram bifurkasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membaca diagram bifurkasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca diagram bifurkasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membaca diagram bifurkasi</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada membaca diagram bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca diagram bifurkasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca diagram bifurkasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian membaca diagram bifurkasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam membaca diagram bifurkasi</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca diagram bifurkasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca diagram bifurkasi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca diagram bifurkasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan membaca diagram bifurkasi dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian membaca diagram bifurkasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa perubahan jenis titik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam membaca diagram bifurkasi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa perubahan jenis titik dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — memeriksa perubahan jenis titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca diagram bifurkasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa perubahan jenis titik bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa perubahan jenis titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca diagram bifurkasi diambil kasus yang memuat memeriksa perubahan jenis titik, lalu memeriksa perubahan jenis titik dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa perubahan jenis titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa perubahan jenis titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca diagram bifurkasi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca diagram bifurkasi untuk dipakai pada bab berikutnya, "Jenis Hopf superkritis dan subkritis". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan membaca diagram bifurkasi dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa perubahan jenis titik, kekeliruan khas pembaca adalah tertukar antara memeriksa perubahan jenis titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 8 melatih pembaca menerjemahkan diagram bifurkasi yang sudah jadi kembali menjadi cerita perilaku sistem, jumlah titik setimbang, rezim stabil, dan prediksi loncatan.</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Membaca diagram bifurkasi dengan satu saddle-node di r = 1 dan satu transkritikal di r = 3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyusun uraian kualitatif lengkap hanya dari inspeksi visual diagram.</p>
+<h4>Poin bahasan</h4><p>Segmen: r &lt; 1, 1 &lt; r &lt; 3, dan r &gt; 3.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap titik sudut atau persilangan pada sumbu r membagi daerah perilaku menjadi rezim berbeda.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sapukan penggaris vertikal dari kiri ke kanan, catat jumlah dan jenis cabang pada tiap interval r.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada r &lt; 1: hanya satu garis padat x*=0 (semua kondisi awal menuju 0). Saat r melewati 1: muncul pasangan cabang atas (padat) dan tengah (putus-putus) di luar 0 (sistem menjadi bistabil!). Saat r melewati 3: cabang tengah memotong x*=0 lewat transkritikal, sehingga x*=0 menjadi tak stabil dan hanya cabang atas yang menarik semua lintasan. Latihan: Kondisi awal mana yang akhirnya menuju cabang atas saat r = 2? Kunci: Semua titik awal di atas cabang tengah yang putus-putus (separatrix).</p>
+<h4>Batas Cakupan</h4><p>Membaca basin of attraction (daerah tarik) dari garis putus-putus.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 8 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan fungsi cabang putus-putus sebagai batas pemisah daerah tarik.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi pembacaan diagram dengan mengecek perilaku asimtotik dari tiga titik awal berbeda pada satu nilai r tetap.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggambar garis fase 1D langsung dari satu irisan vertikal diagram.</p>
+<h4>Poin bahasan</h4><p>Garis fase 1D di r = r_0 adalah irisan vertikal diagram dengan arah panah menuju garis padat.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap cabang padat bertindak sebagai penarik lokal (attractor), sedangkan garis putus-putus sebagai penolak (repeller).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih nilai r_0 di dalam rezim, tandai posisi titik setimbang pada sumbu vertikal, lalu beri panah menuju titik stabil.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika irisan r = 2 memotong garis padat di x = 0, garis putus-putus di x = 1, dan garis padat di x = 3: aliran di (-inf, 0) naik ke 0; di (0, 1) turun ke 0; di (1, 3) naik ke 3; dan di (3, inf) turun ke 3! Latihan: Ke mana titik awal x(0) = 1,2 bergerak? Kunci: Naik menuju x* = 3.</p>
+<h4>Batas Cakupan</h4><p>Konversi balik diagram bifurkasi ke garis fase 1D.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 2.2.</p>
+<h4>Kesalahan umum</h4><p>Menggambar panah mengalir ke arah cabang putus-putus.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan apakah suatu sistem memiliki sifat ireversibilitas (tak mudah dipulihkan) hanya dari bentuk diagram.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali tanda bistabilitas dari irisan vertikal yang memiliki &gt;= 2 cabang padat.</p>
+<h4>Poin bahasan</h4><p>Bistabilitas: irisan vertikal memotong minimal 2 cabang stabil (padat) sekaligus.</p>
+<h4>Definisi &amp; notasi</h4><p>Adanya bistabilitas berpasangan dengan lipatan saddle-node selalu mengindikasikan potensi histeresis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pindai sumbu r untuk menemukan rentang tempat irisan vertikal memotong &gt;= 2 garis padat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada diagram kurva-S Bab 7, rentang -2 &lt; r &lt; +2 memiliki tepat 2 garis padat (bistabil). Menurunkan r dari +3 ke 0 tidak mengembalikan sistem ke cabang bawah! Latihan: Apakah pitchfork superkritis dx/dt = rx - x^3 untuk r &gt; 0 juga bistabil? Kunci: Ya, ada dua cabang stabil (+/- sqrt(r)), tetapi tidak ada histeresis karena tidak ada lipatan saddle-node.</p>
+<h4>Batas Cakupan</h4><p>Deteksi bistabilitas dan ireversibilitas dari diagram.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan setiap bistabilitas dengan histeresis meski tidak ada lipatan saddle-node.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyusun narasi bacaan diagram dalam 3 poin: rezim parameter, titik pemisah (ambang), dan risiko lompatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu meringkas diagram teknis menjadi informasi praktis bagi non-matematikawan.</p>
+<h4>Poin bahasan</h4><p>Struktur: Rentang r | Perilaku Utama | Daerah Tarik / Catatan Risiko.</p>
+<h4>Definisi &amp; notasi</h4><p>Menyebutkan jarak aman (margin) dari posisi parameter saat ini ke r_c sangat membantu mitigasi risiko.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung selisih |r_operasi - r_c| dan identifikasi arah pergeseran berbahaya.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika ekosistem berada di r = 1,6 dan lipatan keruntuhan di r_c = 2,0, maka margin keamanan tinggal 0,4 satuan parameter sebelum populasi meloncat jatuh! Latihan: Apa saran pemantauan utama saat |r_operasi - r_c| mengecil? Kunci: Waspadai melambatnya pemulihan terhadap gangguan kecil (critical slowing down).</p>
+<h4>Batas Cakupan</h4><p>Komunikasi hasil diagram bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Melaporkan hanya nilai r_c tanpa memberi tahu arah pergeseran parameter yang memicu keruntuhan.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Membedakan diagram bifurkasi Hopf dari diagram 1D melalui label 'amplitudo maksimum/minimum siklus'.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali simbol lingkaran atau kurva amplitudo pada diagram Hopf.</p>
+<h4>Poin bahasan</h4><p>Pada Hopf, sumbu vertikal kerap menampilkan r* = sqrt(mu) (amplitudo) yang bercabang dari fokus stabil.</p>
+<h4>Definisi &amp; notasi</h4><p>Satu nilai r &gt; mu_c pada diagram Hopf berkorespondensi dengan seluruh osilasi periodik, bukan titik diam.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa legenda sumbu vertikal: apakah 'titik setimbang x*' atau 'ekstremum osilasi (maks/min)'.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila diagram menampilkan satu garis padat berubah putus-putus sambil membuka dua cabang padat simetris (atas: maks, bawah: min) dengan frekuensi omega_0 &gt; 0, itu adalah Hopf superkritis, bukan garpu 1D! Latihan: Mengapa label sumbu sangat menentukan? Kunci: Karena bentuk visual garpu superkritis dan amplop amplitudo Hopf superkritis tampak identik.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 8 menuju jenis Hopf superkritis dan subkritis di Bab 9.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 8 menuju perbandingan Hopf superkritis dan subkritis di Bab 9. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira diagram amplop Hopf sebagai bifurkasi garpu dua titik setimbang diam.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Jenis Hopf superkritis dan subkritis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jenis Hopf superkritis dan subkritis sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jenis Hopf superkritis dan subkritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam jenis Hopf superkritis dan subkritis</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jenis Hopf superkritis dan subkritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jenis Hopf superkritis dan subkritis diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jenis Hopf superkritis dan subkritis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian jenis Hopf superkritis dan subkritis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan jenis Hopf superkritis dan subkritis dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jenis Hopf superkritis dan subkritis. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jenis Hopf superkritis dan subkritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam jenis Hopf superkritis dan subkritis</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jenis Hopf superkritis dan subkritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jenis Hopf superkritis dan subkritis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jenis Hopf superkritis dan subkritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam jenis Hopf superkritis dan subkritis</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada jenis Hopf superkritis dan subkritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jenis Hopf superkritis dan subkritis yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jenis Hopf superkritis dan subkritis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian jenis Hopf superkritis dan subkritis. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jenis Hopf superkritis dan subkritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam jenis Hopf superkritis dan subkritis</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jenis Hopf superkritis dan subkritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jenis Hopf superkritis dan subkritis diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jenis Hopf superkritis dan subkritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan jenis Hopf superkritis dan subkritis dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian jenis Hopf superkritis dan subkritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggeser parameter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam jenis Hopf superkritis dan subkritis</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggeser parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (latihan menggeser parameter) diurai lebih dulu, sebab kekeliruan pada jenis Hopf superkritis dan subkritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggeser parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggeser parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jenis Hopf superkritis dan subkritis yang memuat latihan menggeser parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada latihan menggeser parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggeser parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggeser parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jenis Hopf superkritis dan subkritis. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jenis Hopf superkritis dan subkritis untuk dipakai pada bab berikutnya, "Bifurkasi pada model berparameter dua". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 9 membedakan secara tegas Hopf superkritis (melahirkan siklus batas stabil beramplitudo kecil) dari Hopf subkritis (memunculkan siklus batas tak stabil dan potensi lompatan).</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan bentuk normal polar superkritis (dr/dt = mu r - r^3) melawan subkritis (dr/dt = mu r + r^3 - r^5).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung jari-jari siklus batas stabil maupun tak stabil pada kedua model.</p>
+<h4>Poin bahasan</h4><p>Superkritis: r* = sqrt(mu) stabil (mu &gt; 0). Subkritis: r^2 = (1 +/- sqrt(1 + 4mu))/2.</p>
+<h4>Definisi &amp; notasi</h4><p>Tanda koefisien Lyapunov pertama l_1 (pada suku r^3) menentukan apakah Hopf bersifat superkritis (&lt; 0) atau subkritis (&gt; 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan dr/dt = 0 untuk r &gt; 0 dan periksa tanda turunan f'(r) pada tiap akar positif.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada subkritis dr/dt = mu r + r^3 - r^5 dengan mu = -0,21: diskriminan 1 + 4(-0,21) = 0,16 -&gt; sqrt = 0,4. Jadi r^2 = 0,7 (r* = 0,837 stabil!) dan r^2 = 0,3 (r* = 0,548 tak stabil!). Fokus r = 0 stabil lokal hanya untuk gangguan &lt; 0,548! Latihan: Apa yang terjadi jika mu = -0,21 dan sistem diberi gangguan awal r(0) = 0,6? Kunci: Melintasi siklus tak stabil r = 0,548 lalu membesar menuju osilasi stabil r = 0,837.</p>
+<h4>Batas Cakupan</h4><p>Analisis radial Hopf superkritis vs subkritis.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 9 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira pada Hopf subkritis tidak ada osilasi sama sekali untuk mu &lt; 0.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi ambang lahir-lenyap siklus batas (fold of cycles) pada Hopf subkritis di mu_s = -0,25.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan titik Hopf (mu = 0) dari bifurkasi saddle-node siklus batas (mu_s = -0,25).</p>
+<h4>Poin bahasan</h4><p>Diskriminan 1 + 4mu = 0 -&gt; mu_s = -1/4 = -0,25.</p>
+<h4>Definisi &amp; notasi</h4><p>Di mu_s = -0,25, siklus batas luar stabil dan siklus batas dalam tak stabil bertemu pada r* = 1/sqrt(2) ≈ 0,707 lalu lenyap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek nilai dr/dt dan d(dr/dt)/dr pada mu = -0,25 dan r = 1/sqrt(2).</p>
+<h4>Contoh &amp; latihan</h4><p>Di mu = -0,25, r^2 = 0,5: dr/dt = r(-0,25 + 0,5 - 0,25) = 0 dan turunan radial f'(r) = mu + 3r^2 - 5r^4 = -0,25 + 1,5 - 1,25 = 0! Ini adalah saddle-node of limit cycles. Latihan: Berapa nilai r* siklus batas stabil saat mu = 0 tepat di titik Hopf? Kunci: r^2 = 1 -&gt; r* = 1 (amplitudo sudah besar!).</p>
+<h4>Batas Cakupan</h4><p>Titik lipatan siklus batas (saddle-node of cycles).</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira pada mu = 0 amplitudo osilasi subkritis mulai dari nol seperti superkritis.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan perilaku histeresis osilasi pada Hopf subkritis dibandingkan sifat mulus Hopf superkritis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu meramalkan ambang mulai berosilasi dan ambang berhenti berosilasi pada sistem subkritis.</p>
+<h4>Poin bahasan</h4><p>Ambang mulai: mu = 0 (fokus hilang kestabilan). Ambang berhenti: mu = -0,25 (siklus luar lenyap).</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk mematikan osilasi besar yang terlanjur aktif di mu &gt; 0, parameter harus diturunkan melewati mu_s = -0,25!</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat kedua nilai ambang (start dan stop) saat merangkum perilaku Hopf subkritis.</p>
+<h4>Contoh &amp; latihan</h4><p>Dalam rekayasa (misal getaran sayap pesawat / flutter), Hopf subkritis berbahaya karena getaran hebat bisa muncul mendadak akibat gangguan kecil bahkan saat mu = -0,1 (&lt; 0)! Latihan: Mengapa menaikkan lalu menurunkan mu sedikit di sekitar 0 gagal mematikan flutter subkritis? Kunci: Karena sistem tetap terkunci di siklus batas stabil r* ≈ 1 hingga mu &lt; -0,25.</p>
+<h4>Batas Cakupan</h4><p>Signifikansi teknis bahaya flutter dan histeresis Hopf.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Hanya memantau kestabilan linier di r = 0 dan merasa aman selama mu &lt; 0.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyusun tabel perbandingan dua jenis Hopf: koefisien r^3, amplitudo lahir, perilaku mu &lt; 0, dan histeresis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki rujukan cepat membedakan kedua jenis Hopf.</p>
+<h4>Poin bahasan</h4><p>Superkritis: l_1 &lt; 0, lembut/reversibel, tanpa histeresis. Subkritis: l_1 &gt; 0, keras/meloncat, ada histeresis.</p>
+<h4>Definisi &amp; notasi</h4><p>Keduanya memiliki syarat linier identik (tr J = 0, det J &gt; 0); perbedaannya murni datang dari suku tak linier orde 3!</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat linier (sama) dan sifat tak linier (berlawanan) dalam empat baris ringkas.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada dr/dt = mu r - r^3 (superkritis): mu = 0,04 -&gt; r* = 0,2 (kecil dan lembut). Pada subkritis dr/dt = mu r + r^3 - r^5: mu = 0,04 -&gt; r* = 1,02 (langsung besar!). Latihan: Mengapa analisis Jacobian saja tidak cukup membedakan superkritis dan subkritis? Kunci: Karena Jacobian hanya membaca suku linier, bukan koefisien Lyapunov pertama suku orde 3.</p>
+<h4>Batas Cakupan</h4><p>Tabel pembanding terpadu superkritis vs subkritis.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Mencoba menentukan jenis Hopf (super vs sub) semata dari nilai eigen Jacobian.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih penentuan jari-jari siklus batas stabil pada dr/dt = mu r - 2r^3 dan dr/dt = mu r + 2r^3 - r^5.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung r* dan ambang lipatan siklus mu_s saat koefisien r^3 diubah menjadi +/- 2.</p>
+<h4>Poin bahasan</h4><p>Superkritis: mu - 2r^2 = 0 -&gt; r* = sqrt(mu/2). Subkritis: mu + 2r^2 - r^4 = 0 -&gt; r^2 = 1 +/- sqrt(1 + mu).</p>
+<h4>Definisi &amp; notasi</h4><p>Memperbesar koefisien -2 pada suku r^3 memperkecil amplitudo osilasi superkritis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan kuadrat dalam u = r^2 lalu tarik akar positif.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada superkritis dengan mu = 8: r* = sqrt(8/2) = 2. Pada subkritis: diskriminan 1 + mu = 0 -&gt; mu_s = -1! Pada mu = -0,75: r^2 = 1 +/- 0,5 -&gt; r* = sqrt(1,5) ≈ 1,22 (stabil) dan r* = sqrt(0,5) ≈ 0,71 (tak stabil). Latihan: Berapa lebar pita histeresis pada subkritis dr/dt = mu r + 2r^3 - r^5? Kunci: Dari mu_s = -1 hingga mu = 0 (lebar 1 satuan).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 9 menuju bifurkasi berparameter dua di Bab 10.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 9 menuju peta stabilitas dua parameter di Bab 10. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa bahwa akar u = r^2 harus bernilai positif agar menghasilkan siklus batas riil.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Bifurkasi pada model berparameter dua</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bifurkasi pada model berparameter dua sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bifurkasi pada model berparameter dua. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bifurkasi pada model berparameter dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bifurkasi pada model berparameter dua</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi pada model berparameter dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi pada model berparameter dua diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi pada model berparameter dua. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian bifurkasi pada model berparameter dua. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi pada model berparameter dua dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bifurkasi pada model berparameter dua. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bifurkasi pada model berparameter dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bifurkasi pada model berparameter dua</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada bifurkasi pada model berparameter dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi pada model berparameter dua yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi pada model berparameter dua. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bifurkasi pada model berparameter dua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bifurkasi pada model berparameter dua</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi pada model berparameter dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bifurkasi pada model berparameter dua. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bifurkasi pada model berparameter dua. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bifurkasi pada model berparameter dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam bifurkasi pada model berparameter dua</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi pada model berparameter dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi pada model berparameter dua diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi pada model berparameter dua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi pada model berparameter dua dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian bifurkasi pada model berparameter dua. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggeser parameter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam bifurkasi pada model berparameter dua</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggeser parameter dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — latihan menggeser parameter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bifurkasi pada model berparameter dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggeser parameter bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggeser parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bifurkasi pada model berparameter dua diambil kasus yang memuat latihan menggeser parameter, lalu latihan menggeser parameter dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggeser parameter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggeser parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bifurkasi pada model berparameter dua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan bifurkasi pada model berparameter dua dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian bifurkasi pada model berparameter dua. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa perubahan jenis titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam bifurkasi pada model berparameter dua</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa perubahan jenis titik, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — memeriksa perubahan jenis titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bifurkasi pada model berparameter dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa perubahan jenis titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa perubahan jenis titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bifurkasi pada model berparameter dua yang memuat memeriksa perubahan jenis titik: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada memeriksa perubahan jenis titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa perubahan jenis titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa perubahan jenis titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bifurkasi pada model berparameter dua. Ruang subbab sebelumnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggeser parameter" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bifurkasi pada model berparameter dua untuk dipakai pada bab berikutnya, "Tafsiran bifurkasi pada model nyata". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 10 memperluas analisis ke bidang parameter (r, h) atau (a, b) tempat kurva saddle-node dan Hopf bertemu pada titik kodimensi-dua seperti titik kuspa (cusp).</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Memetakan kurva saddle-node pada bidang parameter (r, h) untuk dx/dt = h + rx - x^3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan persamaan kurva kuspa 4r^3 - 27h^2 = 0 (yaitu h = +/- (2r/3) sqrt(r/3)).</p>
+<h4>Poin bahasan</h4><p>f(x) = h + rx - x^3 = 0; f'(x) = r - 3x^2 = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Kurva batas kodimensi-1 memisahkan bidang (r, h) menjadi wilayah 1 titik setimbang dan wilayah 3 titik setimbang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Eliminasi x dari f = 0 dan f' = 0: r = 3x^2, lalu h = x^3 - rx = x^3 - 3x^3 = -2x^3.</p>
+<h4>Contoh &amp; latihan</h4><p>Substitusi x = (r/3)^{1/2} ke h = -2x^3 menghasilkan |h| = 2(r/3)^{3/2}. Kuadratkan: h^2 = 4 r^3 / 27, yaitu 27h^2 = 4r^3! Untuk r = 3: h = +/- 2. Wilayah 3 titik (bistabil) berada di dalam lidah kuspa |h| &lt; 2(r/3)^{3/2}, r &gt; 0. Latihan: Di wilayah mana titik (r, h) = (3, 1) berada? Kunci: |1| &lt; 2 -&gt; di dalam wilayah 3 titik (bistabil).</p>
+<h4>Batas Cakupan</h4><p>Konstruksi geometri kurva bifurkasi kuspa pada bidang (r, h).</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 10 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Salah tanda saat mengeliminasi h = x^3 - rx.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi kedua cabang kurva kuspa dengan menguji titik sampel di dalam, tepat pada kurva, dan di luar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengecek jumlah akar riil polinomial kubik melalui diskriminan Delta = 4r^3 - 27h^2.</p>
+<h4>Poin bahasan</h4><p>Delta = 4r^3 - 27h^2: Delta &gt; 0 (3 akar), Delta = 0 (akar ganda), Delta &lt; 0 (1 akar).</p>
+<h4>Definisi &amp; notasi</h4><p>Titik pertemuan dua cabang di (r, h) = (0, 0) disebut titik kuspa (codimension-2 cusp point).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung 4r^3 - 27h^2 untuk tiga pasangan titik uji lalu cocokkan dengan akar aktualnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji (r, h) = (3, 2): 4(27) - 27(4) = 108 - 108 = 0 (tepat di kurva kuspa: x^3 - 3x - 2 = (x-2)(x+1)^2 = 0, akar ganda di x = -1!). Uji (3, 3): 108 - 243 = -135 &lt; 0 (1 akar). Uji (3, 0): 108 &gt; 0 (3 akar: -sqrt(3), 0, +sqrt(3)). Latihan: Cek jumlah akar pada (r, h) = (12, 16)! Kunci: 4(1728) - 27(256) = 6912 - 6912 = 0 (tepat 2 akar berbeda, salah satunya ganda).</p>
+<h4>Batas Cakupan</h4><p>Uji diskriminan kubik pada bidang dua parameter.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik (r, h) = (3, 0) memiliki 1 akar karena h = 0.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan konsep jalur melingkar halus menghindari lompatan katastrofik pada bidang parameter dua.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merancang jalur perubahan (r, h) yang memindahkan keadaan dari cabang bawah ke atas tanpa lompatan.</p>
+<h4>Poin bahasan</h4><p>Lintasan mengitari titik kuspa (0, 0) melalui wilayah r &lt; 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Perbedaan menakjubkan dari sistem 2-parameter: kita bisa berpindah cabang secara mulus dengan memutar mengitari titik kuspa!</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan jalur lurus (r = 3, h dari -3 ke +3) melawan jalur memutar (r turun ke -1 dulu, naikkan h ke +3, baru r naik ke 3).</p>
+<h4>Contoh &amp; latihan</h4><p>Jalur lurus pada r = 3 melompat tiba-tiba saat h = +2! Jalur memutar lewat r = -1 hanya melewati wilayah 1 akar (Delta &lt; 0), sehingga transisi berlangsung 100% mulus tanpa loncatan. Latihan: Mengapa jalur lurus lewat r = -1 selalu bebas lompatan? Kunci: Karena untuk semua r &lt; 0, 4r^3 - 27h^2 &lt; 0 sehingga selalu hanya ada 1 titik setimbang.</p>
+<h4>Batas Cakupan</h4><p>Manuver kontinu mengitari titik kuspa.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Menyangka semua perpindahan antar-cabang pada model kuspa wajib mengalami lompatan.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyajikan peta wilayah dua parameter dalam tabel ringkas: Wilayah | Syarat Ketidaksamaan | Jumlah Titik | Stabilitas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mendokumentasikan seluruh wilayah diagram dua parameter secara presisi.</p>
+<h4>Poin bahasan</h4><p>Wilayah 1: 4r^3 - 27h^2 &lt; 0 (monostabil). Wilayah 2: 4r^3 - 27h^2 &gt; 0 (bistabil).</p>
+<h4>Definisi &amp; notasi</h4><p>Kurva batas 4r^3 - 27h^2 = 0 menandai himpunan bifurkasi saddle-node.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan rumus batas, satu titik uji per wilayah, dan perilaku khas tiap wilayah.</p>
+<h4>Contoh &amp; latihan</h4><p>Ringkasan: Wilayah monostabil (uji (0, 1): 1 titik stabil); Kurva batas (uji (3, 2): 1 stabil + 1 setengah-stabil); Wilayah bistabil (uji (3, 0): 2 stabil + 1 tak stabil). Latihan: Sebutkan koordinat titik kodimensi-2 tempat dua cabang lipatan bertemu! Kunci: Titik kuspa (r, h) = (0, 0).</p>
+<h4>Batas Cakupan</h4><p>Format tabel peta dua parameter.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Tidak menyertakan titik sampel uji di setiap wilayah peta parameter.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih pengecekan wilayah kurva kuspa pada model wabah serangga sederhana dengan dua parameter (k, r).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan nilai parameter aman dari wilayah ledakan wabah (bistabil).</p>
+<h4>Poin bahasan</h4><p>Titik uji pada dx/dt = h + rx - x^3: tentukan nilai h_c saat r = 6 dan r = 9.</p>
+<h4>Definisi &amp; notasi</h4><p>Semakin besar r, semakin lebar lidah wilayah bistabil |h| &lt; 2(r/3)^{3/2}.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi r ke rumus 2(r/3)^{3/2} untuk menghitung lebar setengah wilayah bistabil.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat r = 6: h_c = 2(2)^{3/2} = 4 sqrt(2) ≈ 5,66. Saat r = 9: h_c = 2(3)^{3/2} = 6 sqrt(3) ≈ 10,39. Latihan: Apakah titik (r, h) = (9, 8) berada di wilayah bistabil atau monostabil? Kunci: Karena |8| &lt; 10,39, berada di wilayah bistabil (3 titik setimbang).</p>
+<h4>Batas Cakupan</h4><p>Latihan kuantitatif pada batas wilayah kuspa.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab F. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Lupa pangkat 3/2 saat menghitung (r/3)^{3/2}.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa perbedaan dua kurva batas pada sistem 2D (kurva saddle-node det J = 0 vs kurva Hopf tr J = 0, det J &gt; 0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membaca titik pertemuan kodimensi-2 antara kurva saddle-node dan kurva Hopf.</p>
+<h4>Poin bahasan</h4><p>Di titik Bogdanov-Takens: tr J = 0 DAN det J = 0 serentak (eigen ganda nol).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada bidang dua parameter, dua kurva batas dapat bertemu dan melahirkan perilaku dinamis yang lebih kaya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Plot tr J = 0 dan det J = 0 pada bidang (a, b) lalu cari perpotongannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika tr J = a - b dan det J = b - 1: garis det J = 0 adalah b = 1; garis tr J = 0 adalah a = b. Kurva Hopf aktif pada a = b dengan b &gt; 1. Keduanya bertemu di (a, b) = (1, 1) (tr = 0, det = 0)! Latihan: Di sisi mana titik (a, b) = (2, 2) berada pada kurva Hopf? Kunci: Karena b = 2 &gt; 1, det J = 1 &gt; 0 dan tr J = 0 (aktif sebagai kandidat Hopf).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 10 menuju tafsiran bifurkasi pada model nyata di Bab 11.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 10 menuju tafsiran model nyata di Bab 11. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Memperpanjang garis Hopf ke wilayah det J &lt; 0 padahal tidak ada nilai eigen imajiner di sana.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 11: Tafsiran bifurkasi pada model nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran bifurkasi pada model nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran bifurkasi pada model nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran bifurkasi pada model nyata</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran bifurkasi pada model nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran bifurkasi pada model nyata yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran bifurkasi pada model nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran bifurkasi pada model nyata. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran bifurkasi pada model nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran bifurkasi pada model nyata</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran bifurkasi pada model nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran bifurkasi pada model nyata yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran bifurkasi pada model nyata. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran bifurkasi pada model nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran bifurkasi pada model nyata</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran bifurkasi pada model nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran bifurkasi pada model nyata diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran bifurkasi pada model nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran bifurkasi pada model nyata dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran bifurkasi pada model nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran bifurkasi pada model nyata</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran bifurkasi pada model nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran bifurkasi pada model nyata diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran bifurkasi pada model nyata. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran bifurkasi pada model nyata dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian tafsiran bifurkasi pada model nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa perubahan jenis titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam tafsiran bifurkasi pada model nyata</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa perubahan jenis titik dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran bifurkasi pada model nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa perubahan jenis titik bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa perubahan jenis titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran bifurkasi pada model nyata diambil kasus yang memuat memeriksa perubahan jenis titik, lalu memeriksa perubahan jenis titik dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa perubahan jenis titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa perubahan jenis titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran bifurkasi pada model nyata. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran bifurkasi pada model nyata untuk dipakai pada bab berikutnya, "Tabel jenis bifurkasi". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tafsiran bifurkasi pada model nyata dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa perubahan jenis titik, kekeliruan khas pembaca adalah tertukar antara memeriksa perubahan jenis titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 11 menerjemahkan ketiga jenis bifurkasi utama ke fenomena nyata: keruntuhan perikanan (saddle-node), ambang wabah/laser (transkritikal), dan osilasi biokimia/mekanik (Hopf).</p>
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+<p><strong>Catatan:</strong> Menafsirkan model populasi berpanen logistik dx/dt = r x (1 - x/K) - h sebagai bifurkasi saddle-node.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung batas panen maksimum berkelanjutan (MSY) h_c = r K / 4.</p>
+<h4>Poin bahasan</h4><p>f(x; h) = r x (1 - x/K) - h; f'(x) = r (1 - 2x/K) = 0 -&gt; x_c = K / 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika laju panen h melampaui MSY = rK/4 sedikit saja, kedua titik setimbang lenyap dan populasi runtuh menuju punah!</p>
+<h4>Rumus &amp; prosedur</h4><p>Setel turunan pertumbuhan f'(x) = 0 untuk mendapatkan kapasitas panen puncak x_c = K/2, lalu hitung h_c = f_pertumbuhan(K/2).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk danau dengan r = 0,8/tahun dan K = 1.000 ikan: x_c = 500 ikan dan h_c = (0,8 * 1.000) / 4 = 200 ikan/tahun. Jika nelayan memanen 210 ikan/tahun (&gt; 200), tidak ada keseimbangan dan populasi anjlok habis! Latihan: Bila h = 150 ikan/tahun, berapa dua titik keseimbangannya? Kunci: 0,8x - 0,0008x^2 = 150 -&gt; x^2 - 1000x + 187.500 = 0 -&gt; x* = 250 (tak stabil) dan x* = 750 (stabil).</p>
+<h4>Batas Cakupan</h4><p>Aplikasi nyata saddle-node: batas panen maksimum lestari.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 11 menuju pemeriksaan hasil di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menetapkan kuota panen tepat pada h_c = rK/4 tanpa margin aman terhadap variasi cuaca.</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi ambang nyala laser dN/dt = (G N_0 - k) N - G alpha N^2 sebagai bifurkasi transkritikal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ambang pemompaan atom N_0,c = k / G.</p>
+<h4>Poin bahasan</h4><p>dN/dt = (G N_0 - k) N - G alpha N^2, dengan N = jumlah foton, G = penguatan, k = kehilangan.</p>
+<h4>Definisi &amp; notasi</h4><p>Di bawah ambang N_0 &lt; k/G, laser hanya memancarkan cahaya lemah (N* = 0 stabil); di atas ambang, cahaya koheren muncul.</p>
+<h4>Rumus &amp; prosedur</h4><p>Faktorkan N lalu samakan koefisien linier dengan nol untuk memperoleh N_0,c.</p>
+<h4>Contoh &amp; latihan</h4><p>Misal G = 0,2 dan k = 1,0: ambang N_0,c = 1,0 / 0,2 = 5. Saat pemompaan N_0 = 8 dan alpha = 0,5: N* = (G N_0 - k)/(G alpha) = (1,6 - 1,0)/(0,1) = 6 satuan foton stabil! Latihan: Berapa jumlah foton stabil jika N_0 = 4? Kunci: N* = 0 (di bawah ambang N_0,c = 5).</p>
+<h4>Batas Cakupan</h4><p>Aplikasi nyata transkritikal pada fisika laser.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 3.3.</p>
+<h4>Kesalahan umum</h4><p>Menafsirkan akar negatif N* = (G N_0 - k)/(G alpha) untuk N_0 &lt; k/G sebagai jumlah foton nyata.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menghubungkan tanda-tanda peringatan dini (early warning signals) mendekati bifurkasi: melambatnya pemulihan dan naiknya ragam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa konstanta waktu pemulihan tau = 1 / |f'(x*)| meledak saat mendekati r_c.</p>
+<h4>Poin bahasan</h4><p>tau = 1 / |lambda_maks| -&gt; tak terhingga saat lambda_maks -&gt; 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Fenomena ini dikenal sebagai critical slowing down dan terlihat pada ekosistem, iklim, maupun jaringan listrik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung tau pada dua titik operasi berbeda (jauh vs dekat r_c) untuk membandingkan kecepatan pulih.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada model panen Subbab A (r = 0,8, K = 1.000): saat h = 150, titik stabil x* = 750 memiliki f' = 0,8(1 - 1,5) = -0,4 -&gt; tau = 2,5 tahun. Saat h = 199 (dekat 200!), x* ≈ 535 memiliki f' = -0,056 -&gt; tau ≈ 17,9 tahun (7 kali lebih lambat!). Latihan: Apa dampak praktis tau yang sangat besar terhadap gangguan kecil? Kunci: Populasi membutuhkan waktu sangat lama untuk kembali pulih dan mudah terseret jatuh ke bawah ambang tak stabil.</p>
+<h4>Batas Cakupan</h4><p>Mekanisme critical slowing down di dunia nyata.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Menganggap sistem yang selalu tampak dekat x_c otomatis stabil aman selama belum melompat.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Meringkas keterkaitan tiga mekanisme bifurkasi terhadap sinyal operasional nyata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memetakan gejala lapangan (keruntuhan, ambang nyala, atau mulai berosilasi) ke jenis bifurkasi yang sesuai.</p>
+<h4>Poin bahasan</h4><p>Tiba-tiba punah/runtuh -&gt; Saddle-node; ambang aktif dari nol -&gt; Transkritikal; muncul denyut/osilasi -&gt; Hopf.</p>
+<h4>Definisi &amp; notasi</h4><p>Pola transisi di data pengamatan langsung membantu memilih kelas model matematika yang tepat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat gejala kualitatif utama sebelum menurunkan persamaan diferensial.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Populasi ganggang yang langsung berubah warna dalam 1 musim -&gt; indikasi saddle-node; reaksi kimia yang mulai berdenyut periodik warna biru-merah -&gt; indikasi Hopf (seperti BZ/Brusselator). Latihan: Jika suatu penyakit menular mulai mewabah begitu angka reproduksi dasar R_0 &gt; 1, bifurkasi apa yang terjadi di R_0 = 1? Kunci: Transkritikal (titik bebas penyakit bertukar kestabilan dengan titik endemik).</p>
+<h4>Batas Cakupan</h4><p>Pemetaan diagnostik fenomena nyata ke jenis bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 3.3 &amp; 8.3.</p>
+<h4>Kesalahan umum</h4><p>Memilih model Hopf untuk sistem yang tidak pernah berosilasi secara periodik.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa kelayakan asumsi parameter tetap pada model nyata saat lingkungan berubah musiman.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali batas berlakunya analisis bifurkasi otonom.</p>
+<h4>Poin bahasan</h4><p>Asumsi kuasi-statis: parameter r berubah jauh lebih lambat dibanding skala waktu relaksasi tau.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika parameter bergerak cepat melewati r_c, sistem bisa mengalami keterlambatan loncatan (delayed bifurcation).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan laju geser parameter dr/dt terhadap kecepatan pulih |f'(x*)|.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika waktu pulih ekosistem tau = 2,5 tahun sementara kuota panen diubah tiap bulan, asumsi keseimbangan kuasi-statis tidak akurat; dinamika transien wajib disimulasikan. Latihan: Kapan analisis diagram bifurkasi statis paling sah dipakai? Kunci: Saat perubahan parameter sangat lambat dibanding waktu relaksasi sistem.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 11 menuju tabel jenis bifurkasi di Bab 12.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 11 menuju tabel ringkasan jenis bifurkasi di Bab 12. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan kecepatan perubahan parameter saat memprediksi momen keruntuhan aktual.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Tabel jenis bifurkasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui kolom jenis; Kolom tanda ciri; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel jenis bifurkasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kolom jenis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom jenis secara tepat dalam rangkaian tabel jenis bifurkasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom jenis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom jenis dalam tabel jenis bifurkasi</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom jenis, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — kolom jenis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom jenis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom jenis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis bifurkasi yang memuat kolom jenis: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada kolom jenis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom jenis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom jenis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis bifurkasi. Ruang subbab berikutnya ("Kolom tanda ciri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom jenis meletakkan bekal bagi seluruh rangkaian tabel jenis bifurkasi. Ke depan, hasilnya diteruskan ke "Kolom tanda ciri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom tanda ciri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom tanda ciri secara tepat dalam rangkaian tabel jenis bifurkasi. Pada akhir subbab, pembaca sanggup membedakan kolom tanda ciri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jenis bifurkasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom tanda ciri dalam tabel jenis bifurkasi</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom tanda ciri sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (kolom tanda ciri) diurai lebih dulu, sebab kekeliruan pada tabel jenis bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom tanda ciri diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom tanda ciri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom tanda ciri dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada kolom tanda ciri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom tanda ciri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom tanda ciri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis bifurkasi. Ruang subbab sebelumnya ("Kolom jenis") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom jenis" sebagai bekal masuk; tanpa bekal itu, kolom tanda ciri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom tanda ciri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel jenis bifurkasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel jenis bifurkasi</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel jenis bifurkasi diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel jenis bifurkasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom tanda ciri") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom tanda ciri" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel jenis bifurkasi dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel jenis bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel jenis bifurkasi</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel jenis bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel jenis bifurkasi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis bifurkasi. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel jenis bifurkasi dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel jenis bifurkasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tabel jenis bifurkasi</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis bifurkasi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jenis bifurkasi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel jenis bifurkasi untuk dipakai pada bab berikutnya, "Kesalahan umum bifurkasi". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 12 menyusun tabel rujukan baku empat jenis bifurkasi utama (saddle-node, transkritikal, pitchfork, dan Hopf) lengkap dengan bentuk normal, syarat turunan, dan contoh pengisiannya.</p>
+<details>
+<summary><h3>A. Kolom jenis</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan lima kolom standar pada tabel klasifikasi bifurkasi lokal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menata kolom Jenis | Dimensi Min | Bentuk Normal | Syarat Kritis | Ciri Potret Fase.</p>
+<h4>Poin bahasan</h4><p>4 baris utama: Saddle-node, Transkritikal, Pitchfork (super/sub), Hopf (super/sub).</p>
+<h4>Definisi &amp; notasi</h4><p>Kolom 'Dimensi Min' langsung memisahkan tiga bifurkasi 1D dari Hopf yang membutuhkan minimal 2D.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan keempat jenis secara berurutan menurut tingkat kekompleksan gejalanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Saddle-node (1D, dx/dt = r +/- x^2); Transkritikal (1D, dx/dt = rx - x^2); Pitchfork (1D, dx/dt = rx -/+ x^3); Hopf (2D, dr/dt = mu r -/+ r^3, dtheta/dt = omega). Latihan: Manakah dari keempat jenis yang membutuhkan paling sedikit dua persamaan diferensial? Kunci: Hopf.</p>
+<h4>Batas Cakupan</h4><p>Arsitektur kolom tabel klasifikasi bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 12 menuju kolom tanda ciri di Subbab B. Sumber: Strogatz (2024), Ch. 3 &amp; 8.</p>
+<h4>Kesalahan umum</h4><p>Mencampuradukkan bentuk normal 1D dan 2D tanpa menulis kolom dimensi minimum.</p>
+</details>
+<details>
+<summary><h3>B. Kolom tanda ciri</h3></summary>
+<p><strong>Catatan:</strong> Menuliskan tanda ciri aljabar unik di titik kritis untuk setiap baris tabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan setiap jenis lewat daftar nilai f_x, f_r, f_{xx}, f_{xxx}, serta tr J dan det J.</p>
+<h4>Poin bahasan</h4><p>SN: f_x=0, f_r!=0, f_{xx}!=0. TC: f_x=0, f_r=0, f_{xx}!=0. PF: f_x=0, f_r=0, f_{xx}=0, f_{xxx}!=0. Hopf: tr J=0, det J&gt;0, alpha'!=0.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan pengecekan bertingkat (f_r -&gt; f_{xx} -&gt; f_{xxx}) langsung mengarahkan setiap model 1D ke satu jenis tunggal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan pohon keputusan: cek det J / tr J dulu untuk 2D; untuk 1D cek f_r, lalu f_{xx}, lalu f_{xxx}.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila suatu fungsi 1D memenuhi f = 0, f_x = 0, f_r = 0, f_{xx} = 0, dan f_{xxx} = -6 &lt; 0: langsung jatuh ke baris Pitchfork Superkritis! Latihan: Jika f = 0, f_x = 0, dan f_r = 2 != 0, jenis apa yang muncul? Kunci: Saddle-node (bila f_{xx} != 0).</p>
+<h4>Batas Cakupan</h4><p>Aturan tanda ciri turunan parsial dan nilai eigen.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju contoh pengisian lengkap di Subbab C. Sumber: Strogatz (2024), Ch. 8.1-8.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa f_{xr} != 0 pada baris transkritikal dan pitchfork.</p>
+</details>
+<details>
+<summary><h3>C. Contoh pengisian</h3></summary>
+<p><strong>Catatan:</strong> Mengisi penuh tabel klasifikasi untuk tiga model latihan: dx/dt = r + 1 - x^2, dx/dt = x(r - 2 - x), dan dr/dt = (mu-1)r - r^3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil memetakan persamaan konkret yang sudah tergeser pusatnya ke dalam tabel.</p>
+<h4>Poin bahasan</h4><p>Model 1: r_c = -1 (SN). Model 2: r_c = 2 (TC). Model 3: mu_c = 1 (Hopf superkritis).</p>
+<h4>Definisi &amp; notasi</h4><p>Pergeseran konstanta (seperti +1 atau -2) tidak mengubah jenis bifurkasi, hanya lokasi r_c-nya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung lokasi kritis tiap model terlebih dulu, evaluasi turunan di titik itu, baru isi baris tabel.</p>
+<h4>Contoh &amp; latihan</h4><p>Model 1 di (0, -1): f_r = 1, f_{xx} = -2 -&gt; Saddle-node (0 &lt;-&gt; 2 titik). Model 2 di (0, 2): f_r = 0, f_{xx} = -2, f_{xr} = 1 -&gt; Transkritikal (tukar kestabilan). Model 3 di r=0, mu=1: lahir siklus r* = sqrt(mu - 1) -&gt; Hopf superkritis. Latihan: Di mana nilai kritis mu_c bila Model 3 ditambah konstanta menjadi dr/dt = (mu + 3)r - r^3? Kunci: mu_c = -3.</p>
+<h4>Batas Cakupan</h4><p>Latihan pengisian tabel pada model bergeser.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 3 &amp; 8.</p>
+<h4>Kesalahan umum</h4><p>Menganggap persamaan f(x; r) = rx - x^2 - 2x berbeda jenis karena ada suku -2x.</p>
+</details>
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa konsistensi kolom 'Ciri Potret Fase' terhadap tanda eigen di kedua sisi nilai kritis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memastikan tidak ada kontradiksi antara syarat aljabar dan sketsa perubahan cabang.</p>
+<h4>Poin bahasan</h4><p>Uji silang: di kiri dan kanan r_c, jumlah titik setimbang dan kestabilannya harus cocok dengan jenis di tabel.</p>
+<h4>Definisi &amp; notasi</h4><p>Kesalahan paling umum dalam tabel adalah menukar jumlah titik stabil pada subkritis vs superkritis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kolom Syarat Kritis dengan sketsa irisan r_c - 0,1 dan r_c + 0,1.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada baris Pitchfork Subkritis (dx/dt = rx + x^3): untuk r = -0,1 ada 3 titik (1 stabil tengah, 2 tak stabil luar), bukan 3 titik stabil! Latihan: Cek baris Hopf Superkritis saat mu = 0,1: berapa titik setimbang dan berapa siklus batas? Kunci: 1 titik fokus tak stabil dan 1 siklus batas stabil.</p>
+<h4>Batas Cakupan</h4><p>Uji silang isi tabel klasifikasi.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab E. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Salah menulis kestabilan titik r = 0 setelah bifurkasi Hopf.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Menyimpan tabel jenis bifurkasi sebagai lembar kerja portabel untuk soal cerita maupun kajian kasus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki peta tunggal untuk mengidentifikasi bifurkasi apa pun di sisa buku.</p>
+<h4>Poin bahasan</h4><p>Tandai pula rujukan tambahan: syarat non-degenerasi l_1 != 0 untuk memisahkan Hopf superkritis vs subkritis.</p>
+<h4>Definisi &amp; notasi</h4><p>Menambahkan baris pengingat 'kasus degenerat' membantu mencegah salah klasifikasi pada soal jebakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan keempat baris baku ditambah satu baris catatan pengecualian (mis. r - x^3).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh catatan pengecualian: 'f = r - x^3: f = f_x = 0 di (0, 0), tetapi f_{xx} = 0 dan f_r = 1 != 0 -&gt; BUKAN bifurkasi, hanya titik belok monoton.' Latihan: Sebutkan 1 contoh pengecualian 2D di mana tr J = 0 tetapi tidak ada Hopf! Kunci: Kasus det J &lt; 0 (titik pelana netral).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 12 menuju kesalahan umum bifurkasi di Bab 13.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 12 menuju daftar kesalahan umum bifurkasi di Bab 13. Sumber: Strogatz (2024), Ch. 3 &amp; 8.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan baris kasus degenerat saat menguji fungsi tak baku.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Kesalahan umum bifurkasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui salah menentukan nilai kritis; Tertukar jenis bifurkasi; Mengabaikan syarat transversality; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum bifurkasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Salah menentukan nilai kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menentukan nilai kritis secara tepat dalam rangkaian kesalahan umum bifurkasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah menentukan nilai kritis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menentukan nilai kritis dalam kesalahan umum bifurkasi</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menentukan nilai kritis sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — salah menentukan nilai kritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menentukan nilai kritis diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah menentukan nilai kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menentukan nilai kritis dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada salah menentukan nilai kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menentukan nilai kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menentukan nilai kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum bifurkasi. Ruang subbab berikutnya ("Tertukar jenis bifurkasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah menentukan nilai kritis meletakkan bekal bagi seluruh rangkaian kesalahan umum bifurkasi. Ke depan, hasilnya diteruskan ke "Tertukar jenis bifurkasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menentukan nilai kritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menentukan nilai kritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum bifurkasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tertukar jenis bifurkasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tertukar jenis bifurkasi secara tepat dalam rangkaian kesalahan umum bifurkasi. Pada akhir subbab, pembaca sanggup membedakan tertukar jenis bifurkasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum bifurkasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tertukar jenis bifurkasi dalam kesalahan umum bifurkasi</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tertukar jenis bifurkasi, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — tertukar jenis bifurkasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum bifurkasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tertukar jenis bifurkasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tertukar jenis bifurkasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum bifurkasi yang memuat tertukar jenis bifurkasi: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada tertukar jenis bifurkasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tertukar jenis bifurkasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tertukar jenis bifurkasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum bifurkasi. Ruang subbab sebelumnya ("Salah menentukan nilai kritis") dan subbab berikutnya ("Mengabaikan syarat transversality") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menentukan nilai kritis" sebagai bekal masuk; tanpa bekal itu, tertukar jenis bifurkasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan syarat transversality", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tertukar jenis bifurkasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mengabaikan syarat transversality</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan syarat transversality secara tepat dalam rangkaian kesalahan umum bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengabaikan syarat transversality — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengabaikan syarat transversality dalam kesalahan umum bifurkasi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengabaikan syarat transversality, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (mengabaikan syarat transversality) diurai lebih dulu, sebab kekeliruan pada kesalahan umum bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengabaikan syarat transversality.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengabaikan syarat transversality, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum bifurkasi yang memuat mengabaikan syarat transversality: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada mengabaikan syarat transversality baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengabaikan syarat transversality diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengabaikan syarat transversality, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum bifurkasi. Ruang subbab sebelumnya ("Tertukar jenis bifurkasi") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tertukar jenis bifurkasi" sebagai bekal masuk; tanpa bekal itu, mengabaikan syarat transversality kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum bifurkasi</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum bifurkasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum bifurkasi yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum bifurkasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengabaikan syarat transversality") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan syarat transversality" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian kesalahan umum bifurkasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggeser parameter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam kesalahan umum bifurkasi</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggeser parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — latihan menggeser parameter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggeser parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggeser parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum bifurkasi yang memuat latihan menggeser parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada latihan menggeser parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggeser parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggeser parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum bifurkasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian kesalahan umum bifurkasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa perubahan jenis titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum bifurkasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam kesalahan umum bifurkasi</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa perubahan jenis titik dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum bifurkasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa perubahan jenis titik bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa perubahan jenis titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum bifurkasi diambil kasus yang memuat memeriksa perubahan jenis titik, lalu memeriksa perubahan jenis titik dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa perubahan jenis titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa perubahan jenis titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum bifurkasi. Ruang subbab sebelumnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggeser parameter" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum bifurkasi untuk dipakai pada bab berikutnya, "Latihan saddle-node". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum bifurkasi dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 13 membedah tiga kekeliruan paling sering muncul dalam analisis bifurkasi (salah menghitung r_c, tertukar jenis, mengabaikan syarat transversality) beserta cara memperbaikinya.</p>
+<details>
+<summary><h3>A. Salah menentukan nilai kritis</h3></summary>
+<p><strong>Catatan:</strong> Mengidentifikasi kekeliruan aljabar saat menyelesaikan f(x; r) = 0 dan f'(x; r) = 0 secara tidak serentak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mencegah kesalahan memakai turunan pertama saja atau salah tanda konstanta.</p>
+<h4>Poin bahasan</h4><p>Wajib sistem simultan: f(x_c; r_c) = 0 DAN f'(x_c; r_c) = 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Menyelesaikan f' = 0 hanya memberi koordinat x_c; r_c baru didapat setelah x_c dimasukkan kembali ke f = 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu lakukan uji balik: substitusikan (x_c, r_c) yang ditemukan ke persamaan f awal dan f'.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada f(x; r) = r - 4x + x^2: f' = -4 + 2x = 0 -&gt; x_c = 2. Kesalahan umum: mengira r_c = 2! Nilai benar: r_c - 4(2) + 4 = 0 -&gt; r_c = 4. Cek balik: f(2; 4) = 4 - 8 + 4 = 0 (cocok!). Latihan: Temukan nilai r_c yang benar untuk f(x; r) = r + 6x + x^2! Kunci: x_c = -3; r_c - 18 + 9 = 0 -&gt; r_c = 9.</p>
+<h4>Batas Cakupan</h4><p>Pencegahan salah hitung r_c lewat uji balik.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 13 menuju kesalahan tertukar jenis di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menganggap nilai x_c otomatis sama dengan nilai kritis r_c.</p>
+</details>
+<details>
+<summary><h3>B. Tertukar jenis bifurkasi</h3></summary>
+<p><strong>Catatan:</strong> Membedakan jebakan visual ketika dua cabang tampak serupa atau ketika f(x; r) ditulis dalam bentuk terfaktor tidak baku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memisahkan transkritikal dari saddle-node maupun garpu meski ada pergeseran koordinat.</p>
+<h4>Poin bahasan</h4><p>Pergeseran u = x - x_c dan mu = r - r_c membawa sistem ke bentuk normal standar.</p>
+<h4>Definisi &amp; notasi</h4><p>Jangan menilai jenis bifurkasi dari bentuk mentah sebelum menggeser pusat koordinat ke (x_c, r_c)!</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis x = x_c + u dan r = r_c + mu, ekspansi fungsi dalam u dan mu, lalu baca suku orde terendahnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada dx/dt = (x - 1)(r - x - 1) di (x_c, r_c) = (1, 2): substitusi x = 1 + u, r = 2 + mu menghasilkan du/dt = u(mu - u) = mu u - u^2 -&gt; jelas TRANSKRITIKAL! Latihan: Jika dx/dt = (x - 2)(r - (x - 2)^2), jenis bifurkasi apa di (2, 0)? Kunci: Ganti u = x - 2 -&gt; du/dt = ru - u^3 (PITCHFORK SUPERKRITIS).</p>
+<h4>Batas Cakupan</h4><p>Trik normalisasi koordinat lokal u = x - x_c.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pengabaian syarat transversality di Subbab C. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Langsung menebak jenis bifurkasi tanpa menggeser titik asal ke (x_c, r_c).</p>
+</details>
+<details>
+<summary><h3>C. Mengabaikan syarat transversality</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan mengapa nilai eigen yang hanya menyentuh nol atau sumbu imajiner tanpa menyeberang gagal menghasilkan bifurkasi baku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengenali kegagalan transversality baik di 1D (f_r = 0 tanpa perpotongan) maupun 2D (alpha'(mu_c) = 0).</p>
+<h4>Poin bahasan</h4><p>Contoh gagal 1D: dx/dt = r^2 + x^2 (untuk r != 0 tidak ada akar; di r = 0 hanya satu titik). Contoh gagal Hopf: tr J = -2 mu^2.</p>
+<h4>Definisi &amp; notasi</h4><p>Syarat transversality memastikan kurva parameter menembus batas hiperbolik, bukan sekadar menyinggungnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa tanda di kiri dan kanan r_c (r_c - 0,01 dan r_c + 0,01) serta turunan terhadap parameter.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada dx/dt = r^2 - x^2: untuk r = -1 ada 2 titik (+/- 1), di r = 0 ada 1 titik, untuk r = +1 ada 2 titik (+/- 1) dengan kestabilan yang SAMA PERSIS (+1 stabil, -1 tak stabil)! Ini melanggar transversality saddle-node (f_r = 2r = 0 di r = 0). Latihan: Apakah tr J = mu^2 - 0,5, det J = 1 mengalami Hopf di mu = sqrt(0,5)? Kunci: Ya, karena alpha'(mu) = mu = sqrt(0,5) != 0!</p>
+<h4>Batas Cakupan</h4><p>Audit syarat transversality pada 1D dan 2D.</p>
+<h4>Keterkaitan</h4><p>Menuju SOP perbaikan kesalahan di Subbab D. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap akar persamaan tr J = 0 pasti menghasilkan bifurkasi Hopf.</p>
+</details>
+<details>
+<summary><h3>D. Cara memperbaiki</h3></summary>
+<p><strong>Catatan:</strong> Menyusun ceklis 4 langkah wajib sebelum menetapkan putusan jenis dan lokasi bifurkasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memperbaiki analisis bifurkasi yang meragukan secara sistematis.</p>
+<h4>Poin bahasan</h4><p>Ceklis: (1) uji balik f=0 &amp; f'=0/tr J=0; (2) cek det J &gt; 0 untuk Hopf; (3) geser u = x - x_c; (4) uji kedua sisi r_c +/- eps.</p>
+<h4>Definisi &amp; notasi</h4><p>Keempat langkah menangkap seluruh sumber salah hitung dan salah klasifikasi utama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan keempat langkah secara berurutan setiap kali menyelesaikan soal atau model baru.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh koreksi: Seorang siswa mengira J = [[mu, 1], [1, -mu]] mengalami Hopf di mu = 0 karena tr J = 0. Langkah (2) langsung menggugurkannya: det J = -mu^2 - 1 = -1 &lt; 0 di mu = 0 (titik pelana, bukan fokus!). Latihan: Apa syarat tanda elemen (1,2) dan (2,1) agar det J &gt; 0 di mu = 0? Kunci: Hasil kalinya harus negatif (misal +1 dan -1 sehingga det J = +1 &gt; 0).</p>
+<h4>Batas Cakupan</h4><p>SOP validasi empat langkah analisis bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Melewatkan langkah (4) uji dua sisi r_c - eps dan r_c + eps.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih deteksi kesalahan pada model jebakan dx/dt = r^2 + x^2 dan dx/dt = r + x^3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membuktikan mengapa kedua model jebakan itu bukan saddle-node standar.</p>
+<h4>Poin bahasan</h4><p>Pada f(x; r) = r^2 + x^2: untuk r != 0, f &gt; 0 selalu. Pada f(x; r) = r + x^3: f'(x) = 3x^2 &gt;= 0 selalu.</p>
+<h4>Definisi &amp; notasi</h4><p>Uji langsung pada r = -1 dan r = +1 selalu membongkar kasus jebakan dalam beberapa detik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan r = -1, r = 0, r = +1 dan gambar tanda panah garis fase.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk dx/dt = r + x^3: r = -1 -&gt; satu titik tak stabil x* = +1 (f' = +3); r = 0 -&gt; x* = 0 (f' = 0, masih tak stabil); r = +1 -&gt; satu titik tak stabil x* = -1 (f' = +3). Potret fase tidak berubah! Latihan: Hitung jumlah akar riil dx/dt = r^2 + x^2 saat r = -2 dan r = +2! Kunci: Nol akar pada keduanya.</p>
+<h4>Batas Cakupan</h4><p>Latihan identifikasi kasus non-bifurkasi.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab F. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Memaksakan label 'saddle-node' pada setiap fungsi yang memiliki f(0; 0) = f_x(0; 0) = 0.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa kelengkapan konfirmasi perubahan kestabilan lokal di kedua sisi titik kritis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membedakan nilai eigen nol degenerat dari perubahan jenis titik yang sah.</p>
+<h4>Poin bahasan</h4><p>Syarat akhir sah: jenis/jumlah titik setimbang atau siklus batas di r_c - eps berbeda secara topologis dari r_c + eps.</p>
+<h4>Definisi &amp; notasi</h4><p>Ekuivalensi topologis memastikan tidak ada perubahan palsu akibat sekadar pergeseran skala koordinat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan ringkasan (jumlah titik stabil, tak stabil, siklus stabil, siklus tak stabil) di kedua sisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada transkritikal dx/dt = rx - x^2, di r = -1 titik x = 0 stabil; di r = +1 titik x = 0 tak stabil (tanda f'(0) berubah dari -1 ke +1!). Ini perubahan sah. Latihan: Mengapa perubahan kestabilan pada dx/dt = r^2 x tidak sah sebagai transkritikal? Kunci: Karena di r = -1 maupun r = +1, f'(0) = r^2 = +1 &gt; 0 (keduanya sama-sama tak stabil).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 13 menuju paket latihan saddle-node di Bab 14.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 13 menuju paket latihan bifurkasi saddle-node di Bab 14. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Hanya mengecek nilai di r = r_c tanpa membandingkan r_c - eps dan r_c + eps.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan saddle-node</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui soal satu parameter; Soal dua parameter; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan saddle-node sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal satu parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu parameter secara tepat dalam rangkaian latihan saddle-node. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal satu parameter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal satu parameter dalam latihan saddle-node</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal satu parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — soal satu parameter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan saddle-node. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal satu parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal satu parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan saddle-node yang memuat soal satu parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada soal satu parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal satu parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal satu parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan saddle-node. Ruang subbab berikutnya ("Soal dua parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu parameter meletakkan bekal bagi seluruh rangkaian latihan saddle-node. Ke depan, hasilnya diteruskan ke "Soal dua parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal dua parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua parameter secara tepat dalam rangkaian latihan saddle-node. Pada akhir subbab, pembaca sanggup membedakan soal dua parameter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan saddle-node.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua parameter dalam latihan saddle-node</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — soal dua parameter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan saddle-node. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan saddle-node yang memuat soal dua parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada soal dua parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan saddle-node. Ruang subbab sebelumnya ("Soal satu parameter") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu parameter" sebagai bekal masuk; tanpa bekal itu, soal dua parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan saddle-node. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan saddle-node.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan saddle-node</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan saddle-node umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan saddle-node diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan saddle-node dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal dua parameter") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua parameter" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan saddle-node dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan saddle-node. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan saddle-node.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan saddle-node</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan saddle-node. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan saddle-node yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan saddle-node dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian latihan saddle-node. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa perubahan jenis titik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam latihan saddle-node</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa perubahan jenis titik sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan saddle-node. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa perubahan jenis titik diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa perubahan jenis titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa perubahan jenis titik dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada memeriksa perubahan jenis titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa perubahan jenis titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa perubahan jenis titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan saddle-node. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan saddle-node untuk dipakai pada bab berikutnya, "Latihan Hopf". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa perubahan jenis titik sebagai bahan mentahnya.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 14 menyediakan paket latihan terstruktur untuk menguasai bifurkasi saddle-node satu parameter, dua parameter, soal campuran, dan pembahasan lengkap.</p>
+<details>
+<summary><h3>A. Soal satu parameter</h3></summary>
+<p><strong>Catatan:</strong> Tiga soal menentukan (x_c, r_c) dan sisi kemunculan dua titik setimbang pada sistem 1D.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil menyelesaikan f = f' = 0 secara cepat dan memeriksa kestabilan kedua cabang.</p>
+<h4>Poin bahasan</h4><p>Soal 1: dx/dt = r + x^2 - 2x. Soal 2: dx/dt = r - x^2 + 6x. Soal 3: dx/dt = r + x - ln(x+1) (x &gt; -1).</p>
+<h4>Definisi &amp; notasi</h4><p>Ketiganya merupakan variasi saddle-node dengan pergeseran pusat maupun fungsi non-polinomial.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan f' = 0 -&gt; x_c, substitusi ke f = 0 -&gt; r_c, lalu uji nilai f pada satu sisi r_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Penyelesaian Soal 1: f' = 2x - 2 = 0 -&gt; x_c = 1; r_c + 1 - 2 = 0 -&gt; r_c = 1. Untuk r &lt; 1 muncul dua akar! Latihan: Selesaikan Soal 2 dan Soal 3 secara mandiri sebelum membuka Subbab D! Kunci: Soal 2: x_c = 3, r_c = -9 (dua akar di r &gt; -9). Soal 3: f' = 1 - 1/(x+1) = 0 -&gt; x_c = 0, r_c = 0 (dua akar di r &gt; 0).</p>
+<h4>Batas Cakupan</h4><p>Latihan dasar saddle-node satu parameter.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 14 menuju soal dua parameter di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa domain x &gt; -1 pada fungsi logaritma Soal 3.</p>
+</details>
+<details>
+<summary><h3>B. Soal dua parameter</h3></summary>
+<p><strong>Catatan:</strong> Menentukan kurva batas saddle-node pada bidang dua parameter (a, b) untuk model dx/dt = a - b x + x^2.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengeliminasi x untuk memperoleh persamaan parabola batas pada bidang (a, b).</p>
+<h4>Poin bahasan</h4><p>f(x) = x^2 - bx + a; f'(x) = 2x - b = 0 -&gt; x_c = b/2.</p>
+<h4>Definisi &amp; notasi</h4><p>Kurva batas saddle-node pada kuadratik bertepatan tepat dengan syarat diskriminan b^2 - 4a = 0!</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi x_c = b/2 ke f(x_c) = 0 lalu gambarkan parabola a = b^2 / 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari a - b(b/2) + b^2/4 = 0 didapat a = b^2 / 4. Wilayah dua akar adalah a &lt; b^2/4; wilayah nol akar adalah a &gt; b^2/4. Latihan: Apakah titik (a, b) = (3, 4) memiliki dua titik setimbang? Kunci: b^2/4 = 16/4 = 4; karena a = 3 &lt; 4, ya ada 2 titik setimbang (x* = 1 stabil, x* = 3 tak stabil)!</p>
+<h4>Batas Cakupan</h4><p>Latihan pemetaan parabola batas pada bidang (a, b).</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Strogatz (2024), Ch. 3.6.</p>
+<h4>Kesalahan umum</h4><p>Salah tanda ketidaksamaan antara wilayah 2 akar dan 0 akar.</p>
+</details>
+<details>
+<summary><h3>C. Soal campuran</h3></summary>
+<p><strong>Catatan:</strong> Memilih mana di antara tiga persamaan yang benar-benar mengalami saddle-node, lalu menghitung ambang kritisnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyaring sistem transkritikal dan non-bifurkasi dari saddle-node.</p>
+<h4>Poin bahasan</h4><p>A: dx/dt = rx - 2x^2. B: dx/dt = r + 4x - x^2. C: dx/dt = r - 2x - x^3.</p>
+<h4>Definisi &amp; notasi</h4><p>Gunakan uji cepat f' = 0 dan tanda f_r.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji masing-masing: apakah f' memiliki akar riil dan apakah f_r != 0 di akar tersebut?</p>
+<h4>Contoh &amp; latihan</h4><p>Cek A: di (0, 0), f_r = 0 -&gt; transkritikal (bukan SN). Cek C: f' = -2 - 3x^2 &lt; 0 selalu -&gt; tak ada bifurkasi. Cek B: f' = 4 - 2x = 0 -&gt; x_c = 2, r_c = -4, f_r = 1 != 0 -&gt; SADDLE-NODE! Latihan: Hitung kedua titik setimbang model B saat r = 5! Kunci: 5 + 4x - x^2 = 0 -&gt; x^2 - 4x - 5 = 0 -&gt; x* = 5 (stabil) dan x* = -1 (tak stabil).</p>
+<h4>Batas Cakupan</h4><p>Latihan pembedaan saddle-node dari model pengecoh.</p>
+<h4>Keterkaitan</h4><p>Menuju pembahasan langkah demi langkah di Subbab D. Sumber: Strogatz (2024), Ch. 3.1-3.2.</p>
+<h4>Kesalahan umum</h4><p>Memaksakan perhitungan saddle-node pada model C yang turunannya selalu negatif.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan</h3></summary>
+<p><strong>Catatan:</strong> Pembahasan verifikasi lengkap untuk ketiga soal Subbab A sampai C menggunakan uji balik dan tanda f''(x_c).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu mengaudit sendiri ketelitian hitungan tanpa bergantung pada kunci singkat.</p>
+<h4>Poin bahasan</h4><p>Verifikasi: f(x_c; r_c) = 0, f'(x_c; r_c) = 0, f''(x_c) != 0, f_r(x_c; r_c) != 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada Soal 3 (ln), f''(x) = 1/(x+1)^2 = +1 &gt; 0 di x_c = 0 sehingga kurva berbentuk mangkuk terbuka ke atas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa kedua sisi r_c untuk memastikan jumlah akar berubah tepat dari 0 ke 2.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Soal 3 saat r = 0: f(x) = x - ln(x+1) &gt;= 0 (hanya nol di x = 0). Saat r = -0,1: f(0) = -0,1 &lt; 0 sedangkan f(-0,5) ≈ +0,19 &gt; 0 dan f(1) ≈ +0,21 &gt; 0 -&gt; jadi 2 akar lahir untuk r &lt; 0! Catatan koreksi penting: bila fungsi adalah r + x - ln(x+1), dua akar lahir pada r &lt; 0 (karena f_r=+1 dan f''=+1 sama tanda!). Latihan: Mengapa uji numerik di r = -0,1 sangat penting? Kunci: Untuk menangkap kesalahan tanda sisi kemunculan dua akar dengan segera.</p>
+<h4>Batas Cakupan</h4><p>Koreksi teliti arah sisi dua akar via uji numerik.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Melewatkan uji numerik di satu titik sampel sehingga keliru tanda &gt; atau &lt; untuk sisi dua akar.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memastikan bahwa pada setiap soal saddle-node di Bab 14, dua titik yang lahir selalu terdiri dari 1 stabil dan 1 tak stabil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memeriksa tanda f'(x*) untuk x_c - delta dan x_c + delta.</p>
+<h4>Poin bahasan</h4><p>Karena f''(x_c) != 0, f'(x) bersifat linier lokal f'(x_c + delta) ≈ f''(x_c) * delta.</p>
+<h4>Definisi &amp; notasi</h4><p>Maka di satu sisi akar selalu bernilai negatif (stabil) dan di sisi lain positif (tak stabil).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji x* pada Soal 2 saat r = 0 (x^2 - 6x = 0 -&gt; x = 0 dan x = 6).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Soal 2 (f = r - x^2 + 6x), f'(x) = -2x + 6. Saat r = 0: x* = 0 memberi f'(0) = +6 &gt; 0 (tak stabil); x* = 6 memberi f'(6) = -6 &lt; 0 (stabil). Latihan: Sebutkan pasangan kestabilan pada Soal 1 saat r = 0 (x^2 - 2x = 0 -&gt; x = 0 dan x = 2)! Kunci: Pada f(x) = x^2 - 2x, f'(x) = 2x - 2, sehingga x* = 0 stabil (f'(0) = -2) dan x* = 2 tak stabil (f'(2) = +2).</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 14 menuju paket latihan Hopf di Bab 15.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 14 menuju paket latihan bifurkasi Hopf di Bab 15. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Salah menyimpulkan kedua akar baru sama-sama stabil.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Latihan Hopf</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui soal fokus menjadi siklus; Soal penentuan kritis; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan Hopf sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal fokus menjadi siklus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal fokus menjadi siklus secara tepat dalam rangkaian latihan Hopf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal fokus menjadi siklus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal fokus menjadi siklus dalam latihan Hopf</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal fokus menjadi siklus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (soal fokus menjadi siklus) diurai lebih dulu, sebab kekeliruan pada latihan Hopf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal fokus menjadi siklus diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal fokus menjadi siklus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal fokus menjadi siklus dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada soal fokus menjadi siklus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal fokus menjadi siklus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal fokus menjadi siklus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan Hopf. Ruang subbab berikutnya ("Soal penentuan kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal fokus menjadi siklus meletakkan bekal bagi seluruh rangkaian latihan Hopf. Ke depan, hasilnya diteruskan ke "Soal penentuan kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal fokus menjadi siklus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal penentuan kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal penentuan kritis secara tepat dalam rangkaian latihan Hopf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal penentuan kritis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal penentuan kritis dalam latihan Hopf</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal penentuan kritis sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (soal penentuan kritis) diurai lebih dulu, sebab kekeliruan pada latihan Hopf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal penentuan kritis diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal penentuan kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal penentuan kritis dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada soal penentuan kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal penentuan kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal penentuan kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan Hopf. Ruang subbab sebelumnya ("Soal fokus menjadi siklus") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal fokus menjadi siklus" sebagai bekal masuk; tanpa bekal itu, soal penentuan kritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal penentuan kritis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan Hopf. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan Hopf</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Hopf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Hopf yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Hopf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal penentuan kritis") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal penentuan kritis" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan Hopf. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Hopf.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan Hopf</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan Hopf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Hopf diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan Hopf. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan Hopf dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan Hopf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan Hopf</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada latihan Hopf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Hopf yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Hopf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Hopf untuk dipakai pada bab berikutnya, "Soal cerita perubahan perilaku model". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 15 menyajikan paket latihan bifurkasi Hopf 2D: menguji transisi fokus ke siklus, menghitung nilai kritis mu_c dari trace/determinan, serta soal campuran.</p>
+<details>
+<summary><h3>A. Soal fokus menjadi siklus</h3></summary>
+<p><strong>Catatan:</strong> Mengevaluasi perubahan titik fokus menjadi siklus batas stabil pada sistem polar dr/dt = (mu - 2)r - r^3; dtheta/dt = 3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menentukan nilai mu_c, jenis kestabilan titik asal di kedua sisi, serta amplitudo dan periode osilasi.</p>
+<h4>Poin bahasan</h4><p>mu_c = 2; untuk mu &gt; 2: r* = sqrt(mu - 2), periode T = 2 pi / 3.</p>
+<h4>Definisi &amp; notasi</h4><p>Laju rotasi sudut dtheta/dt = 3 konstan menentukan periode siklus yang lahir di mu_c = 2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan dr/dt = 0 untuk r &gt;= 0 lalu cek tanda d(dr/dt)/dr di r = 0 dan r = r*.</p>
+<h4>Contoh &amp; latihan</h4><p>Saat mu = 1: r = 0 fokus stabil (turunan -1). Saat mu = 6: r = 0 fokus tak stabil (turunan +4) dan siklus batas stabil muncul di r* = sqrt(6 - 2) = 2 dengan periode T = 2 pi / 3 ≈ 2,09! Latihan: Pada mu berapa jari-jari siklus batas mencapai r* = 3? Kunci: sqrt(mu - 2) = 3 -&gt; mu = 11.</p>
+<h4>Batas Cakupan</h4><p>Latihan sistem polar Hopf superkritis.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 15 menuju penentuan kritis sistem Kartesius di Subbab B. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira periode osilasi bergantung pada nilai mu padahal dtheta/dt = 3 konstan.</p>
+</details>
+<details>
+<summary><h3>B. Soal penentuan kritis</h3></summary>
+<p><strong>Catatan:</strong> Menentukan nilai kritis Hopf mu_c dan frekuensi lahir omega_0 untuk sistem 2D dengan Jacobian J = [[mu - 1, -2], [3, -1]].</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menggunakan syarat tr J = 0, det J &gt; 0, dan d(tr J)/dmu != 0.</p>
+<h4>Poin bahasan</h4><p>tr J = (mu - 1) - 1 = mu - 2. det J = -(mu - 1) + 6 = 7 - mu.</p>
+<h4>Definisi &amp; notasi</h4><p>Syarat det J &gt; 0 wajib diverifikasi tepat pada nilai mu_c hasil penyelesaian tr J = 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan tr J = 0, substitusi mu_c ke det J, lalu hitung omega_0 = sqrt(det J(mu_c)).</p>
+<h4>Contoh &amp; latihan</h4><p>tr J = mu - 2 = 0 -&gt; mu_c = 2. Di mu_c = 2: det J = 7 - 2 = 5 &gt; 0 (sah!). d(tr J)/dmu = +1 != 0 (transversality terpenuhi!). Frekuensi lahir omega_0 = sqrt(5) ≈ 2,24 rad/s. Latihan: Berapa nilai eigen tepat di mu_c = 2? Kunci: lambda = +/- i sqrt(5).</p>
+<h4>Batas Cakupan</h4><p>Penentuan kritis Hopf lewat matriks Jacobian 2x2.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa tanda det J &gt; 0 di mu_c.</p>
+</details>
+<details>
+<summary><h3>C. Soal campuran</h3></summary>
+<p><strong>Catatan:</strong> Membedakan sistem yang benar-benar mengalami Hopf dari sistem dengan det J &lt; 0 pada tr J = 0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyaring kasus titik pelana dari kandidat Hopf sejati.</p>
+<h4>Poin bahasan</h4><p>Model X: J = [[mu, -4], [1, mu - 2]]. Model Y: J = [[mu, 4], [1, mu - 2]].</p>
+<h4>Definisi &amp; notasi</h4><p>Perhatikan tanda elemen off-diagonal: hasil kali negatif cenderung membuat det J &gt; 0; hasil kali positif cenderung negatif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung mu_c dari tr J = 0 pada kedua model, lalu cek det J(mu_c).</p>
+<h4>Contoh &amp; latihan</h4><p>Keduanya memiliki tr J = 2mu - 2 = 0 -&gt; mu_c = 1. Model X: di mu = 1, J = [[1, -4], [1, -1]] -&gt; det = -1 + 4 = +3 &gt; 0 (HOPF SAH, omega_0 = sqrt(3)!). Model Y: di mu = 1, J = [[1, 4], [1, -1]] -&gt; det = -1 - 4 = -5 &lt; 0 (BUKAN Hopf, titik pelana!). Latihan: Apa nilai eigen Model Y di mu = 1? Kunci: lambda^2 - 5 = 0 -&gt; lambda = +/- sqrt(5) (riil berlawanan tanda).</p>
+<h4>Batas Cakupan</h4><p>Penyaringan kandidat Hopf terhadap titik pelana.</p>
+<h4>Keterkaitan</h4><p>Menuju pembahasan lengkap di Subbab D. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan tanda positif pada hasil kali elemen off-diagonal.</p>
+</details>
+<details>
+<summary><h3>D. Pembahasan</h3></summary>
+<p><strong>Catatan:</strong> Membahas langkah verifikasi lengkap model Brusselator klasik pada titik setimbang (x*, y*) = (a, b/a) dengan a = 1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan ambang Hopf b_c = 1 + a^2 = 2 pada reaksi kimia osilator terkenal.</p>
+<h4>Poin bahasan</h4><p>dx/dt = a - (b+1)x + x^2 y; dy/dt = bx - x^2 y. Jacobian di (a, b/a): J = [[b - 1, a^2], [-b, -a^2]].</p>
+<h4>Definisi &amp; notasi</h4><p>Determinan J adalah a^2 (selalu positif untuk a &gt; 0!), sehingga tr J = b - 1 - a^2 = 0 langsung memberi Hopf!</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi a = 1 ke tr J = b - 1 - a^2 dan det J = a^2.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk a = 1: tr J = b - 2 = 0 -&gt; b_c = 2; det J = 1 &gt; 0; d(tr J)/db = +1 != 0. Maka osilasi muncul saat b &gt; 2 dengan frekuensi awal omega_0 = sqrt(1) = 1 rad/s (periode T ≈ 6,28)! Latihan: Untuk a = 3, berapa b_c dan frekuensi lahir omega_0? Kunci: b_c = 1 + 9 = 10 dan omega_0 = 3 rad/s.</p>
+<h4>Batas Cakupan</h4><p>Kajian terhitung model Brusselator klasik.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab E. Sumber: Strogatz (2024), Ch. 8.3.</p>
+<h4>Kesalahan umum</h4><p>Salah menghitung elemen J_{21} = b - 2xy menjadi b + 2xy.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mencatat ringkasan Hopf lengkap: mu_c | det J(mu_c) | omega_0 | T_0 ≈ 2pi/omega_0 | alpha'(mu_c).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terbiasa menyajikan seluruh informasi kualitatif dan kuantitatif bifurkasi Hopf sekaligus.</p>
+<h4>Poin bahasan</h4><p>Lima metrik baku per sistem Hopf.</p>
+<h4>Definisi &amp; notasi</h4><p>Menyertakan periode awal T_0 menghubungkan analisis aljabar langsung ke eksperimen osilasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rangkum hasil Subbab A, B, C (Model X), dan D dalam empat baris terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Model X: mu_c = 1 | det = 3 | omega_0 = 1,73 | T_0 = 3,63 | alpha' = +1. Brusselator (a=1): b_c = 2 | det = 1 | omega_0 = 1,00 | T_0 = 6,28 | alpha' = +0,5. Latihan: Mengapa alpha' = +0,5 pada Brusselator padahal d(tr J)/db = +1? Kunci: Karena alpha = Re(lambda) = (tr J) / 2.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 15 menuju soal cerita perubahan perilaku model di Bab 16.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 15 menuju soal cerita perubahan perilaku model di Bab 16. Sumber: Strogatz (2024), Ch. 8.2.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan nilai alpha'(mu_c) dengan d(tr J)/dmu tanpa membagi dua.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Soal cerita perubahan perilaku model</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui membaca model; Menghitung kritis; Menggambar diagram; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita perubahan perilaku model sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca model</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca model secara tepat dalam rangkaian soal cerita perubahan perilaku model. Pada akhir subbab, pembaca sanggup membedakan membaca model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita perubahan perilaku model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca model dalam soal cerita perubahan perilaku model</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca model, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (membaca model) diurai lebih dulu, sebab kekeliruan pada soal cerita perubahan perilaku model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita perubahan perilaku model yang memuat membaca model: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada membaca model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita perubahan perilaku model. Ruang subbab berikutnya ("Menghitung kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca model meletakkan bekal bagi seluruh rangkaian soal cerita perubahan perilaku model. Ke depan, hasilnya diteruskan ke "Menghitung kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung kritis secara tepat dalam rangkaian soal cerita perubahan perilaku model. Pada akhir subbab, pembaca sanggup membedakan menghitung kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita perubahan perilaku model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung kritis dalam soal cerita perubahan perilaku model</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung kritis, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (menghitung kritis) diurai lebih dulu, sebab kekeliruan pada soal cerita perubahan perilaku model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung kritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung kritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita perubahan perilaku model yang memuat menghitung kritis: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada menghitung kritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung kritis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung kritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita perubahan perilaku model. Ruang subbab sebelumnya ("Membaca model") dan subbab berikutnya ("Menggambar diagram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca model" sebagai bekal masuk; tanpa bekal itu, menghitung kritis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar diagram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung kritis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menggambar diagram</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar diagram secara tepat dalam rangkaian soal cerita perubahan perilaku model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar diagram tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar diagram dalam soal cerita perubahan perilaku model</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar diagram, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menggambar diagram — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita perubahan perilaku model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar diagram.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar diagram, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita perubahan perilaku model yang memuat menggambar diagram: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada menggambar diagram baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar diagram diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar diagram, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita perubahan perilaku model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung kritis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung kritis" sebagai bekal masuk; tanpa bekal itu, menggambar diagram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar diagram ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita perubahan perilaku model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita perubahan perilaku model</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita perubahan perilaku model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita perubahan perilaku model yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita perubahan perilaku model. Ruang subbab sebelumnya ("Menggambar diagram") dan subbab berikutnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar diagram" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggeser parameter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggeser parameter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggeser parameter secara tepat dalam rangkaian soal cerita perubahan perilaku model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggeser parameter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggeser parameter dalam soal cerita perubahan perilaku model</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggeser parameter dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (latihan menggeser parameter) diurai lebih dulu, sebab kekeliruan pada soal cerita perubahan perilaku model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggeser parameter bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggeser parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita perubahan perilaku model diambil kasus yang memuat latihan menggeser parameter, lalu latihan menggeser parameter dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggeser parameter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggeser parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita perubahan perilaku model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggeser parameter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita perubahan perilaku model dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian soal cerita perubahan perilaku model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa perubahan jenis titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam soal cerita perubahan perilaku model</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa perubahan jenis titik, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — memeriksa perubahan jenis titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita perubahan perilaku model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa perubahan jenis titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa perubahan jenis titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita perubahan perilaku model yang memuat memeriksa perubahan jenis titik: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa perubahan jenis titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa perubahan jenis titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa perubahan jenis titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita perubahan perilaku model. Ruang subbab sebelumnya ("Latihan menggeser parameter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggeser parameter" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita perubahan perilaku model untuk dipakai pada bab berikutnya, "Menaksir ambang parameter". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 16 menerapkan analisis bifurkasi pada soal cerita pemodelan terapan: membaca persamaan, mencari nilai kritis, menggambar diagram, dan menyimpulkan rekomendasi kebijakan.</p>
+<details>
+<summary><h3>A. Membaca model</h3></summary>
+<p><strong>Catatan:</strong> Mengekstrak parameter biologis dan kebijakan dari model populasi terpanen dengan efek Allee atau logistik berproporsi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerjemahkan kalimat cerita menjadi persamaan dx/dt = f(x; E) dengan upaya panen E.</p>
+<h4>Poin bahasan</h4><p>dx/dt = 2x (1 - x/100) - E x, dengan E = laju upaya penangkapan (proporsi/tahun).</p>
+<h4>Definisi &amp; notasi</h4><p>Berbeda dengan panen konstan h (saddle-node), panen proporsional Ex memunculkan bifurkasi transkritikal!</p>
+<h4>Rumus &amp; prosedur</h4><p>Kelompokkan suku koefisien x untuk melihat ambang punah E_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Faktorkan x: dx/dt = x ((2 - E) - 0,02x). Variabel keadaan x = stok ikan; parameter kontrol E = upaya kapal tangkap. Latihan: Apa satuan dari E dan berapa nilai E = 0 berarti? Kunci: E bersatuan 1/tahun; E = 0 berarti tidak ada penangkapan sama sekali.</p>
+<h4>Batas Cakupan</h4><p>Translasi soal cerita perikanan ke bentuk matematis.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 16 menuju perhitungan nilai kritis di Subbab B. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Menulis panen proporsional sebagai konstanta -E alih-alih -Ex.</p>
+</details>
+<details>
+<summary><h3>B. Menghitung kritis</h3></summary>
+<p><strong>Catatan:</strong> Menghitung nilai kritis upaya penangkapan E_c dan titik setimbang lestari x*(E).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menurunkan ambang punah E_c = 2/tahun dan membandingkan kestabilan di kedua sisi.</p>
+<h4>Poin bahasan</h4><p>Akar x*_1 = 0 dan x*_2 = (2 - E) / 0,02 = 100 - 50E.</p>
+<h4>Definisi &amp; notasi</h4><p>Di E_c = 2, kedua cabang bertemu di x = 0 dan bertukar kestabilan (transkritikal).</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi tanda f'(x) = (2 - E) - 0,04x di kedua akar untuk E &lt; 2 dan E &gt; 2.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk E = 1 (&lt; 2): x*_1 = 0 tak stabil (f' = +1) dan x*_2 = 50 ikan stabil (f' = -1)! Untuk E = 2,5 (&gt; 2): x*_1 = 0 stabil (f' = -0,5, populasi punah!) dan x*_2 = -25 (non-fisik). Latihan: Pada E berapa hasil panen tahunan Y = E x*(E) mencapai maksimum? Kunci: Y(E) = 100E - 50E^2 maksimum di E = 1 (Y_maks = 50 ikan/tahun!).</p>
+<h4>Batas Cakupan</h4><p>Perhitungan nilai kritis dan optimasi panen lestari.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju gambar diagram di Subbab C. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Mencampuradukkan upaya maksimum lestari (E = 1) dengan ambang punah (E = 2).</p>
+</details>
+<details>
+<summary><h3>C. Menggambar diagram</h3></summary>
+<p><strong>Catatan:</strong> Menggambar diagram bifurkasi transkritikal pada bidang (E, x*) untuk E in [0, 3] dengan batas fisik x* &gt;= 0.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menandai garis miring x* = 100 - 50E dan perpotongannya dengan sumbu E di E = 2.</p>
+<h4>Poin bahasan</h4><p>Segmen fisik: E in [0, 2) -&gt; x* = 100 - 50E padat, x* = 0 putus-putus; E &gt; 2 -&gt; x* = 0 padat.</p>
+<h4>Definisi &amp; notasi</h4><p>Cabang negatif x* &lt; 0 dapat digambar tipis/putus-putus atau diberi keterangan 'non-fisik'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Plot tiga titik bantu (0, 100), (1, 50), dan (2, 0) untuk garis cabang lestari.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari (0, 100) turun lurus ke (2, 0) dengan garis padat. Di E &gt; 2, garis mendatar x* = 0 menjadi padat. Titik (2, 0) diberi tanda 'Bifurkasi Transkritikal'. Latihan: Berapa sisa margin keamanan upaya bila pengelola menetapkan E = 1,6? Kunci: 2,0 - 1,6 = 0,4/tahun (stok tersisa 20 ikan).</p>
+<h4>Batas Cakupan</h4><p>Konstruksi diagram bifurkasi untuk soal cerita terapan.</p>
+<h4>Keterkaitan</h4><p>Menuju penarikan kesimpulan di Subbab D. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Menggambar cabang x* = 100 - 50E tetap padat saat E &gt; 2.</p>
+</details>
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan rekomendasi kebijakan berdasarkan perbandingan panen proporsional (transkritikal) vs panen konstan (saddle-node).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa kuota berbasis persentase E jauh lebih aman terhadap kepunahan mendadak.</p>
+<h4>Poin bahasan</h4><p>Pada panen proporsional: stok turun mulus ke 0 (tanpa lompatan jatuh mendadak!).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada panen konstan h = 50: tidak ada peringatan saat h sedikit melebihi 50 karena langsung runtuh lewat saddle-node!</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat pemulihan ketika E diturunkan dari 2,1 ke 1,5 terhadap ketika h diturunkan dari 55 ke 45.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika E dinaikkan ke 2,1 lalu diturunkan kembali ke 1,5, populasi (selama belum tepat 0 mutlak) dapat tumbuh kembali menuju x* = 25 secara mulus. Sebaliknya, pada kuota tetap h = 55 yang meruntuhkan populasi di bawah ambang, menurunkan h ke 45 mungkin sudah terlambat! Latihan: Mengapa panen proporsional lebih mudah dipulihkan? Kunci: Karena tidak ada lipatan saddle-node maupun histeresis.</p>
+<h4>Batas Cakupan</h4><p>Perbandingan kebijakan manajemen sumber daya.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan menggeser parameter di Subbab E. Sumber: Strogatz (2024), Ch. 3.1-3.2.</p>
+<h4>Kesalahan umum</h4><p>Menyarankan kuota tetap tepat di Y_maks = 50 tanpa mempertimbangkan fluktuasi alam.</p>
+</details>
+<details>
+<summary><h3>E. Latihan menggeser parameter</h3></summary>
+<p><strong>Catatan:</strong> Melatih analisis efek pergeseran laju pertumbuhan intrinsik dari r = 2 menjadi r = 1,5 akibat perubahan iklim.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung ulang E_c dan Y_maks pada kondisi lingkungan memburuk.</p>
+<h4>Poin bahasan</h4><p>dx/dt = 1,5x (1 - x/100) - Ex.</p>
+<h4>Definisi &amp; notasi</h4><p>Penurunan r secara langsung memperkecil ambang punah E_c dan hasil panen maksimum.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ulangi pemfaktoran x dan cari nilai baru E_c = r.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambang baru E_c = 1,5/tahun (turun 25%!). Jika kebijakan lama E = 1,6 dipertahankan, kini E = 1,6 &gt; E_c = 1,5 sehingga populasi langsung menuju punah! Latihan: Berapa E optimal baru dan Y_maks barunya? Kunci: x*(E) = 100(1,5 - E)/1,5; Y_maks di E = 0,75 -&gt; x* = 50 -&gt; Y_maks = 37,5 ikan/tahun.</p>
+<h4>Batas Cakupan</h4><p>Analisis sensitivitas ambang terhadap perubahan lingkungan.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab F. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Mempertahankan kuota E lama meski laju pertumbuhan r sudah turun.</p>
+</details>
+<details>
+<summary><h3>F. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memeriksa syarat bahwa penurunan r tetap mempertahankan jenis bifurkasi transkritikal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memverifikasi bahwa nilai f_x, f_r, f_{xr}, f_{xx} tetap memenuhi syarat transkritikal selama r &gt; 0.</p>
+<h4>Poin bahasan</h4><p>f(x; E) = (r - E)x - (r/100)x^2 di (x_c, E_c) = (0, r).</p>
+<h4>Definisi &amp; notasi</h4><p>Karena f_{xr} diganti f_{xE} = -1 != 0 dan f_{xx} = -2r/100 != 0, jenis bifurkasi tetap transkritikal.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi turunan parsial di (0, r) untuk sebarang r &gt; 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Di (0, r): f = 0, f_x = 0, f_E = -x = 0, f_{xE} = -1 != 0, f_{xx} = -0,02r != 0. Jenis tetap transkritikal murni! Latihan: Apa yang terjadi secara matematis jika r = 0? Kunci: Model menjadi dx/dt = -Ex yang linier murni tanpa bifurkasi transkritikal.</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 16 menuju penaksiran ambang parameter di Bab 17.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 16 menuju penaksiran ambang parameter di Bab 17. Sumber: Strogatz (2024), Ch. 3.2.</p>
+<h4>Kesalahan umum</h4><p>Mengira perubahan nilai r mengubah bifurkasi transkritikal menjadi saddle-node.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Menaksir ambang parameter</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir ambang parameter sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir ambang parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir ambang parameter</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir ambang parameter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir ambang parameter diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir ambang parameter. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir ambang parameter. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir ambang parameter dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir ambang parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir ambang parameter</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir ambang parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir ambang parameter. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kewajaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir ambang parameter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir ambang parameter. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir ambang parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir ambang parameter</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir ambang parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir ambang parameter diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir ambang parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir ambang parameter dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir ambang parameter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir ambang parameter</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir ambang parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir ambang parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa perubahan jenis titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perubahan jenis titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perubahan jenis titik secara tepat dalam rangkaian menaksir ambang parameter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa perubahan jenis titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perubahan jenis titik dalam menaksir ambang parameter</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa perubahan jenis titik, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — memeriksa perubahan jenis titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir ambang parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa perubahan jenis titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa perubahan jenis titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir ambang parameter yang memuat memeriksa perubahan jenis titik: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa perubahan jenis titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa perubahan jenis titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa perubahan jenis titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir ambang parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa perubahan jenis titik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir ambang parameter untuk dipakai pada bab berikutnya, "Kajian kasus ambang populasi panen". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<p><strong>Catatan:</strong> Bab 17 menyajikan teknik menaksir ambang parameter kritis ketika persamaan f(x; r) = 0 tidak dapat diselesaikan secara tertutup dengan aljabar sederhana.</p>
+<details>
+<summary><h3>A. Contoh pembanding</h3></summary>
+<p><strong>Catatan:</strong> Menaksir nilai kritis r_c pada persamaan transendental dx/dt = r + x - sin(2x) melalui metode analitik eksak dan uji titik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memanfaatkan turunan pertama f'(x) = 1 - 2 cos(2x) = 0 untuk mendapatkan lokasi persis.</p>
+<h4>Poin bahasan</h4><p>f'(x) = 1 - 2 cos(2x) = 0 -&gt; cos(2x) = 0,5 -&gt; 2x = +/- pi/3 -&gt; x_c = +/- pi/6 ≈ +/- 0,5236.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk persamaan transendental yang bisa diturunkan langsung, x_c eksak memberi r_c yang sangat teliti.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung x_c, evaluasi sin(2x_c) = sin(pi/3) = sqrt(3)/2 ≈ 0,8660, lalu cari r_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada x_c = +pi/6 ≈ 0,5236: r_c = sin(pi/3) - pi/6 ≈ 0,8660 - 0,5236 = +0,3424. Pada x_c = -pi/6: r_c = -0,3424! Latihan: Berapa banyak titik setimbang saat r = 0 dan r = 0,5? Kunci: r = 0 (di antara -0,3424 dan +0,3424) -&gt; 3 titik; r = 0,5 -&gt; 1 titik.</p>
+<h4>Batas Cakupan</h4><p>Taksiran presisi tinggi pada sistem trigonometri.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 17 menuju pemeriksaan kewajaran di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Memakai radian dan derajat secara tercampur saat menghitung x_c - sin(2x_c).</p>
+</details>
+<details>
+<summary><h3>B. Memeriksa kewajaran</h3></summary>
+<p><strong>Catatan:</strong> Memverifikasi taksiran r_c dengan mengevaluasi tanda f(x; r) di sekitar x_c pada dua nilai r yang mengapit r_c.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu melakukan uji apit (bracketing check) untuk memastikan tidak ada salah hitung desimal.</p>
+<h4>Poin bahasan</h4><p>Uji r = 0,30 (&lt; 0,3424) dan r = 0,40 (&gt; 0,3424) pada x = 0,5236.</p>
+<h4>Definisi &amp; notasi</h4><p>Tepat di x_c, pergeseran kecil r mengubah tanda nilai ekstrem lokal f(x_c; r) dari negatif ke positif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi f(0,5236; 0,30) dan f(0,5236; 0,40).</p>
+<h4>Contoh &amp; latihan</h4><p>Di x = 0,5236 (sin(2x) = 0,8660): saat r = 0,30, f = 0,30 + 0,5236 - 0,8660 = -0,0424 &lt; 0 (memotong sumbu x dua kali di dekat sana!). Saat r = 0,40, f = +0,0576 &gt; 0 (seluruh lembah sudah di atas sumbu x!). Jadi 0,30 &lt; r_c &lt; 0,40 terbukti sah! Latihan: Jika seseorang menaksir r_c = 0,50, bagaimana uji apit langsung menangkap kesalahannya? Kunci: Pada r = 0,40 lembah sudah bernilai positif, mustahil r_c sebesar 0,50.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi apit (bracketing) ambang parameter.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menerima hasil numerik r_c tanpa mengecek tanda f(x_c) di kiri dan kanan r_c.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menentukan margin keamanan praktis saat data lapangan memiliki ketidakpastian estimasi parameter sebesar plus-minus 10%.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu membandingkan selisih r_operasi - r_c terhadap ketidakpastian pengukuran.</p>
+<h4>Poin bahasan</h4><p>Margin aman efektif: |r_operasi - r_c| &gt; Delta_r_ukur.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila r_c sendiri ditaksir dengan ketidakpastian 0,05, titik operasi tidak boleh diletakkan kurang dari 0,05 dari r_c.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis selang taksiran r_c +/- Delta_r dan tetapkan batas operasi konservatif.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika r_c = 0,34 +/- 0,05 (rentang 0,29 sampai 0,39), maka batas operasi aman (untuk tetap berada di bawah r_c) harus dijaga di r &lt;= 0,25, bukan 0,33! Latihan: Pada kasus model panen MSY = 200 +/- 20 ikan/tahun, berapa kuota aman konservatif? Kunci: Maksimal sekitar 160-170 ikan/tahun agar tetap jauh di bawah batas bawah 180.</p>
+<h4>Batas Cakupan</h4><p>Penetapan batas operasi konservatif dengan ketidakpastian.</p>
+<h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan batas operasi aman dengan angka estimasi titik r_c.</p>
+</details>
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Mendokumentasikan taksiran ambang dalam format: Model | x_c | r_c | Uji Apit | Rekomendasi Margin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca terampil menyusun catatan verifikasi taksiran yang bisa diaudit ulang.</p>
+<h4>Poin bahasan</h4><p>Lima kolom ringkasan penaksiran ambang.</p>
+<h4>Definisi &amp; notasi</h4><p>Mencantumkan hasil uji apit membuktikan bahwa r_c telah diuji secara numerik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi kelima kolom menggunakan hasil Subbab A sampai C.</p>
+<h4>Contoh &amp; latihan</h4><p>Model: r + x - sin(2x) | x_c = 0,5236 | r_c = 0,3424 | Apit: f(x_c; 0,30) = -0,0424, f(x_c; 0,40) = +0,0576 | Batas aman &lt; 0,29. Latihan: Sebutkan satu satuan wajib yang harus dicatat saat memakai sin(2x_c)! Kunci: Radian.</p>
+<h4>Batas Cakupan</h4><p>Format dokumentasi penaksiran ambang kritis.</p>
+<h4>Keterkaitan</h4><p>Menuju pemeriksaan perubahan jenis titik di Subbab E. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Melaporkan angka r_c tanpa menyertakan nilai fungsi uji apitnya.</p>
+</details>
+<details>
+<summary><h3>E. Memeriksa perubahan jenis titik</h3></summary>
+<p><strong>Catatan:</strong> Memastikan jenis bifurkasi di kedua titik r_c = +/- 0,3424 memang merupakan saddle-node (f''(x_c) != 0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menghitung turunan kedua f''(x) = 4 sin(2x) untuk memverifikasi kelengkungan.</p>
+<h4>Poin bahasan</h4><p>f''(x) = 4 sin(2x); di x_c = +pi/6, f'' = +2 sqrt(3) ≈ +3,464 &gt; 0.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena f''(x_c) != 0 dan f_r = +1 != 0, kedua titik kritis adalah saddle-node murni.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi f'' pada kedua akar x_c = +/- pi/6.</p>
+<h4>Contoh &amp; latihan</h4><p>Di x_c = +pi/6: f'' = +3,464 &gt; 0, f_r = +1 &gt; 0 -&gt; dua akar muncul untuk r &lt; +0,3424. Di x_c = -pi/6: f'' = -3,464 &lt; 0, f_r = +1 &gt; 0 -&gt; dua akar muncul untuk r &gt; -0,3424. Latihan: Konsistenkah kedua tanda ini dengan adanya 3 titik setimbang di antara -0,3424 dan +0,3424? Kunci: Ya, tepat 100% konsisten!</p>
+<h4>Batas Cakupan</h4><p>Penutup Bab 17 menuju kajian kasus ambang populasi panen di Bab 18.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 17 menuju kajian kasus terpadu ambang populasi panen di Bab 18. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Salah menurunkan d/dx [-sin(2x)] sebagai -cos(2x) tanpa faktor rantai 2.</p>
+</details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus ambang populasi panen</h2></summary>
+<p><strong>Catatan:</strong> Bab 18 mengintegrasikan seluruh konsep Buku 25 dalam satu kajian kasus utuh: mengelola populasi ikan dengan efek panen tetap h dan menganalisis ambang keruntuhan saddle-node.</p>
+<details>
+<summary><h3>A. Membaca data</h3></summary>
+<p><strong>Catatan:</strong> Membaca data estimasi laju pertumbuhan r = 0,6/tahun, daya dukung K = 800 ton, dan usulan kuota panen tetap h.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu merumuskan persamaan diferensial dB/dt = 0,6 B (1 - B/800) - h beserta batas fisik B &gt;= 0.</p>
+<h4>Poin bahasan</h4><p>dB/dt = 0,6 B - 0,00075 B^2 - h.</p>
+<h4>Definisi &amp; notasi</h4><p>Biomassa B dalam ton dan waktu t dalam tahun; seluruh analisis dibatasi pada domain fisik B &gt;= 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah model ke bentuk kuadrat standar f(B; h) = -0,00075 B^2 + 0,6 B - h.</p>
+<h4>Contoh &amp; latihan</h4><p>Data awal: r = 0,6/tahun, K = 800 ton, kuota yang diusulkan operator adalah h = 90 ton/tahun, sedangkan opsi konservatif h = 100 ton/tahun dan opsi agresif h = 130 ton/tahun. Latihan: Berapa laju pertumbuhan alami terbesar jika biomassa B = 400 ton? Kunci: 0,6(400)(1 - 0,5) = 120 ton/tahun.</p>
+<h4>Batas Cakupan</h4><p>Perumusan kasus terpadu perikanan dengan 3 opsi kuota.</p>
+<h4>Keterkaitan</h4><p>Membuka Bab 18 menuju analisis titik setimbang dan bifurkasi di Subbab B. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan koefisien 0,6/800 = 0,00075 atau membulatkannya terlalu kasar.</p>
+</details>
+<details>
+<summary><h3>B. Menganalisis</h3></summary>
+<p><strong>Catatan:</strong> Menghitung nilai kritis MSY h_c, titik setimbang, kestabilan, dan waktu pemulihan tau untuk opsi h = 90, 100, dan 130 ton/tahun.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menyelesaikan persamaan kuadrat 0,00075 B^2 - 0,6 B + h = 0 secara akurat.</p>
+<h4>Poin bahasan</h4><p>h_c = rK / 4 = 0,6(800)/4 = 120 ton/tahun di B_c = 400 ton.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk h &lt; 120, akar B = 400 +/- sqrt(160.000 - h/0,00075) memberikan dua titik setimbang (atas stabil, bawah tak stabil).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung kedua akar B*_1 dan B*_2 serta turunan f'(B*) = 0,6 - 0,0015 B* untuk ketiga opsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Opsi 1 (h = 90): 160.000 - 120.000 = 40.000 -&gt; sqrt = 200! Jadi B*_stabil = 600 ton (f' = -0,30, tau = 3,33 thn) dan B*_kritis = 200 ton (tak stabil!). Opsi 2 (h = 100): 160.000 - 133.333 = 26.667 -&gt; sqrt = 163,3 -&gt; B*_stabil = 563,3 ton (f' = -0,245, tau = 4,08 thn) dan B*_kritis = 236,7 ton. Opsi 3 (h = 130 &gt; 120): TIDAK ADA titik setimbang -&gt; stok pasti runtuh! Latihan: Berapa jarak aman dari B*_stabil ke B*_kritis pada opsi h = 90 vs h = 100? Kunci: 400 ton (h=90) vs 326,6 ton (h=100).</p>
+<h4>Batas Cakupan</h4><p>Analisis kuantitatif lengkap tiga opsi kuota panen.</p>
+<h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan risiko di Subbab C. Sumber: Strogatz (2024), Ch. 3.1.</p>
+<h4>Kesalahan umum</h4><p>Menyetujui kuota h = 130 ton/tahun karena merasa 'hanya sedikit di atas 120'.</p>
+</details>
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+<p><strong>Catatan:</strong> Menilai risiko keruntuhan dan kecepatan pulih (critical slowing down) ketiga opsi kuota dibandingkan ketidakpastian alam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu memilih opsi kuota paling bijak dengan mempertimbangkan margin aman terhadap h_c = 120.</p>
+<h4>Poin bahasan</h4><p>Margin h = 90: 30 ton (25% di bawah h_c). Margin h = 100: 20 ton (16,7% di bawah h_c).</p>
+<h4>Definisi &amp; notasi</h4><p>Opsi h = 130 ditolak mutlak; di antara 90 dan 100, h = 90 memberi waktu pulih lebih cepat dan batas bawah lebih rendah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih h_c - h, waktu pulih tau, dan toleransi gangguan stok (B*_stabil - B*_kritis).</p>
+<h4>Contoh &amp; latihan</h4><p>Bila terjadi musim buruk yang memangkas biomassa sebesar 350 ton dari titik stabil: pada h = 100, stok jatuh dari 563 ke 213 ton (&lt; 236,7 ton, sehingga RUNTUH menuju punah!). Pada h = 90, stok jatuh dari 600 ke 250 ton (&gt; 200 ton, sehingga PULIH kembali ke 600 ton!). Latihan: Berapa ton gangguan maksimum yang bisa ditahan opsi h = 90 sebelum jatuh? Kunci: 600 - 200 = 400 ton.</p>
+<h4>Batas Cakupan</h4><p>Evaluasi ketahanan ekosistem terhadap guncangan mendadak.</p>
+<h4>Keterkaitan</h4><p>Menuju penyusunan laporan eksekutif di Subbab D. Sumber: Strogatz (2024), Ch. 3.7.</p>
+<h4>Kesalahan umum</h4><p>Menilai opsi h = 90 dan h = 100 sama amannya karena sama-sama di bawah 120.</p>
+</details>
+<details>
+<summary><h3>D. Menyusun laporan</h3></summary>
+<p><strong>Catatan:</strong> Menulis laporan rekomendasi satu paragraf lengkap berisi ambang saddle-node h_c, perbandingan tiga opsi, dan usulan kuota proporsional.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca mampu menerjemahkan analisis bifurkasi menjadi saran kebijakan siap pakai.</p>
+<h4>Poin bahasan</h4><p>Rekomendasi: pilih kuota &lt;= 90 ton/tahun (atau beralih ke aturan panen proporsional E &lt;= 0,3/tahun).</p>
+<h4>Definisi &amp; notasi</h4><p>Transisi ke aturan panen proporsional menghilangkan risiko lipatan saddle-node sepenuhnya.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rangkai: (1) ambang h_c = 120 ton/thn; (2) hasil 3 opsi; (3) uji guncangan 350 ton; (4) rekomendasi akhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Laporan: 'Model logistik (r = 0,6, K = 800 ton) memiliki bifurkasi saddle-node pada MSY h_c = 120 ton/thn. Kuota 130 ton/thn dipastikan meruntuhkan stok. Kuota 100 ton/thn (tau = 4,08 thn) rentan runtuh oleh gangguan 350 ton (jatuh ke 213 &lt; 236,7 ton). Direkomendasikan kuota awal 90 ton/thn (tau = 3,33 thn, tahan gangguan hingga 400 ton) atau transisi bertahap ke panen proporsional E = 0,25-0,30/thn.' Latihan: Jika E = 0,3/thn diterapkan, berapa titik stabil barunya? Kunci: 800(0,6 - 0,3)/0,6 = 400 ton (hasil panen 120 ton/thn!)</p>
+<h4>Batas Cakupan</h4><p>Komunikasi hasil kajian bifurkasi ke pemangku kepentingan.</p>
+<h4>Keterkaitan</h4><p>Menutup dengan rangkuman akhir Buku 25 di Subbab E. Sumber: Strogatz (2024), Ch. 3.1-3.2.</p>
+<h4>Kesalahan umum</h4><p>Menyajikan laporan hanya berupa daftar angka tanpa uji skenario guncangan.</p>
+</details>
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+<p><strong>Catatan:</strong> Merangkum seluruh rangkaian Buku 25 (saddle-node, transkritikal, garpu, Hopf, diagram 1D/2D, dan kajian kasus perikanan).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Pembaca memiliki peta ringkas menyeluruh sebelum melangkah ke Buku 26 (Kekacauan Dinamik).</p>
+<h4>Poin bahasan</h4><p>Empat ikon inti: SN (f_x=0, f_r!=0), TC (f_x=f_r=0, f_{xx}!=0), PF (f_x=f_r=f_{xx}=0, f_{xxx}!=0), Hopf (tr J=0, det J&gt;0).</p>
+<h4>Definisi &amp; notasi</h4><p>Buku 25 membahas transisi antar-titik setimbang dan siklus batas; Buku 26 akan melanjutkan ke perilaku tak periodik (kekacauan).</p>
+<h4>Rumus &amp; prosedur</h4><p>Arsipkan tabel klasifikasi Bab 12 dan SOP empat langkah Bab 13 sebagai rujukan cepat.</p>
+<h4>Contoh &amp; latihan</h4><p>Ringkasan akhir Buku 25: Saddle-node (lahir-lenyap, potensi histeresis &amp; MSY 120 ton/thn); Transkritikal (tukar kestabilan, ambang laser &amp; panen proporsional); Pitchfork (simetri &amp; pematahan simetri h); Hopf (fokus -&gt; siklus batas, superkritis lembut vs subkritis berhisteresis). Latihan: Sebutkan satu alasan mengapa model 1D otonom tidak pernah menghasilkan bifurkasi Hopf! Kunci: Karena tidak memiliki sepasang nilai eigen konjugat kompleks.</p>
+<h4>Batas Cakupan</h4><p>Penutup seluruh rangkaian Bab 1 hingga Bab 18 Buku 25.</p>
+<h4>Keterkaitan</h4><p>Menutup Buku 25 dan mengantar ke Buku 26 (Kekacauan Dinamik dan Atraktor). Sumber: Strogatz (2024), Ch. 3 &amp; 8; Boyce &amp; DiPrima (2017), Ch. 9.</p>
+<h4>Kesalahan umum</h4><p>Mengira analisis bifurkasi lokal sudah cukup untuk menjelaskan dinamika kacau 3D di Buku 26.</p>
+</details>
+</details>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Analisis Bifurkasi: Saddle-Node, Transkritikal, dan Hopf" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus ambang populasi panen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus ambang populasi panen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus ambang populasi panen</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus ambang populasi panen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus ambang populasi panen yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus ambang populasi panen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus ambang populasi panen. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus ambang populasi panen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menganalisis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus ambang populasi panen</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menganalisis sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — menganalisis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus ambang populasi panen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menganalisis diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menganalisis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menganalisis dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada menganalisis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menganalisis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menganalisis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus ambang populasi panen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menganalisis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus ambang populasi panen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus ambang populasi panen</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus ambang populasi panen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus ambang populasi panen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus ambang populasi panen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus ambang populasi panen dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus ambang populasi panen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus ambang populasi panen</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus ambang populasi panen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus ambang populasi panen diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus ambang populasi panen. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus ambang populasi panen dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus ambang populasi panen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus ambang populasi panen</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus ambang populasi panen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus ambang populasi panen yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus ambang populasi panen. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Sistem Nonlinier, Stabilitas, dan Kekacauan. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan buku teks sistem dinamik nonlinier, persamaan diferensial, dan kekacauan yang dipetakan sesuai topik pada Bab 1 hingga Bab 18.</p>
+<ul>
+<li>Strogatz, S. H. (2024). <em>Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering</em> (3rd ed., Ch. 3 Bifurcations &amp; Ch. 8 Bifurcations Revisited). CRC Press / Chapman &amp; Hall.</li>
+<li>Boyce, W. E., &amp; DiPrima, R. C. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (Ch. 9 Nonlinear Differential Equations and Stability). Wiley.</li>
+</ul>
 </details>
