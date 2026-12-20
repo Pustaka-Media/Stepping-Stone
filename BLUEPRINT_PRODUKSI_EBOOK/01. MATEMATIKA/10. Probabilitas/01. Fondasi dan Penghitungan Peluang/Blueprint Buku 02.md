@@ -1,6 +1,6 @@
 <h1>Kombinatorika untuk Peluang: Permutasi dan Kombinasi</h1>
 
-<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan pembahasan pada teknik pencacahan formal untuk peluang klasik dan diskrit terbatas: aturan perkalian dan penjumlahan, diagram pohon, permutasi (linear, melingkar, unsur kembar), kombinasi (tanpa dan dengan pengulangan / stars and bars), sifat koefisien binomial, metode komplemen, perbandingan permutasi vs kombinasi, kesalahan umum overcounting/undercounting, latihan bertingkat, soal cerita pembagian hadiah, penaksiran Stirling, tabel jenis pencacahan, kajian kasus pengambilan bola, dan audit konsistensi. Aksioma Kolmogorov dan definisi ruang sampel telah dituntaskan di Buku 01; prinsip inklusi-eksklusi umum untuk banyak peristiwa, derangement penuh, serta batas atas variabel diserahkan ke Buku 03.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan pembahasan pada teknik pencacahan formal untuk peluang klasik dan diskrit terbatas: aturan perkalian dan penjumlahan, diagram pohon, permutasi (linear, melingkar, unsur kembar), kombinasi (tanpa dan dengan pengulangan / stars and bars), penempatan objek ke kotak, pemilihan dengan syarat, perhitungan besar ruang sampel, perbandingan permutasi vs kombinasi, kesalahan umum overcounting/undercounting, latihan bertingkat, soal cerita pembagian hadiah, penaksiran Stirling, tabel jenis pencacahan, kajian kasus pengambilan bola, dan audit konsistensi. Aksioma Kolmogorov dan definisi ruang sampel telah dituntaskan di Buku 01; prinsip inklusi-eksklusi umum untuk banyak peristiwa, derangement penuh, serta batas atas variabel diserahkan ke Buku 03.</p>
 
 <h2>Daftar Bab Buku 02</h2>
 <ol>
@@ -738,13 +738,13 @@
   <h4>Definisi &amp; notasi</h4><p>Swap test adalah pemeriksaan mental dengan menukar dua objek terpilih $(a, b) \to (b, a)$: jika maknanya berubah maka gunakan permutasi; jika maknanya tetap sama maka gunakan kombinasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Perbandingan langsung: $P(n, k) = k! \binom{n}{k}$, sehingga rasio perhitungan berlebih akibat mengabaikan urutan adalah tepat $k!$.</p>
   <h4>Contoh &amp; latihan</h4><p>Memilih 3 dari 10 siswa: (1) sebagai ketua, sekretaris, bendahara memberi $P(10,3) = 720$ susunan; (2) sebagai anggota tim kebersihan homogen memberi $\binom{10}{3} = 120$ tim. Latihan: uji 4 kasus (nomor kursi, grup musik, PIN ATM, tangan poker 5 kartu) memakai swap test.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemilihan dengan pengulangan yang sudah diulas pada Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani definisi permutasi dan kombinasi (Bab 4 sampai Bab 7) menuju panduan anti-keliru Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemilihan dengan pengulangan yang sudah diulas pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani definisi permutasi dan kombinasi (Bab 2 sampai Bab 5) menuju panduan anti-keliru Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan kata 'memilih' sebagai jaminan kombinasi padahal jabatan berbeda tersembunyi di kalimat berikutnya.</p>
   </details>
   <details>
   <summary><h3>B. Efek simetri label pada peluang klasik</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan mengapa peluang klasik sering menghasilkan nilai identik baik dengan model berurutan maupun tak berurutan selama pembilang dan penyebut konsisten.</p>
+  <p><strong>Catatan:</strong> Menyusun tabel diagnostik untuk memastikan konsistensi model berurutan vs tak berurutan saat membandingkan peluang dari Bab 9B.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membuktikan kesetaraan peluang klasik antara ruang sampel berurutan dan tak berurutan pada pengambilan tanpa pengembalian [S1][S2].</p>
   <h4>Poin bahasan</h4><p>Pembatalan faktor $k!$ antara pembilang dan penyebut; kasus ketika pembilang tidak boleh dicampur dengan penyebut berbeda model; jebakan simetri rusak pada pengambilan dengan pengembalian.</p>
@@ -752,7 +752,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika setiap himpunan bagian berukuran $k$ memiliki tepat $k!$ permutasi berpeluang sama, maka $\frac{|A_{\text{urut}}|}{|\Omega_{\text{urut}}|} = \frac{k! |A_{\text{tak urut}}|}{k! |\Omega_{\text{tak urut}}|} = \frac{|A_{\text{tak urut}}|}{|\Omega_{\text{tak urut}}|}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Mengambil 2 kartu dari 52 kartu dan keduanya As: berurutan $\frac{4 \cdot 3}{52 \cdot 51} = \frac{12}{2652} = \frac{1}{221}$; tak berurutan $\frac{\binom{4}{2}}{\binom{52}{2}} = \frac{6}{1326} = \frac{1}{221}$. Latihan: buktikan peluang memperoleh 1 As dan 1 Raja sama pada kedua model.</p>
   <h4>Batas Cakupan</h4><p>Pada pengambilan dengan pengembalian, multiplisitas urutan berbeda-beda sehingga tidak semua himpunan multi memiliki bobot sama.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan landasan teoretis pemeriksaan dua metode yang dipraktikkan di Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi konsep ukuran ruang sampel dari Bab 9B dengan tabel diagnostik perbandingan dan pemeriksaan dua metode di Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memakai pembilang kombinasi tetapi penyebut permutasi sehingga peluang mengecil sebesar faktor $1/k!$.</p>
   </details>
   <details>
@@ -764,13 +764,13 @@
   <h4>Definisi &amp; notasi</h4><p>Dekomposisi pilih-susun (choose-then-arrange) adalah pemecahan prosedur penempatan parsial menjadi pemilihan himpunan objek berukuran $k$ lalu permutasi internal himpunan tersebut [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk memilih $r$ pria dari $m$, $s$ wanita dari $w$, lalu mendudukkan semua $r+s$ orang dalam satu baris: $N = \binom{m}{r}\binom{w}{s}(r+s)!$.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari 6 pria dan 5 wanita dipilih 2 pria dan 2 wanita lalu didudukkan berjajar: $\binom{6}{2}\binom{5}{2} \cdot 4! = 15 \cdot 10 \cdot 24 = 3600$ susunan. Latihan: hitung banyak susunan bila 2 wanita terpilih harus duduk berdampingan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas susunan melingkar dengan kelompok majemuk; kasus melingkar dasar berada di Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Memadukan aturan perkalian Bab 1 dengan permutasi dan kombinasi Bab 4 sampai Bab 7.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas susunan melingkar dengan kelompok majemuk; kasus melingkar dasar berada di Bab 2D.</p>
+  <h4>Keterkaitan</h4><p>Memadukan aturan perkalian Bab 1 dengan permutasi dan kombinasi Bab 2 sampai Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan $\binom{6}{2}\binom{5}{2}$ dengan $2!2!$ saja dan lupa mengacak posisi gabungan pria serta wanita.</p>
   </details>
   <details>
   <summary><h3>D. Kapan kombinasi tidak dapat diganti permutasi</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi kasus pengambilan dengan pengembalian di mana bobot elemen dalam ruang tak berurutan tidak seragam.</p>
+  <p><strong>Catatan:</strong> Menyajikan panduan diagnostik untuk mengenali jebakan ketidaksetaraan bobot ketika pembaca tergoda memakai kombinasi pada pengambilan dengan pengembalian (merujuk Bab 9C).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengenali kegagalan model tak berurutan naif saat ruang sampel tidak equiprobable [S1].</p>
   <h4>Poin bahasan</h4><p>Perbandingan lemparan 2 dadu: $\{1, 2\}$ terjadi 2 kali sedangkan $\{1, 1\}$ terjadi 1 kali; perbandingan distribusi Bose-Einstein vs Maxwell-Boltzmann; aturan aman memakai tupel berurutan untuk peluang.</p>
@@ -778,7 +778,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pada 2 dadu adil: $P(\{1,2\}) = \frac{2}{36} = \frac{1}{18}$, sedangkan $P(\{1,1\}) = \frac{1}{36}$, bukan $\frac{1}{21}$ dari $\binom{6+2-1}{2} = 21$ pasangan tak berurutan.</p>
   <h4>Contoh &amp; latihan</h4><p>Hitung peluang jumlah mata 2 dadu sama dengan 3: melalui pasangan berurutan $\{(1,2),(2,1)\}$ diperoleh $\frac{2}{36} = \frac{1}{18}$; jika salah memakai 21 pasangan tak berurutan diperoleh $\frac{1}{21}$. Latihan: hitung selisih galat untuk jumlah mata 7.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau dadu dan pengambilan dengan pengembalian terbatas; distribusi multinomial dibahas di Buku berikutnya.</p>
-  <h4>Keterkaitan</h4><p>Menjadi peringatan penting bagi pembaca sebelum mengerjakan Tabel jenis pencacahan di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peringatan diagnostik sebelum menyusun Tabel jenis pencacahan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua 21 pasangan tak berurutan pada dua dadu memiliki peluang sama besar $1/21$.</p>
   </details>
   <details>
@@ -789,7 +789,7 @@
   <h4>Poin bahasan</h4><p>Sumbu urutan (Ya/Tidak); sumbu pengembalian (Ya/Tidak); penurunan keempat rumus $n^k$, $P(n,k)$, $\binom{n}{k}$, dan $\binom{n+k-1}{k}$; uji batas $k=1$ dan $n=1$.</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks pencacahan 2x2 (sampling table) memetakan jumlah cara mengambil $k$ sampel dari populasi $n$ objek berbeda menurut apakah urutan bermakna dan apakah objek boleh berulang [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>(Urut, Kembali): $n^k$; (Urut, Tanpa): $\frac{n!}{(n-k)!}$; (Tak urut, Tanpa): $\binom{n}{k}$; (Tak urut, Kembali): $\binom{n+k-1}{k}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $n=4, k=2$: (Urut, Kembali) $= 16$; (Urut, Tanpa) $= 12$; (Tak urut, Tanpa) $= 6$; (Tak urut, Kembali) $= 10$. Perhatikan ketimpangan $6 \le 10 \le 12 \le 16$? Cek $n=4,k=2$: $6 < 10 < 12 < 16$. Latihan: isi matriks yang sama untuk $n=5, k=3$ dan cek apakah urutannya selalu sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $n=4, k=2$: (Urut, Kembali) $= 16$; (Urut, Tanpa) $= 12$; (Tak urut, Tanpa) $= 6$; (Tak urut, Kembali) $= 10$. Untuk $n=4, k=2$, berlaku ketimpangan ketat $6 < 10 < 12 < 16$. Latihan: isi matriks yang sama untuk $n=5, k=3$ dan cek apakah urutannya selalu sama.</p>
   <h4>Batas Cakupan</h4><p>Kasus objek tidak identik dengan pengelompokan kuota atau batasan batas atas diserahkan ke studi kasus lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menjadi kerangka rujukan cepat untuk Bab 17 (Tabel jenis pencacahan) dan Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Tertukar antara $\binom{n+k-1}{k}$ dan $\binom{n+k-1}{n-1}$ saat $k$ dan $n$ disubstitusi terbalik; keduanya sama hanya bila menggunakan indeks $k$ atau $n-1$ secara benar.</p>
@@ -822,7 +822,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Membagi $2k$ objek menjadi 2 kelompok tak berlabel berukuran $k$: $\frac{1}{2!}\binom{2k}{k} = \frac{(2k)!}{2(k!)^2}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Membagi 4 pemain $\{A,B,C,D\}$ ke 2 pasangan tanding tak berlabel: $\binom{4}{2}=6$ menghitung $\{A,B\}|\{C,D\}$ dan $\{C,D\}|\{A,B\}$ sebagai dua cara berbeda; nilai benar adalah $\frac{6}{2!} = 3$. Latihan: bagi 6 siswa menjadi 3 pasang belajar tak berlabel dan verifikasi hasilnya 15.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas bilangan Stirling jenis kedua untuk ukuran kelompok sebarang.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan sumber kesalahan paling sering pada soal pembagian tim di Bab 7 dan Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan sumber kesalahan paling sering pada soal pembagian tim di Bab 7C dan Bab 15C.</p>
   <h4>Kesalahan umum</h4><p>Membagi dengan $2!$ juga ketika kedua kelompok sudah diberi label berbeda seperti 'Regu Utara' dan 'Regu Selatan'.</p>
   </details>
   <details>
@@ -889,10 +889,10 @@
   <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal susunan linear dasar dan memeriksa hasil dengan batasan digit pertama [S1].</p>
   <h4>Poin bahasan</h4><p>Kode alfanumerik dengan syarat karakter awal; bilangan genap/ganjil tanpa digit berulang; pembatasan nilai minimum bilangan 3 digit.</p>
   <h4>Definisi &amp; notasi</h4><p>Susunan linear terbatas mengharuskan slot yang memiliki syarat terketat diisi terlebih dahulu agar jumlah pilihan slot berikutnya tetap konstan [S2].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bilangan 3 digit berbeda dari digit $\{0,1,2,3,4,5\}$: digit ratusan 5 cara ($\ne 0$), lalu $5 \cdot 4 = 20$ cara untuk puluhan dan satuan; total $5 \cdot 5 \cdot 4 = 100$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Berapa bilangan genap 3 digit berbeda dari $\{0,1,2,3,4,5\}$? Pisahkan kasus satuan $=0$ ($5 \cdot 4 = 20$) dan satuan $\in \{2,4\}$ ($2 \cdot 4 \cdot 4 = 32$), total $52$. Latihan: hitung bilangan ganjil 3 digit berbeda yang lebih besar dari 300.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bilangan 4 digit berbeda dari $\{0,1,2,3,4,5,6\}$ yang habis dibagi 5: kasus satuan $=0$ memberi $6 \cdot 5 \cdot 4 = 120$, kasus satuan $=5$ (ribuan $\ne 0$) memberi $5 \cdot 5 \cdot 4 = 100$, total $220$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari digit $\{0,1,2,3,4,5,6\}$ dibentuk bilangan 4 digit berbeda. Jika disyaratkan kelipatan 5, terdapat $220$ bilangan; jika disyaratkan ganjil dan lebih besar dari 4000, pisahkan digit ribuan genap $\{4,6\}$ ($2 \cdot 3 \cdot 5 \cdot 4 = 120$) dan ribuan ganjil $\{5\}$ ($1 \cdot 2 \cdot 5 \cdot 4 = 40$), total $160$. Latihan: hitung banyak bilangan 4 digit berbeda yang kurang dari 3000.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas aturan pembagian angka kompleks seperti habis dibagi 7 atau 11.</p>
-  <h4>Keterkaitan</h4><p>Melatih penerapan langsung Bab 1 dan Bab 4.</p>
+  <h4>Keterkaitan</h4><p>Melatih penerapan langsung Bab 1, Bab 2, dan Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Mengisi digit ratusan lebih dulu pada soal 'bilangan genap dengan digit 0 diperbolehkan' sehingga pilihan satuan bergantung secara tidak seragam.</p>
   </details>
   <details>
@@ -903,9 +903,9 @@
   <h4>Poin bahasan</h4><p>Pengikatan $r$ objek menjadi 1 paket; pengacakan internal $r!$; penghitungan celah $m+1$ di antara $m$ objek netral; pembedaan 'tidak semua bersama' vs 'tidak ada dua yang berdampingan'.</p>
   <h4>Definisi &amp; notasi</h4><p>Metode selipan (gap method) menempatkan $m$ objek tanpa syarat terlebih dahulu lalu memilih $r$ celah berbeda dari $m+1$ celah tersedia bagi objek terlarang berdampingan [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Tidak ada dua dari $r$ objek khusus yang berdampingan di antara $m$ objek netral ($r \le m+1$): $m! \cdot P(m+1, r)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Menyusun 4 buku Fisika berbeda dan 3 buku Kimia berbeda sehingga tidak ada dua buku Kimia bersebelahan: susun Fisika $4! = 24$, terdapat 5 celah, tempatkan Kimia $P(5,3) = 60$, total $24 \cdot 60 = 1440$. Latihan: hitung kasus ketika 'tidak semua 3 buku Kimia berdampingan' dan bandingkan nilainya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menyusun 5 buku Matematika berbeda dan 3 buku Statistika berbeda sehingga tidak ada dua buku Statistika bersebelahan: susun Matematika $5! = 120$, terdapat 6 celah, tempatkan Statistika $P(6,3) = 120$, total $120 \cdot 120 = 14400$. Latihan: hitung kasus ketika 'tidak semua 3 buku Statistika berdampingan' dan bandingkan nilainya.</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk objek berbeda; versi objek identik berada pada soal lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Memperdalam teknik susunan linear dari Bab 4 dan mencegah undercounting Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam teknik susunan linear dari Bab 2 dan Bab 3 serta mencegah undercounting Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan komplemen $7! - 5!3!$ untuk soal 'tidak ada dua buku Kimia bersebelahan', padahal itu hanya membuang kasus ketiganya rapat.</p>
   </details>
   <details>
@@ -916,9 +916,9 @@
   <h4>Poin bahasan</h4><p>Faktorisasi frekuensi huruf; anagram yang dimulai dan diakhiri vokal/konsonan; anagram dengan huruf kembar tidak bersebelahan.</p>
   <h4>Definisi &amp; notasi</h4><p>Permutasi dengan unsur sama (multinomial) menghitung banyak penyusunan $n$ objek yang terbagi atas $k$ jenis identik berfrekuensi $n_1, ..., n_k$ dengan $\sum n_i = n$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>$N = \frac{n!}{n_1! n_2! ... n_k!}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kata STATISTIKA (10 huruf: S=2, T=3, A=2, I=2, K=1): total anagram $= \frac{10!}{2!3!2!2!1!} = \frac{3628800}{48} = 75600$. Latihan: hitung peluang anagram acak kata STATISTIKA dimulai dan diakhiri huruf T.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kata PROBABILITAS (12 huruf: P=1, R=1, O=1, B=2, A=2, I=2, L=1, T=1, S=1): total anagram $= \frac{12!}{2!2!2!} = \frac{479001600}{8} = 59875200$. Latihan: hitung peluang anagram acak kata PROBABILITAS dimulai dan diakhiri huruf B.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas urutan leksikografis penuh kata lebih dari 10 huruf.</p>
-  <h4>Keterkaitan</h4><p>Menguji penguasaan rumus permutasi berulang dari Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan rumus permutasi objek kembar dari Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menghitung huruf yang muncul 1 kali secara keliru atau membagi dengan jumlah jenis huruf, bukan faktorial frekuensinya.</p>
   </details>
   <details>
@@ -931,7 +931,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Meja bundar $n$ orang: $(n-1)!$. Gelang $n$ manik berbeda ($n \ge 3$): $\frac{(n-1)!}{2}$.</p>
   <h4>Contoh &amp; latihan</h4><p>6 orang duduk mengelilingi meja bundar dengan 2 orang tertentu wajib duduk bersebelahan: ikat keduanya menjadi 1 unit sehingga ada 5 unit melingkar $(5-1)! = 24$, dikali $2!$ tukar posisi internal $= 48$. Latihan: hitung peluang 2 orang tersebut tidak duduk bersebelahan jika kursi diacak.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas Teorema Polya atau lema Burnside untuk manik berwarna identik.</p>
-  <h4>Keterkaitan</h4><p>Melatih penerapan simetri rotasi dari Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Melatih penerapan simetri rotasi dari Bab 2D.</p>
   <h4>Kesalahan umum</h4><p>Membagi $(n-1)!$ dengan $2$ pada soal meja makan padahal siapa duduk di sebelah kanan/kiri seseorang dianggap berbeda.</p>
   </details>
   <details>
@@ -962,7 +962,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Larangan $\{x, y\}$ bersama dalam tim $k$ dari $n$: $\binom{n}{k} - \binom{n-2}{k-2}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari 8 orang dipilih 4 orang, namun A dan B tidak mau satu tim: $\binom{8}{4} - \binom{6}{2} = 70 - 15 = 55$. Latihan: verifikasi jawaban 55 melalui penjumlahan 3 kasus saling lepas (hanya A, hanya B, tidak keduanya).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman integer untuk kendala panitia skala besar.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan materi Bab 7 dan menghindari jebakan anchoring overcount Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan materi Bab 5 dan Bab 8 serta menghindari jebakan anchoring overcount Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Mengurangi $\binom{8}{4}$ dengan $2 \binom{6}{2}$ untuk kasus A dan B tidak mau bersama, padahal pasangan $\{A,B\}$ hanya punya 1 kombinasi pengisian.</p>
   </details>
   <details>
@@ -988,7 +988,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk $x_i \ge a_i$, tetapkan $n' = n - \sum_{i=1}^r a_i \ge 0$; banyak solusi bulat adalah $\binom{n' + r - 1}{r - 1}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Banyak solusi bulat $x_1 + x_2 + x_3 = 12$ dengan $x_1 \ge 2, x_2 \ge 1, x_3 \ge 0$: $n' = 12 - 3 = 9$, sehingga $\binom{9+3-1}{3-1} = \binom{11}{2} = 55$. Latihan: hitung banyak solusi untuk $x_1 + x_2 + x_3 \le 6$ dengan $x_i \ge 0$.</p>
   <h4>Batas Cakupan</h4><p>Batas atas per variabel $x_i \le b_i$ membutuhkan inklusi-eksklusi dan dibahas pada Buku 03.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat teknik Bab 8 tentang kombinasi dengan pengulangan.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat teknik Bab 6 tentang kombinasi dengan pengulangan.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menerapkan rumus langsung sebelum menggeser batas bawah $a_i$ ke nol.</p>
   </details>
   <details>
@@ -1006,15 +1006,15 @@
   </details>
   <details>
   <summary><h3>E. Latihan kombinasi pada kartu remi standar</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung peluang tangan 5 kartu klasik (pair, two pair, flush, full house) dengan pemeriksaan struktur frekuensi.</p>
+  <p><strong>Catatan:</strong> Menghitung peluang pola tangan poker 5 kartu berbasis struktur peringkat ganda (*full house*, *two pair*, *straight*) sebagai pelengkap kasus *flush* pada Bab 10C.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung peluang pola tangan poker 5 kartu tanpa overcounting pada peringkat kembar [S1][S2].</p>
-  <h4>Poin bahasan</h4><p>Struktur kartu 52 = 4 jenis x 13 nilai; pemilihan nilai dengan frekuensi berbeda vs sama; verifikasi terhadap ruang sampel $\binom{52}{5} = 2598960$.</p>
+  <h4>Poin bahasan</h4><p>Struktur kartu 52 = 4 jenis x 13 nilai; pemilihan peringkat dengan frekuensi berbeda vs sama (*full house*, *two pair*, *straight*); verifikasi terhadap ruang sampel $\binom{52}{5} = 2598960$.</p>
   <h4>Definisi &amp; notasi</h4><p>Pola *full house* terdiri atas tiga kartu bernilai sama dan dua kartu lain bernilai sama berbeda jenis dari kelompok pertama; *two pair* terdiri atas dua pasang bernilai berbeda dan satu kartu tunggal [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Full house: $13 \binom{4}{3} \cdot 12 \binom{4}{2} = 3744$. Two pair: $\binom{13}{2}\binom{4}{2}^2 \cdot 11 \binom{4}{1} = 123552$.</p>
   <h4>Contoh &amp; latihan</h4><p>Peluang *full house* $= \frac{3744}{2598960} \approx 0{,}001441$. Peluang *two pair* $= \frac{123552}{2598960} \approx 0{,}047539$. Latihan: hitung banyak tangan *three of a kind* (bukan *full house* dan bukan *four of a kind*) dan verifikasi peluangnya sekitar $0{,}0211$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas strategi taruhan atau nilai ekspektasi permainan poker.</p>
-  <h4>Keterkaitan</h4><p>Menguji ketelitian tingkat tinggi pada kombinasi bertahap sebelum soal cerita Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi contoh kartu pada Bab 10C (*flush* dan *four of a kind*) sebelum memasuki soal cerita Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menghitung *two pair* sebagai $13 \binom{4}{2} \cdot 12 \binom{4}{2} \cdot 44$ yang menghitung ganda urutan kedua pasang.</p>
   </details>
 </details>
@@ -1028,12 +1028,12 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membedakan model fungsi umum $r^n$ dan fungsi injektif $P(r, n)$ pada konteks pembagian hadiah [S1].</p>
   <h4>Poin bahasan</h4><p>Penerima boleh menerima lebih dari satu hadiah vs dibatasi tepat satu hadiah; arah pemetaan dari hadiah ke penerima (bukan terbalik).</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika $n$ hadiah berbeda dibagikan kepada $r$ penerima berbeda tanpa batas, setiap hadiah bebas memilih 1 dari $r$ penerima secara independen [S1].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bebas batas: $r^n$. Maksimal 1 hadiah per penerima ($n \le r$): $P(r, n) = \frac{r!}{(r-n)!}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $r$ hadiah berbeda dibagikan kepada $n$ penerima berbeda tanpa batas (mengikuti konvensi Bab 7A: $r$ objek ke $n$ wadah), setiap hadiah bebas memilih 1 dari $n$ penerima secara independen [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bebas batas: $n^r$. Maksimal 1 hadiah per penerima ($r \le n$): $P(n, r) = \frac{n!}{(n-r)!}$.</p>
   <h4>Contoh &amp; latihan</h4><p>3 hadiah berbeda (emas, perak, perunggu) dibagikan kepada 5 pemenang: jika satu orang boleh memborong semua, $5^3 = 125$ cara; jika tiap orang maksimal 1 hadiah, $P(5,3) = 60$ cara. Latihan: hitung peluang tepat 1 orang mendapat ketiga hadiah pada skenario bebas.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pembagian adil berbasis utilitas atau teori permainan.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan langsung aturan perkalian Bab 1 dan permutasi Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Menulis $n^r$ ($3^5$) alih-alih $r^n$ ($5^3$) karena tertukar antara domain (hadiah) dan kodomain (penerima).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung aturan perkalian Bab 1 serta permutasi Bab 2 dan Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $r^n$ ($3^5$) alih-alih $n^r$ ($5^3$) karena tertukar antara domain (hadiah) dan kodomain (penerima).</p>
   </details>
   <details>
   <summary><h3>B. Hadiah identik untuk penerima berbeda</h3></summary>
@@ -1044,7 +1044,7 @@
   <h4>Definisi &amp; notasi</h4><p>Hadiah identik hanya dibedakan oleh jumlah yang diterima masing-masing penerima, bukan oleh identitas tiap keping hadiah [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Membagi $n$ hadiah identik ke $r$ penerima berbeda dengan masing-masing minimal $1$: $\binom{n-1}{r-1}$ (untuk $n \ge r$). Jika boleh $0$: $\binom{n+r-1}{r-1}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Membagi 10 voucer belanja identik kepada 4 staf dengan tiap staf minimal mendapat 1 voucer: $\binom{10-1}{4-1} = \binom{9}{3} = 84$ cara. Latihan: hitung banyak cara jika manajer wajib mendapat minimal 2 voucer sedangkan 3 staf lainnya minimal 1.</p>
-  <h4>Batas Cakupan</h4><p>Hadiah identik ke wadah identik (partisi bilangan bulat $p(n)$) di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Hadiah identik ke wadah identik (partisi bilangan bulat $p(r)$) hanya diulas untuk nilai kecil di Bab 7D.</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung latihan stars and bars Bab 14 dalam konteks bisnis dan organisasi.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan $r^n = 4^{10}$ untuk voucer identik sehingga dua distribusi berjumlah sama dianggap berbeda.</p>
   </details>
@@ -1056,7 +1056,7 @@
   <h4>Poin bahasan</h4><p>Kotak berlabel pemenang vs kotak bungkus acak; koreksi simetri untuk kelompok berukuran sama; campuran kelompok berukuran beda dan sama.</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien multinomial $\binom{n}{n_1, n_2, ..., n_m}$ membagi $n$ objek berbeda ke dalam $m$ kelompok berlabel dengan ukuran tetap $n_1, ..., n_m$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika terdapat $t$ kelompok berukuran sama dan kotak tidak berlabel, bagi hasil multinomial dengan $t!$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Membagi 6 buku berbeda ke dalam 3 bingkisan (masing-masing 2 buku): bila bingkisan sudah diberi nama Ani, Budi, Cici maka $\frac{6!}{2!2!2!} = 90$; bila bingkisan polos tanpa nama maka $\frac{90}{3!} = 15$. Latihan: hitung pembagian 7 hadiah berbeda ke 3 kotak berukuran 3, 2, dan 2 tanpa label.</p>
+  <h4>Contoh &amp; latihan</h4><p>Membagi 8 buku berbeda ke dalam 4 bingkisan (masing-masing 2 buku): bila bingkisan sudah diberi label Ani, Budi, Cici, Dedi maka $\frac{8!}{2!2!2!2!} = 2520$; bila bingkisan polos tanpa label maka $\frac{2520}{4!} = 105$. Latihan: hitung pembagian 9 hadiah berbeda ke 3 kotak berukuran 3 tanpa label ($\frac{9!}{(3!)^3 3!} = 280$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pembagian acak dengan bobot tidak seragam.</p>
   <h4>Keterkaitan</h4><p>Mempertegas peringatan overcounting kelompok dari Bab 12 Subbab A.</p>
   <h4>Kesalahan umum</h4><p>Membagi dengan $3!$ padahal ukuran kelompoknya $(3, 2, 2)$, bukan $(2, 2, 2)$; seharusnya hanya dibagi $2!$ untuk dua ukuran yang sama.</p>
@@ -1169,7 +1169,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu memetakan soal distribusi bola-ke-kotak ke rumus yang tepat berdasarkan identitas bola dan identitas kotak [S1][S2].</p>
   <h4>Poin bahasan</h4><p>Bola berbeda vs identik; kotak berbeda vs identik; syarat kapasitas kotak (bebas, maksimal 1, minimal 1).</p>
   <h4>Definisi &amp; notasi</h4><p>Kerangka objek-ke-wadah (balls-into-urns) mengklasifikasikan masalah pencacahan menurut keterbedaan bola, keterbedaan kotak, dan sifat fungsi (bebas, injektif, atau surjektif) [S1].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ringkasan 4 kasus utama (bola berbeda ke kotak berbeda bebas: $r^n$; injektif: $P(r,n)$; bola identik ke kotak berbeda bebas: $\binom{n+r-1}{r-1}$; minimal 1: $\binom{n-1}{r-1}$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ringkasan 4 kasus utama untuk $r$ bola ke $n$ kotak (bola berbeda ke kotak berbeda bebas: $n^r$; injektif: $P(n,r)$; bola identik ke kotak berbeda bebas: $\binom{r+n-1}{n-1}$; minimal 1: $\binom{r-1}{n-1}$).</p>
   <h4>Contoh &amp; latihan</h4><p>Ubah 3 soal berbeda menjadi bentuk bola-ke-kotak: (1) tanggal lahir 5 orang adalah 5 bola berbeda ke 365 kotak berbeda bebas ($365^5$); (2) 6 kue sama untuk 3 anak adalah 6 bola identik ke 3 kotak berbeda ($\binom{8}{2}=28$). Latihan: petakan soal pembagian 4 tugas berbeda ke 3 pegawai yang tiap pegawai harus mendapat minimal 1 tugas.</p>
   <h4>Batas Cakupan</h4><p>Kasus kotak identik umum (bilangan Stirling dan partisi bilangan bulat) hanya ditandai sebagai lanjutan di luar cakupan Buku 02.</p>
   <h4>Keterkaitan</h4><p>Menyatukan aturan perkalian, permutasi, kombinasi, stars and bars, serta soal hadiah (Bab 1 sampai Bab 15).</p>
@@ -1185,7 +1185,7 @@
   <h4>Rumus &amp; prosedur</h4><p>DAN: $|A \times B| = |A||B|$. ATAU saling lepas: $|A \cup B| = |A|+|B|$. Komplemen: $|A| = |\Omega| - |A^c|$.</p>
   <h4>Contoh &amp; latihan</h4><p>Membuat sandi 3 karakter yang terdiri atas 1 huruf lalu 2 angka (DAN: $26 \cdot 10^2 = 2600$), vs sandi 1 karakter berupa huruf atau angka (ATAU: $26+10=36$). Latihan: susun diagram alir untuk menentukan apakah soal 'minimal 2 huruf sama' lebih cepat memakai kasus langsung atau komplemen.</p>
   <h4>Batas Cakupan</h4><p>Penjumlahan dengan irisan (gabungan tak saling lepas) adalah inti Buku 03.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan fondasi Bab 1 dan Bab 2 dengan audit konsistensi Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan fondasi aturan penjumlahan, perkalian, dan komplemen dari Bab 1 dengan audit konsistensi Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan ukuran dua kasus yang seharusnya dijumlahkan, atau menjumlahkan dua tahap berurutan.</p>
   </details>
   <details>
@@ -1278,10 +1278,10 @@
   <h4>Tujuan</h4><p>Pembaca mampu memecah masalah dua kotak menjadi kasus warna bola yang dipindahkan secara saling lepas [S2].</p>
   <h4>Poin bahasan</h4><p>Pemisahan kasus pindah merah vs pindah biru; bobot peluang perpindahan; penjumlahan peluang total.</p>
   <h4>Definisi &amp; notasi</h4><p>Kasus pemindahan dua tahap membentuk ruang sampel majemuk di mana komposisi kotak tujuan bergantung pada identitas bola yang berpindah dari kotak asal [S2].</p>
-  <h4>Rumus &amp; prosedur</h4><p>$P(B) = P(M_{\text{pindah}} \cap B) + P(R_{\text{pindah}} \cap B)$ menggunakan aturan perkalian dan penjumlahan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Misalkan $T$ = terambil merah di Kotak 2, $M_{\text{pindah}}$ = pindah merah, $W_{\text{pindah}}$ = pindah putih. Maka $P(T) = P(M_{\text{pindah}} \cap T) + P(W_{\text{pindah}} \cap T)$.</p>
   <h4>Contoh &amp; latihan</h4><p>Kotak 1 berisi 2 merah, 3 putih; Kotak 2 berisi 4 merah, 1 putih. Satu bola dipindah acak dari Kotak 1 ke Kotak 2, lalu 1 bola diambil dari Kotak 2. Peluang terambil merah: $\frac{2}{5}\cdot\frac{5}{6} + \frac{3}{5}\cdot\frac{4}{6} = \frac{10+12}{30} = \frac{22}{30} = \frac{11}{15}$. Latihan: hitung peluang terambil merah jika yang dipindahkan sekaligus 2 bola dari Kotak 1 ke Kotak 2.</p>
   <h4>Batas Cakupan</h4><p>Notasi formal teorema peluang total dan teorema Bayes diulas pada rumpun peluang bersyarat.</p>
-  <h4>Keterkaitan</h4><p>Memadukan pohon pencacahan Bab 2 dengan pemecahan kasus saling lepas.</p>
+  <h4>Keterkaitan</h4><p>Memadukan diagram pohon dan tahap berurutan Bab 1 dengan pemecahan kasus saling lepas.</p>
   <h4>Kesalahan umum</h4><p>Menghitung rata-rata sederhana dari peluang di Kotak 2 tanpa membobotkannya dengan peluang warna yang berpindah dari Kotak 1.</p>
   </details>
   <details>
@@ -1387,7 +1387,7 @@
 <p><strong>Catatan:</strong> Bab penutup merangkum daftar periksa penguasaan seluruh kompetensi Buku 02 sekaligus membangun jembatan konseptual menuju Buku 03 (*Prinsip Inklusi-Eksklusi dan Peluang Kombinatorial*).</p>
   <details>
   <summary><h3>A. Daftar periksa penguasaan aturan dasar dan permutasi</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi kesiapan pembaca pada Bab 1 hingga Bab 6 sebelum masuk ke pencacahan gabungan majemuk.</p>
+  <p><strong>Catatan:</strong> Memverifikasi kesiapan pembaca pada Bab 1 hingga Bab 4 sebelum masuk ke pencacahan gabungan majemuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menilai sendiri penguasaan aturan perkalian, penjumlahan, diagram pohon, permutasi linear, melingkar, dan unsur kembar [S1][S2].</p>
   <h4>Poin bahasan</h4><p>Mampu membedakan DAN vs ATAU; mampu memakai metode blok dan selipan; mampu menerapkan pembagian $n_i!$ dan rotasi $(n-1)!$.</p>
@@ -1395,12 +1395,12 @@
   <h4>Rumus &amp; prosedur</h4><p>Tinjau ulang: $n_1 n_2 ... n_k$, $P(n,k)$, $(n-1)!$, dan $\frac{n!}{n_1! ... n_k!}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Uji cepat mandiri: (1) berapa sandi 3 huruf berbeda dari 5 huruf? ($60$); (2) berapa susunan meja bundar 5 orang? ($24$); (3) berapa anagram kata BUKU? ($12$). Latihan: jika ada satu jawaban belum tepat, ulangi Bab terkait.</p>
   <h4>Batas Cakupan</h4><p>Penilaian ini bersifat mandiri, bukan ujian sertifikasi resmi.</p>
-  <h4>Keterkaitan</h4><p>Merangkum Bab 1 sampai Bab 6 dan menyiapkan prasyarat Buku 03.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 1 sampai Bab 4 dan menyiapkan prasyarat Buku 03.</p>
   <h4>Kesalahan umum</h4><p>Melanjutkan ke materi inklusi-eksklusi padahal masih sering tertukar antara permutasi linear dan melingkar.</p>
   </details>
   <details>
   <summary><h3>B. Daftar periksa penguasaan kombinasi dan distribusi</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi penguasaan Bab 7 hingga Bab 10 termasuk stars and bars, sifat binomial, dan metode komplemen.</p>
+  <p><strong>Catatan:</strong> Memverifikasi penguasaan Bab 5 hingga Bab 8 (kombinasi, stars and bars, penempatan objek, syarat) serta metode komplemen Bab 1E dan Bab 10E.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menilai penguasaan kombinasi tanpa dan dengan pengulangan serta pemeriksaan dua metode [S1][S2].</p>
   <h4>Poin bahasan</h4><p>Penguasaan $\binom{n}{k} = \binom{n}{n-k}$; identitas Pascal $\binom{n}{k}=\binom{n-1}{k-1}+\binom{n-1}{k}$; stars and bars dengan batas bawah.</p>
@@ -1408,7 +1408,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Tinjau ulang: $\binom{n}{k}$, $\binom{n+k-1}{k}$, dan $|A| = |\Omega| - |A^c|$.</p>
   <h4>Contoh &amp; latihan</h4><p>Uji cepat mandiri: (1) memilih 2 dari 6 orang ($15$); (2) solusi bulat $x+y+z=5, x,y,z \ge 0$ ($\binom{7}{2}=21$); (3) minimal 1 angka dari 4 lemparan koin ($1 - 1/16 = 15/16$). Latihan: buktikan identitas $\sum_{k=0}^n \binom{n}{k} = 2^n$ lewat cerita pemilihan himpunan bagian.</p>
   <h4>Batas Cakupan</h4><p>Identitas binomial dengan tanda selang-seling dibahas lebih dalam di Buku 03.</p>
-  <h4>Keterkaitan</h4><p>Merangkum Bab 7 sampai Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 5 sampai Bab 8 serta komplemen dari Bab 1E dan Bab 10E.</p>
   <h4>Kesalahan umum</h4><p>Menghafal rumus stars and bars tanpa mengingat kapan penyebut memakai $k$ atau $r-1$.</p>
   </details>
   <details>
@@ -1442,7 +1442,7 @@
   <p><strong>Catatan:</strong> Menyajikan ringkasan topik yang akan dibuka di Buku 03 (*Prinsip Inklusi-Eksklusi dan Peluang Kombinatorial*) beserta prasyarat yang harus dibawa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu merencanakan kelanjutan belajar dari Buku 02 ke Buku 03 dengan peta prasyarat yang utuh [S1][S2][S3].</p>
-  <h4>Poin bahasan</h4><p>Jembatan dari Bab 10 (komplemen) ke gabungan $m$ peristiwa; dari Bab 8 (stars and bars) ke batas atas; dari Bab 18 (bola 3 warna) ke masalah *surjection* dan *derangement*.</p>
+  <h4>Poin bahasan</h4><p>Jembatan dari Bab 1E/10E (komplemen) ke gabungan $m$ peristiwa; dari Bab 6 (stars and bars) ke batas atas; dari Bab 18 (bola 3 warna) ke masalah *surjection* dan *derangement*.</p>
   <h4>Definisi &amp; notasi</h4><p>Peta transisi buku menghubungkan modul yang telah tuntas di Buku 02 dengan kompetensi lanjutan di Buku 03 dalam rumpun *Fondasi dan Penghitungan Peluang* [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus baru; fokus pada alur prasyarat: Buku 01 (ruang sampel & aksioma) $\to$ Buku 02 (pencacahan) $\to$ Buku 03 (inklusi-eksklusi).</p>
   <h4>Contoh &amp; latihan</h4><p>Siapkan tiga bekal utama sebelum membuka Buku 03: (1) kemampuan menghitung koefisien binomial dengan cepat, (2) kebiasaan memakai komplemen untuk 'paling sedikit satu', dan (3) kesadaran memeriksa irisan sebelum menjumlahkan. Latihan: selesaikan satu soal pengantar 'peluang minimal 1 kartu dari 4 jenis warna muncul' pada 5 kartu.</p>
