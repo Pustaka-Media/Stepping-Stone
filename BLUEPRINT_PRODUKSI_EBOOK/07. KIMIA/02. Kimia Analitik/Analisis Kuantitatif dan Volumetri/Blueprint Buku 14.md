@@ -798,7 +798,7 @@
   <p>Algoritma 5 titik cepat (contoh Ce<sup>4+</sup> + Fe<sup>2+</sup>, <em>V</em><sub>TE</sub> = 50 mL): plot 10% (5 mL), 50% (25 mL, <em>E</em>°<sub>Fe</sub>), 90% (45 mL), lalu lonjakan vertikal di 50 mL, lanjut 110% (55 mL), dan 200% (100 mL, <em>E</em>°<sub>Ce</sub>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengikuti Harvey (2022), untuk sistem Fe<sup>2+</sup>/Ce<sup>4+</sup> dalam HClO<sub>4</sub> (<em>E</em>°<sub>Fe</sub> = 0,767 V; <em>E</em>°<sub>Ce</sub> = 1,70 V): 5 mL = 0,708 V; 45 mL = 0,826 V; 55 mL ≈ 1,66 V; 100 mL = 1,70 V. Latihan: Sketsakan 5 titik jangkar untuk Fe<sup>2+</sup> dititrasi oleh Ce<sup>4+</sup> dalam media H<sub>2</sub>SO<sub>4</sub>.</p>
+  <p>Contoh: Mengikuti Harvey (2022), untuk sistem Fe<sup>2+</sup>/Ce<sup>4+</sup> dalam HClO<sub>4</sub> (<em>E</em>°<sub>Fe</sub> = 0,767 V; <em>E</em>°<sub>Ce</sub> = 1,70 V): 5 mL = 0,711 V; 45 mL = 0,823 V; 55 mL ≈ 1,64 V; 100 mL = 1,70 V. Latihan: Sketsakan 5 titik jangkar untuk Fe<sup>2+</sup> dititrasi oleh Ce<sup>4+</sup> dalam media H<sub>2</sub>SO<sub>4</sub>.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode aproksimasi sketsa untuk perencanaan pemilihan indikator cepat di laboratorium.</p>
@@ -1352,7 +1352,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengubah lama waktu pemanasan sesuka hati sehingga jumlah zat organik yang teroksidasi tidak sebanding dengan standar.</p>
 
-  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; standar mutu air minum.</p>
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; SNI 6989.22 / ISO 8467.</p>
 
   </details>
 
@@ -1702,7 +1702,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menyamakan produk oksidasi parsial etanol menjadi asam asetat (<em>n</em> = 4) dengan oksidasi penuh menjadi CO<sub>2</sub> (<em>n</em> = 12).</p>
 
-  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; literatur kimia analitik.</p>
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
@@ -1776,7 +1776,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira metode vial mikro tidak memerlukan pengujian blanko dan standar kontrol KHP hanya karena reagennya sudah dikemas pabrik.</p>
 
-  <p><strong>Sumber:</strong> Standar APHA 5220; panduan kimia hijau.</p>
+  <p><strong>Sumber:</strong> APHA, AWWA, &amp; WEF (2023), Metode 5220 D; Anastas &amp; Eghbali (2010).</p>
 
   </details>
 
@@ -1970,7 +1970,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira semua oksidator berpotensial sekitar +1,4–1,5 V memiliki selektivitas kinetik identik terhadap ligan organik.</p>
 
-  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; monografi farmakope standar.</p>
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Farmakope Indonesia Edisi VI (2020).</p>
 
   </details>
 
@@ -2631,7 +2631,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menunggu warna biru pekat seperti tinta sebelum menghentikan buret, sehingga memberikan bias positif akibat kelebihan iodin.</p>
 
-  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; modul lab kimia analitik.</p>
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
@@ -2742,7 +2742,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengira metode DCPIP juga cocok untuk cairan sampel berwarna merah tua pekat tanpa pengenceran atau koreksi potensiometri.</p>
 
-  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; literatur analisis pangan.</p>
+  <p><strong>Sumber:</strong> AOAC Official Method 967.21; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
@@ -2814,7 +2814,7 @@
   <p>Rumus %Fe = [(6 × <em>c</em><sub>K2Cr2O7</sub> × <em>V</em><sub>K2Cr2O7</sub>(L) × 55,845) / <em>m</em><sub>sampel</sub>(g)] × 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Alikuot setara 0,2000 g bijih besi memerlukan 32,00 mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,01667 M (0,5334 mmol). Mol Fe = 6 × 0,5334 = 3,201 mmol (0,1787 g Fe). Kadar = 89,4% (atau lebih tipikal 50%–65% untuk bijih hematit). Latihan: Hitung massa Fe<sub>2</sub>O<sub>3</sub> setara jika kadar Fe suatu bijih adalah 56,0% b/b.</p>
+  <p>Contoh: Alikuot setara 0,3000 g bijih besi memerlukan 32,00 mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,01667 M (0,5334 mmol). Mol Fe = 6 × 0,5334 = 3,201 mmol (0,1787 g Fe). Kadar = 59,6% Fe (rentang tipikal bijih hematit 50%–65%). Latihan: Hitung massa Fe<sub>2</sub>O<sub>3</sub> setara jika kadar Fe suatu bijih adalah 56,0% b/b.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada stoikiometri bijih sederhana tanpa interferensi vanadat/kromium tinggi.</p>
@@ -3560,7 +3560,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menganggap larutan encer K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,02 M tidak berbahaya bagi kulit dan dapat dibuang begitu saja ke wastafel.</p>
 
-  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 2; panduan keselamatan laboratorium.</p>
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 2; OSHA Hazard Communication Standard (29 CFR 1910.1200).</p>
 
   </details>
 
@@ -3596,7 +3596,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menganggap pengenceran limbah Cr(VI) dengan banyak air kran sudah menjadikannya aman untuk dibuang ke saluran umum.</p>
 
-  <p><strong>Sumber:</strong> Harvey (2022), Bab 2; standar pengelolaan limbah B3.</p>
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 2; PP No. 22 Tahun 2021.</p>
 
   </details>
 
@@ -3719,6 +3719,11 @@
   <li>Skoog, D. A., West, D. M., Holler, F. J., &amp; Crouch, S. R. (2022). <em>Fundamentals of Analytical Chemistry</em> (10th ed.). Cengage Learning. ISBN 9780357450390.</li>
   <li>Harvey, D. (2022). <em>Analytical Chemistry 2.1</em> — Bab 9.4 Redox Titrations. LibreTexts.</li>
   <li>IUPAC. (1997). <em>Compendium of Chemical Terminology (Gold Book)</em> (2nd ed.). Blackwell Scientific.</li>
-  <li>APHA, AWWA, &amp; WEF. <em>Standard Methods for the Examination of Water and Wastewater</em> — 5220 COD &amp; 4500-O Dissolved Oxygen.</li>
+  <li>APHA, AWWA, &amp; WEF. (2023). <em>Standard Methods for the Examination of Water and Wastewater</em> (24th ed.) — 5220 COD &amp; 4500-O Dissolved Oxygen.</li>
+  <li>SNI 6989.22 / ISO 8467. Penentuan indeks permanganat pada air.</li>
+  <li>AOAC Official Method 967.21. Ascorbic Acid in Vitamin Preparations and Juices (2,6-Dichloroindophenol Titrimetric Method).</li>
+  <li>Farmakope Indonesia Edisi VI. (2020). Kementerian Kesehatan Republik Indonesia.</li>
+  <li>Anastas, P., &amp; Eghbali, N. (2010). Green Chemistry: Principles and Practice. <em>Chemical Society Reviews</em>, 39, 301–312.</li>
+  <li>OSHA 29 CFR 1910.1200 (Hazard Communication Standard) &amp; PP No. 22 Tahun 2021 (Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup — Limbah B3).</li>
   <li>GWB. (2023). <em>Guide to Titration Fundamentals</em>. GWB Analytical Solutions.</li>
 </ul>
