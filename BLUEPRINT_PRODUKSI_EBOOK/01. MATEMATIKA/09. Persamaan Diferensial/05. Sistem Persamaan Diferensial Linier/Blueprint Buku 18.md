@@ -471,7 +471,7 @@
 <h4>Tujuan</h4><p>Pembaca mampu membentuk P = [p | q] dan memverifikasi P⁻¹AP = [[α, β], [−β, α]].</p>
 <h4>Poin bahasan</h4><p>Basis real {p, q}; sifat Ap = αp − βq dan Aq = βp + αq.</p>
 <h4>Definisi &amp; notasi</h4><p>Jika A(p + iq) = (α + iβ)(p + iq), penyamaan bagian real dan imajiner memberi Ap = αp − βq dan Aq = βp + αq.</p>
-<h4>Rumus &amp; prosedur</h4><p>Susun P = [p | q] (p kolom 1, q kolom 2); maka P⁻¹AP = [[α, −β], [β, α]] (tanda β mengikuti urutan kolom [p | q] atau [q | p]).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun P = [p | q] (p kolom 1, q kolom 2); maka P⁻¹AP = [[α, β], [−β, α]] (sedangkan urutan P = [q | p] menghasilkan [[α, −β], [β, α]]).</p>
 <h4>Contoh &amp; latihan</h4><p>Pada A = [[−1, 2], [−2, −1]] dengan λ = −1 + 2i dan v = [1, i]ᵀ, p = [1, 0]ᵀ, q = [0, 1]ᵀ memberi P = I dan P⁻¹AP = [[−1, 2], [−2, −1]]! (Cocok: Ap = [−1, −2]ᵀ = −p − 2q ⇒ posisi (2,1) adalah −β = −2.) Latihan: susun P = [q | p] untuk A = [[0, 1], [−4, 0]].</p>
 <h4>Batas Cakupan</h4><p>Pembahasan detail spiral dan pusat juga dirujuk ke Rumpun 06.</p>
 <h4>Keterkaitan</h4><p>Menjembatani Bab 3.D dengan bentuk matriks eksponensial real (Teschl, 2012).</p>
@@ -717,7 +717,7 @@
 <h4>Tujuan</h4><p>Pembaca mampu membuktikan lim<sub>t→∞</sub> tᵏe<sup>λt</sup> = 0 untuk setiap λ < 0 dan memprediksi lonjakan sesaat.</p>
 <h4>Poin bahasan</h4><p>Aturan L'Hôpital; puncak sementara (overshoot); stabilitas asimtotik.</p>
 <h4>Definisi &amp; notasi</h4><p>Fungsi eksponensial meluruh selalu mengalahkan polinomial berderajat berhingga mana pun saat t → ∞.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk menilai waktu puncak suku te<sup>−αt</sup>, turunkan terhadap t: d/dt(te<sup>−αt</sup>) = (1 − αt)e<sup>−αt</sup> = 0 ⇒ t<em> = 1/α.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menilai waktu puncak suku te<sup>−αt</sup>, turunkan terhadap t: d/dt(te<sup>−αt</sup>) = (1 − αt)e<sup>−αt</sup> = 0 ⇒ t* = 1/α.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada x₁(t) = (1 + 3t)e<sup>−t</sup>, nilai awal x₁(0) = 1 naik terlebih dahulu mencapai puncak di t = 2/3 sebesar 3e<sup>−2/3</sup> ≈ 1,54 sebelum meluruh ke 0. Latihan: hitung waktu puncak bagi x(t) = (2 + 5t)e<sup>−2t</sup>.</p>
 <h4>Batas Cakupan</h4><p>Jika λ = 0, suku polinomial tᵏ membuat solusi tumbuh tak terbatas (tidak stabil!).</p>
 <h4>Keterkaitan</h4><p>Menjadi catatan penting bagi Bab 17 (Hirsch, Smale, &amp; Devaney, 2013).</p>
@@ -1105,7 +1105,7 @@
 <h4>Tujuan</h4><p>Pembaca mampu mencari basis vektor eigen segitiga bawah secara cepat.</p>
 <h4>Poin bahasan</h4><p>Substitusi maju 3 baris.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk tiap λᵢ, cari komponen pertama tak nol lalu hitung berurutan ke bawah.</p>
-<h4>Rumus &amp; prosedur</h4><p>Untuk λ₃ = −0,5: v₃ = [0, 0, 1]ᵀ. Untuk λ₂ = −0,3: 0,2v₂₂ − 0 = 0 ⇒ v₂₁ = 0, 0,3v₂₂ − 0,2v₂₃ = 0 ⇒ v₂ = [0, 2, 3]ᵀ. Untuk λ₁ = −0,2: 0,2v₁₁ + 0,1v₁₂ = 0 ⇒ v₁₂ = 2v₁₁, 0,3v₁₂ + 0,3v₁₃ = 0 ⇒ v₁₃ = v₁₂, jadi v₁ = [1, 2, 2]ᵀ.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk λ₃ = −0,5: v₃ = [0, 0, 1]ᵀ. Untuk λ₂ = −0,3: baris 1 memberi 0,1v₂₁ = 0 ⇒ v₂₁ = 0, baris 3 memberi 0,3v₂₂ − 0,2v₂₃ = 0 ⇒ v₂ = [0, 2, 3]ᵀ. Untuk λ₁ = −0,2: baris 2 memberi 0,2v₁₁ − 0,1v₁₂ = 0 ⇒ v₁₂ = 2v₁₁, baris 3 memberi 0,3v₁₂ − 0,3v₁₃ = 0 ⇒ v₁₃ = v₁₂, jadi v₁ = [1, 2, 2]ᵀ.</p>
 <h4>Contoh &amp; latihan</h4><p>Cek Av₁: baris 1 = −0,2; baris 2 = 0,2−0,6 = −0,4 = −0,2(2); baris 3 = 0,6−1,0 = −0,4 = −0,2(2) (exact!). Latihan: cek Av₂ = −0,3v₂ dan Av₃ = −0,5v₃.</p>
 <h4>Batas Cakupan</h4><p>Khusus sistem dengan k₁, k₂, k₃ saling berbeda.</p>
 <h4>Keterkaitan</h4><p>Mempraktikkan Bab 3.A dan 4.E pada parameter riil (Trench, 2013).</p>
@@ -1131,9 +1131,9 @@
 <h4>Tujuan</h4><p>Pembaca mampu memprediksi pergeseran puncak dari R₁ ke R₂ ke R₃.</p>
 <h4>Poin bahasan</h4><p>Turunan x₂′(t) = 0; mode paling lambat λ₁ = −0,2 (τ₁ = 5 menit).</p>
 <h4>Definisi &amp; notasi</h4><p>R₂ memuncak saat x₂′(t) = 0 ⇔ −0,2e<sup>−0,2t</sup> + 0,3e<sup>−0,3t</sup> = 0 ⇔ e<sup>0,1t</sup> = 1,5.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung t₂</em> = (ln 1,5)/0,1 ≈ 4,05 menit dan nilai maksimum x₂(4,05) ≈ 20(0,444 − 0,296) ≈ 2,96 kg.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung t₂* = (ln 1,5)/0,1 ≈ 4,05 menit dan nilai maksimum x₂(4,05) ≈ 20(0,444 − 0,296) ≈ 2,96 kg.</p>
 <h4>Contoh &amp; latihan</h4><p>Mode lambat τ₁ = 5 menit mendominasi ekor waktu besar; setelah t ≈ 4τ₁ = 20 menit, lebih dari 98% zat awal sudah keluar dari ketiga reaktor. Latihan: evaluasi x₁, x₂, x₃ pada t = 10 menit.</p>
-<h4>Batas Cakupan</h4><p>Perhitungan analitik t₃<em> bersifat transendental dan diselesaikan numerik.</p>
+<h4>Batas Cakupan</h4><p>Perhitungan analitik t₃* bersifat transendental dan diselesaikan numerik.</p>
 <h4>Keterkaitan</h4><p>Menerapkan konsep mode dominan menuju Bab 17 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Mengira reaktor ketiga mencapai puncak paling tinggi dan paling cepat dibanding reaktor kedua.</p>
 </details>
@@ -1271,7 +1271,7 @@
 <h4>Definisi &amp; notasi</h4><p>Karena λ = 4 dominan terhadap λ = 1, saat t → ∞ komponen x₁, x₂, x₃ menyatu dalam rasio 1 : 1 : 1.</p>
 <h4>Rumus &amp; prosedur</h4><p>Audit: cek x(0) = [3, 0, 0]ᵀ, x′(t) = Ax(t), dan e<sup>tr(A)t</sup> = e<sup>6t</sup>.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada x(t) = [e<sup>4t</sup> + 2e<sup>t</sup>, e<sup>4t</sup> − e<sup>t</sup>, e<sup>4t</sup> − e<sup>t</sup>]ᵀ: x₁′ = 4e<sup>4t</sup> + 2e<sup>t</sup> dan 2x₁ + x₂ + x₃ = 4e<sup>4t</sup> + 2e<sup>t</sup> (identik!). Latihan penutup: tuliskan bentuk sistem bila ditambahkan gaya luar g(t) = [1, 0, 0]ᵀ (topik Buku 19).</p>
-<h4>Batas Cakupan</h4><p>Penambahan suku pemaksa g(t) ≠ 0 merupakan cakupan utama Buku 19 (</em>Sistem Tak Homogen dan Metode Variasi Parameter*).</p>
+<h4>Batas Cakupan</h4><p>Penambahan suku pemaksa g(t) ≠ 0 merupakan cakupan utama Buku 19 (<em>Sistem Tak Homogen dan Metode Variasi Parameter</em>).</p>
 <h4>Keterkaitan</h4><p>Menutup Blueprint Buku 18 dan menghubungkan ke Buku 19 dalam Rumpun 05 (Trench, 2013).</p>
 <h4>Kesalahan umum</h4><p>Berhenti pada dekomposisi spektral tanpa memverifikasi kesamaan x′(t) = Ax(t) secara komponen.</p>
 </details>
