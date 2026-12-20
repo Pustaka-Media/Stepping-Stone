@@ -34,7 +34,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi: (1) daftarkan seluruh besaran yang berubah terhadap t; (2) tuliskan laju perubahan xᵢ′ untuk tiap i; (3) periksa apakah ruas kanan persamaan ke-i memuat xⱼ dengan j ≠ i; (4) pisahkan komponen homogen dari suku pemaksa.</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem x₁′ = 3x₁ − x₂ dan x₂′ = 2x₁ + 4x₂ adalah sistem terkopel dua peubah karena x₁′ bergantung pada x₂ dan x₂′ bergantung pada x₁. Latihan: klasifikasikan u′ = −5u dan v′ = 2v − u sebagai tak terkopel atau terkopel satu arah, lalu identifikasi komponen koplingnya.</p>
 <h4>Batas Cakupan</h4><p>Hanya mencakup sistem PDB orde satu yang linier terhadap x₁, …, xₙ beserta turunannya; analisis kestabilan nonlinier dibahas di Rumpun 06.</p>
-<h4>Keterkaitan</h4><p>Menjadi pintu masuk menuju penulisan matriks pada Bab 2 serta prasyarat seluruh pembahasan Rumpun 05 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi pintu masuk menuju penulisan matriks pada Bab 2 serta prasyarat seluruh pembahasan Rumpun 05 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira dua persamaan yang berada dalam satu soal selalu membentuk sistem terkopel, padahal jika tidak ada peubah silang keduanya dapat diselesaikan terpisah.</p>
 </details>
 <details>
@@ -47,7 +47,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk tiap tangki i: Qᵢ′ = Σ(qᵢⱼ/Vⱼ)Qⱼ − (q_keluar,i/Vᵢ)Qᵢ + r_masuk,i·c_masuk,i. Pastikan satuan setiap suku adalah kg/menit dan total debit masuk sama dengan total debit keluar bila volume konstan.</p>
 <h4>Contoh &amp; latihan</h4><p>Dua tangki masing-masing V₁ = 50 L dan V₂ = 50 L bertukar air tawar: masuk ke tangki 1 sebesar 3 L/menit air murni, dari tangki 1 ke tangki 2 sebesar 4 L/menit, dari tangki 2 ke tangki 1 sebesar 1 L/menit, dan keluar dari tangki 2 sebesar 3 L/menit. Sistemnya Q₁′ = −0,08Q₁ + 0,02Q₂ dan Q₂′ = 0,08Q₁ − 0,08Q₂. Latihan: periksa kesetimbangan debit kedua tangki dan ubah sistem bila tangki 1 menerima larutan 2 kg/L.</p>
 <h4>Batas Cakupan</h4><p>Volume tangki diasumsikan konstan selama pengamatan; kasus volume berubah menghasilkan koefisien tak konstan dan dirujuk ke Bab 9.</p>
-<h4>Keterkaitan</h4><p>Model ini diselesaikan penuh dengan matriks fundamental pada Bab 15 dan dibandingkan dengan sistem tak homogen di Buku 19 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Model ini diselesaikan penuh dengan matriks fundamental pada Bab 15 dan dibandingkan dengan sistem tak homogen di Buku 19 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menukar indeks tangki asal dan tujuan pada rasio qᵢⱼ/Vⱼ sehingga tanda atau penyebut volume terbalik.</p>
 </details>
 <details>
@@ -73,7 +73,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan superposisi: (1) asumsikan u′ = A(t)u dan v′ = A(t)v; (2) hitung (c₁u + c₂v)′ = c₁u′ + c₂v′; (3) substitusi u′ dan v′ lalu faktorkan A(t) untuk memperoleh A(t)(c₁u + c₂v).</p>
 <h4>Contoh &amp; latihan</h4><p>Pada sistem x₁′ = 2x₁, x₂′ = −3x₂, solusi u(t) = [e²ᵗ, 0]ᵀ dan v(t) = [0, e⁻³ᵗ]ᵀ memberi kombinasi c₁[e²ᵗ, 0]ᵀ + c₂[0, e⁻³ᵗ]ᵀ yang memenuhi sistem untuk semua c₁, c₂ ∈ ℝ. Latihan: uji apakah x₁′ = x₁² memenuhi superposisi dengan u(t) = 1/(1−t).</p>
 <h4>Batas Cakupan</h4><p>Superposisi homogen hanya berlaku untuk g(t) = 0; untuk g(t) ≠ 0 digunakan penjumlahan solusi homogen dan partikular di Buku 19.</p>
-<h4>Keterkaitan</h4><p>Menjadi fondasi teoritis pembentukan ruang solusi berdimensi n pada Bab 4 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menjadi fondasi teoritis pembentukan ruang solusi berdimensi n pada Bab 4 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menerapkan superposisi homogen langsung pada sistem tak homogen sehingga suku pemaksa g(t) ikut terkalikan konstanta c₁ + c₂.</p>
 </details>
 <details>
@@ -116,7 +116,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tetapkan urutan peubah tetap (mis. x₁, x₂, x₃); (2) susun ulang tiap persamaan agar suku xⱼ terurut dari kiri ke kanan dan suku bebas t di kanan; (3) salin koefisien ke baris ke-i matriks A; (4) tempatkan suku tanpa xⱼ ke gᵢ(t).</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem x′ = 4y − x + sin t dan y′ = 2x + 3y − 5 dengan urutan [x, y]ᵀ ditulis A = [[−1, 4], [2, 3]] dan g(t) = [sin t, −5]ᵀ. Latihan: uraikan kembali u′ = [[0, 7, −1], [2, 0, 4], [−3, 1, 5]]u + [t, 0, e⁻ᵗ]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas penyelesaian numerik sistem besar atau penyimpanan matriks jarang (sparse matrix).</p>
-<h4>Keterkaitan</h4><p>Menjadi format standar bagi seluruh bab berikutnya serta Buku 18 dan 19 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi format standar bagi seluruh bab berikutnya serta Buku 18 dan 19 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Memasukkan koefisien dalam urutan baca tanpa menyelaraskan kolom peubah sehingga baris tertukar atau matriks menjadi transposnya.</p>
 </details>
 <details>
@@ -142,7 +142,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) gambar graf ketergantungan antar-peubah; (2) kelompokkan komponen terhubung; (3) urutkan vektor keadaan menurut kelompok tersebut; (4) selesaikan masing-masing subsistem independen.</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem dengan A = [[−2, 0, 1], [0, 5, 0], [3, 0, 0]] jika diurutkan sebagai [x₁, x₃, x₂]ᵀ menjadi blok diagonal dengan A₁ = [[−2, 1], [3, 0]] dan A₂ = [5]. Latihan: pecah sistem 4×4 yang hanya menghubungkan (x₁, x₄) dan (x₂, x₃).</p>
 <h4>Batas Cakupan</h4><p>Bentuk kanonik Jordan lanjutan bagi matriks yang tidak dapat didekomposisi penuh dibahas pada Buku 18.</p>
-<h4>Keterkaitan</h4><p>Membantu menyederhanakan latihan sistem tiga peubah Bab 14 dan analisis kompartemen Bab 18 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Membantu menyederhanakan latihan sistem tiga peubah Bab 14 dan analisis kompartemen Bab 18 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Langsung menganggap sistem 3×3 tidak terpecahkan hanya karena entri nol tidak tampak berdampingan sebelum permutasi.</p>
 </details>
 <details>
@@ -155,7 +155,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Substitusi x = Py ke x′ = Ax + g menghasilkan Py′ = APy + g. Kalikan dari kiri dengan P⁻¹ sehingga y′ = (P⁻¹AP)y + P⁻¹g. Untuk kembali ke peubah asli, hitung x(t) = Py(t).</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk A = [[1, 3], [0, 2]] dan P = [[1, 3], [0, 1]], P⁻¹ = [[1, −3], [0, 1]] sehingga P⁻¹AP = [[1, 0], [0, 2]] (diagonal!). Latihan: transformasikan syarat awal x(0) = [4, 1]ᵀ ke y(0) lalu selesaikan dan kembalikan ke x(t).</p>
 <h4>Batas Cakupan</h4><p>Pemilihan sistematis matriks P melalui vektor eigen dibahas khusus di Buku 18; di sini P diberikan atau diketahui.</p>
-<h4>Keterkaitan</h4><p>Menghubungkan sistem kopling dengan bentuk sederhana yang mudah dibangun matriks fundamentalnya di Bab 6 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan sistem kopling dengan bentuk sederhana yang mudah dibangun matriks fundamentalnya di Bab 6 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menulis B = PAP⁻¹ atau lupa mengalikan P⁻¹ ke vektor pemaksa g(t) dan syarat awal x₀.</p>
 </details>
 <details>
@@ -185,7 +185,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Uji homogenitas: setel x = 0 pada setiap persamaan; jika seluruh persamaan menjadi 0 = 0 tanpa sisa fungsi waktu t, maka sistem homogen.</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem x₁′ = 2tx₁ − x₂, x₂′ = sin(t)x₁ bersifat homogen karena menyetel x₁ = x₂ = 0 menghasilkan 0 = 0. Sistem x₁′ = x₂ + 1 tak homogen. Latihan: buktikan bahwa jika x(0) = [1, 0]ᵀ pada sistem homogen, maka x(t) tidak mungkin nol secara serentak untuk t mana pun.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas klasifikasi jenis titik keseimbangan (simpul, pelana, spiral) yang dibahas pada Buku 18 dan Rumpun 06.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar uji kebebasan linier dan dimensi ruang solusi di Bab 4 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar uji kebebasan linier dan dimensi ruang solusi di Bab 4 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira komponen x₁(t₁) = 0 berarti seluruh vektor x(t₁) = 0, padahal x₂(t₁) masih bisa tak nol.</p>
 </details>
 <details>
@@ -193,7 +193,7 @@
 <p><strong>Catatan:</strong> Melatih verifikasi langsung kandidat solusi dengan substitusi ke ruas kiri dan kanan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menguji secara eksak apakah suatu vektor fungsi x(t) memenuhi sistem x′ = A(t)x sekaligus syarat awal x(t₀) = x₀.</p>
-<h4>Poin bahasan</h4><p>Uji x(t) = [e<sup>3t</sup>, 2e<sup>3t</sup>]<sup>T</sup> pada A = [[1, 1], [4, 2]]. Diperoleh x′(t) = [3e<sup>3t</sup>, 6e<sup>3t</sup>]<sup>T</sup> dan Ax = [3e<sup>3t</sup>, 8e<sup>3t</sup>]<sup>T</sup>; karena 6e<sup>3t</sup> ≠ 8e<sup>3t</sup>, x(t) bukan solusi. Latihan: uji x(t) = [e<sup>3t</sup>, 2e<sup>3t</sup>]<sup>T</sup> pada A = [[1, 1], [2, 2]] dan buktikan keduanya identik.</p>
+<h4>Poin bahasan</h4><p>Evaluasi turunan vektor fungsi x′(t); perkalian matriks–vektor A(t)x(t); verifikasi kesamaan identitas untuk seluruh t ∈ I; pemeriksaan syarat awal x(t₀) = x₀.</p>
 <h4>Definisi &amp; notasi</h4><p>x(t) adalah solusi pada I jika x(t) terdiferensialkan pada I dan x′(t) = A(t)x(t) berlaku untuk setiap t ∈ I.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi: (1) hitung x′(t) entri per entri; (2) hitung A(t)x(t); (3) bandingkan tiap komponen untuk semua t; (4) jika ada MNA, evaluasi x(t₀) dan cocokkan dengan x₀.</p>
 <h4>Contoh &amp; latihan</h4><p>Uji x(t) = [e³ᵗ, 2e³ᵗ]ᵀ pada A = [[1, 1], [4, 2]]. Diperoleh x′(t) = [3e³ᵗ, 6e³ᵗ]ᵀ dan Ax = [e³ᵗ+2e³ᵗ, 4e³ᵗ+4e³ᵗ]ᵀ = [3e³ᵗ, 8e³ᵗ]ᵀ. Karena 6e³ᵗ ≠ 8e³ᵗ, bukan solusi! Latihan: uji [e³ᵗ, −2e³ᵗ]ᵀ? Atau temukan rasio k agar [e³ᵗ, ke³ᵗ]ᵀ menjadi solusi (k = 2 gagal; cek A = [[1, 1], [4, 2]]: baris 1 → 1+k=3 ⇒ k=2, baris 2 → 4+2k=3k ⇒ k=4; tidak ada, coba A = [[1, 1], [2, 2]] dengan [e³ᵗ, 2e³ᵗ]ᵀ!).</p>
@@ -211,7 +211,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) susun matriks evaluasi pada t₀; (2) tulis persamaan matriks Φ(t₀)c = x₀; (3) selesaikan dengan eliminasi Gauss atau invers matriks Φ(t₀)⁻¹; (4) substitusikan c ke solusi umum.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika x(t) = c₁[eᵗ, eᵗ]ᵀ + c₂[e⁻ᵗ, −e⁻ᵗ]ᵀ dan x(0) = [5, 1]ᵀ, sistem aljabarnya c₁ + c₂ = 5 dan c₁ − c₂ = 1 memberi c₁ = 3, c₂ = 2, sehingga x(t) = [3eᵗ + 2e⁻ᵗ, 3eᵗ − 2e⁻ᵗ]ᵀ. Latihan: selesaikan bila x(0) = [0, 4]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Syarat batas dua titik (seperti x₁(0) = a, x₂(1) = b) bukan MNA dan dibahas pada Rumpun 07.</p>
-<h4>Keterkaitan</h4><p>Menjadi cikal bakal rumus kompak x(t) = Φ(t)Φ(t₀)⁻¹x₀ pada Bab 8 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi cikal bakal rumus kompak x(t) = Φ(t)Φ(t₀)⁻¹x₀ pada Bab 8 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengganti nilai t₀ ke t secara keliru saat mencari c₁, c₂ atau menukar nilai x₁(t₀) dan x₂(t₀).</p>
 </details>
 <details>
@@ -224,7 +224,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) selesaikan sistem dengan syarat awal u(0) = x₀ untuk memperoleh u(τ); (2) substitusi kembali τ = t − t₀ sehingga x(t) = u(t − t₀).</p>
 <h4>Contoh &amp; latihan</h4><p>Pada x₁′ = −2x₁, x₂′ = 3x₂ dengan x(4) = [7, −1]ᵀ, solusi langsungnya adalah x₁(t) = 7e⁻²⁽ᵗ⁻⁴⁾ dan x₂(t) = −e³⁽ᵗ⁻⁴⁾ tanpa perlu menghitung e⁸ dan e⁻¹². Latihan: terapkan pergeseran waktu pada MNA x(2) = [3, 5]ᵀ untuk x₁′ = x₂, x₂′ = −x₁.</p>
 <h4>Batas Cakupan</h4><p>Tidak berlaku untuk sistem tak otonom A(t) yang bergantung eksplisit pada waktu t.</p>
-<h4>Keterkaitan</h4><p>Mempercepat perhitungan MNA dengan t₀ ≠ 0 pada Bab 8 dan Bab 15 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Mempercepat perhitungan MNA dengan t₀ ≠ 0 pada Bab 8 dan Bab 15 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan pergeseran waktu pada sistem berkoefisien waktu t atau menulis t + t₀ alih-alih t − t₀.</p>
 </details>
 <details>
@@ -233,7 +233,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu membatasi selisih dua solusi sistem berkoefisien konstan menggunakan norma matriks dan batas Grönwall.</p>
 <h4>Poin bahasan</h4><p>Norma vektor ‖x‖ dan norma matriks ‖A‖; ketaksamaan Grönwall untuk sistem; kestabilan selang waktu berhingga.</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk δx(t) = x(t) − y(t) dengan x(t₀) = x₀ dan y(t₀) = y₀, berlaku ‖δx(t)‖ ≤ ‖x₀ − y₀‖e<sup>‖A‖|t − t₀|</sup> (ditulis HTML: e<sup>‖A‖|t−t₀|</sup>).</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk δx(t) = x(t) − y(t) dengan x(t₀) = x₀ dan y(t₀) = y₀, berlaku ‖δx(t)‖ ≤ ‖x₀ − y₀‖e<sup>‖A‖|t − t₀|</sup>.</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur estimasi: (1) tentukan norma matriks (mis. norma-1 jumlah kolom maksimum atau norma-∞ jumlah baris maksimum); (2) hitung faktor penguatan e<sup>‖A‖T</sup>; (3) kalikan dengan galat awal ‖x₀ − y₀‖.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika A = [[0, 1], [−1, 0]], norma-∞ adalah ‖A‖∞ = 1. Untuk ‖x₀ − y₀‖∞ ≤ 0,01 dan T = 2, batas Grönwall memberi ‖δx(2)‖∞ ≤ 0,01e² ≈ 0,0739 (lebih longgar dari nilai eksak 0,01 karena rotasi mempertahankan norma-2). Latihan: hitung batas serupa untuk A = [[2, 1], [0, 2]] dan T = 1.</p>
 <h4>Batas Cakupan</h4><p>Tidak menggantikan analisis stabilitas asimtotik t → ∞ pada Buku 18 dan Rumpun 06.</p>
@@ -254,7 +254,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Uji subruang: (1) pastikan 0 ∈ S; (2) ambil u, v ∈ S dan c ∈ ℝ; (3) tunjukkan u + v ∈ S dan cu ∈ S menggunakan sifat linearitas turunan dan perkalian matriks.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk sistem x₁′ = x₂, x₂′ = 0, semua solusi berbentuk x(t) = [a + bt, b]ᵀ dengan a, b ∈ ℝ. Penjumlahan dua fungsi berbentuk demikian tetap berbentuk sama. Latihan: uji apakah himpunan solusi sistem tak homogen x₁′ = x₂, x₂′ = 1 membentuk subruang vektor.</p>
 <h4>Batas Cakupan</h4><p>Hanya membahas ruang solusi homogen; himpunan solusi tak homogen adalah ruang afin (geseran dari subruang S).</p>
-<h4>Keterkaitan</h4><p>Menjadi fondasi teorema dimensi n dan konsep basis solusi di subbab B–D (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi fondasi teorema dimensi n dan konsep basis solusi di subbab B–D (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira himpunan solusi sistem tak homogen merupakan ruang vektor, padahal tidak memuat vektor nol.</p>
 </details>
 <details>
@@ -265,7 +265,7 @@
 <h4>Poin bahasan</h4><p>Definisi kebebasan linear pada I; kombinasi trivial c₁ = … = cₙ = 0; perbedaan fungsi vektor vs vektor angka tetap.</p>
 <h4>Definisi &amp; notasi</h4><p>Fungsi vektor x⁽¹⁾, …, x⁽ᵏ⁾ bebas linear pada I jika c₁x⁽¹⁾(t) + … + cₖx⁽ᵏ⁾(t) = 0 untuk semua t ∈ I mengimplikasikan c₁ = … = cₖ = 0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Langkah uji: (1) tulis Σ cᵢx⁽ⁱ⁾(t) = 0; (2) evaluasi pada beberapa titik t strategis di I untuk membentuk sistem aljabar bagi cᵢ; (3) jika hanya ada solusi c = 0, fungsi-fungsi tersebut bebas linear.</p>
-<h4>Contoh &amp; latihan</h4><p>Fungsi u(t) = [t, 1]ᵀ dan v(t) = [t², t]ᵀ bebas linear di ℝ karena pada t = 1 dan t = 2 matriks [[1, 1], [1, 2]] berdeterminan 1 ≠ 0, memaksa c₁ = c₂ = 0. Menariknya pada t = 0 keduanya sejajar ([0, 1]ᵀ dan [0, 0]ᵀ). Latihan: uji kebebasan linear [eᵗ, eᵗ]ᵀ dan [teᵗ, (t+1)eᵗ]ᵀ.</p>
+<h4>Contoh &amp; latihan</h4><p>Fungsi u(t) = [t, 1]ᵀ dan v(t) = [t², t]ᵀ bebas linear di ℝ karena evaluasi komponen kedua (c₁ + c₂t = 0) pada t = 1 dan t = 2 menghasilkan sistem dengan matriks koefisien [[1, 1], [1, 2]] berdeterminan 1 ≠ 0, yang memaksa c₁ = c₂ = 0. Menariknya pada t = 0 keduanya sejajar ([0, 1]ᵀ dan [0, 0]ᵀ). Latihan: uji kebebasan linear [eᵗ, eᵗ]ᵀ dan [teᵗ, (t+1)eᵗ]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Pernyataan kebebasan linear berlaku untuk fungsi sebarang; sifat khusus solusi PDB (Wronskian tak pernah nol sebagian) dibahas di Bab 7.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan syarat wajib kolom-kolom matriks fundamental pada Bab 5 (Trench, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menyimpulkan fungsi vektor bergantung linear hanya karena mereka sejajar pada satu titik t₀ tertentu.</p>
@@ -293,7 +293,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Jika {x⁽¹⁾, …, x⁽ⁿ⁾} basis S, setiap solusi sistem dapat ditulis secara unik sebagai kombinasi linearnya dengan skalar konstanta c₁, …, cₙ.</p>
 <h4>Contoh &amp; latihan</h4><p>Basis {[eᵗ, 0]ᵀ, [0, e²ᵗ]ᵀ} dan basis {[eᵗ, e²ᵗ]ᵀ, [eᵗ, −e²ᵗ]ᵀ} keduanya sah untuk x₁′ = x₁, x₂′ = 2x₂ karena masing-masing bebas linear dan merentang ruang yang sama. Latihan: nyatakan solusi dengan x(0) = [2, 6]ᵀ dalam kedua basis tersebut.</p>
 <h4>Batas Cakupan</h4><p>Pemilihan basis terkanonik (basis eigen/Jordan) dibahas di Buku 18.</p>
-<h4>Keterkaitan</h4><p>Mempersiapkan penataan kolom-kolom basis ke dalam satu matriks persegi pada Bab 5 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Mempersiapkan penataan kolom-kolom basis ke dalam satu matriks persegi pada Bab 5 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira basis solusi sistem bersifat tunggal, padahal setiap transformasi inversibel menghasilkan basis baru yang sama sahnya.</p>
 </details>
 <details>
@@ -304,9 +304,9 @@
 <h4>Poin bahasan</h4><p>Sifat dikotomi solusi sistem homogen; kontradiksi via solusi trivial x(t) ≡ 0.</p>
 <h4>Definisi &amp; notasi</h4><p>Jika x⁽¹⁾, …, x⁽ⁿ⁾ solusi x′ = A(t)x pada I, maka det[x⁽¹⁾(t), …, x⁽ⁿ⁾(t)] bernilai nol di satu titik jika dan hanya jika nol di seluruh I.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pembuktian: andaikan Σ cᵢx⁽ⁱ⁾(t₀) = 0 dengan tidak semua cᵢ nol. Definisikan y(t) = Σ cᵢx⁽ⁱ⁾(t). Maka y solusi dengan y(t₀) = 0, sehingga oleh keunikan y(t) ≡ 0 pada seluruh I.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk u(t) = [t, 1]ᵀ dan v(t) = [t², t]ᵀ dari Subbab B, mereka sejajar di t = 0 tetapi tidak sejajar di t = 1 — bukti langsung bahwa u dan v tidak mungkin keduanya merupakan solusi satu sistem homogen normal x′ = A(t)x dengan A kontinu di ℝ! Latihan: periksa hal serupa untuk [t², 2t]ᵀ dan [t³, 3t²]ᵀ.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk u(t) = [t, 1]ᵀ dan v(t) = [t², t]ᵀ dari Subbab B, det[u(t), v(t)] = t² − t² = 0 di seluruh ℝ (bahkan pada t = 1 keduanya identik), padahal secara fungsi pada ℝ keduanya bebas linear. Oleh sebab itu, u dan v tidak mungkin keduanya menjadi solusi satu sistem homogen normal x′ = A(t)x dengan A(t) kontinu di ℝ (bila demikian, W(t) ≡ 0 wajib memaksa ketergantungan linear fungsi pada ℝ). Latihan: periksa hal serupa untuk [t², 2t]ᵀ dan [t³, 3t²]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Tidak berlaku di titik singular tempat entri A(t) tidak kontinu.</p>
-<h4>Keterkaitan</h4><p>Menjadi landasan langsung bagi Teorema Abel dan uji Wronskian pada Bab 7 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menjadi landasan langsung bagi Teorema Abel dan uji Wronskian pada Bab 7 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan contoh fungsi sembarang yang bukan solusi PDB untuk menyangkal sifat dikotomi Wronskian.</p>
 </details>
 </details>
@@ -323,7 +323,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) turunkan Φ(t) entri per entri; (2) kalikan A(t)Φ(t) dan pastikan identik; (3) hitung det Φ(t) pada satu titik t₀ ∈ I dan pastikan ≠ 0.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk A = [[0, 1], [−1, 0]], matriks Φ(t) = [[cos t, sin t], [−sin t, cos t]] memenuhi Φ′ = AΦ dan det Φ(t) = cos²t + sin²t = 1 ≠ 0, sehingga Φ(t) fundamental pada ℝ. Latihan: uji apakah [[eᵗ, eᵗ], [eᵗ, eᵗ]] matriks fundamental untuk A = [[0, 1], [1, 0]].</p>
 <h4>Batas Cakupan</h4><p>Tidak mensyaratkan Φ(0) = I; normalisasi matriks fundamental khusus dibahas di Subbab D.</p>
-<h4>Keterkaitan</h4><p>Menjadi objek utama kalkulasi solusi pada Bab 6, 7, 8, dan Buku 19 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi objek utama kalkulasi solusi pada Bab 6, 7, 8, dan Buku 19 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa memeriksa det Φ(t₀) ≠ 0 sehingga menerima dua kolom solusi yang saling berkelipatan sebagai matriks fundamental.</p>
 </details>
 <details>
@@ -362,7 +362,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Ambil sembarang matriks fundamental Φ(t). Hitung Φ(t₀)⁻¹ lalu kalikan di sebelah kanan: Ψ(t) = Φ(t)Φ(t₀)⁻¹. Verifikasi Ψ(t₀) = I.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk A = [[0, 1], [−1, 0]] dan Φ(t) = [[cos t, sin t], [−sin t, cos t]], pada t₀ = 0 sudah berlaku Φ(0) = I. Pada t₀ = π/2, Φ(π/2) = [[0, 1], [−1, 0]] dan inversnya [[0, −1], [1, 0]], memberi Ψ(t) = [[sin t, −cos t], [cos t, sin t]] = [[cos(t−π/2), sin(t−π/2)], [−sin(t−π/2), cos(t−π/2)]]. Latihan: normalisasi [[eᵗ, e²ᵗ], [eᵗ, 2e²ᵗ]] pada t₀ = 0.</p>
 <h4>Batas Cakupan</h4><p>Jika A konstan, Ψ(t, 0) tepat sama dengan matriks eksponensial e<sup>At</sup> (dibahas pada Bab 6).</p>
-<h4>Keterkaitan</h4><p>Sangat penting bagi rumus MNA ringkas x(t) = Ψ(t)x₀ di Bab 8 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Sangat penting bagi rumus MNA ringkas x(t) = Ψ(t)x₀ di Bab 8 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira setiap matriks fundamental yang ditemukan memiliki nilai I di t = 0 tanpa melakukan normalisasi Φ(t)Φ(t₀)⁻¹.</p>
 </details>
 <details>
@@ -392,7 +392,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) selesaikan komponen yang terisolasi untuk MNA e₁, …, eₙ; (2) lakukan substitusi mundur (segitiga atas) atau maju (segitiga bawah); (3) susun hasilnya sebagai kolom Φ(t).</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem x₁′ = 2x₁ + x₂, x₂′ = 3x₂ dengan x(0) = e₁ memberi x₂ = 0, x₁ = e²ᵗ. Dengan x(0) = e₂ memberi x₂ = e³ᵗ dan x₁′ − 2x₁ = e³ᵗ ⇒ x₁ = e³ᵗ − e²ᵗ. Jadi Φ(t) = [[e²ᵗ, e³ᵗ − e²ᵗ], [0, e³ᵗ]]. Latihan: bangun Φ(t) untuk [[−1, 0], [4, −1]] dengan Φ(0) = I.</p>
 <h4>Batas Cakupan</h4><p>Hanya efektif secara langsung bila matriks sudah diagonal atau segitiga.</p>
-<h4>Keterkaitan</h4><p>Memberikan intuisi langsung tentang suku campuran te<sup>λt</sup> dan e<sup>λ₂t</sup> − e<sup>λ₁t</sup> sebelum metode eigen Buku 18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Memberikan intuisi langsung tentang suku campuran te<sup>λt</sup> dan e<sup>λ₂t</sup> − e<sup>λ₁t</sup> sebelum metode eigen Buku 18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa faktor konstanta saat mengintegralkan syarat awal kedua sehingga Φ(0) tidak sama dengan I.</p>
 </details>
 <details>
@@ -418,7 +418,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur untuk A = λI + N dengan N nilpoten: (1) pastikan λI dan N komutatif; (2) tulis e<sup>At</sup> = e<sup>λt</sup>e<sup>Nt</sup>; (3) potong deret e<sup>Nt</sup> pada pangkat sebelum Nᵐ = 0.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk A = [[3, 1], [0, 3]] = 3I + N dengan N = [[0, 1], [0, 0]], berlaku N² = 0. Maka e<sup>At</sup> = e³ᵗ(I + Nt) = [[e³ᵗ, te³ᵗ], [0, e³ᵗ]]. Latihan: hitung e<sup>At</sup> untuk matriks nilpoten orde tiga N = [[0, 1, 0], [0, 0, 1], [0, 0, 0]].</p>
 <h4>Batas Cakupan</h4><p>Perhitungan umum e<sup>At</sup> untuk matriks sembarang via dekomposisi Jordan atau Putzer dibahas pada Buku 18.</p>
-<h4>Keterkaitan</h4><p>Membuktikan secara langsung bahwa e<sup>At</sup> adalah matriks fundamental utama pada t₀ = 0 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Membuktikan secara langsung bahwa e<sup>At</sup> adalah matriks fundamental utama pada t₀ = 0 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menulis e<sup>(B+C)t</sup> = e<sup>Bt</sup>e<sup>Ct</sup> untuk dua matriks B dan C yang tidak komutatif (BC ≠ CB).</p>
 </details>
 <details>
@@ -431,7 +431,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tulis sistem dalam notasi D; (2) eliminasi y untuk memperoleh PDB orde dua bagi x; (3) selesaikan x(t); (4) substitusi x(t) ke salah satu persamaan awal yang memuat y tanpa turunan untuk menentukan y(t).</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk x′ = x + 2y dan y′ = 2x + y, eliminasi memberi x″ − 2x′ − 3x = 0 ⇒ x(t) = c₁e³ᵗ + c₂e⁻ᵗ. Dari y = (x′ − x)/2 diperoleh y(t) = c₁e³ᵗ − c₂e⁻ᵗ, sehingga Φ(t) = [[e³ᵗ, e⁻ᵗ], [e³ᵗ, −e⁻ᵗ]]. Latihan: selesaikan x′ = 4x − y, y′ = 2x + y dengan eliminasi.</p>
 <h4>Batas Cakupan</h4><p>Kurang efisien untuk sistem berukuran n ≥ 3; metode eigen pada Buku 18 jauh lebih sistematis.</p>
-<h4>Keterkaitan</h4><p>Menjadi alat cek cepat solusi sistem 2×2 pada latihan Bab 13 dan studi kasus Bab 15 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi alat cek cepat solusi sistem 2×2 pada latihan Bab 13 dan studi kasus Bab 15 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menyelesaikan PDB orde dua untuk x dan y secara terpisah sehingga muncul empat konstanta alih-alih dua konstanta terikat.</p>
 </details>
 <details>
@@ -461,7 +461,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) susun solusi sebagai kolom matriks; (2) hitung determinan dengan rumus ad − bc (2×2) atau ekspansi kofaktor (3×3); (3) periksa apakah W(t₀) ≠ 0 pada satu titik t₀ ∈ I.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk Φ(t) = [[eᵗ, e⁻²ᵗ], [2eᵗ, −e⁻²ᵗ]], W(t) = −e⁻ᵗ − 2e⁻ᵗ = −3e⁻ᵗ ≠ 0 untuk semua t ∈ ℝ. Latihan: hitung W(t) bagi tiga solusi [[eᵗ, 0, 0], [0, e²ᵗ, e²ᵗ], [0, 0, te²ᵗ]].</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas interpretasi geometris volume ruang fase berdimensi tinggi secara mendalam.</p>
-<h4>Keterkaitan</h4><p>Menguji validitas setiap matriks fundamental dari Bab 5–6 dan menentukan syarat keunikan solusi (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menguji validitas setiap matriks fundamental dari Bab 5–6 dan menentukan syarat keunikan solusi (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menganggap W(t) yang bergantung pada t berarti solusi berubah sifat bebas/bergantung linear seiring waktu.</p>
 </details>
 <details>
@@ -472,7 +472,7 @@
 <h4>Poin bahasan</h4><p>Jejak matriks tr A(t) = Σ aᵢᵢ(t); persamaan Abel W′(t) = tr(A(t))W(t); rumus tertutup eksponensial.</p>
 <h4>Definisi &amp; notasi</h4><p>Rumus Abel–Liouville: W(t) = W(t₀) exp(∫<sub>t₀</sub><sup>t</sup> tr(A(s)) ds) untuk setiap t, t₀ ∈ I.</p>
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) jumlahkan seluruh entri diagonal utama A(t) untuk memperoleh tr A(t); (2) integralkan tr A(t) dari t₀ ke t; (3) kalikan eksponensialnya dengan W(t₀).</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk A(t) = [[t, eᵗ], [sin t, −3t]], tr A(t) = −2t. Bila W(0) = 4, maka W(t) = 4e<sup>−t²</sup> (HTML: 4e<sup>−t²</sup>) untuk seluruh t ∈ ℝ tanpa pernah menyelesaikan sistemnya! Latihan: cari W(t) untuk A(t) = [[1/t, 2], [−1, 3]] dengan t₀ = 1 dan W(1) = 5.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk A(t) = [[t, eᵗ], [sin t, −3t]], tr A(t) = −2t. Bila W(0) = 4, maka W(t) = 4e<sup>−t²</sup> untuk seluruh t ∈ ℝ tanpa pernah menyelesaikan sistemnya! Latihan: cari W(t) untuk A(t) = [[1/t, 2], [−1, 3]] dengan t₀ = 1 dan W(1) = 5.</p>
 <h4>Batas Cakupan</h4><p>Hanya menentukan determinan (volume); tidak memberi bentuk individual kolom-kolom Φ(t).</p>
 <h4>Keterkaitan</h4><p>Menjadi alat verifikasi otomatis bagi perhitungan Φ(t) di Bab 11, 13, dan 14 (Teschl, 2012).</p>
 <h4>Kesalahan umum</h4><p>Memakai determinan det A(t) alih-alih jejak tr A(t) di dalam eksponensial rumus Abel.</p>
@@ -500,7 +500,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa tanda tr A: jika tr A < 0 maka volume menyusut eksponensial menuju 0; jika tr A = 0 maka volume konstan (aliran tak termampatkan); jika tr A > 0 maka volume mengembang.</p>
 <h4>Contoh &amp; latihan</h4><p>Osilator harmonik x₁′ = x₂, x₂′ = −x₁ memiliki tr A = 0 sehingga luas jajaran genjang solusi tetap konstan. Osilator teredam x₁′ = x₂, x₂′ = −x₁ − 0,5x₂ memiliki tr A = −0,5 sehingga luas menyusut sebanding e<sup>−0,5t</sup>. Latihan: tentukan laju penyusutan volume bagi model dua tangki Bab 1.B.</p>
 <h4>Batas Cakupan</h4><p>Penyusutan volume tidak otomatis menjamin setiap solusi menuju 0 (mis. satu arah bisa tetap mengembang bila arah lain menyusut lebih cepat).</p>
-<h4>Keterkaitan</h4><p>Memberikan jembatan intuitif menuju diagram fase di Buku 18 dan Rumpun 06 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Memberikan jembatan intuitif menuju diagram fase di Buku 18 dan Rumpun 06 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menyimpulkan sistem stabil asimtotik hanya karena tr A < 0 tanpa memeriksa determinan (mis. titik pelana dengan akar 1 dan −5 punya tr = −4 < 0 tetapi tidak stabil!).</p>
 </details>
 <details>
@@ -513,7 +513,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur audit: (1) hitung det Φ(t) secara langsung; (2) hitung tr A; (3) bandingkan bentuk eksponensial det Φ(t) terhadap e<sup>tr(A)t</sup>; (4) jika berbeda, cari komponen eksponensial yang salah pada kolom Φ(t).</p>
 <h4>Contoh &amp; latihan</h4><p>Sebuah draf Φ(t) untuk A = [[2, 1], [3, 0]] (tr A = 2) menghasilkan det Φ(t) = 4eᵗ. Karena eᵗ ≠ e²ᵗ, langsung terdeteksi ada kesalahan nilai eksponensial pada minimal satu kolom! Latihan: audit kandidat Φ(t) = [[e³ᵗ, e⁻ᵗ], [e³ᵗ, −2e⁻ᵗ]] terhadap A = [[2, 1], [2, 1]] (tr A = 3).</p>
 <h4>Batas Cakupan</h4><p>Jika det Φ(t) cocok dengan Abel, hal itu adalah syarat perlu tetapi belum syarat cukup (tetap harus cek Φ′ = AΦ).</p>
-<h4>Keterkaitan</h4><p>Menjadi langkah kontrol kualitas rutin pada Bab 12, 13, dan 14 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi langkah kontrol kualitas rutin pada Bab 12, 13, dan 14 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Langsung menyatakan Φ(t) pasti benar hanya karena det Φ(t) cocok dengan rumus Abel tanpa memverifikasi Φ′ = AΦ.</p>
 </details>
 </details>
@@ -530,7 +530,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Penurunan: (1) substitusi t = t₀ ke x(t) = Φ(t)c ⇒ x₀ = Φ(t₀)c; (2) kalikan dari kiri dengan Φ(t₀)⁻¹ ⇒ c = Φ(t₀)⁻¹x₀; (3) substitusi kembali ke x(t) = Φ(t)c.</p>
 <h4>Contoh &amp; latihan</h4><p>Diberikan Φ(t) = [[eᵗ, e⁻ᵗ], [eᵗ, −e⁻ᵗ]] dan x(0) = [4, 2]ᵀ. Maka Φ(0) = [[1, 1], [1, −1]], Φ(0)⁻¹ = ½[[1, 1], [1, −1]], sehingga c = [3, 1]ᵀ dan x(t) = [3eᵗ + e⁻ᵗ, 3eᵗ − e⁻ᵗ]ᵀ. Latihan: hitung solusi bila x(0) = [0, 6]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Berlaku untuk sistem homogen; suku tak homogen ditambahkan pada Buku 19.</p>
-<h4>Keterkaitan</h4><p>Menjadi bentuk standar yang langsung dipakai dalam perancangan solusi Bab 15 dan Buku 19 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi bentuk standar yang langsung dipakai dalam perancangan solusi Bab 15 dan Buku 19 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menulis Φ(t₀)⁻¹Φ(t)x₀ (urutan perkalian matriks salah), yang gagal memenuhi persamaan diferensial.</p>
 </details>
 <details>
@@ -569,7 +569,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) pastikan t₀ berada di interval I tempat semua entri A(t) kontinu; (2) hitung Φ(t₀) dan inversnya; (3) kalikan Φ(t)Φ(t₀)⁻¹x₀; (4) cek ulang x(t₀) = x₀.</p>
 <h4>Contoh &amp; latihan</h4><p>Misal Φ(t) = [[t, t²], [1, 2t]] (valid pada t > 0) dengan t₀ = 1 dan x(1) = [3, 4]ᵀ. Maka Φ(1) = [[1, 1], [1, 2]], Φ(1)⁻¹ = [[2, −1], [−1, 1]], sehingga c = [2, 1]ᵀ dan x(t) = [2t + t², 2 + 2t]ᵀ. Cek: x(1) = [3, 4]ᵀ. Latihan: ulangi untuk t₀ = 2 dan x(2) = [6, 5]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup masalah nilai awal yang melibatkan distribusi Dirac (dibahas di Rumpun 04).</p>
-<h4>Keterkaitan</h4><p>Diperlukan langsung untuk menyelesaikan sistem koefisien berubah pada Bab 9 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Diperlukan langsung untuk menyelesaikan sistem koefisien berubah pada Bab 9 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Memakai Φ(t − t₀) untuk sistem tak otonom A(t), padahal pergeseran waktu hanya sah bagi sistem berkoefisien konstan.</p>
 </details>
 <details>
@@ -582,7 +582,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Protokol 3 uji: (1) substitusi t = t₀ dan cocokkan dengan x₀; (2) hitung turunan x′(t) lalu bandingkan dengan A(t)x(t); (3) periksa kontinuitas pada I dan pastikan tidak ada pembagian nol tersembunyi.</p>
 <h4>Contoh &amp; latihan</h4><p>Kandidat x(t) = [e²ᵗ + e⁻ᵗ, e²ᵗ − e⁻ᵗ]ᵀ untuk A = [[1, 1], [1, 1]] dan x(0) = [2, 0]ᵀ lolos uji syarat awal, tetapi x′ = [2e²ᵗ − e⁻ᵗ, 2e²ᵗ + e⁻ᵗ]ᵀ ≠ Ax = [2e²ᵗ, 2e²ᵗ]ᵀ — gagal! Latihan: periksa kandidat x(t) = [e²ᵗ + 1, e²ᵗ − 1]ᵀ terhadap sistem dan syarat awal yang sama.</p>
 <h4>Batas Cakupan</h4><p>Untuk sistem besar, uji dapat dilakukan secara numerik pada beberapa titik t ∈ I.</p>
-<h4>Keterkaitan</h4><p>Menjadi standar pemeriksaan di seluruh latihan Bab 13, 14, 15, dan 18 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menjadi standar pemeriksaan di seluruh latihan Bab 13, 14, 15, dan 18 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Berhenti memverifikasi setelah uji syarat awal cocok, padahal banyak jawaban salah tetap memenuhi x(t₀) = x₀.</p>
 </details>
 </details>
@@ -612,7 +612,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) batasi domain t > 0 (atau t = −eˢ untuk t < 0); (2) ganti tx′ menjadi dX/ds; (3) bangun matriks fundamental Ψ(s) bagi sistem konstan; (4) kembalikan s = ln t.</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem tx′ = [[2, 0], [1, 3]]x berubah menjadi dX/ds = [[2, 0], [1, 3]]X. Kolom pertama (X(0)=e₁): X₁=e²ˢ, X₂=e³ˢ−e²ˢ. Kolom kedua (X(0)=e₂): X₁=0, X₂=e³ˢ. Kembali ke t > 0 memberi Φ(t) = [[t², 0], [t³−t², t³]]. Latihan: verifikasi Φ′(t) = (1/t)AΦ(t) dan hitung Φ(t) untuk t < 0.</p>
 <h4>Batas Cakupan</h4><p>Sistem Cauchy–Euler skalar orde tinggi telah tuntas di Buku 06; di sini difokuskan versi sistem matriks.</p>
-<h4>Keterkaitan</h4><p>Memperlihatkan cara mengubah kelas sistem koefisien berubah tertentu menjadi sistem konstan (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Memperlihatkan cara mengubah kelas sistem koefisien berubah tertentu menjadi sistem konstan (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa syarat t > 0 saat menulis ln t, padahal untuk t < 0 harus menggunakan ln|t|.</p>
 </details>
 <details>
@@ -638,7 +638,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) selesaikan x₂(t) untuk syarat awal [1, 0]ᵀ dan [0, 1]ᵀ; (2) substitusikan masing-masing x₂(t) ke persamaan x₁′; (3) selesaikan dengan faktor integrasi.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk x₁′ = −x₁ + tx₂ dan x₂′ = x₂ dengan t₀ = 0: kolom 1 (x(0)=e₁) memberi x₂ = 0, x₁ = e⁻ᵗ. Kolom 2 (x(0)=e₂) memberi x₂ = eᵗ, lalu (eᵗx₁)′ = te²ᵗ ⇒ eᵗx₁ = (2t−1)e²ᵗ/4 + 1/4, sehingga x₁ = (2t−1)eᵗ/4 + e⁻ᵗ/4. Latihan: verifikasi x₁(0) = 0 dan x₁′(t) = −x₁ + tx₂.</p>
 <h4>Batas Cakupan</h4><p>Solusi dapat memuat integral tak elementer bila entri matriksnya rumit (mis. e<sup>t²</sup>).</p>
-<h4>Keterkaitan</h4><p>Menghubungkan keterampilan PDB orde satu linier (Rumpun 01) dengan sistem matriks Bab 5–8 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menghubungkan keterampilan PDB orde satu linier (Rumpun 01) dengan sistem matriks Bab 5–8 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira koefisien t pada entri luar diagonal tidak dapat diselesaikan eksak hanya karena A(t) tidak komutatif.</p>
 </details>
 <details>
@@ -668,7 +668,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) tulis eksplisit x₁(t) dan x₂(t); (2) hitung nilai awal pada t = 0; (3) tentukan tanda turunan awal xᵢ′(0) dari sistem; (4) periksa perilaku limit saat t → ∞.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk x₁(t) = 10e<sup>−0,1t</sup> − 10e<sup>−0,5t</sup>, nilai awal x₁(0) = 0, laju awal x₁′(0) = 4 > 0, dan puncak tercapai saat e<sup>−0,1t</sup> = 5e<sup>−0,5t</sup> ⇒ t = (ln 5)/0,4 ≈ 4,02 satuan waktu dengan nilai puncak ≈ 5,35. Latihan: cari waktu dan nilai maksimum untuk x₂(t) = 20(e<sup>−0,2t</sup> − e<sup>−0,6t</sup>).</p>
 <h4>Batas Cakupan</h4><p>Kurva lintasan pada bidang fase (x₁ vs x₂) dibahas lebih dalam pada Buku 18 dan Rumpun 06.</p>
-<h4>Keterkaitan</h4><p>Membekali interpretasi fisis bagi soal tangki Bab 15 dan aliran antar ruang Bab 18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Membekali interpretasi fisis bagi soal tangki Bab 15 dan aliran antar ruang Bab 18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira waktu puncak x₁(t) dan x₂(t) selalu terjadi bersamaan, padahal keduanya biasanya bergeser fase.</p>
 </details>
 <details>
@@ -681,7 +681,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) daftar seluruh eksponensial negatif e<sup>−αᵢt</sup>; (2) hitung τᵢ = 1/αᵢ; (3) mode dengan α terkecil (τ terbesar) mendominasi saat t > 3τ_cepat.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada x(t) = 5e<sup>−0,05t</sup> + 20e<sup>−2t</sup>, mode cepat memiliki τ₁ = 0,5 dan mode lambat τ₂ = 20. Pada t = 5, mode cepat tinggal 20e<sup>−10</sup> ≈ 0,0009, sedangkan mode lambat masih 5e<sup>−0,25</sup> ≈ 3,89. Latihan: bandingkan τ untuk x₁(t) = 8e<sup>−0,1t</sup> − 3e<sup>−0,4t</sup> pada t = 10.</p>
 <h4>Batas Cakupan</h4><p>Hanya berlaku untuk sistem berkoefisien konstan dengan eksponensial real negatif.</p>
-<h4>Keterkaitan</h4><p>Digunakan dalam Bab 16 untuk menaksir kecepatan konvergensi menuju keseimbangan (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Digunakan dalam Bab 16 untuk menaksir kecepatan konvergensi menuju keseimbangan (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Mengira suku dengan koefisien awal paling besar (20) selalu mendominasi pada waktu besar, padahal laju peluruhannyalah yang menentukan.</p>
 </details>
 <details>
@@ -707,7 +707,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa tanda bagian real setiap eksponensial: semua negatif → menuju 0; ada nol sederhana dan sisanya negatif → menuju keseimbangan konstan; ada positif dengan koefisien tak nol → divergen.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk x₁(t) = 3 + 2e<sup>−t</sup> dan x₂(t) = 6 − 4e<sup>−t</sup> (dari sistem tertutup dengan jumlah tetap 9), saat t → ∞ diperoleh keseimbangan [3, 6]ᵀ. Latihan: tentukan limit t → ∞ bagi x(t) = [4e<sup>−2t</sup> cos 3t, −4e<sup>−2t</sup> sin 3t]ᵀ.</p>
 <h4>Batas Cakupan</h4><p>Klasifikasi lengkap titik setimbang berdasarkan nilai eigen disajikan pada Buku 18.</p>
-<h4>Keterkaitan</h4><p>Menjadi dasar pengambilan keputusan praktis pada studi kasus Bab 16–18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar pengambilan keputusan praktis pada studi kasus Bab 16–18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan koefisien nol pada mode tak stabil, atau mengira cos 3t memiliki limit tunggal saat t → ∞.</p>
 </details>
 <details>
@@ -737,7 +737,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kalikan setiap entri diagonal dengan t lalu eksponensialkan; seluruh entri luar diagonal tetap nol.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk A = diag(−3, 0, 2), e<sup>At</sup> = diag(e<sup>−3t</sup>, 1, e<sup>2t</sup>) dan W(t) = e<sup>−t</sup>. Latihan: tuliskan matriks fundamental utama untuk A = diag(4, −4, −1) pada t₀ = 1.</p>
 <h4>Batas Cakupan</h4><p>Hanya berlaku bila seluruh entri luar diagonal nol.</p>
-<h4>Keterkaitan</h4><p>Menjadi baris dasar tabel fungsi fundamental yang dirujuk Bab 13 dan 14 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi baris dasar tabel fungsi fundamental yang dirujuk Bab 13 dan 14 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengisi entri luar diagonal e<sup>At</sup> dengan e<sup>0</sup> = 1 alih-alih angka 0.</p>
 </details>
 <details>
@@ -750,7 +750,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Verifikasi tanda: entri (1,2) positif (+β) berpadanan dengan +sin βt; entri (2,1) negatif (−β) berpadanan dengan −sin βt. Determinannya e<sup>2αt</sup>.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk A = [[−1, 3], [−3, −1]], e<sup>At</sup> = e<sup>−t</sup>[[cos 3t, sin 3t], [−sin 3t, cos 3t]]. Pada t = π/6, e<sup>Aπ/6</sup> = e<sup>−π/6</sup>[[0, 1], [−1, 0]]. Latihan: tuliskan e<sup>At</sup> untuk A = [[0, −2], [2, 0]].</p>
 <h4>Batas Cakupan</h4><p>Pembahasan akar kompleks umum non-kanonik dibahas pada Buku 18.</p>
-<h4>Keterkaitan</h4><p>Mempercepat penyelesaian osilator listrik dan mekanik di Bab 13 dan 17 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Mempercepat penyelesaian osilator listrik dan mekanik di Bab 13 dan 17 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menukar tanda sin βt pada posisi (1,2) dan (2,1) sehingga turunan Φ′(0) tidak sama dengan A.</p>
 </details>
 <details>
@@ -789,7 +789,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur audit: (1) substitusi t = 0 dan pastikan hasilnya I; (2) hitung Φ′(0) dan pastikan hasilnya A; (3) hitung det Φ(t) dan pastikan sama dengan e<sup>tr(A)t</sup>.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada A = [[−1, 3], [−3, −1]] (Subbab B), Φ(0) = I, Φ′(0) = [[−1, 3], [−3, −1]] = A, dan det Φ(t) = e<sup>−2t</sup> = e<sup>tr(A)t</sup>. Latihan: jalankan tiga cek cepat pada hasil latihan Subbab D.</p>
 <h4>Batas Cakupan</h4><p>Tiga cek cepat adalah syarat perlu praktis; untuk verifikasi mutlak tetap periksa Φ′(t) = AΦ(t) untuk semua t.</p>
-<h4>Keterkaitan</h4><p>Menutup Bab 11 sekaligus menjadi pedoman audit pribadi pada Bab 12 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 11 sekaligus menjadi pedoman audit pribadi pada Bab 12 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menghafal rumus tabel tanpa menguji Φ′(0) = A sehingga salah tanda di entri luar diagonal luput terdeteksi.</p>
 </details>
 </details>
@@ -806,7 +806,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Prosedur koreksi: (1) buat header kolom x₁, x₂, …, xₙ di atas draf matriks; (2) tulis koefisien eksplisit 0 untuk peubah yang tidak muncul; (3) uraikan kembali Ax untuk memeriksa kecocokan dengan soal asli.</p>
 <h4>Contoh &amp; latihan</h4><p>Persamaan x₁′ = 3x₂ − x₁ dan x₂′ = 4x₁ + 2x₂ sering salah ditulis sebagai [[3, −1], [4, 2]] (baris pertama tertukar!). Bentuk benar adalah [[−1, 3], [4, 2]]. Latihan: temukan dan perbaiki kesalahan serupa pada u′ = 5w − u, v′ = 2u + v, w′ = −3v.</p>
 <h4>Batas Cakupan</h4><p>Hanya membahas kesalahan penulisan matriks; bukan kesalahan aljabar eliminasi.</p>
-<h4>Keterkaitan</h4><p>Berlaku preventif bagi seluruh latihan Bab 13–15 dan 18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Berlaku preventif bagi seluruh latihan Bab 13–15 dan 18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Membaca koefisien dari kiri ke kanan tanpa memperhatikan nama peubah yang melekat pada koefisien tersebut.</p>
 </details>
 <details>
@@ -832,7 +832,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Audit tanda: (1) periksa seluruh entri diagonal model peluruhan (harus ≤ 0); (2) periksa seluruh entri luar diagonal model kompartemen (harus ≥ 0); (3) periksa jumlah kolom untuk sistem tertutup (harus 0).</p>
 <h4>Contoh &amp; latihan</h4><p>Jika 3 L/menit mengalir dari tangki 1 (V₁ = 50 L) ke tangki 2 (V₂ = 100 L), suku tangki 1 adalah −(3/50)Q₁ = −0,06Q₁ dan suku masuk tangki 2 adalah +0,06Q₁ (tetap memakai V₁ = 50, bukan V₂ = 100!). Latihan: audit tanda sistem Q₁′ = −0,04Q₁ + 0,04Q₂, Q₂′ = 0,04Q₁ − 0,08Q₂.</p>
 <h4>Batas Cakupan</h4><p>Pada sistem mekanik/listrik, koefisien luar diagonal dapat bernilai negatif secara alami.</p>
-<h4>Keterkaitan</h4><p>Sangat penting sebelum menyelesaikan Bab 15 dan Bab 18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Sangat penting sebelum menyelesaikan Bab 15 dan Bab 18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Membagi aliran keluar tangki 1 dengan volume tangki tujuan V₂ alih-alih volume tangki asal V₁.</p>
 </details>
 <details>
@@ -858,7 +858,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Urutan 5 langkah: (1) uji apakah jawaban cocok dengan x(t₀) = x₀; (2) uji x′ = Ax secara komponen; (3) uji W(t) terhadap rumus Abel; (4) periksa invers Φ(t₀)Φ(t₀)⁻¹ = I; (5) periksa kembali penulisan A dari soal.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika x(0) = x₀ gagal tetapi x′ = Ax benar, kesalahan pasti ada pada langkah perhitungan c = Φ(0)⁻¹x₀, bukan pada pembentukan Φ(t)! Latihan: identifikasi langkah yang salah bila W(t) = 2e³ᵗ padahal tr A = 4.</p>
 <h4>Batas Cakupan</h4><p>Tidak menggantikan pembuktian analitik untuk teorema umum.</p>
-<h4>Keterkaitan</h4><p>Menjadi penutup diagnostik sebelum masuk ke blok latihan penuh Bab 13 dan 14 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menjadi penutup diagnostik sebelum masuk ke blok latihan penuh Bab 13 dan 14 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menghapus seluruh pekerjaan dan mengulang dari nol padahal hanya terjadi satu kesalahan tanda pada perkalian akhir.</p>
 </details>
 </details>
@@ -875,7 +875,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Bangun dua kolom solusi dari syarat awal e₁ dan e₂, cek det Φ(t) = e<sup>tr(A)t</sup>, lalu nyatakan solusi umum Φ(t)c.</p>
 <h4>Contoh &amp; latihan</h4><p>Soal 1: x₁′ = −2x₁, x₂′ = 5x₂ memberi Φ(t) = [[e<sup>−2t</sup>, 0], [0, e<sup>5t</sup>]], W(t) = e<sup>3t</sup>. Soal 2: x₁′ = 3x₁ + 2x₂, x₂′ = x₂ memberi Φ(t) = [[e<sup>3t</sup>, e<sup>3t</sup> − e<sup>t</sup>], [0, e<sup>t</sup>]], W(t) = e<sup>4t</sup>. Latihan mandiri: selesaikan x₁′ = −x₁, x₂′ = 4x₁ − x₂.</p>
 <h4>Batas Cakupan</h4><p>Sistem non-segitiga dengan nilai eigen kompleks dibahas penuh di Buku 18.</p>
-<h4>Keterkaitan</h4><p>Menerapkan langsung materi Bab 5–7 pada ukuran terkecil (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menerapkan langsung materi Bab 5–7 pada ukuran terkecil (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa memverifikasi apakah Φ′(0) = A setelah menuliskan matriks fundamental.</p>
 </details>
 <details>
@@ -901,7 +901,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Amati struktur A: diagonal/segitiga → integrasi langsung; rotasi → tabel Bab 11.B; P diberikan → x = Py; lainnya → eliminasi D.</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem x₁′ = 2x₁ + x₂, x₂′ = x₁ + 2x₂ memiliki tr A = 4. Dengan eliminasi: x₁″ − 4x₁′ + 3x₁ = 0 ⇒ x₁ = c₁e<sup>3t</sup> + c₂e<sup>t</sup>, x₂ = x₁′ − 2x₁ = c₁e<sup>3t</sup> − c₂e<sup>t</sup>. Cek Abel: W(t) = −2e<sup>4t</sup>, cocok! Latihan: selesaikan dengan substitusi u = x₁ + x₂, v = x₁ − x₂.</p>
 <h4>Batas Cakupan</h4><p>Metode eigen formal sebagai standar umum diselesaikan pada Buku 18.</p>
-<h4>Keterkaitan</h4><p>Menunjukkan kesetaraan praktis berbagai metode dalam Bab 2–7 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menunjukkan kesetaraan praktis berbagai metode dalam Bab 2–7 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan eliminasi pada sistem diagonal yang seharusnya selesai dalam satu baris.</p>
 </details>
 <details>
@@ -927,7 +927,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Catat hasil tiap uji secara berurutan pada lembar kerja sebelum menutup soal.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada x₁′ = 2x₁ + x₂, x₂′ = x₁ + 2x₂ dengan x(0) = [4, 2]ᵀ, jawaban x₁(t) = 3e<sup>3t</sup> + e<sup>t</sup>, x₂(t) = 3e<sup>3t</sup> − e<sup>t</sup> lulus: x(0) = [4, 2]ᵀ, x₁′ = 9e<sup>3t</sup> + e<sup>t</sup> = 2x₁ + x₂, x₂′ = 9e<sup>3t</sup> − e<sup>t</sup> = x₁ + 2x₂. Latihan: audit jawaban usulan x₁ = 2e<sup>3t</sup> + 2e<sup>t</sup>, x₂ = 2e<sup>3t</sup> − 2e<sup>t</sup>.</p>
 <h4>Batas Cakupan</h4><p>Khusus sistem 2×2; sistem 3×3 dibahas pada Bab 14.</p>
-<h4>Keterkaitan</h4><p>Menjadi tolok ukur kesiapan sebelum melangkah ke sistem berdimensi tiga (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menjadi tolok ukur kesiapan sebelum melangkah ke sistem berdimensi tiga (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Melewatkan cek persamaan kedua (x₂′) setelah persamaan pertama (x₁′) cocok.</p>
 </details>
 </details>
@@ -944,7 +944,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan paling terisolasi terlebih dahulu, lalu substitusikan hasilnya ke dua persamaan berikutnya.</p>
 <h4>Contoh &amp; latihan</h4><p>Sistem x₁′ = x₁ + x₂, x₂′ = x₂ + x₃, x₃′ = x₃ adalah blok Jordan 3×3 (λ = 1). Dari Bab 11.C langsung diperoleh e<sup>At</sup> = e<sup>t</sup>[[1, t, t²/2], [0, 1, t], [0, 0, 1]]. Latihan: bangun e<sup>At</sup> untuk sistem segitiga bawah x₁′ = −x₁, x₂′ = x₁ − x₂, x₃′ = x₂ − x₃.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas matriks 3×3 umum tak segitiga yang membutuhkan polinomial kubik eigen (Buku 18).</p>
-<h4>Keterkaitan</h4><p>Memperluas langsung latihan Bab 13 ke dimensi 3 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Memperluas langsung latihan Bab 13 ke dimensi 3 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa menyertakan suku t²/2 saat mengintegralkan t dari persamaan kedua ke persamaan pertama.</p>
 </details>
 <details>
@@ -970,7 +970,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) identifikasi peubah terisolasi; (2) selesaikan blok 1×1 dan blok 2×2 terpisah; (3) kembalikan hasil ke urutan [x₁, x₂, x₃]ᵀ.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk x₁′ = x₃, x₂′ = −3x₂, x₃′ = −x₁ dengan x(0) = [1, 5, 0]ᵀ, blok 1×1 memberi x₂(t) = 5e<sup>−3t</sup>, dan blok rotasi 2×2 memberi x₁(t) = cos t, x₃(t) = −sin t. Latihan: selesaikan x₁′ = 2x₁ + x₂, x₂′ = 2x₂, x₃′ = −4x₃.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup sistem dengan kopling satu arah antar-blok (segitiga blok) secara umum.</p>
-<h4>Keterkaitan</h4><p>Menerapkan konsep Bab 2.C pada kasus nyata 3×3 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menerapkan konsep Bab 2.C pada kasus nyata 3×3 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Salah memetakan tanda −sin t ke x₃(t) saat menuliskan ulang urutan [x₁, x₂, x₃]ᵀ.</p>
 </details>
 <details>
@@ -996,7 +996,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pilih baris atau kolom dengan entri nol terbanyak saat menghitung det Φ(t), lalu bandingkan faktor eksponensialnya dengan e<sup>tr(A)t</sup>.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk Φ(t) pada Subbab D, ekspansi sepanjang kolom 1 memberi 1·(e<sup>t</sup>·e<sup>−t</sup> − (−e<sup>−t</sup>)·e<sup>t</sup>) = 1 + 1 = 2. Karena tr A = 0, e<sup>0·t</sup> = 1 sehingga det Φ(t) konstan cocok! Latihan: audit W(t) dari latihan Subbab A.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas perhitungan determinan untuk n ≥ 4 tanpa bantuan komputasi.</p>
-<h4>Keterkaitan</h4><p>Menutup blok latihan murni sebelum masuk ke studi pemodelan Bab 15 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menutup blok latihan murni sebelum masuk ke studi pemodelan Bab 15 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Salah tanda kofaktor posisi (1,2) atau (2,3) saat melakukan ekspansi determinan 3×3.</p>
 </details>
 </details>
@@ -1013,7 +1013,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Gambar kotak untuk kolam 1 dan 2, beri panah berlabel debit (L/menit) dan konsentrasi (kg/L), lalu cek kesetimbangan volume tiap kolam: Σ q_masuk = Σ q_keluar.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada skenario di atas, kolam 1 menerima 3 + 2 = 5 L/menit dan membuang 3 + 2 = 5 L/menit (seimbang). Kolam 2 juga 5 masuk dan 5 keluar. Latihan: periksa kesetimbangan volume bila pertukaran dua arah dinaikkan menjadi 4 L/menit.</p>
 <h4>Batas Cakupan</h4><p>Penguapan dan kebocoran dinding kolam diabaikan; kasus volume berubah dirujuk ke Bab 9.</p>
-<h4>Keterkaitan</h4><p>Mengembangkan model awal Bab 1.B ke penyelesaian lengkap (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Mengembangkan model awal Bab 1.B ke penyelesaian lengkap (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa memasukkan debit resirkulasi dari kolam tetangga saat memeriksa keseimbangan volume total.</p>
 </details>
 <details>
@@ -1039,7 +1039,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Kembalikan ke peubah asli: Q₁(t) = (u + v)/2 dan Q₂(t) = (u − v)/2. Substitusikan Q₁(0) = 20, Q₂(0) = 0 (u₀ = 20, v₀ = 20).</p>
 <h4>Contoh &amp; latihan</h4><p>Diperoleh Q₁(t) = 10e<sup>−0,03t</sup> + 10e<sup>−0,07t</sup> dan Q₂(t) = 10e<sup>−0,03t</sup> − 10e<sup>−0,07t</sup>. Cek: Q₁(0) = 20, Q₂(0) = 0, Wronskian matriks utama = e<sup>−0,10t</sup> (cocok dengan tr A = −0,10!). Latihan: selesaikan bila Q₁(0) = 12 kg dan Q₂(0) = 8 kg.</p>
 <h4>Batas Cakupan</h4><p>Trik jumlah–selisih memanfaatkan simetri A; kasus tak simetris diselesaikan dengan metode eigen Buku 18.</p>
-<h4>Keterkaitan</h4><p>Menerapkan transformasi koordinat Bab 2.D dan uji Abel Bab 7.B (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menerapkan transformasi koordinat Bab 2.D dan uji Abel Bab 7.B (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Lupa membagi dengan 2 saat mengembalikan Q₁ = (u + v)/2 dan Q₂ = (u − v)/2.</p>
 </details>
 <details>
@@ -1052,7 +1052,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan −0,3e<sup>−0,03t</sup> + 0,7e<sup>−0,07t</sup> = 0 ⇒ e<sup>0,04t</sup> = 7/3 ⇒ t* = (ln(7/3))/0,04.</p>
 <h4>Contoh &amp; latihan</h4><p>Diperoleh t* ≈ 0,8473/0,04 ≈ 21,2 menit. Pada saat itu Q₂(21,2) = 10(e<sup>−0,636</sup> − e<sup>−1,484</sup>) ≈ 10(0,529 − 0,227) ≈ 3,03 kg. Latihan: hitung nilai Q₁(21,2) dan periksa bahwa Q₁(21,2)/Q₂(21,2) = 5/2 = 2,5.</p>
 <h4>Batas Cakupan</h4><p>Waktu pengosongan praktis (mis. tersisa 1% dari awal) dihitung menggunakan mode lambat τ = 1/0,03 ≈ 33,3 menit.</p>
-<h4>Keterkaitan</h4><p>Menerapkan interpretasi fisis Bab 10.A dan 10.B (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menerapkan interpretasi fisis Bab 10.A dan 10.B (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mengira Q₂ maksimum terjadi ketika Q₁ = Q₂, padahal Q₁ terus menurun setelah puncak Q₂ terlewati.</p>
 </details>
 <details>
@@ -1082,7 +1082,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Hitung rasio kopling ε = max|aᵢⱼ|/min|aᵢᵢ|; jika ε ≪ 1, gunakan entri diagonal sebagai taksiran orde pertama.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada A = [[−1, 0,05], [−0,04, −2]], rasio kopling kecil sehingga x₁(t) kira-kira meluruh seperti e<sup>−t</sup> dan x₂(t) seperti e<sup>−2t</sup>. Latihan: taksir laju awal sistem A = [[−0,5, 0,02], [0,03, −0,8]].</p>
 <h4>Batas Cakupan</h4><p>Tidak berlaku untuk kopling kuat atau sistem tepat di dekat batas kestabilan (aᵢᵢ ≈ 0).</p>
-<h4>Keterkaitan</h4><p>Memberikan intuisi cepat sebelum perhitungan eksak Bab 17–18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Memberikan intuisi cepat sebelum perhitungan eksak Bab 17–18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan taksiran diagonal ketika entri diagonal nol (seperti osilator murni [[0, 1], [−1, 0]]).</p>
 </details>
 <details>
@@ -1108,7 +1108,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung tr A = a + d; (2) hitung det A = ad − bc; (3) jika tr < 0 dan det > 0 → stabil asimtotik; jika det < 0 → tidak stabil (pelana); jika tr > 0 dan det > 0 → tidak stabil.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk model dua kolam Bab 15 (A = [[−0,05, 0,02], [0,02, −0,05]]), tr A = −0,10 < 0 dan det A = 0,0021 > 0, sehingga semua solusi pasti menuju 0! Latihan: uji A = [[−3, 4], [2, −1]] dan A = [[−1, 5], [−2, −1]].</p>
 <h4>Batas Cakupan</h4><p>Pembuktian melalui bidang jejak–determinan lengkap dibahas di Buku 18 dan Rumpun 06.</p>
-<h4>Keterkaitan</h4><p>Sangat praktis sebagai cek kewajaran akhir bagi sistem 2×2 (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Sangat praktis sebagai cek kewajaran akhir bagi sistem 2×2 (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Hanya mengecek tr A < 0 tanpa memeriksa apakah det A > 0.</p>
 </details>
 <details>
@@ -1121,7 +1121,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Ambil α terkecil dari eksponensial negatif dominan, hitung τ = 1/α, lalu kalikan 3 untuk ambang 5% atau 4 untuk ambang 2%.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada model dua kolam Bab 15, mode lambat memiliki α = 0,03 sehingga τ = 33,3 menit. Garam total turun di bawah 5% nilai awal sekitar 3 × 33,3 = 100 menit (cocok dengan tabel Bab 15.E: 1,00 kg dari 20,0 kg = 5%!). Latihan: hitung t<sub>98%</sub> untuk α = 0,25.</p>
 <h4>Batas Cakupan</h4><p>Hanya merupakan aproksimasi orde pertama bila terdapat lebih dari satu mode dengan laju berdekatan.</p>
-<h4>Keterkaitan</h4><p>Dipakai untuk menilai kewajaran angka waktu pada soal aplikasi Bab 17–18 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Dipakai untuk menilai kewajaran angka waktu pada soal aplikasi Bab 17–18 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan waktu paruh mode cepat untuk menaksir kapan seluruh sistem selesai meluruh.</p>
 </details>
 <details>
@@ -1151,7 +1151,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tetapkan u₁ = x₁, u₂ = x₁′, u₃ = x₂, u₄ = x₂′, lalu tulis matriks A berukuran 4×4 dengan entri nol, 1, dan rasio ±k/m.</p>
 <h4>Contoh &amp; latihan</h4><p>Untuk m₁ = m₂ = 1 kg dan k₁ = k₂ = k₃ = 1 N/m, diperoleh u₁′ = u₂, u₂′ = −2u₁ + u₃, u₃′ = u₄, u₄′ = u₁ − 2u₃. Matriks A berjejak 0 (sistem konservatif!). Latihan: verifikasi energi mekanik total E = ½(u₂² + u₄²) + ½(u₁² + (u₃−u₁)² + u₃²) bernilai konstan.</p>
 <h4>Batas Cakupan</h4><p>Analisis modus normal penuh memakai nilai eigen dibahas di Buku 18.</p>
-<h4>Keterkaitan</h4><p>Menunjukkan aplikasi langsung reduksi orde tinggi Bab 1.C (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menunjukkan aplikasi langsung reduksi orde tinggi Bab 1.C (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Salah tanda gaya pegas tengah k₂(x₂ − x₁) sehingga gaya menarik kedua massa menjauh alih-alih saling memulihkan.</p>
 </details>
 <details>
@@ -1177,7 +1177,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Periksa jumlah setiap kolom matriks A: semua nol, menjamin [A] + [B] + [C] konstan sepanjang waktu.</p>
 <h4>Contoh &amp; latihan</h4><p>Jika k₁ = 0,2, k₂ = 0,1, k₃ = 0,1 s⁻¹, maka A = [[−0,2, 0,1, 0], [0,2, −0,2, 0], [0, 0,1, 0]]. Subsistem ([A], [B]) dapat diselesaikan terpisah 2×2 terlebih dahulu, lalu [C] diperoleh dari kekekalan [C] = total − [A] − [B]. Latihan: cari [C](∞) bila [A](0) = 1 M, [B](0) = [C](0) = 0.</p>
 <h4>Batas Cakupan</h4><p>Reaksi bimolekuler (orde dua) bersifat nonlinier dan di luar cakupan buku ini.</p>
-<h4>Keterkaitan</h4><p>Mengilustrasikan sistem blok segitiga atas terbalik yang mudah dipecah (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Mengilustrasikan sistem blok segitiga atas terbalik yang mudah dipecah (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Mengira reaksi reversibel A ⇌ B menghasilkan [A](∞) > 0 meskipun ada jalur searah B → C yang menguras habis sistem.</p>
 </details>
 <details>
@@ -1203,7 +1203,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Cocokkan diagonal (disipasi/eliminasi/keluar), luar diagonal (kopling/resirkulasi), dan vektor x₀ (keadaan mula-mula).</p>
 <h4>Contoh &amp; latihan</h4><p>Bila rangkaian RL memiliki L = 1, R₁ = R₂ = 3, R₃ = 2 (A = [[−5, 2], [2, −5]]), strukturnya tepat 100× lipat lebih cepat dari dua tangki Bab 15 (A = [[−0,05, 0,02], [0,02, −0,05]]). Cukup skala ulang waktu t → 100t! Latihan: susun tabel padanan besaran antara dua tangki dan dua loop RL.</p>
 <h4>Batas Cakupan</h4><p>Analogi hanya sah selama asumsi linearitas dan koefisien konstan terpenuhi.</p>
-<h4>Keterkaitan</h4><p>Mempertegas nilai konseptual seluruh Rumpun 05 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Mempertegas nilai konseptual seluruh Rumpun 05 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Menyamakan satuan fisis secara literal tanpa melakukan penyekalaan waktu (dimensionless scaling).</p>
 </details>
 </details>
@@ -1220,7 +1220,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) catat suhu luar T_luar; (2) kurangi semua suhu awal dengan T_luar untuk memperoleh u(0); (3) susun matriks koefisien kᵢⱼ dengan satuan seragam menit⁻¹.</p>
 <h4>Contoh &amp; latihan</h4><p>Tiga ruang berurutan (1 — 2 — 3) dengan T_luar = 20 °C memiliki suhu awal T(0) = [30, 20, 20]ᵀ °C sehingga u(0) = [10, 0, 0]ᵀ °C. Koefisien kehilangan ke luar dari ruang 1 dan 3 sebesar 0,1 menit⁻¹, serta pertukaran antar ruang bersebelahan sebesar 0,1 menit⁻¹. Latihan: hitung vektor u(0) bila T(0) = [28, 24, 18]ᵀ °C.</p>
 <h4>Batas Cakupan</h4><p>Jika suhu luar berubah terhadap waktu (siklus siang–malam), sistem menjadi tak homogen (Buku 19).</p>
-<h4>Keterkaitan</h4><p>Menerapkan pergeseran titik kesetimbangan untuk menyederhanakan formulasi matriks (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menerapkan pergeseran titik kesetimbangan untuk menyederhanakan formulasi matriks (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Langsung memasukkan suhu dalam °C ke sistem homogen tanpa mengurangi suhu luar T_luar terlebih dahulu.</p>
 </details>
 <details>
@@ -1246,7 +1246,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) selesaikan d(t) = d(0)e<sup>−0,2t</sup>; (2) selesaikan subsistem 2×2 (s, u₂) untuk syarat awal s(0) = 10, u₂(0) = 0; (3) kembalikan u₁ = (s + d)/2 dan u₃ = (s − d)/2.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada u(0) = [10, 0, 0]ᵀ: d(t) = 10e<sup>−0,2t</sup>. Untuk (s, u₂), p = s + √2 u₂ dan q = s − √2 u₂ memenuhi p′ = (−0,2 + 0,1√2)p dan q′ = (−0,2 − 0,1√2)q, sehingga s(t) = 5(e<sup>λ₁t</sup> + e<sup>λ₂t</sup>) dan u₂(t) = (5/√2)(e<sup>λ₁t</sup> − e<sup>λ₂t</sup>) dengan λ₁ = −0,2 + 0,1√2 ≈ −0,0586 dan λ₂ = −0,2 − 0,1√2 ≈ −0,3414. Latihan: verifikasi u₁(0) = 10, u₂(0) = 0, u₃(0) = 0.</p>
 <h4>Batas Cakupan</h4><p>Reduksi simetri hanya berlaku bila koefisien ruang 1 dan ruang 3 identik.</p>
-<h4>Keterkaitan</h4><p>Menunjukkan kekuatan puncak transformasi koordinat Bab 2.D (Hirsch, Smale, & Devaney, 2013).</p>
+<h4>Keterkaitan</h4><p>Menunjukkan kekuatan puncak transformasi koordinat Bab 2.D (Hirsch, Smale, &amp; Devaney, 2013).</p>
 <h4>Kesalahan umum</h4><p>Lupa faktor √2 saat mengembalikan u₂ dari p − q = 2√2 u₂.</p>
 </details>
 <details>
@@ -1259,7 +1259,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Tambahkan kembali 20 °C ke setiap komponen uᵢ(t) dan periksa bahwa semua suhu menuju 20 °C saat t → ∞.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada t = 17,1 menit: e<sup>−0,0586×17,1</sup> ≈ 0,368, e<sup>−0,2×17,1</sup> ≈ 0,033, e<sup>−0,3414×17,1</sup> ≈ 0,003. Maka u₁ ≈ 1,09, u₂ ≈ 1,29, u₃ ≈ 0,76 °C, sehingga T ≈ [21,1; 21,3; 20,8] °C! Menarik: pada t = 17,1 menit ruang tengah justru lebih hangat daripada ruang 1 karena terjepit di antara dua ruang. Latihan: hitung T(34,2) dengan pendekatan mode lambat saja.</p>
 <h4>Batas Cakupan</h4><p>Waktu kesetimbangan penuh (2% selisih) sekitar 4τ₁ ≈ 68,3 menit.</p>
-<h4>Keterkaitan</h4><p>Menyimpulkan seluruh rangkaian keterampilan Bab 10, 15, dan 16 (Boyce, DiPrima, & Meade, 2017).</p>
+<h4>Keterkaitan</h4><p>Menyimpulkan seluruh rangkaian keterampilan Bab 10, 15, dan 16 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa menambahkan kembali T_luar = 20 °C saat melaporkan suhu akhir dalam satuan °C.</p>
 </details>
 <details>
@@ -1272,7 +1272,7 @@
 <h4>Rumus &amp; prosedur</h4><p>Pastikan: (1) seluruh komponen memenuhi Tᵢ(0) awal; (2) uᵢ′ = (Au)ᵢ; (3) total eksponensial cocok dengan tr A; (4) suhu tetap ≥ 20 °C untuk semua t ≥ 0.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada t = 0: u₁(0) = (10 + 10)/2 = 10, u₂(0) = 0, u₃(0) = (10 − 10)/2 = 0. Jumlah laju awal: u₁′(0) = −2, u₂′(0) = +1, u₃′(0) = 0 (cocok dengan kolom pertama A dikali 10!). Latihan akhir: rumuskan pertanyaan lanjutan jika ruang 1 memiliki pemanas listrik tetap 50 W (menjadi topik Buku 19).</p>
 <h4>Batas Cakupan</h4><p>Untuk sistem umum tanpa simetri cermin, metode eigen penuh pada Buku 18 menjadi prosedur utama.</p>
-<h4>Keterkaitan</h4><p>Menutup Blueprint Buku 17 dan menghubungkan mulus menuju Buku 18 (*Metode Eigen dan Bentuk Kanonik Sistem*) serta Buku 19 (*Sistem Tak Homogen dan Metode Variasi Parameter*) (Trench, 2013).</p>
+<h4>Keterkaitan</h4><p>Menutup Blueprint Buku 17 dan menghubungkan mulus menuju Buku 18 (<em>Metode Eigen dan Bentuk Kanonik Sistem</em>) serta Buku 19 (<em>Sistem Tak Homogen dan Metode Variasi Parameter</em>) (Trench, 2013).</p>
 <h4>Kesalahan umum</h4><p>Mengakhiri analisis aplikasi hanya pada rumus aljabar tanpa memverifikasi laju awal u′(0) = Au(0).</p>
 </details>
 </details>
