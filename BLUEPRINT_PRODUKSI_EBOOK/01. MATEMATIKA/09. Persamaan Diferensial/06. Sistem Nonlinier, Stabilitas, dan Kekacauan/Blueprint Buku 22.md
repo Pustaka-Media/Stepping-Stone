@@ -167,7 +167,7 @@
   <p>Kelompokkan semua suku derajat satu ke dalam matriks A dan pisahkan suku derajat dua ke atas ke dalam h(x, y).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada x&prime; = 2x &minus; y + x<sup>2</sup>, y&prime; = x + 3y &minus; xy: bagian linier memiliki matriks [[2, &minus;1], [1, 3]], sedangkan h<sub>1</sub> = x<sup>2</sup> dan h<sub>2</sub> = &minus;xy memenuhi h/r &le; r &rarr; 0. Latihan: pisahkan bagian linier sistem x&prime; = &minus;x + y<sup>3</sup>, y&prime; = 4x &minus; 2y + x<sup>2</sup>y. (Kunci: matriks [[&minus;1, 1], [4, &minus;2]], sisa (y<sup>3</sup>, x<sup>2</sup>y).)</p>
+  <p>Pada x&prime; = 2x &minus; y + x<sup>2</sup>, y&prime; = x + 3y &minus; xy: bagian linier memiliki matriks [[2, &minus;1], [1, 3]], sedangkan h<sub>1</sub> = x<sup>2</sup> dan h<sub>2</sub> = &minus;xy memenuhi h/r &le; r &rarr; 0. Latihan: pisahkan bagian linier sistem x&prime; = &minus;x + y<sup>3</sup>, y&prime; = 4x &minus; 2y + x<sup>2</sup>y. (Kunci: matriks [[&minus;1, 0], [4, &minus;2]], sisa (y<sup>3</sup>, x<sup>2</sup>y).)</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dibatasi pada titik seimbang di asal (0, 0) sebelum pergeseran titik umum di Bab 4.</p>
@@ -1179,7 +1179,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menganalisis titik seimbang hiperbolik berjenis spiral stabil pada sistem x&prime; = &minus;y + x(1 &minus; x<sup>2</sup> &minus; y<sup>2</sup>), y&prime; = x + y(1 &minus; x<sup>2</sup> &minus; y<sup>2</sup>) di titik asal (Boyce et al., 2017, Bab 9).</p>
+  <p>Pembaca mampu menganalisis titik seimbang hiperbolik berjenis spiral tak stabil pada sistem x&prime; = &minus;y + x(1 &minus; x<sup>2</sup> &minus; y<sup>2</sup>), y&prime; = x + y(1 &minus; x<sup>2</sup> &minus; y<sup>2</sup>) di titik asal (Boyce et al., 2017, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1492,7 +1492,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji bahwa sistem x&prime; = &minus;y + x<sup>3</sup>, y&prime; = x bersifat reversibel sehingga pusat liniernya di (0, 0) adalah pusat sejati (Strogatz, 2015, Bab 6).</p>
+  <p>Pembaca mampu menguji bahwa sistem x&prime; = &minus;y + x<sup>2</sup>y, y&prime; = x bersifat reversibel sehingga pusat liniernya di (0, 0) adalah pusat sejati, serta membedakannya dari x&prime; = &minus;y + x<sup>3</sup>, y&prime; = x yang gagal uji reversibilitas (Strogatz, 2015, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2947,7 +2947,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di x = 0,2 rad (&approx; 11,5&deg;): sin(0,2) = 0,19867 (galat 0,67%)</li>
-    <li>Di x = 1,0 rad (&approx; 57,3&deg;): sin(1,0) = 0,84147 (galat 15,9%)</li>
+    <li>Di x = 1,0 rad (&approx; 57,3&deg;): sin(1,0) = 0,84147 (galat relatif terhadap sin x sebesar 18,8%)</li>
     <li>Arah rotasi di (u, v) = (1, 0): v&prime; = &minus;4 &lt; 0 (searah jarum jam)</li>
   </ul>
 
