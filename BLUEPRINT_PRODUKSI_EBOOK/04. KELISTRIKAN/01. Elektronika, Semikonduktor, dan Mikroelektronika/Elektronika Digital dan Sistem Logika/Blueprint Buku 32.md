@@ -19,11 +19,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Sistem glue logic diskrit (AND, OR, Inverter, decoder, latch) memakan banyak paket DIP/SOIC, memperpanjang jalur PCB, dan menambah titik kegagalan solder</li>
-    <li>Formulasi &amp; prosedur: Rasio konsolidasi = jumlah_IC_diskrit / jumlah_PLD; pengurangan pin solder = total_pin_diskrit − pin_PLD</li>
-    <li>Verifikasi kuantitatif &amp; parameter (96 pin, 22V, 24 pin, 75%, 3064A, GAL22V10)</li>
-    <li>Pencegahan kekeliruan: Menyangka semua IC logika terprogram selalu memerlukan baterai cadangan atau memori konfigurasi eksternal</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Keterbatasan gerbang logika diskrit (SSI/MSI) pada desain sistem pada Bab 1 (Taksonomi dan Kedudukan Perangkat Logika Terprogram (PLD)) (melibatkan GAL22V10, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keterbatasan gerbang logika diskrit (ssi/msi) pada desain sistem</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada keterbatasan gerbang logika diskrit (ssi/msi) pada desain sistem (acuan numerik: 96 pin, 24 pin, 75%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keterbatasan gerbang logika diskrit (ssi/msi) pada desain sistem</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -56,11 +56,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: PROM: AND tetap, OR terprogram</li>
-    <li>Formulasi &amp; prosedur: Fleksibilitas pemetaan meningkat dari PROM → PAL → PLA → CPLD; kepadatan pin-ke-pin delay tercepat tetap pada arsitektur SPLD</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PLA, PAL, GAL, CPLD, EEPROM, OLMC)</li>
-    <li>Pencegahan kekeliruan: Menukar definisi PAL dan PLA saat ditanya matriks mana yang tetap</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Peta keluarga PLD: PROM, PLA, PAL, GAL, dan CPLD pada Bab 1 (Taksonomi dan Kedudukan Perangkat Logika Terprogram (PLD)) (melibatkan PLA, PAL, GAL, CPLD, EEPROM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada peta keluarga pld: prom, pla, pal, gal, dan cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada peta keluarga pld: prom, pla, pal, gal, dan cpld</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait peta keluarga pld: prom, pla, pal, gal, dan cpld</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -93,11 +93,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap fungsi Boolean kombinasional dapat ditulis sebagai penjumlahan (OR) dari beberapa perkalian (AND) literal input asli maupun komplemennya: SOP dua</li>
-    <li>Formulasi &amp; prosedur: F = Σ P_i, dengan tiap P_i adalah product term AND; kedalaman gerbang tetap = 2 tingkat (setelah inverter input)</li>
-    <li>Evaluasi numerik: Fungsi F = A(B + C') + B'C diuraikan menjadi SOP: F = AB + AC' + B'C</li>
-    <li>Pencegahan kekeliruan: Memasukkan ekspresi tiga atau empat tingkat langsung ke PAL tanpa menguraikannya ke SOP</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Bentuk baku Sum-of-Products (SOP) dan hubungan ke larik AND-OR pada Bab 1 (Taksonomi dan Kedudukan Perangkat Logika Terprogram (PLD))</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada bentuk baku sum-of-products (sop) dan hubungan ke larik and-or</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada bentuk baku sum-of-products (sop) dan hubungan ke larik and-or</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait bentuk baku sum-of-products (sop) dan hubungan ke larik and-or</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -130,11 +130,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: PAL awal memakai sekering Ti-W (OTP)</li>
-    <li>Formulasi &amp; prosedur: Reusability: OTP = 1× program; E2CMOS/EEPROM (GAL22LV10, MAX 3000A) ≥ 100 siklus hapus/tulis</li>
-    <li>Verifikasi kuantitatif &amp; parameter (12 ×, 22V, 100 s, EEPROM, PAL, OTP)</li>
-    <li>Pencegahan kekeliruan: Mengira seluruh perangkat berlabel CPLD bersifat volatil seperti FPGA SRAM</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Konsep reprogrammability: fuse, antifuse, EPROM, EEPROM, Flash pada Bab 1 (Taksonomi dan Kedudukan Perangkat Logika Terprogram (PLD)) (melibatkan EPROM, EEPROM, PAL, OTP, GAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konsep reprogrammability: fuse, antifuse, eprom, eeprom, flash</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada konsep reprogrammability: fuse, antifuse, eprom, eeprom, flash</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konsep reprogrammability: fuse, antifuse, eprom, eeprom, flash</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -167,11 +167,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CPLD umumnya berkapasitas puluhan hingga ratusan makrocell (instant-on, deterministik pin-to-pin delay 4-10 ns)</li>
-    <li>Formulasi &amp; prosedur: Indikator pilihan: glue logic cepat &amp; instant-on ≤ 512 makrocell → CPLD; pemrosesan sinyal kompleks &amp; soft-core CPU → FPGA</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1 ms, 3,3 V, CPLD, SRAM)</li>
-    <li>Pencegahan kekeliruan: Memilih FPGA mahal berkapasitas besar beserta Flash boot eksternal hanya untuk dekoder alamat 20-pin</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Batas cakupan buku: batas CPLD vs FPGA pada Bab 1 (Taksonomi dan Kedudukan Perangkat Logika Terprogram (PLD)) (melibatkan CPLD, SRAM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada batas cakupan buku: batas cpld vs fpga</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada batas cakupan buku: batas cpld vs fpga (acuan numerik: 10 ns, 1 ms)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait batas cakupan buku: batas cpld vs fpga</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -211,11 +211,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada skema PLD, satu garis horizontal melambangkan sebuah gerbang AND dengan banyak input</li>
-    <li>Formulasi &amp; prosedur: Satu chip dengan n input dan p product term memiliki n × 2 × p titik silang potensial di bidang AND</li>
-    <li>Verifikasi kuantitatif &amp; parameter (16 ×, PAL)</li>
-    <li>Pencegahan kekeliruan: Menggambar persilangan kosong sebagai titik koneksi terhubung sehingga mengacaukan fungsi Boolean</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
+    <li>Pokok bahasan utama: Konvensi notasi array AND-OR terprogram pada skema PLD pada Bab 2 (Aljabar Boolean Terapan dan Simplifikasi SOP untuk PLD) (melibatkan PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konvensi notasi array and-or terprogram pada skema pld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada konvensi notasi array and-or terprogram pada skema pld</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konvensi notasi array and-or terprogram pada skema pld</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -248,11 +248,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Kondisi don't care (d atau X) mewakili kombinasi input yang mustahil terjadi atau keluarannya tidak memengaruhi sistem</li>
-    <li>Formulasi &amp; prosedur: Jumlah PT tereduksi ≤ batas PT maksimum makrocell PAL (misal 7 PT pada PAL16L8)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (K-map)</li>
-    <li>Pencegahan kekeliruan: Mengelompokkan sel don't care saja tanpa mencakup satu pun minterm 1 yang wajib</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
+    <li>Pokok bahasan utama: Peta Karnaugh dan pemanfaatan kondisi don't care (X) pada Bab 2 (Aljabar Boolean Terapan dan Simplifikasi SOP untuk PLD) (melibatkan K-map)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada peta karnaugh dan pemanfaatan kondisi don't care (x)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada peta karnaugh dan pemanfaatan kondisi don't care (x)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait peta karnaugh dan pemanfaatan kondisi don't care (x)</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -262,7 +262,7 @@
   <p>Jumlah PT tereduksi ≤ batas PT maksimum makrocell PAL (misal 7 PT pada PAL16L8).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi BCD F(A,B,C,D) = Σm(0, 2, 5, 7, 8, 10) dengan don't care Σd(10–15). Menggabungkan X pada 10–15 membentuk dua grup besar: B'D' (Σm(0,2,8,10)) dan A'BD (Σm(5,7)). Total hanya 2 PT! Tanpa don't care butuh 3 PT. Latihan: (1) Sederhanakan Σm(1,3,5,7,9) + Σd(10–15). (2) Mengapa don't care tidak boleh disalahgunakan pada input yang kelak mungkin aktif?</p>
+  <p>Fungsi BCD F(A,B,C,D) = Σm(0, 2, 5, 7, 8, 10) dengan don't care Σd(11–15). Menggabungkan X pada 10–15 membentuk dua grup besar: B'D' (Σm(0,2,8,10)) dan BD (Σm(5,7)). Total hanya 2 PT! Tanpa don't care butuh 3 PT. Latihan: (1) Sederhanakan Σm(1,3,5,7,9) + Σd(11–15). (2) Mengapa don't care tidak boleh disalahgunakan pada input yang kelak mungkin aktif?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas hingga 4–5 variabel manual; lebih dari 5 variabel memakai perangkat lunak sintesis (bab 17).</p>
@@ -285,11 +285,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Minimasi terpisah per fungsi sering gagal mencapai total product term minimum</li>
-    <li>Formulasi &amp; prosedur: Total baris AND PLA = jumlah anggota himpunan gabungan product term unik dari seluruh keluaran</li>
-    <li>Verifikasi kuantitatif &amp; parameter (33%, PLA, PAL)</li>
-    <li>Pencegahan kekeliruan: Menganggap hasil minimasi individual otomatis optimal untuk array PLA bersama</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
+    <li>Pokok bahasan utama: Minimasi multi-keluaran (product term sharing) pada Bab 2 (Aljabar Boolean Terapan dan Simplifikasi SOP untuk PLD) (melibatkan PLA, PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada minimasi multi-keluaran (product term sharing)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada minimasi multi-keluaran (product term sharing) (acuan numerik: 33%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait minimasi multi-keluaran (product term sharing)</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -322,11 +322,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Jika fungsi F butuh lebih dari 7 product term, periksa komplemennya F' (dari minterm 0)</li>
-    <li>Formulasi &amp; prosedur: F = (F')' diterapkan lewat mux polaritas XOR di makrocell GAL/CPLD</li>
-    <li>Evaluasi numerik: Fungsi 4-input menghasilkan 1 di 15 dari 16 baris kebenaran (hanya bernilai 0 di A=B=C=D=0)</li>
-    <li>Pencegahan kekeliruan: Lupa membalik tanda aktif-tinggi/rendah pada dokumentasi pin setelah memilih komplemen F'</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
+    <li>Pokok bahasan utama: Hukum De Morgan dan pemilihan polaritas keluaran (active-high vs active-low) pada Bab 2 (Aljabar Boolean Terapan dan Simplifikasi SOP untuk PLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada hukum de morgan dan pemilihan polaritas keluaran (active-high vs active-low)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada hukum de morgan dan pemilihan polaritas keluaran (active-high vs active-low)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait hukum de morgan dan pemilihan polaritas keluaran (active-high vs active-low)</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -359,11 +359,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Fungsi dengan terlalu banyak product term dapat dipecah menjadi sinyal antara T yang diumpankan kembali ke matriks AND lewat jalur feedback internal</li>
-    <li>Formulasi &amp; prosedur: Penalti waktu tunda two-pass = 2 × t_PD</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, 1 pin, GAL22V10)</li>
-    <li>Pencegahan kekeliruan: Mengabaikan penggandaan waktu tunda propagasi ketika sinyal melewati makrocell dua kali</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
+    <li>Pokok bahasan utama: Factoring multi-level dan batas dua tingkat SOP pada Bab 2 (Aljabar Boolean Terapan dan Simplifikasi SOP untuk PLD) (melibatkan GAL22V10)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada factoring multi-level dan batas dua tingkat sop</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada factoring multi-level dan batas dua tingkat sop (acuan numerik: 1 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait factoring multi-level dan batas dua tingkat sop</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Texas Instruments PAL16L8/PAL16R8 Datasheet (1992)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -373,7 +373,7 @@
   <p>Penalti waktu tunda two-pass = 2 × t_PD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi paritas 6-bit (XOR 6 input) membutuhkan 32 product term dalam SOP 2-tingkat — jauh melampaui kuota 8–16 PT GAL22V10. Dengan memecahnya: T = A⊕B⊕C (4 PT, 1 pin feedback) dan F = T⊕D⊕E⊕F (8 PT), fungsi muat di satu chip! Latihan: (1) Hitung jumlah PT SOP langsung untuk fungsi XOR 4-bit. (2) Berapa total delay pada GAL22V10-10 jika memakai 2 lintasan feedback?</p>
+  <p>Fungsi paritas 6-bit (XOR 6 input) membutuhkan 32 product term dalam SOP 2-tingkat — jauh melampaui kuota 8–16 PT GAL22V10. Dengan memecahnya: T = A⊕B⊕C (4 PT, 1 pin feedback) dan Y = T⊕D⊕E⊕F (8 PT), fungsi muat di satu chip! Latihan: (1) Hitung jumlah PT SOP langsung untuk fungsi XOR 4-bit. (2) Berapa total delay pada GAL22V10-10 jika memakai 2 lintasan feedback?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung delay routing tambahan antar LAB di CPLD.</p>
@@ -403,11 +403,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: PLA memiliki n input, k gerbang AND (product term), dan m output OR (ditambah m gerbang XOR opsional untuk pemilihan polaritas true/complement)</li>
-    <li>Formulasi &amp; prosedur: Titik silang AND = 2n × k; titik silang OR = k × m; total = k × (2n + m)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (4 ×, 6 ×, 6×, 8 ×, 16 ×, PLA)</li>
-    <li>Pencegahan kekeliruan: Mengalikan n langsung dengan k tanpa faktor 2 untuk jalur komplemen input</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
+    <li>Pokok bahasan utama: Diagram blok dan dimensi PLA (n × k × m) pada Bab 3 (Arsitektur Programmable Logic Array (PLA)) (melibatkan PLA)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada diagram blok dan dimensi pla (n × k × m)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada diagram blok dan dimensi pla (n × k × m)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait diagram blok dan dimensi pla (n × k × m)</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -440,11 +440,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada kolom input tabel PLA: 1 = literal asli, 0 = komplemen, − (dash) = tidak dipakai</li>
-    <li>Formulasi &amp; prosedur: Setiap baris tabel merepresentasikan tepat 1 gerbang AND (product term)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PLA)</li>
-    <li>Pencegahan kekeliruan: Menuliskan 0 pada kolom input untuk literal yang tidak muncul, padahal seharusnya tanda dash (−)</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
+    <li>Pokok bahasan utama: Menyusun tabel pemrograman PLA (PLA Program Table) pada Bab 3 (Arsitektur Programmable Logic Array (PLA)) (melibatkan PLA)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menyusun tabel pemrograman pla (pla program table)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada menyusun tabel pemrograman pla (pla program table)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menyusun tabel pemrograman pla (pla program table)</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -477,11 +477,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Gerbang XOR 2-input di tiap keluaran PLA menerima hasil gerbang OR dan satu bit konfigurasi (0 = True/normal, 1 = Complement/inverted)</li>
-    <li>Formulasi &amp; prosedur: F_out = OR_sum ⊕ bit_polaritas</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1 s, PLA)</li>
-    <li>Pencegahan kekeliruan: Mengira bit XOR harus diprogram menjadi 1 untuk semua keluaran aktif-rendah tanpa membalik tabel kebenaran</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
+    <li>Pokok bahasan utama: Inverter XOR terprogram pada keluaran PLA pada Bab 3 (Arsitektur Programmable Logic Array (PLA)) (melibatkan PLA)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada inverter xor terprogram pada keluaran pla</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada inverter xor terprogram pada keluaran pla</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait inverter xor terprogram pada keluaran pla</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -514,11 +514,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap sakelar terprogram (fuse/transistor) menambah kapasitansi parasitik dan resistansi seri</li>
-    <li>Formulasi &amp; prosedur: t_PD_PLA ≈ t_inv + t_AND_prog + t_OR_prog + t_XOR</li>
-    <li>Verifikasi kuantitatif &amp; parameter (40 ns, 15 ns, PLA, PAL, CPLD, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Mengira lebih fleksibelnya matriks OR PLA selalu berarti performa frekuensi clock lebih cepat</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
+    <li>Pokok bahasan utama: Kelebihan dan kelemahan waktu tunda PLA dibandingkan PAL pada Bab 3 (Arsitektur Programmable Logic Array (PLA)) (melibatkan PLA, PAL, CPLD, CoolRunner-II)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kelebihan dan kelemahan waktu tunda pla dibandingkan pal</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kelebihan dan kelemahan waktu tunda pla dibandingkan pal (acuan numerik: 40 ns, 15 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kelebihan dan kelemahan waktu tunda pla dibandingkan pal</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -551,11 +551,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada CPLD modern berbasis CMOS 0,18 µm, delay tambahan bidang OR terprogram sangat kecil (~0,5 ns)</li>
-    <li>Formulasi &amp; prosedur: 100% routability product term dalam satu Function Block (setiap makrocell dapat memakai hingga 56 PT bila perlu)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PLA, CPLD, CMOS, CoolRunner-II, PAL)</li>
-    <li>Pencegahan kekeliruan: Menganggap PLA sudah punah total, padahal hidup kembali sebagai inti blok fungsi CPLD daya rendah</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
+    <li>Pokok bahasan utama: Folded PLA dan implementasi PLA modern di dalam CPLD pada Bab 3 (Arsitektur Programmable Logic Array (PLA)) (melibatkan PLA, CPLD, CMOS, CoolRunner-II, PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada folded pla dan implementasi pla modern di dalam cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada folded pla dan implementasi pla modern di dalam cpld (acuan numerik: 0,5 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait folded pla dan implementasi pla modern di dalam cpld</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Xilinx CoolRunner-II XC2C64A DS311 (arsitektur PLA modern)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -595,11 +595,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap gerbang OR pada PAL dihubungkan permanen ke sejumlah kecil baris AND tertentu (umumnya 7 atau 8 PT)</li>
-    <li>Formulasi &amp; prosedur: Jumlah titik silang PAL = 2n × total_PT_AND (lebih kecil dibanding PLA berukuran sebanding)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (20 ×, PAL)</li>
-    <li>Pencegahan kekeliruan: Mencoba membagikan satu product term ke dua gerbang OR berbeda pada chip PAL standar</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Struktur AND terprogram dan OR tetap pada PAL pada Bab 4 (Arsitektur Programmable Array Logic (PAL)) (melibatkan PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur and terprogram dan or tetap pada pal</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur and terprogram dan or tetap pada pal</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur and terprogram dan or tetap pada pal</li>
+    <li>Sumber: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -632,11 +632,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Format: PAL[I][T][O], dengan I = jumlah maksimum input bidang AND, T = tipe output (H = aktif-tinggi, L = aktif-rendah, R = registered</li>
-    <li>Formulasi &amp; prosedur: PAL16L8: 16 input maks (10 dedikasi + 6 I/O bidirectional feedback), 8 output kombinasional aktif-rendah</li>
-    <li>Verifikasi kuantitatif &amp; parameter (8 pin, PAL, PAL16L8, PAL16R8, PAL16R4, PAL20L8)</li>
-    <li>Pencegahan kekeliruan: Menyangka angka 16 pada PAL16L8 berarti chip tersebut memiliki 16 pin input terpisah di luar pin output</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Konvensi penamaan seri PAL (PAL16L8, PAL16R8, PAL20V8) pada Bab 4 (Arsitektur Programmable Array Logic (PAL)) (melibatkan PAL, PAL16L8, PAL16R8, PAL16R4, PAL20L8)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konvensi penamaan seri pal (pal16l8, pal16r8, pal20v8)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada konvensi penamaan seri pal (pal16l8, pal16r8, pal20v8) (acuan numerik: 8 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konvensi penamaan seri pal (pal16l8, pal16r8, pal20v8)</li>
+    <li>Sumber: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -669,11 +669,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Datasheet Texas Instruments (Revised Sept 1992) memadukan teknologi Advanced Low-Power Schottky (ALS) TTL dengan sekering titanium-tungsten (Ti-W): varian</li>
-    <li>Formulasi &amp; prosedur: T_siklus_min = 1 / f_max_min</li>
-    <li>Verifikasi kuantitatif &amp; parameter (8A, 25 MHz, 40 ns, 16 MHz, 62,5 ns, 10 MHz)</li>
-    <li>Pencegahan kekeliruan: Mencampurkan angka kecepatan varian A-2 dengan spesifikasi 25 MHz milik varian A</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Spesifikasi kinerja TI PAL16L8 dan PAL16R8 (1992) pada Bab 4 (Arsitektur Programmable Array Logic (PAL)) (melibatkan PAL16L8, PAL16R8, TTL, PAL16R8A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada spesifikasi kinerja ti pal16l8 dan pal16r8 (1992)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada spesifikasi kinerja ti pal16l8 dan pal16r8 (1992) (acuan numerik: 25 MHz, 16 MHz, 55 °C, 125 °C, 40 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait spesifikasi kinerja ti pal16l8 dan pal16r8 (1992)</li>
+    <li>Sumber: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -706,11 +706,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: PAL16L8 mengalokasikan 7 PT untuk logika data SOP dan 1 PT khusus untuk mengendalikan buffer tri-state (OE)</li>
-    <li>Formulasi &amp; prosedur: Kapasitas logika per pin = 7 PT data + 1 PT OE</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PAL16L8)</li>
-    <li>Pencegahan kekeliruan: Mengira seluruh 8 baris AND pada PAL16L8 bebas dipakai sebagai penjumlahan SOP data</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Output tri-state dan pin I/O bidirectional pada PAL16L8 pada Bab 4 (Arsitektur Programmable Array Logic (PAL)) (melibatkan PAL16L8)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada output tri-state dan pin i/o bidirectional pada pal16l8</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada output tri-state dan pin i/o bidirectional pada pal16l8</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait output tri-state dan pin i/o bidirectional pada pal16l8</li>
+    <li>Sumber: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -743,11 +743,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada PAL16R8, seluruh 8 flip-flop D berbagi 1 pin CLK (pin 1) dan 1 pin /OE global (pin 11)</li>
-    <li>Formulasi &amp; prosedur: Q(t+1) = SOP(input_eksternal, Q_sekarang)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PAL16R8)</li>
-    <li>Pencegahan kekeliruan: Menghubungkan pin output Q eksternal kembali ke pin input dengan jalur PCB padahal feedback internal sudah tersedia</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Flip-flop D terdaftar dan feedback internal pada PAL16R8 pada Bab 4 (Arsitektur Programmable Array Logic (PAL)) (melibatkan PAL16R8)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada flip-flop d terdaftar dan feedback internal pada pal16r8</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada flip-flop d terdaftar dan feedback internal pada pal16r8 (acuan numerik: 1 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait flip-flop d terdaftar dan feedback internal pada pal16r8</li>
+    <li>Sumber: Texas Instruments PAL16L8 / PAL16R8 Datasheet (Revised Sept 1992); Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -787,11 +787,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: GAL memakai sel E2CMOS (Electrically Erasable CMOS) yang mampu dihapus secara elektrik dalam kurang dari 100 ms, diuji 100% di pabrik</li>
-    <li>Formulasi &amp; prosedur: Penghematan daya tipikal 50%-75% dibanding PAL bipolar setara (misal 45 mA pada quarter-power / 90 mA pada low-power GAL22V10)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, 180 mA, 5 V, 45 mA, 100%, GAL)</li>
-    <li>Pencegahan kekeliruan: Mengira chip GAL harus disinari lampu UV untuk menghapus logikanya</li>
-    <li>Sumber utama: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
+    <li>Pokok bahasan utama: Teknologi E2CMOS dan keunggulan GAL atas PAL bipolar pada Bab 5 (Arsitektur Generic Array Logic (GAL): GAL16V8 dan GAL22V10) (melibatkan GAL, PAL, CMOS, GAL22V10, OTP)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada teknologi e2cmos dan keunggulan gal atas pal bipolar</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada teknologi e2cmos dan keunggulan gal atas pal bipolar (acuan numerik: 100 ms, 100%, 180 mA, 45 mA)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait teknologi e2cmos dan keunggulan gal atas pal bipolar</li>
+    <li>Sumber: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -824,11 +824,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: GAL16V8 dapat mengemulasikan hampir seluruh keluarga PAL 20-pin (10L8, 12H6, 16L8, 16R4, 16R6</li>
-    <li>Formulasi &amp; prosedur: Bit S0 dan AC1 per makrocell memilih polaritas aktif-tinggi/rendah serta mode pin input/output/registered</li>
-    <li>Verifikasi kuantitatif &amp; parameter (16V, OLMC, GAL16V8, PAL, PAL16L8, PAL16R8)</li>
-    <li>Pencegahan kekeliruan: Lupa bahwa pin 1 (CLK) dan pin 11 (/OE) terkunci fungsinya ketika GAL16V8 masuk ke mode Registered</li>
-    <li>Sumber utama: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
+    <li>Pokok bahasan utama: Anatomi Output Logic Macrocell (OLMC) GAL16V8 pada Bab 5 (Arsitektur Generic Array Logic (GAL): GAL16V8 dan GAL22V10) (melibatkan OLMC, GAL16V8, PAL, PAL16L8, PAL16R8)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada anatomi output logic macrocell (olmc) gal16v8</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada anatomi output logic macrocell (olmc) gal16v8</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait anatomi output logic macrocell (olmc) gal16v8</li>
+    <li>Sumber: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -861,11 +861,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: GAL22V10 memiliki 24 pin (12 dedikasi input, 10 OLMC I/O)</li>
-    <li>Formulasi &amp; prosedur: Pemetaan optimal menempatkan fungsi Boolean terumit pada pin tengah (OLMC 4 dan 5, masing-masing 16 PT)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, GAL22V10, OLMC)</li>
-    <li>Pencegahan kekeliruan: Menetapkan nomor pin secara acak pada skema PCB sebelum memastikan kuota PT masing-masing OLMC mencukupi</li>
-    <li>Sumber utama: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
+    <li>Pokok bahasan utama: Arsitektur GAL22V10: distribusi variabel product term (8 hingga 16 PT) pada Bab 5 (Arsitektur Generic Array Logic (GAL): GAL16V8 dan GAL22V10) (melibatkan GAL22V10, OLMC)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada arsitektur gal22v10: distribusi variabel product term (8 hingga 16 pt)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada arsitektur gal22v10: distribusi variabel product term (8 hingga 16 pt) (acuan numerik: 24 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait arsitektur gal22v10: distribusi variabel product term (8 hingga 16 pt)</li>
+    <li>Sumber: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -898,11 +898,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap OLMC GAL22V10 independen diatur oleh 2 bit: S1 memilih Combinatorial (1) atau Registered (0); S0 memilih Active-High (1) atau Active-Low (0)</li>
-    <li>Formulasi &amp; prosedur: Kombinasi (S1, S0): (0,0)=Reg Low, (0,1)=Reg High, (1,0)=Comb Low, (1,1)=Comb High</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, 6 pin, 4 pin, OLMC, GAL22V10, FSM)</li>
-    <li>Pencegahan kekeliruan: Menganggap sinyal Asynchronous Reset (AR) selalu menghasilkan tegangan fisik 0 V pada mode keluaran Active-Low</li>
-    <li>Sumber utama: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
+    <li>Pokok bahasan utama: Kendali mode OLMC GAL22V10 (bit S0 dan S1) pada Bab 5 (Arsitektur Generic Array Logic (GAL): GAL16V8 dan GAL22V10) (melibatkan OLMC, GAL22V10, FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kendali mode olmc gal22v10 (bit s0 dan s1)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kendali mode olmc gal22v10 (bit s0 dan s1) (acuan numerik: 2 bit, 6 pin, 4 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kendali mode olmc gal22v10 (bit s0 dan s1)</li>
+    <li>Sumber: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -935,11 +935,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Datasheet Lattice GAL22LV10D (3,3 V dengan input 5 V tolerant): t_PD maks 4 ns, F_max hingga 250 MHz, t_CO maks 3 ns (3,5 ns pada varian 5 V GAL22V10D)</li>
-    <li>Formulasi &amp; prosedur: F_max_internal = 1 / (t_CO + t_SU); t_PD membatasi jalur kombinasional murni</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, 10 ns, 125 MHz, 5,25 V, 130 mA, 8 ns)</li>
-    <li>Pencegahan kekeliruan: Memakai angka f_max 250 MHz varian −4 ns untuk sistem PCB yang memakai varian −10 ns</li>
-    <li>Sumber utama: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
+    <li>Pokok bahasan utama: Spesifikasi kecepatan dan antarmuka GAL22V10D / GAL22LV10 pada Bab 5 (Arsitektur Generic Array Logic (GAL): GAL16V8 dan GAL22V10) (melibatkan GAL22V10D, GAL22LV10, GAL22LV10D, FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada spesifikasi kecepatan dan antarmuka gal22v10d / gal22lv10</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada spesifikasi kecepatan dan antarmuka gal22v10d / gal22lv10 (acuan numerik: 4 ns, 250 MHz, 3 ns, 3,5 ns, 100 ms)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait spesifikasi kecepatan dan antarmuka gal22v10d / gal22lv10</li>
+    <li>Sumber: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -972,11 +972,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: GAL22V10 menyediakan fitur preload yang memungkinkan alat uji memasukkan sembarang pola state ke dalam flip-flop sebelum memberi pulsa clock tunggal</li>
-    <li>Formulasi &amp; prosedur: Cakupan uji state = 2^k kemungkinan keadaan dalam satu langkah injeksi preload</li>
-    <li>Verifikasi kuantitatif &amp; parameter (256 s, 255 s, 0xFF, GAL22V10)</li>
-    <li>Pencegahan kekeliruan: Mengira seluruh state flip-flop saat power-on berada di kondisi acak tanpa mengandalkan reset terdefinisi</li>
-    <li>Sumber utama: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
+    <li>Pokok bahasan utama: Preload register dan pengujian fungsional 100% pada Bab 5 (Arsitektur Generic Array Logic (GAL): GAL16V8 dan GAL22V10) (melibatkan GAL22V10)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada preload register dan pengujian fungsional 100%</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada preload register dan pengujian fungsional 100% (acuan numerik: 0xFF)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait preload register dan pengujian fungsional 100%</li>
+    <li>Sumber: Lattice Semiconductor GAL22V10D / GAL22LV10 Data Sheet (v06)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1016,11 +1016,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Sekering Ti-W (titanium-tungsten) ditempatkan seri dengan emiter transistor bipolar di setiap titik persimpangan bidang AND</li>
-    <li>Formulasi &amp; prosedur: Energi putus E_fuse ≈ I_prog² × R_fuse × t_pulse</li>
-    <li>Verifikasi kuantitatif &amp; parameter (20 Ω, 55 mA, 15 µs, 20 ×, 10 MΩ, 70 mA)</li>
-    <li>Pencegahan kekeliruan: Mencoba mengembalikan koneksi fuse yang telah putus menggunakan tegangan balik</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
+    <li>Pokok bahasan utama: Struktur fisik sekering titanium-tungsten (Ti-W) pada PAL pada Bab 6 (Teknologi Elemen Terprogram: Fuse dan Antifuse) (melibatkan PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur fisik sekering titanium-tungsten (ti-w) pada pal</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur fisik sekering titanium-tungsten (ti-w) pada pal (acuan numerik: 55 mA, 15 µs, 10 MΩ, 70 mA)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur fisik sekering titanium-tungsten (ti-w) pada pal</li>
+    <li>Sumber: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1053,11 +1053,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Antifuse awalnya berupa isolator beresistansi sangat tinggi (lebih dari 100 MΩ)</li>
-    <li>Formulasi &amp; prosedur: R_ON antifuse (50-300 Ω) lebih rendah daripada switch SRAM pass-transistor (~1 kΩ)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (2%, 98%)</li>
-    <li>Pencegahan kekeliruan: Menyamakan ukuran impedansi ON antifuse dengan kawat logam ideal 0 Ω</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
+    <li>Pokok bahasan utama: Mekanisme antifuse: Oxide-Nitride-Oxide (ONO) dan amorf silikon pada Bab 6 (Teknologi Elemen Terprogram: Fuse dan Antifuse)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mekanisme antifuse: oxide-nitride-oxide (ono) dan amorf silikon</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada mekanisme antifuse: oxide-nitride-oxide (ono) dan amorf silikon (acuan numerik: 100 MΩ, 2%, 98%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mekanisme antifuse: oxide-nitride-oxide (ono) dan amorf silikon</li>
+    <li>Sumber: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1090,11 +1090,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap titik silang tidak terprogram tetap menyumbang kapasitansi parasitik kecil (C_off ~5-20 fF)</li>
-    <li>Formulasi &amp; prosedur: Delay RC ≈ 0,69 × R_on × C_total</li>
-    <li>Verifikasi kuantitatif &amp; parameter (150 Ω, 10 fF, 1 pF, 0,69 ×, 150 ×, 103,5 ps)</li>
-    <li>Pencegahan kekeliruan: Mengabaikan akumulasi kapasitansi titik silang mati saat menghitung waktu tunda array besar</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
+    <li>Pokok bahasan utama: Kapasitansi parasitik dan resistansi seri elemen OTP pada Bab 6 (Teknologi Elemen Terprogram: Fuse dan Antifuse) (melibatkan OTP, SRAM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kapasitansi parasitik dan resistansi seri elemen otp</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kapasitansi parasitik dan resistansi seri elemen otp (acuan numerik: 20 fF, 1 pF, 103,5 ps, 690 ps, 2 pF)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kapasitansi parasitik dan resistansi seri elemen otp</li>
+    <li>Sumber: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1127,11 +1127,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pemrograman security bit memutus jalur baca-ulang internal ke pin output sehingga pola fuse/antifuse tidak dapat disalin memakai programmer</li>
-    <li>Formulasi &amp; prosedur: Trade-off: security bit melindungi kekayaan intelektual (IP), tetapi mencegah verifikasi pasca-program</li>
-    <li>Verifikasi kuantitatif &amp; parameter (GAL, PAL, JEDEC)</li>
-    <li>Pencegahan kekeliruan: Memprogram security bit di langkah pertama sebelum melakukan uji fungsional</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
+    <li>Pokok bahasan utama: Keandalan, efek penuaan, dan proteksi bit keamanan pada Bab 6 (Teknologi Elemen Terprogram: Fuse dan Antifuse) (melibatkan GAL, PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keandalan, efek penuaan, dan proteksi bit keamanan</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada keandalan, efek penuaan, dan proteksi bit keamanan</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keandalan, efek penuaan, dan proteksi bit keamanan</li>
+    <li>Sumber: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1164,11 +1164,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Fuse: cepat, OTP, boros daya bipolar</li>
-    <li>Formulasi &amp; prosedur: Evaluasi empat sumbu: reprogrammability, daya statis, ketahanan radiasi, dan biaya per koneksi</li>
-    <li>Verifikasi kuantitatif &amp; parameter (OTP, EEPROM, JTAG, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menyarankan fuse Ti-W untuk produk konsumen yang memerlukan pembaruan firmware berkala</li>
-    <li>Sumber utama: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
+    <li>Pokok bahasan utama: Perbandingan kuantitatif fuse vs antifuse vs sel E2CMOS pada Bab 6 (Teknologi Elemen Terprogram: Fuse dan Antifuse) (melibatkan OTP, EEPROM, JTAG, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbandingan kuantitatif fuse vs antifuse vs sel e2cmos</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbandingan kuantitatif fuse vs antifuse vs sel e2cmos</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbandingan kuantitatif fuse vs antifuse vs sel e2cmos</li>
+    <li>Sumber: Texas Instruments PAL16L8 Datasheet (1992); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1208,11 +1208,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Alih-alih memutus kawat, sel E2CMOS menyimpan atau membuang elektron pada floating gate untuk menyalakan/mematikan transistor pass di dalam bidang AND</li>
-    <li>Formulasi &amp; prosedur: Pergeseran tegangan ambang ΔV_TH menentukan kondisi sakelar logika (terhubung atau terputus)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (100 ms, GAL22LV10, SRAM)</li>
-    <li>Pencegahan kekeliruan: Mengira arus bocor transistor konfigurasi E2CMOS memerlukan refresh periodik seperti DRAM</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Struktur sel E2CMOS dan penyimpanan muatan floating-gate pada Bab 7 (Teknologi Sel Non-Volatil E2CMOS dan Flash pada CPLD) (melibatkan GAL22LV10, EPROM, SRAM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur sel e2cmos dan penyimpanan muatan floating-gate</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur sel e2cmos dan penyimpanan muatan floating-gate (acuan numerik: 100 ms)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur sel e2cmos dan penyimpanan muatan floating-gate</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1245,11 +1245,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Baik Lattice GAL22LV10 maupun Altera MAX 3000A menjamin minimal 100 siklus erase/write dengan retensi data lebih dari 20 tahun tanpa daya</li>
-    <li>Formulasi &amp; prosedur: Margin umur = Batas_siklus_datasheet / Jumlah_revisi_seumur_hidup_produk</li>
-    <li>Verifikasi kuantitatif &amp; parameter (8 s, 100 s, 3000A, 12,5×, 85 °C, GAL22LV10)</li>
-    <li>Pencegahan kekeliruan: Merancang sistem yang memprogram ulang konfigurasi CPLD secara dinamis setiap hari untuk menyimpan data sensor</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Daya tahan siklus tulis/hapus (100 siklus) dan retensi 20 tahun pada Bab 7 (Teknologi Sel Non-Volatil E2CMOS dan Flash pada CPLD) (melibatkan GAL22LV10, MAX 3000A, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada daya tahan siklus tulis/hapus (100 siklus) dan retensi 20 tahun</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada daya tahan siklus tulis/hapus (100 siklus) dan retensi 20 tahun (acuan numerik: 85 °C)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait daya tahan siklus tulis/hapus (100 siklus) dan retensi 20 tahun</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1282,11 +1282,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CPLD tradisional memakai sense amplifier arus konstan untuk membaca gerbang AND lebar dengan cepat, sehingga arus statis mencapai puluhan miliampere</li>
-    <li>Formulasi &amp; prosedur: P_standby = VCC × I_CCSB; CoolRunner-II XC2C64A memiliki I_CCSB tipikal 31 µA (maks 100 µA komersial, 165 µA industrial) @ 1,9 V</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, 1,8 V, 31 µA, 50 mA, 3,3 V, 3.000×)</li>
-    <li>Pencegahan kekeliruan: Mengira seluruh CPLD otomatis hemat daya mikroampere tanpa membedakan arsitektur sense-amp vs FZP</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Teknologi Fast Zero Power (FZP) pada CPLD CoolRunner-II pada Bab 7 (Teknologi Sel Non-Volatil E2CMOS dan Flash pada CPLD) (melibatkan CPLD, CoolRunner-II, CMOS, XC2C64A, EEPROM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada teknologi fast zero power (fzp) pada cpld coolrunner-ii</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada teknologi fast zero power (fzp) pada cpld coolrunner-ii (acuan numerik: 31 µA, 50 mA, 165 µA)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait teknologi fast zero power (fzp) pada cpld coolrunner-ii</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1319,11 +1319,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Karena peta koneksi tersimpan langsung di sel EEPROM/Flash internal di tiap gerbang</li>
-    <li>Formulasi &amp; prosedur: T_aktif = T_ramp_VCC + T_POR</li>
-    <li>Verifikasi kuantitatif &amp; parameter (500 µs, EEPROM, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengira CPLD juga membutuhkan chip SPI Flash terpisah di luar paket untuk melakukan boot</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Mekanisme Instant-On dan perilaku daya saat power-up pada Bab 7 (Teknologi Sel Non-Volatil E2CMOS dan Flash pada CPLD) (melibatkan EEPROM, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mekanisme instant-on dan perilaku daya saat power-up</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada mekanisme instant-on dan perilaku daya saat power-up (acuan numerik: 500 µs)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mekanisme instant-on dan perilaku daya saat power-up</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1356,11 +1356,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CoolRunner-II menyediakan empat tingkat keamanan desain untuk memblokir pembacaan balik maupun penulisan ulang parsial melalui antarmuka JTAG IEEE 1149.1</li>
-    <li>Formulasi &amp; prosedur: Mode aman: Read-back dinonaktifkan; hanya operasi Erase penuh + reprogram ulang yang diizinkan</li>
-    <li>Verifikasi kuantitatif &amp; parameter (CoolRunner-II, JTAG, CPLD)</li>
-    <li>Pencegahan kekeliruan: Lupa menyimpan berkas sumber/JEDEC asli setelah mengunci perangkat produksi</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Proteksi baca-ulang dan keamanan bitstream konfigurasi pada Bab 7 (Teknologi Sel Non-Volatil E2CMOS dan Flash pada CPLD) (melibatkan CoolRunner-II, JTAG, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada proteksi baca-ulang dan keamanan bitstream konfigurasi</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada proteksi baca-ulang dan keamanan bitstream konfigurasi</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait proteksi baca-ulang dan keamanan bitstream konfigurasi</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet (v06); Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1400,11 +1400,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Jika satu bidang AND tunggal diperbesar dari 16 menjadi 128 input dan 8 menjadi 128 makrocell</li>
-    <li>Formulasi &amp; prosedur: Titik silang array tunggal ~ O(I × P); misal naik 8× input × 16× PT = 128× lebih besar!</li>
-    <li>Verifikasi kuantitatif &amp; parameter (128×, 64×, 32×, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengira CPLD hanyalah satu array GAL raksasa tanpa segmentasi blok</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Keterbatasan penskalaan matriks tunggal SPLD pada Bab 8 (Transisi dari SPLD ke Arsitektur CPLD) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keterbatasan penskalaan matriks tunggal spld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada keterbatasan penskalaan matriks tunggal spld</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keterbatasan penskalaan matriks tunggal spld</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1437,11 +1437,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CPLD membagi sumber daya menjadi beberapa blok logika identik: Logic Array Block (LAB) pada keluarga MAX Altera</li>
-    <li>Formulasi &amp; prosedur: Jumlah blok = Total_makrocell / makrocell_per_blok</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 3256A, 3512A, CPLD, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Menghitung kapasitas CPLD hanya dari jumlah pin I/O tanpa memeriksa jumlah makrocell dan blok</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Struktur modular CPLD: LAB / Function Block pada Bab 8 (Transisi dari SPLD ke Arsitektur CPLD) (melibatkan CPLD, CoolRunner-II, EPM3064A, EPM3256A, EPM3512A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur modular cpld: lab / function block</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur modular cpld: lab / function block</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur modular cpld: lab / function block</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1474,11 +1474,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Seluruh input dedikasi, pin I/O, dan keluaran makrocell masuk ke satu bus global terpusat (PIA pada MAX 3000A, AIM pada CoolRunner-II)</li>
-    <li>Formulasi &amp; prosedur: t_PD_total = t_in + t_PIA + t_LAB + t_out (deterministik!)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3000A, MAX 3000A, CoolRunner-II, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menganggap perpindahan sinyal antar blok pada CPLD bebas delay tambahan sama sekali</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Matriks interkoneksi global (PIA / AIM / ZIA) pada Bab 8 (Transisi dari SPLD ke Arsitektur CPLD) (melibatkan MAX 3000A, CoolRunner-II, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada matriks interkoneksi global (pia / aim / zia)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada matriks interkoneksi global (pia / aim / zia)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait matriks interkoneksi global (pia / aim / zia)</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1511,11 +1511,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CPLD menyediakan 2-4 pin input dedikasi berkecepatan tinggi yang terhubung langsung ke setiap makrocell melalui jalur distribusi global tanpa membebani</li>
-    <li>Formulasi &amp; prosedur: Clock skew antar makrocell dijaga sangat kecil (kurang dari 0,5 ns) dibanding clock turunan logika (gated clock)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3000A, 4 s, CPLD, MAX 3000A)</li>
-    <li>Pencegahan kekeliruan: Memakai sinyal kombinasional hasil gerbang AND sebagai input clock flip-flop untuk menghemat pin</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Dedicated control signals: GCLK, GCLR, dan GOE pada Bab 8 (Transisi dari SPLD ke Arsitektur CPLD) (melibatkan CPLD, MAX 3000A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada dedicated control signals: gclk, gclr, dan goe</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada dedicated control signals: gclk, gclr, dan goe (acuan numerik: 4 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait dedicated control signals: gclk, gclr, dan goe</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1548,11 +1548,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Satu makrocell mengandung 1 flip-flop plus array SOP yang setara kira-kira 15-20 gerbang logika diskrit</li>
-    <li>Formulasi &amp; prosedur: Estimasi konservatif: 1 makrocell ≈ 1 register (bit state) + 1 fungsi SOP sedang</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 64A, 6%, 3032A, 10 s, XC2C64A)</li>
-    <li>Pencegahan kekeliruan: Memilih chip 32-makrocell untuk desain 40-bit register dengan alasan kapasitas usable gates di brosur terlihat cukup</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Kepadatan ekuivalen gerbang dan metrik kapasitas nyata pada Bab 8 (Transisi dari SPLD ke Arsitektur CPLD) (melibatkan EPM3064A, XC2C64A, EPM3032A, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kepadatan ekuivalen gerbang dan metrik kapasitas nyata</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kepadatan ekuivalen gerbang dan metrik kapasitas nyata (acuan numerik: 6%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kepadatan ekuivalen gerbang dan metrik kapasitas nyata</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1592,11 +1592,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap makrocell MAX 3000A dapat dikonfigurasi secara individual menjadi register D, T, JK, atau SR (atau di-bypass menjadi kombinasional)</li>
-    <li>Formulasi &amp; prosedur: T_k = Q_{k-1} · Q_{k-2} ·</li>
-    <li>Verifikasi kuantitatif &amp; parameter (83%, MAX 3000A)</li>
-    <li>Pencegahan kekeliruan: Mengira seluruh register CPLD hanya mampu bekerja dalam mode D seperti PAL16R8 lawas</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Konfigurasi flip-flop D, T, JK, dan SR terprogram pada Bab 9 (Makrocell CPLD: Flip-Flop, Mux, dan Expander Product Term) (melibatkan MAX 3000A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konfigurasi flip-flop d, t, jk, dan sr terprogram</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada konfigurasi flip-flop d, t, jk, dan sr terprogram (acuan numerik: 83%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konfigurasi flip-flop d, t, jk, dan sr terprogram</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1629,11 +1629,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Jika satu fungsi melebihi kuota dasar 5 PT per makrocell</li>
-    <li>Formulasi &amp; prosedur: Setiap rantai expander menambah sedikit waktu tunda propagasi (t_PEXP tipikal ~0,8-1,5 ns)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (2,4 ns, MAX 3000A)</li>
-    <li>Pencegahan kekeliruan: Mengasumsikan penambahan expander hingga 32 PT tidak memengaruhi frekuensi maksimum jalur kritis</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Parallel expander untuk peminjaman product term antar-makrocell pada Bab 9 (Makrocell CPLD: Flip-Flop, Mux, dan Expander Product Term) (melibatkan MAX 3000A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada parallel expander untuk peminjaman product term antar-makrocell</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada parallel expander untuk peminjaman product term antar-makrocell (acuan numerik: 2,4 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait parallel expander untuk peminjaman product term antar-makrocell</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1666,11 +1666,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Shared expander adalah satu gerbang AND tunggal dengan keluaran terbalik (NAND) yang diumpankan kembali ke matriks lokal LAB agar beberapa makrocell</li>
-    <li>Formulasi &amp; prosedur: Cocok untuk fungsi berpola komplemen umum atau sub-ekspresi bersama dalam satu LAB</li>
-    <li>Verifikasi kuantitatif &amp; parameter (NAND)</li>
-    <li>Pencegahan kekeliruan: Menyangka pemakaian shared expander menghabiskan 1 pin I/O fisik chip</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Shared expander (NAND terbalik bersama dalam satu LAB) pada Bab 9 (Makrocell CPLD: Flip-Flop, Mux, dan Expander Product Term) (melibatkan NAND)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada shared expander (nand terbalik bersama dalam satu lab)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada shared expander (nand terbalik bersama dalam satu lab)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait shared expander (nand terbalik bersama dalam satu lab)</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1703,11 +1703,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada SPLD seperti PAL16R8, setiap flip-flop terikat ke pin luar</li>
-    <li>Formulasi &amp; prosedur: Kapasitas pin efektif = N_IO_bebas + N_buried_register</li>
-    <li>Verifikasi kuantitatif &amp; parameter (2 pin, PAL16R8, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengira chip EPM3064A dalam paket 44-pin hanya memiliki 34 flip-flop karena hanya ada 34 pin user I/O</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Mode buried macrocell (register tersembunyi tanpa pin I/O) pada Bab 9 (Makrocell CPLD: Flip-Flop, Mux, dan Expander Product Term) (melibatkan PAL16R8, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mode buried macrocell (register tersembunyi tanpa pin i/o)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada mode buried macrocell (register tersembunyi tanpa pin i/o) (acuan numerik: 2 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mode buried macrocell (register tersembunyi tanpa pin i/o)</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1740,11 +1740,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap makrocell MAX 3000A menyediakan sinyal clear, preset, clock, dan clock enable individual (dapat bersumber dari pin global maupun product term lokal)</li>
-    <li>Formulasi &amp; prosedur: Syarat sinkron bersih: seluruh flip-flop dalam satu domain berbagi GCLK; laju update diatur oleh CE</li>
-    <li>Verifikasi kuantitatif &amp; parameter (10 s, 50 MHz, 20 ns, MAX 3000A)</li>
-    <li>Pencegahan kekeliruan: Membagi frekuensi clock 50 MHz memakai counter lalu menyambungkannya langsung ke pin clock flip-flop tahap berikutnya</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Kendali clock enable, preset, dan clear per makrocell pada Bab 9 (Makrocell CPLD: Flip-Flop, Mux, dan Expander Product Term) (melibatkan MAX 3000A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kendali clock enable, preset, dan clear per makrocell</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kendali clock enable, preset, dan clear per makrocell (acuan numerik: 50 MHz, 20 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kendali clock enable, preset, dan clear per makrocell</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1784,11 +1784,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CoolRunner-II XC2C64A (inti 1,8 V) memiliki 2 bank VCCIO terpisah yang mendukung 1,5 V, 1,8 V, 2,5 V, dan 3,3 V</li>
-    <li>Formulasi &amp; prosedur: Kompatibilitas logika aman bila V_OH_min(pengirim) ≥ V_IH_min(penerima) dan V_OL_max(pengirim) ≤ V_IL_max(penerima)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3,3 V, 1,8 V, 5 V, 64A, 3000A, 2,0 V)</li>
-    <li>Pencegahan kekeliruan: Menghubungkan keluaran CPLD 5 V langsung ke input MCU 3,3 V non-tolerant sehingga merusak dioda proteksi ESD</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: MultiVolt I/O dan translasi level antar tegangan (1,5 V–5,0 V) pada Bab 10 (Arsitektur I/O Bank, MultiVolt, dan Kendali Slew Rate) (melibatkan CoolRunner-II, XC2C64A, MAX 3000A, I2C, TTL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada multivolt i/o dan translasi level antar tegangan (1,5 v–5,0 v)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada multivolt i/o dan translasi level antar tegangan (1,5 v–5,0 v)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait multivolt i/o dan translasi level antar tegangan (1,5 v–5,0 v)</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1821,11 +1821,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Slow slew rate memperlambat tepi naik/turun pin output (misal menambah ~2-4 ns delay) guna memangkas komponen frekuensi tinggi harmonisa yang memicu EMI</li>
-    <li>Formulasi &amp; prosedur: Frekuensi lutut harmonisa f_knee ≈ 0,5 / t_r</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1 ns, 500 MHz, 4 ns, 125 MHz, 2,5 ns)</li>
-    <li>Pencegahan kekeliruan: Mengaktifkan fast slew rate di seluruh pin LED dan relay lambat sehingga memicu ground bounce</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Kendali slew rate keluaran untuk menekan EMI dan ringing pada Bab 10 (Arsitektur I/O Bank, MultiVolt, dan Kendali Slew Rate)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kendali slew rate keluaran untuk menekan emi dan ringing</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kendali slew rate keluaran untuk menekan emi dan ringing (acuan numerik: 4 ns, 1 ns, 500 MHz, 125 MHz, 2,5 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kendali slew rate keluaran untuk menekan emi dan ringing</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1858,11 +1858,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Driver open-drain hanya menarik pin ke GND (logika 0) atau melepasnya ke Hi-Z (logika 1 dibentuk resistor pull-up eksternal)</li>
-    <li>Formulasi &amp; prosedur: Logika Wired-AND: jalur bernilai LOW jika salah satu atau lebih perangkat menarik ke GND</li>
-    <li>Verifikasi kuantitatif &amp; parameter (4,7 kΩ, 3,3 V, I2C, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengemudikan bus bersama dengan keluaran push-pull biasa sehingga arus hubung-singkat memanaskan chip</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Keluaran open-drain untuk Wired-OR dan antarmuka I2C pada Bab 10 (Arsitektur I/O Bank, MultiVolt, dan Kendali Slew Rate) (melibatkan I2C, CPLD, Verilog)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keluaran open-drain untuk wired-or dan antarmuka i2c</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada keluaran open-drain untuk wired-or dan antarmuka i2c (acuan numerik: 4,7 kΩ)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keluaran open-drain untuk wired-or dan antarmuka i2c</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1895,11 +1895,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Input CMOS biasa berosilasi (chattering) saat sinyal melintasi titik ambang dengan lambat atau berderau</li>
-    <li>Formulasi &amp; prosedur: Lebar pita histeresis V_hyst = V_T+ − V_T−</li>
-    <li>Verifikasi kuantitatif &amp; parameter (80 mV, 300 mV, 160 mV, 1,5 V, 64A, CMOS)</li>
-    <li>Pencegahan kekeliruan: Mengira Schmitt-trigger saja sudah cukup menghilangkan pantulan mekanis (bouncing) 10 ms tombol tanpa debouncer digital</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Input Schmitt-trigger (histeresis) untuk sinyal lambat/berderau pada Bab 10 (Arsitektur I/O Bank, MultiVolt, dan Kendali Slew Rate) (melibatkan CMOS, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada input schmitt-trigger (histeresis) untuk sinyal lambat/berderau</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada input schmitt-trigger (histeresis) untuk sinyal lambat/berderau (acuan numerik: 80 mV, 300 mV, 160 mV)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait input schmitt-trigger (histeresis) untuk sinyal lambat/berderau</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1932,11 +1932,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pin input mengambang berada di tegangan tengah VDD/2 sehingga menyalakan transistor PMOS dan NMOS serentak (shoot-through current)</li>
-    <li>Formulasi &amp; prosedur: Aturan wajib: tidak boleh ada satu pun pin input CMOS yang dibiarkan floating tanpa pull-up/pull-down</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, CPLD, XC2C64A)</li>
-    <li>Pencegahan kekeliruan: Membiarkan 15 pin input cadangan CPLD mengambang di udara sehingga arus standby membengkak</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Fitur bus-hold, weak pull-up, dan programmable ground pada Bab 10 (Arsitektur I/O Bank, MultiVolt, dan Kendali Slew Rate) (melibatkan CPLD, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada fitur bus-hold, weak pull-up, dan programmable ground</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada fitur bus-hold, weak pull-up, dan programmable ground</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait fitur bus-hold, weak pull-up, dan programmable ground</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1969,11 +1969,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CPLD hot-pluggable seperti MAX 3000A dan CoolRunner-II membatasi arus bocor input selama VCC = 0 V agar tidak menyalakan chip secara parasitik</li>
-    <li>Formulasi &amp; prosedur: Arus bocor I/O saat power-off dijaga sangat kecil (umumnya mikroampere)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3,3 V, CPLD, MAX 3000A, CoolRunner-II, CMOS)</li>
-    <li>Pencegahan kekeliruan: Mengasumsikan semua chip 3,3 V lama aman menerima sinyal aktif saat VCC chip masih mati</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Hot-socketing (hot-plug) dan pencegahan arus bocor balik pada Bab 10 (Arsitektur I/O Bank, MultiVolt, dan Kendali Slew Rate) (melibatkan CPLD, MAX 3000A, CoolRunner-II, CMOS)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada hot-socketing (hot-plug) dan pencegahan arus bocor balik</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada hot-socketing (hot-plug) dan pencegahan arus bocor balik</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait hot-socketing (hot-plug) dan pencegahan arus bocor balik</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2013,11 +2013,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: MAX 3000A mencakup 5 density: EPM3032A (32 MC, 2 LAB), EPM3064A (64 MC, 4 LAB), EPM3128A (128 MC, 8 LAB), EPM3256A (256 MC, 16 LAB), dan EPM3512A (512 MC</li>
-    <li>Formulasi &amp; prosedur: Rasio konsisten: 16 makrocell per LAB; 6 Output Enable global (10 OE pada EPM3512A)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (14 s, 30 us, 3032A, 3064A, 3256A, 20%)</li>
-    <li>Pencegahan kekeliruan: Memilih paket EPM3064ATC44 tanpa mengecek bahwa 4 pin digunakan JTAG sehingga tidak bisa dipakai sebagai I/O bebas bila ISP aktif</li>
-    <li>Sumber utama: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
+    <li>Pokok bahasan utama: Ikhtisar lini perangkat EPM3032A hingga EPM3512A pada Bab 11 (Studi Arsitektur Industri 1: Altera/Intel MAX 3000A) (melibatkan EPM3032A, EPM3512A, MAX 3000A, EPM3064A, EPM3128A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ikhtisar lini perangkat epm3032a hingga epm3512a</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada ikhtisar lini perangkat epm3032a hingga epm3512a (acuan numerik: 20%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ikhtisar lini perangkat epm3032a hingga epm3512a</li>
+    <li>Sumber: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2050,11 +2050,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Datasheet MAX 3000A mencatat pin-to-pin logic delay tercepat 4,5 ns (grade −4) dan frekuensi counter maksimum hingga 227,3 MHz</li>
-    <li>Formulasi &amp; prosedur: f_CNT_max = 1 / (t_SU + t_CO_internal)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 10 ns, 25 ns, 15 ns, 227,3 MHz, MAX 3000A)</li>
-    <li>Pencegahan kekeliruan: Mengira seluruh jalur yang melewati 3 tingkat parallel expander tetap memiliki delay 4,5 ns</li>
-    <li>Sumber utama: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
+    <li>Pokok bahasan utama: Model pewaktuan dan pin-to-pin delay 4,5 ns MAX 3000A pada Bab 11 (Studi Arsitektur Industri 1: Altera/Intel MAX 3000A) (melibatkan MAX 3000A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada model pewaktuan dan pin-to-pin delay 4,5 ns max 3000a</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada model pewaktuan dan pin-to-pin delay 4,5 ns max 3000a (acuan numerik: 4,5 ns, 227,3 MHz, 10 ns, 25 ns, 15 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait model pewaktuan dan pin-to-pin delay 4,5 ns max 3000a</li>
+    <li>Sumber: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2087,11 +2087,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: MAX 3000A menyediakan bit power-saving per makrocell yang memangkas arus sense amplifier lebih dari 50% per makrocell dengan kompensasi sedikit tambahan</li>
-    <li>Formulasi &amp; prosedur: Total daya = P_macrocell_turbo + P_macrocell_lowpower + P_IO</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 50 MHz, MAX 3000A)</li>
-    <li>Pencegahan kekeliruan: Mengatur semua makrocell ke Turbo-On secara default padahal 80% logika bekerja di bawah 1 MHz</li>
-    <li>Sumber utama: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
+    <li>Pokok bahasan utama: Mode hemat daya per makrocell (Power-Saving Mode) pada Bab 11 (Studi Arsitektur Industri 1: Altera/Intel MAX 3000A) (melibatkan MAX 3000A, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mode hemat daya per makrocell (power-saving mode)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada mode hemat daya per makrocell (power-saving mode) (acuan numerik: 50%, 50 MHz)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mode hemat daya per makrocell (power-saving mode)</li>
+    <li>Sumber: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2124,11 +2124,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Varian speed grade −4 hingga −10 pada MAX 3000A memenuhi spesifikasi waktu dan tingkat tegangan PCI Local Bus Rev</li>
-    <li>Formulasi &amp; prosedur: Periode PCI 33 MHz = 30,3 ns; syarat CPLD t_CO ≤ 11 ns dan t_SU ≤ 7 ns</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 5 V, 3,3 V, 4,5 ns, 6 ns, 4 ns)</li>
-    <li>Pencegahan kekeliruan: Mengabaikan syarat kapasitas beban pin dan slew rate pada bus PCI</li>
-    <li>Sumber utama: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
+    <li>Pokok bahasan utama: Kepatuhan bus PCI dan dukungan industrial −40 °C hingga +85 °C pada Bab 11 (Studi Arsitektur Industri 1: Altera/Intel MAX 3000A) (melibatkan MAX 3000A, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kepatuhan bus pci dan dukungan industrial −40 °c hingga +85 °c</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada kepatuhan bus pci dan dukungan industrial −40 °c hingga +85 °c (acuan numerik: 7 ns, 11 ns, 33 MHz, 4,5 ns, 6 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kepatuhan bus pci dan dukungan industrial −40 °c hingga +85 °c</li>
+    <li>Sumber: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2161,11 +2161,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Laporan fitting menampilkan persentase makrocell terpakai, penggunaan shared/parallel expander, sinyal global</li>
-    <li>Formulasi &amp; prosedur: Indikator sehat desain: utilisasi makrocell ≤ 85% dan 0 pelanggaran setup/hold (slack ≥ 0 ns)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 84%, 2 s, 112 MHz, 50 MHz, 11,1 ns)</li>
-    <li>Pencegahan kekeliruan: Langsung mencetak berkas Gerber PCB sebelum menjalankan kompilasi dan uji pin-locking di perangkat lunak</li>
-    <li>Sumber utama: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
+    <li>Pokok bahasan utama: Alur desain Quartus II/Lite dan verifikasi laporan fitting pada Bab 11 (Studi Arsitektur Industri 1: Altera/Intel MAX 3000A) (melibatkan EPM3064A, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada alur desain quartus ii/lite dan verifikasi laporan fitting</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada alur desain quartus ii/lite dan verifikasi laporan fitting (acuan numerik: 84%, 112 MHz, 50 MHz, 11,1 ns, 100%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait alur desain quartus ii/lite dan verifikasi laporan fitting</li>
+    <li>Sumber: Altera Corporation MAX 3000A Programmable Logic Device Family Data Sheet (m3000a)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2205,11 +2205,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap Function Block (FB) XC2C64A berisi 16 makrocell dengan matriks PLA 40 input dan 56 product term bersama (100% product term routability</li>
-    <li>Formulasi &amp; prosedur: XC2C64A: 4 FB × 16 MC = 64 MC; tegangan inti VCC = 1,8 V (1,7-1,9 V); t_PD tercepat 4,6 ns</li>
-    <li>Verifikasi kuantitatif &amp; parameter (CoolRunner-II, PLA, XC2C64A)</li>
-    <li>Pencegahan kekeliruan: Mengira arsitektur PLA di CoolRunner-II memiliki keterbatasan delay tinggi seperti PLA bipolar klasik</li>
-    <li>Sumber utama: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
+    <li>Pokok bahasan utama: Keluarga CoolRunner-II (XC2C32A hingga XC2C512) dan arsitektur PLA pada Bab 12 (Studi Arsitektur Industri 2: Xilinx/AMD CoolRunner-II) (melibatkan CoolRunner-II, XC2C32A, PLA, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keluarga coolrunner-ii (xc2c32a hingga xc2c512) dan arsitektur pla</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada keluarga coolrunner-ii (xc2c32a hingga xc2c512) dan arsitektur pla (acuan numerik: 100%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keluarga coolrunner-ii (xc2c32a hingga xc2c512) dan arsitektur pla</li>
+    <li>Sumber: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2242,11 +2242,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CoolRunner-II menyediakan flip-flop DualEDGE yang dapat dipicu pada tepi naik MAUPUN tepi turun clock sekaligus</li>
-    <li>Formulasi &amp; prosedur: Laju transfer DualEDGE = 2 × f_CLK (efek mirip DDR pada sistem logika!)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (100 Mb, 100 MHz, 50 MHz, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Mengaktifkan DualEDGE tanpa memastikan sumber clock memiliki duty cycle mendekati 50%</li>
-    <li>Sumber utama: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
+    <li>Pokok bahasan utama: Fitur DualEDGE flip-flop dan CoolCLOCK (pembagi-pengganda clock) pada Bab 12 (Studi Arsitektur Industri 2: Xilinx/AMD CoolRunner-II) (melibatkan CoolRunner-II)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada fitur dualedge flip-flop dan coolclock (pembagi-pengganda clock)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada fitur dualedge flip-flop dan coolclock (pembagi-pengganda clock) (acuan numerik: 100 Mbps, 100 MHz, 50 MHz)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait fitur dualedge flip-flop dan coolclock (pembagi-pengganda clock)</li>
+    <li>Sumber: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2279,11 +2279,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: DataGATE adalah sakelar latch pass-transistor di setiap pin input yang dapat dikendalikan logika internal untuk memutus sinyal switching berkecepatan</li>
-    <li>Formulasi &amp; prosedur: P_dinamis = Σ (α · C · V² · f); DataGATE menekan faktor aktivitas α → 0</li>
-    <li>Verifikasi kuantitatif &amp; parameter (30 MHz, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengunci jalur sinyal yang justru berfungsi sebagai pemanggil keluar dari mode standby</li>
-    <li>Sumber utama: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
+    <li>Pokok bahasan utama: DataGATE: pemblokiran sinyal input untuk hemat daya dinamis pada Bab 12 (Studi Arsitektur Industri 2: Xilinx/AMD CoolRunner-II) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada datagate: pemblokiran sinyal input untuk hemat daya dinamis</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada datagate: pemblokiran sinyal input untuk hemat daya dinamis (acuan numerik: 30 MHz)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait datagate: pemblokiran sinyal input untuk hemat daya dinamis</li>
+    <li>Sumber: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2316,11 +2316,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: DS311 mencatat VCC inti 1,7-1,9 V, VCCIO 1,5-3,3 V, VCCAUX (JTAG) 1,7-3,6 V</li>
-    <li>Formulasi &amp; prosedur: P_total = (VCC × I_CC) + (VCCIO × I_IO_dinamis)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3,0 V, 1.000 mA, 1,8 V, 85%, 99%, 64A)</li>
-    <li>Pencegahan kekeliruan: Memakai angka tipikal 15 µA untuk desain industrial 85 °C yang sebenarnya membutuhkan anggaran hingga 165 µA</li>
-    <li>Sumber utama: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
+    <li>Pokok bahasan utama: Anggaran daya VCC, VCCIO, dan ICCSB pada XC2C64A pada Bab 12 (Studi Arsitektur Industri 2: Xilinx/AMD CoolRunner-II) (melibatkan XC2C64A, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada anggaran daya vcc, vccio, dan iccsb pada xc2c64a</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada anggaran daya vcc, vccio, dan iccsb pada xc2c64a (acuan numerik: 31 µA, 100 µA, 43 µA, 165 µA, 16 µA)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait anggaran daya vcc, vccio, dan iccsb pada xc2c64a</li>
+    <li>Sumber: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2353,11 +2353,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Ketiganya sama-sama non-volatil instant-on berkecepatan 4-5 ns, tetapi berbeda tajam di kepadatan, tegangan inti, daya standby, serta fleksibilitas routing</li>
-    <li>Formulasi &amp; prosedur: Parameter pembanding: kapasitas MC, arsitektur FB, tegangan inti/IO, arus standby, dan ISP JTAG</li>
-    <li>Verifikasi kuantitatif &amp; parameter (5 V, 22V, 3,3 V, 3000A, 1,8 V, 64A)</li>
-    <li>Pencegahan kekeliruan: Memilih CoolRunner-II 1,8 V untuk papan lama 5 V murni tanpa memperhatikan batas maksimum VCCIO 3,6 V</li>
-    <li>Sumber utama: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
+    <li>Pokok bahasan utama: Perbandingan langsung: GAL22V10 vs MAX 3000A vs CoolRunner-II pada Bab 12 (Studi Arsitektur Industri 2: Xilinx/AMD CoolRunner-II) (melibatkan GAL22V10, MAX 3000A, CoolRunner-II, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbandingan langsung: gal22v10 vs max 3000a vs coolrunner-ii</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbandingan langsung: gal22v10 vs max 3000a vs coolrunner-ii (acuan numerik: 5 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbandingan langsung: gal22v10 vs max 3000a vs coolrunner-ii</li>
+    <li>Sumber: Xilinx DS311 XC2C64A CoolRunner-II CPLD Data Sheet (2004–2008); CoolRunner-II Product Brief</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2397,11 +2397,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Chip lama (PAL/GAL DIP) harus dicabut, dimasukkan ke soket programmer khusus, lalu dipasang lagi</li>
-    <li>Formulasi &amp; prosedur: Penghematan biaya: meniadakan soket mekanis mahal dan mengurangi risiko kaki IC bengkok</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PAL, GAL, CPLD, JTAG)</li>
-    <li>Pencegahan kekeliruan: Mendesain PCB CPLD SMD tanpa menyisakan header atau test point untuk antarmuka JTAG</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Evolusi dari programmer eksternal (DIP socket) ke ISP pada Bab 13 (Antarmuka Pemrograman Dalam Sistem (ISP) dan JTAG) (melibatkan PAL, GAL, CPLD, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada evolusi dari programmer eksternal (dip socket) ke isp</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada evolusi dari programmer eksternal (dip socket) ke isp (acuan numerik: 4 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait evolusi dari programmer eksternal (dip socket) ke isp</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2434,11 +2434,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: TCK: clock sinkron uji; TMS: pemilih transisi state machine TAP; TDI: input data serial; TDO: output data serial</li>
-    <li>Formulasi &amp; prosedur: TCK dan TMS terhubung paralel ke seluruh chip; TDI/TDO terhubung seri berantai</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, JTAG, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menyambung seluruh pin TDI bersama secara paralel atau lupa memasang pull-down pada pin TCK</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Empat sinyal inti JTAG IEEE 1149.1 (TCK, TMS, TDI, TDO) pada Bab 13 (Antarmuka Pemrograman Dalam Sistem (ISP) dan JTAG) (melibatkan JTAG, CPLD, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada empat sinyal inti jtag ieee 1149.1 (tck, tms, tdi, tdo)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada empat sinyal inti jtag ieee 1149.1 (tck, tms, tdi, tdo)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait empat sinyal inti jtag ieee 1149.1 (tck, tms, tdi, tdo)</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2471,11 +2471,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: TAP Controller adalah FSM 16-state standar yang mereset kembali ke state Test-Logic-Reset bila TMS ditahan tinggi (1) selama 5 siklus TCK berturut-turut</li>
-    <li>Formulasi &amp; prosedur: Reset universal JTAG: 5× TCK dengan TMS = 1</li>
-    <li>Verifikasi kuantitatif &amp; parameter (FSM)</li>
-    <li>Pencegahan kekeliruan: Mengira TDO diperbarui di tepi naik TCK yang sama dengan pencuplikan TDI chip berikutnya</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Mesin keadaan TAP Controller (16 state) pada Bab 13 (Antarmuka Pemrograman Dalam Sistem (ISP) dan JTAG) (melibatkan FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mesin keadaan tap controller (16 state)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada mesin keadaan tap controller (16 state)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mesin keadaan tap controller (16 state)</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2508,11 +2508,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: IEEE 1532 menyeragamkan instruksi hapus, program, dan verifikasi lintas vendor CPLD</li>
-    <li>Formulasi &amp; prosedur: Waktu pemrograman tipikal CPLD 64-128 MC melalui JTAG berkisar 0,5-3 detik</li>
-    <li>Verifikasi kuantitatif &amp; parameter (60%, 3000A, CPLD, MAX 3000A, JEDEC)</li>
-    <li>Pencegahan kekeliruan: Mengharapkan output CPLD mempertahankan nilai logika lamanya selama siklus Erase berlangsung</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Standar IEEE 1532 untuk pemrograman ISP cepat dan terpadu pada Bab 13 (Antarmuka Pemrograman Dalam Sistem (ISP) dan JTAG) (melibatkan CPLD, MAX 3000A, POF, SVF)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada standar ieee 1532 untuk pemrograman isp cepat dan terpadu</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada standar ieee 1532 untuk pemrograman isp cepat dan terpadu (acuan numerik: 60%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait standar ieee 1532 untuk pemrograman isp cepat dan terpadu</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2545,11 +2545,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Register BST menyelipkan sel flip-flop transparan di antara logika inti dan setiap pin I/O luar</li>
-    <li>Formulasi &amp; prosedur: Keunggulan: mampu menguji jalur PCB tersembunyi di bawah kemasan BGA yang tak terjangkau osiloskop</li>
-    <li>Verifikasi kuantitatif &amp; parameter (CPLD)</li>
-    <li>Pencegahan kekeliruan: Menganggap JTAG hanya berguna untuk mengunduh berkas program saja</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Boundary-Scan Testing (BST) untuk deteksi hubung-singkat PCB pada Bab 13 (Antarmuka Pemrograman Dalam Sistem (ISP) dan JTAG) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada boundary-scan testing (bst) untuk deteksi hubung-singkat pcb</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada boundary-scan testing (bst) untuk deteksi hubung-singkat pcb</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait boundary-scan testing (bst) untuk deteksi hubung-singkat pcb</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2589,11 +2589,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Format JEDEC (JESD3) adalah standar berkas teks ASCII berisi urutan alamat fuse biner 0/1</li>
-    <li>Formulasi &amp; prosedur: Verifikasi integritas: hitung checksum seluruh baris fuse dan bandingkan dengan field C di akhir berkas</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, 4A, JEDEC, PAL, GAL, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengedit angka 0/1 pada berkas .jed secara manual tanpa memperbarui checksum akhir C</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Struktur berkas JEDEC (.jed) pada PAL, GAL, dan CPLD pada Bab 14 (Format Berkas Konfigurasi: JEDEC, POF, SVF, dan XSVF) (melibatkan PAL, GAL, CPLD, JESD3, GAL22V10)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur berkas jedec (.jed) pada pal, gal, dan cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur berkas jedec (.jed) pada pal, gal, dan cpld</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur berkas jedec (.jed) pada pal, gal, dan cpld</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2626,11 +2626,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: POF (Programmer Object File) adalah format biner milik Altera/Intel</li>
-    <li>Formulasi &amp; prosedur: Ukuran berkas: SVF (teks) besar; XSVF (biner terkompresi) jauh lebih hemat ruang Flash mikrokontroler</li>
-    <li>Verifikasi kuantitatif &amp; parameter (400 KB, 35 KB, CPLD, JTAG)</li>
-    <li>Pencegahan kekeliruan: Mengirim berkas .jed mentah langsung ke jalur TDI JTAG tanpa menerjemahkannya ke urutan vektor JTAG</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Berkas POF, JAM/STAPL, dan SVF untuk ekosistem CPLD pada Bab 14 (Format Berkas Konfigurasi: JEDEC, POF, SVF, dan XSVF) (melibatkan POF, STAPL, SVF, CPLD, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada berkas pof, jam/stapl, dan svf untuk ekosistem cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada berkas pof, jam/stapl, dan svf untuk ekosistem cpld (acuan numerik: 400 KB, 35 KB)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait berkas pof, jam/stapl, dan svf untuk ekosistem cpld</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2640,7 +2640,7 @@
   <p>Ukuran berkas: SVF (teks) besar; XSVF (biner terkompresi) jauh lebih hemat ruang Flash mikrokontroler.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah mesin industri memiliki mikrokontroler utama yang juga harus memperbarui CPLD di papan anak saat boot. Menyimpan berkas SVF teks 400 KB boros ruang; mengonversinya menjadi XSVF biner 35 KB memungkinkan file muat di dalam Flash internal MCU. Latihan: (1) Bandingkan portabilitas SVF vs POF lintas alat programmer. (2) Mengapachecksum wajib dicek sebelum mengirim vektor SVF?</p>
+  <p>Sebuah mesin industri memiliki mikrokontroler utama yang juga harus memperbarui CPLD di papan anak saat boot. Menyimpan berkas SVF teks 400 KB boros ruang; mengonversinya menjadi XSVF biner 35 KB memungkinkan file muat di dalam Flash internal MCU. Latihan: (1) Bandingkan portabilitas SVF vs POF lintas alat programmer. (2) Mengapa checksum wajib dicek sebelum mengirim vektor SVF?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menulis parser XSVF dalam bahasa C di bab ini.</p>
@@ -2663,11 +2663,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Blank check memastikan seluruh sel dalam kondisi terhapus bersih sebelum ditulis</li>
-    <li>Formulasi &amp; prosedur: Tingkat keberhasilan lini produksi diukur dari pass rate verifikasi tahap akhir</li>
-    <li>Verifikasi kuantitatif &amp; parameter (4,4 V, OTP, PAL)</li>
-    <li>Pencegahan kekeliruan: Melewatkan langkah verifikasi otomatis demi menghemat 1 detik waktu pemrograman per unit</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Checksum dan verifikasi pasca-pemrograman pada Bab 14 (Format Berkas Konfigurasi: JEDEC, POF, SVF, dan XSVF) (melibatkan OTP, PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada checksum dan verifikasi pasca-pemrograman</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada checksum dan verifikasi pasca-pemrograman</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait checksum dan verifikasi pasca-pemrograman</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2700,11 +2700,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Berbeda dengan software di PC, logika PLD tidak selalu mudah menampilkan nomor versi di layar</li>
-    <li>Formulasi &amp; prosedur: Format register versi: REV[7:4] = Mayor, REV[3:0] = Minor (misal 0x21 = v2.1)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (0xFF, 0x13, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menghabiskan berjam-jam melacak bug yang ternyata disebabkan chip CPLD di papan masih memakai revisi v1.0 lama</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Manajemen versi firmware logika dan pelabelan fisik chip pada Bab 14 (Format Berkas Konfigurasi: JEDEC, POF, SVF, dan XSVF) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada manajemen versi firmware logika dan pelabelan fisik chip</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada manajemen versi firmware logika dan pelabelan fisik chip (acuan numerik: 8 bit, 0xFF, 0x13)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait manajemen versi firmware logika dan pelabelan fisik chip</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2737,11 +2737,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Migrasi dilakukan dengan menyalin persamaan fungsional/tabel kebenaran (bukan sekadar menyalin pinout mentah), memverifikasi level tegangan (5 V vs 3</li>
-    <li>Formulasi &amp; prosedur: Uji kesetaraan: jalankan testbench simulasi pada vektor uji yang identik terhadap model lama dan baru</li>
-    <li>Verifikasi kuantitatif &amp; parameter (16V, 100%, 4 ns, 25 ns, PAL, GAL)</li>
-    <li>Pencegahan kekeliruan: Mengganti IC 25 ns dengan chip ultra-cepat 4 ns tanpa memeriksa ulang race condition dan ringing jalur PCB</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Rekonstruksi logika lama (migrasi PAL ke GAL/CPLD) pada Bab 14 (Format Berkas Konfigurasi: JEDEC, POF, SVF, dan XSVF) (melibatkan PAL, GAL, CPLD, PAL16L8, GAL16V8D)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada rekonstruksi logika lama (migrasi pal ke gal/cpld)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada rekonstruksi logika lama (migrasi pal ke gal/cpld) (acuan numerik: 100%, 4 ns, 25 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait rekonstruksi logika lama (migrasi pal ke gal/cpld)</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2781,11 +2781,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CUPL menggunakan operator: !</li>
-    <li>Formulasi &amp; prosedur: Contoh: !CS_RAM = A15 &amp; !A14 &amp; !MREQ;</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, GAL16V8, GAL22V10)</li>
-    <li>Pencegahan kekeliruan: Lupa menambahkan titik koma (;) di akhir persamaan atau menukar operator &amp; dan #</li>
-    <li>Sumber utama: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
+    <li>Pokok bahasan utama: Struktur program WinCUPL untuk GAL16V8 dan GAL22V10 pada Bab 15 (Bahasa Deskripsi Perangkat Keras Klasik: CUPL dan ABEL) (melibatkan GAL16V8, GAL22V10, CUPL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur program wincupl untuk gal16v8 dan gal22v10</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur program wincupl untuk gal16v8 dan gal22v10</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur program wincupl untuk gal16v8 dan gal22v10</li>
+    <li>Sumber: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2818,21 +2818,21 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: FIELD mengelompokkan beberapa pin input menjadi satu bus vektor</li>
-    <li>Formulasi &amp; prosedur: FIELD Addr = [A15..A12]; !CS_ROM = Addr:[0..7];</li>
-    <li>Verifikasi kuantitatif &amp; parameter (8 KiB)</li>
-    <li>Pencegahan kekeliruan: Menuliskan batas rentang alamat tidak sejajar pangkat dua (non-aligned) sehingga menyedot banyak product term</li>
-    <li>Sumber utama: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
+    <li>Pokok bahasan utama: Mendefinisikan tabel kebenaran (TABLE) dan rentang alamat (FIELD) pada Bab 15 (Bahasa Deskripsi Perangkat Keras Klasik: CUPL dan ABEL) (melibatkan CUPL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mendefinisikan tabel kebenaran (table) dan rentang alamat (field)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada mendefinisikan tabel kebenaran (table) dan rentang alamat (field) (acuan numerik: 8 KiB, 64 KiB)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mendefinisikan tabel kebenaran (table) dan rentang alamat (field)</li>
+    <li>Sumber: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>FIELD mengelompokkan beberapa pin input menjadi satu bus vektor. Operator rentang (misal ADDR:[8000..BFFF]) otomatis dikonversi kompilator menjadi persamaan SOP terminimasi. Sumber: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>FIELD Addr = [A15..A12]; !CS_ROM = Addr:[0..7];</p>
+  <p>FIELD Addr = [A15..A0]; !CS_ROM = Addr:[0..7];</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk mendekode 8 area memori 8 KiB memakai bus A15..A13, cukup satu baris: !CS_RAM = Addr:[8000..9FFF]; tanpa menuliskan tiga kali aljabar Boolean manual. Latihan: (1) Tulis blok TABLE CUPL untuk mengubah input biner 2-bit menjadi kode Gray 2-bit. (2) Apa keuntungan memakai sintaks FIELD untuk keterbacaan skema?</p>
+  <p>Untuk mendekode 1 area memori 8 KiB pada ruang alamat 64 KiB (8 blok × 8 KiB), cukup satu baris: !CS_RAM = Addr:[8000..9FFF]; tanpa menuliskan tiga kali aljabar Boolean manual. Latihan: (1) Tulis blok TABLE CUPL untuk mengubah input biner 2-bit menjadi kode Gray 2-bit. (2) Apa keuntungan memakai sintaks FIELD untuk keterbacaan skema?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup seluruh ekspresi lanjutan WinCUPL.</p>
@@ -2855,11 +2855,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Kata kunci SEQUENCE mengelompokkan register state</li>
-    <li>Formulasi &amp; prosedur: Struktur: PRESENT S0 IF IN NEXT S1; DEFAULT NEXT S0;</li>
-    <li>Verifikasi kuantitatif &amp; parameter (FSM)</li>
-    <li>Pencegahan kekeliruan: Lupa mendefinisikan transisi keluar dari state tidak terpakai sehingga chip macet bila terkena gangguan daya</li>
-    <li>Sumber utama: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
+    <li>Pokok bahasan utama: Sintaks mesin keadaan (SEQUENCE) pada CUPL dan ABEL pada Bab 15 (Bahasa Deskripsi Perangkat Keras Klasik: CUPL dan ABEL) (melibatkan CUPL, ABEL, FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada sintaks mesin keadaan (sequence) pada cupl dan abel</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada sintaks mesin keadaan (sequence) pada cupl dan abel</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait sintaks mesin keadaan (sequence) pada cupl dan abel</li>
+    <li>Sumber: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2892,11 +2892,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Berkas simulasi .SI berisi daftar pin (ORDER) dan baris vektor uji (0, 1 untuk input; L, H, X untuk ekspektasi output)</li>
-    <li>Formulasi &amp; prosedur: Uji tuntas untuk n ≤ 8 input: 2^n baris vektor exhaustive</li>
-    <li>Evaluasi numerik: Dekoder alamat 4-input diuji seluruh 16 kombinasi masukannya di WinSIM</li>
-    <li>Pencegahan kekeliruan: Langsung memasang chip di papan tanpa simulasi lalu menyalahkan chip rusak ketika logika terbalik</li>
-    <li>Sumber utama: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
+    <li>Pokok bahasan utama: Simulasi vektor uji dengan WinSIM (.SI file) pada Bab 15 (Bahasa Deskripsi Perangkat Keras Klasik: CUPL dan ABEL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada simulasi vektor uji dengan winsim (.si file)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada simulasi vektor uji dengan winsim (.si file)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait simulasi vektor uji dengan winsim (.si file)</li>
+    <li>Sumber: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2929,11 +2929,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CUPL/ABEL sangat cepat untuk GAL22V10 (≤10 makrocell), namun tidak cocok untuk desain modular ratusan makrocell</li>
-    <li>Formulasi &amp; prosedur: Aturan praktis: 1 chip GAL → CUPL/ABEL; CPLD ≥ 32 MC → Verilog/VHDL</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3000A, GAL22V10, CPLD, MAX 3000A, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Memaksakan menulis desain CPLD 256-makrocell menggunakan ratusan baris persamaan Boolean datar</li>
-    <li>Sumber utama: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
+    <li>Pokok bahasan utama: Transisi dari CUPL/ABEL menuju VHDL dan Verilog pada Bab 15 (Bahasa Deskripsi Perangkat Keras Klasik: CUPL dan ABEL) (melibatkan CUPL, ABEL, VHDL, Verilog, GAL22V10)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada transisi dari cupl/abel menuju vhdl dan verilog</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada transisi dari cupl/abel menuju vhdl dan verilog</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait transisi dari cupl/abel menuju vhdl dan verilog</li>
+    <li>Sumber: Lattice GAL22V10 Data Sheet; praktik standar sintesis SPLD/GAL</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2973,11 +2973,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pernyataan kontinu (assign) cocok untuk fungsi Boolean sederhana</li>
-    <li>Formulasi &amp; prosedur: Aturan anti-latch: beri nilai default di baris pertama blok always @(*)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (CPLD)</li>
-    <li>Pencegahan kekeliruan: Menghilangkan cabang else pada blok if di always @(*) sehingga synthesizer diam-diam membuat latch</li>
-    <li>Sumber utama: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Gaya penulisan kombinasional ramah CPLD (assign &amp; always @*) pada Bab 16 (Verilog dan VHDL untuk Sintesis CPLD) (melibatkan CPLD, VHDL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada gaya penulisan kombinasional ramah cpld (assign &amp; always @*)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada gaya penulisan kombinasional ramah cpld (assign &amp; always @*)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait gaya penulisan kombinasional ramah cpld (assign &amp; always @*)</li>
+    <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3010,21 +3010,21 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Gunakan non-blocking assignment (≤) di dalam blok always @(posedge clk) agar simulasi akurat mencerminkan perpindahan register paralel di perangkat keras</li>
-    <li>Formulasi &amp; prosedur: Struktur baku: if (!rst_n) q ≤ 0; else if (ce) q ≤ d;</li>
-    <li>Verifikasi kuantitatif &amp; parameter (CPLD)</li>
-    <li>Pencegahan kekeliruan: Menggunakan assignment blocking (=) di dalam blok register sekuensial sehingga memicu race condition saat simulasi</li>
-    <li>Sumber utama: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Gaya penulisan sekuensial sinkron (always @(posedge clk)) pada Bab 16 (Verilog dan VHDL untuk Sintesis CPLD) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada gaya penulisan sekuensial sinkron (always @(posedge clk))</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada gaya penulisan sekuensial sinkron (always @(posedge clk))</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait gaya penulisan sekuensial sinkron (always @(posedge clk))</li>
+    <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan non-blocking assignment (≤) di dalam blok always @(posedge clk) agar simulasi akurat mencerminkan perpindahan register paralel di perangkat keras. Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018).</p>
+  <p>Gunakan non-blocking assignment (&lt;=) di dalam blok always @(posedge clk) agar simulasi akurat mencerminkan perpindahan register paralel di perangkat keras. Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Struktur baku: if (!rst_n) q ≤ 0; else if (ce) q ≤ d;</p>
+  <p>Struktur baku: if (!rst_n) q &lt;= 0; else if (ce) q &lt;= d;</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Register 8-bit dengan clock enable dan reset aktif-rendah memakai tepat 8 makrocell CPLD tanpa tambahan logika clock gating. Latihan: (1) Apa perbedaan hasil sintesis antara blocking (=) dan non-blocking (≤) dalam rantai shift register 2-FF? (2) Mengapa reset sinkron vs asinkron memiliki trade-off product term di CPLD?</p>
+  <p>Register 8-bit dengan clock enable dan reset aktif-rendah memakai tepat 8 makrocell CPLD tanpa tambahan logika clock gating. Latihan: (1) Apa perbedaan hasil sintesis antara blocking (=) dan non-blocking (&lt;=) dalam rantai shift register 2-FF? (2) Mengapa reset sinkron vs asinkron memiliki trade-off product term di CPLD?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup konstruksi multi-clock kompleks.</p>
@@ -3047,11 +3047,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Operator kondisional assign data_bus = oe ?</li>
-    <li>Formulasi &amp; prosedur: Saat membaca bus: data_in = data_bus; (ketika oe = 0)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (0 s, 1 s, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menyambung dua sinyal internal dengan 1'bz di dalam CPLD padahal bus internal CPLD memakai mux</li>
-    <li>Sumber utama: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Inferensi buffer tri-state dan pin bidirectional (inout) pada Bab 16 (Verilog dan VHDL untuk Sintesis CPLD) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada inferensi buffer tri-state dan pin bidirectional (inout)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada inferensi buffer tri-state dan pin bidirectional (inout)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait inferensi buffer tri-state dan pin bidirectional (inout)</li>
+    <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3084,21 +3084,21 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Penjumlahan 1-bit sederhana butuh sedikit PT, tetapi ripple-carry adder lebar atau pengali 8×8 bit memakan sangat banyak product term jika dipaksa</li>
-    <li>Formulasi &amp; prosedur: Estimasi kasar: multiplier N×N murni kombinasional tidak cocok untuk CPLD kecil (kurang dari 128 MC)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (8×, 8 bit, 3064A, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menulis operator perkalian (*) atau pembagian (/) sembarangan pada kode CPLD 64-makrocell</li>
-    <li>Sumber utama: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Konversi kode aritmetika dan batas pemakaian adder/multiplier di CPLD pada Bab 16 (Verilog dan VHDL untuk Sintesis CPLD) (melibatkan CPLD, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konversi kode aritmetika dan batas pemakaian adder/multiplier di cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada konversi kode aritmetika dan batas pemakaian adder/multiplier di cpld (acuan numerik: 8 bit)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konversi kode aritmetika dan batas pemakaian adder/multiplier di cpld</li>
+    <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penjumlahan 1-bit sederhana butuh sedikit PT, tetapi ripple-carry adder lebar atau pengali 8×8 bit memakan sangat banyak product term jika dipaksa dalam SOP dua tingkat. Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Estimasi kasar: multiplier N×N murni kombinasional tidak cocok untuk CPLD kecil (kurang dari 128 MC).</p>
+  <p>Estimasi kasar: multiplier N×N murni kombinasional tidak cocok untuk CPLD kecil (&lt;128 MC).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penambahan sederhana counter ≤ counter + 1; (16-bit) hanya butuh ~16 makrocell menggunakan mode flip-flop T atau carry-save lokal. Sebaliknya, ekspresi y ≤ a * b; (8×8 bit) dapat menghabiskan ratusan makrocell dan membuat fitting gagal di EPM3064A! Latihan: (1) Kapan perkalian dengan konstanta 2^k jauh lebih murah (cukup shift bit)? (2) Sebutkan alternatif serial jika harus mengalikan dua bilangan pada CPLD kecil.</p>
+  <p>Penambahan sederhana counter &lt;= counter + 1; (16-bit) hanya butuh ~16 makrocell menggunakan mode flip-flop T atau carry-save lokal. Sebaliknya, ekspresi y &lt;= a * b; (8×8 bit) dapat menghabiskan ratusan makrocell dan membuat fitting gagal di EPM3064A! Latihan: (1) Kapan perkalian dengan konstanta 2^k jauh lebih murah (cukup shift bit)? (2) Sebutkan alternatif serial jika harus mengalikan dua bilangan pada CPLD kecil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas blok DSP multiplier (hanya ada di FPGA).</p>
@@ -3121,11 +3121,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Testbench adalah modul non-sintesis yang membungkus Device Under Test (DUT), menyuntikkan pola uji, lalu menampilkan PASS/FAIL via $display atau assert</li>
-    <li>Formulasi &amp; prosedur: Struktur: inisialisasi → reset → stimulus berurutan → pemeriksaan keluaran → $finish</li>
-    <li>Evaluasi numerik: Testbench untuk dekoder alamat menguji 8 rentang alamat penting secara otomatis dan mencetak pesan ERROR jika ada satu pun pin</li>
-    <li>Pencegahan kekeliruan: Melewatkan simulasi testbench pada perubahan kecil 1 baris kode yang ternyata memicu bug</li>
-    <li>Sumber utama: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
+    <li>Pokok bahasan utama: Penyusunan testbench mandiri untuk verifikasi fungsional pada Bab 16 (Verilog dan VHDL untuk Sintesis CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada penyusunan testbench mandiri untuk verifikasi fungsional</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada penyusunan testbench mandiri untuk verifikasi fungsional</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait penyusunan testbench mandiri untuk verifikasi fungsional</li>
+    <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3165,11 +3165,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Alur dimulai dari parsing HDL menjadi persamaan logika (RTL), diikuti minimasi Boolean (algoritma Espresso/SIS), pemetaan ke blok LAB/FB (Fitting)</li>
-    <li>Formulasi &amp; prosedur: Iterasi ulang hanya terjadi bila tahap Fit gagal atau Timing slack bernilai negatif</li>
-    <li>Evaluasi numerik: Jika laporan tahap Fitting menyebutkan 'Insufficient product terms in LAB 2', desainer tidak perlu langsung mengganti chip</li>
-    <li>Pencegahan kekeliruan: Mengabaikan peringatan (warning) jumlah product term tinggi pada laporan sintesis</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Tahapan alur sintesis: RTL → Optimasi → Fit → Timing → JED/POF pada Bab 17 (Alur Sintesis, Optimasi Product Term, dan Fitting CPLD) (melibatkan POF)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada tahapan alur sintesis: rtl → optimasi → fit → timing → jed/pof</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada tahapan alur sintesis: rtl → optimasi → fit → timing → jed/pof</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait tahapan alur sintesis: rtl → optimasi → fit → timing → jed/pof</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3202,11 +3202,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Jumlah sel K-map tumbuh eksponensial 2^n</li>
-    <li>Formulasi &amp; prosedur: Kompleksitas K-map = 2^n; pada 20 variabel mencapai 1.048.576 kombinasi</li>
-    <li>Verifikasi kuantitatif &amp; parameter (K-map, CPLD)</li>
-    <li>Pencegahan kekeliruan: Mengira hasil optimasi perangkat lunak hanya berlaku jika seluruh input disusun manual dalam tabel kebenaran</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Algoritma minimasi heuristik Espresso untuk variabel banyak pada Bab 17 (Alur Sintesis, Optimasi Product Term, dan Fitting CPLD) (melibatkan K-map, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada algoritma minimasi heuristik espresso untuk variabel banyak</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada algoritma minimasi heuristik espresso untuk variabel banyak</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait algoritma minimasi heuristik espresso untuk variabel banyak</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3239,11 +3239,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pin-locking adalah penguncian penugasan sinyal ke nomor pin fisik tertentu</li>
-    <li>Formulasi &amp; prosedur: Target aman desain awal: utilisasi makrocell ≤ 75%-80% dan product term ≤ 70%</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3000A, 70%, 20%, MAX 3000A, CoolRunner-II, PLA)</li>
-    <li>Pencegahan kekeliruan: Mengisi 63 dari 64 makrocell pada desain v1.0 sehingga revisi bug sekecil apa pun memaksa cetak ulang PCB</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Strategi pin-locking dan dampak perubahan logika pada PCB jadi pada Bab 17 (Alur Sintesis, Optimasi Product Term, dan Fitting CPLD) (melibatkan MAX 3000A, CoolRunner-II, PLA, CPLD, PAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada strategi pin-locking dan dampak perubahan logika pada pcb jadi</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada strategi pin-locking dan dampak perubahan logika pada pcb jadi (acuan numerik: 70%, 20%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait strategi pin-locking dan dampak perubahan logika pada pcb jadi</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3276,11 +3276,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap LAB MAX 3000A atau Function Block CoolRunner-II memiliki batas maksimum input yang ditarik dari PIA/AIM (misal 36 input di MAX 3000A</li>
-    <li>Formulasi &amp; prosedur: Syarat Fitting FB: jumlah sinyal unik dari seluruh makrocell dalam 1 blok ≤ batas fan-in FB</li>
-    <li>Verifikasi kuantitatif &amp; parameter (14 pin, 10 pin, MAX 3000A, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Hanya memeriksa pemakaian makrocell dan lupa bahwa batas fan-in Function Block juga dapat jenuh</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Menghindari fan-in berlebihan dan pemecahan blok logika pada Bab 17 (Alur Sintesis, Optimasi Product Term, dan Fitting CPLD) (melibatkan MAX 3000A, CoolRunner-II)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menghindari fan-in berlebihan dan pemecahan blok logika</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada menghindari fan-in berlebihan dan pemecahan blok logika (acuan numerik: 14 pin, 10 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menghindari fan-in berlebihan dan pemecahan blok logika</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3313,11 +3313,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Audit laporan meliputi: (1) Persentase makrocell &amp; register, (2) Jumlah PT per blok, (3) Fan-in per LAB/FB, (4) Status pin-locking</li>
-    <li>Formulasi &amp; prosedur: Kriteria lulus: 0 error, seluruh jalur positif slack (≥ 0 ns), utilisasi MC ≤ 85%</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, 75%, 68%, 72%, 4,2 ns, 0,3 ns)</li>
-    <li>Pencegahan kekeliruan: Mengabaikan slack negatif kecil dengan harapan suhu ruang menyelamatkan perangkat</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Laporan pemanfaatan sumber daya dan evaluasi margin ekspansi pada Bab 17 (Alur Sintesis, Optimasi Product Term, dan Fitting CPLD) (melibatkan XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada laporan pemanfaatan sumber daya dan evaluasi margin ekspansi</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada laporan pemanfaatan sumber daya dan evaluasi margin ekspansi (acuan numerik: 75%, 68%, 72%, 4,2 ns, 0,3 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait laporan pemanfaatan sumber daya dan evaluasi margin ekspansi</li>
+    <li>Sumber: Altera MAX 3000A Datasheet (m3000a); Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3357,11 +3357,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Full decoding memeriksa seluruh bit alamat atas yang relevan sehingga setiap perangkat menempati tepat satu rentang unik</li>
-    <li>Formulasi &amp; prosedur: Jumlah alamat bayangan = 2^(jumlah_bit_alamat_diabaikan)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64 KiB, 8 KiB, 0x8000, 0x9FFF, 0xA000, 0xBFFF)</li>
-    <li>Pencegahan kekeliruan: Membiarkan sinyal /MREQ atau /IORQ tidak masuk ke persamaan dekoder sehingga perangkat I/O ikut aktif saat akses memori</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
+    <li>Pokok bahasan utama: Address decoder penuh (full decoding) vs parsial (partial decoding) pada Bab 18 (Aplikasi 1: Desain Address Decoder dan Glue Logic Sistem) (melibatkan SRAM, CPLD, GAL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada address decoder penuh (full decoding) vs parsial (partial decoding)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada address decoder penuh (full decoding) vs parsial (partial decoding) (acuan numerik: 64 KiB, 8 KiB, 0x8000, 0x9FFF, 0xA000)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait address decoder penuh (full decoding) vs parsial (partial decoding)</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3394,11 +3394,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Ketika /CS perangkat lambat aktif, mesin penghitung kecil menarik sinyal /WAIT atau /READY CPU ke rendah selama N siklus clock sebelum mengizinkan siklus</li>
-    <li>Formulasi &amp; prosedur: Durasi akses efektif = (N_siklus_dasar + N_wait) × T_CLK</li>
-    <li>Verifikasi kuantitatif &amp; parameter (25 MHz, 40 ns, 2 s, 80 ns, 150 ns, 4 ×)</li>
-    <li>Pencegahan kekeliruan: Menghubungkan /CS lambat ke pin /WAIT secara kombinasional tanpa register sehingga CPU terkunci permanen</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
+    <li>Pokok bahasan utama: Pembangkit wait-state otomatis untuk memori/periferal lambat pada Bab 18 (Aplikasi 1: Desain Address Decoder dan Glue Logic Sistem) (melibatkan EEPROM, AT28C256, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pembangkit wait-state otomatis untuk memori/periferal lambat</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada pembangkit wait-state otomatis untuk memori/periferal lambat (acuan numerik: 25 MHz, 40 ns, 80 ns, 150 ns, 160 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pembangkit wait-state otomatis untuk memori/periferal lambat</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3431,18 +3431,18 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Mikrokontroler klasik (seperti 8051/8085) membagi pin bawah AD0-AD7 untuk alamat dan data</li>
-    <li>Formulasi &amp; prosedur: Struktur latch transparan: if (ALE) addr_low ≤ AD;</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 60%, CPLD, NAND)</li>
-    <li>Pencegahan kekeliruan: Mengambil data AD0-AD7 pada tepi naik ALE ketika sinyal alamat belum stabil (seharusnya tepi turun ALE)</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
+    <li>Pokok bahasan utama: Penggantian bus multiplexer dan latch alamat (ALE demux) pada Bab 18 (Aplikasi 1: Desain Address Decoder dan Glue Logic Sistem) (melibatkan CPLD, EPM3064A, NAND)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada penggantian bus multiplexer dan latch alamat (ale demux)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada penggantian bus multiplexer dan latch alamat (ale demux) (acuan numerik: 60%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait penggantian bus multiplexer dan latch alamat (ale demux)</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mikrokontroler klasik (seperti 8051/8085) membagi pin bawah AD0–AD7 untuk alamat dan data. CPLD menangkap alamat saat sinyal ALE tinggi sekaligus mendekode chip-select tanpa IC 74HC373 terpisah. Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Struktur latch transparan: if (ALE) addr_low ≤ AD;.</p>
+  <p>Struktur latch transparan: if (ALE) addr_low &lt;= AD;.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Satu EPM3064A menggantikan 1 chip latch 74HC373, 1 dekoder 74HC138, dan 2 gerbang NAND 74HC00 (menghemat 4 paket IC dan ruang PCB lebih dari 60%). Latihan: (1) Mengapa latch transparan hanya dibenarkan pada bagian demux ALE dan dihindari di logika sinkron umum? (2) Sebutkan urutan waktu antara jatuhnya ALE dan aktifnya /RD.</p>
@@ -3468,11 +3468,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Arbiter menerima permintaan dari dua master (misal CPU dan DMA)</li>
-    <li>Formulasi &amp; prosedur: Syarat aman: GNT_A · GNT_B = 0 untuk setiap siklus waktu</li>
-    <li>Evaluasi numerik: Pada prioritas tetap (DMA lebih tinggi dari CPU): GNT_DMA = REQ_DMA &amp; !GNT_CPU; GNT_CPU = REQ_CPU &amp; !REQ_DMA &amp; !GNT_DMA;</li>
-    <li>Pencegahan kekeliruan: Mengganti prioritas secara kombinasional murni tanpa menjaga siklus selesai sehingga memotong transaksi yang sedang berjalan</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
+    <li>Pokok bahasan utama: Arbitrase bus sederhana (round-robin / fixed priority) pada Bab 18 (Aplikasi 1: Desain Address Decoder dan Glue Logic Sistem)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada arbitrase bus sederhana (round-robin / fixed priority)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada arbitrase bus sederhana (round-robin / fixed priority)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait arbitrase bus sederhana (round-robin / fixed priority)</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3505,11 +3505,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CPLD menampung 8 jalur permintaan eksternal, memfilter lewat register mask (ditulis CPU)</li>
-    <li>Formulasi &amp; prosedur: IRQ_active = | (pending_reg &amp; mask_reg)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 0xF0, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menyambung sinyal level mentah ke CPU tanpa register latch sehingga pulsa singkat hilang sebelum terbaca</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
+    <li>Pokok bahasan utama: Interrupt controller dan prioritas masking sederhana pada Bab 18 (Aplikasi 1: Desain Address Decoder dan Glue Logic Sistem) (melibatkan CPLD, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada interrupt controller dan prioritas masking sederhana</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada interrupt controller dan prioritas masking sederhana (acuan numerik: 1 pin, 0xF0)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait interrupt controller dan prioritas masking sederhana</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A Datasheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3549,11 +3549,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada Moore, output hanya bergantung pada state sekarang (bebas glitch input langsung, namun lambat 1 siklus)</li>
-    <li>Formulasi &amp; prosedur: Jumlah state Moore umumnya ≥ jumlah state Mealy untuk fungsi yang sama</li>
-    <li>Verifikasi kuantitatif &amp; parameter (2 s, FSM, CPLD)</li>
-    <li>Pencegahan kekeliruan: Menggunakan output Mealy tak teregister langsung sebagai sinyal /WE atau clock perangkat luar</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Perbandingan FSM Moore vs Mealy pada CPLD pada Bab 19 (Aplikasi 2: Perancangan Finite State Machine (FSM) di PLD/CPLD) (melibatkan FSM, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbandingan fsm moore vs mealy pada cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbandingan fsm moore vs mealy pada cpld</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbandingan fsm moore vs mealy pada cpld</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3586,11 +3586,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Binary encoding memakai ceil(log2(N)) flip-flop (paling hemat register, dekoder next-state lebih kompleks)</li>
-    <li>Formulasi &amp; prosedur: Untuk N = 8 state: Binary = 3 FF; Gray = 3 FF; One-hot = 8 FF</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, GAL22V10, FSM, CPLD, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Memakai One-hot encoding untuk FSM 12-state di GAL22V10 sehingga langsung kehabisan makrocell</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Strategi encoding state: Binary, Gray, dan One-Hot pada Bab 19 (Aplikasi 2: Perancangan Finite State Machine (FSM) di PLD/CPLD) (melibatkan GAL22V10, FSM, CPLD, CoolRunner-II)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada strategi encoding state: binary, gray, dan one-hot</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada strategi encoding state: binary, gray, dan one-hot (acuan numerik: 1 bit)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait strategi encoding state: binary, gray, dan one-hot</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3623,18 +3623,18 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: FSM 5-state yang memakai 3 flip-flop biner memiliki 2^3 − 5 = 3 state tak terpakai</li>
-    <li>Formulasi &amp; prosedur: Selalu definisikan default: state ≤ S_IDLE; pada pernyataan case FSM</li>
-    <li>Verifikasi kuantitatif &amp; parameter (5 s, 111 s, 1 s, FSM)</li>
-    <li>Pencegahan kekeliruan: Mengira synthesizer selalu menyimpan cabang default case walaupun menganggap state tersebut 'unreachable'</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Penanganan unused/illegal state dan ketahanan self-recovering pada Bab 19 (Aplikasi 2: Perancangan Finite State Machine (FSM) di PLD/CPLD) (melibatkan FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada penanganan unused/illegal state dan ketahanan self-recovering</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada penanganan unused/illegal state dan ketahanan self-recovering</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait penanganan unused/illegal state dan ketahanan self-recovering</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>FSM 5-state yang memakai 3 flip-flop biner memiliki 2^3 − 5 = 3 state tak terpakai. Jika tidak ditangani, lonjakan listrik dapat melempar register ke state ilegal dan membekukan sistem selamanya. Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu definisikan default: state ≤ S_IDLE; pada pernyataan case FSM.</p>
+  <p>Selalu definisikan default: state &lt;= S_IDLE; pada pernyataan case FSM.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Di kontroler pintu otomatis (5 state), state 101, 110, dan 111 sengaja diarahkan kembali ke S_IDLE pada tepi clock berikutnya sehingga bila terjadi glitch ESD, sistem langsung pulih otomatis dalam 1 siklus clock. Latihan: (1) Berapa banyak state tak terpakai pada FSM 6-state memakai One-hot encoding (6 FF)? (2) Apa opsi atribut HDL agar synthesizer tidak menghapus logika pemulihan state ilegal?</p>
@@ -3660,11 +3660,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Sistem menggunakan prescaler clock 1 MHz → pulsa clock-enable 1 Hz (20-bit counter), counter durasi fase (6-bit), dan FSM 4-state (HIJAU_U, KUNING_U</li>
-    <li>Formulasi &amp; prosedur: Total estimasi makrocell = 20 (prescaler) + 6 (durasi) + 2 (FSM biner) + 6 (LED) = 34 MC</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3064A, 53%, 1 kHz, FSM)</li>
-    <li>Pencegahan kekeliruan: Membuat 4 buah counter terpisah untuk masing-masing lampu alih-alih 1 timer bersama yang di-load nilai durasi</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Studi kasus FSM 1: Pengendali lampu lalu lintas dan timer pada Bab 19 (Aplikasi 2: Perancangan Finite State Machine (FSM) di PLD/CPLD) (melibatkan FSM, EPM3064A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus fsm 1: pengendali lampu lalu lintas dan timer</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus fsm 1: pengendali lampu lalu lintas dan timer (acuan numerik: 1 MHz, 1 Hz, 53%, 1 kHz)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus fsm 1: pengendali lampu lalu lintas dan timer</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3697,11 +3697,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Mesin UART TX 8N1 membutuhkan register geser 10-bit (1 start bit, 8 data bit, 1 stop bit), baud-rate generator, pencacah bit 4-bit, dan FSM 3-state (IDLE</li>
-    <li>Formulasi &amp; prosedur: Pembagi baud rate N_div = f_CLK / baud_rate</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1,8432 MHz, 0,0%, 2 bit, 4 MHz, FSM, SPI)</li>
-    <li>Pencegahan kekeliruan: Menggunakan clock sistem sembarang tanpa menghitung error baud rate (lebih dari 2% menyebabkan framing error)</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Studi kasus FSM 2: Master SPI / UART TX sederhana di CPLD pada Bab 19 (Aplikasi 2: Perancangan Finite State Machine (FSM) di PLD/CPLD) (melibatkan FSM, SPI, UART, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus fsm 2: master spi / uart tx sederhana di cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus fsm 2: master spi / uart tx sederhana di cpld (acuan numerik: 1,8432 MHz, 0,0%, 2 bit, 4 MHz)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus fsm 2: master spi / uart tx sederhana di cpld</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3720,7 +3720,7 @@
   <p>Membuktikan CPLD 64-makrocell sanggup menjalankan kontroler protokol komunikasi nyata. Bahasan ini dilanjutkan menuju "Studi kasus FSM 3: Antarmuka rotary encoder dan debouncer".</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan clock sistem sembarang tanpa menghitung error baud rate (lebih dari 2% menyebabkan framing error).</p>
+  <p>Menggunakan clock sistem sembarang tanpa menghitung error baud rate (&gt;2% menyebabkan framing error).</p>
 
   </details>
 
@@ -3734,11 +3734,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Tombol mekanis memantul (bounce) selama 2-10 ms</li>
-    <li>Formulasi &amp; prosedur: Dekoder kuadratur memanfaatkan FSM 4-state dari pasangan sinyal (A, B) yang telah disinkronisasi 2-FF</li>
-    <li>Verifikasi kuantitatif &amp; parameter (2 ms, FSM)</li>
-    <li>Pencegahan kekeliruan: Menghitung pulsa tombol langsung di tepi sinyal mentah tanpa sinkronizer 2-FF dan debouncer</li>
-    <li>Sumber utama: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Pokok bahasan utama: Studi kasus FSM 3: Antarmuka rotary encoder dan debouncer pada Bab 19 (Aplikasi 2: Perancangan Finite State Machine (FSM) di PLD/CPLD) (melibatkan FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus fsm 3: antarmuka rotary encoder dan debouncer</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus fsm 3: antarmuka rotary encoder dan debouncer (acuan numerik: 10 ms, 1 ms, 5 ms, 2 ms)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus fsm 3: antarmuka rotary encoder dan debouncer</li>
+    <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3778,11 +3778,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Data dari flip-flop sumber harus tiba di flip-flop tujuan sebelum batas setup (t_SU) tepi clock berikutnya</li>
-    <li>Formulasi &amp; prosedur: T_min = t_CO + t_comb + t_PIA + t_SU − t_skew; f_max = 1 / T_min; syarat hold: t_CO_min + t_comb_min ≥ t_H + t_skew</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3,5 ns, 5,5 ns, 2,5 ns, 0,5 ns, 11,0 ns, 90,9 MHz)</li>
-    <li>Pencegahan kekeliruan: Mengira menurunkan frekuensi clock dapat memperbaiki hold violation (hold tidak bergantung pada periode clock)</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Persamaan dasar setup time, hold time, dan f_max pada Bab 20 (Analisis Pewaktuan Statis (STA) dan Clock Domain Crossing) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada persamaan dasar setup time, hold time, dan f_max</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada persamaan dasar setup time, hold time, dan f_max (acuan numerik: 3,5 ns, 5,5 ns, 2,5 ns, 0,5 ns, 11,0 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait persamaan dasar setup time, hold time, dan f_max</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3815,11 +3815,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pada antarmuka chip-ke-chip, waktu propagasi PCB (t_PCB) wajib dihitung baik untuk jalur data maupun jalur clock</li>
-    <li>Formulasi &amp; prosedur: T_clock ≥ t_CO_CPU + t_PCB_data + t_SU_CPLD − t_PCB_clk</li>
-    <li>Verifikasi kuantitatif &amp; parameter (40 MHz, 25 ns, 9 ns, 1 ns, 6 ns, 0,5 ns)</li>
-    <li>Pencegahan kekeliruan: Mengambil angka f_max internal CPLD untuk menilai apakah chip sanggup menangkap data dari bus eksternal pada kecepatan sama</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Waktu tunda eksternal I/O (t_PD, t_CO, t_SU, t_H pin-to-pin) pada Bab 20 (Analisis Pewaktuan Statis (STA) dan Clock Domain Crossing) (melibatkan CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada waktu tunda eksternal i/o (t_pd, t_co, t_su, t_h pin-to-pin)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada waktu tunda eksternal i/o (t_pd, t_co, t_su, t_h pin-to-pin) (acuan numerik: 40 MHz, 25 ns, 9 ns, 1 ns, 6 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait waktu tunda eksternal i/o (t_pd, t_co, t_su, t_h pin-to-pin)</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3852,11 +3852,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Clock skew adalah selisih waktu kedatangan tepi clock di dua flip-flop berbeda</li>
-    <li>Formulasi &amp; prosedur: Solusi wajib: seluruh flip-flop dalam 1 domain memakai jalur dedicated GCLK (skew kurang dari 0,5 ns)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3,5 ns, 1,5 ns, 0,5 ns)</li>
-    <li>Pencegahan kekeliruan: Menggunakan sembarang pin I/O biasa sebagai input clock utama padahal pin GCLK tersedia</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Clock skew dan aturan distribusi clock global pada Bab 20 (Analisis Pewaktuan Statis (STA) dan Clock Domain Crossing)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada clock skew dan aturan distribusi clock global</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada clock skew dan aturan distribusi clock global (acuan numerik: 3,5 ns, 1,5 ns, 0,5 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait clock skew dan aturan distribusi clock global</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3889,11 +3889,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Ketika input asinkron berubah tepat di dalam jendela setup/hold flip-flop</li>
-    <li>Formulasi &amp; prosedur: MTBF = exp(t_res / τ) / (f_CLK × f_data × T_0)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1 Hz, 50 MHz, 0,2 ns, 20 ns)</li>
-    <li>Pencegahan kekeliruan: Mengumpankan satu pin input asinkron langsung ke dua cabang logika berbeda tanpa sinkronizer tunggal terlebih dahulu</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Metastabilitas dan sinkronizer 2 flip-flop (2-FF) pada Bab 20 (Analisis Pewaktuan Statis (STA) dan Clock Domain Crossing)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada metastabilitas dan sinkronizer 2 flip-flop (2-ff)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada metastabilitas dan sinkronizer 2 flip-flop (2-ff) (acuan numerik: 1 Hz, 50 MHz, 0,2 ns, 20 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait metastabilitas dan sinkronizer 2 flip-flop (2-ff)</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3926,11 +3926,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Transistor CMOS melambat pada suhu panas dan tegangan rendah (rawan setup violation)</li>
-    <li>Formulasi &amp; prosedur: Setup diverifikasi pada Slow Corner (85 °C, VCC_min); Hold diverifikasi pada Fast Corner (−40 °C, VCC_max)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (3000A, 25 °C, 3,35 V, 75 °C, 3,05 V, CMOS)</li>
-    <li>Pencegahan kekeliruan: Hanya menguji prototipe di suhu ruangan ber-AC dan mengabaikan uji margin suhu tinggi/rendah</li>
-    <li>Sumber utama: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Batas suhu, tegangan, dan corner analysis (worst-case) pada Bab 20 (Analisis Pewaktuan Statis (STA) dan Clock Domain Crossing) (melibatkan CMOS, CPLD, MAX 3000A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada batas suhu, tegangan, dan corner analysis (worst-case)</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada batas suhu, tegangan, dan corner analysis (worst-case) (acuan numerik: 25 °C, 75 °C)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait batas suhu, tegangan, dan corner analysis (worst-case)</li>
+    <li>Sumber: Lattice GAL22LV10 Data Sheet; Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3970,15 +3970,15 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: CoolRunner-II memisahkan suplai inti 1,8 V (VCCINT), suplai bank I/O (VCCIO), dan JTAG (VCCAUX)</li>
-    <li>Formulasi &amp; prosedur: Induktansi loop parasitik berbanding lurus dengan luas area lintasan pin → kapasitor → via → GND</li>
-    <li>Verifikasi kuantitatif &amp; parameter (100 nF, 300 mV, 10 µF, 1,8 V, 3,3 V, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Menempatkan seluruh kapasitor decoupling berjajar rapi di sudut papan agar terlihat estetis namun jauh dari pin IC</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Decoupling lokal dan pemisahan rel VCCINT / VCCIO / VCCAUX pada Bab 21 (Integritas Sinyal, Catu Daya, dan Layout PCB CPLD) (melibatkan CoolRunner-II, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada decoupling lokal dan pemisahan rel vccint / vccio / vccaux</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada decoupling lokal dan pemisahan rel vccint / vccio / vccaux (acuan numerik: 100 nF, 10 µF, 300 mV)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait decoupling lokal dan pemisahan rel vccint / vccio / vccaux</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>CoolRunner-II memisahkan suplai inti 1,8 V (VCCINT), suplai bank I/O (VCCIO), dan JTAG (VCCAUX). Setiap pin pasangan VCC/GND harus memiliki 1 kapasitor keramik 100 nF sedekat mungkin (kurang dari 3 mm) plus kapasitor bulk 4,7–10 µF per chip. Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311.</p>
+  <p>CoolRunner-II memisahkan suplai inti 1,8 V (VCCINT), suplai bank I/O (VCCIO), dan JTAG (VCCAUX). Setiap pin pasangan VCC/GND harus memiliki 1 kapasitor keramik 100 nF sedekat mungkin (&lt;3 mm) plus kapasitor bulk 4,7–10 µF per chip. Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Induktansi loop parasitik berbanding lurus dengan luas area lintasan pin → kapasitor → via → GND.</p>
@@ -4007,11 +4007,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Aturan 4-lapis ideal: Lapis 1 sinyal, Lapis 2 GND plane utuh, Lapis 3 Power plane, Lapis 4 sinyal</li>
-    <li>Formulasi &amp; prosedur: V_bounce = N × L_eff × (dI / dt); aktifkan slow slew rate untuk memperbesar dt</li>
-    <li>Verifikasi kuantitatif &amp; parameter (CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Menggambar papan 2-lapis tanpa bidang ground tuang (copper pour) untuk CPLD berkecepatan 4-5 ns</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Ground plane utuh dan pencegahan ground bounce pada output paralel pada Bab 21 (Integritas Sinyal, Catu Daya, dan Layout PCB CPLD) (melibatkan CoolRunner-II)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ground plane utuh dan pencegahan ground bounce pada output paralel</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada ground plane utuh dan pencegahan ground bounce pada output paralel</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ground plane utuh dan pencegahan ground bounce pada output paralel</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4044,11 +4044,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Sinyal TCK wajib ditarik ke GND via pull-down 4,7-10 kΩ agar tepi clock palsu tidak muncul saat kabel dicabut</li>
-    <li>Formulasi &amp; prosedur: Tambahkan resistor seri 22-33 Ω pada pin TCK bila header terletak cukup jauh untuk meredam ringing</li>
-    <li>Verifikasi kuantitatif &amp; parameter (30%, 33 Ω, 0%, JTAG, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Membiarkan TCK mengambang tanpa resistor pull-down saat header JTAG tidak terpasang</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Pedoman layout jalur JTAG dan proteksi EMI/ESD pada Bab 21 (Integritas Sinyal, Catu Daya, dan Layout PCB CPLD) (melibatkan JTAG, CoolRunner-II)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pedoman layout jalur jtag dan proteksi emi/esd</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada pedoman layout jalur jtag dan proteksi emi/esd (acuan numerik: 10 kΩ, 30%, 0%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pedoman layout jalur jtag dan proteksi emi/esd</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4081,11 +4081,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Pastikan input menerima tegangan ≤ V_max_tolerant</li>
-    <li>Formulasi &amp; prosedur: Batas arus dioda klem ESD umumnya kecil (kurang dari 5-10 mA)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (5 V, 3,3 V, 1 kΩ, 2 kΩ, 3,33 V, 1,8 kΩ)</li>
-    <li>Pencegahan kekeliruan: Mengklaim seluruh CPLD 3,3 V otomatis tahan tegangan 5 V tanpa memeriksa tabel Absolute Maximum Ratings</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Pencegahan back-powering dan proteksi input 5 V pada Bab 21 (Integritas Sinyal, Catu Daya, dan Layout PCB CPLD) (melibatkan CPLD, CoolRunner-II, MAX 3000A, TTL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pencegahan back-powering dan proteksi input 5 v</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada pencegahan back-powering dan proteksi input 5 v (acuan numerik: 1 kΩ, 2 kΩ, 1,8 kΩ, 3,3 kΩ)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pencegahan back-powering dan proteksi input 5 v</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4118,11 +4118,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Sisihkan 1-2 pin I/O cadangan menuju header test point dan 1 LED indikator detak hidup (heartbeat) untuk mengonfirmasi clock global aktif dan chip tidak</li>
-    <li>Formulasi &amp; prosedur: Heartbeat divider 24-25 bit dari clock 25-50 MHz berkedip ~1-2 Hz</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1 Hz, 32 MHz, 2 pin)</li>
-    <li>Pencegahan kekeliruan: Membuat papan CPLD tanpa satu pun test point, LED indikator, atau akses cadangan ke pin clock</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Test point, status LED, dan aksesibilitas debugging PCB pada Bab 21 (Integritas Sinyal, Catu Daya, dan Layout PCB CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada test point, status led, dan aksesibilitas debugging pcb</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada test point, status led, dan aksesibilitas debugging pcb (acuan numerik: 2 pin, 1 Hz, 32 MHz)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait test point, status led, dan aksesibilitas debugging pcb</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4162,11 +4162,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Kegagalan deteksi JTAG hampir selalu disebabkan oleh: (1) VCCINT/VCCAUX tidak sesuai atau drop, (2) Koneksi TDI/TDO terbalik</li>
-    <li>Formulasi &amp; prosedur: Urutan ukur: tegangan VCC/VCCAUX → kontinuitas GND → pin TDI/TDO/TCK/TMS → uji dengan osiloskop</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, 1,8 V, 0 V, 0s, 1s, JTAG)</li>
-    <li>Pencegahan kekeliruan: Langsung mengganti IC CPLD baru dengan solder udara panas sebelum memeriksa tegangan VCCAUX dan orientasi kabel JTAG</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
+    <li>Pokok bahasan utama: Alur isolasi cepat: chip tidak mau terdeteksi di JTAG pada Bab 22 (Pengujian, Debugging, dan Troubleshooting Desain PLD/CPLD) (melibatkan JTAG, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada alur isolasi cepat: chip tidak mau terdeteksi di jtag</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada alur isolasi cepat: chip tidak mau terdeteksi di jtag</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait alur isolasi cepat: chip tidak mau terdeteksi di jtag</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4199,11 +4199,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Simulasi fungsional ideal mengabaikan: bouncing tombol mekanis, sinyal asinkron metastabil, polaritas pin reset terbalik, pantulan jalur PCB</li>
-    <li>Formulasi &amp; prosedur: Periksa berurutan: polaritas reset → kualitas clock di osiloskop → sinkronisasi input asinkron → timing STA</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1 s, 20 ns, 5 ns, FSM)</li>
-    <li>Pencegahan kekeliruan: Menganggap hasil simulasi yang mulus menjamin 100% papan fisik langsung bebas masalah</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
+    <li>Pokok bahasan utama: Perbedaan hasil simulasi vs perilaku fisik di papan pada Bab 22 (Pengujian, Debugging, dan Troubleshooting Desain PLD/CPLD) (melibatkan FSM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbedaan hasil simulasi vs perilaku fisik di papan</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbedaan hasil simulasi vs perilaku fisik di papan (acuan numerik: 20 ns, 5 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbedaan hasil simulasi vs perilaku fisik di papan</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4213,7 +4213,7 @@
   <p>Periksa berurutan: polaritas reset → kualitas clock di osiloskop → sinkronisasi input asinkron → timing STA.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di simulasi, FSM langsung mulai dari state IDLE setelah reset = 1 selama 20 ns. Di papan nyata, tombol reset terhubung aktif-rendah (0), sehingga chip tertahan dalam kondisi reset permanen sepanjang waktu! Latihan: (1) Sebutkan dua cara menguji apakah sinyal clock benar-benar sampai ke pin GCLK. (2) Bagaimana cara mendeteksi glitch pulsa sangat sempit (kurang dari 5 ns) dengan osiloskop?</p>
+  <p>Di simulasi, FSM langsung mulai dari state IDLE setelah reset = 1 selama 20 ns. Di papan nyata, tombol reset terhubung aktif-rendah (0), sehingga chip tertahan dalam kondisi reset permanen sepanjang waktu! Latihan: (1) Sebutkan dua cara menguji apakah sinyal clock benar-benar sampai ke pin GCLK. (2) Bagaimana cara mendeteksi glitch pulsa sangat sempit (&lt;5 ns) dengan osiloskop?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup verifikasi formal matematis.</p>
@@ -4236,11 +4236,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Bus contention muncul di osiloskop sebagai tangga tegangan menengah (antara V_OL dan V_OH, misal ~1,5 V pada sistem 3,3 V) disertai lonjakan panas IC</li>
-    <li>Formulasi &amp; prosedur: Gunakan mode persistent/trigger width pada osiloskop untuk menangkap pulsa anomali kurang dari 10 ns</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1,4 V, 15 ns, 1 s, 0 V, 3,3 V, SRAM)</li>
-    <li>Pencegahan kekeliruan: Hanya mengandalkan logic analyzer biner 0/1 saat menyelidiki kerusakan arus panas atau level tegangan aneh</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
+    <li>Pokok bahasan utama: Deteksi glitch dan bus contention dengan osiloskop &amp; logic analyzer pada Bab 22 (Pengujian, Debugging, dan Troubleshooting Desain PLD/CPLD) (melibatkan SRAM, CPLD)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada deteksi glitch dan bus contention dengan osiloskop &amp; logic analyzer</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada deteksi glitch dan bus contention dengan osiloskop &amp; logic analyzer (acuan numerik: 15 ns)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait deteksi glitch dan bus contention dengan osiloskop &amp; logic analyzer</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4273,11 +4273,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Penyebab paling umum: (1) Pin input mengambang di dekat VDD/2, (2) Pin output terhubung singkat ke GND/VCC atau ke driver lain</li>
-    <li>Formulasi &amp; prosedur: Bandingkan I_CC ukur saat papan tanpa beban output vs beban normal</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, 18 mA, 0,1 mA, 10 pin, 0,9 V, 45 µA)</li>
-    <li>Pencegahan kekeliruan: Mengira IC CPLD yang hangat saat tanpa beban switching adalah hal wajar pada perangkat CMOS modern</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
+    <li>Pokok bahasan utama: Menangani panas berlebih dan arus standby abnormal pada Bab 22 (Pengujian, Debugging, dan Troubleshooting Desain PLD/CPLD) (melibatkan MAX 3000A, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menangani panas berlebih dan arus standby abnormal</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada menangani panas berlebih dan arus standby abnormal (acuan numerik: 18 mA, 0,1 mA, 10 pin, 45 µA, 70 °C)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menangani panas berlebih dan arus standby abnormal</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4310,11 +4310,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Setiap temuan bug harus direkam bersama: gejala, akar masalah, perubahan HDL/skema, nomor revisi JEDEC/POF baru</li>
-    <li>Formulasi &amp; prosedur: Siklus kualitas: temukan bug → tulis vektor uji gagal → perbaiki desain → pastikan seluruh uji lulus</li>
-    <li>Verifikasi kuantitatif &amp; parameter (JEDEC)</li>
-    <li>Pencegahan kekeliruan: Memperbaiki bug secara cepat tanpa mencatat revisi atau menambahkan kasus uji baru</li>
-    <li>Sumber utama: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
+    <li>Pokok bahasan utama: Pengujian umur, burn-in, dan pencatatan bug desain pada Bab 22 (Pengujian, Debugging, dan Troubleshooting Desain PLD/CPLD) (melibatkan POF)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengujian umur, burn-in, dan pencatatan bug desain</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengujian umur, burn-in, dan pencatatan bug desain</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengujian umur, burn-in, dan pencatatan bug desain</li>
+    <li>Sumber: Altera MAX 3000A Datasheet; Xilinx CoolRunner-II DS311; Lattice GAL22LV10 Data Sheet</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4354,11 +4354,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Kebutuhan: /CS_ROM (32 KB), /CS_RAM (32 KB), 2× /CS_IO (masing-masing 256 byte), /WE_RAM, /OE_RAM, plus sinyal /WAIT 1-siklus untuk periferal lambat</li>
-    <li>Formulasi &amp; prosedur: Pemetaan OLMC: letakkan dekoder /CS_IO paling rumit pada OLMC 4-5 (16 PT), sinyal sederhana pada OLMC 0/9 (8 PT)</li>
-    <li>Verifikasi kuantitatif &amp; parameter (22V, 80%, 0x8000, 0xFFFF, GAL22V10, OLMC)</li>
-    <li>Pencegahan kekeliruan: Memilih GAL16V8 tanpa mengecek bahwa jumlah input alamat + sinyal kontrol melebihi batas pin</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Studi Kasus 1: Konsolidasi papan CPU klasik memakai 1 GAL22V10 pada Bab 23 (Studi Kasus Terpadu dan Transisi Menuju Arsitektur FPGA) (melibatkan GAL22V10, OLMC, GAL22V10D, CUPL)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus 1: konsolidasi papan cpu klasik memakai 1 gal22v10</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus 1: konsolidasi papan cpu klasik memakai 1 gal22v10 (acuan numerik: 32 KB, 80%, 0x8000, 0xFFFF)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus 1: konsolidasi papan cpu klasik memakai 1 gal22v10</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4391,11 +4391,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Urutan nyala dipicu tombol power: aktifkan EN_5V, tunggu PG_5V=1 selama 10 ms, aktifkan EN_3V3, tunggu PG_3V3=1, lanjut EN_1V8 dan EN_1V2</li>
-    <li>Formulasi &amp; prosedur: Kapasitas: prescaler + timer 10 ms (20 MC) + FSM 6-state (3 FF) + latch fault (4 MC) + logika kontrol (8 MC) = 35 MC</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, 1,8 V, 3,3 V, 31 µA, 55%, CoolRunner-II)</li>
-    <li>Pencegahan kekeliruan: Menggunakan delay loop sederhana tanpa memantau umpan balik pin Power-Good (PG) dari setiap regulator</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Studi Kasus 2: Pengendali urutan daya server berbasis CoolRunner-II pada Bab 23 (Studi Kasus Terpadu dan Transisi Menuju Arsitektur FPGA) (melibatkan CoolRunner-II, XC2C64A, SRAM)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus 2: pengendali urutan daya server berbasis coolrunner-ii</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus 2: pengendali urutan daya server berbasis coolrunner-ii (acuan numerik: 10 ms, 31 µA, 55%)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus 2: pengendali urutan daya server berbasis coolrunner-ii</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4428,11 +4428,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Aturan keputusan: 1-2 gerbang sederhana → single-gate 74LVC1Gxx</li>
-    <li>Formulasi &amp; prosedur: Tambahkan 15-25% margin cadangan makrocell dan pastikan ketersediaan stok jangka panjang</li>
-    <li>Verifikasi kuantitatif &amp; parameter (1,8 V, 3,3 V, 64A, 3000A, TTL, GAL)</li>
-    <li>Pencegahan kekeliruan: Memilih perangkat klasik yang sudah berstatus End-of-Life (EOL) untuk desain produk massal baru berumur 10 tahun</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Daftar periksa pemilihan akhir: TTL vs GAL vs CPLD pada Bab 23 (Studi Kasus Terpadu dan Transisi Menuju Arsitektur FPGA) (melibatkan TTL, GAL, CPLD, GAL22V10, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada daftar periksa pemilihan akhir: ttl vs gal vs cpld</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada daftar periksa pemilihan akhir: ttl vs gal vs cpld</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait daftar periksa pemilihan akhir: ttl vs gal vs cpld</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4465,11 +4465,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Audit mencakup: (1) Laporan fitting ≤ 85% MC, (2) STA slack ≥ 0 ns pada slow &amp; fast corner, (3) Kesesuaian V_IH/V_IL dan 5 V-tolerant</li>
-    <li>Formulasi &amp; prosedur: Setiap gerbang wajib memiliki bukti numerik/laporan tertulis sebelum status Ready for Gerber</li>
-    <li>Verifikasi kuantitatif &amp; parameter (64A, 3,3 V, 3 pin, CPLD, JTAG, XC2C64A)</li>
-    <li>Pencegahan kekeliruan: Mengirim berkas Gerber sebelum mengunci pinout dan menjalankan ulang fitter</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Panduan audit desain CPLD sebelum fabrikasi papan pada Bab 23 (Studi Kasus Terpadu dan Transisi Menuju Arsitektur FPGA) (melibatkan CPLD, JTAG, XC2C64A)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada panduan audit desain cpld sebelum fabrikasi papan</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada panduan audit desain cpld sebelum fabrikasi papan (acuan numerik: 85%, 0 ns, 100 nF, 3 pin)</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait panduan audit desain cpld sebelum fabrikasi papan</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4502,11 +4502,11 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep: Di Buku 32 telah dituntaskan logika dua tingkat SOP (PLA/PAL/GAL), sakelar OTP/E2CMOS/FZP, makrocell, ekspander, ISP JTAG, FSM, dan STA dasar CPLD</li>
-    <li>Formulasi &amp; prosedur: Peta estafet: SPLD/CPLD (Buku 32) → FPGA &amp; Desain IC Digital / VLSI</li>
-    <li>Verifikasi kuantitatif &amp; parameter (PLA, PAL, GAL, OTP, JTAG, FSM)</li>
-    <li>Pencegahan kekeliruan: Mencampuradukkan batas bahasan CPLD dengan detail bitstream SRAM, DSP slice, atau PLL kompleks milik FPGA</li>
-    <li>Sumber utama: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
+    <li>Pokok bahasan utama: Jembatan menuju rumpun FPGA dan desain IC digital lanjut pada Bab 23 (Studi Kasus Terpadu dan Transisi Menuju Arsitektur FPGA) (melibatkan PLA, PAL, GAL, OTP, JTAG)</li>
+    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada jembatan menuju rumpun fpga dan desain ic digital lanjut</li>
+    <li>Pembahasan contoh terhitung dan latihan mandiri pada jembatan menuju rumpun fpga dan desain ic digital lanjut</li>
+    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait jembatan menuju rumpun fpga dan desain ic digital lanjut</li>
+    <li>Sumber: Texas Instruments PAL16L8; Lattice GAL22V10; Altera MAX 3000A; Xilinx CoolRunner-II DS311</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
