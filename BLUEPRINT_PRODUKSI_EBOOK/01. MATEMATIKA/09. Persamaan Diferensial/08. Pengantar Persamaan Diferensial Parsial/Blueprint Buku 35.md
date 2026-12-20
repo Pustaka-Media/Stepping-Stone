@@ -48,10 +48,10 @@
   </details>
   <details>
   <summary><h3>D. Klasifikasi eliptik dan kontras terhadap Buku 34</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan sifat dasar PDP eliptik ($B^2-4AC\lt 0$) dari parabolik dan hiperbolik.</p>
+  <p><strong>Catatan:</strong> Membedakan sifat dasar PDP eliptik ($B^2-AC\lt 0$) dari parabolik dan hiperbolik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi persamaan eliptik dan menyebutkan alasan tidak adanya variabel waktu maupun syarat awal.</p>
-  <h4>Poin bahasan</h4><p>Diskriminan $B^2-4AC = -4 \lt 0$; tidak ada garis karakteristik real; semua data diberikan di batas $\partial\Omega$.</p>
+  <h4>Poin bahasan</h4><p>Diskriminan $B^2-AC = -1 \lt 0$; tidak ada garis karakteristik real; semua data diberikan di batas $\partial\Omega$.</p>
   <h4>Definisi &amp; notasi</h4><p>Diskriminan PDP orde dua $Au_{xx}+2Bu_{xy}+Cu_{yy}=0$: eliptik bila $B^2-AC\lt 0$ (Strauss, 2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi koefisien $A, B, C$ dari PDP, hitung $B^2-AC$, lalu simpulkan jenis syarat tambahan yang diperlukan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada $u_{xx}+u_{yy}=0$, $A=1, B=0, C=1\Rightarrow B^2-AC=-1\lt 0$ (eliptik). Latihan: klasifikasikan $2u_{xx}+4u_{xy}+5u_{yy}=0$.</p>
@@ -847,7 +847,7 @@
   <p><strong>Catatan:</strong> Menempatkan posisi Buku 35 secara tegas di dalam rumpun 08 Pengantar PDP.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan buku rujukan lanjutan bila suatu masalah melampaui batas Laplace stasioner sederhana.</p>
-  <h4>Poin bahasan</h4><p>Transien panas/gelombang $\to$ Buku 34; deret eigen & pemisahan variabel $\to$ Buku 36; <em>well-posedness</em> & stabilitas umum $\to$ Buku 37.</p>
+  <h4>Poin bahasan</h4><p>Transien panas/gelombang $\to$ Buku 34; deret eigen &amp; pemisahan variabel $\to$ Buku 36; <em>well-posedness</em> &amp; stabilitas umum $\to$ Buku 37.</p>
   <h4>Definisi &amp; notasi</h4><p>Peta cakupan rumpun 08 memastikan tidak ada tumpang tindih antara Buku 34, 35, 36, dan 37 (Boyce, DiPrima, &amp; Meade, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tinjau kata kunci masalah (waktu, Laplace, pemisahan variabel, stabilitas) untuk menunjuk buku yang tepat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: soal <em>pendinginan pelat</em> (mengandung $u_t$) berada di persimpangan Buku 34 dan 36, bukan Buku 35. Latihan: petakan tiga masalah PDP berbeda ke Buku 34, 35, atau 37.</p>
@@ -938,7 +938,7 @@
   <h4>Poin bahasan</h4><p>Substitusi bentuk produk; pembagian faktor $\sinh(m\pi b/a)$; evaluasi numerik di titik tengah.</p>
   <h4>Definisi &amp; notasi</h4><p>Mode tunggal: $u(x,y)=A\frac{\sinh(m\pi y/a)}{\sinh(m\pi b/a)}\sin\!\left(\frac{m\pi x}{a}\right)$ (Haberman, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi $m$ dari argumen sinus pada batas, bentuk solusi, lalu substitusi koordinat evaluasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $[0,2]\times[0,1]$ dengan $u(x,1)=10\sin(\pi x/2)$ dan 3 sisi nol, diperoleh $u(x,y)=10\frac{\sinh(\pi y/2)}{\sinh(\pi/2)}\sin(\pi x/2)$. Di $(1;0{,}5)$, $u\approx 3{,}773$. Latihan: ulangi untuk $u(x,1)=8\sin(\pi x)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada $[0,2]\times[0,1]$ dengan $u(x,1)=10\sin(\pi x/2)$ dan 3 sisi nol, diperoleh $u(x,y)=10\frac{\sinh(\pi y/2)}{\sinh(\pi/2)}\sin(\pi x/2)$. Di $(1;0{,}5)$, $u\approx 3{,}7747$. Latihan: ulangi untuk $u(x,1)=8\sin(\pi x)$.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup integrasi Fourier penuh (Buku 36).</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Subbab 6.C.</p>
   <h4>Kesalahan umum</h4><p>Mengganti penyebut $\sinh(m\pi b/a)$ dengan $\sinh(m\pi)$ ketika $a\ne b$.</p>
@@ -951,7 +951,7 @@
   <h4>Poin bahasan</h4><p>Rumus $n=1,3,5$; rasio hiperbolik; tanda berganti $(-1)^k$ pada $x=a/2$.</p>
   <h4>Definisi &amp; notasi</h4><p>Deret di pusat bujur sangkar ($x=y=a/2$): $u = \frac{4T_0}{\pi}\sum_{k=0}^\infty \frac{(-1)^k}{2k+1}\frac{\sinh((2k+1)\pi/2)}{\sinh((2k+1)\pi)}$ (Boyce, DiPrima, &amp; Meade, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung tiga suku pertama ($k=0,1,2$) lalu bandingkan galatnya terhadap $T_0/4$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $T_0=100$, jumlah parsial 3 suku adalah $25{,}3716 - 0{,}3812 + 0{,}0099 = 25{,}0003$ (galat $\approx 0{,}001\%$). Latihan: hitung untuk $T_0=80$ pada $(0{,}5; 0{,}5)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk pelat $a=b=2$ dengan $T_0=80$ yang dievaluasi di titik interior $(1;1{,}5)$ (bukan pusat), tiga suku ganjil pertama ($n=1,3,5$) memberi $46{,}1104 - 3{,}2181 + 0{,}4014 = 43{,}2937$ (selisih $+0{,}12\%$ terhadap nilai 50 suku $43{,}2423$). Latihan: verifikasi bahwa di pusat $(1;1)$ nilai eksaknya tepat $T_0/4 = 20{,}0$.</p>
   <h4>Batas Cakupan</h4><p>Hanya evaluasi beberapa suku pertama; teori konvergensi deret milik Calculus Buku 34.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Subbab 8.A.</p>
   <h4>Kesalahan umum</h4><p>Lupa faktor tanda berganti $(-1)^k$ saat mengevaluasi $\sin((2k+1)\pi/2)$.</p>
@@ -1174,7 +1174,7 @@
   <h4>Poin bahasan</h4><p>Dominasi suku pertama; faktor $e^{-n\pi b/(2a)}$; perbandingan $b/a=0{,}5; 1{,}0; 2{,}0$.</p>
   <h4>Definisi &amp; notasi</h4><p>Galat pemotongan mode ke-3 terhadap mode ke-1 di pusat persegi panjang berskala $\sim \frac{1}{3}e^{-\pi b/a}$ (Haberman, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung suku $n=1$ dan $n=3$, lalu ambil rasio $|u_3/u_1|$ untuk memutuskan apakah cukup satu suku.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk persegi satuan ($b/a=1$) dengan $T_0=100$, satu suku memberi $25{,}3716$ (galat $+1{,}49\%$ terhadap $25{,}0000$), sedangkan dua suku memberi $24{,}9904$ (galat $-0{,}04\%$). Latihan: hitung taksiran satu suku untuk $a=1, b=2, T_0=100$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk persegi panjang $a=1$, $b=2$ ($b/a=2$) dengan $T_0=120$ di pusat $(0{,}5;1{,}0)$, satu suku ($n=1$) memberi $6{,}59029$, sedangkan dua suku ($n=1,3$) memberi $6{,}59029 - 0{,}00411 = 6{,}58618$ (rasio $|u_3/u_1|\approx 0{,}062\%$). Latihan: bandingkan laju peluruhan tersebut dengan kasus rasio aspek $b/a=0{,}5$ dan $T_0=120$.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada interior pelat; tidak dipakai di dekat tepi $y=b$.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Subbab 8.A–8.B.</p>
   <h4>Kesalahan umum</h4><p>Melupakan bahwa rasio aspek $b/a$ yang kecil ($b\ll a$) memperlambat konvergensi deret.</p>
@@ -1228,13 +1228,13 @@
   <p><strong>Catatan:</strong> Menghitung distribusi tegangan dan kuat medan di antara dua konduktor silinder sepusat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan solusi radial logaritmik $V(r)$ untuk menghitung titik tegangan setengah dan medan maksimum.</p>
-  <h4>Poin bahasan</h4><p>Jari-jari dalam $R_1$, luar $R_2$; tegangan $V(R_1)=100$ V, $V(R_2)=0$ V; puncak medan di permukaan dalam $r=R_1$.</p>
+  <h4>Poin bahasan</h4><p>Jari-jari dalam $R_1$, luar $R_2$; tegangan $V(R_1)=120$ V, $V(R_2)=0$ V; puncak medan di permukaan dalam $r=R_1$.</p>
   <h4>Definisi &amp; notasi</h4><p>Medan listrik koaksial: $E_r(r) = -V'(r) = \frac{V_1 - V_2}{r\ln(R_2/R_1)}$ (Farlow, 1993).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi $V(r)$ (Bab 7.D), hitung $-V'(r)$, lalu cari lokasi $r$ di mana $|E_r|$ terbesar ($r=R_1$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $R_1=1$ cm, $R_2=2$ cm, $V_1=100$ V, $V_2=0$ V, di $r=1{,}5$ cm diperoleh $V\approx 41{,}5037$ V, sedangkan tegangan setengah $50$ V terjadi di $r=\sqrt{2}\approx 1{,}4142$ cm. Latihan: hitung rasio kuat medan di $r=R_1$ terhadap $r=R_2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk kabel koaksial $R_1=0{,}5$ cm, $R_2=2$ cm, $V_1=120$ V, $V_2=0$ V, tegangan setengah $60$ V terjadi tepat di rata-rata geometris $r=\sqrt{0{,}5\times 2}=1{,}0$ cm, sedangkan di titik tengah aritmetis $r=1{,}25$ cm diperoleh $V\approx 40{,}6843$ V. Latihan: hitung rasio kuat medan $|E_r|$ di $r=R_1$ terhadap $r=R_2$.</p>
   <h4>Batas Cakupan</h4><p>Medium isolasi dianggap homogen dan bebas muatan ruang.</p>
   <h4>Keterkaitan</h4><p>Memakai langsung Subbab 7.D dan Subbab 9.E.</p>
-  <h4>Kesalahan umum</h4><p>Mengira tegangan setengah $50$ V terletak di titik tengah geometris $r=1{,}5$ cm.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tegangan setengah $60$ V terletak di titik tengah aritmetis $r=1{,}25$ cm.</p>
   </details>
   <details>
   <summary><h3>C. Pelat persegi dengan satu elektroda aktif</h3></summary>
@@ -1283,7 +1283,7 @@
   <h4>Poin bahasan</h4><p>Harmonik, isoterm, ekwipotensial, normal keluar, kompatibilitas fluks, stensil lima titik, prinsip maksimum.</p>
   <h4>Definisi &amp; notasi</h4><p>Fungsi harmonik memenuhi $\Delta u=0$ dan sifat nilai rata-rata di seluruh domain $\Omega$ (Haberman, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa 5 butir (tipe PDP, domain, syarat batas, uji kompatibilitas, uji batas prinsip maksimum) saat memverifikasi soal lapangan baru.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada soal anulus $1\le r\le 2$ dengan $V(1)=100$ V, $V(2)=0$ V, kelima butir daftar periksa terverifikasi seluruhnya dan hasil $V(1{,}5)=41{,}5037$ V berada di dalam $(0,100)$ V. Latihan: susun glosarium lima istilah sendiri untuk membedakan masalah Dirichlet dan Neumann.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada soal anulus $1\le r\le 4$ cm dengan $V(1)=60$ V, $V(4)=0$ V, kelima butir daftar periksa terverifikasi seluruhnya dan hasil $V(2)=30{,}0$ V berada tepat di dalam $(0,60)$ V. Latihan: susun glosarium lima istilah sendiri untuk membedakan masalah Dirichlet dan Neumann.</p>
   <h4>Batas Cakupan</h4><p>Menutup seluruh rangkaian 18 bab Buku 35 secara lengkap.</p>
   <h4>Keterkaitan</h4><p>Menyintesis keseluruhan Buku 35 sebelum berlanjut ke Buku 36.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan uji satuan dan batas prinsip maksimum pada tahap verifikasi akhir.</p>
