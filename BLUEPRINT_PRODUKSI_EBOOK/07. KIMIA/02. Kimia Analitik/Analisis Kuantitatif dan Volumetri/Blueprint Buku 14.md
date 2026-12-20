@@ -5,5737 +5,3720 @@
 <p><strong>Batas Cakupan:</strong> Titrasi redoks (permanganometri: KMnO4; dikromatometri: K2Cr2O7; iodometri; cerimetri); aplikasi (H2O2, vitamin C, besi); aplikasi di laboratorium industri dan kesehatan. TIDAK membahas titrasi asam-basa (dibahas di Buku 13)</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</h2></summary>
+<summary><h2>Bab 1: Peta Konsep Titrasi Redoks, Transfer Elektron, dan Batas Cakupan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan konsep dasar reaksi oksidasi-reduksi dalam analisis volumetri, perbedaan antara titrasi redoks dan asam-basa, serta batas cakupan terhadap Buku 13.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Definisi Oksidasi, Reduksi, Oksidator, dan Reduktor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan konsep transfer elektron dalam analisis titrimetri redoks dan mengidentifikasi agen pengoksidasi serta pereduksi secara tepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Oksidasi sebagai pelepasan elektron</li>
+    <li>Reduksi sebagai penangkapan elektron</li>
+    <li>Perubahan bilangan oksidasi</li>
+    <li>Pasangan redoks konjugat</li>
+    <li>Peran titran oksidator dan reduktor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bilangan oksidasi (BO), Oks + <em>n</em>e<sup>−</sup> ⇌ Red, <em>n</em> (jumlah elektron).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah penentuan cepat: identifikasi atom yang mengalami kenaikan BO (reduktor, teroksidasi) dan penurunan BO (oksidator, tereduksi), lalu catat jumlah elektron <em>n</em> per mol spesi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada reaksi MnO<sub>4</sub><sup>−</sup> + 5 Fe<sup>2+</sup> + 8 H<sup>+</sup> → Mn<sup>2+</sup> + 5 Fe<sup>3+</sup> + 4 H<sub>2</sub>O, mangan turun dari +7 ke +2 (oksidator, <em>n</em> = 5) sedangkan besi naik dari +2 ke +3 (reduktor, <em>n</em> = 1). Latihan: Tentukan oksidator, reduktor, dan nilai <em>n</em> pada reaksi Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> dengan Fe<sup>2+</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memetakan konsep dasar transfer elektron untuk titrimetri; tidak membahas elektrokimia korosi logam industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi fondasi istilah untuk seluruh Bab 2–19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyamakan zat teroksidasi dengan oksidator; oksidator adalah zat yang menyebabkan oksidasi dan dirinya sendiri justru mengalami reduksi.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>B. Penyetaraan Reaksi Redoks Metode Setengah-Reaksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat.</p>
+  <p>Menyetarakan persamaan ionik reaksi redoks dalam suasana asam dan basa secara sistematis agar stoikiometri titrasi akurat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pemisahan menjadi setengah-reaksi oksidasi dan reduksi</li>
+    <li>Penyetaraan atom selain H dan O</li>
+    <li>Penambahan H<sub>2</sub>O dan H<sup>+</sup> (atau OH<sup>−</sup> untuk suasana basa)</li>
+    <li>Penyetaraan muatan dengan elektron</li>
+    <li>Penggabungan reaksi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setengah-reaksi, neraca massa, neraca muatan, ekuivalen elektron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada suasana asam: tambahkan H<sub>2</sub>O untuk menyetarakan O, lalu H<sup>+</sup> untuk H, kemudian elektron. Samakan jumlah elektron kedua setengah-reaksi dengan faktor kelipatan terkecil sebelum dijumlahkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Setengah-reaksi permanganat: MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> + 5 e<sup>−</sup> → Mn<sup>2+</sup> + 4 H<sub>2</sub>O; oksalat: C<sub>2</sub>O<sub>4</sub><sup>2−</sup> → 2 CO<sub>2</sub> + 2 e<sup>−</sup>. Kalikan 2 dan 5 sehingga diperoleh 2 MnO<sub>4</sub><sup>−</sup> + 5 C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 16 H<sup>+</sup> → 2 Mn<sup>2+</sup> + 10 CO<sub>2</sub> + 8 H<sub>2</sub>O. Latihan: Setarakan reaksi Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> dengan I<sup>−</sup> dalam asam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penyetaraan ionik larutan berair untuk analisis volumetri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan langsung untuk menurunkan rumus stoikiometri Bab 6–18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesalahan titrasi sekecil mungkin lewat pilihan indikator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggabungkan kedua setengah-reaksi sebelum jumlah elektron setara sehingga perbandingan mol titran dan analit meleset.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 18; Harris &amp; Lucy (2020), Bab 14.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Syarat Kelayakan Reaksi untuk Titrasi Redoks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menilai empat syarat utama agar suatu reaksi redoks dapat memberikan hasil kuantitatif yang tajam dan dapat direproduksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konstanta kesetimbangan <em>K</em><sub>redoks</sub> besar</li>
+    <li>Laju reaksi cepat (atau dapat dipercepat dengan pemanasan/katalis)</li>
+    <li>Stoikiometri tunggal tanpa reaksi samping</li>
+    <li>Tersedia metode deteksi titik akhir yang jelas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p><em>K</em><sub>redoks</sub>, Δ<em>E</em>°, reaksi induksi, reaksi samping.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada 25 °C: log <em>K</em> = <em>n</em>·Δ<em>E</em>° / 0,05916. Untuk titrasi kuantitatif dengan reaksi 1:1 satu elektron, diperlukan Δ<em>E</em>° minimal sekitar 0,35–0,40 V agar lonjakan titik ekivalen tajam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Reaksi MnO<sub>4</sub><sup>−</sup>/Mn<sup>2+</sup> (+1,51 V) dengan Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,767 V) memiliki Δ<em>E</em>° = +0,743 V sehingga log <em>K</em> = (5 × 0,743)/0,05916 ≈ 62,8 (reaksi sempurna). Latihan: Hitung log <em>K</em> untuk reaksi Ce<sup>4+</sup> (+1,44 V) dengan Fe<sup>2+</sup> (+0,767 V).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kinetika transfer elektron Marcus secara teoretis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar evaluasi kelayakan titran pada Bab 5, 6, 8, dan 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap Δ<em>E</em>° besar otomatis menjamin laju reaksi cepat pada suhu kamar, padahal reaksi seperti permanganat dengan oksalat sangat lambat tanpa pemanasan dan katalis Mn<sup>2+</sup>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 19.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Perbandingan Volumetri Redoks dan Asam-Basa serta Batas Cakupan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan kesamaan struktural dan perbedaan konseptual antara titrasi redoks (Buku 14) dan titrasi asam-basa (Buku 13).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Transfer elektron (<em>E</em> vs <em>V</em>) dibanding transfer proton (pH vs <em>V</em>)</li>
+    <li>Persamaan Nernst menggantikan Henderson-Hasselbalch</li>
+    <li>Indikator redoks peka potensial dibanding peka pH</li>
+    <li>Penegasan batas terhadap Buku 13.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Potensial sel <em>E</em> (V), kurva sigmoidal, batas cakupan Buku 13.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Baik titrasi asam-basa maupun redoks sama-sama memplot besaran logaritmik aktivitas spesi terhadap volume titran untuk menemukan titik infleksi ekivalen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di Buku 13 kurva titrasi asam cuka memplot pH terhadap mL NaOH; di buku ini kurva titrasi Fe<sup>2+</sup> memplot potensial <em>E</em> (V) terhadap mL KMnO<sub>4</sub> atau K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>. Latihan: Sebutkan satu kesamaan dan satu perbedaan antara titik ekivalen redoks dan asam-basa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas teori, kurva, indikator, atau perhitungan titrasi asam-basa (dibahas penuh di Buku 13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7". Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: titrasi Redoks: Permanganat dan Dikromat dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga kesinambungan lintas jilid dalam rumpun Analisis Kuantitatif dan Volumetri.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pH tidak berpengaruh sama sekali pada titrasi redoks, padahal H<sup>+</sup> terlibat langsung dalam banyak setengah-reaksi oksidator kuat seperti MnO<sub>4</sub><sup>−</sup> dan Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.1 &amp; 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Satuan Analitik: Molaritas, Normalitas Redoks, dan Ekuivalen Elektron</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyeragamkan konversi satuan molaritas (<em>M</em>) dan normalitas redoks (<em>N</em>) agar pembaca mampu mengolah prosedur modern maupun klasik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan <em>N</em> = <em>n</em> × <em>M</em> dengan <em>n</em> sebagai jumlah elektron yang dipertukarkan per mol</li>
+    <li>Ketergantungan nilai <em>N</em> pada kondisi reaksi (pH)</li>
+    <li>Pemakaian mmol = <em>M</em> × <em>V</em>(mL).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>N</em><sub>redoks</sub> = <em>n</em>·<em>M</em>, massa ekuivalen <em>M</em><sub>e</sub> = <em>M</em><sub>r</sub> / <em>n</em>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk larutan KMnO<sub>4</sub> dalam asam kuat (Mn<sup>7+</sup> → Mn<sup>2+</sup>, <em>n</em> = 5), larutan 0,0200 M setara dengan 0,1000 N. Dalam basa/netral (<em>n</em> = 3), larutan yang sama hanya setara 0,0600 N.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,01667 M dalam suasana asam (<em>n</em> = 6 elektron per ion Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>) memiliki normalitas 6 × 0,01667 = 0,1000 N. Latihan: Hitung massa K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> (<em>M</em><sub>r</sub> = 294,18 g/mol) untuk membuat 250,0 mL larutan 0,0200 M.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rekomendasi modern IUPAC memprioritaskan molaritas disertai persamaan reaksi setara; normalitas dipakai sebagai pendamping pembacaan standar lama.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi konvensi perhitungan untuk seluruh contoh soal di Bab 6–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan satu nilai normalitas tetap untuk KMnO<sub>4</sub> tanpa memeriksa apakah reaksi berlangsung di suasana asam kuat, netral, atau basa.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 18; IUPAC (1997).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Peta Urutan Belajar dan Daftar Periksa Kesiapan Redoks</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan alur belajar bertahap buku dari dasar termodinamika hingga aplikasi industri serta kesiapan prasyarat pembaca.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Prasyarat stoikiometri larutan dan kesetimbangan kimia dasar</li>
+    <li>Urutan klaster: fondasi Nernst (Bab 1–5), oksidator kuat (Bab 6–10), sistem iodin (Bab 11–12), aplikasi nyata (Bab 13–15), instrumental dan QA/QC (Bab 16–19).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta jalan belajar, prasyarat, klaster kompetensi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tiga tahap penguasaan: pahami penyetaraan setengah-reaksi terlebih dahulu; kuasai kurva potensial dan indikator; lalu terapkan pada sampel riil H2O2, vitamin C, dan besi dengan blanko serta triplo.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembaca yang langsung melompat ke perhitungan COD (Bab 9) disarankan membaca ulang konsep potensial dikromat (Bab 8) dan titrasi balik agar tidak salah membaca selisih blanko. Latihan: Susun daftar 3 rumus wajib yang akan paling sering dipakai selama membaca buku ini.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya memandu navigasi bacaan; tidak membahas isi detail bab-bab berikutnya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 1 dengan seluruh struktur Bab 2 sampai Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghafal faktor stoikiometri setiap aplikasi (5:2, 6:1, 1:2, 1:3) tanpa mampu menurunkannya dari persamaan setengah-reaksi.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.1 &amp; 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</h2></summary>
+<summary><h2>Bab 2: Potensial Elektroda, Persamaan Nernst, dan Potensial Formal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7; Penerapan dikromatometri: K2Cr2O7 pada kasus nyata; Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7; Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun perangkat kuantitatif utama titrasi redoks: potensial reduksi standar, persamaan Nernst, pengaruh pH, serta konsep potensial formal pada matriks nyata.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>A. Potensial Reduksi Standar (E°) dan Deret Oksidator-Reduktor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7.</p>
+  <p>Menggunakan tabel potensial reduksi standar terhadap elektroda hidrogen standar (SHE) untuk memprediksi kekuatan relatif oksidator dan reduktor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Konvensi penulisan reaksi reduksi IUPAC</li>
+    <li>Nilai kunci E°: MnO<sub>4</sub><sup>−</sup>/Mn<sup>2+</sup> (+1,51 V), Ce<sup>4+</sup>/Ce<sup>3+</sup> (+1,44 V dalam H<sub>2</sub>SO<sub>4</sub>), Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>/Cr<sup>3+</sup> (+1,33 V), Cl<sub>2</sub>/Cl<sup>−</sup> (+1,36 V), Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,767 V), I<sub>2</sub>/I<sup>−</sup> (+0,54 V).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dikromatometri: K2Cr2O7 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>E</em>° (V vs SHE), pasangan redoks kuat/lemah, arah reaksi spontan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dikromatometri: K2Cr2O7 bertumpu pada pakem kelompok ini: baku primer berkemurnian tinggi membakukan larutan standar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dikromatometri: K2Cr2O7 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Reaksi spontan terjadi bila <em>E</em>°<sub>katoda/oksidator</sub> lebih besar dari <em>E</em>°<sub>anoda/reduktor</sub> sehingga Δ<em>E</em>° = <em>E</em>°<sub>ox</sub> − <em>E</em>°<sub>red</sub> bernilai positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 diambil kasus yang memuat dikromatometri: K2Cr2O7, lalu dikromatometri: K2Cr2O7 dikerjakan mengikuti pakem titrasi blanko mengoreksi kelebihan titran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dikromatometri: K2Cr2O7 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dikromatometri: K2Cr2O7 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Membandingkan KMnO<sub>4</sub> (+1,51 V) dan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> (+1,33 V) terhadap Cl<sub>2</sub>/Cl<sup>−</sup> (+1,36 V) menjelaskan mengapa KMnO<sub>4</sub> dapat mengoksidasi Cl<sup>−</sup> menjadi gas Cl<sub>2</sub> sedangkan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> tidak. Latihan: Urutkan daya oksidasi dari terkuat ke terlemah: I<sub>2</sub>, Ce<sup>4+</sup>, Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>, MnO<sub>4</sub><sup>−</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Ruang subbab berikutnya ("Penerapan dikromatometri: K2Cr2O7 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada nilai potensial termodinamika larutan berair 25 °C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dikromatometri: K2Cr2O7 meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Ke depan, hasilnya diteruskan ke "Penerapan dikromatometri: K2Cr2O7 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan dikromatometri: K2Cr2O7 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan dikromatometri: K2Cr2O7 pada kasus nyata dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (dikromatometri: K2Cr2O7) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7") dan subbab berikutnya ("Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi referensi nilai numerik bagi seluruh perhitungan kurva Bab 4 dan Bab 6–11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dikromatometri: K2Cr2O7 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (baku primer berkemurnian tinggi membakukan larutan standar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengalikan nilai potensial <em>E</em>° dengan koefisien stoikiometri ketika menyetarakan setengah-reaksi; potensial adalah besaran intensif sehingga tidak pernah dikalikan.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 14.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>B. Persamaan Nernst pada Titrasi Redoks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan persamaan Nernst untuk menghitung potensial sel pada kondisi konsentrasi non-standar di sepanjang jalannya titrasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</li>
-    <li>Pokok kegagalan model dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bentuk umum <em>E</em> = <em>E</em>° − (<em>RT</em>/<em>nF</em>) ln <em>Q</em></li>
+    <li>Bentuk praktis 25 °C berbasis logaritma desimal <em>E</em> = <em>E</em>° − (0,05916/<em>n</em>) log([Red]/[Oks])</li>
+    <li>Pengaruh suhu pada faktor 0,05916.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dikromatometri: K2Cr2O7 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>R</em> = 8,314 J/(mol·K), <em>F</em> = 96.485 C/mol, faktor 0,05916 V (25 °C), kuosien reaksi <em>Q</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dikromatometri: K2Cr2O7 diringkas oleh pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dikromatometri: K2Cr2O7 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk setengah-reaksi Fe<sup>3+</sup> + e<sup>−</sup> ⇌ Fe<sup>2+</sup> (<em>E</em>° = +0,767 V): jika rasio [Fe<sup>2+</sup>]/[Fe<sup>3+</sup>] = 10, maka <em>E</em> = 0,767 − 0,05916 × log(10) = 0,708 V.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dikromatometri: K2Cr2O7 dari awal sampai akhir: rumusan soal, penerapan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator pada dikromatometri: K2Cr2O7, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dikromatometri: K2Cr2O7 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dikromatometri: K2Cr2O7 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada titik 90% titrasi Fe<sup>2+</sup> oleh Ce<sup>4+</sup>, tersisa 10% Fe<sup>2+</sup> dan terbentuk 90% Fe<sup>3+</sup> sehingga <em>E</em> = 0,767 − 0,05916 log(1/9) = +0,823 V. Latihan: Hitung potensial setengah-sel Fe<sup>3+</sup>/Fe<sup>2+</sup> pada titik setengah ekivalen (50% teroksidasi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Penerapan dikromatometri: K2Cr2O7 pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan konsentrasi molar sebagai pendekatan aktivitas pada larutan encer; efek kekuatan ionik ditangani lewat potensial formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan dikromatometri: K2Cr2O7 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dikromatometri: K2Cr2O7 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dikromatometri: K2Cr2O7 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7 dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (dikromatometri: K2Cr2O7) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi persamaan utama pembentukan kurva titrasi di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dikromatometri: K2Cr2O7 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titrasi blanko mengoreksi kelebihan titran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Terbalik menempatkan rasio [Oks]/[Red] dan [Red]/[Oks] terhadap tanda minus di depan logaritma persamaan Nernst.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 14; Harvey (2022), Bab 9.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>C. Ketergantungan Potensial terhadap pH Larutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7.</p>
+  <p>Mengevaluasi pengaruh konsentrasi ion hidrogen [H<sup>+</sup>] pada potensial oksidator beroksigen seperti permanganat dan dikromat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7 dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Suku H<sup>+</sup> dalam kuosien reaksi setengah-sel MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> + 5 e<sup>−</sup> ⇌ Mn<sup>2+</sup> + 4 H<sub>2</sub>O</li>
+    <li>Perubahan potensial bersyarat saat pH naik dari 0 ke 3 hingga 7</li>
+    <li>Alasan pengasaman kuat diperlukan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Pembaca dikenalkan pada kosakata pokoknya — dikromatometri: K2Cr2O7 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>E</em>′ (potensial bersyarat pH), koefisien 8/5 × 0,05916 ≈ 0,0947 V/pH untuk MnO<sub>4</sub><sup>−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk MnO<sub>4</sub><sup>−</sup>/Mn<sup>2+</sup>: <em>E</em> = 1,51 − (0,05916/5) log([Mn<sup>2+</sup>]/([MnO<sub>4</sub><sup>−</sup>][H<sup>+</sup>]<sup>8</sup>)) = 1,51 − 0,0947 pH − 0,01183 log([Mn<sup>2+</sup>]/[MnO<sub>4</sub><sup>−</sup>]). Setiap kenaikan 1 satuan pH menurunkan daya oksidasi permanganat hampir 0,10 V.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada pH 2,0 (dengan [Mn<sup>2+</sup>] = [MnO<sub>4</sub><sup>−</sup>]), potensial bersyarat permanganat turun menjadi 1,51 − 0,0947(2) ≈ +1,32 V. Latihan: Hitung penurunan potensial bersyarat sistem Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>/2 Cr<sup>3+</sup> ketika pH naik dari 0 ke 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7") dan subbab berikutnya ("Sintesis sementara mengenai dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pergeseran termodinamika tanpa menghitung perubahan fasa endapan MnO<sub>2</sub> di atas pH 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan kewajiban pemakaian asam sulfat pekat/encer di Bab 6 dan Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dikromatometri: K2Cr2O7 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titrasi blanko mengoreksi kelebihan titran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan nilai <em>E</em>° = +1,51 V pada semua kondisi keasaman termasuk larutan hampir netral.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 19; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>D. Potensial Formal (E°′) dan Pengaruh Kompleksasi Asam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami mengapa potensial aktual berubah drastis akibat jenis asam yang digunakan (H<sub>2</sub>SO<sub>4</sub>, HCl, HNO<sub>3</sub>, HClO<sub>4</sub>) dan kompleksasi ion logam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai dikromatometri: K2Cr2O7 dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Definisi potensial formal <em>E</em>°′ (saat konsentrasi formal [Oks] = [Red] = 1 F pada matriks elektrolit tertentu)</li>
+    <li>Kasus Ce<sup>4+</sup>/Ce<sup>3+</sup> (+1,44 V dalam H<sub>2</sub>SO<sub>4</sub></li>
+    <li>+1,61 V dalam HNO<sub>3</sub></li>
+    <li>+1,70 V dalam HClO<sub>4</sub>)</li>
+    <li>Efek H<sub>3</sub>PO<sub>4</sub> pada Fe<sup>3+</sup>/Fe<sup>2+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Pembaca dikenalkan pada kosakata pokoknya — dikromatometri: K2Cr2O7 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Potensial formal <em>E</em>°′, kompleks sulfato-serium, kompleks fosfato-besi(III).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Penambahan H<sub>3</sub>PO<sub>4</sub> membentuk kompleks [Fe(HPO<sub>4</sub>)]<sup>+</sup> tak berwarna yang menurunkan [Fe<sup>3+</sup>] bebas sehingga potensial formal Fe<sup>3+</sup>/Fe<sup>2+</sup> turun dari +0,77 V menjadi sekitar +0,68 V dan menghilangkan warna kuning Fe<sup>3+</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada dikromatometri besi, penambahan H<sub>3</sub>PO<sub>4</sub> menurunkan potensial formal Fe<sup>3+</sup>/Fe<sup>2+</sup> sehingga lonjakan potensial menjadi lebih lebar dan perubahan warna indikator difenilamin sulfonat menjadi sangat tegas. Latihan: Jelaskan perbedaan warna larutan Ce<sup>4+</sup> dalam HClO<sub>4</sub> versus H<sub>2</sub>SO<sub>4</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memodelkan konstanta stabilitas seluruh kompleks sulfat dan klorida secara terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada dikromatometri: K2Cr2O7 untuk dipakai pada bab berikutnya, "Studi kasus: cerimetri) pada sistem nyata". Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan langsung pada optimasi dikromatometri (Bab 8) dan serimetri (Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perbedaan nilai <em>E</em>° serium antar-buku teks sebagai kesalahan cetak, padahal disebabkan perbedaan jenis asam media pengukurannya.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 18; Harris &amp; Lucy (2020), Bab 14.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Hubungan Energi Gibbs, Potensial Sel, dan Konstanta Kesetimbangan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung kelengkapan reaksi titrasi redoks pada titik ekivalen melalui nilai Δ<em>G</em>° dan konstanta kesetimbangan <em>K</em>.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan Δ<em>G</em>° = −<em>nFE</em>°<sub>sel</sub> = −<em>RT</em> ln <em>K</em></li>
+    <li>Kriteria kuantitatif 99,9% selesai bereaksi</li>
+    <li>Hubungan antara besar Δ<em>E</em>° dan ketajaman lonjakan titik ekivalen.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Δ<em>G</em>° (J/mol), <em>K</em>, derajat penyelesaian reaksi 99,9%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk reaksi 1:1 (<em>n</em> = 1), agar 99,9% analit telah bereaksi pada TE, dibutuhkan rasio [Oks]/[Red] ≈ 1000 sehingga Δ<em>E</em>° harus minimal sekitar 0,35 V (2 × 0,05916 × 3).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Titrasi Fe<sup>2+</sup> oleh I<sub>2</sub> (Δ<em>E</em>° = 0,54 − 0,77 = −0,23 V) tidak spontan dan tidak layak untuk analisis langsung; sebaliknya oksidasi oleh MnO<sub>4</sub><sup>−</sup> (Δ<em>E</em>° = +0,74 V) berlangsung praktis sempurna. Latihan: Hitung Δ<em>G</em>° per mol elektron untuk reaksi Ce<sup>4+</sup> + Fe<sup>2+</sup> dalam H<sub>2</sub>SO<sub>4</sub>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk kondisi kesetimbangan ideal tanpa hambatan aktivasi kinetik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan termodinamika reaksi dengan lebar lonjakan kurva di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai <em>n</em> yang salah (misalnya memakai <em>n</em> = 1 padahal reaksi setara mentransfer <em>n</em> = 6 elektron) saat menghitung log <em>K</em>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 18.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Studi kasus: cerimetri) pada sistem nyata</h2></summary>
+<summary><h2>Bab 3: Oksidator dan Reduktor Pembantu (Pra-perlakuan Sampel)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui besaran penentu dan hubungan dasar cerimetri); Bukti, data, dan contoh pendukung cerimetri); Penerapan cerimetri) pada kasus nyata; Pertanyaan terbuka terkait cerimetri). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: cerimetri) pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara menyeragamkan bilangan oksidasi analit sebelum titrasi utama dimulai memakai reduktor atau oksidator pembantu serta cara menghilangkan kelebihannya.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar cerimetri)</h3></summary>
+  <summary><h3>A. Mengapa Pra-perlakuan Keadaan Oksidasi Diperlukan?</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian studi kasus: cerimetri) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cerimetri) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan masalah campuran bilangan oksidasi analit (misal Fe<sup>2+</sup> dan Fe<sup>3+</sup>) dalam sampel nyata sebelum titrasi redoks dimulai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: cerimetri) pada sistem nyata</li>
-    <li>Pokok hubungan dasar cerimetri) pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Analit dalam sampel bijih, air, atau paduan sering hadir dalam lebih dari satu tingkat oksidasi</li>
+    <li>Kebutuhan mengubah seluruh analit menjadi satu bentuk tunggal</li>
+    <li>Syarat mutlak reagen pembantu: selektif dan kelebihannya mudah disingkirkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — baku primer berkemurnian tinggi membakukan larutan standar. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada studi kasus: cerimetri) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pra-perlakuan redoks, reagen pembantu, kelebihan terhapuskan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: buret dan labu takar harus terkalibrasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Alur umum: sampel dilarutkan → ditambah oksidator/reduktor pembantu berlebih → kelebihan disingkirkan lewat pendidihan, penguapan, atau reduksi selektif → dititrasi dengan larutan standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: cerimetri) pada sistem nyata diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Penetapan besi total dalam bijih hematit (Fe<sub>2</sub>O<sub>3</sub>) harus mereduksi seluruh Fe<sup>3+</sup> menjadi Fe<sup>2+</sup> terlebih dahulu sebelum dititrasi dengan KMnO<sub>4</sub> atau K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>. Latihan: Mengapa kelebihan reagen pembantu tidak boleh tertinggal di Erlenmeyer saat titrasi dimulai?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: cerimetri) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup teknik ekstraksi fasa padat atau kromatografi spesiasi logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cerimetri) meletakkan bekal bagi seluruh rangkaian studi kasus: cerimetri) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan studi kasus: cerimetri) pada sistem nyata dengan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat preparasi sampel besi di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cerimetri), kekeliruan khas pembaca adalah tertukar antara cerimetri) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap titrasi langsung sampel bijih besi mengukur besi total, padahal hanya mengukur fraksi Fe<sup>2+</sup> yang kebetulan ada.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung cerimetri)</h3></summary>
+  <summary><h3>B. Reduktor Pembantu: Stano(II) Klorida (SnCl2) dan Reduktor Jones/Walden</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian studi kasus: cerimetri) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan dua strategi reduksi Fe<sup>3+</sup> menjadi Fe<sup>2+</sup> secara laboratorium: larutan SnCl<sub>2</sub> dan kolom amalgam padat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: cerimetri) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cerimetri) pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Reaksi 2 Fe<sup>3+</sup> + Sn<sup>2+</sup> → 2 Fe<sup>2+</sup> + Sn<sup>4+</sup> (ditandai hilangnya warna kuning FeCl<sub>4</sub><sup>−</sup>)</li>
+    <li>Penghilangan kelebihan Sn<sup>2+</sup> dengan HgCl<sub>2</sub> membentuk endapan putih halus Hg<sub>2</sub>Cl<sub>2</sub></li>
+    <li>Kolom reduktor Jones (Zn-Hg) dan Walden (Ag dalam HCl).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada studi kasus: cerimetri) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SnCl<sub>2</sub>, HgCl<sub>2</sub>, Hg<sub>2</sub>Cl<sub>2</sub> (kalomel), reduktor Jones, reduktor Walden.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bahaya kelebihan SnCl<sub>2</sub> terlalu besar: Sn<sup>2+</sup> berlebih mereduksi HgCl<sub>2</sub> lebih lanjut menjadi endapan abu-abu/hitam raksa logam (Hg<sup>0</sup>) yang ikut mengoksidasi titran sehingga sampel wajib dibuang dan diulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem baku primer berkemurnian tinggi membakukan larutan standar pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dalam metode klasik SnCl<sub>2</sub>–HgCl<sub>2</sub>, SnCl<sub>2</sub> diteteskan tetes demi tetes ke larutan Fe<sup>3+</sup> panas sampai tepat tak berwarna plus 1–2 tetes saja, lalu didinginkan dan ditambah HgCl<sub>2</sub>; munculnya warna putih sutra menandakan prosedur sukses. Latihan: Sebutkan keunggulan lingkungan kolom Walden (Ag) dibanding metode HgCl<sub>2</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: cerimetri) pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cerimetri)") dan subbab berikutnya ("Penerapan cerimetri) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan merkuri dibahas sebagai pemahaman metode klasik; laboratorium modern mengutamakan alternatif bebas merkuri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan cerimetri) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titrasi blanko mengoreksi kelebihan titran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan cerimetri) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian studi kasus: cerimetri) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cerimetri) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cerimetri) pada kasus nyata dalam studi kasus: cerimetri) pada sistem nyata</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada studi kasus: cerimetri) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: cerimetri) pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cerimetri)") dan subbab berikutnya ("Pertanyaan terbuka terkait cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titrasi blanko mengoreksi kelebihan titran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Langsung diterapkan pada analisis besi di Bab 15 dan kesadaran K3 Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cerimetri) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: cerimetri) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem baku primer berkemurnian tinggi membakukan larutan standar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melanjutkan titrasi dikromat atau permanganat meskipun endapan Hg<sub>2</sub>Cl<sub>2</sub> berubah warna menjadi abu-abu kehitaman.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait cerimetri)</h3></summary>
+  <summary><h3>C. Oksidator Pembantu: Natrium Bismutat, Peroksodisulfat, dan H2O2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian studi kasus: cerimetri) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih oksidator pembantu kuat untuk menaikkan bilangan oksidasi logam transisi sebelum titrasi reduksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait cerimetri) dalam studi kasus: cerimetri) pada sistem nyata</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Natrium bismutat (NaBiO<sub>3</sub>, padatan yang mudah disaring)</li>
+    <li>Amonium peroksodisulfat ((NH<sub>4</sub>)<sub>2</sub>S<sub>2</sub>O<sub>8</sub>, kelebihan diurai lewat pendidihan menjadi SO<sub>4</sub><sup>2−</sup> dan O<sub>2</sub>)</li>
+    <li>Hidrogen peroksida (kelebihan terurai saat dididihkan dalam suasana basa).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: cerimetri) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>NaBiO<sub>3</sub>, S<sub>2</sub>O<sub>8</sub><sup>2−</sup>, katalis Ag<sup>+</sup>, pendekomposisian termal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: buret dan labu takar harus terkalibrasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kelebihan NaBiO<sub>3</sub> disingkirkan secara fisik (penyaringan), sedangkan kelebihan S<sub>2</sub>O<sub>8</sub><sup>2−</sup> dan H<sub>2</sub>O<sub>2</sub> disingkirkan secara termal dengan mendidihkan larutan 10–15 menit hingga tidak ada gelembung O<sub>2</sub> tersisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: cerimetri) pada sistem nyata diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada penetapan mangan dalam baja, NaBiO<sub>3</sub> mengoksidasi Mn<sup>2+</sup> menjadi MnO<sub>4</sub><sup>−</sup> ungu sebelum kelebihan padatan disaring melalui wol kaca/cawan Gooch dan filtrat dititrasi dengan Fe<sup>2+</sup> standar. Latihan: Mengapa katalis Ag<sup>+</sup> ditambahkan saat mengoksidasi Cr<sup>3+</sup> menjadi Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> dengan persulfat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: cerimetri) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan cerimetri) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengulas prinsip kerja oksidator pembantu utama dalam analisis anorganik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cerimetri) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan studi kasus: cerimetri) pada sistem nyata dengan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pengetahuan preparasi sampel paduan logam dan lingkungan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kertas saring selulosa biasa untuk menyaring larutan permanganat atau NaBiO<sub>3</sub> karena kertas organik akan ikut teroksidasi.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang cerimetri)</h3></summary>
+  <summary><h3>D. Asam Sulfit dan Oksidasi Udara Tak Disengaja</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian studi kasus: cerimetri) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengelola oksidasi balik ion Fe<sup>2+</sup> oleh oksigen terlarut atmosfer selama jeda antara reduksi dan titrasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cerimetri) dalam studi kasus: cerimetri) pada sistem nyata</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Reaksi lambat 4 Fe<sup>2+</sup> + O<sub>2</sub> + 4 H<sup>+</sup> → 4 Fe<sup>3+</sup> + 2 H<sub>2</sub>O</li>
+    <li>Peningkatan laju oksidasi udara pada suhu tinggi dan suasana kurang asam</li>
+    <li>Upaya segera menitrasi setelah pendinginan</li>
+    <li>Pengaliran gas inert N<sub>2</sub> atau CO<sub>2</sub> pada sampel presisi tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Pembaca dikenalkan pada kosakata pokoknya — cerimetri) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: cerimetri) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Oksidasi udara, Fe<sup>2+</sup> teroksidasi dini, perlindungan atmosfer inert.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Simpan larutan Fe<sup>2+</sup> selalu dalam keadaan asam kuat (H<sub>2</sub>SO<sub>4</sub> 0,5–1 M) dan dinginkan tertutup rapat segera sebelum dititrasi agar bias negatif akibat O<sub>2</sub> udara seminimal mungkin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila larutan Fe<sup>2+</sup> hasil reduksi didiamkan terbuka selama satu jam di atas meja sebelum dititrasi, hasil kadar besi dapat turun 1%–3% karena sebagian berubah menjadi Fe<sup>3+</sup>. Latihan: Sebutkan dua langkah praktis mencegah oksidasi udara pada sampel Fe<sup>2+</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: cerimetri) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cerimetri)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis oksigen terlarut Winkler (termasuk aplikasi iodometri di Bab 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menghubungkan stabilitas larutan dengan pengendalian galat Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memanaskan ulang larutan Fe<sup>2+</sup> yang sudah direduksi sambil diaduk terbuka tanpa menyadari udara mempercepat oksidasi balik.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam cerimetri)</h3></summary>
+  <summary><h3>E. Ringkasan Pemilihan Reagen Pembantu Berdasarkan Matriks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian studi kasus: cerimetri) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih pasangan reagen pembantu yang paling aman, selektif, dan bebas limbah berbahaya untuk analit umum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cerimetri) dalam studi kasus: cerimetri) pada sistem nyata</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tabel keputusan untuk Fe<sup>3+</sup> (SnCl<sub>2</sub>, reduktor Walden, asam askorbat), Mn<sup>2+</sup> (NaBiO<sub>3</sub>, persulfat), Cr<sup>3+</sup> (persulfat/Ag<sup>+</sup>), dan V<sup>5+</sup></li>
+    <li>Pertimbangan kimia hijau mengurangi penggunaan merkuri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Pembaca dikenalkan pada kosakata pokoknya — cerimetri) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: cerimetri) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selektivitas, penghilangan berlebih, alternatif bebas merkuri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih selalu reagen yang: (1) potensialnya cukup untuk mengonversi 100% analit; (2) tidak ikut bereaksi dengan matriks pengganggu utama; (3) kelebihannya mudah dihilangkan tuntas sebelum titrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada penetapan besi di laboratorium pendidikan modern, pemakaian kolom reduktor Walden atau alternatif non-Hg lebih dianjurkan dibanding SnCl<sub>2</sub>–HgCl<sub>2</sub> demi mengurangi limbah B3 raksa. Latihan: Bandingkan cara menyingkirkan kelebihan NaBiO<sub>3</sub> dan H<sub>2</sub>O<sub>2</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: cerimetri) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya tingkat pengantar seleksi metode kimia analitik kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: cerimetri) pada sistem nyata untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menjembatani teori bab awal ke praktik laboratorium Bab 15 dan K3 Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan reagen pembantu tanpa memeriksa apakah komponen paduan lain (seperti Ti atau V) ikut tereduksi dan menaikkan volume titran secara palsu.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</h2></summary>
+<summary><h2>Bab 4: Kurva Titrasi Redoks: Tiga Wilayah dan Titik Ekivalen</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan; Mekanisme aplikasi di laboratorium industri dan kesehatan langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus eksak potensial sel pada sebelum, tepat di, dan sesudah titik ekivalen baik untuk reaksi simetris (1:1) maupun asimetris.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Empat Tahap Perhitungan Kurva Titrasi Redoks Simetris (1:1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Pada akhir subbab, pembaca sanggup membedakan aplikasi di laboratorium industri dari kesehatan dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan.</p>
+  <p>Menghitung kurva titrasi potensial <em>E</em> terhadap volume titran untuk sistem 1:1 seperti Fe<sup>2+</sup> dengan Ce<sup>4+</sup>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi di laboratorium industri dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Wilayah sebelum TE (diatur oleh pasangan analit Fe<sup>3+</sup>/Fe<sup>2+</sup>)</li>
+    <li>Titik ekivalen (rata-rata aritmetika kedua potensial formal)</li>
+    <li>Wilayah sesudah TE (diatur oleh pasangan titran Ce<sup>4+</sup>/Ce<sup>3+</sup>)</li>
+    <li>Bentuk sigmoidal simetris.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di laboratorium industri dan kesehatan sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>E</em><sub>sebelum</sub>, <em>E</em><sub>TE</sub> = ½(<em>E</em>°<sub>1</sub> + <em>E</em>°<sub>2</sub>), <em>E</em><sub>sesudah</sub>, kurva simetris.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di laboratorium industri dan kesehatan diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di laboratorium industri dan kesehatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada sistem 1:1 (<em>n</em><sub>1</sub> = <em>n</em><sub>2</sub> = 1): sebelum TE pakai Nernst pasangan analit; tepat di TE berlaku <em>E</em><sub>TE</sub> = ½(<em>E</em>°<sub>analit</sub> + <em>E</em>°<sub>titran</sub>); sesudah TE pakai Nernst pasangan titran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di laboratorium industri dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada aplikasi di laboratorium industri dan kesehatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di laboratorium industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di laboratorium industri dan kesehatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Titrasi 50,0 mL Fe<sup>2+</sup> 0,050 M dengan Ce<sup>4+</sup> 0,100 M dalam H<sub>2</sub>SO<sub>4</sub> (<em>E</em>°′ = 0,68 V dan 1,44 V): <em>V</em><sub>TE</sub> = 25,0 mL; pada 12,5 mL <em>E</em> = 0,68 V; tepat pada TE (25,0 mL) <em>E</em><sub>TE</sub> = ½(0,68 + 1,44) = 1,06 V; pada 50,0 mL <em>E</em> = 1,44 V. Latihan: Hitung potensial pada volume titran 22,5 mL dan 27,5 mL.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada reaksi satu elektron seimbang dengan volume pengenceran terukur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di laboratorium industri dan kesehatan meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di laboratorium industri dan kesehatan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Pada akhir subbab, pembaca sanggup membedakan aplikasi di laboratorium industri dari kesehatan dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok hubungan dasar aplikasi di laboratorium industri pada subbab ini</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di laboratorium industri; kesehatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi di laboratorium industri dan kesehatan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di laboratorium industri dan kesehatan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi model dasar yang dibandingkan terhadap sistem asimetris di Subbab 4.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di laboratorium industri dan kesehatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (buret dan labu takar harus terkalibrasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba menghitung potensial tepat di titik ekivalen dengan memasukkan nilai nol pada penyebut persamaan Nernst salah satu pasangan.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi di laboratorium industri dan kesehatan langkah demi langkah</h3></summary>
+  <summary><h3>B. Penurunan Eksak Potensial Titik Ekivalen Umum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di laboratorium industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan persamaan umum <em>E</em><sub>TE</sub> untuk dua setengah-reaksi dengan jumlah elektron berbeda (<em>n</em><sub>1</sub> dan <em>n</em><sub>2</sub>).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi di laboratorium industri dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penjumlahan dua persamaan Nernst yang masing-masing dikalikan jumlah elektronnya</li>
+    <li>Pemanfaatan syarat stoikiometri pada TE sehingga suku logaritma konsentrasi saling meniadakan</li>
+    <li>Rata-rata terbobot elektron.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di laboratorium industri dan kesehatan dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — buret dan labu takar harus terkalibrasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di laboratorium industri; kesehatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>E</em><sub>TE</sub> = (<em>n</em><sub>1</sub><em>E</em>°<sub>1</sub> + <em>n</em><sub>2</sub><em>E</em>°<sub>2</sub>) / (<em>n</em><sub>1</sub> + <em>n</em><sub>2</sub>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di laboratorium industri dan kesehatan bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di laboratorium industri dan kesehatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk reaksi dengan <em>n</em><sub>1</sub> ≠ <em>n</em><sub>2</sub>: kalikan potensial masing-masing setengah-reaksi dengan jumlah elektronnya lalu bagi dengan jumlah total elektron (<em>n</em><sub>1</sub> + <em>n</em><sub>2</sub>). Untuk kasus H<sup>+</sup> ikut serta, sertakan suku pH.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan diambil kasus yang memuat aplikasi di laboratorium industri, lalu aplikasi di laboratorium industri dan kesehatan dikerjakan mengikuti pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di laboratorium industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di laboratorium industri dan kesehatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada titrasi Fe<sup>2+</sup> (<em>n</em><sub>1</sub> = 1, <em>E</em>° = 0,77 V) dengan MnO<sub>4</sub><sup>−</sup> (<em>n</em><sub>2</sub> = 5, <em>E</em>° = 1,51 V) pada pH 0: <em>E</em><sub>TE</sub> = [1(0,77) + 5(1,51)] / (1 + 5) = 8,32 / 6 = +1,39 V. Latihan: Hitung <em>E</em><sub>TE</sub> untuk titrasi Fe<sup>2+</sup> dengan Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (<em>n</em><sub>2</sub> = 6, <em>E</em>° = 1,33 V) pada pH 0 (abaikan suku kecil koefisien 2 pada Cr<sup>3+</sup>).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Suku logaritma tambahan muncul bila koefisien spesi tereduksi tidak sama dengan spesi teroksidasi (misal Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> → 2 Cr<sup>3+</sup>).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan mengapa kurva permanganat dan dikromat tidak simetris di Subbab 4.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di laboratorium industri dan kesehatan, kekeliruan khas pembaca adalah tertukar antara aplikasi di laboratorium industri dan kesehatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan rata-rata sederhana ½(<em>E</em>°<sub>1</sub> + <em>E</em>°<sub>2</sub>) untuk reaksi permanganat–besi sehingga estimasi <em>E</em><sub>TE</sub> meleset ke +1,14 V alih-alih +1,39 V.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 19; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>C. Kurva Titrasi Asimetris (Permanganat dan Dikromat)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Pada akhir subbab, pembaca sanggup membedakan aplikasi di laboratorium industri dari kesehatan dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan.</p>
+  <p>Menjelaskan penyebab ketidaksimetrian kurva titrasi redoks ketika <em>n</em><sub>1</sub> ≠ <em>n</em><sub>2</sub> atau stoikiometri ion berubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di laboratorium industri pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Posisi <em>E</em><sub>TE</sub> yang bergeser lebih dekat ke plateau atas (oksidator ber-elektron besar seperti MnO<sub>4</sub><sup>−</sup> <em>n</em> = 5 atau Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> <em>n</em> = 6)</li>
+    <li>Konsekuensi langsung pada pemilihan indikator redoks agar jatuh di daerah curam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kurva asimetris, posisi <em>E</em><sub>TE</sub> dekat plateau titran, margin galat indikator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada reaksi 5 Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup>, karena <em>n</em><sub>Mn</sub> = 5 jauh lebih besar dari <em>n</em><sub>Fe</sub> = 1, lonjakan terbesar terletak di antara 0,85 V dan 1,45 V dengan <em>E</em><sub>TE</sub> berada dekat puncak atas (+1,39 V).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Indikator ferroin (+1,06 V) berada cukup jauh di bawah <em>E</em><sub>TE</sub> permanganat (+1,39 V), namun karena daerah lonjakan sangat vertikal, selisih volume galat titrasinya hanya sekitar beberapa per seribu persen. Latihan: Mengapa kurva Fe<sup>2+</sup> dengan Ce<sup>4+</sup> simetris sedangkan Fe<sup>2+</sup> dengan MnO<sub>4</sub><sup>−</sup> asimetris?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Mekanisme aplikasi di laboratorium industri dan kesehatan langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau analisis kurva ideal tanpa efek laju reaksi lambat sementara.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di laboratorium industri dan kesehatan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan langsung kurva Bab 4 dengan pemilihan indikator Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membaca titik tengah vertikal grafik secara visual sebagai titik ekivalen pada kurva titrasi asimetris.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 19.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>D. Pengaruh Besar ΔE° dan pH terhadap Lebar Lonjakan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di laboratorium industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengevaluasi bagaimana jarak antara potensial standar dua pasangan redoks menentukan ketajaman perubahan potensial di sekitar TE.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di laboratorium industri dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perbandingan kurva dengan Δ<em>E</em>° kecil (0,3 V) versus besar (0,7–1,0 V)</li>
+    <li>Dampak kenaikan pH pada kurva MnO<sub>4</sub><sup>−</sup> yang menurunkan plateau atas dan menyempitkan lonjakan</li>
+    <li>Peran pengasaman kuat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Δ<em>E</em>°, lebar lonjakan (±0,1% TE), plateau oksidator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Semakin besar Δ<em>E</em>° dan semakin tinggi jumlah elektron <em>n</em>, semakin curam dan panjang segmen vertikal di sekitar titik ekivalen, sehingga toleransi pemilihan indikator menjadi semakin leluasa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada pH 0, plateau atas MnO<sub>4</sub><sup>−</sup> berada di sekitar +1,51 V memberi lonjakan sekitar 0,6 V di atas Fe<sup>3+</sup>/Fe<sup>2+</sup>. Pada pH 3, plateau turun ke sekitar +1,23 V sehingga jendela indikator menyusut drastis. Latihan: Prediksi perubahan bentuk kurva bila H<sub>3</sub>PO<sub>4</sub> ditambahkan pada titrasi Fe<sup>2+</sup> dengan Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung simulasi matriks multikomponen dengan dua analit sekaligus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan secara visual alasan pemakaian H<sub>2</sub>SO<sub>4</sub> pada Bab 6 dan Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bentuk lonjakan titrasi redoks bergantung pada konsentrasi awal seperti halnya titrasi asam kuat; pada reaksi simetris 1:1, potensial kurva redoks justru tidak bergantung pada pengenceran.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>E. Sketsa Cepat Kurva Menggunakan Diagram Tangga Redoks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di laboratorium industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membangun sketsa kurva titrasi redoks secara cepat memakai batas penyangga redoks pada 10%, 50%, 90%, 110%, dan 200% <em>V</em><sub>TE</sub>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Titik jangkar penyangga analit: <em>E</em>°<sub>1</sub> ± 0,05916/<em>n</em><sub>1</sub> pada 10% dan 90% <em>V</em><sub>TE</sub></li>
+    <li>Titik jangkar penyangga titran: <em>E</em>°<sub>2</sub> − 0,05916/<em>n</em><sub>2</sub> pada 110% dan <em>E</em>°<sub>2</sub> pada 200% <em>V</em><sub>TE</sub></li>
+    <li>Penyambungan garis lengkung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di laboratorium industri; kesehatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diagram tangga (ladder diagram), penyangga redoks, titik jangkar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Algoritma 5 titik cepat (contoh Ce<sup>4+</sup> + Fe<sup>2+</sup>, <em>V</em><sub>TE</sub> = 50 mL): plot 10% (5 mL), 50% (25 mL, <em>E</em>°<sub>Fe</sub>), 90% (45 mL), lalu lonjakan vertikal di 50 mL, lanjut 110% (55 mL), dan 200% (100 mL, <em>E</em>°<sub>Ce</sub>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Mengikuti Harvey (2022), untuk sistem Fe<sup>2+</sup>/Ce<sup>4+</sup> dalam HClO<sub>4</sub> (<em>E</em>°<sub>Fe</sub> = 0,767 V; <em>E</em>°<sub>Ce</sub> = 1,70 V): 5 mL = 0,708 V; 45 mL = 0,826 V; 55 mL ≈ 1,66 V; 100 mL = 1,70 V. Latihan: Sketsakan 5 titik jangkar untuk Fe<sup>2+</sup> dititrasi oleh Ce<sup>4+</sup> dalam media H<sub>2</sub>SO<sub>4</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode aproksimasi sketsa untuk perencanaan pemilihan indikator cepat di laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi di laboratorium industri dan kesehatan untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi di laboratorium industri dan kesehatan". Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memudahkan analis memilih indikator sebelum membuat program lembar sebar penuh.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperpanjang garis lurus penyangga terlalu dekat dengan 100% <em>V</em><sub>TE</sub> sehingga melewatkan kelengkungan eksponensial di 98%–99,9%.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</h2></summary>
+<summary><h2>Bab 5: Indikator Redoks: Swatanda, Umum, dan Spesifik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan; Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan; Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait aplikasi di laboratorium industri dan kesehatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas tiga mekanisme utama pendeteksian titik akhir redoks visual, syarat rentang potensial transisi indikator, serta karakteristik ferroin, difenilamin sulfonat, dan kanji.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Tiga Kelas Indikator Titrasi Redoks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di laboratorium industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengklasifikasikan cara penentuan titik akhir visual redoks ke dalam indikator swatanda, indikator umum peka potensial, dan indikator spesifik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi di laboratorium industri dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Indikator swatanda (warna titran berubah drastis saat tereduksi, contoh KMnO<sub>4</sub> ungu ke tak berwarna dan I<sub>2</sub> cokelat-kuning ke tak berwarna)</li>
+    <li>Indikator redoks sejati (berubah warna pada potensial transisi <em>E</em><sub>in</sub>)</li>
+    <li>Indikator spesifik (membentuk kompleks berwarna dengan satu spesi, contoh kanji + I<sub>3</sub><sup>−</sup>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Swatanda (self-indicator), indikator umum, indikator spesifik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk indikator umum: In<sub>ox</sub> + <em>n</em>e<sup>−</sup> ⇌ In<sub>red</sub>, perubahan warna tampak tajam dalam jendela potensial <em>E</em> = <em>E</em>°<sub>in</sub> ± (0,05916/<em>n</em>). Pilih indikator yang <em>E</em>°<sub>in</sub>-nya jatuh tepat di dalam lonjakan vertikal kurva.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Permanganat bertindak sebagai indikator swatanda sehingga tidak memerlukan indikator luar; dikromat memerlukan indikator umum (natrium difenilamin sulfonat); iodometri memakai indikator spesifik kanji. Latihan: Sebutkan satu keunggulan dan satu kelemahan indikator swatanda KMnO<sub>4</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau deteksi visual; deteksi potensiometri dibahas pada Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di laboratorium industri dan kesehatan meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Pada akhir subbab, pembaca sanggup membedakan aplikasi di laboratorium industri dari kesehatan dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok hubungan dasar aplikasi di laboratorium industri pada subbab ini</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi panduan klasifikasi untuk Bab 6–12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di laboratorium industri dan kesehatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (baku primer berkemurnian tinggi membakukan larutan standar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira kanji adalah indikator redoks umum yang berubah warna pada nilai potensial tertentu untuk semua jenis oksidator.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>B. Syarat Rentang Potensial Transisi dan Galat Indikator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di laboratorium industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung kesesuaian antara potensial transisi indikator dan titik ekivalen agar kesalahan titrasi visual minimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di laboratorium industri dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Persamaan Nernst indikator: perubahan rasio [In<sub>red</sub>]/[In<sub>ox</sub>] dari 10:1 ke 1:10 membutuhkan perubahan potensial sebesar 2 × (0,05916/<em>n</em>) = 0,118/<em>n</em> V</li>
+    <li>Peran blanko indikator untuk mengoreksi konsumsi titran kecil oleh indikator sendiri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>E</em><sub>in</sub> ± 0,05916/<em>n</em>, blanko indikator, kesalahan titrasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bila <em>E</em>°<sub>in</sub> terlampau dekat dengan <em>E</em>°<sub>analit</sub>, indikator berubah terlalu dini (galat negatif). Bila terlampau dekat dengan <em>E</em>°<sub>titran</sub>, indikator berubah terlalu lambat (galat positif).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk titrasi Fe<sup>2+</sup> dengan Ce<sup>4+</sup> (lonjakan 0,90–1,35 V), ferroin (<em>E</em>° = +1,06 V, rentang 1,00–1,12 V) berada tepat di tengah lonjakan sehingga sangat ideal. Latihan: Hitung lebar rentang transisi warna indikator dua elektron (<em>n</em> = 2) pada suhu 25 °C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung koreksi aktivitas koefisien untuk indikator organik besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan prinsip kurva Bab 4 langsung pada seleksi bahan kimia laboratorium.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di laboratorium industri dan kesehatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fenolftalein dan metil oranye adalah indikator asam-basa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menambahkan terlalu banyak tetes indikator organik pekat sehingga jumlah titran yang habis mengoksidasi indikator menjadi galat positif signifikan.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 19.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>C. Ferroin (Kompleks Besi(II)-1,10-fenantrolina)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di laboratorium industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan struktur, perubahan warna tajam, dan penggunaan utama indikator ferroin pada serimetri serta dikromatometri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di laboratorium industri dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kompleks [Fe(phen)<sub>3</sub>]<sup>2+</sup> (merah menyala) teroksidasi menjadi [Fe(phen)<sub>3</sub>]<sup>3+</sup> (biru pucat)</li>
+    <li>Potensial transisi +1,06 V (dalam H<sub>2</sub>SO<sub>4</sub> 1 M)</li>
+    <li>Kestabilan tinggi, reversibilitas cepat, tidak terpengaruh sedikit perubahan pH.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di laboratorium industri dan kesehatan sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di laboratorium industri; kesehatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di laboratorium industri dan kesehatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ferroin, [Fe(phen)<sub>3</sub>]<sup>2+/3+</sup>, <em>E</em>° = +1,06 V.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di laboratorium industri dan kesehatan diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di laboratorium industri dan kesehatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Satu tetes indikator ferroin 0,025 M cukup untuk memberi perubahan warna merah ke biru pucat yang tajam pada volume larutan 50–100 mL.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di laboratorium industri dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada aplikasi di laboratorium industri dan kesehatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di laboratorium industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di laboratorium industri dan kesehatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada serimetri Fe<sup>2+</sup> dengan Ce(SO<sub>4</sub>)<sub>2</sub>, ferroin mengubah warna dari merah jernih ke biru pucat/hampir tak berwarna tepat pada titik ekivalen. Latihan: Mengapa ferroin tidak cocok digunakan untuk titrasi iodimetri (I<sub>2</sub>/I<sup>−</sup>)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait aplikasi di laboratorium industri dan kesehatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup turunan nitroferroin atau metilferroin secara detail.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titrasi blanko mengoreksi kelebihan titran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di laboratorium industri dan kesehatan sebagai bahan mentahnya.</p>
+  <p>Langsung diterapkan pada Bab 8 (dikromatometri) dan Bab 10 (serimetri).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan warna biru pucat ferroin teroksidasi sudah tercapai pada awal reaksi saat melihat sedikit efek pengenceran warna larutan.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 19.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>D. Natrium Difenilamin Sulfonat dan Peran Asam Fosfat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di laboratorium industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan mekanisme oksidasi reversibel difenilamin sulfonat dan kewajiban penambahan asam fosfat pada dikromatometri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perubahan dari tak berwarna (atau hijau akibat Cr<sup>3+</sup>) menjadi ungu-violet pekat</li>
+    <li>Potensial transisi +0,85 V (pH 0)</li>
+    <li>Larut baik dalam air dibanding difenilamin basa</li>
+    <li>Peran H<sub>3</sub>PO<sub>4</sub> menurunkan potensial formal Fe<sup>3+</sup>/Fe<sup>2+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (aplikasi di laboratorium industri; kesehatan) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi di laboratorium industri dan kesehatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Natrium difenilamin sulfonat (Na-DAS), <em>E</em>° = +0,85 V, hijau ke ungu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Karena <em>E</em>° indikator (+0,85 V) agak dekat dengan <em>E</em>° pasangan Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,77 V), penambahan H<sub>3</sub>PO<sub>4</sub> menggeser Fe<sup>3+</sup>/Fe<sup>2+</sup> turun ke ≈ +0,68 V agar titik akhir indikator tepat berhimpit dengan lonjakan TE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di laboratorium industri dan kesehatan yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada penetapan Fe<sup>2+</sup> dengan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> dalam campuran H<sub>2</sub>SO<sub>4</sub>–H<sub>3</sub>PO<sub>4</sub>, warna larutan beralih dari hijau terang ion Cr<sup>3+</sup> menjadi ungu kebiruan pekat dalam satu tetes kelebihan titran. Latihan: Apa yang terjadi jika H<sub>3</sub>PO<sub>4</sub> lupa ditambahkan saat memakai difenilamin sulfonat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau indikator turunan difenilamin paling umum dalam analisis besi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi inti pelaksanaan praktikum dikromatometri di Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan titrasi balik berlebihan dan berharap warna indikator berubah kembali menjadi jernih bila terkena udara atau kelebihan oksidator lama.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 19; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>E. Indikator Kanji pada Iodometri dan Iodimetri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di laboratorium industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerangkan mekanisme pembentukan kompleks inklusi amilosa–triiodida serta aturan waktu penambahan kanji yang benar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di laboratorium industri dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Struktur heliks β-amilosa memerangkap ion I<sub>3</sub><sup>−</sup> membentuk kompleks biru tua intens</li>
+    <li>Sensitivitas sangat tinggi (mendeteksi [I<sub>2</sub>] serendah 2×10<sup>−5</sup> M)</li>
+    <li>Larut dalam air dingin bila memakai kanji larut.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di laboratorium industri dan kesehatan sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Amilosa, kompleks kanji–I<sub>3</sub><sup>−</sup>, biru tua ke tak berwarna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di laboratorium industri dan kesehatan diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di laboratorium industri dan kesehatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Aturan emas iodometri: jangan tambahkan kanji saat konsentrasi iodin masih tinggi (warna cokelat pekat); tunggu hingga warna larutan memudar menjadi kuning jerami pucat, baru tambahkan 1–2 mL kanji lalu lanjutkan sampai biru hilang tepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di laboratorium industri dari awal sampai akhir: rumusan soal, penerapan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati pada aplikasi di laboratorium industri dan kesehatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di laboratorium industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di laboratorium industri dan kesehatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Penambahan kanji terlalu dini pada iodometri menyebabkan kompleks kanji–iodin terikat sangat kuat dan lambat terdisosiasi kembali, menghasilkan warna biru yang lambat hilang (bias positif). Latihan: Sebutkan mengapa larutan sampel iodometri tidak boleh dipanaskan setelah kanji ditambahkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di laboratorium industri dan kesehatan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas kompleks kanji dalam sistem air; ekstraksi pelarut organik (CCl<sub>4</sub>/CHCl<sub>3</sub>) diulas singkat sebagai pembanding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi di laboratorium industri dan kesehatan untuk dipakai pada bab berikutnya, "Studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di laboratorium industri dan kesehatan sebagai bahan mentahnya.</p>
+  <p>Menjadi prosedur wajib pada Bab 11, 12, dan 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan kanji pada suhu larutan masih panas (lebih dari 50 °C) sehingga kepekaan warna biru menurun drastis dan kompleks terurai.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</h2></summary>
+<summary><h2>Bab 6: Permanganometri: Prinsip, Persiapan, dan Standardisasi KMnO4</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan; Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan; Pertanyaan terbuka terkait aplikasi di laboratorium industri dan kesehatan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas kimiawi kalium permanganat sebagai titran oksidator kuat, ketidakstabilan larutannya, pengasaman bebas klorida, serta standardisasi memakai natrium oksalat atau garam Mohr.</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Sifat Kimia KMnO4 dalam Suasana Asam, Netral, dan Basa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aplikasi di laboratorium industri dari kesehatan dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata.</p>
+  <p>Membedakan produk reduksi permanganat dan jumlah elektron yang terlibat pada tiga rezim keasaman larutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi di laboratorium industri dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Asam kuat (H<sub>2</sub>SO<sub>4</sub>): MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> + 5 e<sup>−</sup> → Mn<sup>2+</sup> (tak berwarna, <em>E</em>° = +1,51 V)</li>
+    <li>Netral/basa lemah: MnO<sub>4</sub><sup>−</sup> + 2 H<sub>2</sub>O + 3 e<sup>−</sup> → MnO<sub>2</sub>(s) (endapan cokelat tua)</li>
+    <li>Basa sangat kuat: MnO<sub>4</sub><sup>−</sup> + e<sup>−</sup> → MnO<sub>4</sub><sup>2−</sup> (hijau).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (aplikasi di laboratorium industri; kesehatan) diurai lebih dulu, sebab kekeliruan pada studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>MnO<sub>4</sub><sup>−</sup>, Mn<sup>2+</sup>, MnO<sub>2</sub>(s), autokatalisis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sebagian besar analisis volumetri kuantitatif memakai suasana asam sulfat karena menghasilkan satu produk tunggal terlarut dan perubahan warna ungu-ke-tak-berwarna paling tajam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Saat menitrasi ion oksalat dalam suasana asam kurang pekat, endapan cokelat MnO<sub>2</sub> dapat muncul dan mengotori dinding Erlenmeyer sehingga stoikiometri melenceng dari <em>n</em> = 5. Latihan: Tentukan perubahan bilangan oksidasi atom Mn pada ketiga suasana di atas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada permanganometri asam; aplikasi netral (analisis sulfida/fenol tertentu) hanya disinggung singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di laboratorium industri dan kesehatan meletakkan bekal bagi seluruh rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di laboratorium industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di laboratorium industri pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; kerangka kerja terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di laboratorium industri dan kesehatan sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di laboratorium industri dan kesehatan diringkas oleh pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di laboratorium industri dan kesehatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di laboratorium industri dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada aplikasi di laboratorium industri dan kesehatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di laboratorium industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di laboratorium industri dan kesehatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Ruang subbab sebelumnya ("Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di laboratorium industri dan kesehatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di laboratorium industri dan kesehatan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di laboratorium industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di laboratorium industri dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di laboratorium industri dan kesehatan dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di laboratorium industri; kesehatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di laboratorium industri dan kesehatan bertumpu pada pakem kelompok ini: buret dan labu takar harus terkalibrasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di laboratorium industri dan kesehatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata diambil kasus yang memuat aplikasi di laboratorium industri, lalu aplikasi di laboratorium industri dan kesehatan dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di laboratorium industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di laboratorium industri dan kesehatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar operasional seluruh Bab 7 dan Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di laboratorium industri dan kesehatan, kekeliruan khas pembaca adalah tertukar antara aplikasi di laboratorium industri dan kesehatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira semua reaksi KMnO<sub>4</sub> selalu menghasilkan ion Mn<sup>2+</sup> tanpa memperhatikan ketersediaan H<sup>+</sup> berlebih selama titrasi.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>B. Mengapa KMnO4 Bukan Standar Primer dan Prosedur Pembuatannya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di laboratorium industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan penyebab dekomposisi spontan larutan permanganat serta langkah penyiapan larutan kerja yang stabil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi di laboratorium industri dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengotor MnO<sub>2</sub> dalam kristal teknis</li>
+    <li>Autodekomposisi 4 MnO<sub>4</sub><sup>−</sup> + 2 H<sub>2</sub>O → 4 MnO<sub>2</sub>(s) + 3 O<sub>2</sub>(g) + 4 OH<sup>−</sup> yang dikatalisis oleh cahaya, panas, dan MnO<sub>2</sub> sendiri</li>
+    <li>Pendidihan larutan, penyaringan lewat kaca masir (bukan kertas saring!), penyimpanan botol gelap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di laboratorium industri dan kesehatan, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (aplikasi di laboratorium industri; kesehatan) diurai lebih dulu, sebab kekeliruan pada studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bukan standar primer, kaca masir (sintered glass), botol amber.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di laboratorium industri dan kesehatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Prosedur stabilisasi: larutkan KMnO<sub>4</sub> → panaskan mendekati mendidih 1 jam → biarkan dingin semalam → saring endapan MnO<sub>2</sub> memakai filter kaca masir/asbes → simpan dalam botol gelap tertutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata yang memuat aplikasi di laboratorium industri: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada aplikasi di laboratorium industri dan kesehatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di laboratorium industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di laboratorium industri dan kesehatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Larutan KMnO<sub>4</sub> yang disaring lewat kertas saring biasa langsung mengalami penurunan konsentrasi karena kertas selulosa mereduksi permanganat menjadi endapan MnO<sub>2</sub> baru. Latihan: Mengapa larutan KMnO<sub>4</sub> tetap perlu distandardisasi ulang bila disimpan lebih dari 1–2 minggu?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup metode pemurnian ulang kristal KMnO<sub>4</sub> tingkat ultrapure.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di laboratorium industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di laboratorium industri dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di laboratorium industri dan kesehatan sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di laboratorium industri dan kesehatan diringkas oleh pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di laboratorium industri dan kesehatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di laboratorium industri dari awal sampai akhir: rumusan soal, penerapan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati pada aplikasi di laboratorium industri dan kesehatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di laboratorium industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di laboratorium industri dan kesehatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di laboratorium industri dan kesehatan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi di laboratorium industri dan kesehatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di laboratorium industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di laboratorium industri dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di laboratorium industri dan kesehatan sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Istilah penyusunnya — aplikasi di laboratorium industri; kesehatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di laboratorium industri dan kesehatan diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di laboratorium industri dan kesehatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di laboratorium industri dari awal sampai akhir: rumusan soal, penerapan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator pada aplikasi di laboratorium industri dan kesehatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di laboratorium industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di laboratorium industri dan kesehatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di laboratorium industri dan kesehatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di laboratorium industri dan kesehatan sebagai bahan mentahnya.</p>
+  <p>Menjelaskan prasyarat penyiapan titran sebelum standardisasi di Subbab 6.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di laboratorium industri dan kesehatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem baku primer berkemurnian tinggi membakukan larutan standar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menimbang KMnO<sub>4</sub> secara analitik lalu melarutkannya di labu ukur untuk langsung dipakai sebagai larutan standar tanpa standardisasi.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi di laboratorium industri dan kesehatan</h3></summary>
+  <summary><h3>C. Masalah Asam Klorida (Cl−) dan Reagen Zimmermann-Reinhardt</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di laboratorium industri dan kesehatan secara tepat dalam rangkaian studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan aplikasi di laboratorium industri dari kesehatan dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata.</p>
+  <p>Mencegah oksidasi ion klorida menjadi gas klorin saat sampel besi harus dilarutkan dalam HCl.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di laboratorium industri dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata</li>
-    <li>Pokok kesehatan pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kedekatan potensial MnO<sub>4</sub><sup>−</sup>/Mn<sup>2+</sup> (+1,51 V) dan Cl<sub>2</sub>/Cl<sup>−</sup> (+1,36 V)</li>
+    <li>Oksidasi Cl<sup>−</sup> yang diinduksi oleh reaksi cepat MnO<sub>4</sub><sup>−</sup> + Fe<sup>2+</sup></li>
+    <li>Komposisi reagen pencegah Zimmermann-Reinhardt (MnSO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub>, H<sub>3</sub>PO<sub>4</sub>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di laboratorium industri dan kesehatan dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (aplikasi di laboratorium industri; kesehatan) diurai lebih dulu, sebab kekeliruan pada studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Oksidasi induksi Cl<sup>−</sup>, reagen Zimmermann-Reinhardt (Z-R).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di laboratorium industri dan kesehatan bertumpu pada pakem kelompok ini: baku primer berkemurnian tinggi membakukan larutan standar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di laboratorium industri dan kesehatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tiga fungsi komponen Z-R: (1) MnSO<sub>4</sub> menurunkan potensial efektif MnO<sub>4</sub><sup>−</sup>/Mn<sup>2+</sup> sehingga terlalu lemah mengoksidasi Cl<sup>−</sup>; (2) H<sub>3</sub>PO<sub>4</sub> mengkompleks Fe<sup>3+</sup> menjadi tak berwarna dan menurunkan potensial Fe<sup>3+</sup>/Fe<sup>2+</sup>; (3) H<sub>2</sub>SO<sub>4</sub> menjaga keasaman kuat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata diambil kasus yang memuat aplikasi di laboratorium industri, lalu aplikasi di laboratorium industri dan kesehatan dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di laboratorium industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di laboratorium industri dan kesehatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tanpa penambahan Z-R, titrasi Fe<sup>2+</sup> dalam medium HCl dengan KMnO<sub>4</sub> mengonsumsi titran berlebih akibat reaksi samping Cl<sup>−</sup> dan tercium bau klorin tajam (bias positif). Latihan: Sebutkan mengapa H<sub>2</sub>SO<sub>4</sub> selalu dipilih sebagai pengasam utama permanganometri bila sampel memungkinkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di laboratorium industri dan kesehatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pencegahan galat klorida dalam permanganometri besi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi di laboratorium industri dan kesehatan" sebagai bekal masuk; tanpa bekal itu, aplikasi di laboratorium industri dan kesehatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata untuk dipakai pada bab berikutnya, "Teknik analisis terkait titrasi redoks (permanganometri: KMnO4". Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan studi kasus: aplikasi di laboratorium industri dan kesehatan pada sistem nyata dengan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi rujukan penting saat membandingkan permanganometri dan dikromatometri (Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bau klorin tipis hanya berasal dari uap HCl biasa dan tidak memengaruhi akurasi volume permanganat.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Standardisasi KMnO4 dengan Natrium Oksalat (Na2C2O4)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melaksanakan prosedur standardisasi KMnO<sub>4</sub> menggunakan standar primer natrium oksalat beserta perhitungan stoikiometri 2:5.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kemurnian tinggi Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> (<em>M</em><sub>r</sub> = 134,00 g/mol)</li>
+    <li>Reaksi 2 MnO<sub>4</sub><sup>−</sup> + 5 C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 16 H<sup>+</sup> → 2 Mn<sup>2+</sup> + 10 CO<sub>2</sub> + 8 H<sub>2</sub>O</li>
+    <li>Pemanasan 60–80 °C</li>
+    <li>Sifat autokatalitik ion Mn<sup>2+</sup></li>
+    <li>Pengamatan tetes pertama lambat lalu cepat.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>, rasio 2:5, autokatalisis Mn<sup>2+</sup>, 60–80 °C.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumus konsentrasi: <em>c</em>(KMnO<sub>4</sub>) = [2 × (<em>m</em><sub>Na2C2O4</sub> / 134,00)] / [5 × <em>V</em><sub>KMnO4</sub>(L)]. Jangan melampaui suhu 85–90 °C agar asam oksalat tidak terdekomposisi menjadi CO + CO<sub>2</sub> + H<sub>2</sub>O.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 0,2010 g Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> (1,500 mmol) membutuhkan 30,00 mL KMnO<sub>4</sub>. Mol KMnO<sub>4</sub> = (2/5) × 1,500 = 0,6000 mmol, sehingga molaritas KMnO<sub>4</sub> = 0,6000 / 30,00 = 0,02000 M (0,1000 N). Latihan: Hitung molaritas KMnO<sub>4</sub> bila 0,1675 g Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> menghabiskan 24,50 mL titran.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur mengacu pada metode klasik Fowler–Bright (penambahan sebagian besar titran cepat pada suhu ruang lalu pemanasan) atau pemanasan terkendali 60–80 °C.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi tolok ukur standardisasi seluruh aplikasi Bab 7 dan Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan KMnO<sub>4</sub> kedua kalinya terlalu cepat saat warna tetes pertama belum hilang, sehingga mengira titik akhir sudah tercapai padahal reaksi awal belum terkatalisis Mn<sup>2+</sup>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Standardisasi Alternatif dengan Garam Mohr dan Pembacaan Meniskus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan garam Mohr sebagai alternatif standardisasi suhu ruang serta mengatasi kesulitan pembacaan meniskus larutan ungu pekat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Garam Mohr Fe(NH<sub>4</sub>)<sub>2</sub>(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O (<em>M</em><sub>r</sub> = 392,14 g/mol, lebih tahan oksidasi udara dibanding FeSO<sub>4</sub>)</li>
+    <li>Reaksi 1:5 pada suhu ruang tanpa pemanasan</li>
+    <li>Teknik membaca meniskus bagian atas (top meniscus) dengan latar belakang putih.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garam Mohr, <em>M</em><sub>r</sub> = 392,14 g/mol, meniskus atas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Karena larutan KMnO<sub>4</sub> sangat gelap sehingga garis bawah meniskus tak tampak, baca selalu posisi permukaan atas cairan secara konsisten pada posisi nol dan akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 0,9804 g garam Mohr (2,500 mmol Fe<sup>2+</sup>) dilarutkan dalam H<sub>2</sub>SO<sub>4</sub> encer dan dititrasi suhu ruang oleh 25,00 mL KMnO<sub>4</sub>. Mol KMnO<sub>4</sub> = 2,500 / 5 = 0,5000 mmol, sehingga konsentrasi = 0,02000 M. Latihan: Sebutkan satu kelebihan dan satu keterbatasan garam Mohr dibanding Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Garam Mohr komersial yang sudah menguning teroksidasi sebagian tidak boleh dipakai sebagai standar primer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi solusi cepat untuk analisis di laboratorium pendidikan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur pembacaan meniskus atas saat awal dan mencoba menerka meniskus bawah saat akhir sehingga menimbulkan galat paralaks sistematis.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik analisis terkait titrasi redoks (permanganometri: KMnO4</h2></summary>
+<summary><h2>Bab 7: Aplikasi Langsung dan Balik Permanganometri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4; Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata; Salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait titrasi redoks (permanganometri: KMnO4 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memaparkan penerapan praktis titrasi permanganometri pada penetapan ion besi(II), kalsium via endapan oksalat, serta reaksi balik untuk zat organik tertentu.</p>
 
   <details>
-  <summary><h3>A. Pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Penetapan Ion Besi(II) dengan KMnO4</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai titrasi redoks (permanganometri: KMnO4 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan kadar besi(II) dalam garam atau tablet suplemen secara langsung memakai titran permanganat standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian titrasi redoks (permanganometri: KMnO4 dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Reaksi MnO<sub>4</sub><sup>−</sup> + 5 Fe<sup>2+</sup> + 8 H<sup>+</sup> → Mn<sup>2+</sup> + 5 Fe<sup>3+</sup> + 4 H<sub>2</sub>O</li>
+    <li>Suasana H<sub>2</sub>SO<sub>4</sub> 0,5–1 M</li>
+    <li>Warna akhir merah muda pucat bertahan 30 detik</li>
+    <li>Ketiadaan gangguan eksipien tablet non-pereduksi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titrasi redoks (permanganometri: KMnO4, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (titrasi redoks (permanganometri: KMnO4) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait titrasi redoks (permanganometri: KMnO4 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fe<sup>2+</sup>, rasio 1:5, merah muda pucat persisten.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titrasi redoks (permanganometri: KMnO4.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Massa Fe = 5 × <em>c</em><sub>KMnO4</sub> × <em>V</em><sub>KMnO4</sub>(L) × 55,845 g. Pastikan larutan tidak terlalu panas agar Fe<sup>2+</sup> tidak teroksidasi udara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait titrasi redoks (permanganometri: KMnO4 yang memuat titrasi redoks (permanganometri: KMnO4: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada titrasi redoks (permanganometri: KMnO4 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titrasi redoks (permanganometri: KMnO4 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Satu tablet FeSO<sub>4</sub> dilarutkan dalam H<sub>2</sub>SO<sub>4</sub> dan membutuhkan 19,80 mL KMnO<sub>4</sub> 0,0200 M (0,3960 mmol MnO<sub>4</sub><sup>−</sup>). Mol Fe<sup>2+</sup> = 5 × 0,3960 = 1,980 mmol (110,6 mg Fe). Latihan: Hitung massa FeSO<sub>4</sub>·7H<sub>2</sub>O setara dari hasil 110,6 mg Fe tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait titrasi redoks (permanganometri: KMnO4 dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menetapkan besi dalam bentuk Fe<sup>2+</sup>; besi total membutuhkan pra-reduksi (Bab 3).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titrasi redoks (permanganometri: KMnO4 meletakkan bekal bagi seluruh rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titrasi redoks (permanganometri: KMnO4 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Pokok hubungan dasar titrasi redoks (permanganometri: KMnO4 pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titrasi redoks (permanganometri: KMnO4 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (titrasi redoks (permanganometri: KMnO4) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait titrasi redoks (permanganometri: KMnO4 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titrasi redoks (permanganometri: KMnO4 diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titrasi redoks (permanganometri: KMnO4 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titrasi redoks (permanganometri: KMnO4 dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada titrasi redoks (permanganometri: KMnO4, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titrasi redoks (permanganometri: KMnO4 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titrasi redoks (permanganometri: KMnO4 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titrasi redoks (permanganometri: KMnO4 sebagai bahan mentahnya.</p>
+  <p>Melengkapi studi kasus besi komparatif di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada titrasi redoks (permanganometri: KMnO4 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira warna merah muda yang memudar setelah 10 detik sudah berarti titik akhir sejati tanpa mengecek adanya reaksi lambat sisa organik atau Fe<sup>2+</sup>.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata</h3></summary>
+  <summary><h3>B. Penetapan Kalsium Tak Langsung melalui Endapan CaC2O4</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titrasi redoks (permanganometri: KMnO4 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengukur kadar Ca<sup>2+</sup> dalam susu, batu kapur, atau serum secara tak langsung dengan mengendapkan kalsium oksalat lalu menitrasi ion oksalatnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengendapan Ca<sup>2+</sup> + C<sub>2</sub>O<sub>4</sub><sup>2−</sup> → CaC<sub>2</sub>O<sub>4</sub>(s) pada pH agak basa/buffer</li>
+    <li>Pencucian endapan bebas oksalat berlebih</li>
+    <li>Pelarutan kembali dalam H<sub>2</sub>SO<sub>4</sub> panas menghasilkan H<sub>2</sub>C<sub>2</sub>O<sub>4</sub></li>
+    <li>Titrasi dengan KMnO<sub>4</sub> standar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titrasi redoks (permanganometri: KMnO4 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Pembaca dikenalkan pada kosakata pokoknya — titrasi redoks (permanganometri: KMnO4 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait titrasi redoks (permanganometri: KMnO4, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CaC<sub>2</sub>O<sub>4</sub>(s), rasio 5 Ca : 2 MnO<sub>4</sub><sup>−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titrasi redoks (permanganometri: KMnO4 diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titrasi redoks (permanganometri: KMnO4 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Karena 1 mol Ca<sup>2+</sup> mengendapkan 1 mol C<sub>2</sub>O<sub>4</sub><sup>2−</sup> dan 5 mol C<sub>2</sub>O<sub>4</sub><sup>2−</sup> bereaksi dengan 2 mol MnO<sub>4</sub><sup>−</sup>, maka mol Ca<sup>2+</sup> = (5/2) × mol MnO<sub>4</sub><sup>−</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titrasi redoks (permanganometri: KMnO4 dari awal sampai akhir: rumusan soal, penerapan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati pada titrasi redoks (permanganometri: KMnO4, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titrasi redoks (permanganometri: KMnO4 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titrasi redoks (permanganometri: KMnO4 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Endapan CaC<sub>2</sub>O<sub>4</sub> dari 50,0 mL sampel air dilarutkan dalam H<sub>2</sub>SO<sub>4</sub> panas lalu dititrasi oleh 16,00 mL KMnO<sub>4</sub> 0,0200 M (0,3200 mmol). Mol Ca<sup>2+</sup> = (5/2) × 0,3200 = 0,8000 mmol (32,06 mg Ca). Latihan: Sebutkan akibat pada hasil akhir jika pencucian endapan CaC<sub>2</sub>O<sub>4</sub> kurang bersih dari sisa amonium oksalat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4") dan subbab berikutnya ("Salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemisahan kalsium dari ion Mg<sup>2+</sup> tinggi secara kompleksometri (dibahas di Buku 15).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titrasi redoks (permanganometri: KMnO4 sebagai bahan mentahnya.</p>
+  <p>Menunjukkan strategi kreatif memanfaatkan titrasi redoks untuk analit non-redoks (Ca<sup>2+</sup>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada titrasi redoks (permanganometri: KMnO4 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan air cucian biasa yang terlalu banyak sehingga sedikit endapan CaC<sub>2</sub>O<sub>4</sub> ikut larut kembali dan menimbulkan bias negatif.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>C. Penetapan Nitrit (NO2−) secara Titrasi Balik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titrasi redoks (permanganometri: KMnO4 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan metode titrasi balik permanganat untuk menetapkan ion nitrit tanpa kehilangan gas NO/NO<sub>2</sub> akibat pengasaman langsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4 dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; kerangka kerja terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penambahan sampel nitrit ke dalam larutan KMnO<sub>4</sub> asam berlebih terukur (menghindari penguapan HNO<sub>2</sub>)</li>
+    <li>Reaksi 2 MnO<sub>4</sub><sup>−</sup> + 5 NO<sub>2</sub><sup>−</sup> + 6 H<sup>+</sup> → 2 Mn<sup>2+</sup> + 5 NO<sub>3</sub><sup>−</sup> + 3 H<sub>2</sub>O</li>
+    <li>Titrasi sisa KMnO<sub>4</sub> dengan oksalat atau Fe<sup>2+</sup> standar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titrasi redoks (permanganometri: KMnO4 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (titrasi redoks (permanganometri: KMnO4) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait titrasi redoks (permanganometri: KMnO4 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>NO<sub>2</sub><sup>−</sup>, kehilangan HNO<sub>2</sub> volatil, titrasi balik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titrasi redoks (permanganometri: KMnO4 diringkas oleh pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titrasi redoks (permanganometri: KMnO4 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Mol NO<sub>2</sub><sup>−</sup> = (5/2) × (<em>n</em><sub>MnO4−,awal</sub> − <em>n</em><sub>MnO4−,sisa</sub>). Urutan pencampuran krusial: masukkan sampel ke dalam oksidator asam, bukan sebaliknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titrasi redoks (permanganometri: KMnO4 dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada titrasi redoks (permanganometri: KMnO4, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titrasi redoks (permanganometri: KMnO4 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titrasi redoks (permanganometri: KMnO4 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sampel nitrit dituangkan ke 40,00 mL KMnO<sub>4</sub> 0,0200 M (0,800 mmol). Sisa KMnO<sub>4</sub> memerlukan 10,00 mL Fe<sup>2+</sup> 0,1000 M (setara 0,200 mmol MnO<sub>4</sub><sup>−</sup>). Maka KMnO<sub>4</sub> bereaksi = 0,600 mmol dan mol NO<sub>2</sub><sup>−</sup> = (5/2)×0,600 = 1,500 mmol. Latihan: Mengapa menitrasi nitrit langsung dengan KMnO<sub>4</sub> dalam asam menghasilkan kadar terlalu rendah?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait titrasi redoks (permanganometri: KMnO4 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengulas sampel air/pengawet daging sederhana tanpa gangguan sulfida tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titrasi redoks (permanganometri: KMnO4 sebagai bahan mentahnya.</p>
+  <p>Menerapkan strategi titrasi balik yang selaras dengan konsep Buku 13 Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada titrasi redoks (permanganometri: KMnO4 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titrasi blanko mengoreksi kelebihan titran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengasamkan larutan sampel nitrit dalam Erlenmeyer terbuka selama beberapa menit sebelum menambahkan KMnO<sub>4</sub> sehingga gas oksida nitrogen kabur.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>D. Indeks Permanganat (Zat Organik Air) sebagai Aplikasi Lingkungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titrasi redoks (permanganometri: KMnO4 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami konsep penentuan kebutuhan oksigen kimiawi ringan menggunakan KMnO<sub>4</sub> dalam pengujian mutu air bersih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4 dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Oksidasi bahan organik mudah terurai oleh KMnO<sub>4</sub> asam encer panas selama tepat 10 menit</li>
+    <li>Titrasi balik sisa KMnO<sub>4</sub> memakai asam oksalat standar</li>
+    <li>Satuan baku mg KMnO<sub>4</sub>/L.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titrasi redoks (permanganometri: KMnO4, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — titrasi redoks (permanganometri: KMnO4 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Indeks permanganat (PV), mg KMnO<sub>4</sub>/L, waktu pendidihan standar 10 menit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titrasi redoks (permanganometri: KMnO4.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hasil dinyatakan sebagai massa KMnO<sub>4</sub> (mg) yang habis dipakai untuk mengoksidasi bahan organik per liter sampel air setelah dikoreksi blanko air suling.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait titrasi redoks (permanganometri: KMnO4 yang memuat titrasi redoks (permanganometri: KMnO4: diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada titrasi redoks (permanganometri: KMnO4 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titrasi redoks (permanganometri: KMnO4 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika 100 mL sampel air setelah pendidihan 10 menit mengonsumsi 1,20 mL KMnO<sub>4</sub> 0,0020 M bersih (2,40×10<sup>−3</sup> mmol = 0,379 mg), maka indeks permanganatnya 3,79 mg KMnO<sub>4</sub>/L. Latihan: Mengapa metode indeks permanganat tidak dapat menggantikan COD dikromat untuk air limbah industri berat?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengantar prinsip; metode COD dikromat lengkap dibahas pada Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan titrasi redoks (permanganometri: KMnO4</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titrasi redoks (permanganometri: KMnO4 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan titrasi redoks (permanganometri: KMnO4 dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — titrasi redoks (permanganometri: KMnO4 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait titrasi redoks (permanganometri: KMnO4 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait titrasi redoks (permanganometri: KMnO4 dengan pakem buret dan labu takar harus terkalibrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 7 permanganat dengan analisis lingkungan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada titrasi redoks (permanganometri: KMnO4, kekeliruan khas pembaca adalah tertukar antara titrasi redoks (permanganometri: KMnO4 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengubah lama waktu pemanasan sesuka hati sehingga jumlah zat organik yang teroksidasi tidak sebanding dengan standar.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; standar mutu air minum.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>E. Ringkasan Kelebihan dan Keterbatasan Permanganometri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai titrasi redoks (permanganometri: KMnO4 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menilai secara objektif kapan permanganometri menjadi pilihan utama dibanding dikromatometri atau serimetri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam titrasi redoks (permanganometri: KMnO4 dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kelebihan: swatanda (murah, tanpa indikator luar), oksidator sangat kuat (+1,51 V), tersedia luas. Keterbatasan: bukan standar primer, tidak stabil lama, sulit baca meniskus, terganggu ion Cl<sup>−</sup>, bereaksi lambat dengan beberapa analit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Pembaca dikenalkan pada kosakata pokoknya — titrasi redoks (permanganometri: KMnO4 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait titrasi redoks (permanganometri: KMnO4, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Analisis untung-rugi metode, pilihan oksidator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan permanganometri untuk analisis cepat H<sub>2</sub>O<sub>2</sub>, Fe<sup>2+</sup> dalam H<sub>2</sub>SO<sub>4</sub>, atau kalsium oksalat; alihkan ke dikromatometri atau serimetri bila matriks sampel sarat ion Cl<sup>−</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Air limbah payau tinggi klorida (Cl<sup>−</sup>) lebih cocok dianalisis memakai K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> atau Ce<sup>4+</sup> dibanding KMnO<sub>4</sub>. Latihan: Sebutkan 3 alasan utama K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> sering menggantikan KMnO<sub>4</sub> dalam analisis rutin bijih besi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkasan komparatif dasar sebelum masuk ke dikromatometri Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait titrasi redoks (permanganometri: KMnO4 untuk dipakai pada bab berikutnya, "Cerimetri)". Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait titrasi redoks (permanganometri: KMnO4 dengan pakem buret dan labu takar harus terkalibrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan dasar perbandingan metode di Bab 8 dan Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan permanganometri pada semua sampel industri tanpa mengecek kandungan klorida dan kestabilan titran.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Cerimetri)</h2></summary>
+<summary><h2>Bab 8: Dikromatometri: Prinsip dan Keunggulan K2Cr2O7</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian cerimetri) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar cerimetri); Mekanisme cerimetri) langkah demi langkah; Batas keabsahan dan kegagalan model cerimetri). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cerimetri) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan kimiawi kalium dikromat sebagai oksidator standar primer yang tahan terhadap ion klorida, metode indikator internalnya, serta perbandingan langsung dengan permanganat.</p>
 
   <details>
-  <summary><h3>A. Pengertian cerimetri) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Sifat Kimia K2Cr2O7 sebagai Standar Primer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian cerimetri). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cerimetri) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan empat keunggulan utama K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> sebagai titran oksidator standar primer dibandingkan KMnO<sub>4</sub>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian cerimetri) dalam cerimetri)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Setengah-reaksi Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> + 6 e<sup>−</sup> → 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O (<em>E</em>° = +1,33 V)</li>
+    <li>Kemurnian tinggi dan mudah dikeringkan pada 110–150 °C</li>
+    <li>Larutan berair stabil bertahun-tahun bahkan saat dididihkan</li>
+    <li>Tidak mengoksidasi Cl<sup>−</sup> dalam HCl encer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerimetri), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> (<em>M</em><sub>r</sub> = 294,18 g/mol), <em>n</em> = 6, standar primer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerimetri).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerimetri), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pembuatan larutan standar langsung: timbang teliti massa K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> kering → larutkan dan encerkan tepat ke tanda batas labu ukur. Molaritas dihitung langsung tanpa standardisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cerimetri) yang memuat cerimetri): diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada cerimetri) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerimetri) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerimetri), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Menimbang tepat 1,4709 g K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> dalam labu ukur 500,0 mL menghasilkan larutan standar primer 0,01000 M (0,06000 N). Latihan: Hitung massa K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> untuk membuat 250,0 mL larutan 0,1000 N (<em>n</em> = 6).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Catatan keselamatan: Cr(VI) bersifat karsinogenik sehingga penanganan dan limbah wajib mengikuti protokol B3 ketat (Bab 19).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cerimetri) meletakkan bekal bagi seluruh rangkaian cerimetri). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar cerimetri)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam cerimetri)</li>
-    <li>Pokok hubungan dasar cerimetri) pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — buret dan labu takar harus terkalibrasi. Pembaca dikenalkan pada kosakata pokoknya — cerimetri) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cerimetri), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: fenolftalein dan metil oranye adalah indikator asam-basa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cerimetri) diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem baku primer berkemurnian tinggi membakukan larutan standar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian cerimetri) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme cerimetri) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian cerimetri) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme cerimetri) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan cerimetri) dengan pakem titrasi blanko mengoreksi kelebihan titran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar operasional aplikasi dikromatometri di Bab 9 dan Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cerimetri), kekeliruan khas pembaca adalah tertukar antara cerimetri) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan standardisasi K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> terhadap KMnO<sub>4</sub> yang justru bukan standar primer sehingga memperburuk akurasi.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme cerimetri) langkah demi langkah</h3></summary>
+  <summary><h3>B. Mengapa K2Cr2O7 Tidak Dapat Menjadi Indikator Swatanda?</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan kebutuhan indikator redoks internal pada dikromatometri akibat warna ion Cr<sup>3+</sup> hijau yang menutupi warna jingga titran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme cerimetri) langkah demi langkah dalam cerimetri)</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Ion Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> berwarna jingga tidak sepekat MnO<sub>4</sub><sup>−</sup> ungu</li>
+    <li>Hasil reduksinya (Cr<sup>3+</sup>) berwarna hijau tua sehingga tetes pertama kelebihan dikromat sulit dibedakan secara visual</li>
+    <li>Pemakaian Na-DAS atau ferroin.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jingga Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>, hijau Cr<sup>3+</sup>, natrium difenilamin sulfonat, ferroin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Dalam campuran H<sub>2</sub>SO<sub>4</sub> dan H<sub>3</sub>PO<sub>4</sub>, indikator Na-DAS berubah tajam dari hijau ion Cr<sup>3+</sup> menjadi biru-violet pekat saat terjadi kelebihan satu tetes K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cerimetri) diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ketika menitrasi 25 mL Fe<sup>2+</sup> 0,10 M dengan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> tanpa indikator, perubahan warna bertahap dari hijau muda menjadi hijau kecokelatan sangat kabur untuk dibaca. Latihan: Sebutkan mengapa ferroin juga bisa digunakan pada dikromatometri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cerimetri). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cerimetri)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup metode indikator eksternal kuno kalium ferisianida (uji tetes porselen).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan cerimetri) dengan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan langsung materi indikator Bab 5.D ke dalam prosedur nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cerimetri), kekeliruan khas pembaca adalah tertukar antara cerimetri) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyangka warna hijau larutan selama titrasi dikromatometri adalah warna indikator yang bereaksi dini, padahal itu warna alami ion Cr<sup>3+</sup>.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model cerimetri)</h3></summary>
+  <summary><h3>C. Ketahanan terhadap Klorida (HCl) dan Reaksi Utama Fe2+</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa dikromatometri menjadi metode rujukan untuk penetapan besi dalam bijih yang dilarutkan dengan HCl pekat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam cerimetri)</li>
-    <li>Pokok kegagalan model cerimetri) pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Nilai <em>E</em>° Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (+1,33 V) berada di bawah Cl<sub>2</sub>/Cl<sup>−</sup> (+1,36 V)</li>
+    <li>Keamanan titrasi di dalam HCl 1–2 M tanpa bahaya oksidasi klorida</li>
+    <li>Reaksi stoikiometri 1 Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> : 6 Fe<sup>2+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio 1:6, HCl 1–2 M, bebas oksidasi Cl<sup>−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Mol Fe<sup>2+</sup> = 6 × <em>c</em><sub>K2Cr2O7</sub> × <em>V</em><sub>K2Cr2O7</sub>(L). Karena HCl tidak teroksidasi, pelarutan bijih besi dalam HCl panas dapat dilanjutkan langsung setelah reduksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cerimetri) diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Larutan sampel besi dalam HCl 1,5 M membutuhkan 21,50 mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,01667 M (0,3584 mmol Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>). Mol Fe<sup>2+</sup> = 6 × 0,3584 = 2,150 mmol (120,1 mg Fe). Latihan: Bandingkan jumlah elektron per mol antara KMnO<sub>4</sub> dan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> dalam suasana asam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cerimetri). Ruang subbab sebelumnya ("Mekanisme cerimetri) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsentrasi HCl ekstrem (lebih dari 6 M pekat) tetap dapat sedikit menurunkan kestabilan potensial dikromat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cerimetri) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan cerimetri) dengan pakem buret dan labu takar harus terkalibrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai cerimetri)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cerimetri) dalam cerimetri)</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Pembaca dikenalkan pada kosakata pokoknya — cerimetri) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cerimetri), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cerimetri). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cerimetri)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menjadi inti studi kasus bijih besi di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cerimetri) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam cerimetri). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fenolftalein dan metil oranye adalah indikator asam-basa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa faktor pengali 6 saat menghitung mol Fe<sup>2+</sup> dari molaritas K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam cerimetri)</h3></summary>
+  <summary><h3>D. Peran Asam Fosfat pada Ketajaman Titik Akhir Dikromatometri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguantifikasi efek penambahan H<sub>3</sub>PO<sub>4</sub> terhadap bentuk kurva titrasi dan keselarasan transisi difenilamin sulfonat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cerimetri) dalam cerimetri)</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pembentukan kompleks Fe<sup>3+</sup>–fosfat tak berwarna</li>
+    <li>Penurunan potensial formal pasangan Fe<sup>3+</sup>/Fe<sup>2+</sup> dari +0,77 V menjadi ≈ +0,68 V</li>
+    <li>Pelebaran lonjakan vertikal kurva</li>
+    <li>Pencegahan oksidasi dini indikator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kompleksasi fosfat, <em>E</em>°′ ≈ +0,68 V, warna kuning hilang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tambahkan 5–10 mL H<sub>3</sub>PO<sub>4</sub> pekat (85%) bersama H<sub>2</sub>SO<sub>4</sub> atau HCl sebelum menambahkan indikator Na-DAS dan memulai titrasi dikromat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Penambahan H<sub>3</sub>PO<sub>4</sub> menghilangkan warna kuning pekat FeCl<sub>4</sub><sup>−</sup> dan membuat perubahan warna Na-DAS menjadi hijau-ke-ungu berlangsung dalam satu tetes tepat. Latihan: Jelaskan dampak pada kurva potensial jika H<sub>3</sub>PO<sub>4</sub> ditiadakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cerimetri). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau aplikasi fosfat dalam titrasi dikromat besi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal cerimetri) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada iodometri". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menerapkan konsep potensial formal Bab 2.D pada praktik riil.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti H<sub>3</sub>PO<sub>4</sub> dengan penambahan HCl pekat berlebih yang tidak memberikan efek kompleksasi fosfat setara.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan Sistematis KMnO4, K2Cr2O7, dan Ce4+</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan ketiga oksidator kuat utama pada aspek standar primer, potensial reduksi, warna, gangguan klorida, dan risiko lingkungan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Matriks 5 kriteria: status standar primer (K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> ya, KMnO<sub>4</sub> tidak, Ce<sup>4+</sup> sebagian garam amonium nitrat)</li>
+    <li>Kestabilan</li>
+    <li>Gangguan Cl<sup>−</sup></li>
+    <li>Kebutuhan indikator luar</li>
+    <li>Aspek toksisitas/K3 (Cr(VI) karsinogenik).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks perbandingan, pemilihan metode, toksisitas Cr(VI).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> untuk akurasi tinggi dan matriks HCl (dengan pengelolaan limbah ketat); pilih Ce<sup>4+</sup> bila perlu daya oksidasi lebih tinggi dan bebas Cr(VI); pilih KMnO<sub>4</sub> untuk reaksi sederhana bebas klorida.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Banyak laboratorium modern mulai mengganti dikromatometri rutin dengan serimetri atau spektrofotometri/ICP-OES untuk menghindari paparan limbah Cr(VI). Latihan: Sebutkan masing-masing satu keunggulan khas KMnO<sub>4</sub>, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, dan Ce<sup>4+</sup>.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan pengantar sebelum pendalaman aplikasi Bab 9 dan serimetri Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pedoman pengambilan keputusan di Bab 15 dan Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kekuatan oksidasi K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> (+1,33 V) lebih tinggi dibanding KMnO<sub>4</sub> (+1,51 V).</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Besaran dan hubungan kunci pada iodometri</h2></summary>
+<summary><h2>Bab 9: Aplikasi Dikromatometri: COD Air Limbah dan Analisis Organik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui besaran penentu dan hubungan dasar iodometri; Mekanisme iodometri langkah demi langkah; Batas keabsahan dan kegagalan model iodometri; Salah tafsir yang lazim mengenai iodometri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada iodometri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan sifat oksidator kuat dan stabilitas termal K2Cr2O7 untuk analisis kebutuhan oksigen kimiawi (COD) air limbah serta penetapan zat organik seperti etanol.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar iodometri</h3></summary>
+  <summary><h3>A. Prinsip Analisis COD (Chemical Oxygen Demand) dengan Dikromat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Pada akhir subbab, pembaca sanggup membedakan iodometri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada iodometri.</p>
+  <p>Menjelaskan bagaimana K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> mendigesti hampir seluruh bahan organik dalam air limbah pada suhu refluks tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Pokok hubungan dasar iodometri pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Refluks tertutup/terbuka 2 jam pada suhu ≈ 148–150 °C dalam H<sub>2</sub>SO<sub>4</sub> pekat</li>
+    <li>Katalis Ag<sub>2</sub>SO<sub>4</sub> untuk mengoksidasi asam lemak rantai lurus dan aromatik</li>
+    <li>Penahan gangguan klorida HgSO<sub>4</sub></li>
+    <li>Sisa Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> dititrasi balik dengan FAS (garam Mohr).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti iodometri sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Pembaca dikenalkan pada kosakata pokoknya — iodometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada iodometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>COD (mg O<sub>2</sub>/L), refluks 2 jam, Ag<sub>2</sub>SO<sub>4</sub>, HgSO<sub>4</sub>, FAS.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur iodometri diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi iodometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rumus COD: COD (mg O<sub>2</sub>/L) = [(<em>V</em><sub>blanko</sub> − <em>V</em><sub>sampel</sub>) × <em>c</em><sub>FAS</sub> × 8000] / <em>V</em><sub>sampel</sub>(mL). Angka 8000 berasal dari massa ekuivalen oksigen (32 g/mol / 4 e<sup>−</sup> × 1000 mg/g).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus iodometri dari awal sampai akhir: rumusan soal, penerapan pakem baku primer berkemurnian tinggi membakukan larutan standar pada iodometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data iodometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang iodometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sampel air limbah 25,0 mL direfluks bersama dikromat. Titrasi balik memakai FAS 0,1000 M menghabiskan 24,80 mL untuk blanko dan 16,30 mL untuk sampel. Maka COD = [(24,80 − 16,30) × 0,1000 × 8000] / 25,0 = 272 mg O<sub>2</sub>/L. Latihan: Mengapa nilai COD selalu lebih besar atau sama dengan BOD?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada iodometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme iodometri langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada versi titrimetri klasik; versi spektrofotometri warna Cr<sup>3+</sup>/Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> disinggung singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, iodometri meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada iodometri. Ke depan, hasilnya diteruskan ke "Mekanisme iodometri langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil iodometri sebagai bahan mentahnya.</p>
+  <p>Menerapkan langsung prinsip titrasi balik dikromatometri Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada iodometri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada iodometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira <em>V</em><sub>sampel</sub> selalu lebih besar dari <em>V</em><sub>blanko</sub>; pada titrasi balik, semakin kotor air sampel semakin banyak dikromat terpakai sehingga sisa titrasi FAS sampel justru semakin kecil.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; standar APHA 5220.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme iodometri langkah demi langkah</h3></summary>
+  <summary><h3>B. Peran Katalis Perak Sulfat dan Masking Merkuri Sulfat pada COD</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil iodometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengatasi dua kendala kimia utama selama refluks COD: senyawa organik tahan oksidasi dan gangguan klorida tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme iodometri langkah demi langkah dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Asam asetat dan hidrokarbon alifatik sulit teroksidasi tanpa Ag<sub>2</sub>SO<sub>4</sub></li>
+    <li>Ion Cl<sup>−</sup> tinggi mengonsumsi dikromat (bias positif) membentuk Cl<sub>2</sub> sehingga ditambahkan HgSO<sub>4</sub> membentuk kompleks [HgCl<sub>4</sub>]<sup>2−</sup> stabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti iodometri sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Pembaca dikenalkan pada kosakata pokoknya — iodometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada iodometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kompleks [HgCl<sub>4</sub>]<sup>2−</sup>, bias positif klorida, limbah B3 Ag/Hg/Cr.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur iodometri diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi iodometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perbandingan massa HgSO<sub>4</sub> terhadap Cl<sup>−</sup> biasanya minimal 10:1 agar pengkompleksan ion klorida berlangsung tuntas sebelum pemanasan dimulai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus iodometri dari awal sampai akhir: rumusan soal, penerapan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati pada iodometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data iodometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang iodometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Tanpa HgSO<sub>4</sub>, air limbah dengan Cl<sup>−</sup> 1000 mg/L dapat memberi bias positif palsu COD sekitar +226 mg O<sub>2</sub>/L. Latihan: Mengapa limbah cairan hasil pengujian COD wajib dikumpulkan terpisah sebagai limbah B3?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada iodometri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar iodometri") dan subbab berikutnya ("Batas keabsahan dan kegagalan model iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau aspek kimia analitik dasar tanpa mengulas metode COD ramah lingkungan alternatif secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil iodometri sebagai bahan mentahnya.</p>
+  <p>Menyiapkan kesadaran pengelolaan limbah berat Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada iodometri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada iodometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuang air refluks COD ke saluran pembuangan biasa setelah dinetralkan, padahal masih mengandung ion Cr(VI), Hg<sup>2+</sup>, dan Ag<sup>+</sup>.</p>
+
+  <p><strong>Sumber:</strong> Standar APHA 5220; Harvey (2022), Bab 9.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model iodometri</h3></summary>
+  <summary><h3>C. Penentuan Etanol dalam Minuman atau Darah secara Titrasi Balik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kadar etanol melalui oksidasi dikromat berlebih menjadi asam asetat lalu titrasi balik sisa dikromat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Pokok kegagalan model iodometri pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Reaksi 3 C<sub>2</sub>H<sub>5</sub>OH + 2 Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 16 H<sup>+</sup> → 3 CH<sub>3</sub>COOH + 4 Cr<sup>3+</sup> + 11 H<sub>2</sub>O</li>
+    <li>Distilasi pemisahan etanol dari gula pengganggu</li>
+    <li>Pemanasan terkendali 60 °C</li>
+    <li>Titrasi balik memakai FAS atau iodometri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio 3 etanol : 2 dikromat, distilasi awal, <em>n</em> = 4 e<sup>−</sup> per etanol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Mol etanol = (3/2) × (<em>n</em><sub>Cr2O7−,awal</sub> − <em>n</em><sub>Cr2O7−,sisa</sub>). Setiap mol etanol yang teroksidasi menjadi asam asetat melepas 4 mol elektron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Destilat etanol direaksikan dengan 25,00 mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,0500 M (1,250 mmol). Sisa dikromat memerlukan 15,00 mL FAS 0,1000 M (setara 0,250 mmol Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>). Dikromat terpakai = 1,000 mmol sehingga mol etanol = 1,500 mmol (69,1 mg). Latihan: Sebutkan mengapa sampel anggur manis tidak boleh langsung direaksikan tanpa distilasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada iodometri. Ruang subbab sebelumnya ("Mekanisme iodometri langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada prinsip reaksi stoikiometri klasik (bukan breathalyzer digital modern).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme iodometri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai iodometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai iodometri dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada iodometri. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model iodometri") dan subbab berikutnya ("Pertanyaan terbuka terkait iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan penerapan dikromatometri di luar bidang bijih besi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada iodometri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fenolftalein dan metil oranye adalah indikator asam-basa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyamakan produk oksidasi parsial etanol menjadi asam asetat (<em>n</em> = 4) dengan oksidasi penuh menjadi CO<sub>2</sub> (<em>n</em> = 12).</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; literatur kimia analitik.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait iodometri</h3></summary>
+  <summary><h3>D. Standardisasi Ulang Larutan FAS (Garam Mohr) Harian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil iodometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjaga keakuratan titrasi balik COD dan organik melalui standardisasi harian larutan Fe<sup>2+</sup> (FAS) terhadap K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> standar primer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait iodometri dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ketidakstabilan perlahan FAS akibat oksidasi udara menjadi Fe<sup>3+</sup></li>
+    <li>Prosedur cepat menitrasi 10–25 mL FAS dengan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> memakai indikator ferroin</li>
+    <li>Perbandingan nilai FAS harian terhadap nilai awal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti iodometri sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>FAS (Ferrous Ammonium Sulfate), ferroin, standardisasi harian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur iodometri diringkas oleh pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi iodometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung <em>c</em><sub>FAS</sub> = [6 × <em>c</em><sub>K2Cr2O7</sub> × <em>V</em><sub>K2Cr2O7</sub>] / <em>V</em><sub>FAS</sub>. Lakukan sebelum dan sesudah serangkaian refluks COD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus iodometri dari awal sampai akhir: rumusan soal, penerapan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator pada iodometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data iodometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang iodometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: 25,00 mL larutan FAS nominal 0,10 M membutuhkan 4,10 mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,1000 M (0,410 mmol) hingga ferroin berubah biru pucat. Maka konsentrasi aktual FAS = (6 × 0,410) / 25,00 = 0,0984 M. Latihan: Apa dampak pada angka COD jika analis memakai molaritas nominal 0,1000 M bukan nilai aktual 0,0984 M?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada iodometri. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai iodometri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya untuk stabilitas titran balik dalam analisis rutin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil iodometri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan iodometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil iodometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan iodometri dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Pembaca dikenalkan pada kosakata pokoknya — iodometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada iodometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada iodometri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait iodometri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi bagian wajib protokol QA/QC laboratorium lingkungan Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada iodometri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesalahan titrasi sekecil mungkin lewat pilihan indikator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan larutan FAS berusia sebulan tanpa menstandardisasi ulang sehingga menggeser seluruh data COD sampel harian.</p>
+
+  <p><strong>Sumber:</strong> Standar APHA 5220; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam iodometri</h3></summary>
+  <summary><h3>E. Alternatif Dikromatometri pada Matriks Bebas Merkuri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian besaran dan hubungan kunci pada iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenal perkembangan pengujian organik dan COD bebas merkuri melalui pemisahan kromatografi atau sensor elektrokimia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam iodometri dalam besaran dan hubungan kunci pada iodometri</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Upaya global pengurangan merkuri (Konvensi Minamata)</li>
+    <li>Alternatif metode spektrofotometri vial mikro tertutup (volume reagen berkurang 90% dibanding refluks makro)</li>
+    <li>Pertimbangan akurasi dibanding volume limbah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Vial mikro COD, reduksi limbah, Konvensi Minamata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Metode vial mikro menggunakan hanya 2,0–2,5 mL sampel dan jumlah reagen sepersepuluh dibanding refluks makro klasik 50 mL, sangat menurunkan paparan K3 dan biaya pembuangan limbah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sebuah laboratorium air menghemat sekitar 85% biaya pengelolaan limbah B3 per tahun dengan beralih dari metode refluks makro 50 mL ke sistem vial mikro 2,5 mL. Latihan: Sebutkan dua keunggulan metode refluks mikro tertutup dibanding refluks terbuka.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada iodometri. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengantar konteks keberlanjutan analitik tanpa uraian instrumen spektrofotometer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada iodometri untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang cerimetri)". Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan kimia hijau di Bab 19 dengan evolusi analisis lingkungan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira metode vial mikro tidak memerlukan pengujian blanko dan standar kontrol KHP hanya karena reagennya sudah dikemas pabrik.</p>
+
+  <p><strong>Sumber:</strong> Standar APHA 5220; panduan kimia hijau.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Salah tafsir yang lazim tentang cerimetri)</h2></summary>
+<summary><h2>Bab 10: Serimetri: Titrasi dengan Ion Serium(IV)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui penerapan cerimetri) pada kasus nyata; Batas keabsahan dan kegagalan model cerimetri); Salah tafsir yang lazim mengenai cerimetri); Sejarah singkat pemahaman tentang cerimetri). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang cerimetri) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas kimiawi serium(IV) sebagai oksidator satu-elektron berkinerja tinggi yang stabil, bebas produk samping, dan sangat serasi dengan indikator ferroin.</p>
 
   <details>
-  <summary><h3>A. Penerapan cerimetri) pada kasus nyata</h3></summary>
+  <summary><h3>A. Keunggulan Kimiawi Ce4+ sebagai Oksidator Satu-Elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian salah tafsir yang lazim tentang cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan keuntungan mendasar reaksi tunggal Ce<sup>4+</sup> + e<sup>−</sup> → Ce<sup>3+</sup> dibanding reaksi multi-elektron permanganat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan cerimetri) pada kasus nyata dalam salah tafsir yang lazim tentang cerimetri)</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tidak ada bilangan oksidasi antara sehingga bebas produk samping seperti MnO<sub>2</sub></li>
+    <li>Kestabilan larutan luar biasa bahkan saat dididihkan dalam H<sub>2</sub>SO<sub>4</sub></li>
+    <li>Tidak bereaksi dengan Cl<sup>−</sup> pada kondisi HCl encer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerimetri), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Pembaca dikenalkan pada kosakata pokoknya — cerimetri) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang cerimetri), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ce<sup>4+</sup>/Ce<sup>3+</sup>, reaksi satu elektron, bebas produk antara.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerimetri).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerimetri), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Reaksi utama sederhana: Ce<sup>4+</sup> + e<sup>−</sup> ⇌ Ce<sup>3+</sup> (kuning-jingga ke tak berwarna). Satu mol Ce<sup>4+</sup> selalu setara tepat satu mol elektron (<em>M</em> = <em>N</em>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang cerimetri) yang memuat cerimetri): diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada cerimetri) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerimetri) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerimetri), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Titrasi Fe<sup>2+</sup> dengan Ce<sup>4+</sup> hanya menghasilkan Fe<sup>3+</sup> dan Ce<sup>3+</sup> dengan kurva simetris tajam tanpa ancaman endapan cokelat. Latihan: Bandingkan jumlah elektron terlibat per mol titran pada serimetri, permanganometri, dan dikromatometri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang cerimetri). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada aplikasi larutan sulfat dan nitrat dalam kimia analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cerimetri) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang cerimetri). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani perbandingan tiga oksidator kuat Bab 8.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cerimetri) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (buret dan labu takar harus terkalibrasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira harga tinggi garam serium selalu membuatnya tidak ekonomis, padahal daya tahannya yang bertahun-tahun mengurangi frekuensi standardisasi ulang.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model cerimetri)</h3></summary>
+  <summary><h3>B. Ketergantungan Potensial Formal Ce4+/Ce3+ pada Jenis Asam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian salah tafsir yang lazim tentang cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih medium asam yang tepat berdasarkan potensial formal yang diperlukan untuk oksidasi analit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang cerimetri)</li>
-    <li>Pokok kegagalan model cerimetri) pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Potensial formal: +1,70 V (HClO<sub>4</sub> 1 M)</li>
+    <li>+1,61 V (HNO<sub>3</sub> 1 M)</li>
+    <li>+1,44 V (H<sub>2</sub>SO<sub>4</sub> 1 M)</li>
+    <li>+1,28 V (HCl 1 M)</li>
+    <li>Mekanisme kompleksasi ligan anion (SO<sub>4</sub><sup>2−</sup>, Cl<sup>−</sup>) terhadap kation Ce<sup>4+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p><em>E</em>°′(H<sub>2</sub>SO<sub>4</sub>) = +1,44 V; <em>E</em>°′(HClO<sub>4</sub>) = +1,70 V; kompleks sulfato.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: buret dan labu takar harus terkalibrasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Semakin kuat anion asam membentuk kompleks dengan Ce<sup>4+</sup>, semakin rendah potensial formal oksidasinya. H<sub>2</sub>SO<sub>4</sub> adalah medium paling populer karena stabil dan aman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang cerimetri) diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem titrasi blanko mengoreksi kelebihan titran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk analit organik sukar teroksidasi, serimetri dalam media HClO<sub>4</sub> (+1,70 V) bekerja jauh lebih kuat dibanding dalam HCl (+1,28 V). Latihan: Mengapa Ce<sup>4+</sup> dalam larutan berair selalu harus dijaga sangat asam (minimal 0,5–1 M)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang cerimetri). Ruang subbab sebelumnya ("Penerapan cerimetri) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemodelan konstanta kompleksasi bertahap Ce(SO<sub>4</sub>)<sub>n</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cerimetri) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang cerimetri) dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai cerimetri)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian salah tafsir yang lazim tentang cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai cerimetri) dalam salah tafsir yang lazim tentang cerimetri)</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang cerimetri) diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem titrasi blanko mengoreksi kelebihan titran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model cerimetri)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang cerimetri) dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan konsep potensial formal Bab 2.D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cerimetri), kekeliruan khas pembaca adalah tertukar antara cerimetri) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melarutkan garam Ce(SO<sub>4</sub>)<sub>2</sub> ke dalam air suling murni sehingga mengalami hidrolisis dan membentuk endapan hidroksida kuning keruh.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang cerimetri)</h3></summary>
+  <summary><h3>C. Penyiapan, Standardisasi, dan Penggunaan Indikator Ferroin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian salah tafsir yang lazim tentang cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyiapkan larutan standar serium(IV) dan menstandardisasinya memakai standar primer natrium oksalat atau arsen(III)/garam Mohr.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang cerimetri) dalam salah tafsir yang lazim tentang cerimetri)</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penggunaan garam Ce(SO<sub>4</sub>)<sub>2</sub> atau (NH<sub>4</sub>)<sub>2</sub>Ce(NO<sub>3</sub>)<sub>6</sub> (CAN, cukup murni sebagai standar primer bila disimpan kering)</li>
+    <li>Standardisasi dengan Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> memakai katalis ICl</li>
+    <li>Perubahan warna ferroin merah ke biru pucat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerimetri), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CAN, Ce(SO<sub>4</sub>)<sub>2</sub>, ferroin, katalis ICl.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerimetri).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerimetri), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Reaksi dengan Fe<sup>2+</sup> berlangsung sangat cepat suhu ruang: <em>c</em><sub>Ce4+</sub> = (<em>c</em><sub>Fe2+</sub> × <em>V</em><sub>Fe2+</sub>) / <em>V</em><sub>Ce4+</sub>. Indikator ferroin (+1,06 V) terletak persis di tengah lonjakan 0,68–1,44 V.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang cerimetri) yang memuat cerimetri): diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada cerimetri) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerimetri) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerimetri), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 25,00 mL larutan garam Mohr 0,1000 M (2,500 mmol Fe<sup>2+</sup>) membutuhkan 24,80 mL larutan Ce(SO<sub>4</sub>)<sub>2</sub> hingga ferroin berubah dari merah menjadi biru pucat. Molaritas Ce<sup>4+</sup> = 2,500 / 24,80 = 0,1008 M. Latihan: Sebutkan mengapa Ce<sup>4+</sup> kurang ideal dipakai sebagai indikator swatanda dibanding KMnO<sub>4</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai cerimetri)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memaparkan detail penggunaan toksik As<sub>2</sub>O<sub>3</sub> sebagai standar primer klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi praktik indikator ferroin dari Bab 5.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengoksidasi oksalat dengan Ce<sup>4+</sup> secara langsung tanpa katalis sehingga reaksi berlangsung terlalu lambat bahkan pada suhu hangat.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam cerimetri)</h3></summary>
+  <summary><h3>D. Aplikasi Serimetri pada Besi(II) dan Hidrogen Peroksida</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian salah tafsir yang lazim tentang cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan serimetri untuk penetapan kadar suplemen besi dan larutan H<sub>2</sub>O<sub>2</sub> secara presisi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam cerimetri) dalam salah tafsir yang lazim tentang cerimetri)</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Reaksi Ce<sup>4+</sup> + Fe<sup>2+</sup> → Ce<sup>3+</sup> + Fe<sup>3+</sup> (1:1)</li>
+    <li>Reaksi 2 Ce<sup>4+</sup> + H<sub>2</sub>O<sub>2</sub> → 2 Ce<sup>3+</sup> + O<sub>2</sub>(g) + 2 H<sup>+</sup> (2:1)</li>
+    <li>Keunggulan stabilitas suhu dan ketahanan terhadap matriks HCl.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio 1:1 (Fe<sup>2+</sup>), rasio 2:1 (H<sub>2</sub>O<sub>2</sub>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk H<sub>2</sub>O<sub>2</sub>: mol H<sub>2</sub>O<sub>2</sub> = ½ × <em>c</em><sub>Ce4+</sub> × <em>V</em><sub>Ce4+</sub>(L). Lakukan titrasi perlahan mendekati titik akhir hingga ferroin berubah biru pucat stabil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: 5,00 mL sampel H<sub>2</sub>O<sub>2</sub> encer dititrasi oleh 22,00 mL Ce<sup>4+</sup> 0,1000 M (2,200 mmol). Mol H<sub>2</sub>O<sub>2</sub> = 1,100 mmol (37,4 mg H<sub>2</sub>O<sub>2</sub>). Latihan: Bandingkan kemudahan pengamatan titik akhir Ce<sup>4+</sup>/ferroin terhadap KMnO<sub>4</sub> swatanda pada larutan sampel kekuningan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang cerimetri)") dan subbab berikutnya ("Sintesis sementara mengenai cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berfokus pada matriks berair farmasi dan industri ringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menjadi pembanding langsung metode H<sub>2</sub>O<sub>2</sub> permanganometri di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi dua jumlah mol Ce<sup>4+</sup> ketika menghitung mol H<sub>2</sub>O<sub>2</sub>.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai cerimetri)</h3></summary>
+  <summary><h3>E. Aplikasi Serimetri dalam Analisis Farmasi (Parasetamol/Salisilat Ringan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian salah tafsir yang lazim tentang cerimetri). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cerimetri) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenal penggunaan Ce<sup>4+</sup> dalam monografi farmakope untuk senyawa organik obat seperti besi glukonat atau turunan fenotiazina.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai cerimetri) dalam salah tafsir yang lazim tentang cerimetri)</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kemampuan Ce<sup>4+</sup> mengoksidasi zat aktif farmasi terdefinisi dengan stoikiometri tetap</li>
+    <li>Contoh penetapan fero fumarat dan fero glukonat dalam Farmakope</li>
+    <li>Ketahanan terhadap bahan pengisi tablet.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Farmakope, fero fumarat, fero glukonat, kestabilan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Fero glukonat dan fero fumarat (mengandung ligan organik) lebih tahan terhadap oksidasi prematur bila memakai serimetri dibanding permanganat yang kerap ikut mengoksidasi anion organiknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem titrasi blanko mengoreksi kelebihan titran pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada uji fero glukonat memakai KMnO<sub>4</sub>, gugus glukonat ikut teroksidasi lambat menyebabkan hasil terlalu tinggi; serimetri selektif lebih tepat pada suhu kamar dengan ferroin. Latihan: Sebutkan mengapa selektivitas oksidator penting pada penetapan zat aktif tablet multikomponen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya tingkat pengantar konsep aplikasi farmasi tanpa merinci semua monografi USP/BP.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang cerimetri) untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi (H2O2, vitamin C, besi)". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menunjukkan relevansi serimetri dalam industri farmasi modern.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua oksidator berpotensial sekitar +1,4–1,5 V memiliki selektivitas kinetik identik terhadap ligan organik.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; monografi farmakope standar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Model teoretis untuk aplikasi (H2O2, vitamin C, besi)</h2></summary>
+<summary><h2>Bab 11: Iodimetri: Titrasi Langsung dengan Iodin (I2)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi); Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah; Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi (H2O2, vitamin C, besi) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan iodimetri dari iodometri, menguraikan pembuatan serta standardisasi larutan I2/KI, dan membahas penerapan langsungnya pada reduktor moderat seperti sulfit dan arsen(III).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>A. Perbedaan Mendasar Iodimetri dan Iodometri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian model teoretis untuk aplikasi (H2O2, vitamin C, besi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (H2O2 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memisahkan secara tegas metode langsung iodimetri dengan metode tak langsung iodometri untuk menghindari tertukarnya arah reaksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok hubungan dasar aplikasi (H2O2 pada subbab ini</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Iodimetri (titrasi langsung analit reduktor kuat memakai larutan standar I<sub>2</sub>/I<sub>3</sub><sup>−</sup>)</li>
+    <li>Iodometri (analit oksidator direaksikan dengan I<sup>−</sup> berlebih menghasilkan I<sub>2</sub> yang dititrasi oleh Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>)</li>
+    <li>Nilai <em>E</em>°(I<sub>3</sub><sup>−</sup>/I<sup>−</sup>) = +0,54 V.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Iodimetri (langsung), iodometri (tak langsung), I<sub>3</sub><sup>−</sup>, Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ingat pola cepat: akhiran '-i' (iodimetri) memakai I<sub>2</sub> di buret untuk analit reduktor (misal vitamin C); akhiran '-o' (iodometri) memakai Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> di buret untuk analit oksidator (misal Cu<sup>2+</sup>, ClO<sup>−</sup>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Penetapan asam askorbat dalam jus jeruk dengan I<sub>2</sub> standar adalah iodimetri; penetapan pemutih NaOCl lewat KI berlebih lalu Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> adalah iodometri. Latihan: Golongkan penetapan sulfit (SO<sub>3</sub><sup>2−</sup>) oleh I<sub>2</sub> dan penetapan oksigen terlarut Winkler ke dalam kedua kategori tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Ruang subbab berikutnya ("Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau sistem berbasis iodin berair; metode Karl Fischer (titrasi air non-air) disinggung di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (H2O2, vitamin C, besi) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi (H2O2, vitamin C, besi). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi penanda arah bagi seluruh Bab 11, 12, dan 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (H2O2, vitamin C, besi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (baku primer berkemurnian tinggi membakukan larutan standar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar menggunakan istilah iodimetri untuk titrasi memakai Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah</h3></summary>
+  <summary><h3>B. Kelarutan Iodin, Pembentukan Triiodida (I3−), dan Kestabilan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian model teoretis untuk aplikasi (H2O2, vitamin C, besi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (H2O2 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa larutan iodin harus dibuat dalam KI berlebih dan mengapa konsentrasinya mudah berubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi (H2O2 dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kelarutan I<sub>2</sub> murni dalam air sangat rendah (≈ 0,0013 M pada 25 °C)</li>
+    <li>Pembentukan ion kompleks triiodida I<sub>2</sub> + I<sup>−</sup> ⇌ I<sub>3</sub><sup>−</sup> (<em>K</em> ≈ 710) yang larut baik</li>
+    <li>Dua sumber utama ketidakstabilan: penguapan I<sub>2</sub> dan oksidasi udara I<sup>−</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (H2O2, vitamin C, besi) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Istilah penyusunnya — aplikasi (H2O2; vitamin C; besi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>I<sub>3</sub><sup>−</sup>, volatilitas I<sub>2</sub>, botol kaca gelap bertutup asah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (H2O2, vitamin C, besi) diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (H2O2, vitamin C, besi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu larutkan kristal I<sub>2</sub> terlebih dahulu dalam larutan KI pekat (misal 40 g KI per liter) sebelum diencerkan dengan air suling bebas oksigen; simpan dalam botol gelap rapat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (H2O2 dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada aplikasi (H2O2, vitamin C, besi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (H2O2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (H2O2, vitamin C, besi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Larutan I<sub>2</sub> dalam KI yang dibiarkan terbuka beberapa hari kehilangan sebagian iodin karena menguap (menurunkan molaritas), sedangkan larutan yang sangat asam terpapar cahaya mengalami oksidasi udara I<sup>−</sup> menjadi I<sub>2</sub> baru (menaikkan molaritas). Latihan: Sebutkan mengapa karet penutup tidak boleh dipakai pada botol larutan iodin.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)") dan subbab berikutnya ("Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penanganan larutan kerja laboratorium standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titrasi blanko mengoreksi kelebihan titran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (H2O2, vitamin C, besi) sebagai bahan mentahnya.</p>
+  <p>Menjelaskan kewajiban standardisasi berkala larutan iodin di Subbab 11.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (H2O2, vitamin C, besi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menimbang iodin kristal di atas timbangan analitik untuk langsung dijadikan larutan standar tanpa KI berlebih dan tanpa standardisasi.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata</h3></summary>
+  <summary><h3>C. Standardisasi Larutan Iodin dengan Tiosulfat atau Asam Askorbat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian model teoretis untuk aplikasi (H2O2, vitamin C, besi). Pada akhir subbab, pembaca sanggup membedakan aplikasi (H2O2 dari vitamin C dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi).</p>
+  <p>Menetapkan molaritas aktual larutan I<sub>3</sub><sup>−</sup> menggunakan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> terstandardisasi atau standar primer reduktor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan aplikasi (H2O2 dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Standardisasi terhadap larutan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> (yang dibakukan oleh KIO<sub>3</sub> atau K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>)</li>
+    <li>Alternatif penggunaan standar primer As<sub>2</sub>O<sub>3</sub> (klasik, beracun) atau asam askorbat/tiosulfat terkalibrasi</li>
+    <li>Indikator kanji.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (H2O2, vitamin C, besi) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — aplikasi (H2O2; vitamin C; besi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>c</em>(I<sub>3</sub><sup>−</sup>), rasio 1 I<sub>3</sub><sup>−</sup> : 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (H2O2, vitamin C, besi) diringkas oleh pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (H2O2, vitamin C, besi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Reaksi utama: I<sub>3</sub><sup>−</sup> + 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 3 I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>. Molaritas I<sub>3</sub><sup>−</sup> = [<em>c</em><sub>Na2S2O3</sub> × <em>V</em><sub>Na2S2O3</sub>] / [2 × <em>V</em><sub>I3−</sub>].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (H2O2 dari awal sampai akhir: rumusan soal, penerapan pakem baku primer berkemurnian tinggi membakukan larutan standar pada aplikasi (H2O2, vitamin C, besi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (H2O2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (H2O2, vitamin C, besi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Alikuot 20,00 mL larutan I<sub>3</sub><sup>−</sup> memerlukan 19,60 mL Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1000 M hingga warna biru kanji hilang. Maka molaritas I<sub>3</sub><sup>−</sup> = (0,1000 × 19,60) / (2 × 20,00) = 0,04900 M. Latihan: Sebutkan alasan mengapa standar primer modern seperti KIO<sub>3</sub> lebih dipilih dibanding As<sub>2</sub>O<sub>3</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan rinci KIO<sub>3</sub> sebagai standar primer dibahas pada Bab 12.B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (H2O2, vitamin C, besi) sebagai bahan mentahnya.</p>
+  <p>Menyatukan teknik indikator kanji (Bab 5.E) dengan pembakuan larutan kerja.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (H2O2, vitamin C, besi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem buret dan labu takar harus terkalibrasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa membagi dua ketika menghitung molaritas I<sub>3</sub><sup>−</sup> dari molaritas Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>D. Batas pH pada Titrasi Iodimetri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian model teoretis untuk aplikasi (H2O2, vitamin C, besi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (H2O2 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjaga rentang pH optimum selama titrasi iodimetri agar tidak terjadi disproporsionasi iodin atau oksidasi udara iodida.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (H2O2 dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Rentang ideal pH 4–8 (netral hingga agak asam/basa lemah)</li>
+    <li>Pada pH lebih dari 9 terjadi disproporsionasi 3 I<sub>2</sub> + 6 OH<sup>−</sup> → 5 I<sup>−</sup> + IO<sub>3</sub><sup>−</sup> + 3 H<sub>2</sub>O</li>
+    <li>Pada pH sangat asam laju oksidasi udara 4 I<sup>−</sup> + O<sub>2</sub> + 4 H<sup>+</sup> → 2 I<sub>2</sub> + 2 H<sub>2</sub>O meningkat tajam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Disproporsionasi I<sub>2</sub>, IO<sub>3</sub><sup>−</sup>, oksidasi udara I<sup>−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan buffer bikarbonat (NaHCO<sub>3</sub>) atau asam asetat/asetat untuk menjaga pH kerja aman di sekitar 5–7 bila reaksi analit melepaskan H<sup>+</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada penetapan arsen(III) atau sulfit, reaksi menghasilkan ion H<sup>+</sup> sehingga ditambahkan NaHCO<sub>3</sub> agar pH tidak jatuh terlalu asam atau naik melampaui 9. Latihan: Jelaskan galat yang terjadi jika titrasi iodimetri berlangsung pada pH 12.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi (H2O2, vitamin C, besi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada batas kestabilan termodinamika spesi iodin berair.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi syarat operasi wajib pada penetapan vitamin C di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan NaOH pekat untuk mempercepat oksidasi sampel dengan iodin tanpa menyadari I<sub>2</sub> langsung berubah menjadi iodat tak berwarna.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>E. Aplikasi Iodimetri: Penetapan Sulfit (SO32−) dan Sulfida</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian model teoretis untuk aplikasi (H2O2, vitamin C, besi). Pada akhir subbab, pembaca sanggup membedakan aplikasi (H2O2 dari vitamin C dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi).</p>
+  <p>Menerapkan titrasi iodimetri untuk mengukur pengawet sulfit dalam pangan/minuman atau sulfit dalam air boiler.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (H2O2 dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Reaksi I<sub>3</sub><sup>−</sup> + SO<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O → 3 I<sup>−</sup> + SO<sub>4</sub><sup>2−</sup> + 2 H<sup>+</sup></li>
+    <li>Pencegahan penguapan SO<sub>2</sub> dan oksidasi udara sulfit</li>
+    <li>Penambahan sampel ke dalam larutan iodin standar berlebih (titrasi balik ringan bila mudah menguap).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — aplikasi (H2O2; vitamin C; besi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>SO<sub>3</sub><sup>2−</sup>, H<sub>2</sub>S, rasio 1:1 terhadap I<sub>3</sub><sup>−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Mol SO<sub>3</sub><sup>2−</sup> = <em>c</em><sub>I3−</sub> × <em>V</em><sub>I3−</sub>(L). Lakukan titrasi segera setelah sampel dibuka agar oksigen udara tidak mengoksidasi SO<sub>3</sub><sup>2−</sup> menjadi SO<sub>4</sub><sup>2−</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 25,0 mL sampel air boiler membutuhkan 14,20 mL I<sub>3</sub><sup>−</sup> 0,0100 M (0,142 mmol). Kadar sulfit = 0,142 × 80,06 / 0,025 = 455 mg SO<sub>3</sub><sup>2−</sup>/L. Latihan: Mengapa ujung buret sebaiknya dicelupkan dekat permukaan larutan saat menitrasi sulfit atau sulfida?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berfokus pada prinsip titrimetri dasar sampel air/pangan jernih.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi (H2O2, vitamin C, besi) untuk dipakai pada bab berikutnya, "Keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini". Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi aplikasi vitamin C yang dibahas khusus di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengaduk kuat larutan sulfit asam terbuka di udara selama beberapa menit sebelum dititrasi.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 12: Iodometri: Titrasi Tak Langsung dengan Tiosulfat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7; Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7; Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan mekanisme dua tahap iodometri, penyiapan serta standardisasi Na2S2O3 memakai KIO3, kontrol pH, dan aplikasi tembaga, pemutih, serta oksigen terlarut.</p>
 
   <details>
-  <summary><h3>A. Pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Mekanisme Reaksi Dua Tahap dan Peran KI Berlebih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dikromatometri: K2Cr2O7 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun stoikiometri berantai iodometri mulai dari pembebasan I<sub>2</sub> oleh analit oksidator hingga reduksinya oleh ion tiosulfat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian dikromatometri: K2Cr2O7 dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tahap 1: analit oksidator + I<sup>−</sup> berlebih → I<sub>2</sub> (tepat stoikiometrik)</li>
+    <li>Tahap 2: I<sub>2</sub> + 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2 I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup> (tetrationat)</li>
+    <li>Alasan KI harus berlebih: melarutkan I<sub>2</sub> menjadi I<sub>3</sub><sup>−</sup> dan mendorong reaksi ke kanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dikromatometri: K2Cr2O7 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tiosulfat (S<sub>2</sub>O<sub>3</sub><sup>2−</sup>), tetrationat (S<sub>4</sub>O<sub>6</sub><sup>2−</sup>), KI berlebih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dikromatometri: K2Cr2O7 diringkas oleh pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dikromatometri: K2Cr2O7 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Reaksi utama tahap 2 memiliki perbandingan tetap 1 mol I<sub>2</sub> : 2 mol S<sub>2</sub>O<sub>3</sub><sup>2−</sup>. Jangan pernah mencampur KI berlebih lalu membiarkan labu terbuka karena I<sub>2</sub> mudah menguap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dikromatometri: K2Cr2O7 dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada dikromatometri: K2Cr2O7, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dikromatometri: K2Cr2O7 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dikromatometri: K2Cr2O7 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Satu mol KIO<sub>3</sub> membebaskan 3 mol I<sub>2</sub>, yang kemudian tepat bereaksi dengan 6 mol Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>. Latihan: Mengapa labu iodometri selalu ditutup kaca arloji atau sumbat dan disimpan di tempat gelap 5–10 menit selama tahap 1?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengulas reaksi pada suasana asam lemah hingga netral; pada pH basa tinggi tiosulfat teroksidasi menjadi sulfat bukan tetrationat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dikromatometri: K2Cr2O7 meletakkan bekal bagi seluruh rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dikromatometri: K2Cr2O7 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dikromatometri: K2Cr2O7 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dikromatometri: K2Cr2O7 diringkas oleh pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dikromatometri: K2Cr2O7 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dikromatometri: K2Cr2O7 dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada dikromatometri: K2Cr2O7, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dikromatometri: K2Cr2O7 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dikromatometri: K2Cr2O7 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dikromatometri: K2Cr2O7 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7 dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dikromatometri: K2Cr2O7 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dikromatometri: K2Cr2O7 bertumpu pada pakem kelompok ini: baku primer berkemurnian tinggi membakukan larutan standar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dikromatometri: K2Cr2O7 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini diambil kasus yang memuat dikromatometri: K2Cr2O7, lalu dikromatometri: K2Cr2O7 dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dikromatometri: K2Cr2O7 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dikromatometri: K2Cr2O7 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7") dan subbab berikutnya ("Pertanyaan terbuka terkait dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini dengan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar operasional seluruh aplikasi Subbab 12.D dan 12.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada dikromatometri: K2Cr2O7, kekeliruan khas pembaca adalah tertukar antara dikromatometri: K2Cr2O7 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menimbang KI secukupnya secara pas-pasan sehingga sebagian I<sub>2</sub> mengendap padat ungu kehitaman atau menguap keluar labu.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>B. Standardisasi Na2S2O3 dengan Kalium Iodat (KIO3) atau K2Cr2O7</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini.</p>
+  <p>Menyiapkan larutan kerja Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> yang stabil dan menstandardisasinya memakai standar primer KIO<sub>3</sub>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait dikromatometri: K2Cr2O7 dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ketidakstabilan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>·5H<sub>2</sub>O akibat bakteri pengurai belerang (<em>Thiobacillus</em>), CO<sub>2</sub> terlarut (pengasaman ringan), dan udara</li>
+    <li>Penambahan Na<sub>2</sub>CO<sub>3</sub> 0,1 g/L sebagai pengawet pH netral</li>
+    <li>Reaksi IO<sub>3</sub><sup>−</sup> + 5 I<sup>−</sup> + 6 H<sup>+</sup> → 3 I<sub>2</sub> + 3 H<sub>2</sub>O.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dikromatometri: K2Cr2O7 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>KIO<sub>3</sub> (<em>M</em><sub>r</sub> = 214,00 g/mol), rasio 1 KIO<sub>3</sub> : 6 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dikromatometri: K2Cr2O7 diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dikromatometri: K2Cr2O7 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rumus konsentrasi: <em>c</em>(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = [6 × (<em>m</em><sub>KIO3</sub> / 214,00)] / <em>V</em><sub>Na2S2O3</sub>(L). Pakai air suling matang dingin untuk membuat larutan tiosulfat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dikromatometri: K2Cr2O7 dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada dikromatometri: K2Cr2O7, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dikromatometri: K2Cr2O7 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dikromatometri: K2Cr2O7 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: 0,1070 g KIO<sub>3</sub> (0,5000 mmol) direaksikan dengan KI berlebih dan asam lalu dititrasi oleh 30,00 mL Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>. Mol tiosulfat = 6 × 0,5000 = 3,000 mmol, sehingga konsentrasi = 3,000 / 30,00 = 0,1000 M. Latihan: Sebutkan mengapa munculnya kekeruhan belerang putih pada botol Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> menandakan larutan rusak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> sebagai standar primer iodometri mengikuti rasio serupa (1:6) tetapi memerlukan waktu tunggu 5 menit di ruang gelap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dikromatometri: K2Cr2O7 sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dikromatometri: K2Cr2O7 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan dikromatometri: K2Cr2O7 dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dikromatometri: K2Cr2O7 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dikromatometri: K2Cr2O7 diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dikromatometri: K2Cr2O7 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dikromatometri: K2Cr2O7 dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada dikromatometri: K2Cr2O7, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dikromatometri: K2Cr2O7 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dikromatometri: K2Cr2O7 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar iodometri". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dikromatometri: K2Cr2O7 sebagai bahan mentahnya.</p>
+  <p>Menyiapkan larutan titran terkalibrasi bagi semua aplikasi iodometri.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dikromatometri: K2Cr2O7 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan dikromatometri: K2Cr2O7 dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan langsung padatan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>·5H<sub>2</sub>O sebagai standar primer tanpa standardisasi, padahal air kristalnya mudah berubah.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kontrol pH (pH 3–4), Waktu Tunggu Gelap, dan Penambahan Kanji</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengendalikan tiga parameter eksperimen kritis agar stoikiometri iodometri bebas bias oksidasi udara maupun kompleks kanji.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyesuaian pH 3–4 dengan asam asetat glasial (sesuai prosedur Harvey)</li>
+    <li>Penyimpanan tempat gelap 5 menit untuk menuntaskan oksidasi I<sup>−</sup></li>
+    <li>Penambahan 1 mL kanji tepat saat warna I<sub>3</sub><sup>−</sup> memudar menjadi kuning pucat.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pH 3–4, waktu inkubasi gelap, titik kuning pucat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutan operasi baku: tambahkan asam &amp; KI → tutup labu → diamkan di gelap bila reaksi lambat → titrasi hingga kuning jerami → tambah kanji → titrasi hingga biru hilang tepat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika indikator kanji ditambahkan di awal saat larutan masih cokelat gelap, warna biru tidak kunjung lenyap tajam dan dapat menyebabkan kelebihan titrasi 0,2–0,5 mL. Latihan: Mengapa warna biru kadang muncul kembali beberapa menit sesudah titik akhir tercapai?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada iodometri standar suhu kamar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan aturan indikator kanji Bab 5.E secara presisi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira munculnya kembali warna biru setelah didiamkan 15 menit berarti titrasi sebelumnya belum selesai, padahal itu akibat oksidasi lambat I<sup>−</sup> oleh O<sub>2</sub> udara.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Aplikasi Iodometri: Tembaga (Cu2+) dan Pemutih (NaOCl)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan kadar ion tembaga(II) dalam bijih/paduan serta kadar hipoklorit aktif dalam pemutih rumah tangga.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tembaga: 2 Cu<sup>2+</sup> + 4 I<sup>−</sup> → 2 CuI(s) + I<sub>2</sub> (rasio 1 Cu<sup>2+</sup> : 1 S<sub>2</sub>O<sub>3</sub><sup>2−</sup></li>
+    <li>Penambahan KSCN mendekati akhir melepas I<sub>2</sub> teradsorpsi pada CuI). Pemutih: ClO<sup>−</sup> + 2 I<sup>−</sup> + 2 H<sup>+</sup> → Cl<sup>−</sup> + I<sub>2</sub> + H<sub>2</sub>O (rasio 1 ClO<sup>−</sup> : 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup>).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>CuI(s), KSCN, NaOCl, rasio 1:1 (Cu) dan 1:2 (ClO<sup>−</sup>).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk NaOCl: mol ClO<sup>−</sup> = ½ × <em>c</em><sub>S2O3</sub> × <em>V</em><sub>S2O3</sub>(L). Untuk Cu<sup>2+</sup>: mol Cu<sup>2+</sup> = <em>c</em><sub>S2O3</sub> × <em>V</em><sub>S2O3</sub>(L).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 5,00 mL pemutih encer (1:10 dari sampel asli) bereaksi dengan KI asam dan memerlukan 18,40 mL Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1000 M (1,840 mmol). Mol ClO<sup>−</sup> dalam alikuot = 0,920 mmol (68,5 mg NaOCl). Kadar asli = (0,0685 × 10 / 5,00) × 100% = 13,7% b/v (atau 5%–6% untuk pemutih encer). Latihan: Mengapa KSCN pada titrasi tembaga baru ditambahkan menjelang titik akhir bukan di awal?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mengulas sampel murni atau rumah tangga tanpa interferensi nitrit/besi(III) tinggi (yang pada Cu<sup>2+</sup> dapat di-masking dengan NH<sub>4</sub>HF<sub>2</sub>).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi spektrum aplikasi industri kimia anorganik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengencerkan pemutih komersial sebelum titrasi atau menambahkan KSCN pada awal titrasi Cu<sup>2+</sup> saat konsentrasi I<sub>2</sub> masih tinggi.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Metode Winkler untuk Penentuan Oksigen Terlarut (DO) Air</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan rangkaian reaksi fiksasi oksigen terlarut menjadi iodin bebas pada pemantauan mutu lingkungan perairan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penambahan MnSO<sub>4</sub> dan larutan alkali-iodida (fiksasi O<sub>2</sub> menjadi endapan Mn(OH)<sub>3</sub> cokelat)</li>
+    <li>Pengasaman dengan H<sub>2</sub>SO<sub>4</sub> melepas I<sub>2</sub> setara tepat dengan O<sub>2</sub></li>
+    <li>Titrasi dengan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub></li>
+    <li>Stoikiometri 1 O<sub>2</sub> : 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup>.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>DO (mg O<sub>2</sub>/L), fiksasi Winkler, rasio 1 O<sub>2</sub> : 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup>.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumus DO: DO (mg O<sub>2</sub>/L) = [<em>c</em><sub>S2O3</sub> × <em>V</em><sub>S2O3</sub>(mL) × 8000] / <em>V</em><sub>sampel</sub>(mL) (koreksi volume pereagen yang ditambahkan bila memakai botol Winkler 300 mL).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 200,0 mL air sungai terfiksasi memerlukan 10,00 mL Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,0200 M. Maka DO = (0,0200 × 10,00 × 8000) / 200,0 = 8,00 mg O<sub>2</sub>/L. Latihan: Sebutkan mengapa gelembung udara harus mutlak dihindari saat menutup botol Winkler di lapangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup modifikasi azida untuk sampel air ber-nitrit tinggi secara mendetail.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan aplikasi iodometri dengan bidang lingkungan perairan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuka botol Winkler terlalu lama atau mengocok sambil terbuka sebelum fiksasi sehingga O<sub>2</sub> atmosfer ikut larut ke sampel.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; standar APHA 4500-O.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar iodometri</h2></summary>
+<summary><h2>Bab 13: Aplikasi Nyata 1: Analisis Kadar Hidrogen Peroksida (H2O2)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui bukti, data, dan contoh pendukung iodometri; Penerapan iodometri pada kasus nyata; Batas keabsahan dan kegagalan model iodometri; Pertanyaan terbuka terkait iodometri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar iodometri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memandu penetapan kadar H2O2 komersial maupun antiseptik 3% secara akurat dengan permanganometri, dibandingkan alternatif iodometri, beserta konversi satuan volume oksigen.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung iodometri</h3></summary>
+  <summary><h3>A. Sifat Kimia H2O2, Stabilitas, dan Persamaan Reaksi Redoks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian pertanyaan terbuka seputar iodometri. Pada akhir subbab, pembaca sanggup membedakan iodometri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar iodometri.</p>
+  <p>Memahami sifat ganda H<sub>2</sub>O<sub>2</sub> sebagai reduktor terhadap KMnO<sub>4</sub> maupun oksidator terhadap KI serta strategi pengenceran sampel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar iodometri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung iodometri pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Reaksi dengan KMnO<sub>4</sub>: 2 MnO<sub>4</sub><sup>−</sup> + 5 H<sub>2</sub>O<sub>2</sub> + 6 H<sup>+</sup> → 2 Mn<sup>2+</sup> + 5 O<sub>2</sub>(g) + 8 H<sub>2</sub>O</li>
+    <li>Dekomposisi spontan oleh cahaya, panas, dan katalis logam</li>
+    <li>Konversi satuan % b/b, % b/v, dan 'volume oksigen' (10 vol ≈ 3% b/v).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — iodometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar iodometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>H<sub>2</sub>O<sub>2</sub> (<em>M</em><sub>r</sub> = 34,01 g/mol), rasio 2 MnO<sub>4</sub><sup>−</sup> : 5 H<sub>2</sub>O<sub>2</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Mol H<sub>2</sub>O<sub>2</sub> = (5/2) × <em>c</em><sub>KMnO4</sub> × <em>V</em><sub>KMnO4</sub>(L). Untuk larutan 3% b/v (≈ 0,88 M), lakukan pengenceran 1:10 atau 1:20 agar volume KMnO<sub>4</sub> 0,020 M ideal (15–30 mL).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sampel 10,0 mL H<sub>2</sub>O<sub>2</sub> 3% diencerkan ke 100,0 mL. Alikuot 10,0 mL (setara 1,00 mL asli) berisi ≈ 0,88 mmol H<sub>2</sub>O<sub>2</sub> yang membutuhkan sekitar 17,6 mL KMnO<sub>4</sub> 0,0200 M. Latihan: Jelaskan mengapa botol H<sub>2</sub>O<sub>2</sub> farmasi selalu berwarna cokelat gelap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar iodometri. Ruang subbab berikutnya ("Penerapan iodometri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk H<sub>2</sub>O<sub>2</sub> komersial bebas pengawet organik pereduksi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, iodometri meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar iodometri. Ke depan, hasilnya diteruskan ke "Penerapan iodometri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan iodometri pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian pertanyaan terbuka seputar iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan iodometri pada kasus nyata dalam pertanyaan terbuka seputar iodometri</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar iodometri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung iodometri") dan subbab berikutnya ("Batas keabsahan dan kegagalan model iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan langsung Bab 6 permanganometri pada produk kesehatan sehari-hari.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada iodometri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titrasi blanko mengoreksi kelebihan titran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyimpulkan H<sub>2</sub>O<sub>2</sub> selalu bertindak sebagai oksidator sehingga heran melihatnya mampu mereduksi ion MnO<sub>4</sub><sup>−</sup> ungu.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model iodometri</h3></summary>
+  <summary><h3>B. Prosedur Permanganometri H2O2 Langkah demi Langkah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian pertanyaan terbuka seputar iodometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai iodometri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melaksanakan titrasi langsung H<sub>2</sub>O<sub>2</sub> dengan KMnO<sub>4</sub> terstandardisasi di dalam suasana asam sulfat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar iodometri</li>
-    <li>Pokok kegagalan model iodometri pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengambilan alikuot encer</li>
+    <li>Pengasaman dengan 10–15 mL H<sub>2</sub>SO<sub>4</sub> 2 M (bukan HCl!)</li>
+    <li>Titrasi suhu ruang tanpa pemanasan</li>
+    <li>Penantian singkat untuk autokatalisis Mn<sup>2+</sup> pada tetes awal</li>
+    <li>Pembacaan meniskus atas pada warna merah muda persisten 30 detik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: iodometri dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>H<sub>2</sub>SO<sub>4</sub> 2 M, suhu ruang, gelembung O<sub>2</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada iodometri bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal iodometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Reaksi H<sub>2</sub>O<sub>2</sub> berlangsung cukup cepat pada suhu ruang setelah beberapa tetes pertama membentuk Mn<sup>2+</sup> katalis. Pemanasan justru berbahaya karena mengurai H<sub>2</sub>O<sub>2</sub> menjadi air dan O<sub>2</sub> sebelum dititrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar iodometri diambil kasus yang memuat iodometri, lalu iodometri dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data iodometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga iodometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tetes pertama KMnO<sub>4</sub> tampak agak lambat hilang warnanya namun setelah 10 detik terbentuk Mn<sup>2+</sup> dan sisa titrasi berjalan seketika hingga warna merah muda bertahan 30 detik. Latihan: Mengapa HCl tidak boleh dipakai mengasamkan sampel H<sub>2</sub>O<sub>2</sub>?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar iodometri. Ruang subbab sebelumnya ("Penerapan iodometri pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup penetapan peroksida organik (asam peroksiasetat) yang berinteraksi lambat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan iodometri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar iodometri dengan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi contoh SOP praktis yang dapat langsung direplikasi di laboratorium kesehatan/QA.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memanaskan Erlenmeyer berisi H<sub>2</sub>O<sub>2</sub> seperti saat menitrasi oksalat sehingga kadar peroksida yang terbaca jauh lebih rendah dari sebenarnya.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait iodometri</h3></summary>
+  <summary><h3>C. Perhitungan % b/v, % b/b, dan Satuan Volume Oksigen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian pertanyaan terbuka seputar iodometri. Pada akhir subbab, pembaca sanggup membedakan iodometri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar iodometri.</p>
+  <p>Mengolah volume titrasi triplo menjadi kadar H<sub>2</sub>O<sub>2</sub> dalam berbagai satuan komersial yang lazim dipakai produsen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait iodometri dalam pertanyaan terbuka seputar iodometri</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Massa H<sub>2</sub>O<sub>2</sub> = mol × 34,01 g/mol</li>
+    <li>Penerapan faktor pengenceran (FP)</li>
+    <li>Konversi % b/v ke satuan 'vol' (1 mL larutan menghasilkan X mL gas O<sub>2</sub> pada STP: 1% b/v ≈ 3,29 vol O<sub>2</sub>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — iodometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar iodometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>% b/v, FP, satuan vol O<sub>2</sub> (10 vol, 20 vol, 30 vol).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rumus: % b/v = [(2,5 × <em>c</em><sub>KMnO4</sub> × <em>V</em><sub>KMnO4</sub>(L) × 34,01 × FP) / <em>V</em><sub>alikuot</sub>(mL)] × 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 10,00 mL H<sub>2</sub>O<sub>2</sub> antiseptik diencerkan menjadi 250,0 mL (FP = 25). Alikuot 25,00 mL memerlukan 17,65 mL KMnO<sub>4</sub> 0,0200 M (0,353 mmol). Mol H<sub>2</sub>O<sub>2</sub> = 2,5 × 0,353 = 0,8825 mmol (30,01 mg). Kadar asli = (0,03001 × 25 / 25,00) × 100% = 3,00% b/v (≈ 9,9 vol). Latihan: Hitung kadar % b/v untuk produk pemutih rambut berlabel '20 vol'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar iodometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model iodometri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konversi satuan volume mengacu pada gas ideal pada STP (22,4 L/mol).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan satuan analitik Bab 1.E ke aplikasi produk konsumen nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor stoikiometri 2:1 (seperti serimetri) alih-alih 5:2 pada reaksi permanganat dengan H<sub>2</sub>O<sub>2</sub>.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam iodometri</h3></summary>
+  <summary><h3>D. Alternatif Iodometri untuk H2O2 dengan Pengawet Organik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian pertanyaan terbuka seputar iodometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil iodometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengalihkan metode ke iodometri saat sampel H<sub>2</sub>O<sub>2</sub> mengandung zat penstabil organik (seperti fenasetin atau alkohol) yang mengganggu permanganat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam iodometri dalam pertanyaan terbuka seputar iodometri</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Reaksi H<sub>2</sub>O<sub>2</sub> + 2 I<sup>−</sup> + 2 H<sup>+</sup> → I<sub>2</sub> + 2 H<sub>2</sub>O dengan katalis amonium molibdat agar reaksi cepat</li>
+    <li>Titrasi I<sub>2</sub> bebas dengan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> standar dan kanji</li>
+    <li>Rasio 1 H<sub>2</sub>O<sub>2</sub> : 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — iodometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar iodometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Katalis molibdat, rasio 1:2, toleransi zat organik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Mol H<sub>2</sub>O<sub>2</sub> = ½ × <em>c</em><sub>S2O3</sub> × <em>V</em><sub>S2O3</sub>(L). Karena I<sub>2</sub> lebih lemah dari MnO<sub>4</sub><sup>−</sup>, zat pengawet organik tidak ikut teroksidasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sampel obat kumur H<sub>2</sub>O<sub>2</sub> beraroma mint dan gliserin menghasilkan bias positif +12% dengan KMnO<sub>4</sub>, tetapi memberi hasil tepat sesuai label ketika diuji memakai iodometri berkatalis molibdat. Latihan: Jelaskan perbedaan peran H<sub>2</sub>O<sub>2</sub> pada reaksi dengan MnO<sub>4</sub><sup>−</sup> versus dengan I<sup>−</sup>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar iodometri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengulas perbandingan pemilihan metode berdasarkan matriks sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar iodometri untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)". Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan prinsip permanganometri (Bab 6) dan iodometri (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan iodometri H<sub>2</sub>O<sub>2</sub> tanpa katalis molibdat atau tanpa waktu tunggu cukup sehingga reaksi lambat dan hasil terbaca rendah.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi Kualitas Produk, Stabilitas Penyimpanan, dan Galat Umum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi kesesuaian kadar produk H<sub>2</sub>O<sub>2</sub> terhadap batas farmakope (umumnya 90%–110% klaim label) dan menilai dampak umur simpan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji presisi triplo (%RSD di bawah 1%)</li>
+    <li>Penyebab kadar di bawah spesifikasi akibat penyimpanan hangat atau kontaminasi ion logam transisi</li>
+    <li>Pencatatan suhu dan tanggal kedaluwarsa botol.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>%RSD, rentang spesifikasi 90%–110%, dekomposisi termal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung bias relatif = [(kadar uji − kadar label) / kadar label] × 100%. Produk antiseptik lama yang telah dibuka berbulan-bulan sering turun menjadi 1,5%–2,2%.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tiga ulangan botol H<sub>2</sub>O<sub>2</sub> baru menghasilkan 3,01%; 2,99%; dan 3,03% b/v (%RSD = 0,67%), memenuhi spesifikasi 3,0% ± 10%. Latihan: Usulkan 2 hipotesis jika botol bersegel belum kedaluwarsa menunjukkan kadar hanya 2,1% b/v.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas toleransi merujuk pada kisaran farmakope umum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pola evaluasi hasil QA/QC pada Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan titran KMnO<sub>4</sub> salah jika hasil H<sub>2</sub>O<sub>2</sub> lama lebih rendah, padahal sampel H<sub>2</sub>O<sub>2</sub> memang mudah terurai seiring waktu.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</h2></summary>
+<summary><h2>Bab 14: Aplikasi Nyata 2: Penetapan Kadar Vitamin C (Asam Askorbat)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian aplikasi (H2O2, vitamin C, besi) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi); Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penetapan vitamin C dalam tablet suplemen maupun sari buah segar menggunakan metode iodimetri dan iodometri pembangkitan iodin in-situ (KIO3–KI).</p>
 
   <details>
-  <summary><h3>A. Pengertian aplikasi (H2O2, vitamin C, besi) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Kimia Redoks Asam Askorbat dan Stoikiometri 1:1 dengan I2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (H2O2 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami oksidasi dua elektron gugus enediol asam askorbat menjadi asam dehidroaskorbat oleh iodin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian aplikasi (H2O2 dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Reaksi C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> + I<sub>3</sub><sup>−</sup> + H<sub>2</sub>O → C<sub>6</sub>H<sub>6</sub>O<sub>6</sub> + 3 I<sup>−</sup> + 2 H<sup>+</sup></li>
+    <li>Massa molar asam askorbat 176,12 g/mol</li>
+    <li>Sifat mudah teroksidasi oleh udara, panas, cahaya, dan ion Cu<sup>2+</sup>/Fe<sup>3+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Asam askorbat (<em>M</em><sub>r</sub> = 176,12 g/mol), asam dehidroaskorbat, <em>n</em> = 2 e<sup>−</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perbandingan reaksi tepat 1 mol vitamin C : 1 mol I<sub>2</sub> (atau I<sub>3</sub><sup>−</sup>). Kerjakan ekstraksi dan titrasi secepat mungkin pada suhu ruang untuk menekan degradasi oksidatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Satu tablet vitamin C 500 mg (2,839 mmol) memerlukan 28,39 mL larutan I<sub>3</sub><sup>−</sup> 0,1000 M jika seluruh tablet dititrasi. Umumnya tablet diencerkan atau diambil porsi 100–250 mg agar pas dalam buret 50 mL. Latihan: Mengapa sari buah segar harus disaring cepat dari ampas tanpa diblender panas?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada analisis kuantitatif asam askorbat; tidak membahas metabolisme fisiologis vitamin C dalam tubuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (H2O2, vitamin C, besi) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (H2O2 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok hubungan dasar aplikasi (H2O2 pada subbab ini</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (H2O2, vitamin C, besi) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (H2O2, vitamin C, besi) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (H2O2, vitamin C, besi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (H2O2 dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada aplikasi (H2O2, vitamin C, besi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (H2O2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (H2O2, vitamin C, besi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Pengertian aplikasi (H2O2, vitamin C, besi) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (H2O2, vitamin C, besi) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titrasi blanko mengoreksi kelebihan titran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (H2O2, vitamin C, besi) sebagai bahan mentahnya.</p>
+  <p>Menerapkan langsung konsep iodimetri Bab 11 pada sampel pangan dan farmasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (H2O2, vitamin C, besi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem baku primer berkemurnian tinggi membakukan larutan standar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memanaskan larutan tablet vitamin C agar cepat larut sehingga sebagian besar asam askorbat rusak teroksidasi sebelum titrasi.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Harvey (2022), Bab 9.4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah</h3></summary>
+  <summary><h3>B. Prosedur Iodimetri Langsung pada Tablet Vitamin C</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (H2O2 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun urutan kerja praktis penentuan vitamin C tablet dengan larutan standar I<sub>3</sub><sup>−</sup> dan indikator kanji.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme aplikasi (H2O2 dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penentuan massa rata-rata tablet</li>
+    <li>Penggerusan</li>
+    <li>Pelarutan dengan air suling bebas oksigen ditambah asam asetat/metafosfat (penstabil pH rendah)</li>
+    <li>Penambahan 1–2 mL kanji</li>
+    <li>Titrasi langsung dengan I<sub>3</sub><sup>−</sup> sampai biru tua bertahan 30 detik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Titik akhir biru persisten, penstabil asam lemah, triplo.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada iodimetri langsung vitamin C, kanji boleh ditambahkan sejak awal karena konsentrasi I<sub>2</sub> bebas selalu sangat rendah mendekati nol selama masih ada sisa vitamin C berlebih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 0,2000 g serbuk tablet (massa rata-rata 1 tablet = 0,6000 g) dilarutkan lalu dititrasi oleh 18,90 mL I<sub>3</sub><sup>−</sup> 0,0500 M (0,945 mmol). Massa vitamin C dalam alikuot = 0,945 × 176,12 = 166,4 mg, atau 499,3 mg/tablet. Latihan: Bandingkan aturan waktu penambahan kanji pada iodimetri vitamin C versus iodometri pemutih.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Eksipien berwarna kuning terang (tartrazin) dapat menggeser persepsi biru menjadi hijau gelap; baca perubahan warna pertama kali munculnya gelap kehijauan stabil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan aturan indikator kanji Bab 5.E dengan perilaku riil di lab.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (H2O2, vitamin C, besi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesalahan titrasi sekecil mungkin lewat pilihan indikator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menunggu warna biru pekat seperti tinta sebelum menghentikan buret, sehingga memberikan bias positif akibat kelebihan iodin.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; modul lab kimia analitik.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>C. Metode Alternatif Iodin In-Situ dengan Standar Primer KIO3–KI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (H2O2 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan metode pembangkitan iodin di dalam labu memakai larutan standar primer KIO<sub>3</sub> dan KI berlebih agar terhindar dari penguapan I<sub>2</sub>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (H2O2 pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Reaksi IO<sub>3</sub><sup>−</sup> + 5 I<sup>−</sup> + 6 H<sup>+</sup> → 3 I<sub>2</sub> + 3 H<sub>2</sub>O yang berlangsung seketika di Erlenmeyer</li>
+    <li>Setiap tetes I<sub>2</sub> yang terbentuk langsung dihabiskan oleh vitamin C</li>
+    <li>Begitu vitamin C habis, tetes berikutnya bereaksi dengan kanji menjadi biru</li>
+    <li>Rasio 1 KIO<sub>3</sub> : 3 vitamin C.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Iodin in-situ, KIO<sub>3</sub> primer, rasio 1 KIO<sub>3</sub> : 3 asam askorbat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Mol asam askorbat = 3 × <em>c</em><sub>KIO3</sub> × <em>V</em><sub>KIO3</sub>(L). Keunggulan utama: KIO<sub>3</sub> stabil bertahun-tahun tanpa penguapan sehingga sangat presisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 20,00 mL sari jeruk ditambah KI berlebih, HCl encer, dan kanji lalu dititrasi oleh 12,50 mL KIO<sub>3</sub> 0,00500 M (0,0625 mmol). Mol vitamin C = 3 × 0,0625 = 0,1875 mmol (33,0 mg per 20 mL atau 165 mg/100 mL). Latihan: Sebutkan dua keunggulan metode KIO<sub>3</sub>–KI dibanding menyiapkan larutan I<sub>2</sub>/KI langsung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku bila sampel tidak mengandung oksidator/reduktor kuat lain yang bereaksi dengan iodat secara terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (H2O2, vitamin C, besi) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (H2O2 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (H2O2 dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (H2O2, vitamin C, besi) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — baku primer berkemurnian tinggi membakukan larutan standar. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (H2O2; vitamin C; besi) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (H2O2, vitamin C, besi) bertumpu pada pakem kelompok ini: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (H2O2, vitamin C, besi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) diambil kasus yang memuat aplikasi (H2O2, lalu aplikasi (H2O2, vitamin C, besi) dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (H2O2 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (H2O2, vitamin C, besi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) dengan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi favorit laboratorium pendidikan modern karena presisi dan kemudahan penyimpanan titran.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (H2O2, vitamin C, besi), kekeliruan khas pembaca adalah tertukar antara aplikasi (H2O2 dan vitamin C, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa faktor pengali 3 ketika menghitung mol vitamin C dari molaritas KIO<sub>3</sub>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Batas keabsahan dan kegagalan model aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>D. Gangguan Matriks Sari Buah: Warna, Sulfit, dan Gula</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (H2O2 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi sumber interferensi pada sampel jus buah komersial dan menentukan cara mitigasi praktis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok kegagalan model aplikasi (H2O2 pada subbab ini</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Zat pereduksi pengganggu seperti SO<sub>2</sub>/sulfit pengawet (bias positif), tanin/polifenol dalam jus anggur atau teh, serta warna oranye/merah jus yang menyamarkan biru kanji</li>
+    <li>Pengenceran atau penggunaan formaldehida pengikat sulfit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (H2O2, vitamin C, besi) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bias positif sulfit, warna matriks, uji pembanding HPLC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (H2O2, vitamin C, besi) diringkas oleh pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (H2O2, vitamin C, besi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pada minuman ber-pengawet sulfit, pengamatan titik akhir iodin akan mengukur gabungan vitamin C + sulfit kecuali dilakukan penutupan (masking) sulfit atau pemisahan spesifik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (H2O2 dari awal sampai akhir: rumusan soal, penerapan pakem baku primer berkemurnian tinggi membakukan larutan standar pada aplikasi (H2O2, vitamin C, besi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (H2O2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (H2O2, vitamin C, besi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jus lemon kemasan dengan tambahan natrium metabisulfit dapat menunjukkan kadar 'vitamin C' 15% lebih tinggi dari klaim label saat diuji memakai iodimetri tanpa koreksi. Latihan: Mengapa gula sukrosa biasa tidak mengganggu titrasi iodimetri vitamin C pada suhu ruang?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas identifikasi gangguan utama tanpa uraian kromatografi cair HPLC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi (H2O2, vitamin C, besi) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (H2O2, vitamin C, besi) sebagai bahan mentahnya.</p>
+  <p>Mengaitkan realitas matriks sampel komersial dengan evaluasi akurasi Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua lonjakan kadar di atas label sebagai bukti produsen menambahkan vitamin C berlebih tanpa mengecek keberadaan sulfit.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan Iodimetri terhadap Metode DCPIP (Tillmans)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan secara ringkas metode iodimetri/KIO<sub>3</sub> terhadap reagen spesifik 2,6-diklorofenolindofenol (DCPIP) pada industri pangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Reagen DCPIP berubah merah muda-ke-tak berwarna dalam suasana asam</li>
+    <li>Selektivitas lebih tinggi terhadap asam askorbat dibanding iodin</li>
+    <li>Keterbatasan kestabilan larutan DCPIP dan biaya lebih mahal dibanding iodometri.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>DCPIP (indofenol), selektivitas pangan, AOAC 967.21.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih metode iodin (I<sub>2</sub> atau KIO<sub>3</sub>) untuk tablet murni dan laboratorium QA umum berbiaya hemat; pilih DCPIP/HPLC bila matriks pangan sarat pengganggu reduktor lain.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk tablet suplemen vitamin C 500 mg tunggal, metode KIO<sub>3</sub>–KI memberikan akurasi setara HPLC dengan biaya sepersepuluh. Latihan: Sebutkan masing-masing satu kelebihan metode KIO<sub>3</sub> dan DCPIP.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pembanding konseptual singkat tanpa protokol AOAC DCPIP penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kedudukan volumetri iodin dalam ekosistem analisis pangan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira metode DCPIP juga cocok untuk cairan sampel berwarna merah tua pekat tanpa pengenceran atau koreksi potensiometri.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; literatur analisis pangan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)</h2></summary>
+<summary><h2>Bab 15: Aplikasi Nyata 3: Analisis Kadar Besi (Bijih dan Suplemen)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi); Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi); Teknik pengukuran yang terkait dengan aplikasi (H2O2, vitamin C, besi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan pra-reduksi (Bab 3) dengan permanganometri, dikromatometri, dan serimetri untuk mengukur kadar besi total maupun spesiasi Fe2+/Fe3+.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>A. Preparasi Sampel Bijih Besi dan Suplemen Besi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (H2O2 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyiapkan larutan sampel padat bijih besi (hematit/magnetit) dan tablet suplemen agar seluruh besi larut sempurna tanpa hilang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (H2O2 pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penggerusan halus bijih besi</li>
+    <li>Pelarutan dengan HCl pekat panas (menghasilkan larutan kuning FeCl<sub>4</sub><sup>−</sup>)</li>
+    <li>Penyaringan residu silika tak larut</li>
+    <li>Pengenceran kuantitatif dalam labu ukur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — aplikasi (H2O2; vitamin C; besi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fe<sub>2</sub>O<sub>3</sub>, HCl pekat panas, residu SiO<sub>2</sub>, spesiasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setelah pelarutan bijih dalam HCl, mayoritas besi berada sebagai Fe<sup>3+</sup>; untuk analisis besi total wajib dilakukan pra-reduksi ke Fe<sup>2+</sup> sebelum titrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sampel bijih besi 0,5000 g didigesti dengan HCl 6 M panas selama 20 menit, lalu silika putih disaring dan dicuci air asam hangat sebelum dijadikan 100,0 mL. Latihan: Mengapa penentuan Fe<sup>2+</sup> dalam tablet FeSO<sub>4</sub> tidak memerlukan tahap pra-reduksi SnCl<sub>2</sub>?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Ruang subbab berikutnya ("Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup metode peleburan pirosulfat/karbonat untuk bijih refraktori silikat ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (H2O2, vitamin C, besi) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (H2O2 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (H2O2 dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggabungkan materi pra-perlakuan Bab 3 dengan praktik riil geologi/farmasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (H2O2, vitamin C, besi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titik ekuivalen bersifat stoikiometrik; titik akhir teramati); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pencucian residu silika pada kertas saring sehingga sebagian ion besi terperangkap dan menghasilkan kadar besi terlalu rendah.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>B. Penentuan Besi Total dengan Dikromatometri (Metode Rujukan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (H2O2 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melaksanakan prosedur penetapan besi total menggunakan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> dalam matriks HCl–H<sub>3</sub>PO<sub>4</sub> memakai indikator Na-DAS.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (H2O2 dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pra-reduksi Fe<sup>3+</sup> menjadi Fe<sup>2+</sup> (reduktor Walden atau SnCl<sub>2</sub> terkendali)</li>
+    <li>Penambahan campuran H<sub>2</sub>SO<sub>4</sub>–H<sub>3</sub>PO<sub>4</sub></li>
+    <li>Penambahan indikator Na-DAS</li>
+    <li>Titrasi dengan K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> standar primer hingga ungu-violet stabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (H2O2, vitamin C, besi) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Istilah penyusunnya — aplikasi (H2O2; vitamin C; besi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio 6 Fe : 1 Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>, H<sub>3</sub>PO<sub>4</sub>, Na-DAS.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (H2O2, vitamin C, besi) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (H2O2, vitamin C, besi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rumus %Fe = [(6 × <em>c</em><sub>K2Cr2O7</sub> × <em>V</em><sub>K2Cr2O7</sub>(L) × 55,845) / <em>m</em><sub>sampel</sub>(g)] × 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (H2O2 dari awal sampai akhir: rumusan soal, penerapan pakem titrasi blanko mengoreksi kelebihan titran pada aplikasi (H2O2, vitamin C, besi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (H2O2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (H2O2, vitamin C, besi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Alikuot setara 0,2000 g bijih besi memerlukan 32,00 mL K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,01667 M (0,5334 mmol). Mol Fe = 6 × 0,5334 = 3,201 mmol (0,1787 g Fe). Kadar = 89,4% (atau lebih tipikal 50%–65% untuk bijih hematit). Latihan: Hitung massa Fe<sub>2</sub>O<sub>3</sub> setara jika kadar Fe suatu bijih adalah 56,0% b/b.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada stoikiometri bijih sederhana tanpa interferensi vanadat/kromium tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (H2O2, vitamin C, besi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (H2O2, vitamin C, besi) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (H2O2, vitamin C, besi)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (H2O2 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (H2O2 dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (H2O2, vitamin C, besi), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (aplikasi (H2O2; vitamin C; besi)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (H2O2, vitamin C, besi).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) yang memuat aplikasi (H2O2: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada aplikasi (H2O2, vitamin C, besi) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (H2O2 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (H2O2, vitamin C, besi), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (H2O2, vitamin C, besi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan penuh Bab 8 dalam satu alur kerja analitik tuntas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (H2O2, vitamin C, besi) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesalahan titrasi sekecil mungkin lewat pilihan indikator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa melakukan koreksi faktor pengali 6 atau mengalikan dengan 5 (milik permanganat) saat menghitung massa besi.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (H2O2, vitamin C, besi)</h3></summary>
+  <summary><h3>C. Penentuan Spesiasi Fe2+ dan Fe3+ secara Bertahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (H2O2, vitamin C, besi) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Pada akhir subbab, pembaca sanggup membedakan aplikasi (H2O2 dari vitamin C dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi).</p>
+  <p>Membedakan kadar Fe<sup>2+</sup> bebas dan Fe<sup>3+</sup> dalam satu sampel air tambang atau larutan garam besi campuran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (H2O2 dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi)</li>
-    <li>Pokok vitamin C pada subbab ini</li>
-    <li>Pokok besi) pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Alikuot 1 dititrasi langsung tanpa pra-reduksi untuk memperoleh kadar Fe<sup>2+</sup></li>
+    <li>Alikuot 2 direduksi penuh dulu lalu dititrasi untuk memperoleh Fe total</li>
+    <li>Selisih kedua hasil memberikan kadar Fe<sup>3+</sup>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (H2O2, vitamin C, besi) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — aplikasi (H2O2; vitamin C; besi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fe<sup>3+</sup> = Fe<sub>total</sub> − Fe<sup>2+</sup>, dua alikuot kembar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (H2O2, vitamin C, besi) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (H2O2, vitamin C, besi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu kerjakan alikuot 1 (Fe<sup>2+</sup>) terlebih dahulu dengan cepat di bawah suasana asam kuat agar tidak teroksidasi udara menjadi Fe<sup>3+</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (H2O2 dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada aplikasi (H2O2, vitamin C, besi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (H2O2 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (H2O2, vitamin C, besi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Alikuot pertama menghasilkan konsentrasi besi 0,0120 M (Fe<sup>2+</sup>); alikuot kedua pasca-reduksi menghasilkan 0,0350 M (Fe total). Maka [Fe<sup>3+</sup>] = 0,0350 − 0,0120 = 0,0230 M. Latihan: Mengapa teknik ini kurang presisi bila [Fe<sup>2+</sup>] jauh lebih kecil (misal 1%) dibanding [Fe<sup>3+</sup>]?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (H2O2, vitamin C, besi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya untuk konsentrasi makro/sedang (lebih dari 10 ppm); untuk jejak ppm dipakai spektrofotometri ortofenantrolina.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (H2O2, vitamin C, besi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (H2O2, vitamin C, besi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi (H2O2, vitamin C, besi) untuk dipakai pada bab berikutnya, "Titrasi redoks (permanganometri: KMnO4". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (H2O2, vitamin C, besi) sebagai bahan mentahnya.</p>
+  <p>Menunjukkan penerapan analisis bertahap untuk spesiasi valensi logam.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan alikuot 1 terbuka di udara selama pengujian alikuot 2 berlangsung sehingga angka Fe<sup>2+</sup> menyusut.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Analisis Besi pada Tablet Suplemen dengan Permanganat dan Serium</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan pelaksanaan uji mutu tablet fero sulfat memakai KMnO<sub>4</sub> swatanda dan Ce<sup>4+</sup>/ferroin.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pelarutan tablet FeSO<sub>4</sub> dalam H<sub>2</sub>SO<sub>4</sub> encer (tanpa HCl!)</li>
+    <li>Penyaringan eksipien tak larut bila sangat keruh</li>
+    <li>Titrasi dengan KMnO<sub>4</sub> 0,02 M atau Ce<sup>4+</sup> 0,10 M</li>
+    <li>Konversi Fe ke FeSO<sub>4</sub>·7H<sub>2</sub>O.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>FeSO<sub>4</sub>·7H<sub>2</sub>O (<em>M</em><sub>r</sub> = 278,01 g/mol), bebas HCl.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan massa: 1 mmol Fe setara 55,845 mg Fe atau 278,01 mg FeSO<sub>4</sub>·7H<sub>2</sub>O (sekitar 4,98 kali lipat massa Fe murni).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Satu tablet menghasilkan 1,000 mmol Fe<sup>2+</sup> saat dititrasi Ce<sup>4+</sup> 0,1000 M (10,00 mL). Ini setara 55,85 mg Fe elemental atau 278,0 mg FeSO<sub>4</sub>·7H<sub>2</sub>O. Latihan: Mengapa kemasan suplemen zat besi wajib mencantumkan apakah angka mg merujuk pada 'besi elemental' atau 'garam fero sulfat'?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas uji disolusi farmakope secara mekanis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 6, Bab 8, dan Bab 10 dalam satu studi kasus nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tablet gagal uji mutu hanya karena 60 mg besi elemental yang terukur terlihat lebih kecil dari tulisan 300 mg fero sulfat pada label.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi Pemilihan Metode Besi Berdasarkan Matriks</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun panduan keputusan memilih KMnO<sub>4</sub>, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, atau Ce<sup>4+</sup> untuk sampel besi industri maupun kesehatan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Matriks keputusan: ada/tidaknya ion Cl<sup>−</sup>, ada/tidaknya ligan organik (glukonat/fumarat), ketersediaan fasilitas limbah Cr(VI), dan kebutuhan presisi jangka panjang.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keputusan metode, bebas Cr(VI), selektivitas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila ada ligan organik: utamakan Ce<sup>4+</sup>. Bila ada HCl namun ingin akurasi primer: K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> (atau Ce<sup>4+</sup> encer). Bila H<sub>2</sub>SO<sub>4</sub> murni tanpa pengganggu: KMnO<sub>4</sub> cepat dan hemat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk tablet fero glukonat multivitamin, Ce<sup>4+</sup>/ferroin jauh lebih selektif dibanding KMnO<sub>4</sub> yang mengoksidasi bahan tambahan organik. Latihan: Tentukan oksidator terbaik untuk sampel bijih besi dilarutkan HCl di lab tanpa anggaran limbah kromium.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada metode titrimetri volumetri klasik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca beralih ke analisis instrumental Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan satu prosedur besi yang sama untuk garam sulfat murni, bijih HCl, dan tablet glukonat.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Titrasi redoks (permanganometri: KMnO4</h2></summary>
+<summary><h2>Bab 16: Deteksi Potensiometri dan Kurva Turunan pada Titrasi Redoks</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4; Bukti, data, dan contoh pendukung titrasi redoks (permanganometri: KMnO4; Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan titrasi redoks (permanganometri: KMnO4 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memaparkan penggunaan elektroda indikator inert (Pt) dan elektroda referensi untuk merekam kurva titrasi redoks secara otomatis pada sampel berwarna gelap atau keruh.</p>
 
   <details>
-  <summary><h3>A. Pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Elektroda Indikator Platina (Pt) dan Elektroda Referensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titrasi redoks (permanganometri: KMnO4 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyiapkan sistem sel dua elektroda untuk pengukuran potensial selama titrasi redoks berlangsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian titrasi redoks (permanganometri: KMnO4 dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Peran elektroda platina (inert, tidak ikut bereaksi, sekadar permukaan transfer elektron)</li>
+    <li>Elektroda referensi Ag/AgCl atau kalomel jenuh (SCE)</li>
+    <li>Konversi potensial terhadap SHE (<em>E</em><sub>SHE</sub> = <em>E</em><sub>terukur</sub> + <em>E</em><sub>ref</sub>)</li>
+    <li>Pembersihan permukaan Pt.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (titrasi redoks (permanganometri: KMnO4) diurai lebih dulu, sebab kekeliruan pada titrasi redoks (permanganometri: KMnO4 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Elektroda Pt, Ag/AgCl (+0,197 V vs SHE), SCE (+0,244 V vs SHE).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu celupkan ujung Pt dan jembatan garam referensi dengan baik di dekat pengaduk magnetik tanpa membentur batang pengaduk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika voltmeter membaca +0,600 V terhadap elektroda referensi Ag/AgCl, maka potensial aktual larutan terhadap SHE adalah 0,600 + 0,197 = +0,797 V. Latihan: Mengapa elektroda kaca pH tidak dapat menggantikan elektroda platina pada titrasi redoks?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam titrasi redoks (permanganometri: KMnO4. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup desain rangkaian potensiostat atau voltametri siklik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titrasi redoks (permanganometri: KMnO4 meletakkan bekal bagi seluruh rangkaian titrasi redoks (permanganometri: KMnO4. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan titrasi redoks (permanganometri: KMnO4 dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok titrasi redoks (permanganometri: KMnO4 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Pokok hubungan dasar titrasi redoks (permanganometri: KMnO4 pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titrasi redoks (permanganometri: KMnO4, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (titrasi redoks (permanganometri: KMnO4) diurai lebih dulu, sebab kekeliruan pada titrasi redoks (permanganometri: KMnO4 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titrasi redoks (permanganometri: KMnO4.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titrasi redoks (permanganometri: KMnO4 yang memuat titrasi redoks (permanganometri: KMnO4: diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada titrasi redoks (permanganometri: KMnO4 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titrasi redoks (permanganometri: KMnO4 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian titrasi redoks (permanganometri: KMnO4 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengadaptasi prinsip deteksi instrumental menuju domain redoks.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada titrasi redoks (permanganometri: KMnO4 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titrasi blanko mengoreksi kelebihan titran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menunggu pembacaan potensial stabil memakai elektroda platina yang permukaannya telah terpasivasi atau kotor oleh lapisan oksida tanpa dicuci/dibilas asam.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 15; Skoog dkk. (2022), Bab 21.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>B. Penentuan Titik Ekivalen dengan Turunan Pertama dan Kedua</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titrasi redoks (permanganometri: KMnO4 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menemukan <em>V</em><sub>TE</sub> secara objektif dari data tabel (<em>V</em>, <em>E</em>) tanpa ketergantungan pada indikator warna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung titrasi redoks (permanganometri: KMnO4 pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pengambilan data rapat (0,10–0,20 mL) di sekitar lonjakan</li>
+    <li>Perhitungan Δ<em>E</em>/Δ<em>V</em> pada <em>V</em><sub>rata</sub></li>
+    <li>Perhitungan Δ<sup>2</sup><em>E</em>/Δ<em>V</em><sup>2</sup> dan interpolasi titik potong nol</li>
+    <li>Kehati-hatian pada kurva asimetris.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — titrasi redoks (permanganometri: KMnO4 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titrasi redoks (permanganometri: KMnO4. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Δ<em>E</em>/Δ<em>V</em>, Δ<sup>2</sup><em>E</em>/Δ<em>V</em><sup>2</sup>, titik infleksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Interpolasi titik potong nol: <em>V</em><sub>TE</sub> = <em>V</em><sub>1</sub> + [<em>y</em><sub>1</sub>/(<em>y</em><sub>1</sub> + <em>y</em><sub>2</sub>)] × (<em>V</em><sub>2</sub> − <em>V</em><sub>1</sub>), tempat <em>y</em><sub>1</sub> positif dan −<em>y</em><sub>2</sub> negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika Δ<sup>2</sup><em>E</em>/Δ<em>V</em><sup>2</sup> bernilai +2400 mV/mL<sup>2</sup> pada 24,90 mL dan −1600 mV/mL<sup>2</sup> pada 25,00 mL, maka <em>V</em><sub>TE</sub> = 24,90 + [2400 / (2400 + 1600)] × 0,10 = 24,96 mL. Latihan: Sebutkan satu keunggulan potensiometri pada sampel jus anggur hitam atau minyak jelantah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4") dan subbab berikutnya ("Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada analisis diferensial sederhana tanpa filter digital lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan titrasi redoks (permanganometri: KMnO4 dengan pakem buret dan labu takar harus terkalibrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Pada akhir subbab, pembaca sanggup membedakan titrasi redoks (permanganometri: KMnO4 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titrasi redoks (permanganometri: KMnO4.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — titrasi redoks (permanganometri: KMnO4 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titrasi redoks (permanganometri: KMnO4. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung titrasi redoks (permanganometri: KMnO4") dan subbab berikutnya ("Batas keabsahan dan kegagalan model titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan titrasi redoks (permanganometri: KMnO4 dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi solusi bagi sampel berwarna gelap di Bab 13, 14, dan 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada titrasi redoks (permanganometri: KMnO4, kekeliruan khas pembaca adalah tertukar antara titrasi redoks (permanganometri: KMnO4 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira puncak maksimum Δ<em>E</em>/Δ<em>V</em> selalu persis berimpit dengan <em>V</em><sub>TE</sub> sejati pada reaksi sangat asimetris tanpa memverifikasi pergeseran kurva.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>C. Titrasi Potensiometri pada Sampel Berwarna Pekat dan Keruh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai titrasi redoks (permanganometri: KMnO4 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan deteksi elektroda Pt pada analisis vitamin C jus buah berwarna tua, besi bijih keruh, atau air limbah pewarna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Pokok kegagalan model titrasi redoks (permanganometri: KMnO4 pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pengadukan konstan tanpa gelembung besar</li>
+    <li>Jeda respons elektroda (khususnya saat mendekati TE di mana potensial berubah lambat menuju keseimbangan)</li>
+    <li>Penyesuaian laju titran autotitrator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — titrasi redoks (permanganometri: KMnO4 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titrasi redoks (permanganometri: KMnO4. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Waktu respons, matriks keruh, mode DET.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Mendekati titik ekivalen, konsentrasi salah satu spesi menjadi sangat kecil sehingga arus pertukaran pada permukaan Pt menurun dan memerlukan waktu tunggu 15–30 detik per penambahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada sampel sari buah delima merah pekat, indikator kanji gagal teramati secara visual namun kurva potensial Δ<em>E</em>/Δ<em>V</em> memperlihatkan puncak sangat tajam tepat di 14,22 mL. Latihan: Mengapa kesabaran menunggu stabilitas milivolt penting di sekitar titik ekivalen?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titrasi redoks (permanganometri: KMnO4 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengulas praktik operasional umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan titrasi redoks (permanganometri: KMnO4 pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan titrasi redoks (permanganometri: KMnO4 dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas cakupan sampel nyata Bab 14 dan 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan titran terlalu cepat saat menggunakan elektroda Pt sehingga kurva yang terekam tampak tergeser ke kanan (bias positif).</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 21.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>D. Penggunaan Autotitrator Redoks di Industri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Pada akhir subbab, pembaca sanggup membedakan titrasi redoks (permanganometri: KMnO4 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titrasi redoks (permanganometri: KMnO4.</p>
+  <p>Memahami manfaat otomasi buret motorik dan algoritma titik akhir otomatis pada laboratorium pengendalian mutu modern.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4 dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Resolusi piston buret 0,001 mL</li>
+    <li>Kurva langsung pada layar</li>
+    <li>Pencatatan jejak audit otomatis (waktu, operator, nomor lot)</li>
+    <li>Pengurangan kontak langsung operator terhadap uap I<sub>2</sub> atau asam kuat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah titrasi redoks (permanganometri: KMnO4, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Pembaca dikenalkan pada kosakata pokoknya — titrasi redoks (permanganometri: KMnO4 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di titrasi redoks (permanganometri: KMnO4, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Autotitrator, jejak audit, pengurangan paparan K3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks titrasi redoks (permanganometri: KMnO4.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan elektroda Pt kombinasi dikalibrasi secara berkala memakai larutan penyangga redoks standar (misal larutan quinhydrone atau Zobell) untuk mengecek kondisi permukaannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang titrasi redoks (permanganometri: KMnO4 yang memuat titrasi redoks (permanganometri: KMnO4: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada titrasi redoks (permanganometri: KMnO4 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada titrasi redoks (permanganometri: KMnO4 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada titrasi redoks (permanganometri: KMnO4, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Laboratorium farmasi dan pabrik minuman menggunakan autotitrator redoks dengan elektroda Pt ganda untuk memproses puluhan sampel H<sub>2</sub>O<sub>2</sub> dan vitamin C secara seragam antar-shift. Latihan: Sebutkan dua parameter rutin yang tetap harus diperiksa operator walau memakai autotitrator.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model titrasi redoks (permanganometri: KMnO4") dan subbab berikutnya ("Sintesis sementara mengenai titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membedah arsitektur perangkat lunak atau regulasi integritas data spesifik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai titrasi redoks (permanganometri: KMnO4", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem buret dan labu takar harus terkalibrasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani praktikum dasar dengan lingkungan industri QA/QC Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira autotitrator otomatis membebaskan analis dari keharusan menstandardisasi larutan titran seperti KMnO<sub>4</sub> atau Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.</p>
+
+  <p><strong>Sumber:</strong> GWB (2023); Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai titrasi redoks (permanganometri: KMnO4</h3></summary>
+  <summary><h3>E. Troubleshooting Elektroda Platina yang Lambat atau Menyimpang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titrasi redoks (permanganometri: KMnO4 secara tepat dalam rangkaian titrasi redoks (permanganometri: KMnO4. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai titrasi redoks (permanganometri: KMnO4 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengatasi gejala pembacaan potensial melompat-lompat, respons sangat lambat, atau penyimpangan nilai offset.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai titrasi redoks (permanganometri: KMnO4 dalam titrasi redoks (permanganometri: KMnO4</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tiga penyebab umum: permukaan Pt terkontaminasi lapisan organik/oksida, sumbatan diafragma referensi, atau gelembung udara dalam elektrolit pengisi</li>
+    <li>Pembersihan dengan pemoles alumina halus atau perendaman asam nitrat encer.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: titrasi redoks (permanganometri: KMnO4 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — titrasi redoks (permanganometri: KMnO4 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titrasi redoks (permanganometri: KMnO4. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pasivasi Pt, pembersihan alumina, periksa diafragma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada titrasi redoks (permanganometri: KMnO4 bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal titrasi redoks (permanganometri: KMnO4 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji fungsi cepat: celupkan elektroda ke dalam larutan uji redoks standar (misal larutan Zobell); pembacaan harus stabil dalam ±10 mV dalam waktu kurang dari 1 menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titrasi redoks (permanganometri: KMnO4 diambil kasus yang memuat titrasi redoks (permanganometri: KMnO4, lalu titrasi redoks (permanganometri: KMnO4 dikerjakan mengikuti pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data titrasi redoks (permanganometri: KMnO4 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga titrasi redoks (permanganometri: KMnO4 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Elektroda Pt yang dipakai berulang pada sampel sari buah berminyak menjadi lambat merespons hingga dibersihkan memakai kapas basah bubuk alumina halus dan dibilas air suling. Latihan: Apa tanda visual paling mudah dikenali jika diafragma elektroda referensi tersumbat garam KCl?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam titrasi redoks (permanganometri: KMnO4. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur perawatan umum mengikuti panduan pabrikan elektroda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang titrasi redoks (permanganometri: KMnO4" sebagai bekal masuk; tanpa bekal itu, titrasi redoks (permanganometri: KMnO4 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titrasi redoks (permanganometri: KMnO4 untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan dikromatometri: K2Cr2O7". Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan titrasi redoks (permanganometri: KMnO4 dengan pakem buret dan labu takar harus terkalibrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi keterampilan pemeliharaan instrumen laboratorium analitik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengamplas ujung platina dengan kertas ampelas kasar yang merusak luas permukaan aktif dan mencemari sambungan kaca.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 21.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Contoh penerapan gagasan dikromatometri: K2Cr2O7</h2></summary>
+<summary><h2>Bab 17: Oksidator Redoks Lainnya: Bromat, Iodat, dan Periodat (Pengantar)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar dikromatometri: K2Cr2O7; Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7; Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan dikromatometri: K2Cr2O7 sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan secara ringkas tiga oksidator khusus yang sering melengkapi permanganat, dikromat, dan serium pada penetapan fenol, hidrazin, serta diol organik.</p>
 
   <details>
-  <summary><h3>A. Pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Bromatometri (KBrO3) dan Reaksi Pembentukan Bromin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan dikromatometri: K2Cr2O7.</p>
+  <p>Memahami prinsip titrasi memakai kalium bromat sebagai standar primer serta pembentukan Br<sub>2</sub> in-situ bersama KBr.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian dikromatometri: K2Cr2O7 dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Reaksi utama: BrO<sub>3</sub><sup>−</sup> + 5 Br<sup>−</sup> + 6 H<sup>+</sup> → 3 Br<sub>2</sub> + 3 H<sub>2</sub>O</li>
+    <li>Keunggulan KBrO<sub>3</sub> sebagai standar primer stabil</li>
+    <li>Reaksi brominasi cepat terhadap senyawa aromatik aktif (fenol, anilin)</li>
+    <li>Deteksi dengan indikator metil merah/jingga ireversibel atau iodometri balik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dikromatometri: K2Cr2O7 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>KBrO<sub>3</sub> (<em>n</em> = 6), brominasi in-situ, indikator ireversibel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dikromatometri: K2Cr2O7 bertumpu pada pakem kelompok ini: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dikromatometri: K2Cr2O7 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada penentuan fenol (membentuk 2,4,6-tribromofenol), 1 mol fenol mengonsumsi tepat 3 mol Br<sub>2</sub> (setara 1 mol KBrO<sub>3</sub>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan dikromatometri: K2Cr2O7 diambil kasus yang memuat dikromatometri: K2Cr2O7, lalu dikromatometri: K2Cr2O7 dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dikromatometri: K2Cr2O7 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dikromatometri: K2Cr2O7 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tetes pertama kelebihan Br<sub>2</sub> pada titik akhir langsung memucatkan warna merah indikator metil merah secara permanen karena ikatan rangkap indikator terbrominasi. Latihan: Sebutkan mengapa titrasi memakai indikator ireversibel menuntut pengadukan konstan dan tetesan lambat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya tingkat pengantar; bromin bersifat korosif dan mudah menguap sehingga wajib di lemari asam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dikromatometri: K2Cr2O7 meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan dikromatometri: K2Cr2O7 dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dikromatometri: K2Cr2O7 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Pokok hubungan dasar dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dikromatometri: K2Cr2O7 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dikromatometri: K2Cr2O7 bertumpu pada pakem kelompok ini: fenolftalein dan metil oranye adalah indikator asam-basa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dikromatometri: K2Cr2O7 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan dikromatometri: K2Cr2O7 diambil kasus yang memuat dikromatometri: K2Cr2O7, lalu dikromatometri: K2Cr2O7 dikerjakan mengikuti pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dikromatometri: K2Cr2O7 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dikromatometri: K2Cr2O7 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian dikromatometri: K2Cr2O7 dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan dikromatometri: K2Cr2O7 dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas wawasan reagen redoks di luar empat titran utama buku.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada dikromatometri: K2Cr2O7, kekeliruan khas pembaca adalah tertukar antara dikromatometri: K2Cr2O7 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berharap warna indikator metil merah yang telah memudar dapat kembali lagi bila dititrasi balik dengan reduktor.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>B. Iodatometri (KIO3) dalam HCl Pekat (Metode Andrews)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan dikromatometri: K2Cr2O7.</p>
+  <p>Mengulas penggunaan KIO<sub>3</sub> sebagai oksidator langsung terhadap iodida, tiosianat, atau hidrazin dalam asam klorida pekat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Tahap awal membentuk I<sub>2</sub>, lalu pada HCl pekat (4–6 M) ion I<sub>2</sub> teroksidasi lanjut menjadi ICl (bilangan oksidasi +1): IO<sub>3</sub><sup>−</sup> + 2 I<sub>2</sub> + 6 H<sup>+</sup> + 5 Cl<sup>−</sup> → 5 ICl + 3 H<sub>2</sub>O</li>
+    <li>Indikator organik (lapisan CHCl<sub>3</sub> atau amaran).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dikromatometri: K2Cr2O7 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (dikromatometri: K2Cr2O7) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dikromatometri: K2Cr2O7 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ICl, metode Andrews, HCl 4–6 M.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dikromatometri: K2Cr2O7 bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dikromatometri: K2Cr2O7 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Reaksi total pembentukan ICl berlangsung dengan perubahan bersih 4 elektron per ion IO<sub>3</sub><sup>−</sup>, berbeda dari reaksi iodometri pH rendah (6 elektron).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan dikromatometri: K2Cr2O7 diambil kasus yang memuat dikromatometri: K2Cr2O7, lalu dikromatometri: K2Cr2O7 dikerjakan mengikuti pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dikromatometri: K2Cr2O7 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dikromatometri: K2Cr2O7 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Saat menitrasi KI memakai KIO<sub>3</sub> dalam HCl 6 M dengan lapisan bawah kloroform, warna ungu lapisan organik mula-mula pekat lalu tepat hilang menjadi tak berwarna saat seluruh I<sub>2</sub> berubah menjadi ICl kuning pucat. Latihan: Bandingkan jumlah elektron per mol KIO<sub>3</sub> pada iodometri biasa versus metode Andrews.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dikromatometri: K2Cr2O7") dan subbab berikutnya ("Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengenalan prinsip; metode ini lebih jarang dipakai dibanding iodometri standar karena korosivitas HCl pekat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan dikromatometri: K2Cr2O7 dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan fleksibilitas kimiawi ion iodat.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan reaksi iodat dalam asam encer (<em>n</em> = 6) dengan reaksi dalam HCl pekat membentuk ICl (<em>n</em> = 4).</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>C. Oksidasi Periodat (Malaprade) untuk Glikol dan Gula Ringkas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenal pemutusan selektif ikatan C–C pada 1,2-diol oleh asam periodat (HIO<sub>4</sub>/IO<sub>4</sub><sup>−</sup>) untuk analisis gliserol dan karbohidrat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Pokok kegagalan model dikromatometri: K2Cr2O7 pada subbab ini</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Reaksi Malaprade: R-CH(OH)-CH(OH)-R′ + IO<sub>4</sub><sup>−</sup> → R-CHO + R′-CHO + IO<sub>3</sub><sup>−</sup> + H<sub>2</sub>O</li>
+    <li>Kuantifikasi sisa IO<sub>4</sub><sup>−</sup> dengan iodometri pada pH netral (buffer NaHCO<sub>3</sub>)</li>
+    <li>Aplikasi klasik penentuan gliserol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: fenolftalein dan metil oranye adalah indikator asam-basa. Pembaca dikenalkan pada kosakata pokoknya — dikromatometri: K2Cr2O7 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan dikromatometri: K2Cr2O7, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Reaksi Malaprade, IO<sub>4</sub><sup>−</sup>, 1,2-diol, buffer NaHCO<sub>3</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada pH netral (NaHCO<sub>3</sub>), hanya IO<sub>4</sub><sup>−</sup> (berlebih) yang mengoksidasi I<sup>−</sup> membentuk I<sub>2</sub> sedangkan produk IO<sub>3</sub><sup>−</sup> tidak bereaksi, sehingga kelebihan periodat dapat dititrasi akurat dengan arsenit/tiosulfat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan dikromatometri: K2Cr2O7 yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem baku primer berkemurnian tinggi membakukan larutan standar diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: 1 mol etilen glikol bereaksi dengan 1 mol IO<sub>4</sub><sup>−</sup> menghasilkan 2 mol formaldehida; 1 mol gliserol (triol) mengonsumsi 2 mol IO<sub>4</sub><sup>−</sup> menghasilkan 2 mol formaldehida + 1 mol asam format. Latihan: Mengapa pH larutan harus dinetralkan ke sekitar 7–8 saat mengukur sisa IO<sub>4</sub><sup>−</sup>?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dikromatometri: K2Cr2O7 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7") dan subbab berikutnya ("Pertanyaan terbuka terkait dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengantar analitik organik dasar; analisis karbohidrat lengkap berada pada kelompok Biokimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan titrasi redoks anorganik dengan kimia organik gugus fungsi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasamkan campuran reaksi sebelum iodometri periodat sehingga IO<sub>3</sub><sup>−</sup> hasil samping ikut membebaskan iodin.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20; Harris &amp; Lucy (2020), Bab 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>D. Indikator Redoks Alternatif untuk Oksidator Khusus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Pada akhir subbab, pembaca sanggup membedakan dikromatometri: K2Cr2O7 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan dikromatometri: K2Cr2O7.</p>
+  <p>Mengenali beberapa indikator organik pelengkap selain ferroin, Na-DAS, dan kanji.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait dikromatometri: K2Cr2O7 dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Metilen biru, indigo karmin, asam N-fenilantranilat, dan erioglaucine</li>
+    <li>Perbandingan potensial transisi masing-masing terhadap kurva titrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dikromatometri: K2Cr2O7, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Pembaca dikenalkan pada kosakata pokoknya — dikromatometri: K2Cr2O7 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan dikromatometri: K2Cr2O7, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>E</em>°<sub>in</sub>, metilen biru (+0,53 V), N-fenilantranilat (+1,08 V).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dikromatometri: K2Cr2O7.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dikromatometri: K2Cr2O7, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pemilihan tetap mengikuti prinsip Bab 5.B: <em>E</em>°<sub>in</sub> harus berada di dalam zona vertikal tajam kurva potensial sistem.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan dikromatometri: K2Cr2O7 yang memuat dikromatometri: K2Cr2O7: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada dikromatometri: K2Cr2O7 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dikromatometri: K2Cr2O7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dikromatometri: K2Cr2O7, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Asam N-fenilantranilat (+1,08 V) memiliki potensial lebih tinggi daripada Na-DAS (+0,85 V), sehingga kerap dipakai pada serimetri atau dikromatometri besi tanpa membutuhkan banyak H<sub>3</sub>PO<sub>4</sub>. Latihan: Urutkan indikator dari potensial transisi terendah ke tertinggi: metilen biru, Na-DAS, ferroin.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dikromatometri: K2Cr2O7 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7") dan subbab berikutnya ("Sejarah singkat pemahaman tentang dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pengenalan singkat tabel indikator klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem titrasi blanko mengoreksi kelebihan titran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi katalog indikator Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai indikator potensial rendah seperti metilen biru pada titrasi dengan oksidator sangat kuat tanpa memperhatikan pergeseran titik akhir.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 19.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang dikromatometri: K2Cr2O7</h3></summary>
+  <summary><h3>E. Ringkasan Cakupan Titran Redoks Modern</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dikromatometri: K2Cr2O7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menempatkan seluruh titran oksidator dan reduktor buku ini dalam satu peta spektrum potensial terpadu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang dikromatometri: K2Cr2O7 dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Spektrum dari reduktor kuat (S<sub>2</sub>O<sub>3</sub><sup>2−</sup>, Fe<sup>2+</sup>, Sn<sup>2+</sup>) melalui I<sub>2</sub> (+0,54 V) hingga oksidator kuat (Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> +1,33 V, Ce<sup>4+</sup> +1,44 V, MnO<sub>4</sub><sup>−</sup> +1,51 V).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dikromatometri: K2Cr2O7 dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — fenolftalein dan metil oranye adalah indikator asam-basa. Istilah penyusunnya — dikromatometri: K2Cr2O7 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Spektrum potensial, peta metode redoks.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dikromatometri: K2Cr2O7 bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dikromatometri: K2Cr2O7 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Semakin tinggi letak titran pada tangga potensial, semakin luas jenis reduktor yang dapat dioksidasi, tetapi semakin rentan terhadap interferensi klorida dan bahan organik latar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan dikromatometri: K2Cr2O7 diambil kasus yang memuat dikromatometri: K2Cr2O7, lalu dikromatometri: K2Cr2O7 dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dikromatometri: K2Cr2O7 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dikromatometri: K2Cr2O7 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di ujung atas tangga (MnO<sub>4</sub><sup>−</sup>) sangat kuat tetapi kurang selektif; di tengah (I<sub>2</sub>) sangat selektif untuk reduktor kuat seperti vitamin C dan sulfit. Latihan: Sebutkan satu alasan praktis mengapa pemilihan oksidator terbaik tidak selalu berarti memilih <em>E</em>° tertinggi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan dikromatometri: K2Cr2O7 dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait dikromatometri: K2Cr2O7") dan subbab berikutnya ("Sintesis sementara mengenai dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkasan konseptual sebelum masuk ke evaluasi galat Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai dikromatometri: K2Cr2O7", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan dikromatometri: K2Cr2O7 dengan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan Bab 6 sampai Bab 17 ke dalam satu kerangka besar.</p>
 
-  </details>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira reagen ber-<em>E</em>° paling tinggi pasti memberikan hasil analisis paling akurat untuk setiap sampel.</p>
 
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai dikromatometri: K2Cr2O7</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dikromatometri: K2Cr2O7 secara tepat dalam rangkaian contoh penerapan gagasan dikromatometri: K2Cr2O7. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dikromatometri: K2Cr2O7 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai dikromatometri: K2Cr2O7 dalam contoh penerapan gagasan dikromatometri: K2Cr2O7</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dikromatometri: K2Cr2O7 sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (dikromatometri: K2Cr2O7) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan dikromatometri: K2Cr2O7 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dikromatometri: K2Cr2O7 diringkas oleh pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dikromatometri: K2Cr2O7 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dikromatometri: K2Cr2O7 dari awal sampai akhir: rumusan soal, penerapan pakem baku primer berkemurnian tinggi membakukan larutan standar pada dikromatometri: K2Cr2O7, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dikromatometri: K2Cr2O7 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dikromatometri: K2Cr2O7 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan dikromatometri: K2Cr2O7. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang dikromatometri: K2Cr2O7") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang dikromatometri: K2Cr2O7" sebagai bekal masuk; tanpa bekal itu, dikromatometri: K2Cr2O7 kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan dikromatometri: K2Cr2O7 untuk dipakai pada bab berikutnya, "Teknik analisis terkait iodometri". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem fenolftalein dan metil oranye adalah indikator asam-basa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dikromatometri: K2Cr2O7 sebagai bahan mentahnya.</p>
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Harvey (2022), Bab 9.4.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Teknik analisis terkait iodometri</h2></summary>
+<summary><h2>Bab 18: Evaluasi Sumber Galat, Stoikiometri Campuran, dan Troubleshooting</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui pengertian iodometri dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar iodometri; Bukti, data, dan contoh pendukung iodometri; Batas keabsahan dan kegagalan model iodometri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait iodometri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah pola kesalahan paling sering terjadi pada titrasi redoks di laboratorium beserta teknik penyelesaian analitis dan pencegahan bias sistematis.</p>
 
   <details>
-  <summary><h3>A. Pengertian iodometri dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Daftar Periksa Sumber Galat Sistematis Titrasi Redoks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian teknik analisis terkait iodometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai iodometri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memetakan lima sumber bias sistematis khas titrasi redoks untuk audit cepat saat hasil menyimpang dari nilai acuan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian iodometri dalam teknik analisis terkait iodometri</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Oksidasi udara terhadap I<sup>−</sup> atau Fe<sup>2+</sup></li>
+    <li>Penguapan I<sub>2</sub>/SO<sub>2</sub>/NO<sub>2</sub></li>
+    <li>Oksidasi samping Cl<sup>−</sup> oleh permanganat</li>
+    <li>Ketidakstabilan titran (KMnO<sub>4</sub>/Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>/FAS) yang belum distandardisasi ulang</li>
+    <li>Salah waktu penambahan kanji.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: buret dan labu takar harus terkalibrasi. Istilah penyusunnya — iodometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait iodometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bias positif, bias negatif, audit laboratorium.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pola diagnostik cepat: bila hasil iodometri terlalu tinggi cek oksidasi udara I<sup>−</sup> atau kanji terlambat; bila terlalu rendah cek penguapan I<sub>2</sub> atau dekomposisi sampel (H<sub>2</sub>O<sub>2</sub>/vitamin C).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem titrasi blanko mengoreksi kelebihan titran diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sampel besi yang menghasilkan nilai 105% dalam medium HCl dengan KMnO<sub>4</sub> segera mengarahkan kecurigaan pada ketiadaan reagen Zimmermann-Reinhardt. Latihan: Klasifikasikan dua galat yang menyebabkan bias negatif pada penetapan vitamin C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait iodometri. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada analisis penyebab kualitatif-kuantitatif khas redoks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, iodometri meletakkan bekal bagi seluruh rangkaian teknik analisis terkait iodometri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar iodometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian teknik analisis terkait iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait iodometri</li>
-    <li>Pokok hubungan dasar iodometri pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti iodometri sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Pembaca dikenalkan pada kosakata pokoknya — iodometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait iodometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur iodometri diringkas oleh pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi iodometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus iodometri dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada iodometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data iodometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang iodometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait iodometri. Ruang subbab sebelumnya ("Pengertian iodometri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian iodometri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil iodometri sebagai bahan mentahnya.</p>
+  <p>Menyatukan seluruh catatan kesalahan umum dari Bab 3–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada iodometri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait iodometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titrasi blanko mengoreksi kelebihan titran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyalahkan kalibrasi timbangan analitik terlebih dahulu padahal sumber bias terbesar berasal dari kestabilan kimia larutan redoks.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung iodometri</h3></summary>
+  <summary><h3>B. Propagasi Ketidakpastian pada Perhitungan Multi-Tahap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian teknik analisis terkait iodometri. Pada akhir subbab, pembaca sanggup membedakan iodometri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait iodometri.</p>
+  <p>Menghitung ketidakpastian relatif gabungan pada titrasi tak langsung (iodometri) atau titrasi balik (COD).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait iodometri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung iodometri pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kombinasi galat pipet, labu ukur, buret, penimbangan standar primer, dan pengulangan</li>
+    <li>Rumus kuadrat akar untuk perkalian/pembagian</li>
+    <li>Rumus selisih kuadrat untuk titrasi balik (<em>V</em><sub>blanko</sub> − <em>V</em><sub>sampel</sub>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: iodometri dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Pembaca dikenalkan pada kosakata pokoknya — iodometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait iodometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>%RSD gabungan, propagasi galat selisih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada iodometri bertumpu pada pakem kelompok ini: fenolftalein dan metil oranye adalah indikator asam-basa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal iodometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada COD/titrasi balik: <em>s</em><sub>selisih</sub> = √(<em>s</em><sub>blanko</sub><sup>2</sup> + <em>s</em><sub>sampel</sub><sup>2</sup>). Semakin kecil jarak antara <em>V</em><sub>blanko</sub> dan <em>V</em><sub>sampel</sub>, semakin besar ketidakpastian relatifnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait iodometri diambil kasus yang memuat iodometri, lalu iodometri dikerjakan mengikuti pakem buret dan labu takar harus terkalibrasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data iodometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga iodometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila <em>V</em><sub>blanko</sub> = 25,00 ± 0,05 mL dan <em>V</em><sub>sampel</sub> = 24,00 ± 0,05 mL (selisih hanya 1,00 mL), maka ketidakpastian selisih sebesar √(0,05<sup>2</sup>+0,05<sup>2</sup>) = 0,071 mL atau ±7,1%! Latihan: Hitung %RSD selisih bila <em>V</em><sub>sampel</sub> = 15,00 ± 0,05 mL.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait iodometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar iodometri") dan subbab berikutnya ("Batas keabsahan dan kegagalan model iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan propagasi kuadratik dasar tanpa matriks kovarians ISO GUM penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait iodometri dengan pakem titrasi blanko mengoreksi kelebihan titran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model iodometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian teknik analisis terkait iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait iodometri</li>
-    <li>Pokok kegagalan model iodometri pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: buret dan labu takar harus terkalibrasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: iodometri dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — buret dan labu takar harus terkalibrasi. Istilah penyusunnya — iodometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait iodometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada iodometri bertumpu pada pakem kelompok ini: fenolftalein dan metil oranye adalah indikator asam-basa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal iodometri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait iodometri diambil kasus yang memuat iodometri, lalu iodometri dikerjakan mengikuti pakem titrasi blanko mengoreksi kelebihan titran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data iodometri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga iodometri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait iodometri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung iodometri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait iodometri dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan iodometri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian teknik analisis terkait iodometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai iodometri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan iodometri dalam teknik analisis terkait iodometri</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Unsur istilah yang menyusunnya (iodometri) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait iodometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem fenolftalein dan metil oranye adalah indikator asam-basa diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait iodometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model iodometri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam iodometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi evaluasi presisi eksperimental di Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada iodometri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesalahan titrasi sekecil mungkin lewat pilihan indikator); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menerima hasil COD sangat rendah yang selisih titrasinya kurang dari 1 mL tanpa mengencerkan lebih sedikit atau memakai titran lebih encer.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 3; Skoog dkk. (2022), Bab 6.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam iodometri</h3></summary>
+  <summary><h3>C. Mengatasi Reaksi Lambat dan Endapan Samping</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan iodometri secara tepat dalam rangkaian teknik analisis terkait iodometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok iodometri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan strategi kinetika praktis (suhu, katalis, urutan pencampuran, waktu inkubasi) saat reaksi redoks berjalan lambat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam iodometri dalam teknik analisis terkait iodometri</li>
-    <li>Kerangka: titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pemanasan terkendali 60–80 °C (oksalat–KMnO<sub>4</sub>)</li>
+    <li>Katalis Mn<sup>2+</sup> (autokatalisis), molibdat (H<sub>2</sub>O<sub>2</sub>–KI), Ag<sup>+</sup> (persulfat), ICl (oksalat–Ce<sup>4+</sup>)</li>
+    <li>Pencegahan endapan cokelat MnO<sub>2</sub> dengan menambah H<sub>2</sub>SO<sub>4</sub>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah iodometri, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Pembaca dikenalkan pada kosakata pokoknya — iodometri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait iodometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Katalis redoks, autokatalisis, kontrol suhu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks iodometri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada iodometri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jangan menaikkan suhu di atas batas aman untuk spesi volatil atau terurai panas (I<sub>2</sub>, H<sub>2</sub>O<sub>2</sub>, vitamin C); gunakan katalis kimia sebagai alternatif pemanasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait iodometri yang memuat iodometri: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada iodometri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada iodometri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada iodometri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika endapan cokelat MnO<sub>2</sub> muncul di tengah titrasi oksalat, penyebabnya adalah kekurangan asam sulfat atau suhu di bawah 60 °C; solusi terbaik adalah mengulang dengan pengasaman cukup. Latihan: Sebutkan satu contoh reaksi redoks yang dipercepat oleh produknya sendiri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait iodometri. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan iodometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penanganan praktis laboratorium tanpa model kinetika Arrhenius terperinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan iodometri" sebagai bekal masuk; tanpa bekal itu, iodometri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait iodometri untuk dipakai pada bab berikutnya, "Model teoretis untuk cerimetri)". Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem fenolftalein dan metil oranye adalah indikator asam-basa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga keandalan prosedur operasional di Bab 6, 12, dan 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mempercepat semua reaksi redoks lambat dengan mendidihkannya langsung di atas pemanas.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 20.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Analisis Campuran Reduktor Sederhana secara Bertahap</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan perhitungan aljabar untuk menetapkan dua spesi reduktor dalam satu larutan memakai dua metode atau dua kondisi pH.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh kasus: campuran Fe<sup>2+</sup> dan C<sub>2</sub>O<sub>4</sub><sup>2−</sup> (titrasi pertama memakai K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> suhu ruang hanya mengukur Fe<sup>2+</sup></li>
+    <li>Titrasi kedua memakai KMnO<sub>4</sub> panas mengukur keduanya)</li>
+    <li>Penyelesaian dua persamaan dua variabel.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selektivitas kinetik, sistem dua persamaan linier.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dari dua data volume: <em>n</em>(Fe<sup>2+</sup>) langsung dari titrasi selektif pertama; <em>n</em>(C<sub>2</sub>O<sub>4</sub><sup>2−</sup>) dihitung dari selisih ekuivalen total dikurangi ekuivalen Fe<sup>2+</sup>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada suatu larutan campuran, dikromat suhu ruang menghabiskan ekuivalen 1,00 mmol e<sup>−</sup> (berarti 1,00 mmol Fe<sup>2+</sup>). Permanganat panas menghabiskan total ekuivalen 3,00 mmol e<sup>−</sup>. Maka ekuivalen oksalat = 2,00 mmol e<sup>−</sup> (1,00 mmol C<sub>2</sub>O<sub>4</sub><sup>2−</sup>). Latihan: Mengapa permanganat dingin lambat bereaksi dengan oksalat tetapi cepat dengan Fe<sup>2+</sup>?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk contoh kasus analitik makro tanpa interferensi matriks ketiga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan selektivitas oksidator (Bab 8) ke analisis multikomponen.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua titrasi langsung dengan dua indikator berbeda pada kondisi sama pasti memisahkan dua reduktor.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 16.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Langkah Perbaikan Cepat (Troubleshooting Table)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan panduan cepat tindakan korektif terhadap lima gejala kegagalan praktikum redoks tersering.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gejala 1: warna merah muda KMnO<sub>4</sub> cepat pudar</li>
+    <li>Gejala 2: endapan hitam abu-abu pada HgCl<sub>2</sub></li>
+    <li>Gejala 3: biru kanji kembali sesudah TE</li>
+    <li>Gejala 4: larutan Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> keruh kekuningan</li>
+    <li>Gejala 5: perubahan warna Na-DAS kabur.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tindakan korektif, pengulangan uji, verifikasi blanko.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan dasar QA: bila gejala melibatkan kerusakan reagen (endapan Hg<sup>0</sup> atau belerang Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) atau hilangnya analit, jangan lakukan koreksi matematis — buang dan ulangi dari penyiapan segar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Munculnya kekeruhan belerang pada botol Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> mengharuskan pembuatan larutan baru dengan air matang dingin dan pengawet Na<sub>2</sub>CO<sub>3</sub> 0,1 g/L. Latihan: Sebutkan tindakan korektif tepat jika warna biru kanji pada iodometri muncul kembali setelah 1 menit didiamkan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Panduan operasional harian untuk laboratorium pendidikan maupun industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca menerapkan QA/QC penuh di Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengakali hasil titrasi yang meleset dengan menghapus satu ulangan tanpa menyelidiki penyebab kimiawinya.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.4; Skoog dkk. (2022), Bab 20.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Model teoretis untuk cerimetri)</h2></summary>
+<summary><h2>Bab 19: Keselamatan Kerja (K3), Pengelolaan Limbah B3, dan Jaminan Mutu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui besaran penentu dan hubungan dasar cerimetri); Mekanisme cerimetri) langkah demi langkah; Bukti, data, dan contoh pendukung cerimetri); Penerapan cerimetri) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk cerimetri) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum protokol keselamatan oksidator kuat, penanganan limbah logam berat Cr(VI)/Hg/Ag, kontrol mutu (blanko, spike, CRM), serta jembatan ke Buku 15.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar cerimetri)</h3></summary>
+  <summary><h3>A. Keselamatan Kerja (K3) Oksidator Kuat dan Asam Pekat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian model teoretis untuk cerimetri). Pada akhir subbab, pembaca sanggup membedakan cerimetri) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk cerimetri).</p>
+  <p>Menerapkan perlindungan diri dan pencegahan kebakaran atau luka kimia saat bekerja dengan KMnO<sub>4</sub>, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>, H<sub>2</sub>O<sub>2</sub> pekat, dan H<sub>2</sub>SO<sub>4</sub>.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk cerimetri)</li>
-    <li>Pokok hubungan dasar cerimetri) pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>APD lengkap (jas lab, kacamata kimia, sarung tangan nitril)</li>
+    <li>Bahaya kontak oksidator kering dengan bahan reduktor organik (risiko api)</li>
+    <li>Sifat karsinogenik Cr(VI)</li>
+    <li>Aturan pengenceran asam ke air</li>
+    <li>Lemari asam saat memakai HCl pekat, Br<sub>2</sub>, atau uap I<sub>2</sub>.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerimetri), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SDS, karsinogen Cr(VI), oksidator GHS, lemari asam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerimetri).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerimetri), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jangan pernah menyimpan bubuk KMnO<sub>4</sub> atau K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> berdekatan dengan gliserol, etanol, aseton, atau serbuk logam; risiko reaksi eksotermik spontan dan kebakaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk cerimetri) yang memuat cerimetri): diketahui dan ditanyakan ditulis lebih dulu, pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati diterapkan pada cerimetri) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerimetri) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerimetri), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Kontak antara kristal KMnO<sub>4</sub> dan gliserol pekat dapat memicu nyala api spontan setelah beberapa detik. Latihan: Sebutkan langkah darurat bila percikan H<sub>2</sub>SO<sub>4</sub> pekat mengenai lengan operator.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk cerimetri) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme cerimetri) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu rujuk Lembar Data Keselamatan (SDS) resmi masing-masing pemasok bahan kimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cerimetri) meletakkan bekal bagi seluruh rangkaian model teoretis untuk cerimetri). Ke depan, hasilnya diteruskan ke "Mekanisme cerimetri) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengikat prosedur keselamatan kerja pada seluruh praktik Bab 3 hingga Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cerimetri) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (titrasi blanko mengoreksi kelebihan titran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap larutan encer K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,02 M tidak berbahaya bagi kulit dan dapat dibuang begitu saja ke wastafel.</p>
+
+  <p><strong>Sumber:</strong> Skoog dkk. (2022), Bab 2; panduan keselamatan laboratorium.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme cerimetri) langkah demi langkah</h3></summary>
+  <summary><h3>B. Pengelolaan Limbah B3: Kromium(VI), Merkuri, Perak, dan Iodin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian model teoretis untuk cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memisahkan dan menonaktifkan limbah berbahaya hasil titrasi redoks sesuai kaidah pengelolaan limbah B3.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme cerimetri) langkah demi langkah dalam model teoretis untuk cerimetri)</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Segregasi ketat wadah limbah Cr(VI), limbah merkuri (COD atau SnCl<sub>2</sub>–HgCl<sub>2</sub>), limbah Ag<sup>+</sup> (endapan AgCl), dan sisa iodin</li>
+    <li>Metode detoksifikasi dasar Cr(VI) menjadi Cr(III) oleh FeSO<sub>4</sub>/sulfit sebelum pengendapan terkendali (bila diizinkan IPAL fasilitas).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: baku primer berkemurnian tinggi membakukan larutan standar. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Limbah B3, reduksi Cr(VI) → Cr(III), pengendapan AgCl.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tidak boleh mencampur limbah refluks COD (mengandung asam sulfat pekat + Cr + Ag + Hg) ke wadah limbah asam-basa biasa. Simpan berlabel jelas untuk diserahkan ke pengolah limbah berizin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Limbah iodometri murni tanpa logam berat yang tersisa sedikit iodin dapat dinetralkan sisa warnanya memakai Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> sebelum masuk sistem pengolahan air laboratorium. Latihan: Mengapa metode dikromat dan SnCl<sub>2</sub>–HgCl<sub>2</sub> semakin dibatasi dalam panduan praktikum modern?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk cerimetri). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar cerimetri)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuangan akhir wajib mematuhi regulasi lingkungan hidup dan izin IPAL setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menerapkan prinsip kimia hijau pada analisis volumetri.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cerimetri) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk cerimetri). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap pengenceran limbah Cr(VI) dengan banyak air kran sudah menjadikannya aman untuk dibuang ke saluran umum.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 2; standar pengelolaan limbah B3.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung cerimetri)</h3></summary>
+  <summary><h3>C. Jaminan Mutu (QA/QC): Blanko, Triplo, Spike, dan Kartu Kendali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian model teoretis untuk cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan perangkat kendali mutu harian untuk membuktikan keabsahan hasil analisis titrasi redoks secara terdokumentasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk cerimetri)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung cerimetri) pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Blanko reagen/metode (mengoreksi konsumsi titran oleh air dan pereaksi)</li>
+    <li>Triplo (%RSD di bawah 1%)</li>
+    <li>Uji perolehan kembali (%Recovery, target lazim 95%–105% menggunakan standar seperti KHP untuk COD atau garam Mohr untuk Fe)</li>
+    <li>Kartu kendali Shewhart (±2<em>s</em> dan ±3<em>s</em>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cerimetri) dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — fenolftalein dan metil oranye adalah indikator asam-basa. Unsur istilah yang menyusunnya (cerimetri)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk cerimetri) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Blanko, %Recovery, LCS/CRM, kartu kendali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cerimetri) bertumpu pada pakem kelompok ini: buret dan labu takar harus terkalibrasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cerimetri) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada pengujian COD, gunakan larutan standar kalium hidrogen ftalat (KHP) sebagai standar kontrol: 1,000 g KHP/L memiliki nilai COD teoretis tepat 1176 mg O<sub>2</sub>/L.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk cerimetri) diambil kasus yang memuat cerimetri), lalu cerimetri) dikerjakan mengikuti pakem baku primer berkemurnian tinggi membakukan larutan standar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cerimetri) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cerimetri) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Apabila pengujian standar KHP 500 mg O<sub>2</sub>/L memberikan hasil 492 mg O<sub>2</sub>/L (%Recovery = 98,4%), proses refluks dan titrasi balik dikromat terverifikasi berjalan akurat. Latihan: Jelaskan mengapa blanko selalu wajib dikerjakan bersama setiap batch analisis COD.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk cerimetri). Ruang subbab sebelumnya ("Mekanisme cerimetri) langkah demi langkah") dan subbab berikutnya ("Penerapan cerimetri) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada prinsip kendali mutu operasional dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme cerimetri) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan cerimetri) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan model teoretis untuk cerimetri) dengan pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan cerimetri) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian model teoretis untuk cerimetri). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cerimetri) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan cerimetri) pada kasus nyata dalam model teoretis untuk cerimetri)</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cerimetri), dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: fenolftalein dan metil oranye adalah indikator asam-basa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cerimetri).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cerimetri), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk cerimetri) yang memuat cerimetri): diketahui dan ditanyakan ditulis lebih dulu, pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator diterapkan pada cerimetri) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cerimetri) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cerimetri), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cerimetri). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung cerimetri)") dan subbab berikutnya ("Pertanyaan terbuka terkait cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi evaluasi presisi statistik di Bab 18.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cerimetri) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fenolftalein dan metil oranye adalah indikator asam-basa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melaporkan hasil sampel padahal standar kontrol (LCS) jatuh di luar batas tindakan ±3<em>s</em>.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 14; standar APHA 5220.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait cerimetri)</h3></summary>
+  <summary><h3>D. Dokumentasi Laboratorium, Angka Penting, dan Integritas Data</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian model teoretis untuk cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat data mentah volume buret, massa analitik, dan suhu secara transparan dan sesuai kaidah angka penting.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait cerimetri) dalam model teoretis untuk cerimetri)</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: titik ekuivalen bersifat stoikiometrik; titik akhir teramati</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pencatatan dua desimal untuk buret 50 mL kelas A (±0,05 mL)</li>
+    <li>Pencatatan 4 desimal untuk neraca analitik (±0,0001 g)</li>
+    <li>Penggunaan tanggal pembuatan serta tanggal standardisasi ulang larutan titran pada label botol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Angka penting, ketelusuran (traceability), logbook lab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: baku primer berkemurnian tinggi membakukan larutan standar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Setiap hasil akhir hanya dibulatkan pada tahap paling akhir perhitungan; jangan membulatkan molaritas atau volume di langkah tengah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem kesalahan titrasi sekecil mungkin lewat pilihan indikator pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika molaritas hasil standardisasi KMnO<sub>4</sub> adalah 0,02014 M, gunakan semua digit sampai akhir perhitungan kadar Fe baru bulatkan ke 3–4 angka penting sesuai toleransi alat. Latihan: Sebutkan 4 informasi wajib yang harus tertera pada label botol larutan standar Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cerimetri). Ruang subbab sebelumnya ("Penerapan cerimetri) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada tata tertib pencatatan analitik standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan cerimetri) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai cerimetri)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menjadi penutup keterampilan profesional analis kimia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis ulang atau membulatkan pembacaan buret 24,50 mL menjadi 24,5 mL sehingga kehilangan informasi ketelitian alat.</p>
+
+  <p><strong>Sumber:</strong> Harris &amp; Lucy (2020), Bab 2–3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai cerimetri)</h3></summary>
+  <summary><h3>E. Ringkasan Kompetensi Akhir dan Jembatan ke Buku 15 (Kompleksometri)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cerimetri) secara tepat dalam rangkaian model teoretis untuk cerimetri). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cerimetri) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyintesiskan seluruh kompetensi titrasi redoks dan memperkenalkan peralihan konseptual menuju Buku 15 tentang titrasi kompleksometri EDTA.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai cerimetri) dalam model teoretis untuk cerimetri)</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Daftar cek kompetensi: menyetarakan reaksi redoks, memakai persamaan Nernst, memilih indikator (swatanda/umum/spesifik), melakukan standardisasi KMnO<sub>4</sub>/I<sub>2</sub>/Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>, serta menguji H<sub>2</sub>O<sub>2</sub>/vitamin C/Fe</li>
+    <li>Jembatan ke reaksi pembentukan kompleks logam–ligan (pM vs V) di Buku 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cerimetri) sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: titik ekuivalen bersifat stoikiometrik; titik akhir teramati. Istilah penyusunnya — cerimetri) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk cerimetri). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Transfer elektron vs koordinasi ligan, Buku 15 (EDTA).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cerimetri) diringkas oleh pakem kelompok berikut: buret dan labu takar harus terkalibrasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cerimetri) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Seluruh kerangka dasar volumetri (stoikiometri, kurva sigmoidal, indikator, blanko, QA/QC) tetap terbawa ke Buku 15, berganti dari persamaan Nernst ke konstanta pembentukan bersyarat <em>K<sub>f</sub></em>′.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cerimetri) dari awal sampai akhir: rumusan soal, penerapan pakem fenolftalein dan metil oranye adalah indikator asam-basa pada cerimetri), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cerimetri) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cerimetri) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sebagaimana kurva redoks memplot <em>E</em> (V) terhadap mL oksidator, kurva kompleksometri di Buku 15 memplot pM (−log[M<sup>n+</sup>]) terhadap mL EDTA untuk mengukur kesadahan air Ca<sup>2+</sup> dan Mg<sup>2+</sup>. Latihan: Sebutkan satu perbedaan mendasar antara zat pengkompleks EDTA dan oksidator KMnO<sub>4</sub>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk cerimetri). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait cerimetri)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memuat teori atau perhitungan titrasi EDTA (dibahas penuh di Buku 15).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait cerimetri)" sebagai bekal masuk; tanpa bekal itu, cerimetri) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk cerimetri) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat". Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cerimetri) sebagai bahan mentahnya.</p>
+  <p>Menjaga kesinambungan seri rumpun Analisis Kuantitatif dan Volumetri.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh logam di dalam air dapat ditetapkan secara langsung memakai titrasi redoks padahal ion seperti Ca<sup>2+</sup> dan Mg<sup>2+</sup> hanya memiliki satu tingkat oksidasi stabil.</p>
+
+  <p><strong>Sumber:</strong> Harvey (2022), Bab 9.3–9.4.</p>
 
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Titrasi Redoks: Permanganat dan Dikromat" (Bidang Kimia, cabang Kimia Analitik, kelompok Analisis Kuantitatif dan Volumetri). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; dimensi hitung terkait: titrasi blanko mengoreksi kelebihan titran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem baku primer berkemurnian tinggi membakukan larutan standar pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem buret dan labu takar harus terkalibrasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titrasi blanko mengoreksi kelebihan titran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: buret dan labu takar harus terkalibrasi; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem baku primer berkemurnian tinggi membakukan larutan standar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat dengan pakem fenolftalein dan metil oranye adalah indikator asam-basa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: kesalahan titrasi sekecil mungkin lewat pilihan indikator; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Analisis Kuantitatif dan Volumetri: titrasi blanko mengoreksi kelebihan titran. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem buret dan labu takar harus terkalibrasi diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Kimia Analitik, pokok ini bertumpu pada pakem baku primer berkemurnian tinggi membakukan larutan standar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: fenolftalein dan metil oranye adalah indikator asam-basa; kerangka kerja terkait: baku primer berkemurnian tinggi membakukan larutan standar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem baku primer berkemurnian tinggi membakukan larutan standar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem titrasi blanko mengoreksi kelebihan titran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: kesalahan titrasi sekecil mungkin lewat pilihan indikator</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Analisis Kuantitatif dan Volumetri: kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: titrasi blanko mengoreksi kelebihan titran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem buret dan labu takar harus terkalibrasi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Kimia Analitik ditopang oleh pakem titik ekuivalen bersifat stoikiometrik; titik akhir teramati; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: titrasi blanko mengoreksi kelebihan titran; kerangka kerja terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem baku primer berkemurnian tinggi membakukan larutan standar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat dengan pakem buret dan labu takar harus terkalibrasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: baku primer berkemurnian tinggi membakukan larutan standar; dimensi hitung terkait: fenolftalein dan metil oranye adalah indikator asam-basa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Analisis Kuantitatif dan Volumetri — kesalahan titrasi sekecil mungkin lewat pilihan indikator. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: titrasi blanko mengoreksi kelebihan titran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem fenolftalein dan metil oranye adalah indikator asam-basa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Analisis Kuantitatif dan Volumetri. Dalam susunan cabang Kimia Analitik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: titrasi Redoks: Permanganat dan Dikromat dengan pakem baku primer berkemurnian tinggi membakukan larutan standar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka Kunci</h2>
+<ul>
+  <li>Harris, D. C., &amp; Lucy, C. A. (2020). <em>Quantitative Chemical Analysis</em> (10th ed.). W. H. Freeman. ISBN 9781319324506.</li>
+  <li>Skoog, D. A., West, D. M., Holler, F. J., &amp; Crouch, S. R. (2022). <em>Fundamentals of Analytical Chemistry</em> (10th ed.). Cengage Learning. ISBN 9780357450390.</li>
+  <li>Harvey, D. (2022). <em>Analytical Chemistry 2.1</em> — Bab 9.4 Redox Titrations. LibreTexts.</li>
+  <li>IUPAC. (1997). <em>Compendium of Chemical Terminology (Gold Book)</em> (2nd ed.). Blackwell Scientific.</li>
+  <li>APHA, AWWA, &amp; WEF. <em>Standard Methods for the Examination of Water and Wastewater</em> — 5220 COD &amp; 4500-O Dissolved Oxygen.</li>
+  <li>GWB. (2023). <em>Guide to Titration Fundamentals</em>. GWB Analytical Solutions.</li>
+</ul>
