@@ -1061,7 +1061,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Menurut Shigley Bab 10: S_se = S_sa / (1 - S_sm/S_su), lalu gunakan tau_a/S_se + tau_m/S_su = 1/n_f.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kawat pegas tak di-peened dengan S_su = 1200 MPa (S_sa = 241, S_sm = 379 MPa) menghasilkan S_se = 241/(1 - 379/1200) = 352,3 MPa. Untuk tau_a = 120 MPa dan tau_m = 450 MPa, n_f = 1,397. Latihan: hitung kenaikan n_f jika pegas di-shot peened (kunci: n_f meningkat signifikan).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk kawat baja pegas diameter di bawah 10 mm dengan data Zimmerli resmi.</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan langsung bagi studi kasus pegas pada Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan langsung bagi studi kasus pegas pada Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 10 (Bagian 10-9, Desain Pegas Mekanis dan Data Zimmerli), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>D. Pengaruh Tegangan Rata-Rata Geser terhadap Arah Retak Torsi</h3></summary>
@@ -1144,7 +1144,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>d_min (mm): diameter poros minimum menurut standar DE-ASME Elliptic.</p>
   <h4>Rumus &amp; prosedur</h4><p>d_min = { (16*n_f/pi) * sqrt( [2*Kf*M_a/Se]^2 + 3*[Kfs*T_m/Sy]^2 ) }^(1/3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: gunakan data poros Subbab 13B (Sy = 420 MPa, Se = 210 MPa, M_a = 200 N.m, T_m = 300 N.m, Kf = 1,6, Kfs = 1,4, n_f = 2,0). Nilai akar kuadrat = 3.505,4. Diperoleh d_min = 32,93 mm (pilih 35 mm). Latihan: bandingkan n_f DE-ASME dengan DE-Goodman pada d = 35 mm (kunci: DE-ASME = 2,13 vs DE-Goodman = 1,75).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gunakan data poros Subbab 13B (Sy = 420 MPa, Se = 210 MPa, M_a = 200 N.m, T_m = 300 N.m, Kf = 1,6, Kfs = 1,4, n_f = 2,0). Nilai akar kuadrat = 3.505,4. Diperoleh d_min = 32,93 mm (pilih 35 mm). Latihan: bandingkan n_f DE-ASME dengan DE-Goodman pada d = 35 mm (kunci: DE-ASME = 2,40 vs DE-Goodman = 1,99).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup pembebanan impak luar biasa atau vibrasi torsi resonansi.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan Elips ASME Bab 5 dengan perancangan poros terpadu. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
@@ -1160,7 +1160,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>sigma_max_prime (MPa): tegangan ekivalen von Mises dari momen dan torsi puncak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pendekatan cepat Shigley: n_y = Sy / (sigma_a_prime + sigma_m_prime).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros d = 35 mm Subbab 13B, sigma_a_prime = 76,0 MPa dan sigma_m_prime = 86,4 MPa. Dengan Sy = 420 MPa, diperoleh n_y cepat = 2,586. Latihan: cek apakah n_y masih di atas 1,50 (kunci: ya, sekitar 1,92).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros d = 35 mm Subbab 13B, sigma_a_prime = 76,0 MPa dan sigma_m_prime = 86,4 MPa. Dengan Sy = 420 MPa, diperoleh n_y cepat = 2,586. Latihan: cek apakah n_y masih di atas 1,50 (kunci: ya, n_y = 2,59).</p>
   <h4>Batas Cakupan</h4><p>Jika tegangan maksimum akibat puncak start-up motor jauh lebih tinggi dari torsi nominal, gunakan T_start.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 6 (Langer) ke sistem beban kombinasi. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
@@ -1245,7 +1245,7 @@
     <li>Aplikasi kriteria Zimmerli-Goodman pada pegas katup.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>K_B = (4*C_s + 2)/(4*C_s - 3) (-): faktor Bergstrasser; d (mm): diameter kawat; D (mm): diameter lilitan rata-rata.</p>
-  <h4>Rumus &amp; prosedur</h4><p>tau_a = K_B * 8*F_a*D / (pi*d^3); tau_m = K_B * 8*F_m*D / (pi*d^3). Evaluasi n_f = S_sa*(S_su - tau_i) / [ tau_a*(S_su - S_sm) + ... ] atau langsung bentuk Goodman Zimmerli.</p>
+  <h4>Rumus &amp; prosedur</h4><p>tau_a = K_B * 8*F_a*D / (pi*d^3); tau_m = K_B * 8*F_m*D / (pi*d^3). Hitung batas daya tahan geser ekivalen S_se = S_sa / (1 - S_sm/S_su), lalu evaluasi faktor keamanan Goodman geser Zimmerli n_f = 1 / (tau_a/S_se + tau_m/S_su).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pegas kompresi (d = 3 mm, D = 24 mm, C_s = 8, K_B = 34/29 = 1,172) memikul F_min = 60 N hingga F_max = 180 N (F_m = 120 N, F_a = 60 N). Diperoleh tau_a = 159,2 MPa dan tau_m = 318,5 MPa. Dengan S_su = 1200 MPa, S_se Zimmerli = 352,2 MPa (Subbab 12C), n_f = 1,395. Latihan: hitung kenaikan tau_a jika d diperkecil ke 2,5 mm (kunci: naik sekitar 73%).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup fenomena surge (resonansi lilitan pegas) dan tekuk pegas langsing.</p>
   <h4>Keterkaitan</h4><p>Menerapkan langsung hasil Subbab 12C ke kasus desain pegas nyata. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
@@ -1364,7 +1364,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>N_e_prime (siklus): batas lutut baru setelah kerusakan blok 1; S_e_prime_baru (MPa): batas daya tahan baru yang menurun.</p>
   <h4>Rumus &amp; prosedur</h4><p>Setelah n_1 siklus pada tingkat 1 (S_1, N_1), sisa kapasitas N_2_sisa dapat didekati lewat kurva S-N baru yang menghubungkan titik (n_1_sisa, S_1) dengan batas lelah yang telah terdegradasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen mengalami beban tinggi 70% dari umurnya (n_1/N_1 = 0,70). Menurut aturan Miner, sisa fraksi di tingkat kedua tinggal 0,30. Bila tingkat kedua semula berumur N_2 = 300.000 siklus, sisa umurnya adalah 90.000 siklus (90.000 siklus). Latihan: hitung ulang sisa umur bila beban awal ternyata menghabiskan 85% umur (kunci: 45.000 siklus).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen mengalami beban tinggi 70% dari umurnya (n_1/N_1 = 0,70). Menurut aturan Miner, sisa fraksi di tingkat kedua tinggal 0,30. Bila tingkat kedua semula berumur N_2 = 300.000 siklus, sisa umurnya adalah 90.000 siklus. Latihan: hitung ulang sisa umur bila beban awal ternyata menghabiskan 85% umur (kunci: 45.000 siklus).</p>
   <h4>Batas Cakupan</h4><p>Metode grafis Shigley bersifat heuristik; verifikasi uji sangat disarankan untuk komponen keselamatan kritis.</p>
   <h4>Keterkaitan</h4><p>Menjadi pengantar langsung ke pembahasan efek urutan beban di Bab 17. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
@@ -1605,7 +1605,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>x_2,eq (-): fraksi siklus ekivalen pada tingkat 2 setelah memikul blok 1; x_2,tot = x_2,eq + n_2/N_2.</p>
   <h4>Rumus &amp; prosedur</h4><p>x_2,eq = (n_1/N_1)^((N_1/N_2)^0,4); lalu x_3,eq = (x_2,eq + n_2/N_2)^((N_2/N_3)^0,4); sisa blok 3 = 1 - x_3,eq.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: N_1 = 10^4 (n_1/N_1 = 0,20), N_2 = 10^5 (n_2/N_2 = 0,20), N_3 = 10^6. Diperoleh x_2,eq = 0,20^(0,1^0,4) = 0,527. Maka x_2,tot = 0,727. Lalu x_3,eq = (x_2,tot)^(0,1^0,4) = 0,881. Sisa fraksi blok 3 = 0,119 (sangat kecil dibanding Miner 0,60!). Latihan: cek berapa total D Miner biasa (kunci: 0,20 + 0,20 + 0,104 = 0,504).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: N_1 = 10^4 (n_1/N_1 = 0,20), N_2 = 10^5 (n_2/N_2 = 0,20), N_3 = 10^6. Diperoleh x_2,eq = 0,20^(0,1^0,4) = 0,527. Maka x_2,tot = 0,727. Lalu x_3,eq = (x_2,tot)^(0,1^0,4) = 0,881. Sisa fraksi blok 3 = 0,119 (sangat kecil dibanding Miner 0,60!). Latihan: bandingkan total fraksi kegagalan Manson-Halford terhadap batas Miner linear D = 1,0 (kunci: Manson-Halford gagal pada D = 0,20 + 0,20 + 0,119 = 0,519, sedangkan Miner linear memprediksi sisa blok 3 = 0,600).</p>
   <h4>Batas Cakupan</h4><p>Sangat sensitif terhadap galat nilai N_i; cocok sebagai analisis banding forensik atau riset lanjut.</p>
   <h4>Keterkaitan</h4><p>Mengeneralisasi Subbab 18A ke urutan tiga tingkat. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
@@ -1658,7 +1658,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Skenario kerja: 90% siklus pada beban normal dan 10% siklus pada beban berat (momen dan torsi naik 50%).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung sigma_a_prime dan sigma_m_prime tiap blok, cek n_y puncak, ubah ke sigma_ar via Goodman, lalu hitung D untuk target 10^7 siklus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: poros d = 36 mm (Se = 210 MPa, Sut = 620 MPa, Sy = 420 MPa, Kf = 1,70, Kfs = 1,40). Blok normal: M_a = 150 N.m, T_m = 200 N.m -> sigma_a_prime = 55,7 MPa, sigma_m_prime = 52,9 MPa -> n_f = 2,853 (aman!). Blok berat (+50%): n_f turun menjadi 1,902 (gagal! umur terbatas). Latihan: hitung n_y pada blok berat (kunci: sekitar 1,77, tidak luluh namun patah lelah).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros d = 36 mm (Se = 210 MPa, Sut = 620 MPa, Sy = 420 MPa, Kf = 1,70, Kfs = 1,40). Blok normal: M_a = 310 N.m, T_m = 400 N.m memberi sigma_a_prime = 115,1 MPa, sigma_m_prime = 105,9 MPa, sehingga n_f = 1,391 (aman). Blok berat (+50%): M_a = 465 N.m, T_m = 600 N.m memberi sigma_a_prime = 172,6 MPa, sigma_m_prime = 158,8 MPa, sehingga n_f turun menjadi 0,928 (gagal lelah; umur terbatas). Latihan: hitung n_y pada blok berat (kunci: n_y = 420 / (172,6 + 158,8) = 1,27, tidak luluh statik namun patah lelah).</p>
   <h4>Batas Cakupan</h4><p>Menjadi data dasar yang akan dioptimalkan melalui tiga opsi pada Subbab 19B hingga 19D.</p>
   <h4>Keterkaitan</h4><p>Menggabungkan seluruh alat dari Bab 3, Bab 6, Bab 10, Bab 13, dan Bab 15. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
@@ -1674,7 +1674,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi geometri: kenaikan n_f per nol persen tambahan massa poros.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ulang nilai DE-Goodman menggunakan nilai Kf dan Kfs baru tanpa mengubah diameter d = 36 mm.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada blok berat Subbab 19A, jika Kf turun 1,70 -> 1,30 dan Kfs turun 1,40 -> 1,18, maka sigma_a_prime turun ke 63,9 MPa dan sigma_m_prime ke 66,9 MPa. Faktor keamanan blok berat naik dari 0,94 menjadi 2,427 (lulus > 1,15!). Latihan: apakah perubahan fillet juga memperpanjang umur Miner menjadi tak terbatas? (kunci: ya, karena n_f > 1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada blok berat Subbab 19A (M_a = 465 N.m, T_m = 600 N.m, d = 36 mm), jika Kf turun 1,70 menjadi 1,30 dan Kfs turun 1,40 menjadi 1,18, maka sigma_a_prime turun ke 132,0 MPa dan sigma_m_prime turun ke 133,9 MPa. Faktor keamanan blok berat naik dari 0,928 menjadi 1,184 (lulus &gt; 1,15). Latihan: apakah perubahan fillet juga memperpanjang umur Miner menjadi tak terbatas? (kunci: ya, karena n_f &gt; 1,0).</p>
   <h4>Batas Cakupan</h4><p>Perbesar fillet hanya jika masih cukup bidang sandar bagi ring dalam bantalan.</p>
   <h4>Keterkaitan</h4><p>Memanfaatkan hubungan geometri-takik dari Buku 39 dan Bab 10. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
@@ -1690,7 +1690,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio penalti massa poros = (d_baru / d_lama)^2; rasio penurunan tegangan ≈ (d_lama / d_baru)^3.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih diameter standar lebih besar (misal 40 mm), perbarui faktor k_b, lalu hitung ulang n_f blok berat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memperbesar poros Subbab 19A dari 36 mm ke 40 mm mengurangi tegangan sebesar 27,1% dan menaikkan n_f blok berat menjadi sekitar 1,29 (sebelum koreksi k_b). Penalti massa poros adalah +23,5%, namun juga memaksa penggantian bantalan ukuran lebih besar. Latihan: cek persentase penurunan k_b dari d = 36 mm ke d = 40 mm (kunci: -1,1%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memperbesar poros Subbab 19A dari 36 mm ke 40 mm mengurangi tegangan sebesar 27,1% dan menaikkan n_f blok berat dari 0,928 menjadi 1,273 (sebelum koreksi ulang k_b). Penalti massa poros adalah +23,5%, namun juga memaksa penggantian bantalan ukuran lebih besar. Latihan: cek persentase penurunan k_b dari d = 36 mm ke d = 40 mm (kunci: -1,1%).</p>
   <h4>Batas Cakupan</h4><p>Pilihan tepat bila modifikasi fillet tidak memungkinkan atau beban masa depan diprediksi masih naik.</p>
   <h4>Keterkaitan</h4><p>Menerapkan iterasi faktor ukuran dari Subbab 13E. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
@@ -1706,7 +1706,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Trade-off biaya-kinerja: rasio harga material per kg dibanding rasio kenaikan n_f.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi kembali Se_prime dan k_a pada material baru, pastikan n_f blok berat melampaui target tanpa memicu kerapuhan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti AISI 1045 (Sut = 620, Se = 210 MPa) dengan AISI 4140 QT (Sut = 950 MPa, Se = 290 MPa setelah k_a, k_b) langsung menaikkan n_f blok berat (d = 36 mm, Kf = 1,70) menjadi sekitar 2,691 tanpa mengubah ukuran bantalan maupun rumah poros. Latihan: sebutkan satu risiko utama bila kekerasan baja dinaikkan terlalu ekstrem (kunci: sensitivitas takik q meningkat dan material menjadi lebih rapuh).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti AISI 1045 (Sut = 620 MPa, Se = 210 MPa) dengan AISI 4140 QT (Sut = 950 MPa, Se = 290 MPa setelah k_a dan k_b) langsung menaikkan n_f blok berat (d = 36 mm, Kf = 1,70, Kfs = 1,40, M_a = 465 N.m, T_m = 600 N.m) dari 0,928 menjadi 1,312 tanpa mengubah ukuran bantalan maupun rumah poros. Latihan: sebutkan satu risiko utama bila kekerasan baja dinaikkan terlalu ekstrem (kunci: sensitivitas takik q meningkat dan material menjadi lebih rapuh).</p>
   <h4>Batas Cakupan</h4><p>Periksa ketersediaan stok lokal dan biaya permesinan sebelum mengunci material eksotis.</p>
   <h4>Keterkaitan</h4><p>Mengaitkan opsi material dengan Bab 8C (tegangan sisa) dan Buku 42 (faktor Marin). <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
@@ -1722,7 +1722,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Seri Buku Kekuatan Material: Buku 42 (Kurva S-N & Marin), Buku 43 (Goodman/Miner), Buku 44-46 (Mekanisme Kegagalan Lanjut).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutkan opsi dari biaya terendah dengan dampak kenaikan n_f tertinggi yang masih memenuhi batas ruang dan keandalan proyek.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros mixer Subbab 19A, Opsi 1 (revisi fillet ke r lebih besar) dipilih sebagai solusi nomor satu karena mengangkat n_f blok berat dari 0,94 menjadi 1,21 dengan biaya permesinan minimal dan nol tambahan massa. Jika ruang bantalan tak mengizinkan, Opsi 3 (AISI 4140) dipilih. Latihan: buat justifikasi satu kalimat kapan buku lanjutan tentang mekanika retakan (Buku 46) wajib digunakan (kunci: ketika komponen sudah terdeteksi memiliki retak awal atau cacat las melalui NDT).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros mixer Subbab 19A, Opsi 1 (revisi fillet ke jari-jari lebih besar) dipilih sebagai solusi nomor satu karena mengangkat n_f blok berat dari 0,928 menjadi 1,184 dengan biaya permesinan minimal dan nol tambahan massa. Jika ruang bantalan tak mengizinkan, Opsi 3 (AISI 4140 QT, n_f = 1,312) dipilih. Latihan: buat justifikasi satu kalimat kapan buku lanjutan tentang mekanika retakan (Buku 46) wajib digunakan (kunci: ketika komponen sudah terdeteksi memiliki retak awal atau cacat las melalui NDT).</p>
   <h4>Batas Cakupan</h4><p>Penutup resmi Buku 43; seluruh analisis kelelahan beban acak spektrum penuh dan mekanika retak (LEFM, Paris Law) diteruskan ke buku seri selanjutnya.</p>
   <h4>Keterkaitan</h4><p>Menyatukan benang merah dari Bab 1 hingga Bab 19 dan mengarahkan pembaca ke kelanjutan seri di Pustaka-Media/Stepping-Stone. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
