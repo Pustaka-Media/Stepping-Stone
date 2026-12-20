@@ -749,7 +749,7 @@
   <h4>Poin bahasan</h4><p>Definisi $g(t) = A[u_0(t)-u_w(t)] + A[u_d(t)-u_{d+w}(t)]$ dengan $d > w$; superposisi dengan sistem orde satu (selalu menumpuk) vs. orde dua tak teredam (bisa saling menghilangkan jika tepat fase!).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk dua pulsa berlebar $w$ dan jarak awal-ke-awal $d > w$, total energi yang masuk sangat bergantung pada fase osilator $\omega_0 d$ saat pulsa kedua tiba.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada osilator $y'' + \omega_0^2 y = A[u_0 - u_w + u_d - u_{d+w}]$, faktor penguat atau peredam bergantung pada selisih sudut $d$ terhadap kelipatan setengah periode $\pi/\omega_0$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: $y'' + y = [u_0(t) - u_\pi(t)] - [u_\pi(t) - u_{2\pi}(t)]$ (atau dua pulsa positif pada $[0,\pi]$ dan $[2\pi, 3\pi]$). Untuk $[0,\pi]$ saja: $y(t) = (1-\cos t) - u_\pi(t)(1+\cos t) = 2\cos t$ (sebenarnya $-2\cos t$ untuk $t\ge\pi$). Jika pulsa positif kedua datang di $[2\pi, 3\pi]$, untuk $t\ge 3\pi$ ia menambah $-2\cos(t-2\pi) = -2\cos t$, sehingga total menjadi $-4\cos t$ (amplitudo berlipat ganda). Latihan: uji bila pulsa kedua datang di $[\pi, 2\pi]$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: $y'' + y = [u_0(t) - u_\pi(t)] + [u_{2\pi}(t) - u_{3\pi}(t)]$ (dua pulsa positif pada $[0,\pi)$ dan $[2\pi, 3\pi)$). Untuk pulsa pertama pada $[0,\pi)$ saja: $y_1(t) = (1-\cos t) - u_\pi(t)(1+\cos t)$, yang bernilai $-2\cos t$ untuk $t \ge \pi$. Jika pulsa positif kedua datang di $[2\pi, 3\pi]$, untuk $t\ge 3\pi$ ia menambah $-2\cos(t-2\pi) = -2\cos t$, sehingga total menjadi $-4\cos t$ (amplitudo berlipat ganda). Latihan: uji bila pulsa kedua datang di $[\pi, 2\pi]$.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau dua pulsa; deretan pulsa berulang tak hingga dibahas pada Bab 9E.</p>
   <h4>Keterkaitan</h4><p>Memperluas hasil Bab 7E tentang penghentian pulsa tunggal menuju penumpukan dua pulsa berfase.</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa tanda fase $\cos(t - 2\pi)$ atau $\cos(t - \pi)$ saat menjumlahkan respon pulsa kedua di atas sisa respon pulsa pertama.</p>
@@ -1213,7 +1213,7 @@
 
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyusun argumen pembuktian singkat berbasis definisi integral dan sifat ketidaksamaan untuk fungsi langkah [S1, S4].</p>
-  <h4>Poin bahasan</h4><p>Buktikan $u_c(t) = 1 - u_c(-t)$ untuk $t \ne c$ (atau versi domain waktu); buktikan $\mathcal{L}\{u_a(t) - u_b(t)\} = \frac{e^{-as}-e^{-bs}}{s}$; buktikan $\mathcal{L}\{t u_c(t)\}$ langsung lewat integral parsial.</p>
+  <h4>Poin bahasan</h4><p>Buktikan $u_0(t) = 1 - u_0(-t)$ untuk $t \ne 0$ (atau versi umum $u_c(t) = 1 - u_{-c}(-t)$ untuk $t \ne c$); buktikan $\mathcal{L}\{u_a(t) - u_b(t)\} = \frac{e^{-as}-e^{-bs}}{s}$; buktikan $\mathcal{L}\{t u_c(t)\}$ langsung lewat integral parsial.</p>
   <h4>Definisi &amp; notasi</h4><p>Pembuktian wajib mencantumkan domain $s$ dan syarat batas limit tak hingga secara eksplisit.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada uji integral langsung: $\int_c^\infty t e^{-st}\,dt = \left[-\frac{t e^{-st}}{s} - \frac{e^{-st}}{s^2}\right]_c^\infty = e^{-cs}\left(\frac{c}{s} + \frac{1}{s^2}\right)$ ($s > 0$) [S4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh latihan terpecahkan: buktikan bahwa $\mathcal{L}\{u_c(t) f(t)\} = e^{-cs}\mathcal{L}\{f(t+c)\}$ untuk $c > 0$. Bukti: substitusi $v = t - c \implies t = v + c, dt = dv$, batas $[c, \infty) \to [0, \infty)$, menghasilkan $\int_0^\infty e^{-s(v+c)} f(v+c)\,dv = e^{-cs}\mathcal{L}\{f(t+c)\}$. Latihan lanjutan: buktikan $\mathcal{L}\{[u_a(t)]^2 f(t-a)\} = e^{-as}F(s)$.</p>
@@ -1300,7 +1300,7 @@
 
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan persamaan orde tiga dan empat dengan gaya langkah atau impuls serta melakukan cek mandiri batas tunak dan lompatan [S2, S3].</p>
-  <h4>Poin bahasan</h4><p>Soal $y''' - y' = u_2(t)$; soal $y''' + y'' - 2y = 0$ tidak relevan (fokus pada diskontinu); soal $y''' + 3y'' + 3y' + y = \delta(t-1)$; soal $y^{(4)} - y = u_1(t)$.</p>
+  <h4>Poin bahasan</h4><p>Soal $y''' - y' = u_2(t)$; soal $y''' + y'' - 2y = u_1(t)$; soal $y''' + 3y'' + 3y' + y = \delta(t-1)$; soal $y^{(4)} - y = u_1(t)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Hanya memilih polinomial yang terfaktor rapi dengan akar bulat atau imajiner murni.</p>
   <h4>Rumus &amp; prosedur</h4><p>Wajib verifikasi $\Delta y^{(n-1)}(c) = I/a_n$ untuk impuls dan $\Delta y^{(n)}(c) = A/a_n$ untuk langkah [S3].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh latihan terpecahkan: $y''' - y' = 2\delta(t-1)$, semua syarat awal nol. $P(s) = s(s^2-1) \implies \frac{2}{s(s^2-1)} = -\frac{2}{s} + \frac{1}{s-1} + \frac{1}{s+1}$. Solusi: $y(t) = u_1(t)[-2 + 2\cosh(t-1)]$. Cek di $t=1^+$: $y=0$, $y'=0$, $y''=2\cosh(0)=2$ (cocok dengan $I/a_3 = 2/1$). Latihan lanjutan: (1) $y''' + y' = u_1(t)$, nol; (2) $y^{(4)} + 4y = 0$ dengan syarat impuls $8\delta(t-1)$.</p>
@@ -1532,7 +1532,7 @@
   <h4>Poin bahasan</h4><p>Input $v_s(t) = 10[u_0(t) - u_2(t) + u_4(t) - u_6(t)]$; pemanfaatan ulang solusi dasar $i_p(t)$ dari Bab 18B; evaluasi $i(4), i(5), i(6)$; perbandingan puncak pulsa kedua vs. puncak pertama.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada sistem RLC linier, arus total dua pulsa adalah $i(t) = i_p(t) + u_4(t) i_p(t - 4)$, di mana $i_p(t)$ adalah arus respon pulsa tunggal $[0, 2)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>$i(t) = 5\left[e^{-t}\sin 2t - u_2(t)e^{-(t-2)}\sin 2(t-2) + u_4(t)e^{-(t-4)}\sin 2(t-4) - u_6(t)e^{-(t-6)}\sin 2(t-6)\right]$ [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: perhatikan waktu menetap Bab 17D untuk $\alpha = 1$: $t_s \approx 4\text{ s}$. Artinya saat pulsa kedua tiba di $t = 4\text{ s}$, sisa transien pulsa pertama baru menyisakan $\sim e^{-4} \approx 1{,}8\%$ energi, sehingga puncak pulsa kedua hampir identik dengan pulsa pertama. Cek $i(4^-) = 5e^{-4}\sin 8 - 5e^{-2}\sin 4 \approx 0{,}090 + 0{,}512 = 0{,}602\text{ A}$ (relatif kecil dibanding puncak pertama $i(\pi/4) \approx 2{,}28\text{ A}$). Latihan: ubah jarak jeda menjadi pulsa kedua di $[2{,}5, 4{,}5)$ dan lihat apakah arus puncak membesar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: perhatikan waktu menetap Bab 17D untuk $\alpha = 1$: $t_s \approx 4\text{ s}$. Artinya saat pulsa kedua tiba di $t = 4\text{ s}$, sisa transien pulsa pertama baru menyisakan $\sim e^{-4} \approx 1{,}8\%$ energi, sehingga puncak pulsa kedua hampir identik dengan pulsa pertama. Cek $i(4^-) = 5e^{-4}\sin 8 - 5e^{-2}\sin 4 \approx 0{,}090 + 0{,}512 = 0{,}603\text{ A}$ (relatif kecil dibanding puncak pertama $i(\pi/4) \approx 2{,}28\text{ A}$). Latihan: ubah jarak jeda menjadi pulsa kedua di $[2{,}5, 4{,}5)$ dan lihat apakah arus puncak membesar.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada dua pulsa berjarak; deretan pulsa tak hingga dianalisis dengan konsep Bab 9E.</p>
   <h4>Keterkaitan</h4><p>Menyatukan teknik Bab 9C, taksiran waktu menetap Bab 17D, dan model RLC Bab 18B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap rangkaian sudah benar-benar kosong ($i=0, q=0$) saat pulsa kedua tiba di $t = 4\text{ s}$ tanpa menghitung sisa eksponensialnya.</p>
